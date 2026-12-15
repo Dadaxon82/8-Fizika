@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amaliy mashg‘ulot № 1: reostat bilan tokni rostlash</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>🛠 Amaliy mashg‘ulot № 1: reostat bilan tokni rostlash</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="card"><h2>🛠 Amaliy mashg‘ulot № 1</h2><h3>Reostat yordamida tok kuchini rostlash</h3>
+<p><b>Maqsad:</b> reostatni zanjirga to‘g‘ri ulash va u orqali tok kuchini berilgan qiymatga rostlashni o‘rganish.</p>
+<p><b>Asboblar:</b> tok manbai (6 V), kalit, lampochka (R = 10 Ω), reostat (0–20 Ω), ampermetr, simlar.</p>
+<div class="hl">Reostat iste’molchiga <b>ketma-ket</b> ulanadi: I = U / (R<sub>lamp</sub> + R<sub>reostat</sub>). Reostat qarshiligi oshsa — tok kamayadi.</div></div>
+<div class="card"><h3>Vazifalar</h3><ol><li>Reostat sirpanchig‘ini chetki holatlarga qo‘yib, eng kichik va eng katta tokni toping.</li><li>Tokni berilgan qiymatga (masalan, 0,30 A) rostlang.</li><li>Lampochka yorqinligi va tok orasidagi bog‘lanishni kuzating.</li></ol></div><div class="card"><h3>⚠️ Xavfsizlik qoidalari</h3><ul>
+<li>Zanjirni yig‘ish va o‘zgartirishdan oldin kalitni <b>oching</b>.</li>
+<li>Ampermetr — <b>ketma-ket</b>, voltmetr — <b>parallel</b> ulanadi; asbob chegarasidan oshirmang.</li>
+<li>Ulangan simlar va qizigan jismlarga ho‘l qo‘l bilan tegmang.</li></ul></div>
+</section>
+<section class="tab" id="s1">
+<div class="card"><svg viewBox="0 0 420 170" role="img" aria-label="Reostat bilan tok rostlash" style="width:100%;max-width:546px;margin:auto;color:var(--tx)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,sans-serif"><polyline points="40,40 90,40"/><circle cx="90" cy="40" r="3" fill="currentColor"/><circle cx="130" cy="40" r="3" fill="currentColor"/><line x1="90" y1="40" x2="122" y2="24"/><polyline points="130,40 190,40"/><circle cx="206" cy="40" r="16" fill="var(--card)"/><text x="206" y="45" font-size="15" text-anchor="middle" fill="currentColor" stroke="none">A</text><polyline points="222,40 280,40"/><circle cx="296" cy="40" r="16" fill="var(--card)"/><line x1="284.8" y1="28.8" x2="307.2" y2="51.2"/><line x1="284.8" y1="51.2" x2="307.2" y2="28.8"/><polyline points="312,40 380,40 380,130 200,130"/><rect x="130" y="120" width="70" height="20" fill="var(--card)"/><line x1="151.0" y1="102" x2="151.0" y2="120"/><polyline points="146.0,112 151.0,120 156.0,112"/><polyline points="151.0,102 173.0,102 208,102" /><polyline points="130,130 40,130 40,98"/><line x1="26" y1="75" x2="54" y2="75"/><line x1="32" y1="83" x2="48" y2="83" stroke-width="4"/><text x="296" y="15" font-size="12" text-anchor="middle" fill="currentColor" stroke="none">lampochka</text><text x="165" y="160" font-size="11" text-anchor="middle" fill="currentColor" stroke="none">reostat</text></svg></div>
+</section>
+<section class="tab" id="s2">
+<div class="card"><label>Reostat sirpanchig‘i: <span class="big" id="pv">0</span> % → R<sub>reostat</sub> = <span class="big" id="rr">0</span> Ω</label><input type="range" id="ps" min="0" max="100" step="5" value="0">
+<canvas id="lp" width="300" height="100"></canvas>
+<div class="grid2"><div class="card"><h3>Ampermetr</h3><div class="big" id="am">—</div></div><div class="card"><h3>Lampochkada U</h3><div class="big" id="ul">—</div></div></div>
+<div class="row"><button id="rec">📥 Jadvalga yozish</button><button class="sec" id="clr">🗑 Tozalash</button></div></div>
+<div class="card"><h3>Jadval</h3><div id="tb"></div></div>
+<div class="card"><h3>🎯 Topshiriq</h3><p>Tokni <b id="tg">0,30</b> A ga (±0,01 A) rostlang.</p><div class="row"><button id="go">Tekshirish</button><button class="sec" id="nt">Yangi topshiriq</button></div><div id="gm"></div><p>Bajarilgan: <b id="sc">0</b></p></div>
+</section>
+<section class="tab" id="s3">
+<div class="card"><h2>Xulosa savollari</h2></div><div id="qz"></div><div class="card"><h3>🧾 Hisobot shabloni</h3>
+<div class="row"><label>F.I.Sh. <input type="text" style="width:220px" placeholder="Ism familiya"></label><label>Sana <input type="text" placeholder="__.__.2026"></label></div>
+<p class="mut">Daftaringizga quyidagilarni yozing: 1) ishning nomi va maqsadi; 2) asboblar; 3) sxema; 4) o‘lchash jadvali; 5) hisoblashlar; 6) xulosa.</p>
+<label><b>Xulosa:</b><textarea placeholder="Tajriba natijasida men … ekanini aniqladim. Chunki …"></textarea></label>
+<div class="row noprint"><button class="sec" onclick="window.print()">🖨 Chop etish</button></div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888'}
+function graph(cv,pts,o){o=o||{};const ctx=cv.getContext('2d'),w=cv.width,h=cv.height,L=46,B=34,T=12,R=12;ctx.clearRect(0,0,w,h);
+ const tx=cssv('--tx'),bd=cssv('--bd'),ac=cssv('--ac'),pr=cssv('--pr');
+ const xm=o.xmax||Math.max(1,...pts.map(p=>p[0]))*1.1,ym=o.ymax||Math.max(1e-9,...pts.map(p=>p[1]))*1.15;
+ const X=x=>L+(w-L-R)*x/xm,Y=y=>h-B-(h-B-T)*y/ym;
+ ctx.strokeStyle=bd;ctx.fillStyle=tx;ctx.font='12px system-ui';ctx.lineWidth=1;
+ for(let i=0;i<=5;i++){const gx=xm*i/5,gy=ym*i/5;ctx.beginPath();ctx.moveTo(X(gx),T);ctx.lineTo(X(gx),h-B);ctx.stroke();ctx.beginPath();ctx.moveTo(L,Y(gy));ctx.lineTo(w-R,Y(gy));ctx.stroke();
+  ctx.textAlign='center';ctx.fillText(+gx.toFixed(2),X(gx),h-B+14);ctx.textAlign='right';ctx.fillText(+gy.toFixed(2),L-5,Y(gy)+4)}
+ ctx.strokeStyle=tx;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(L,T);ctx.lineTo(L,h-B);ctx.lineTo(w-R,h-B);ctx.stroke();
+ ctx.textAlign='center';ctx.fillText(o.xl||'',L+(w-L-R)/2,h-4);ctx.save();ctx.translate(12,T+(h-B-T)/2);ctx.rotate(-Math.PI/2);ctx.fillText(o.yl||'',0,0);ctx.restore();
+ if(o.line&&pts.length>=2){ctx.strokeStyle=pr;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(X(0),Y(0));ctx.lineTo(X(xm),Y(o.line*xm));ctx.stroke()}
+ if(o.curve&&pts.length>=2){const s=pts.slice().sort((a,b)=>a[0]-b[0]);ctx.strokeStyle=pr;ctx.lineWidth=2;ctx.beginPath();s.forEach((p,i)=>i?ctx.lineTo(X(p[0]),Y(p[1])):ctx.moveTo(X(p[0]),Y(p[1])));ctx.stroke()}
+ ctx.fillStyle=ac;pts.forEach(p=>{ctx.beginPath();ctx.arc(X(p[0]),Y(p[1]),5,0,7);ctx.fill()})}
+function tableHTML(head,rows){return '<table><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}
+
+initTabs(["1. Tavsif", "2. Sxema", "3. Virtual amaliyot", "4. Xulosa"]);
+
+const U0=6,RL=10;let rows=[],tg=0.3,sc=0;
+const Rr=()=>20*(+$('ps').value)/100,I=()=>U0/(RL+Rr());
+function paint(){const i=I();$('pv').textContent=$('ps').value;$('rr').textContent=fmt(Rr());$('am').textContent=fmt(i,3)+' A';$('ul').textContent=fmt(i*RL,3)+' V';
+ const c=$('lp'),x=c.getContext('2d');x.clearRect(0,0,300,100);const a=Math.min(1,(i*i*RL)/3.6);x.fillStyle='rgba(255,200,0,'+(0.1+0.8*a)+')';x.beginPath();x.arc(150,45,36,0,7);x.fill();x.strokeStyle=cssv('--tx');x.lineWidth=2;x.beginPath();x.arc(150,45,36,0,7);x.stroke();x.fillStyle=cssv('--tx');x.fillText('P = '+fmt(i*i*RL,3)+' W',115,95)}
+function draw(){$('tb').innerHTML=tableHTML(['№','R reostat, Ω','I, A','U lampa, V','U reostat, V'],rows.map((r,k)=>[k+1,fmt(r.r),fmt(r.i,3),fmt(r.i*RL,3),fmt(r.i*r.r,3)]))}
+$('ps').oninput=paint;$('rec').onclick=()=>{rows.push({r:Rr(),i:I()});draw()};$('clr').onclick=()=>{rows=[];draw()};
+function nt(){tg=[0.25,0.3,0.35,0.4,0.45,0.5][Math.floor(Math.random()*6)];$('tg').textContent=fmt(tg,2);$('gm').innerHTML=''}
+$('nt').onclick=nt;$('go').onclick=()=>{if(Math.abs(I()-tg)<=0.011){sc++;$('sc').textContent=sc;$('gm').innerHTML='<span class="ok">✔ Ajoyib! I = '+fmt(I(),3)+' A</span>'}else $('gm').innerHTML='<span class="bad">✘ Hozir I = '+fmt(I(),3)+' A. '+(I()>tg?'Reostat qarshiligini oshiring.':'Reostat qarshiligini kamaytiring.')+'</span>'};
+renderQuiz('qz',[{"q": "Reostat sirpanchig‘i ulangan sim uzunligini oshirsa, tok kuchi...", "o": ["kamayadi", "ortadi", "o‘zgarmaydi", "nolga teng bo‘ladi"], "a": 0, "e": "R_reostat ortadi, I = U/(R + R_r) kamayadi."}, {"q": "Bu zanjirda eng katta tok qachon bo‘ladi?", "o": ["Reostat qarshiligi 0 bo‘lganda", "Reostat qarshiligi eng katta bo‘lganda", "Kalit ochiq bo‘lganda", "Tok doim bir xil"], "a": 0, "e": "I_max = 6 V / 10 Ω = 0,6 A."}, {"q": "Eng kichik tok (R_r = 20 Ω)?", "o": ["0,2 A", "0,6 A", "0,3 A", "1,2 A"], "a": 0, "e": "I = 6/(10+20) = 0,2 A."}, {"q": "Reostat iste’molchiga qanday ulanadi?", "o": ["Ketma-ket", "Parallel", "Faqat manbaga parallel", "Voltmetr bilan"], "a": 0, "e": "Tok rostlash uchun ketma-ket."}, {"q": "Tok kamaysa lampochka yorqinligi...", "o": ["pasayadi", "ortadi", "o‘zgarmaydi", "lampochka yonmaydi"], "a": 0, "e": "P = I²R kamayadi."}]);paint();draw();nt();
+
+</script></body></html>

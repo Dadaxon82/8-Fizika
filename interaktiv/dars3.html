@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kulon qonuni — HTML5 interaktiv simulyatsiya</title>
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(135deg,#eaf4ff,#f8fbff);
+    color:#17324d;
+}
+.container{
+    max-width:1000px;
+    margin:0 auto;
+    padding:20px;
+}
+h1{text-align:center;color:#0b4f8a;margin:5px 0 8px}
+.subtitle{text-align:center;margin-bottom:20px;color:#52697d}
+.card{
+    background:white;
+    border-radius:18px;
+    padding:20px;
+    margin:16px 0;
+    box-shadow:0 6px 22px rgba(0,0,0,.10);
+}
+.controls{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+.control-box{
+    border:1px solid #d6e4f0;
+    border-radius:14px;
+    padding:15px;
+}
+button{
+    border:0;
+    border-radius:10px;
+    padding:12px 18px;
+    margin:5px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+.rep{background:#d9ecff;color:#07528e}
+.att{background:#ffe1e1;color:#9a2222}
+.reset{background:#e8e8e8;color:#333}
+input[type=range]{width:100%}
+.value{
+    font-size:20px;
+    font-weight:bold;
+    color:#0b5d9d;
+}
+.formula{
+    background:#f0f7ff;
+    border-left:5px solid #1976d2;
+    padding:15px;
+    border-radius:10px;
+    font-size:22px;
+    text-align:center;
+}
+#scene{
+    width:100%;
+    height:360px;
+    border-radius:16px;
+    background:radial-gradient(circle at center,#ffffff,#edf6ff);
+}
+.info{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+.info div{
+    background:#f6f9fc;
+    padding:14px;
+    border-radius:12px;
+    text-align:center;
+}
+.info strong{display:block;font-size:20px;color:#0b5d9d;margin-bottom:5px}
+ul{line-height:1.8}
+.note{
+    background:#fff8d8;
+    border-left:5px solid #e3b400;
+    padding:14px;
+    border-radius:10px;
+}
+@media(max-width:700px){
+    .controls,.info{grid-template-columns:1fr}
+    #scene{height:300px}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>⚡ Zaryadlarning o‘zaro ta’siri</h1>
+<div class="subtitle">8-sinf Fizika — Kulon qonuni | Interaktiv HTML5 simulyatsiya</div>
+
+<div class="card">
+<h2>📐 Kulon qonuni</h2>
+<div class="formula">
+F = k · |q₁ · q₂| / r²
+</div>
+<p><b>F</b> — elektr kuchi (N)</p>
+<p><b>q₁, q₂</b> — elektr zaryadlari (C)</p>
+<p><b>r</b> — zaryadlar orasidagi masofa (m)</p>
+<p><b>k = 9 × 10⁹ N·m²/C²</b> — Kulon doimiysi</p>
+</div>
+
+<div class="card" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px"><span style="font-size:22px" aria-hidden="true">📺</span><b style="flex:1;min-width:160px">Video dars: Kulon qonuni</b><a href="https://youtu.be/58rpEWU6VFI?si=BoCey_IV8et16Qsq" target="_blank" rel="noopener" style="display:inline-block;background:#1976d2;color:#fff;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:10px">▶ Videoni ochish</a></div>
+<div class="card">
+<h2>🎛️ Simulyatsiya boshqaruvi</h2>
+
+<div class="controls">
+<div class="control-box">
+<h3>Masofa: <span id="distanceText" class="value">3.0 m</span></h3>
+<input id="distance" type="range" min="1" max="5" step="0.1" value="3">
+<p>Masofa oshsa, elektr kuchi <b>kamayadi</b>.</p>
+</div>
+
+<div class="control-box">
+<h3>Zaryadlarning turi</h3>
+<button class="rep" onclick="setType('repulsion')">＋ ＋ Itarilish</button>
+<button class="att" onclick="setType('attraction')">＋ − Tortishish</button>
+<button class="reset" onclick="resetSim()">🔄 Qayta boshlash</button>
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>🔬 Jonli simulyatsiya</h2>
+
+<svg id="scene" viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<marker id="arrowBlue" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto">
+<path d="M0,0 L10,4 L0,8 Z" fill="#1976d2"/>
+</marker>
+<marker id="arrowRed" markerWidth="12" markerHeight="12" refX="9" refY="4" orient="auto">
+<path d="M0,0 L10,4 L0,8 Z" fill="#d32f2f"/>
+</marker>
+</defs>
+
+<line x1="450" y1="55" x2="450" y2="305" stroke="#b9c9d8" stroke-width="2" stroke-dasharray="8 8"/>
+
+<line id="distanceLine" x1="180" y1="265" x2="720" y2="265"
+      stroke="#607d8b" stroke-width="3"/>
+<text id="distanceSvg" x="450" y="295" text-anchor="middle"
+      font-size="20" fill="#455a64">r = 3.0 m</text>
+
+<circle id="charge1" cx="270" cy="160" r="55" fill="#1976d2"/>
+<circle id="charge2" cx="630" cy="160" r="55" fill="#d32f2f"/>
+
+<text id="q1Text" x="270" y="173" text-anchor="middle"
+      font-size="48" font-weight="bold" fill="white">+</text>
+<text id="q2Text" x="630" y="173" text-anchor="middle"
+      font-size="48" font-weight="bold" fill="white">+</text>
+
+<text x="270" y="90" text-anchor="middle" font-size="20">q₁ = +2 μC</text>
+<text x="630" y="90" text-anchor="middle" font-size="20">q₂ = +3 μC</text>
+
+<line id="force1" x1="210" y1="160" x2="130" y2="160"
+      stroke="#1976d2" stroke-width="7" marker-end="url(#arrowBlue)"/>
+<line id="force2" x1="690" y1="160" x2="770" y2="160"
+      stroke="#d32f2f" stroke-width="7" marker-end="url(#arrowRed)"/>
+
+<text id="stateText" x="450" y="335" text-anchor="middle"
+      font-size="22" font-weight="bold">Zaryadlar bir-birini itaradi</text>
+
+</svg>
+
+<div class="info">
+<div>
+<strong id="forceValue">0.0060 N</strong>
+Elektr kuchi F
+</div>
+<div>
+<strong id="distanceValue">3.0 m</strong>
+Masofa r
+</div>
+<div>
+<strong id="typeValue">Itarilish</strong>
+Ta’sir turi
+</div>
+</div>
+</div>
+
+<div class="card">
+<h2>📚 Tajriba mazmuni</h2>
+<p>
+Charlz-Ogyusten Kulon burama tarozi yordamida elektr zaryadlari orasidagi
+o‘zaro ta’sir kuchini tajribada o‘rgangan.
+</p>
+<ul>
+<li>Zaryadlar bir xil ishorali bo‘lsa — <b>itarishadi</b>.</li>
+<li>Zaryadlar qarama-qarshi ishorali bo‘lsa — <b>tortishadi</b>.</li>
+<li>Zaryad miqdori oshsa, kuch ham oshadi.</li>
+<li>Masofa 2 marta oshsa, kuch 4 marta kamayadi.</li>
+<li>Masofa 3 marta oshsa, kuch 9 marta kamayadi.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🧠 Eslab qoling!</h2>
+<div class="note">
+<b>Kulon qonuni:</b> ikki nuqtaviy zaryad orasidagi o‘zaro ta’sir kuchi
+zaryadlar ko‘paytmasiga to‘g‘ri, ular orasidagi masofaning kvadratiga
+teskari proporsional.
+</div>
+</div>
+
+</div>
+
+<script>
+const k = 9e9;
+const q1 = 2e-6;
+const q2 = 3e-6;
+
+let type = "repulsion";
+
+const distanceSlider = document.getElementById("distance");
+const distanceText = document.getElementById("distanceText");
+const distanceValue = document.getElementById("distanceValue");
+const forceValue = document.getElementById("forceValue");
+const typeValue = document.getElementById("typeValue");
+const distanceSvg = document.getElementById("distanceSvg");
+const charge1 = document.getElementById("charge1");
+const charge2 = document.getElementById("charge2");
+const q2Text = document.getElementById("q2Text");
+const force1 = document.getElementById("force1");
+const force2 = document.getElementById("force2");
+const stateText = document.getElementById("stateText");
+
+function update(){
+    const r = parseFloat(distanceSlider.value);
+
+    const F = k * Math.abs(q1*q2) / (r*r);
+
+    distanceText.textContent = r.toFixed(1) + " m";
+    distanceValue.textContent = r.toFixed(1) + " m";
+    distanceSvg.textContent = "r = " + r.toFixed(1) + " m";
+    forceValue.textContent = F.toFixed(4) + " N";
+
+    // Zaryadlarning ekrandagi joylashuvi masofaga mos ravishda o'zgaradi
+    const center = 450;
+    const half = 100 + (r-1)*65;
+    const x1 = center - half;
+    const x2 = center + half;
+
+    charge1.setAttribute("cx", x1);
+    charge2.setAttribute("cx", x2);
+
+    document.querySelector('text[x="270"]').setAttribute("x",x1);
+    document.querySelector('text[x="630"]').setAttribute("x",x2);
+
+    document.getElementById("q1Text").setAttribute("x",x1);
+    q2Text.setAttribute("x",x2);
+
+    // Kuch strelkalari
+    if(type === "repulsion"){
+        force1.setAttribute("x1",x1-55);
+        force1.setAttribute("x2",x1-120);
+        force2.setAttribute("x1",x2+55);
+        force2.setAttribute("x2",x2+120);
+    }else{
+        force1.setAttribute("x1",x1-55);
+        force1.setAttribute("x2",x1+25);
+        force2.setAttribute("x1",x2+55);
+        force2.setAttribute("x2",x2-25);
+    }
+}
+
+function setType(newType){
+    type = newType;
+
+    if(type === "repulsion"){
+        q2Text.textContent = "+";
+        charge2.setAttribute("fill","#d32f2f");
+        typeValue.textContent = "Itarilish";
+        stateText.textContent = "Zaryadlar bir-birini itaradi";
+        stateText.setAttribute("fill","#1976d2");
+    }else{
+        q2Text.textContent = "−";
+        charge2.setAttribute("fill","#8e44ad");
+        typeValue.textContent = "Tortishish";
+        stateText.textContent = "Zaryadlar bir-birini tortadi";
+        stateText.setAttribute("fill","#8e44ad");
+    }
+
+    update();
+}
+
+function resetSim(){
+    distanceSlider.value = 3;
+    setType("repulsion");
+}
+
+distanceSlider.addEventListener("input", update);
+
+update();
+</script>
+
+<div id="xtra"></div><script>window.XD={"s": 2944, "w": [["KULON", "Zaryadlar ta'sir kuchi qonunini kashf etgan olim"], ["MASOFA", "Zaryadlar orasidagi uzunlik"], ["KUCH", "Zaryadlarning o'zaro ta'sir o'lchovi"], ["VAKUUM", "Havosiz bo'shliq"], ["NUQTAVIY", "O'lchami hisobga olinmaydigan zaryad"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body>
+</html>

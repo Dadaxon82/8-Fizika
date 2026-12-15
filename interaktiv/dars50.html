@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vakuumda elektr toki — 8-sinf fizika</title>
+<style>
+:root{--bg:#eef2fb;--card:#fff;--tx:#1d2a4a;--mut:#56638a;--ac:#3d6bff;--am:#ffb347;--ok:#1f9d6e;--bad:#d9454c;--bd:#d6dff2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:#1d2a4a;color:#fff;padding:18px 20px 0}
+header h1{margin:0 0 4px;font-size:1.6rem}
+header p{margin:0 0 12px;color:#b9c6ea;font-size:.95rem}
+.bar{height:8px;background:#34436b;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;width:33%;background:var(--am);transition:width .4s}
+nav{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+nav button{flex:1;min-width:150px;border:0;background:#2b3a62;color:#cdd8f6;padding:12px 10px;border-radius:10px 10px 0 0;font:inherit;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--bg);color:var(--tx);font-weight:600}
+main{max-width:980px;margin:0 auto;padding:18px 14px 40px}
+section{display:none}section.on{display:block}
+h2{font-size:1.5rem;margin:8px 0 10px}
+h3{font-size:1.15rem;margin:18px 0 6px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 18px;margin:14px 0}
+ul{padding-left:22px;margin:6px 0}li{margin:4px 0}
+canvas{width:100%;height:auto;display:block;border-radius:12px;background:#101a33}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:12px 0}
+.ctl label{display:flex;flex-direction:column;font-size:.9rem;color:var(--mut);min-width:180px;flex:1}
+.ctl input[type=range]{width:100%;height:28px}
+.ctl select{font:inherit;padding:6px;border-radius:8px;border:1px solid var(--bd)}
+.btn{border:0;background:var(--ac);color:#fff;padding:10px 18px;border-radius:10px;font:inherit;font-size:.95rem;cursor:pointer}
+.btn.g{background:#e3e9fa;color:var(--tx)}
+.btn:focus-visible,nav button:focus-visible,.opt:focus-visible,.card:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.stat div{background:#f1f5ff;border-radius:10px;padding:8px 12px;font-size:.9rem;color:var(--mut)}
+.stat b{display:block;font-size:1.25rem;color:var(--tx)}
+.note{background:#fff7e8;border-left:5px solid var(--am);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:.95rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.card{background:#f1f5ff;border:2px solid transparent;border-radius:12px;padding:12px;cursor:pointer;text-align:left;font:inherit;font-size:.9rem;color:var(--tx)}
+.card.on{border-color:var(--ac);background:#e6edff}
+.card b{display:block;font-size:1rem;margin-bottom:4px}
+.q{margin:14px 0}.q p{margin:0 0 6px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--bd);background:#fff;border-radius:10px;padding:9px 12px;margin:5px 0;font:inherit;font-size:.95rem;cursor:pointer;color:var(--tx)}
+.opt.ok{background:#e0f6ec;border-color:var(--ok)}.opt.no{background:#fde8e9;border-color:var(--bad)}
+.exp{font-size:.9rem;margin:4px 0 0;color:var(--mut)}
+.pn{display:flex;justify-content:space-between;margin-top:20px}
+.sum li{margin:6px 0}
+@media(max-width:600px){body{font-size:16px}header h1{font-size:1.25rem}nav button{min-width:0;font-size:.8rem;padding:10px 4px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Vakuumda elektr toki</h1>
+  <p>8-sinf fizika · interaktiv dars materiali</p>
+  <div class="bar"><i id="prog"></i></div>
+  <nav id="tabs">
+    <button class="on">1. Tushuncha va shartlar</button>
+    <button>2. Termoelektron emissiya</button>
+    <button>3. Amaliy qo'llanilishi</button>
+  </nav>
+</header>
+<main>
+
+<!-- ============ 1-BO'LIM ============ -->
+<section id="s0" class="on">
+  <h2>Vakuumda elektr toki haqida tushuncha va uning hosil bo'lish shartlari</h2>
+  <div class="box">
+    <p><b>Vakuum</b> — havosi (gazi) so'rib olingan, juda siyrak fazo. Unda zaryadli zarralar deyarli yo'q, shuning uchun vakuum odatda <b>dielektrik</b>: tok o'tkazmaydi.</p>
+    <p>Vakuumda tok hosil bo'lishi uchun uchta shart kerak:</p>
+    <ul>
+      <li><b>Erkin zaryadli zarralar manbai</b> — qizdirilgan katod (u elektronlar chiqaradi).</li>
+      <li><b>Elektr maydon</b> — anod va katod orasidagi kuchlanish elektronlarni anodga tortadi.</li>
+      <li><b>Zarralarga to'sqinlik qilmaydigan muhit</b> — yetarlicha siyraklashtirilgan havo, aks holda elektronlar molekulalarga uriladi.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>Animatsiya va simulyatsiya: havo so'rish</h3>
+    <canvas id="c1" aria-label="Shisha ballon, havo molekulalari va elektronlar"></canvas>
+    <div class="ctl">
+      <label>Havo bosimi: <b id="p1v">100</b> %<input type="range" id="p1" min="2" max="100" value="100"></label>
+      <label style="flex:0 0 auto;min-width:0;flex-direction:row;gap:8px;align-items:center"><input type="checkbox" id="h1" style="width:22px;height:22px"> Katodni qizdirish</label>
+      <button class="btn g" id="pump">Havoni so'rish (nasos)</button>
+    </div>
+    <div class="btns"><button class="btn" id="a1s">Boshlash</button><button class="btn g" id="a1p">Pauza</button><button class="btn g" id="a1r">Qayta boshlash</button></div>
+    <div class="stat"><div>Molekulalar soni<b id="m1">0</b></div><div>Tok (nisbiy)<b id="i1">0 %</b></div></div>
+    <div class="note" id="t1">Katodni qizdiring va bosimni kamaytiring.</div>
+  </div>
+  <div class="box"><h3>Test savollari</h3><div id="quiz0"></div></div>
+  <div class="pn"><span></span><button class="btn" onclick="go(1)">Keyingi bo'lim</button></div>
+</section>
+
+<!-- ============ 2-BO'LIM ============ -->
+<section id="s1">
+  <h2>Elektronlarning harakati va termoelektron emissiya hodisasi</h2>
+  <div class="box">
+    <p><b>Termoelektron emissiya</b> — qizdirilgan metall sirtidan elektronlarning uchib chiqishi. Metallda erkin elektronlar bor. Ular <b>chiqish ishini</b> bajarib, metall sirtidan ajraladi. Harorat ortsa, chiqayotgan elektronlar soni ortadi.</p>
+    <p><b>Vakuumli diod</b> — ichida qizdirilgan katod va anod bor ballon. Anod <b>musbat</b> bo'lsa, elektronlar unga uchib boradi va tok o'tadi. Anod <b>manfiy</b> bo'lsa, elektronlar katodga qaytadi va tok yo'q: diod tokni faqat bir tomonga o'tkazadi.</p>
+  </div>
+  <div class="box">
+    <h3>Vakuumli diod simulyatsiyasi</h3>
+    <canvas id="c2" aria-label="Vakuumli diod"></canvas>
+    <div class="ctl">
+      <label>Katod harorati: <b id="T2v">1700</b> K<input type="range" id="T2" min="1000" max="2500" step="50" value="1700"></label>
+      <label>Anod kuchlanishi: <b id="U2v">50</b> V<input type="range" id="U2" min="0" max="100" value="50"></label>
+      <label>Kuchlanish qutbi<select id="pol"><option value="1">Anod musbat (+)</option><option value="-1">Anod manfiy (−)</option></select></label>
+    </div>
+    <div class="btns"><button class="btn" id="a2s">Boshlash</button><button class="btn g" id="a2p">Pauza</button><button class="btn g" id="a2r">Qayta boshlash</button></div>
+    <div class="stat"><div>Elektronlar soni<b id="n2">0</b></div><div>Tok kuchi<b id="i2">0 mA</b></div></div>
+    <div class="note" id="t2"></div>
+    <h3>Volt-amper xarakteristika</h3>
+    <canvas id="g2" width="560" height="260" style="background:#fff;border:1px solid var(--bd)" aria-label="Volt-amper xarakteristikasi"></canvas>
+    <p class="note">Kuchlanish ortgan sari tok o'sadi, so'ng <b>to'yinish</b> toki bilan cheklanadi: katoddan chiqayotgan hamma elektron anodga yetib boradi. To'yinish toki haroratga bog'liq.</p>
+  </div>
+  <div class="box"><h3>Test savollari</h3><div id="quiz1"></div></div>
+  <div class="pn"><button class="btn g" onclick="go(0)">Oldingi bo'lim</button><button class="btn" onclick="go(2)">Keyingi bo'lim</button></div>
+</section>
+
+<!-- ============ 3-BO'LIM ============ -->
+<section id="s2">
+  <h2>Vakuumda elektr tokining amaliy qo'llanilishi</h2>
+  <div class="box">
+    <p>Qurilmani tanlang: uning tavsifi va ishlash tamoyili pastda ko'rsatiladi.</p>
+    <div class="cards" id="cards"></div>
+    <div class="note" id="dtext" style="margin-top:12px"></div>
+  </div>
+  <div class="box">
+    <canvas id="c3" aria-label="Tanlangan qurilmaning ishlash tamoyili"></canvas>
+    <div class="ctl"><label id="ctlw" style="display:none"><span id="ctll"></span><input type="range" id="ctl" min="-50" max="50" value="20"></label></div>
+    <div class="btns"><button class="btn" id="a3s">Boshlash</button><button class="btn g" id="a3p">Pauza</button><button class="btn g" id="a3r">Qayta boshlash</button></div>
+  </div>
+  <div class="box"><h3>Test savollari</h3><div id="quiz2"></div></div>
+  <div class="pn"><button class="btn g" onclick="go(1)">Oldingi bo'lim</button><span></span></div>
+</section>
+
+<div class="box sum">
+  <h2>Xulosa</h2>
+  <ul>
+    <li><b>Vakuum</b> — havosi so'rib olingan fazo; odatda dielektrik.</li>
+    <li><b>Vakuumda tok shartlari:</b> erkin elektronlar manbai (qizdirilgan katod), elektr maydon (anod–katod kuchlanishi), siyrak muhit.</li>
+    <li><b>Termoelektron emissiya:</b> qizdirilgan metalldan elektronlarning chiqishi; harorat ortsa, emissiya ortadi.</li>
+    <li><b>Vakuumli diod:</b> tok faqat anod musbat bo'lganda o'tadi (bir tomonlama o'tkazuvchanlik).</li>
+    <li><b>Yo'nalishlar:</b> elektronlar katoddan anodga uchadi, tokning yo'nalishi esa unga qarama-qarshi (anoddan katodga).</li>
+    <li><b>Volt-amper xarakteristika:</b> kuchlanish ortsa tok o'sadi, so'ng to'yinish tokiga chiqadi.</li>
+    <li><b>Qo'llanilishi:</b> to'g'rilagich diod, elektron-nurli trubka, rentgen trubkasi, elektron lampa, elektron mikroskop.</li>
+  </ul>
+</div>
+</main>
+
+<script>
+"use strict";
+/* ---------- Umumiy yordamchi funksiyalar ---------- */
+const $ = s => document.querySelector(s);
+const W = 800, H = 340;
+const R = (a, b) => a + Math.random() * (b - a);
+function mk(id) { const c = $(id); c.width = W; c.height = H; return c.getContext("2d"); }
+function rr(x, g, x1, y1, w, h, r, fill, stroke) {
+  x.beginPath(); x.roundRect(x1, y1, w, h, r);
+  if (fill) { x.fillStyle = fill; x.fill(); }
+  if (stroke) { x.strokeStyle = stroke; x.lineWidth = 2; x.stroke(); }
+}
+function dot(x, px, py, r, col) { x.beginPath(); x.arc(px, py, r, 0, 7); x.fillStyle = col; x.fill(); }
+function txt(x, s, px, py, col, sz, al) { x.fillStyle = col || "#cdd8f6"; x.font = (sz || 15) + "px system-ui,sans-serif"; x.textAlign = al || "left"; x.fillText(s, px, py); }
+function arrow(x, x1, y1, x2, y2, col) {
+  x.strokeStyle = col; x.fillStyle = col; x.lineWidth = 3;
+  x.beginPath(); x.moveTo(x1, y1); x.lineTo(x2, y2); x.stroke();
+  const a = Math.atan2(y2 - y1, x2 - x1);
+  x.beginPath(); x.moveTo(x2, y2);
+  x.lineTo(x2 - 12 * Math.cos(a - .4), y2 - 12 * Math.sin(a - .4));
+  x.lineTo(x2 - 12 * Math.cos(a + .4), y2 - 12 * Math.sin(a + .4)); x.fill();
+}
+
+/* ---------- Bo'limlar va navigatsiya ---------- */
+let cur = 0;
+function go(i) {
+  cur = i;
+  document.querySelectorAll("main > section").forEach((s, k) => s.classList.toggle("on", k === i));
+  document.querySelectorAll("#tabs button").forEach((b, k) => b.classList.toggle("on", k === i));
+  $("#prog").style.width = ((i + 1) / 3 * 100) + "%";
+  sims[i].draw(); window.scrollTo({ top: 0, behavior: "smooth" });
+}
+document.querySelectorAll("#tabs button").forEach((b, k) => b.onclick = () => go(k));
+
+/* ---------- Animatsiya halqasi ---------- */
+const sims = [];
+let t = 0;
+function loop() {
+  t++;
+  const s = sims[cur];
+  if (s.run) { s.step(); s.draw(); }
+  requestAnimationFrame(loop);
+}
+function bind(n, sim) {
+  $("#a" + n + "s").onclick = () => { sim.run = true; };
+  $("#a" + n + "p").onclick = () => { sim.run = false; };
+  $("#a" + n + "r").onclick = () => { sim.reset(); sim.run = true; sim.draw(); };
+}
+
+/* ============ 1-SIMULYATSIYA: havo bosimi ============ */
+const x1 = mk("#c1");
+const s1 = {
+  run: true, mols: [], els: [], arr: 0, rate: 0, pump: false,
+  reset() { this.mols = []; this.els = []; this.rate = 0; this.pump = false; $("#p1").value = 100; $("#h1").checked = false; },
+  step() {
+    let p = +$("#p1").value;
+    if (this.pump) { p = Math.max(2, p - 0.4); $("#p1").value = p; if (p <= 2) this.pump = false; }
+    const n = Math.round(p * 1.1);
+    while (this.mols.length < n) this.mols.push({ x: R(130, 690), y: R(50, 290), vx: R(-1, 1), vy: R(-1, 1) });
+    while (this.mols.length > n) this.mols.pop();
+    this.mols.forEach(m => { m.x += m.vx; m.y += m.vy; if (m.x < 125 || m.x > 685) m.vx *= -1; if (m.y < 48 || m.y > 292) m.vy *= -1; });
+    if ($("#h1").checked && this.els.length < 50 && Math.random() < 0.5) this.els.push({ x: 105, y: R(120, 220), vx: 1, vy: 0, hit: 0 });
+    this.els.forEach(e => {
+      e.vx = Math.min(e.vx + 0.06, 5); e.x += e.vx; e.y += e.vy;
+      if (e.y < 50 || e.y > 290) e.vy *= -1;
+      for (const m of this.mols) if (Math.abs(m.x - e.x) < 8 && Math.abs(m.y - e.y) < 8) { e.vx = R(0, 1); e.vy = R(-2, 2); e.hit++; break; }
+      if (e.x >= 690) { e.done = 1; this.arr++; }
+      if (e.hit > 2) e.done = 2;
+    });
+    this.els = this.els.filter(e => !e.done);
+    this.rate = this.rate * 0.97 + this.arr; this.arr = 0;
+  },
+  draw() {
+    const x = x1, p = +$("#p1").value, heat = $("#h1").checked;
+    const pct = Math.min(100, Math.round(this.rate / 16 * 100));
+    x.clearRect(0, 0, W, H);
+    rr(x, 0, 90, 30, 620, 280, 60, "#17264a", "#7fa4ff");
+    rr(x, 0, 96, 110, 14, 120, 4, heat ? "#ff9a3c" : "#5a6685");
+    if (heat) { x.shadowColor = "#ff9a3c"; x.shadowBlur = 20; rr(x, 0, 96, 110, 14, 120, 4, "#ffb347"); x.shadowBlur = 0; }
+    rr(x, 0, 692, 80, 14, 180, 4, "#c8d3f0");
+    txt(x, "Katod (−)", 100, 255, "#cdd8f6", 14, "left"); txt(x, "Anod (+)", 700, 275, "#cdd8f6", 14, "right");
+    this.mols.forEach(m => dot(x, m.x, m.y, 5, "#8a97b8"));
+    this.els.forEach(e => dot(x, e.x, e.y, 4, "#5fd0ff"));
+    txt(x, "● havo molekulasi", 120, 56, "#8a97b8", 13); txt(x, "● elektron", 280, 56, "#5fd0ff", 13);
+    $("#p1v").textContent = Math.round(p); $("#m1").textContent = this.mols.length; $("#i1").textContent = pct + " %";
+    $("#t1").textContent = !heat ? "Katod sovuq: erkin elektron yo'q, tok yo'q (vakuum bo'lsa ham)."
+      : pct < 15 ? "Bosim yuqori: elektronlar havo molekulalariga urilib to'xtayapti, tok juda kuchsiz."
+      : pct < 70 ? "Bosim kamaymoqda: elektronlarning bir qismi anodga yetib bormoqda." : "Yaxshi vakuum: elektronlar erkin uchib, anodga yetib boryapti — tok bor.";
+  }
+};
+$("#pump").onclick = () => { s1.pump = true; s1.run = true; };
+$("#p1").oninput = () => s1.draw(); $("#h1").onchange = () => s1.draw();
+sims[0] = s1; bind(1, s1);
+
+/* ============ 2-SIMULYATSIYA: vakuumli diod ============ */
+const x2 = mk("#c2"), gx = $("#g2").getContext("2d");
+const isat = T => 40 * Math.pow((T - 900) / 1600, 3);
+const iAt = (U, T) => Math.min(isat(T), 0.02 * Math.pow(U, 1.5));
+const s2 = {
+  run: true, els: [],
+  reset() { this.els = []; $("#T2").value = 1700; $("#U2").value = 50; $("#pol").value = 1; },
+  step() {
+    const T = +$("#T2").value, U = +$("#U2").value, pol = +$("#pol").value, Is = isat(T);
+    const I = pol > 0 ? iAt(U, T) : 0;
+    const emit = Math.min(0.9, Is / 40 * 1.5 + 0.03);
+    if (Math.random() < emit && this.els.length < 90) {
+      if (pol > 0 && U > 0) { if (Math.random() < Math.min(1, I / Math.max(Is, 0.01) + 0.05)) this.els.push({ x: 140, y: R(110, 230), vx: 0.8, mode: 1 }); }
+      else this.els.push({ x: 140, y: R(110, 230), vx: 1.6, mode: 0 });
+    }
+    this.els.forEach(e => {
+      if (e.mode) { e.vx = Math.min(e.vx + 0.04 + U / 600, 0.8 + Math.sqrt(U) * 0.5); e.x += e.vx; }
+      else { e.vx -= 0.09; e.x += e.vx; }
+      if (e.x >= 650) e.done = 1; if (e.x < 138) e.done = 1;
+    });
+    this.els = this.els.filter(e => !e.done);
+  },
+  draw() {
+    const x = x2, T = +$("#T2").value, U = +$("#U2").value, pol = +$("#pol").value, Is = isat(T);
+    const I = pol > 0 ? iAt(U, T) : 0, f = Math.min(1, (T - 1000) / 1500);
+    x.clearRect(0, 0, W, H);
+    rr(x, 0, 90, 30, 620, 280, 60, "#17264a", "#7fa4ff");
+    x.shadowColor = "rgb(255," + Math.round(150 - 60 * f) + ",40)"; x.shadowBlur = 8 + 26 * f;
+    rr(x, 0, 120, 100, 18, 140, 4, "rgb(" + Math.round(110 + 145 * f) + "," + Math.round(100 + 60 * f) + "," + Math.round(120 - 80 * f) + ")"); x.shadowBlur = 0;
+    rr(x, 0, 652, 70, 16, 200, 4, "#c8d3f0");
+    txt(x, "Katod", 129, 90, "#cdd8f6", 14, "center"); txt(x, "Anod", 660, 60, "#cdd8f6", 14, "center");
+    txt(x, pol > 0 ? "+" : "−", 660, 300, pol > 0 ? "#ff7b7b" : "#6fd0ff", 26, "center");
+    txt(x, "−", 129, 300, pol > 0 ? "#6fd0ff" : "#ff7b7b", 26, "center");
+    txt(x, "U = " + U + " V", 400, 58, "#ffd98a", 16, "center");
+    this.els.forEach(e => dot(x, e.x, e.y, 4, "#5fd0ff"));
+    if (pol > 0 && I > 0.3) {
+      arrow(x, 260, 290, 560, 290, "#5fd0ff"); txt(x, "elektronlar harakati →", 410, 280, "#5fd0ff", 14, "center");
+      arrow(x, 560, 320, 260, 320, "#ffb347"); txt(x, "← tok yo'nalishi", 410, 336, "#ffb347", 14, "center");
+    }
+    $("#T2v").textContent = T; $("#U2v").textContent = U;
+    $("#n2").textContent = this.els.length; $("#i2").textContent = I.toFixed(1) + " mA";
+    $("#t2").textContent = pol < 0 ? "Anod manfiy: elektronlar anoddan itariladi va katodga qaytadi. Tok yo'q — diod bir tomonlama o'tkazadi."
+      : U === 0 ? "Kuchlanish yo'q: elektronlar katod yaqinida «bulut» hosil qiladi, tok yo'q."
+      : I >= Is - 0.01 ? "To'yinish: katoddan chiqayotgan barcha elektronlar anodga yetyapti. Kuchlanishni oshirish tokni oshirmaydi, haroratni oshirish esa oshiradi."
+      : "Anod musbat: elektronlar anodga tomon tezlanyapti, tok o'tmoqda.";
+    this.graph(T, U, pol, I);
+  },
+  graph(T, U, pol, I) {
+    const g = gx, w = 560, h = 260, L = 50, B = 220, Tp = 20, Rr = 540;
+    g.clearRect(0, 0, w, h);
+    g.strokeStyle = "#8a97b8"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(L, Tp); g.lineTo(L, B); g.lineTo(Rr, B); g.stroke();
+    txt(g, "U, V", Rr, B + 28, "#56638a", 14, "right"); txt(g, "I, mA", L + 6, Tp + 10, "#56638a", 14, "left");
+    txt(g, "0", L - 12, B + 16, "#56638a", 13, "left"); txt(g, "100", Rr - 10, B + 16, "#56638a", 13, "right"); txt(g, "40", L - 8, Tp + 12, "#56638a", 13, "right");
+    const px = u => L + u / 100 * (Rr - L), py = i => B - i / 40 * (B - Tp);
+    g.strokeStyle = "#3d6bff"; g.lineWidth = 3; g.beginPath();
+    for (let u = 0; u <= 100; u++) { const X = px(u), Y = py(iAt(u, T)); u ? g.lineTo(X, Y) : g.moveTo(X, Y); } g.stroke();
+    g.setLineDash([5, 5]); g.strokeStyle = "#ffb347"; g.beginPath(); g.moveTo(L, py(isat(T))); g.lineTo(Rr, py(isat(T))); g.stroke(); g.setLineDash([]);
+    txt(g, "to'yinish toki", Rr - 6, py(isat(T)) - 6, "#c27a00", 13, "right");
+    dot(g, px(pol > 0 ? U : 0), py(I), 7, "#d9454c");
+    if (pol < 0) txt(g, "teskari qutb: I = 0", L + 10, B - 10, "#d9454c", 14, "left");
+  }
+};
+["#T2", "#U2", "#pol"].forEach(id => $(id).oninput = () => { s2.draw(); });
+sims[1] = s2; bind(2, s2);
+
+/* ============ 3-SIMULYATSIYA: qurilmalar ============ */
+const x3 = mk("#c3");
+const devs = [
+  { n: "Vakuumli diod", c: "Qizdirilgan katod va anoddan iborat. Tokni faqat bir tomonga o'tkazadi, shuning uchun o'zgaruvchan tokni to'g'rilash (o'zgarmas tokka aylantirish) uchun ishlatiladi.", ctl: null },
+  { n: "Elektron-nurli trubka", c: "Elektron to'pi ingichka elektron dastasi hosil qiladi. Dasta burish plastinalari orasidan o'tib og'adi va lyuminofor ekranga tushib, yorug' nuqta hosil qiladi. Eski televizor va osiloskoplarda ishlatilgan.", ctl: "Burish plastinalari kuchlanishi (V)" },
+  { n: "Rentgen trubkasi", c: "Tezlashtirilgan elektronlar metall anodga kuchli urilib, rentgen nurlarini hosil qiladi. Tibbiyotda tasvir olish va materiallar ichini tekshirishda qo'llanadi.", ctl: null },
+  { n: "Elektron lampa", c: "Katod va anod orasiga to'r qo'yiladi. To'rga berilgan kichik kuchlanish elektronlar oqimini kuchli o'zgartiradi, shu sababli lampa signalni kuchaytiradi.", ctl: "To'r kuchlanishi (V)" },
+  { n: "Elektron mikroskop", c: "Elektronlar dastasi elektr yoki magnit maydonlar (linzalar) yordamida fokuslanadi. Elektron to'lqinlari yorug'likka qaraganda ancha kichik, shuning uchun juda mayda narsalar ko'rinadi.", ctl: null }
+];
+let dv = 0;
+devs.forEach((d, i) => {
+  const b = document.createElement("button"); b.className = "card" + (i ? "" : " on"); b.innerHTML = "<b>" + d.n + "</b>";
+  b.onclick = () => { dv = i; document.querySelectorAll(".card").forEach((c, k) => c.classList.toggle("on", k === i)); setDev(); };
+  $("#cards").appendChild(b);
+});
+function setDev() {
+  const d = devs[dv]; $("#dtext").innerHTML = "<b>" + d.n + ".</b> " + d.c;
+  $("#ctlw").style.display = d.ctl ? "flex" : "none";
+  if (d.ctl) { $("#ctll").textContent = d.ctl + ": " + $("#ctl").value; }
+  s3.draw();
+}
+function beam(x, a, b, y, n, spd, col) {
+  const Ln = b - a;
+  for (let i = 0; i < n; i++) dot(x, a + ((t * spd + i * Ln / n) % Ln), y + Math.sin(i * 7) * 4, 3.5, col || "#5fd0ff");
+}
+const s3 = {
+  run: true,
+  reset() { $("#ctl").value = 20; },
+  step() {},
+  draw() {
+    const x = x3, v = +$("#ctl").value, E = "#5fd0ff";
+    x.clearRect(0, 0, W, H);
+    if (devs[dv].ctl) $("#ctll").textContent = devs[dv].ctl + ": " + v;
+    if (dv === 0) { /* diod: to'g'rilash */
+      txt(x, "Kirish: o'zgaruvchan kuchlanish", 40, 30, "#cdd8f6", 15);
+      txt(x, "Chiqish: to'g'rilangan kuchlanish (diod tokni bir tomonga o'tkazadi)", 40, 190, "#cdd8f6", 15);
+      [[100, 0], [270, 1]].forEach(([c, rect]) => {
+        x.strokeStyle = "#5a6a95"; x.lineWidth = 1; x.beginPath(); x.moveTo(40, c); x.lineTo(760, c); x.stroke();
+        x.strokeStyle = rect ? "#ffb347" : E; x.lineWidth = 3; x.beginPath();
+        for (let px = 40; px <= 760; px++) { let y = Math.sin((px - 40) / 60 - t / 25); if (rect) y = Math.max(0, y); px > 40 ? x.lineTo(px, c - y * 50) : x.moveTo(px, c - y * 50); }
+        x.stroke();
+      });
+    } else if (dv === 1) { /* elektron nurli trubka */
+      const d = v / 50 * 120, yd = d / 5.4, yat = px => px < 250 ? 170 : px < 400 ? 170 + yd * Math.pow((px - 250) / 150, 2) : 170 + yd + 2 * yd / 150 * (px - 400);
+      rr(x, 0, 30, 140, 50, 60, 6, "#2b3a62", "#7fa4ff"); txt(x, "elektron to'pi", 55, 225, "#cdd8f6", 13, "center");
+      rr(x, 0, 250, 120 - 2, 150, 10, 2, "#c8d3f0"); rr(x, 0, 250, 220, 150, 10, 2, "#c8d3f0"); txt(x, "burish plastinalari", 325, 250, "#cdd8f6", 13, "center");
+      rr(x, 0, 725, 40, 10, 260, 3, "#2f6b4f"); txt(x, "lyuminofor ekran", 730, 320, "#cdd8f6", 13, "right");
+      for (let i = 0; i < 30; i++) { const px = 80 + ((t * 4 + i * 22) % 650); dot(x, px, yat(px), 3.5, E); }
+      x.shadowColor = "#7dff9c"; x.shadowBlur = 25; dot(x, 728, yat(728), 8, "#b8ffc9"); x.shadowBlur = 0;
+    } else if (dv === 2) { /* rentgen */
+      rr(x, 0, 60, 120, 18, 100, 4, "#ffb347"); txt(x, "katod (cho'g'lanma)", 70, 100, "#cdd8f6", 13);
+      x.fillStyle = "#c8d3f0"; x.beginPath(); x.moveTo(600, 80); x.lineTo(660, 80); x.lineTo(660, 260); x.lineTo(600, 220); x.fill(); txt(x, "metall anod", 630, 290, "#cdd8f6", 13, "center");
+      for (let i = 0; i < 28; i++) dot(x, 80 + ((t * 5 + i * 21) % 520), 170 + Math.sin(i * 5) * 40, 3.5, E);
+      x.strokeStyle = "#ff8fd2"; x.lineWidth = 2;
+      for (let k = 0; k < 3; k++) { x.beginPath(); for (let s = 0; s < 120; s++) { const px = 620 + s * 1.2, py = 170 + k * 26 + s * 0.9 + Math.sin(s / 3 - t / 3) * 5; s ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke(); }
+      txt(x, "rentgen nurlari", 700, 230, "#ff8fd2", 14, "center");
+    } else if (dv === 3) { /* lampa */
+      const k = Math.max(0.05, (v + 25) / 45), n = Math.round(28 * k);
+      rr(x, 0, 90, 110, 14, 120, 4, "#ffb347"); txt(x, "katod", 97, 100, "#cdd8f6", 13, "center");
+      for (let y = 60; y < 290; y += 22) { x.strokeStyle = "#9fb4ff"; x.lineWidth = 2; x.beginPath(); x.moveTo(300, y); x.lineTo(316, y); x.stroke(); } txt(x, "to'r", 308, 320, "#cdd8f6", 13, "center");
+      rr(x, 0, 640, 70, 14, 200, 4, "#c8d3f0"); txt(x, "anod", 647, 60, "#cdd8f6", 13, "center");
+      beam(x, 110, 640, 170, n, 4); txt(x, "To'r kuchlanishi " + (v >= 0 ? "ko'tarilsa" : "kamaysa") + " elektronlar oqimi " + (v >= 0 ? "ko'payadi" : "kamayadi"), 400, 30, "#ffd98a", 15, "center");
+      txt(x, "Anod toki: " + (k * 20).toFixed(1) + " mA", 400, 330, E, 15, "center");
+    } else { /* elektron mikroskop */
+      rr(x, 0, 30, 130, 40, 80, 6, "#2b3a62", "#7fa4ff"); txt(x, "elektron manbai", 50, 235, "#cdd8f6", 13, "center");
+      rr(x, 0, 380, 60, 40, 50, 8, "#6f7fc0"); rr(x, 0, 380, 230, 40, 50, 8, "#6f7fc0"); txt(x, "magnit linza", 400, 320, "#cdd8f6", 13, "center");
+      rr(x, 0, 640, 150, 8, 40, 2, "#ffd98a"); txt(x, "namuna", 644, 215, "#cdd8f6", 13, "center");
+      rr(x, 0, 720, 70, 12, 200, 3, "#2f6b4f"); txt(x, "ekran", 726, 290, "#cdd8f6", 13, "center");
+      [-1, 0, 1].forEach(s => { const y0 = 170 + s * 36;
+        for (let i = 0; i < 14; i++) { const px = 70 + ((t * 4 + i * 45) % 570); const y = px < 400 ? y0 : y0 + (170 - y0) * Math.min(1, (px - 400) / 240); dot(x, px, y, 3.5, E); } });
+      x.shadowColor = "#7dff9c"; x.shadowBlur = 20; dot(x, 726, 170, 6, "#b8ffc9"); x.shadowBlur = 0;
+    }
+  }
+};
+$("#ctl").oninput = () => s3.draw();
+sims[2] = s3; bind(3, s3); setDev();
+
+/* ---------- Test savollari ---------- */
+const quiz = [
+  [
+    { q: "Vakuumda tok hosil bo'lishi uchun nima kerak?", o: ["Faqat yuqori bosim", "Qizdirilgan katod va elektr maydon", "Faqat sovuq metall", "Ko'p havo molekulalari"], a: 1, e: "Elektronlar manbai (qizdirilgan katod) va ularni tortuvchi elektr maydon zarur." },
+    { q: "Nega bosim yuqori bo'lsa tok kuchsiz bo'ladi?", o: ["Elektronlar molekulalarga urilib to'xtaydi", "Katod soviydi", "Anod yo'qoladi", "Elektronlar ko'payadi"], a: 0, e: "Siyrak bo'lmagan muhitda elektronlar havo molekulalari bilan to'qnashadi." },
+    { q: "Katod sovuq bo'lsa, a'lo vakuumda ham tok bormi?", o: ["Ha, katta", "Yo'q, erkin elektronlar chiqmaydi", "Faqat kuchlanish bo'lsa", "Faqat anod musbat bo'lsa"], a: 1, e: "Elektronlar manbai bo'lmasa, tok ham bo'lmaydi." }
+  ],
+  [
+    { q: "Termoelektron emissiya nima?", o: ["Metallning sovishi", "Qizdirilgan metalldan elektronlarning chiqishi", "Anodning erishi", "Havoning qizishi"], a: 1, e: "Qizdirilgan metall sirtidan elektronlar chiqish ishini bajarib ajraladi." },
+    { q: "Anod manfiy bo'lsa, vakuumli diodda nima bo'ladi?", o: ["Tok eng katta bo'ladi", "Tok yo'q, elektronlar katodga qaytadi", "Katod soviydi", "Elektronlar ko'payadi"], a: 1, e: "Manfiy anod elektronlarni itaradi — diod bir tomonlama o'tkazadi." },
+    { q: "Tok yo'nalishi elektronlar harakatiga nisbatan qanday?", o: ["Bir xil", "Qarama-qarshi", "Perpendikulyar", "Tok yo'nalishga ega emas"], a: 1, e: "Tok yo'nalishi shartli musbat zaryadlar yo'nalishi bo'lib, elektronlarga qarama-qarshi." }
+  ],
+  [
+    { q: "O'zgaruvchan tokni to'g'rilash uchun qaysi qurilma ishlatiladi?", o: ["Rentgen trubkasi", "Vakuumli diod", "Osiloskop ekrani", "Elektron mikroskop"], a: 1, e: "Diod tokni faqat bir tomonga o'tkazadi." },
+    { q: "Elektron lampaning vazifasi qaysi?", o: ["Signalni kuchaytirish", "Rentgen olish", "Havo so'rish", "Tokni to'xtatish"], a: 0, e: "To'rga berilgan kuchlanish anod tokini o'zgartirib, signalni kuchaytiradi." },
+    { q: "Rentgen nurlari qanday hosil bo'ladi?", o: ["Elektronlar metall anodga urilganda", "Havo qizishidan", "Katod sovishidan", "Diod ulanganda"], a: 0, e: "Tezlashtirilgan elektronlarning anodda keskin sekinlashishi rentgen nurini beradi." }
+  ]
+];
+quiz.forEach((qs, si) => {
+  const box = $("#quiz" + si);
+  qs.forEach((it, qi) => {
+    const d = document.createElement("div"); d.className = "q";
+    d.innerHTML = "<p>" + (qi + 1) + ". " + it.q + "</p>";
+    const ex = document.createElement("div"); ex.className = "exp";
+    it.o.forEach((o, oi) => {
+      const b = document.createElement("button"); b.className = "opt"; b.textContent = o;
+      b.onclick = () => {
+        if (d.dataset.done) return; d.dataset.done = 1;
+        b.classList.add(oi === it.a ? "ok" : "no");
+        if (oi !== it.a) d.querySelectorAll(".opt")[it.a].classList.add("ok");
+        ex.textContent = (oi === it.a ? "To'g'ri! " : "Noto'g'ri. ") + it.e;
+      };
+      d.appendChild(b);
+    });
+    d.appendChild(ex); box.appendChild(d);
+  });
+});
+
+/* ---------- Ishga tushirish ---------- */
+sims.forEach(s => s.draw());
+loop();
+</script>
+<div id="xtra"></div><script>window.XD={"s": 28346, "w": [["VAKUUM", "Havosiz fazo"], ["KATOD", "Elektron chiqaruvchi elektrod"], ["DIOD", "Ikki elektrodli lampa"], ["EMISSIYA", "Qizigan metalldan elektron chiqishi"], ["TRUBKA", "Elektron nurli ..."]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body>
+</html>

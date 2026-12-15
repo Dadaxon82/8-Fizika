@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elektr xavfsizlik choralari</title>
+<!-- Tibbiy va xavfsizlik ma'lumotlari, raqamlar taxminiy: darslik va rasmiy ko'rsatmalar bilan solishtiring. Shoshilinch: 112, 103 (tez yordam), 101 (o't o'chirish). -->
+<style>
+:root{--bg:#fff8e8;--card:#fff;--tx:#1f2328;--mut:#5c6370;--cur:#d97800;--bad:#d93025;--ok:#1e8e3e;--wire:#4a4f57;--bd:#e3d6b8;--fm:#fff0c2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14171c;--card:#1e2229;--tx:#eceff3;--mut:#a3abb7;--cur:#ffb830;--bad:#ff6b5e;--ok:#4cd07a;--wire:#8b93a0;--bd:#38404b;--fm:#2e2813}}
+:root[data-theme=dark]{--bg:#14171c;--card:#1e2229;--tx:#eceff3;--mut:#a3abb7;--cur:#ffb830;--bad:#ff6b5e;--ok:#4cd07a;--wire:#8b93a0;--bd:#38404b;--fm:#2e2813}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:auto;padding:12px 14px 40px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+h1{font-size:1.35rem;margin:6px 0}h2{font-size:1.25rem;margin:.4em 0}h3{font-size:1.1rem}
+button,select,input{font:inherit;color:inherit}
+button{background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:8px 12px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--cur)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--cur);outline-offset:2px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}nav button{flex:1 1 auto}
+nav button[aria-current=true]{background:var(--cur);border-color:var(--cur);color:#111;font-weight:700}
+.sub button{border-radius:20px;min-height:40px;font-size:.95rem}
+.card{background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:12px 14px;margin:10px 0}
+.fm{background:var(--fm);border-left:6px solid var(--cur);border-radius:8px;padding:10px 14px;font-size:1.4rem;font-weight:700;margin:10px 0}
+.fm small{display:block;font-size:.85rem;font-weight:400;color:var(--mut)}
+.c{color:var(--cur)}.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--cur)}.note{color:var(--mut);font-size:.9rem}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--bd);padding:6px;text-align:left}
+canvas{width:100%;height:auto;background:var(--card);border:2px solid var(--bd);border-radius:12px;display:block}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0;font-size:.95rem}
+label{display:block;margin:8px 0}input[type=range]{width:100%;max-width:340px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.grid button{text-align:left;font-size:.95rem}
+.found{border-color:var(--bad)!important;background:var(--fm)}.safe{border-color:var(--ok)!important}
+.o{display:block;width:100%;text-align:left;margin:6px 0}
+.o.y{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--card))}.o.n{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--card))}
+.bar{height:16px;background:var(--bd);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+input[type=number]{width:7em;padding:6px;border:2px solid var(--bd);border-radius:8px;background:var(--card);min-height:44px}
+select{padding:8px;border:2px solid var(--bd);border-radius:8px;background:var(--card);max-width:100%}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<header><h1>⚡ Elektr xavfsizlik choralari <span class="note">8-sinf</span></h1><button id="th" aria-label="Yorug' yoki qorong'i rejim">🌓</button></header>
+<nav id="nav" aria-label="Bo'limlar"></nav><nav id="sub" class="sub" aria-label="Qadamlar"></nav>
+<section id="v" aria-live="polite"></section>
+<p class="note">Raqamlar taxminiy. Darslik va rasmiy ko'rsatmalar bilan solishtiring. Shoshilinch: <b>112</b>, <b>103</b> (tez yordam), <b>101</b> (o't o'chirish).</p>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let sec=0,step=0,A=[],P=[],post=[],score=[{},{},{}];
+const cl=(v,a,b)=>Math.min(b,Math.max(a,isFinite(v)?v:a));
+const fm=(n,d=1)=>String(+(+n).toFixed(d)).replace('.',',');
+const zone=i=>i<1?{t:"Deyarli sezilmaydi",c:"ok"}:i<10?{t:"Sezish zonasi",c:"ok"}:i<30?{t:"Qo'yib yubora olmaslik zonasi",c:"warn"}:i<100?{t:"Xavfli zona",c:"bad"}:{t:"Hayot uchun xavfli zona",c:"bad"};
+/* ---------- chizish yordamchilari ---------- */
+const K={};
+function ks(){const s=getComputedStyle(document.documentElement);['tx','mut','cur','bad','ok','wire','card','fm'].forEach(k=>K[k]=s.getPropertyValue('--'+k).trim())}
+const T=(x,s,px,py,sz=15,col=K.tx,al='left')=>{x.fillStyle=col;x.font=`600 ${sz}px system-ui,sans-serif`;x.textAlign=al;x.fillText(s,px,py)};
+const RC=(x,a,b,w,h,col,al=1)=>{x.globalAlpha=al;x.fillStyle=col;x.fillRect(a,b,w,h);x.globalAlpha=1};
+function path(x,p,col,w){x.strokeStyle=col;x.lineWidth=w;x.lineCap='round';x.lineJoin='round';x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke()}
+function pos(p,u){let L=[],tot=0;for(let i=1;i<p.length;i++){const d=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);L.push(d);tot+=d}
+ let s=u*tot;for(let i=0;i<L.length;i++){if(s<=L[i]){const k=s/(L[i]||1);return[p[i][0]+(p[i+1][0]-p[i][0])*k,p[i][1]+(p[i+1][1]-p[i][1])*k]}s-=L[i]}return p[p.length-1]}
+function dots(x,p,t,n,col,r=4){for(let i=0;i<n;i++){const u=(((t*.3+i/n)%1)+1)%1,q=pos(p,u);x.fillStyle=col;x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+function person(x,px,col){x.strokeStyle=col;x.lineWidth=5;x.beginPath();x.arc(px,100,14,0,7);x.stroke();path(x,[[px,114],[px,175]],col,5);path(x,[[px,175],[px-15,235]],col,5);path(x,[[px,175],[px+15,235]],col,5)}
+/* ---------- animatsiya mexanizmi ---------- */
+function anim(id,draw,extra=''){P.push({id,draw});return`<div class="an"><canvas id="${id}" width="640" height="270" role="img" aria-label="Animatsiya"></canvas>
+<div class="ctl">${extra}<button data-a="s" aria-label="Boshlash">▶ Boshlash</button><button data-a="p" aria-label="To'xtatish">⏸ To'xtatish</button><button data-a="r" aria-label="Qayta boshlash">↺ Qayta boshlash</button>
+<label style="margin:0">Tezlik <input type="range" min="0.25" max="3" step="0.25" value="1" data-a="v" aria-label="Tezlik slayderi"></label></div></div>`}
+function startAnims(){P.forEach(p=>{const c=$('#'+p.id);if(!c)return;const o={c,x:c.getContext('2d'),t:0,run:false,sp:1,draw:p.draw};const b=c.parentNode;
+ b.querySelector('[data-a=s]').onclick=()=>o.run=true;b.querySelector('[data-a=p]').onclick=()=>o.run=false;
+ b.querySelector('[data-a=r]').onclick=()=>{o.t=0;o.run=true};b.querySelector('[data-a=v]').oninput=e=>o.sp=cl(+e.target.value,.25,3);A.push(o)});P=[]}
+let last=0;function loop(ts){const dt=Math.min(.05,(ts-last)/1000||0);last=ts;ks();
+ A.forEach(o=>{if(!o.c.isConnected)return;if(o.run)o.t+=dt*o.sp;o.x.clearRect(0,0,640,270);o.draw(o.x,o.t)});requestAnimationFrame(loop)}
+/* 1-animatsiya: tok va zonalar */
+const B=[0,1,10,30,100,160],sp=i=>{for(let k=0;k<5;k++)if(i<=B[k+1])return(k+(i-B[k])/(B[k+1]-B[k]))/5;return 1};
+function dA1(x,t){const I=(t*10)%160,f=K.tx;
+ path(x,[[30,224],[250,224]],K.mut,2);path(x,[[140,62],[140,135]],f,5);path(x,[[140,82],[190,100]],f,5);path(x,[[140,135],[118,222]],f,5);path(x,[[140,135],[165,222]],f,5);
+ x.strokeStyle=f;x.lineWidth=5;x.beginPath();x.arc(140,45,16,0,7);x.stroke();
+ path(x,[[190,100],[285,100]],K.wire,7);T(x,"Fazali sim",200,84,13,K.mut);
+ if(I>.3)dots(x,[[285,100],[190,100],[140,82],[140,135],[165,222]],t*(1+I/40),6,K.cur,5);
+ const cs=[K.ok,K.ok,K.cur,K.bad,K.bad],lb=["<1","1-10","10-30","30-100",">100"];
+ for(let k=0;k<5;k++){RC(x,300+k*64,135,64,30,cs[k],.4);T(x,lb[k],332+k*64,182,12,K.mut,'center')}
+ T(x,"mA",620,200,12,K.mut,'right');const mx=300+sp(I)*320;x.fillStyle=K.tx;x.beginPath();x.moveTo(mx,132);x.lineTo(mx-8,116);x.lineTo(mx+8,116);x.fill();
+ T(x,`I ≈ ${fm(I,0)} mA`,300,50,22,K.cur);T(x,zone(I).t,300,80,16,zone(I).c=='bad'?K.bad:zone(I).c=='ok'?K.ok:K.cur);T(x,"Chegaralar taxminiy",300,240,12,K.mut)}
+/* 2a: izolyatsiya va yerga ulash */
+function dA2a(x,t){const e=$('#ge')?$('#ge').checked:true,tt=t%8,trip=e&&tt>3.5;
+ x.lineWidth=3;x.strokeStyle=K.wire;x.strokeRect(240,70,170,110);T(x,"Jihoz korpusi",325,170,14,K.mut,'center');
+ path(x,[[30,100],[320,100]],K.cur,6);x.fillStyle=K.bad;x.beginPath();x.arc(320,100,8,0,7);x.fill();T(x,"izolyatsiya shikastlangan",320,58,13,K.bad,'center');
+ if(!e){RC(x,240,70,170,110,K.bad,.2);T(x,"Korpusda tok bor!",325,140,15,K.bad,'center');person(x,500,K.tx);
+  dots(x,[[320,100],[325,130],[410,130],[500,130],[500,175],[500,230]],t,6,K.bad,5);path(x,[[500,130],[410,130]],K.bad,3);T(x,"Yerga ulash yo'q: xavfli!",320,28,17,K.bad,'center');T(x,"Tok odam orqali o'tadi",500,262,13,K.bad,'center')}
+ else{person(x,500,K.mut);path(x,[[325,180],[325,238]],K.ok,5);[0,1,2].forEach(i=>path(x,[[305+i*7,244+i*6],[345-i*7,244+i*6]],K.ok,3));T(x,"Yerga ulash",360,250,13,K.ok);
+  if(!trip){dots(x,[[320,100],[325,130],[325,238]],t,5,K.cur,5);T(x,"Tok korpusdan yerga ketmoqda...",320,28,16,K.cur,'center')}
+  else T(x,"Avtomat/UZO o'chirdi: odam xavfsiz",320,28,17,K.ok,'center')}}
+/* 2b: uzaytirgich qizishi */
+const W2=[100,150,500,1000,1200,1500];
+function dA2b(x,t){const tt=t%10.5,n=Math.min(6,1+Math.floor(tt/1.6));let Pw=0;for(let i=0;i<n;i++)Pw+=W2[i];const I=Pw/220,u=Math.min(1,I/16);
+ const col=`rgb(${74+143*u|0},${79-31*u|0},${87-50*u|0})`;path(x,[[40,120],[600,120]],col,10);T(x,"Uzaytirgich simi",40,100,13,K.mut);
+ for(let i=0;i<n;i++){const px=120+i*80;path(x,[[px+25,120],[px+25,150]],K.wire,4);x.strokeStyle=K.cur;x.lineWidth=3;x.strokeRect(px,150,50,44);T(x,W2[i]+" Vt",px+25,178,12,K.tx,'center')}
+ dots(x,[[40,120],[600,120]],t*(.4+I/4),9,K.cur,4);
+ T(x,`${n} ta jihoz · P = ${Pw} Vt · I = P/U = ${fm(I)} A (U = 220 V)`,320,30,16,K.tx,'center');
+ if(I>10){T(x,"Ortiqcha yuklanish! Sim qizib, yong'in xavfi (Q = I²·R·t)",320,62,16,K.bad,'center')}else T(x,"Yuklanish me'yorda (≤ 10 A)",320,62,16,K.ok,'center');
+ T(x,"Sim rangi: kulrang → qizil = qizish",320,250,12,K.mut,'center')}
+/* 3a: UZO */
+function dA3a(x,t){const tt=t%9,leak=tt>3,trip=tt>5,I1=trip?0:5,I2=trip?0:(leak?4.97:5);
+ path(x,[[40,60],[470,60]],K.wire,6);path(x,[[40,150],[470,150]],K.wire,6);path(x,[[470,60],[470,150]],K.wire,6);
+ x.strokeStyle=K.wire;x.lineWidth=3;x.strokeRect(470,60,120,90);T(x,"Jihoz",530,112,15,K.mut,'center');
+ RC(x,250,35,100,145,trip?K.bad:K.ok,.2);x.strokeStyle=trip?K.bad:K.ok;x.strokeRect(250,35,100,145);T(x,"UZO",300,28,15,trip?K.bad:K.ok,'center');
+ T(x,`I₁ = ${fm(I1,2)} A`,100,48,14,K.tx);T(x,`I₂ = ${fm(I2,2)} A`,100,175,14,K.tx);
+ if(!trip)dots(x,[[40,60],[470,60],[470,150],[40,150]],t,10,K.cur,4);
+ if(leak&&!trip){path(x,[[540,150],[540,235]],K.bad,3);dots(x,[[540,150],[540,235]],t*2,3,K.bad,4);T(x,"tok sizishi (30 mA)",555,215,12,K.bad)}
+ if(leak)T(x,`Farq: I₁ − I₂ = ${fm(trip?0.03:I1-I2,2)} A = 30 mA`,320,215,15,K.bad,'center');
+ T(x,trip?"UZO o'chirdi: farq ≥ 30 mA":leak?"Tok farqi payda bo'ldi...":"I₁ = I₂: hammasi joyida",320,250,16,trip?K.ok:leak?K.bad:K.ok,'center')}
+/* 3b: birinchi yordam qadamlari */
+const FS=[["🛡️","O'zing xavfsiz bo'l"],["🔌","Manbani o'chir (avtomat/vilka)"],["🪵","Quruq yog'och bilan ajrat"],["📞","103 / 112 ga qo'ng'iroq"],["👀","Holatini tekshir"],["❤️","Bilsang: reanimatsiya"]];
+function dA3b(x,t){const act=Math.floor(t/2)%7;
+ FS.forEach((s,i)=>{const bx=15+(i%3)*207,by=12+Math.floor(i/3)*125;RC(x,bx,by,190,108,i<act?K.ok:i==act?K.cur:K.card,i<act?.3:i==act?.45:1);x.strokeStyle=i==act?K.cur:K.wire;x.lineWidth=2;x.strokeRect(bx,by,190,108);
+  x.font="34px serif";x.textAlign='center';x.fillStyle=K.tx;x.fillText(s[0],bx+95,by+48);
+  const w=s[1].split(' '),h=Math.ceil(w.length/2);T(x,(i+1)+". "+w.slice(0,h).join(' '),bx+95,by+78,13,K.tx,'center');T(x,w.slice(h).join(' '),bx+95,by+96,13,K.tx,'center')});
+ T(x,act==2?"Odamga to'g'ridan-to'g'ri TEGMA!":act==6?"Asosiy vazifa: xavfsiz masofadan o'chir va kattalarni chaqir":"Qadam "+(act+1)+" / 6",320,264,14,act==2?K.bad:K.mut,'center')}
+/* ---------- test va masala ---------- */
+function quiz(s,qs,calc){let h=`<h2>Mustahkamlash</h2>`+qs.map((q,i)=>`<div class="card q" data-i="${i}"><b>${i+1}. ${q[0]}</b>${q[1].map((o,j)=>`<button class="o" data-j="${j}">${o}</button>`).join('')}<div class="ex"></div></div>`).join('');
+ h+=`<div class="card"><b>Masala.</b> ${calc.q}<br><input id="ci" type="number" step="any" inputmode="decimal" aria-label="Javob"> ${calc.u} <button id="cb">Tekshirish</button><div id="cx"></div></div>`;
+ post.push(()=>{$('#v').querySelectorAll('.q').forEach(d=>d.onclick=e=>{const b=e.target.closest('.o');if(!b||d.dataset.done)return;d.dataset.done=1;
+  const i=+d.dataset.i,j=+b.dataset.j,ok=j==qs[i][2];if(!(('q'+i) in score[s]))score[s]['q'+i]=ok?1:0;
+  d.querySelectorAll('.o').forEach((o,k)=>{if(k==qs[i][2])o.classList.add('y');else if(k==j)o.classList.add('n')});
+  d.querySelector('.ex').innerHTML=(ok?'✅ To\'g\'ri. ':'❌ Noto\'g\'ri. ')+qs[i][3]});
+  $('#cb').onclick=()=>{const v=parseFloat(String($('#ci').value).replace(',','.'));if(!isFinite(v)){$('#cx').innerHTML='<span class="bad">Son kiriting.</span>';return}
+   const ok=Math.abs(v-calc.a)<=Math.abs(calc.a)*.02;if(!('c' in score[s]))score[s].c=ok?1:0;
+   $('#cx').innerHTML=(ok?'<b class="ok">✅ To\'g\'ri!</b> ':'<b class="bad">❌ Qayta urinib ko\'ring. </b>')+(ok||'c' in score[s]?calc.s:'')}});return h}
+const QS=[
+[["Xavfsiz kuchlanish (taxminan)?",["12 V va 36 V","220 V","380 V"],0,"12 V va 36 V xavfsiz hisoblanadi; 220 V va 380 V xavfli."],
+ ["Teri nam bo'lsa, tana qarshiligi quruq teriga nisbatan:",["ortadi","kamayadi","o'zgarmaydi"],1,"Namlik qarshilikni kamaytiradi, shuning uchun tok ortadi."],
+ ["Xavfni qaysi omillar belgilaydi?",["faqat rang","tok kuchi, ta'sir vaqti, tok yo'li","faqat sim uzunligi"],1,"Tok kuchi, kuchlanish, vaqt va tokning tana bo'ylab yo'li muhim."],
+ ["R o'zgarmasa, U ortsa, I:",["ortadi","kamayadi","nolga teng"],0,"I = U / R: kuchlanish ortsa, tok ham ortadi."],
+ ["Taxminan 30–100 mA tok qaysi zona?",["sezish","xavfli","xavfsiz"],1,"Bu xavfli zona (raqamlar taxminiy)."]],
+[["Yerga ulashning vazifasi:",["jihozni tezlashtirish","korpusga o'tgan tokni yerga yo'naltirish","simni qizdirish"],1,"Tok yerga ketadi va himoya o'chiradi."],
+ ["Uzaytirgichga juda ko'p kuchli jihoz ulansa:",["tok ortadi, sim qiziydi","hech narsa bo'lmaydi","kuchlanish nolga tushadi"],0,"P ortadi, I = P/U ortadi, Q = I²Rt kattalashadi."],
+ ["Vilkani qanday uzamiz?",["simidan tortib","vilkaning o'zidan ushlab","ho'l qo'l bilan"],1,"Simdan tortish simni shikastlaydi; qo'l quruq bo'lsin."],
+ ["P = 2200 Vt, U = 220 V bo'lsa, I = ?",["5 A","10 A","100 A"],1,"I = 2200 / 220 = 10 A."],
+ ["Tok 2 marta ortsa, ajraladigan issiqlik (Q = I²Rt):",["2 marta","4 marta","o'zgarmaydi"],1,"I kvadratda: 2² = 4 marta."]],
+[["Tok urgan odamni ko'rsang, avvalo:",["qo'l bilan tortaman","o'zim xavfsiz ekanimni tekshirib, manbani o'chiraman","suv sepaman"],1,"Avval o'zing xavfsiz bo'l, so'ng manbani o'chir."],
+ ["Odamni tokdan ajratishda nima ishlatiladi?",["quruq yog'och","metall tayoq","ho'l mato"],0,"Quruq, tok o'tkazmaydigan buyum (yog'och, plastik)."],
+ ["Tez yordam raqami:",["101","103","104"],1,"103 — tez yordam, 101 — o't o'chirish, 112 — yagona shoshilinch."],
+ ["UZO qachon o'chiradi?",["kirish va chiqish toklari farq qilsa","lampa yonganda","doim"],0,"Farq tok sizib ketganini bildiradi."],
+ ["Yerda yotgan ochiq sim ko'rsang:",["tegib ko'raman","yaqinlashmayman, kattalar va 112 ga xabar beraman","oyog'im bilan itaraman"],1,"Yaqinlashma va xabar ber."]]];
+const CALC=[
+ {q:"Qo'l nam (R ≈ 10 000 Ω), U = 220 V simga tegdi. Tok kuchi necha mA? (I = U/R)",u:"mA",a:22,s:"I = 220 V / 10 000 Ω = 0,022 A = 22 mA: qo'yib yubora olmaslik zonasi (taxminan)."},
+ {q:"Uzaytirgichga 1200 Vt va 560 Vt li jihozlar ulandi, U = 220 V. Umumiy tok necha A? (I = P/U)",u:"A",a:8,s:"P = 1760 Vt; I = 1760 / 220 = 8 A, bu 10 A dan kam."},
+ {q:"Ho'l qo'l (R ≈ 1 000 Ω), U = 220 V. Tok necha mA? Qaysi zona?",u:"mA",a:220,s:"I = 220 / 1000 = 0,22 A = 220 mA, bu 100 mA dan katta: hayot uchun xavfli zona."}];
+/* ---------- nazariya ---------- */
+const TH=[`<h2>Tok tanaga qanday ta'sir qiladi</h2>
+<p>Xavfni <b class="c">tok kuchi</b> belgilaydi, uni <b class="c">kuchlanish</b> va <b class="c">tana qarshiligi</b> aniqlaydi. <b>Ta'sir vaqti</b> va tokning <b>tana bo'ylab yo'li</b> ham muhim: qo'ldan oyoqqa o'tgan tok yurakka yaqin.</p>
+<div class="fm">I = U / R<small>I — tok kuchi (A yoki mA), U — kuchlanish (V), R — qarshilik (Ω)</small></div>
+<p>Teri qarshiligi (taxminan): <b>quruq</b> ≈ 100 000 Ω, <b>nam</b> ≈ 10 000 Ω, <b>ho'l</b> ≈ 1 000 Ω.</p>
+<table><tr><th>Tok</th><th>Ta'sir (taxminan)</th></tr><tr><td>&lt; 1 mA</td><td class="ok">deyarli sezilmaydi</td></tr><tr><td>1–10 mA</td><td class="ok">sezish</td></tr><tr><td>10–30 mA</td><td class="warn">qo'yib yubora olmaslik</td></tr><tr><td>30–100 mA</td><td class="bad">xavfli</td></tr><tr><td>&gt; 100 mA</td><td class="bad">hayot uchun xavfli</td></tr></table>
+<p class="ok"><b>Xavfsiz kuchlanish: 12 V va 36 V</b> gacha. Rozetkadagi 220 V esa xavfli!</p>`,
+`<h2>Jihozlardan foydalanish qoidalari</h2><ul>
+<li><b class="c">Izolyatsiya</b> simni tok o'tkazmaydigan qatlam bilan o'raydi. Shikastlangan simni ishlatma.</li>
+<li><b class="c">Yerga ulash</b> va uch shoxli vilka: korpusga o'tgan tok yerga ketadi.</li>
+<li><b class="c">Uzaytirgich</b>ga ko'p kuchli jihoz ulama: ortiqcha yuklanish simni qizdiradi.</li>
+<li>Ho'l qo'l bilan rozetka va jihozga tegma; vannada fen ishlatma.</li>
+<li>Jihozni o'chir, vilkaning o'zidan ushlab uz. Nosozlikni kattalarga ayt.</li></ul>
+<div class="fm">I = P / U<small>P — quvvat (Vt), U — kuchlanish (V), I — tok (A)</small></div>
+<div class="fm">Q = I² · R · t<small>Q — issiqlik (J), R — qarshilik (Ω), t — vaqt (s)</small></div>
+<p>Tok 2 marta ortsa, sim 4 marta ko'proq qiziydi.</p>`,
+`<h2>Oldini olish va birinchi yordam</h2><p><b class="c">Oldini olish:</b> avtomat va saqlagich, yerga ulash, <b>UZO</b>, quruq qo'l, ochiq simlar va elektr tarmog'idan uzoqda bo'lish.</p>
+<h3>Birinchi yordam tartibi</h3><ol><li>O'zing xavfsiz bo'l.</li><li>Manbani o'chir (avtomat yoki vilka).</li><li>O'chirib bo'lmasa, quruq yog'och yoki plastik bilan odamni ajrat. <b class="bad">To'g'ridan-to'g'ri tegma!</b></li><li><b>103</b> yoki <b>112</b> ga qo'ng'iroq qil.</li><li>Holatini tekshir.</li><li>Kerak bo'lsa va bilsang, yurak-o'pka reanimatsiyasini boshla.</li></ol>
+<p class="ok"><b>Sening asosiy vazifang:</b> xavfsiz masofadan manbani o'chirish va kattalarni yoki shoshilinch yordamni chaqirish.</p>
+<div class="fm">I₁ − I₂ ≥ 30 mA → UZO o'chiradi<small>I₁ — kirayotgan, I₂ — chiqayotgan tok</small></div>`];
+/* ---------- simulyatsiyalar ---------- */
+function sim1(){post.push(()=>{const f=()=>{const U=cl(+$('#u').value,12,380),R=Math.max(1,+$('#sk').value||1),I=U/R*1000,z=zone(I),I36=36/R*1000;$('#uv').textContent=U;
+ $('#o1').innerHTML=`I = U / R = ${U} V / ${R} Ω = <span class="${z.c}">${fm(I,2)} mA</span><small class="${z.c}">${z.t}</small><small>Xavfsiz 36 V da: I = ${fm(I36,2)} mA (${zone(I36).t}). Sening kuchlanishing xavfsiz chegaradan ${U<=36?'past: xavfsiz':'yuqori: xavfli'}.</small>`};
+ $('#u').oninput=f;$('#sk').onchange=f;f()});
+ return`<h2>Simulyatsiya: tok kuchini hisobla</h2><div class="card"><label>Kuchlanish U: <b id="uv">220</b> V <input type="range" id="u" min="12" max="380" value="220" aria-label="Kuchlanish, 12 dan 380 voltgacha"></label>
+<label>Teri holati <select id="sk" aria-label="Teri holati"><option value="100000">Quruq (100 000 Ω)</option><option value="10000" selected>Nam (10 000 Ω)</option><option value="1000">Ho'l (1 000 Ω)</option></select></label><div class="fm" id="o1"></div></div>`}
+const HZ=[["🛁","Vannada fen ishlayapti",1,"Suv va tok birga o'ta xavfli: vannada elektr jihoz ishlatma."],["💧","Ho'l qo'l bilan rozetka",1,"Ho'l teri qarshiligi kichik, tok katta bo'ladi."],["🔌","Ochiq rozetka (bola yaqinida)",1,"Bolalar tegib ketishi mumkin: himoya qopqog'i kerak."],["🪢","Yupqa, shikastlangan sim",1,"Izolyatsiya buzilgan: tok urishi va yong'in xavfi."],["🧶","Ko'p ulangan uzaytirgich",1,"Ortiqcha yuklanish simni qizdiradi."],["🔥","Kuygan vilka",1,"Kontakt yomon, qiziydi: vilkani almashtirish kerak."],["🧺","Gilam ostidan o'tgan sim",1,"Sim qizib, ko'rinmay kuyishi mumkin."],["📱","Telefon choyshab ostida zaryadlanmoqda",1,"Issiqlik chiqolmay qoladi: yong'in xavfi."],["✅","Yerga ulangan uch shoxli vilka",0,"Bu xavfsiz: yerga ulash himoya qiladi."],["✅","UZO o'rnatilgan rozetka",0,"Bu xavfsiz: tok sizsa o'chiradi."]];
+function sim2a(){post.push(()=>{let n=0;$('#hz').onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.d)return;b.dataset.d=1;const h=HZ[+b.dataset.k];b.classList.add(h[2]?'found':'safe');if(h[2])n++;
+ $('#hm').innerHTML=(h[2]?'⚠️ Xavfli! ':'👍 ')+h[3];$('#hn').textContent=n;$('#hb').style.width=n/8*100+'%';if(n==8)$('#hm').innerHTML+=' <b class="ok">Barcha 8 xavfni topding!</b>'}});
+ return`<h2>Simulyatsiya: uyni tekshir</h2><p>Xavfli holatlarni bosib top. Topildi: <b id="hn">0</b> / 8</p><div class="bar"><i id="hb"></i></div>
+<div class="grid" id="hz">${HZ.map((h,k)=>`<button data-k="${k}">${h[0]} ${h[1]}</button>`).join('')}</div><div class="card" id="hm">Birinchi rasmni bos.</div>`}
+const DV=[["Lampa",10],["Noutbuk zaryadlovchisi",65],["Televizor",150],["Fen",1800],["Choynak",2000],["Dazmol",2200]];
+function sim2b(){post.push(()=>{let L=[];const f=()=>{const Pw=L.reduce((a,b)=>a+b,0),I=Pw/220;$('#ls').textContent=L.length?L.join(' + ')+' Vt':'jihoz yo\'q';
+ $('#lo').innerHTML=`P = ${Pw} Vt<br>I = P / U = ${Pw} / 220 = <span class="${I>10?'bad':'ok'}">${fm(I,2)} A</span><small class="${I>10?'bad':'ok'}">${I>10?'⚠️ Ogohlantirish: 10 A dan oshdi! Sim qiziydi, jihozlarni uz.':'Yuklanish me\'yorda (10 A gacha)'}</small>`;$('#lb').style.width=Math.min(100,I/10*100)+'%'};
+ $('#dv').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k=='x')L=[];else if(L.length<10)L.push(DV[+b.dataset.k][1]);f()};f()});
+ return`<h2>Simulyatsiya: uzaytirgich yuklamasi</h2><p>Jihozlarni qo'sh (U = 220 V, me'yor ≈ 10 A):</p><div class="grid" id="dv">${DV.map((d,k)=>`<button data-k="${k}">+ ${d[0]} (${d[1]} Vt)</button>`).join('')}<button data-k="x" aria-label="Tozalash">🗑 Tozalash</button></div>
+<div class="card">Ulangan: <span id="ls"></span><div class="bar"><i id="lb"></i></div><div class="fm" id="lo"></div></div>`}
+const ST=["O'zing xavfsiz bo'l","Manbani o'chir (avtomat/vilka)","Quruq yog'och bilan ajrat","103 / 112 ga qo'ng'iroq qil","Holatini tekshir","Kerak bo'lsa reanimatsiya (bilsang)"];
+const SW=["Xavfsizlik birinchi: o'zing tokka tushsang, yordam berolmaysan.","Manba o'chsa, tok to'xtaydi.","O'chirib bo'lmasa, tok o'tkazmaydigan buyum kerak.","Mutaxassislar yordami kerak.","Nafas va hushini kuzat.","Faqat bilsang; avval yordam chaqirilgan bo'lishi kerak."];
+function sim3a(){post.push(()=>{let nx=0,er=0;const ord=[...ST.keys()].sort((a,b)=>((a*7+3)%6)-((b*7+3)%6));const draw=()=>{$('#so').innerHTML=ord.map(i=>`<button data-i="${i}" ${i<nx?'disabled':''}>${i<nx?'✅ ':''}${ST[i]}</button>`).join('')};draw();
+ $('#so').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(i==nx){nx++;$('#sm').innerHTML='✅ To\'g\'ri: '+SW[i]+(nx==6?' <b class="ok">Tayyor! Xatolar: '+er+'</b>':'')}else{er++;$('#sm').innerHTML='❌ Hozir emas. Hozir kerak: <b>'+ST[nx]+'</b>. '+SW[nx]}draw()}});
+ return`<h2>Simulyatsiya: qadamlarni tartibga sol</h2><p>Qadamlarni to'g'ri ketma-ketlikda bos:</p><div id="so"></div><div class="card" id="sm">Birinchi qadamni tanla.</div>`}
+const SC=[["Sim do'sting qo'liga tegib, u titrayapti. Nima qilasan?",[["Qo'lidan tortaman",0,"Sen ham tok ostida qolasan."],["Avtomat yoki vilkani o'chiraman",1,"To'g'ri: manba o'chadi."],["Ustiga suv sepaman",0,"Suv tok o'tkazadi."]]],
+["Avtomatni topa olmading, sim uning qo'lida. Nima qilasan?",[["Quruq yog'och bilan simni uzoqlashtiraman",1,"To'g'ri: quruq yog'och tok o'tkazmaydi (o'zing quruq joyda tur)."],["Metall tayoq olaman",0,"Metall tok o'tkazadi."],["Qo'lim bilan itaraman",0,"Tok senga ham o'tadi."]]],
+["Do'sting tokdan ajraldi, lekin holsiz. Keyingi qadam?",[["103/112 ga qo'ng'iroq qilaman, kattalarni chaqiraman",1,"To'g'ri: mutaxassis yordami kerak."],["Uni tashlab ketaman",0,"Yolg'iz qoldirma."],["Hech kimga aytmayman",0,"Darhol xabar ber."]]]];
+function sim3b(){post.push(()=>{let k=0;const r=()=>{if(k>=3){$('#sc').innerHTML='<b class="ok">🎉 Ssenariy tugadi: xavfsiz va to\'g\'ri qaror qilding!</b>';return}
+ $('#sc').innerHTML=`<p><b>Qadam ${k+1}/3.</b> ${SC[k][0]}</p>`+SC[k][1].map((o,j)=>`<button class="o" data-j="${j}">${o[0]}</button>`).join('')+'<div id="sx"></div>'};r();
+ $('#sc').onclick=e=>{const b=e.target.closest('.o');if(!b)return;const o=SC[k][1][+b.dataset.j];if(o[1]){$('#sx').innerHTML='✅ '+o[2];k++;setTimeout(r,1400)}else{b.classList.add('n');$('#sx').innerHTML='❌ '+o[2]}}});
+ return`<h2>Simulyatsiya: qaror qabul qil</h2><div class="card" id="sc"></div>`}
+const CI=[["Manzil (ko'cha, uy)",1],["Nima bo'ldi (tok urdi)",1],["Necha kishi va ularning holati",1],["Ismingiz va telefon raqamingiz",1],["Ob-havo qanday",0],["Do'stingiz yaxshi ko'rgan ovqat",0]];
+function sim3c(){post.push(()=>{$('#cc').onclick=()=>{let ok=0,bad=0;document.querySelectorAll('.ci').forEach((c,i)=>{const g=CI[i][1];if(c.checked&&g)ok++;if(c.checked&&!g||!c.checked&&g)bad++});
+ $('#cr').innerHTML=bad?`❌ ${bad} ta xato. Aytiladi: manzil, nima bo'lgani, necha kishi va holati, ism/telefon. Ortiqcha ma'lumot kerak emas.`:'<b class="ok">✅ To\'g\'ri!</b> Qo\'ng\'iroqni dispetcher aytmaguncha tugatma.'}});
+ return`<h2>Simulyatsiya: 103 / 112 ga qo'ng'iroq</h2><p>Dispetcherga nimalarni aytasan? Belgila:</p><div class="card">${CI.map((c,i)=>`<label><input type="checkbox" class="ci"> ${c[0]}</label>`).join('')}<button id="cc">Tekshirish</button><div id="cr"></div></div>`}
+const ANM=[[()=>`<h2>Animatsiya: tok va xavf zonalari</h2><p>Tok kuchi ortib borganda zona o'zgaradi. Sxema shartli, raqamlar taxminiy.</p>`+anim('c1',dA1)],
+ [()=>`<h2>Yerga ulash</h2>`+anim('c2',dA2a,`<label style="margin:0"><input type="checkbox" id="ge" checked> Yerga ulash bor</label>`),()=>`<h2>Uzaytirgich qizishi</h2>`+anim('c3',dA2b)],
+ [()=>`<h2>UZO qanday ishlaydi</h2>`+anim('c4',dA3a),()=>`<h2>Birinchi yordam qadamlari</h2>`+anim('c5',dA3b)]];
+const SIM=[[sim1],[sim2a,sim2b],[sim3a,sim3b,sim3c]];
+/* ---------- natija ---------- */
+function result(){const nm=["Tok va inson xavfi","Jihozlardan foydalanish","Oldini olish, birinchi yordam"];let tot=0;
+ const rows=nm.map((n,i)=>{const s=Object.values(score[i]).reduce((a,b)=>a+b,0);tot+=s;return`<tr><td>${n}</td><td><b>${s} / 6</b></td></tr>`}).join('');
+ const pc=tot/18*100;return`<h2>Natija</h2><div class="card"><table>${rows}</table><div class="fm">Jami: ${tot} / 18 ball<small>${pc>=80?"Ajoyib! Xavfsizlik qoidalarini yaxshi bilasan.":pc>=50?"Yaxshi. Xato qilgan savollarni qayta ko'r.":"Nazariyani qayta o'qib, yana urinib ko'r."}</small></div></div>
+<div class="card"><h3>Esda tuting</h3><ul><li>Xavfsiz kuchlanish: <b>12 V</b> va <b>36 V</b> gacha. <b>I = U / R</b>.</li><li>Ho'l qo'l — qarshilik kichik, tok katta.</li><li>Yerga ulash, UZO va avtomat himoya qiladi. <b>I = P / U</b>.</li><li>Birinchi yordamda: o'zing xavfsiz bo'l, manbani o'chir, tegma, <b>103 / 112</b>.</li></ul></div><button id="rs">↺ Qaytadan boshlash</button>`}
+/* ---------- navigatsiya ---------- */
+const SEC=["1. Tok va xavf","2. Jihozlar","3. Birinchi yordam","📊 Natija"],SUB=["Nazariya","Animatsiya","Simulyatsiya","Mustahkamlash"];
+function render(){A=[];P=[];post=[];$('#nav').innerHTML=SEC.map((s,i)=>`<button data-s="${i}" aria-current="${i==sec}">${s}</button>`).join('');
+ $('#sub').innerHTML=sec<3?SUB.map((s,i)=>`<button data-t="${i}" aria-current="${i==step}">${s}</button>`).join(''):'';$('#sub').style.display=sec<3?'flex':'none';
+ let h;if(sec==3)h=result();else if(step==0)h=`<div class="card">${TH[sec]}</div>`;else if(step==1)h=ANM[sec].map(f=>f()).join('');else if(step==2)h=SIM[sec].map(f=>f()).join('');else h=quiz(sec,QS[sec],CALC[sec]);
+ $('#v').innerHTML=h;post.forEach(f=>f());startAnims();if(sec==3)$('#rs').onclick=()=>{score=[{},{},{}];sec=0;step=0;render()}}
+$('#nav').onclick=e=>{const b=e.target.closest('button');if(b){sec=+b.dataset.s;step=0;render()}};
+$('#sub').onclick=e=>{const b=e.target.closest('button');if(b){step=+b.dataset.t;render()}};
+$('#th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+render();requestAnimationFrame(loop);
+</script><div id="xtra"></div><script>window.XD={"s": 22484, "w": [["IZOLYATSIYA", "Simni qoplaydigan himoya qatlami"], ["YERLASH", "Himoya choralaridan biri"], ["AVTOMAT", "Tokni o'zi uzuvchi himoya"], ["REZINA", "Dielektrik qo'lqop materiali"], ["SAQLAGICH", "Qisqa tutashuvdan himoya qiladi"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

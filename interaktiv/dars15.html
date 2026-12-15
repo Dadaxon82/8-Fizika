@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Sinf Fizika: Elektr Zanjiri Laboratoriya Isbi va Simulyatori</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+        .canvas-container {
+            position: relative;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #475569;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+        @media print {
+            .no-print { display: none !important; }
+            .print-only { display: block !important; }
+            body { background: white; color: black; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col custom-scrollbar overflow-x-hidden">
+
+    <header class="bg-slate-800/80 backdrop-blur border-b border-slate-700 sticky top-0 z-50 px-4 py-3">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="p-2 bg-indigo-600 rounded-lg text-white">
+                    <i data-lucide="zap" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg md:text-xl font-bold text-white">8-Sinf Fizika Laboratoriya Isbi</h1>
+                    <p class="text-xs text-slate-400">Ketma-ket va parallel ulangan elektr zanjirida tok kuchi va kuchlanishni o‘lchash</p>
+                </div>
+            </div>
+            
+            <!-- Tab Tugmalari -->
+            <div class="flex bg-slate-900/80 p-1 rounded-xl border border-slate-700/80 text-sm">
+                <button id="tab-sim" onclick="switchTab('sim')" class="flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all bg-indigo-600 text-white shadow-md">
+                    <i data-lucide="cpu" class="w-4 h-4"></i> Interaktiv Simulyator
+                </button>
+                <button id="tab-guide" onclick="switchTab('guide')" class="flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all text-slate-400 hover:text-slate-200">
+                    <i data-lucide="book-open" class="w-4 h-4"></i> Laboratoriya Qo‘llanmasi
+                </button>
+                <button id="tab-table" onclick="switchTab('table')" class="flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all text-slate-400 hover:text-slate-200">
+                    <i data-lucide="table" class="w-4 h-4"></i> Natijalar Jadvali
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-4 md:p-6 flex flex-col">
+
+        <section id="sec-sim" class="flex-1 flex flex-col lg:flex-row gap-6">
+            <!-- Canvas va Boshqaruv Oynasi -->
+            <div class="flex-1 flex flex-col bg-slate-800/60 rounded-2xl border border-slate-700/70 overflow-hidden shadow-2xl">
+                <!-- Canvas Header Bar -->
+                <div class="bg-slate-800/90 px-4 py-3 border-b border-slate-700/80 flex flex-wrap justify-between items-center gap-3">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Rejim:</span>
+                        <div class="inline-flex bg-slate-900 rounded-lg p-1 border border-slate-700">
+                            <button id="btn-series" onclick="setCircuitType('series')" class="px-3 py-1 text-xs font-medium rounded-md bg-indigo-600 text-white transition-all">Ketma-ket</button>
+                            <button id="btn-parallel" onclick="setCircuitType('parallel')" class="px-3 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all">Parallel</button>
+                        </div>
+                    </div>
+
+                    <!-- Kalit va Xavfsizlik Statusi -->
+                    <div class="flex items-center gap-4">
+                        <div id="safety-status" class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                            <i data-lucide="shield-check" class="w-4 h-4"></i>
+                            <span>Xavfsiz rejim</span>
+                        </div>
+                        <button id="btn-switch" onclick="toggleSwitch()" class="flex items-center gap-2 px-4 py-1.5 rounded-lg text-xs font-bold transition-all bg-red-500 hover:bg-red-600 text-white shadow-lg shadow-red-500/20">
+                            <i data-lucide="power" class="w-4 h-4"></i>
+                            <span id="switch-text">Kalit Ochiq (O‘chiq)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Canvas Visualizer -->
+                <div class="canvas-container flex-1 min-h-[380px] md:min-h-[460px] relative flex items-center justify-center">
+                    <canvas id="circuitCanvas" class="w-full h-full block"></canvas>
+                    
+                    <!-- Simulyator ustidagi ma'lumot qatlami -->
+                    <div class="absolute bottom-3 left-3 bg-slate-900/90 backdrop-blur p-3 rounded-xl border border-slate-700/80 text-xs space-y-1">
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 inline-block"></span>
+                            <span>Ko'k zarrachalar: Elektronlar harakati</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-300">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span>
+                            <span>Sariq nurlanish: Lampochka quvvati</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parametrlar va Ko'rsatkichlar Paneli -->
+            <div class="w-full lg:w-80 flex flex-col gap-4">
+                <!-- Tok Manbai Sozlamalari -->
+                <div class="bg-slate-800/60 rounded-2xl border border-slate-700/70 p-4 space-y-4 shadow-xl">
+                    <h3 class="text-sm font-semibold text-slate-200 flex items-center gap-2">
+                        <i data-lucide="sliders" class="w-4 h-4 text-indigo-400"></i> Zanjir Parametrlari
+                    </h3>
+                    
+                    <!-- Kuchlanish -->
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-slate-400">Tok manbai kuchlanishi ($U_{um}$):</span>
+                            <span id="val-voltage" class="font-bold text-indigo-400">6.0 V</span>
+                        </div>
+                        <input type="range" id="input-voltage" min="1" max="15" step="0.5" value="6" oninput="updateParameters()" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-indigo-500">
+                    </div>
+
+                    <!-- Lampochka 1 Qarshiligi -->
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-slate-400">1-Lampochka qarshiligi ($R_1$):</span>
+                            <span id="val-r1" class="font-bold text-indigo-400">10 Ω</span>
+                        </div>
+                        <input type="range" id="input-r1" min="2" max="30" step="1" value="10" oninput="updateParameters()" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-indigo-500">
+                    </div>
+
+                    <!-- Lampochka 2 Qarshiligi -->
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-slate-400">2-Lampochka qarshiligi ($R_2$):</span>
+                            <span id="val-r2" class="font-bold text-indigo-400">10 Ω</span>
+                        </div>
+                        <input type="range" id="input-r2" min="2" max="30" step="1" value="10" oninput="updateParameters()" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-indigo-500">
+                    </div>
+                </div>
+
+                <!-- O'lchov Natijalari (Virtual Asboblar) -->
+                <div class="bg-slate-800/60 rounded-2xl border border-slate-700/70 p-4 space-y-3 flex-1 shadow-xl">
+                    <h3 class="text-sm font-semibold text-slate-200 flex items-center gap-2">
+                        <i data-lucide="gauge" class="w-4 h-4 text-emerald-400"></i> Asboblar Ko'rsatgichi
+                    </h3>
+
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <!-- Ampermetr Ko'rsatkichlari -->
+                        <div class="bg-slate-900/80 p-2.5 rounded-xl border border-slate-700">
+                            <span class="text-slate-400 block mb-0.5">$I_{umumiy}$ (Umumiy tok)</span>
+                            <span id="read-i-total" class="text-base font-bold text-emerald-400">0.00 A</span>
+                        </div>
+                        <div class="bg-slate-900/80 p-2.5 rounded-xl border border-slate-700">
+                            <span class="text-slate-400 block mb-0.5">$I_1$ (1-Tarmoq/L1)</span>
+                            <span id="read-i1" class="text-base font-bold text-emerald-400">0.00 A</span>
+                        </div>
+                        <div class="bg-slate-900/80 p-2.5 rounded-xl border border-slate-700">
+                            <span class="text-slate-400 block mb-0.5">$I_2$ (2-Tarmoq/L2)</span>
+                            <span id="read-i2" class="text-base font-bold text-emerald-400">0.00 A</span>
+                        </div>
+                        <div class="bg-slate-900/80 p-2.5 rounded-xl border border-slate-700">
+                            <span class="text-slate-400 block mb-0.5">$R_{umumiy}$ (Umumiy R)</span>
+                            <span id="read-r-total" class="text-base font-bold text-amber-400">20.0 Ω</span>
+                        </div>
+
+                        <!-- Voltmetr Ko'rsatkichlari -->
+                        <div class="bg-slate-900/80 p-2.5 rounded-xl border border-slate-700 col-span-2">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-slate-400 block">$U_1$ (1-Lampochkadagi $U$)</span>
+                                    <span id="read-u1" class="text-base font-bold text-cyan-400">0.00 V</span>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-slate-400 block">$U_2$ (2-Lampochkadagi $U$)</span>
+                                    <span id="read-u2" class="text-base font-bold text-cyan-400">0.00 V</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-2.5 bg-amber-500/10 border border-amber-500/20 rounded-xl text-[11px] text-amber-300 leading-relaxed">
+                        <i data-lucide="info" class="w-3.5 h-3.5 inline mr-1 -mt-0.5"></i>
+                        Eslatma: Ampermetr o'lchash chegarasi <strong>3.0 A</strong>, Voltmetr o'lchash chegarasi <strong>15.0 V</strong>.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-guide" class="hidden flex-1 space-y-6">
+            <!-- Mavzu va Maqsad -->
+            <div class="bg-slate-800/60 rounded-2xl border border-slate-700/70 p-6 shadow-xl space-y-4">
+                <div class="flex items-center gap-3 border-b border-slate-700 pb-4">
+                    <div class="p-3 bg-indigo-500/20 text-indigo-400 rounded-xl">
+                        <i data-lucide="target" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold text-white">Laboratoriya Isbi: Ketma-ket va parallel ulangan elektr zanjirida tok kuchi hamda kuchlanishni o‘lchash</h2>
+                        <p class="text-xs text-slate-400 mt-0.5">8-sinf Fizika kuruynining elektr hodisalari bo'limi bo'yicha</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4 text-sm">
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-700/60">
+                        <h4 class="font-semibold text-indigo-400 mb-2 flex items-center gap-1.5">
+                            <i data-lucide="flag" class="w-4 h-4"></i> Ishning maqsadi:
+                        </h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">
+                            Elektr zanjirini yig‘ish ko‘nikmalarini shakllantirish. Ketma-ket va parallel ulangan zanjir qismlarida tok kuchi ($I$) hamda kuchlanish ($U$)ning taqsimlanish qonuniyatlarini tajribada tekshirish va Om qonunini amalda tasdiqlash.
+                        </p>
+                    </div>
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-700/60">
+                        <h4 class="font-semibold text-indigo-400 mb-2 flex items-center gap-1.5">
+                            <i data-lucide="box" class="w-4 h-4"></i> Kerakli jihoz va asboblar:
+                        </h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">
+                            O‘zgarmas tok manbai (4.5–6 V), kalit, 2 ta har xil qarshilikka ega lampochka (yoki rezistorlar), laboratoriya ampermetri, laboratoriya voltmetri, ulagich simlar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800/60 rounded-2xl border border-slate-700/70 p-6 shadow-xl space-y-4">
+                <h3 class="text-lg font-bold text-amber-400 flex items-center gap-2">
+                    <i data-lucide="shield-alert" class="w-5 h-5"></i> Laboratoriya ishini o‘tkazishning 10 ta asosiy sharti va xavfsizlik qoidalari
+                </h3>
+                
+                <div class="grid md:grid-cols-2 gap-3 text-xs">
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">1</span>
+                        <p class="text-slate-300">Elektr zanjiri sxemasini to‘g‘ri tuzish va sxemadagi asboblarni belgilangan tartibda ulash.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">2</span>
+                        <p class="text-slate-300">Tok manbai, kalit, lampochka, ampermetr va voltmetr kabi asboblarni to'liq tayyorlab olish.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">3</span>
+                        <p class="text-slate-300"><strong class="text-white">Ulash qoidasi:</strong> Ampermetrni zanjirga ketma-ket, voltmetrni esa o‘lchanayotgan qismga parallel ulash.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">4</span>
+                        <p class="text-slate-300"><strong class="text-white">Xavfsizlik:</strong> Zanjirni yig‘ish va o‘zgartirishdan oldin kalitni albatta ochiq (o'chiq) holatda saqlash.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">5</span>
+                        <p class="text-slate-300">Zanjirning turli qismlaridagi tok kuchini ($I$) ampermetr yordamida navbati bilan o‘lchash.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">6</span>
+                        <p class="text-slate-300">Zanjirning turli qismlaridagi kuchlanishni ($U$) voltmetr yordamida anig'lik bilan o‘lchash.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">7</span>
+                        <p class="text-slate-300">O‘lchash natijalarini tartib bilan jadvalga yozib borish va ularni o‘zaro taqqoslash.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">8</span>
+                        <p class="text-slate-300">Tajriba davomida asboblarning o‘lchash chegarasidan (A va V) oshib ketmasligini nazorat qilish.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">9</span>
+                        <p class="text-slate-300">Ish yakunida olingan hisobiy natijalar va nazariy bilimlar asosida ilmiy xulosa chiqarish.</p>
+                    </div>
+                    <div class="flex gap-3 bg-slate-900/50 p-3 rounded-xl border border-slate-700/50">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center shrink-0">10</span>
+                        <p class="text-slate-300">Laboratoriya ishini bajarishda elektr xavfsizligi qoidalariga qat’iy rioya qilish.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Qadam-baqadam ko'rsatma -->
+            <div class="bg-slate-800/60 rounded-2xl border border-slate-700/70 p-6 shadow-xl space-y-4">
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                    <i data-lucide="list-checks" class="w-5 h-5 text-indigo-400"></i> Ishni Bajarish Tartibi
+                </h3>
+
+                <div class="space-y-4 text-xs text-slate-300">
+                    <div class="border-l-2 border-indigo-500 pl-4 py-1 space-y-1">
+                        <h4 class="font-bold text-slate-100 text-sm">1-Qism: Ketma-ket ulashni tekshirish</h4>
+                        <ol class="list-decimal list-inside space-y-1 text-slate-300">
+                            <li>Kalit ochiq holatda ikkita lampochkani ketma-ket ulash zanjirini yig‘ing.</li>
+                            <li>Ampermetrni zanjirga ketma-ket ulab, $I_{um}$, $I_1$ va $I_2$ nuqtalardagi tok kuchini o'lchang.</li>
+                            <li>Voltmetrni har bir lampochkaga parallel ulab, $U_1$ va $U_2$ kuchlanishlarni hamda umumiy $U_{um}$ kuchlanishni o'lchang.</li>
+                            <li>$I_{um} = I_1 = I_2$ va $U_{um} = U_1 + U_2$ shart bajarilishini tekshiring.</li>
+                        </ol>
+                    </div>
+
+                    <div class="border-l-2 border-emerald-500 pl-4 py-1 space-y-1">
+                        <h4 class="font-bold text-slate-100 text-sm">2-Qism: Parallel ulashni tekshirish</h4>
+                        <ol class="list-decimal list-inside space-y-1 text-slate-300">
+                            <li>Kalitni oching va zanjirni ikkita lampochka parallel ulanadigan qilib qayta yig'ing.</li>
+                            <li>Voltmetr yordamida har bir tarmoq va umumiy zanjirning kuchlanishini o'lchang ($U_{um}, U_1, U_2$).</li>
+                            <li>Ampermetrni asosiy tarmoqqa hamda har bir tarmoqqa ketma-ket ulab, $I_{um}, I_1, I_2$ tok kuchlarini aniqlang.</li>
+                            <li>$U_{um} = U_1 = U_2$ va $I_{um} = I_1 + I_2$ munosabatni tasdiqlang.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sec-table" class="hidden flex-1 space-y-6">
+            <div class="bg-slate-800/60 rounded-2xl border border-slate-700/70 p-6 shadow-xl space-y-6">
+                <div class="flex flex-wrap justify-between items-center gap-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-white">O‘lchash Natijalari va Hisoblashlar</h2>
+                        <p class="text-xs text-slate-400">Simulyator ko'rsatkichlarini ushbu jadvalga kiriting va hisoblang</p>
+                    </div>
+                    <button onclick="window.print()" class="no-print flex items-center gap-2 px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded-xl text-xs font-medium transition-all">
+                        <i data-lucide="printer" class="w-4 h-4"></i> Chop etish (Print)
+                    </button>
+                </div>
+
+                <!-- 1-Jadval: Ketma-ket -->
+                <div class="space-y-2">
+                    <h3 class="text-sm font-semibold text-indigo-400 flex items-center gap-2">
+                        <i data-lucide="git-commit" class="w-4 h-4"></i> 1-Jadval. Ketma-ket ulangan zanjir uchun
+                    </h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs text-left text-slate-300 border-collapse border border-slate-700">
+                            <thead class="bg-slate-900/80 text-slate-200">
+                                <tr>
+                                    <th class="border border-slate-700 p-2.5 text-center">T/r</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$U_{um}$ (V)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$U_1$ (V)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$U_2$ (V)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$I_{um}$ (A)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$R_1 = U_1/I$ (Ω)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$R_2 = U_2/I$ (Ω)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$R_{um} = R_1+R_2$</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="hover:bg-slate-700/30">
+                                    <td class="border border-slate-700 p-2 text-center font-bold">1</td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="6.0" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="3.0" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="3.0" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="0.30" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="10" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="10" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="20" class="w-full bg-transparent text-center outline-none text-indigo-300"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- 2-Jadval: Parallel -->
+                <div class="space-y-2">
+                    <h3 class="text-sm font-semibold text-emerald-400 flex items-center gap-2">
+                        <i data-lucide="git-fork" class="w-4 h-4"></i> 2-Jadval. Parallel ulangan zanjir uchun
+                    </h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs text-left text-slate-300 border-collapse border border-slate-700">
+                            <thead class="bg-slate-900/80 text-slate-200">
+                                <tr>
+                                    <th class="border border-slate-700 p-2.5 text-center">T/r</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$U_{um}$ (V)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$I_{um}$ (A)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$I_1$ (A)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$I_2$ (A)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$R_1 = U/I_1$ (Ω)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$R_2 = U/I_2$ (Ω)</th>
+                                    <th class="border border-slate-700 p-2.5 text-center">$R_{um}$ (Ω)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="hover:bg-slate-700/30">
+                                    <td class="border border-slate-700 p-2 text-center font-bold">1</td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="6.0" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="1.20" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="0.60" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="0.60" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="10" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="10" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                    <td class="border border-slate-700 p-2"><input type="number" placeholder="5" class="w-full bg-transparent text-center outline-none text-emerald-300"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="space-y-3 pt-4 border-t border-slate-700">
+                    <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                        <i data-lucide="help-circle" class="w-4 h-4 text-amber-400"></i> Hisoblash va Xulosa Chiqarish Savollari
+                    </h3>
+                    <div class="space-y-3 text-xs">
+                        <div class="space-y-1">
+                            <label class="block text-slate-300 font-medium">1. Ketma-ket ulashda zanjirning umumiy kuchlanishi va har bir lampochkadagi kuchlanishlar orasida qanday munosabat o'rnatildi?</label>
+                            <textarea rows="2" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2 text-slate-200 outline-none focus:border-indigo-500" placeholder="Javobingizni yozing..."></textarea>
+                        </div>
+                        <div class="space-y-1">
+                            <label class="block text-slate-300 font-medium">2. Parallel ulashda tarmoqlardagi tok kuchlarining yig'indisi umumiy tok kuchiga teng bo'ldimi?</label>
+                            <textarea rows="2" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2 text-slate-200 outline-none focus:border-indigo-500" placeholder="Javobingizni yozing..."></textarea>
+                        </div>
+                        <div class="space-y-1">
+                            <label class="block text-slate-300 font-medium">3. Xulosa (Laboratoriya ishidan olingan asosiy ilmiy xulosangiz):</label>
+                            <textarea rows="3" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2 text-slate-200 outline-none focus:border-indigo-500" placeholder="Laboratoriya ishi yakuni bo'yicha xulosangizni bayon eting..."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // Lucide ikonkalarni faollashtirish
+        lucide.createIcons();
+
+        // Model va Holatlar State Variable-lari
+        const state = {
+            circuitType: 'series', // 'series' yoki 'parallel'
+            isClosed: false,       // Kalit holati
+            voltage: 6.0,          // Volt
+            r1: 10.0,              // Ohm
+            r2: 10.0,              // Ohm
+            // Hisobiy natijalar
+            iTotal: 0,
+            i1: 0,
+            i2: 0,
+            u1: 0,
+            u2: 0,
+            rTotal: 0,
+            isOverload: false
+        };
+
+        // Canvas elementlari va animatsiya kadrlar boshqaruvi
+        const canvas = document.getElementById('circuitCanvas');
+        const ctx = canvas.getContext('2d');
+        let electronParticles = [];
+        let animFrameId = null;
+
+        // Sahifa yuklanganda va ekran o'lchami o'zgarganda Canvasni moslashtirish
+        function resizeCanvas() {
+            const rect = canvas.parentElement.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+            initElectrons();
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+
+        function initElectrons() {
+            electronParticles = [];
+            const count = 28;
+            for (let i = 0; i < count; i++) {
+                electronParticles.push({
+                    progress: i / count,
+                    branch: i % 2 === 0 ? 1 : 2
+                });
+            }
+        }
+
+        // Tablarni almashtirish funksiyasi
+        function switchTab(tab) {
+            document.getElementById('sec-sim').classList.add('hidden');
+            document.getElementById('sec-guide').classList.add('hidden');
+            document.getElementById('sec-table').classList.add('hidden');
+
+            document.getElementById('tab-sim').className = "flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all text-slate-400 hover:text-slate-200";
+            document.getElementById('tab-guide').className = "flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all text-slate-400 hover:text-slate-200";
+            document.getElementById('tab-table').className = "flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all text-slate-400 hover:text-slate-200";
+
+            if (tab === 'sim') {
+                document.getElementById('sec-sim').classList.remove('hidden');
+                document.getElementById('tab-sim').className = "flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all bg-indigo-600 text-white shadow-md";
+                resizeCanvas();
+            } else if (tab === 'guide') {
+                document.getElementById('sec-guide').classList.remove('hidden');
+                document.getElementById('tab-guide').className = "flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all bg-indigo-600 text-white shadow-md";
+            } else if (tab === 'table') {
+                document.getElementById('sec-table').classList.remove('hidden');
+                document.getElementById('tab-table').className = "flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all bg-indigo-600 text-white shadow-md";
+            }
+        }
+
+        // Zanjir turini o'zgartirish
+        function setCircuitType(type) {
+            state.circuitType = type;
+            const btnSeries = document.getElementById('btn-series');
+            const btnParallel = document.getElementById('btn-parallel');
+
+            if (type === 'series') {
+                btnSeries.className = "px-3 py-1 text-xs font-medium rounded-md bg-indigo-600 text-white transition-all";
+                btnParallel.className = "px-3 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all";
+            } else {
+                btnParallel.className = "px-3 py-1 text-xs font-medium rounded-md bg-indigo-600 text-white transition-all";
+                btnSeries.className = "px-3 py-1 text-xs font-medium rounded-md text-slate-400 hover:text-white transition-all";
+            }
+            calculatePhysics();
+        }
+
+        // Kalitni ochiq/yopiq qilish
+        function toggleSwitch() {
+            state.isClosed = !state.isClosed;
+            const btnSwitch = document.getElementById('btn-switch');
+            const switchText = document.getElementById('switch-text');
+
+            if (state.isClosed) {
+                btnSwitch.className = "flex items-center gap-2 px-4 py-1.5 rounded-lg text-xs font-bold transition-all bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg shadow-emerald-500/20";
+                switchText.innerText = "Kalit Yopiq (Yoqilgan)";
+            } else {
+                btnSwitch.className = "flex items-center gap-2 px-4 py-1.5 rounded-lg text-xs font-bold transition-all bg-red-500 hover:bg-red-600 text-white shadow-lg shadow-red-500/20";
+                switchText.innerText = "Kalit Ochiq (O‘chiq)";
+            }
+            calculatePhysics();
+        }
+
+        // Parametrlarni yangilash
+        function updateParameters() {
+            state.voltage = parseFloat(document.getElementById('input-voltage').value);
+            state.r1 = parseFloat(document.getElementById('input-r1').value);
+            state.r2 = parseFloat(document.getElementById('input-r2').value);
+
+            document.getElementById('val-voltage').innerText = state.voltage.toFixed(1) + " V";
+            document.getElementById('val-r1').innerText = state.r1.toFixed(0) + " Ω";
+            document.getElementById('val-r2').innerText = state.r2.toFixed(0) + " Ω";
+
+            calculatePhysics();
+        }
+
+        function calculatePhysics() {
+            if (!state.isClosed) {
+                state.iTotal = 0;
+                state.i1 = 0;
+                state.i2 = 0;
+                state.u1 = 0;
+                state.u2 = 0;
+                state.rTotal = state.circuitType === 'series' ? (state.r1 + state.r2) : (1 / (1/state.r1 + 1/state.r2));
+                state.isOverload = false;
+            } else {
+                if (state.circuitType === 'series') {
+                    state.rTotal = state.r1 + state.r2;
+                    state.iTotal = state.voltage / state.rTotal;
+                    state.i1 = state.iTotal;
+                    state.i2 = state.iTotal;
+                    state.u1 = state.iTotal * state.r1;
+                    state.u2 = state.iTotal * state.r2;
+                } else { // parallel
+                    state.rTotal = 1 / ((1 / state.r1) + (1 / state.r2));
+                    state.i1 = state.voltage / state.r1;
+                    state.i2 = state.voltage / state.r2;
+                    state.iTotal = state.i1 + state.i2;
+                    state.u1 = state.voltage;
+                    state.u2 = state.voltage;
+                }
+
+                // O'lchash chegarasidan oshish (Ampermetr max 3A)
+                state.isOverload = state.iTotal > 3.0 || state.voltage > 15.0;
+            }
+
+            // UI Displeylarini yangilash
+            document.getElementById('read-i-total').innerText = state.iTotal.toFixed(2) + " A";
+            document.getElementById('read-i1').innerText = state.i1.toFixed(2) + " A";
+            document.getElementById('read-i2').innerText = state.i2.toFixed(2) + " A";
+            document.getElementById('read-u1').innerText = state.u1.toFixed(2) + " V";
+            document.getElementById('read-u2').innerText = state.u2.toFixed(2) + " V";
+            document.getElementById('read-r-total').innerText = state.rTotal.toFixed(1) + " Ω";
+
+            // Xavfsizlik status ko'rsatgichi
+            const safetyEl = document.getElementById('safety-status');
+            if (state.isOverload) {
+                safetyEl.className = "flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-red-500/20 text-red-400 border border-red-500/30 animate-pulse";
+                safetyEl.innerHTML = `<i data-lucide="alert-triangle" class="w-4 h-4"></i> <span>Diqqat: Tok kuchi chegaradan oshdi! (>3A)</span>`;
+            } else {
+                safetyEl.className = "flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20";
+                safetyEl.innerHTML = `<i data-lucide="shield-check" class="w-4 h-4"></i> <span>Xavfsiz rejim</span>`;
+            }
+            lucide.createIcons();
+        }
+
+        function drawCircuit() {
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.clearRect(0, 0, w, h);
+
+            // Shina va chiziq koordinatalari
+            const paddingX = Math.max(60, w * 0.12);
+            const paddingY = Math.max(60, h * 0.15);
+            const left = paddingX;
+            const right = w - paddingX;
+            const top = paddingY;
+            const bottom = h - paddingY;
+            const midY = (top + bottom) / 2;
+
+            ctx.lineWidth = 4;
+            ctx.strokeStyle = state.isClosed ? "#38bdf8" : "#64748b";
+            ctx.lineCap = "round";
+
+            // Asosiy Ramka Wire Chizish
+            ctx.beginPath();
+            if (state.circuitType === 'series') {
+                // To'rtburchak ketma-ket kontur
+                ctx.rect(left, top, right - left, bottom - top);
+                ctx.stroke();
+            } else {
+                // Parallel kontur (ikkita tarmoq)
+                // Tashqi to'rtburchak
+                ctx.rect(left, top, right - left, bottom - top);
+                ctx.stroke();
+
+                // O'rta parallel tarmoq chizig'i
+                ctx.beginPath();
+                ctx.moveTo(left, midY);
+                ctx.lineTo(right, midY);
+                ctx.stroke();
+            }
+
+            
+            // 1. Tok Manbai (Chap tomonda)
+            const batteryY = midY;
+            ctx.fillStyle = "#0f172a";
+            ctx.fillRect(left - 12, batteryY - 30, 24, 60);
+
+            ctx.lineWidth = 3;
+            // Uzun tayoq (+)
+            ctx.strokeStyle = "#ef4444";
+            ctx.beginPath();
+            ctx.moveTo(left - 15, batteryY - 20);
+            ctx.lineTo(left + 15, batteryY - 20);
+            ctx.stroke();
+
+            // Qisqa qalin tayoq (-)
+            ctx.strokeStyle = "#38bdf8";
+            ctx.lineWidth = 6;
+            ctx.beginPath();
+            ctx.moveTo(left - 8, batteryY + 15);
+            ctx.lineTo(left + 8, batteryY + 15);
+            ctx.stroke();
+
+            ctx.fillStyle = "#f8fafc";
+            ctx.font = "bold 12px Inter";
+            ctx.fillText("+ DC -", left - 18, batteryY - 32);
+
+            // 2. Kalit (Pastki tomonda)
+            const switchX = (left + right) / 2 - 40;
+            ctx.fillStyle = "#0f172a";
+            ctx.fillRect(switchX - 10, bottom - 10, 80, 20);
+
+            // Kalit kontakt nuqtalari
+            ctx.fillStyle = "#f59e0b";
+            ctx.beginPath();
+            ctx.arc(switchX, bottom, 5, 0, Math.PI * 2);
+            ctx.arc(switchX + 50, bottom, 5, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Kalit pichog'i
+            ctx.strokeStyle = "#f59e0b";
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            ctx.moveTo(switchX, bottom);
+            if (state.isClosed) {
+                ctx.lineTo(switchX + 50, bottom);
+            } else {
+                ctx.lineTo(switchX + 40, bottom - 25);
+            }
+            ctx.stroke();
+            ctx.fillStyle = "#cbd5e1";
+            ctx.font = "11px Inter";
+            ctx.fillText("Kalit", switchX + 15, bottom + 22);
+
+            // 3. Ampermetr (Ketma-ket ulanadi, Pastki chapda)
+            const ammeterX = left + (right - left) * 0.25;
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(ammeterX, bottom, 18, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.strokeStyle = "#10b981";
+            ctx.lineWidth = 3;
+            ctx.stroke();
+            ctx.fillStyle = "#10b981";
+            ctx.font = "bold 14px Inter";
+            ctx.fillText("A", ammeterX - 5, bottom + 5);
+
+            // Lampochkalarni chizish
+            if (state.circuitType === 'series') {
+                // Yuqori tarmoqda 2 ta lampochka ketma-ket
+                const l1X = left + (right - left) * 0.35;
+                const l2X = left + (right - left) * 0.70;
+
+                drawBulb(l1X, top, state.u1, "L1 (" + state.r1 + "Ω)");
+                drawBulb(l2X, top, state.u2, "L2 (" + state.r2 + "Ω)");
+
+                // Voltmetr 1 (L1 ga parallel)
+                drawVoltmeter(l1X, top - 45, "V1");
+                // Voltmetr ulash simlari
+                ctx.strokeStyle = "#64748b";
+                ctx.lineWidth = 1.5;
+                ctx.setLineDash([3, 3]);
+                ctx.beginPath();
+                ctx.moveTo(l1X - 25, top);
+                ctx.lineTo(l1X - 25, top - 45);
+                ctx.lineTo(l1X - 15, top - 45);
+                ctx.moveTo(l1X + 25, top);
+                ctx.lineTo(l1X + 25, top - 45);
+                ctx.lineTo(l1X + 15, top - 45);
+                ctx.stroke();
+                ctx.setLineDash([]);
+            } else {
+                // Parallel: 1-lampochka top simida, 2-lampochka midY simida
+                const bulbX = (left + right) / 2;
+                drawBulb(bulbX, top, state.u1, "L1 (" + state.r1 + "Ω)");
+                drawBulb(bulbX, midY, state.u2, "L2 (" + state.r2 + "Ω)");
+
+                // Parallel voltmetr o'ng tomonda
+                drawVoltmeter(right + 35, (top + midY) / 2, "V");
+                ctx.strokeStyle = "#64748b";
+                ctx.lineWidth = 1.5;
+                ctx.setLineDash([3, 3]);
+                ctx.beginPath();
+                ctx.moveTo(right, top);
+                ctx.lineTo(right + 35, top);
+                ctx.lineTo(right + 35, (top + midY) / 2 - 15);
+                ctx.moveTo(right, midY);
+                ctx.lineTo(right + 35, midY);
+                ctx.lineTo(right + 35, (top + midY) / 2 + 15);
+                ctx.stroke();
+                ctx.setLineDash([]);
+            }
+
+            if (state.isClosed && state.iTotal > 0) {
+                const speed = Math.min(0.015, 0.002 + state.iTotal * 0.003);
+
+                electronParticles.forEach(p => {
+                    p.progress += speed;
+                    if (p.progress > 1) p.progress = 0;
+
+                    let pos = { x: 0, y: 0 };
+
+                    if (state.circuitType === 'series') {
+                        pos = getSeriesPoint(p.progress, left, right, top, bottom);
+                    } else {
+                        pos = getParallelPoint(p.progress, p.branch, left, right, top, bottom, midY);
+                    }
+
+                    // Elektronni ko'k doiracha shaklida chizish
+                    ctx.fillStyle = "#38bdf8";
+                    ctx.shadowColor = "#0284c7";
+                    ctx.shadowBlur = 8;
+                    ctx.beginPath();
+                    ctx.arc(pos.x, pos.y, 4, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.shadowBlur = 0;
+                });
+            }
+
+            animFrameId = requestAnimationFrame(drawCircuit);
+        }
+
+        // Lampochkani vizual chizish va uning nurlanish samaradorligi
+        function drawBulb(x, y, voltage, label) {
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(x, y, 20, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Lampochka yonishi (Glow)
+            if (state.isClosed && voltage > 0) {
+                const intensity = Math.min(1, voltage / 10);
+                ctx.fillStyle = `rgba(251, 191, 36, ${0.2 + intensity * 0.7})`;
+                ctx.shadowColor = "#f59e0b";
+                ctx.shadowBlur = 25 * intensity;
+                ctx.beginPath();
+                ctx.arc(x, y, 18, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.shadowBlur = 0;
+            }
+
+            ctx.strokeStyle = "#cbd5e1";
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            ctx.arc(x, y, 20, 0, Math.PI * 2);
+            ctx.stroke();
+
+            // Lampochka ichidagi spiral (X ko'rinishida)
+            ctx.strokeStyle = "#94a3b8";
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(x - 10, y - 10);
+            ctx.lineTo(x + 10, y + 10);
+            ctx.moveTo(x + 10, y - 10);
+            ctx.lineTo(x - 10, y + 10);
+            ctx.stroke();
+
+            // Sarlavha
+            ctx.fillStyle = "#e2e8f0";
+            ctx.font = "11px Inter";
+            ctx.fillText(label, x - 25, y + 35);
+        }
+
+        // Voltmetr chizish
+        function drawVoltmeter(x, y, label) {
+            ctx.fillStyle = "#0f172a";
+            ctx.beginPath();
+            ctx.arc(x, y, 15, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.strokeStyle = "#06b6d4";
+            ctx.lineWidth = 2.5;
+            ctx.stroke();
+            ctx.fillStyle = "#06b6d4";
+            ctx.font = "bold 12px Inter";
+            ctx.fillText(label, x - 5, y + 4);
+        }
+
+        // Ketma-ket zanjir traektoriya nuqtasi
+        function getSeriesPoint(prog, left, right, top, bottom) {
+            const perimeter = 2 * (right - left + bottom - top);
+            let dist = prog * perimeter;
+
+            // Soat mili bo'yicha harakat
+            if (dist <= (right - left)) {
+                return { x: left + dist, y: top };
+            }
+            dist -= (right - left);
+            if (dist <= (bottom - top)) {
+                return { x: right, y: top + dist };
+            }
+            dist -= (bottom - top);
+            if (dist <= (right - left)) {
+                return { x: right - dist, y: bottom };
+            }
+            dist -= (right - left);
+            return { x: left, y: bottom - dist };
+        }
+
+        // Parallel zanjir traektoriya nuqtasi
+        function getParallelPoint(prog, branch, left, right, top, bottom, midY) {
+            const targetY = branch === 1 ? top : midY;
+            const perimeter = 2 * (right - left) + 2 * (bottom - top);
+            let dist = prog * perimeter;
+
+            if (dist <= (right - left)) {
+                return { x: left + dist, y: targetY };
+            }
+            dist -= (right - left);
+            if (dist <= (bottom - targetY)) {
+                return { x: right, y: targetY + dist };
+            }
+            dist -= (bottom - targetY);
+            if (dist <= (right - left)) {
+                return { x: right - dist, y: bottom };
+            }
+            dist -= (right - left);
+            return { x: left, y: bottom - dist };
+        }
+
+        // Simulyatorni ishga tushirish (Window onload)
+        window.onload = function() {
+            resizeCanvas();
+            updateParameters();
+            drawCircuit();
+        };
+    </script>
+<div id="xtra"></div><script>window.XD={"s": 10760, "w": [["ZANJIR", "Tok yo'li"], ["KALIT", "Zanjirni ulab-uzuvchi qurilma"], ["LAMPA", "Iste'molchiga misol"], ["MANBA", "Tok hosil qiluvchi qurilma"], ["O'TKAZGICH", "Tokni o'tkazuvchi sim"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body>
+</html>

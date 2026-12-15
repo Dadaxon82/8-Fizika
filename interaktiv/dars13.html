@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tok kuchi va uni o‘lchash</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:12px 18px;min-height:48px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){button{color:#08121f}}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{padding:0 16px 32px;max-width:900px;margin:auto}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:10px;min-height:48px;width:130px}
+input[type=range]{width:100%;height:36px}
+.big{font-size:1.6rem;font-weight:700;color:var(--ac)}
+.f{font-size:2rem;text-align:center;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+.hl{background:var(--bg);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;min-height:3.2em}
+</style></head><body>
+<header><h1>⚡ Tok kuchi va uni o‘lchash</h1><button class="sec" id="th">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+
+<section id="s0">
+<div class="card"><h2>1. Elektr toki va tok kuchi</h2>
+<p><b>Elektr toki</b> — zaryadlangan zarralarning tartibli harakati. Shartli ravishda tok manbaning «+» qutbidan «–» qutbiga yo‘nalgan deb olinadi.</p>
+<p><b>Tok kuchi</b> — o‘tkazgich kesimidan <b>1 sekundda</b> o‘tgan zaryad miqdori. Quvurdan 1 sekundda oqib o‘tgan suv miqdoriga o‘xshaydi: suv ko‘p oqsa — oqim kuchli.</p>
+<canvas id="c1" width="800" height="260"></canvas>
+<div class="row"><button id="b1s">▶ Boshlash</button><button class="sec" id="b1p">⏸ To‘xtatish</button><button class="sec" id="b1r">↺ Qayta boshlash</button></div>
+<label>Tok kuchi: <span class="big" id="i1v">2</span> <span class="big">A</span></label>
+<input type="range" id="i1" min="1" max="5" step="1" value="2">
+<p>Oxirgi 1 sekundda kesimdan o‘tgan zaryad: <span class="big" id="cnt">0</span> <span class="big">C</span></p>
+<p class="mut">Rasmda 1 ta shar = 1 C (kulon) zaryad. Tok kuchi qancha katta bo‘lsa, zaryadlar shuncha tez harakatlanadi va ko‘proq o‘tadi.</p></div>
+</section>
+
+<section id="s1">
+<div class="card"><h2>2. Birlik va formula</h2>
+<div class="f">I = q / t</div>
+<p><b>I</b> — tok kuchi (A), <b>q</b> — zaryad (C), <b>t</b> — vaqt (s).</p>
+<p><b>1 amper (1 A)</b> — o‘tkazgich kesimidan 1 s da 1 C zaryad o‘tgandagi tok kuchi.<br>
+1 mA = 0,001 A &nbsp;|&nbsp; 1 mkA = 0,000001 A &nbsp;|&nbsp; 1 kA = 1000 A</p></div>
+<div class="card"><h3>Hisoblagich va animatsiya</h3>
+<div class="row"><label>q (C) <input type="number" id="q" value="6" min="0" step="any"></label><label>t (s) <input type="number" id="t" value="3" min="0" step="any"></label></div>
+<div class="row"><button id="calc">Hisoblash</button><button id="b2s">▶ Boshlash</button><button class="sec" id="b2p">⏸ To‘xtatish</button><button class="sec" id="b2r">↺ Qayta</button></div>
+<div id="sol" class="hl"></div>
+<p class="mut">Zaryad (q): <span id="qa">0</span> C &nbsp; Vaqt (t): <span id="ta">0</span> s</p>
+<div style="background:var(--bg);border-radius:10px;height:22px;overflow:hidden"><div id="bar" style="height:100%;width:0;background:var(--ac)"></div></div></div>
+<div class="card"><h3>Mashq: topish</h3><p id="ex" class="big" style="font-size:1.2rem"></p>
+<div class="row"><input type="number" id="exa" step="any" placeholder="Javob"><button id="exc">Tekshirish</button><button class="sec" id="exn">Yangi mashq</button></div><div id="exr"></div></div>
+<div class="card"><h3>Mashq: birliklarni almashtirish</h3><p id="un" class="big" style="font-size:1.2rem"></p>
+<div class="row"><input type="number" id="una" step="any" placeholder="Javob"><button id="unc">Tekshirish</button><button class="sec" id="unn">Yangi mashq</button></div><div id="unr"></div></div>
+</section>
+
+<section id="s2">
+<div class="card"><h2>3. Ampermetr</h2>
+<p><b>Ampermetr</b> — tok kuchini o‘lchaydigan asbob. Belgisi: aylana ichida <b>A</b> harfi.</p>
+<svg id="d3" viewBox="0 0 360 230"></svg>
+<div id="cap" class="hl"></div>
+<div class="row"><button id="b3s">▶ Boshlash</button><button class="sec" id="b3p">⏸ To‘xtatish</button><button class="sec" id="b3r">↺ Qayta boshlash</button></div></div>
+<div class="card"><h3>Simulyatsiya: zanjirni ulang</h3>
+<svg id="sim" viewBox="0 0 360 230"></svg>
+<div class="row"><button id="tg1">Ulanish: ketma-ket</button><button id="tg2">Qutblar: to‘g‘ri</button><button id="tg3">Kalit: yopiq</button></div>
+<div id="res" class="hl"></div></div>
+<div class="card"><h3>Shkaladan o‘qish</h3>
+<svg id="dial" viewBox="0 0 300 175"></svg>
+<p>Shkala bo‘limi qiymati: <b>0,1 A</b>. Asbob necha amperni ko‘rsatmoqda?</p>
+<div class="row"><input type="number" id="da" step="any" placeholder="A"><button id="dc">Tekshirish</button><button class="sec" id="dn">Yangi</button></div><div id="dr"></div></div>
+</section>
+
+<section id="s3"><div class="card"><h2>Yakuniy test</h2><div id="quiz"></div><p class="big" id="score"></p><button class="sec" id="qr">↺ Qayta topshirish</button></div></section>
+</main>
+<div style="max-width:1100px;margin:14px auto;padding:12px 14px;border:2px solid rgba(128,128,128,.45);border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:18px;line-height:1.4;box-sizing:border-box"><span aria-hidden="true" style="font-size:24px">📺</span><b style="flex:1;min-width:160px">Video dars: Tok kuchi va uni o’lchash</b><a href="https://youtu.be/J4Rz5nYgy84?si=Pn5DGJVnAElgorMI" target="_blank" rel="noopener" style="display:inline-block;background:#1d6fd8;color:#fff;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px">▶ Videoni ochish</a></div>
+<script>
+const $=id=>document.getElementById(id),R=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const names=["1. Tok kuchi","2. Formula","3. Ampermetr","Test"];
+names.forEach((n,i)=>{const b=document.createElement("button");b.className="sec";b.textContent=n;b.onclick=()=>go(i);$("nav").appendChild(b)});
+function go(i){document.querySelectorAll("section").forEach((s,k)=>s.classList.toggle("on",k==i));[...$("nav").children].forEach((b,k)=>b.classList.toggle("on",k==i))}
+go(0);
+$("th").onclick=()=>{const r=document.documentElement,d=matchMedia("(prefers-color-scheme:dark)").matches;const cur=r.dataset.theme||(d?"dark":"light");r.dataset.theme=cur=="dark"?"light":"dark";col()};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+let C={};function col(){C={bg:css("--bg"),tx:css("--tx"),pr:css("--pr"),ac:css("--ac"),mut:css("--mut"),bd:css("--bd")}}col();
+matchMedia("(prefers-color-scheme:dark)").onchange=col;
+const fmt=x=>String(+x.toFixed(4)).replace(".",",");
+
+/* ---- 1-bo'lim ---- */
+const cv=$("c1"),cx=cv.getContext("2d");let run=true,xs=[],hits=[],last=0,I1=2;
+function reset1(){xs=[];for(let x=0;x<800;x+=80)xs.push(x);hits=[];$("cnt").textContent=0}
+reset1();
+$("i1").oninput=e=>{I1=+e.target.value;$("i1v").textContent=I1};
+$("b1s").onclick=()=>run=true;$("b1p").onclick=()=>run=false;$("b1r").onclick=reset1;
+function f1(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;
+ if(run){const v=I1*80;xs=xs.map(x=>{const n=x+v*dt;if(x<400&&n>=400)hits.push(t);return n>=800?n-800:n});}
+ hits=hits.filter(h=>t-h<1000);$("cnt").textContent=hits.length;
+ cx.clearRect(0,0,800,260);cx.fillStyle=C.bd;cx.fillRect(60,90,680,80);
+ cx.fillStyle=C.mut;cx.font="bold 24px sans-serif";cx.fillText("«+»",10,140);cx.fillText("«–»",750,140);
+ cx.strokeStyle=C.ac;cx.setLineDash([8,6]);cx.lineWidth=3;cx.beginPath();cx.moveTo(400,70);cx.lineTo(400,190);cx.stroke();cx.setLineDash([]);
+ cx.fillStyle=C.tx;cx.font="18px sans-serif";cx.fillText("kesim",368,60);cx.fillText("Tok yo‘nalishi: + → –  ➜",260,230);
+ xs.forEach(x=>{if(x<60||x>740)return;cx.fillStyle=C.ac;cx.beginPath();cx.arc(x,130,16,0,7);cx.fill();cx.fillStyle="#fff";cx.font="bold 18px sans-serif";cx.fillText("+",x-6,137)});
+ requestAnimationFrame(f1)}
+requestAnimationFrame(f1);
+
+/* ---- 2-bo'lim ---- */
+let a2=0,run2=false,l2=0;
+function solve(){const q=+$("q").value,t=+$("t").value;if(!(t>0)){$("sol").textContent="t noldan katta bo‘lishi kerak.";return null}
+ const I=q/t;$("sol").innerHTML=`Berilgan: q = ${fmt(q)} C, t = ${fmt(t)} s<br>Formula: I = q / t<br>Yechim: I = ${fmt(q)} / ${fmt(t)} = <b>${fmt(I)} A</b>`;return{q,t}}
+$("calc").onclick=solve;
+$("b2s").onclick=()=>{if(solve()){run2=true;l2=performance.now();requestAnimationFrame(f2)}};
+$("b2p").onclick=()=>run2=false;
+$("b2r").onclick=()=>{run2=false;a2=0;draw2(0,0)};
+function draw2(q,t){$("qa").textContent=fmt(q);$("ta").textContent=fmt(t);const Q=+$("q").value||1;$("bar").style.width=Math.min(100,q/Q*100)+"%"}
+function f2(n){if(!run2)return;const s=solve();const dt=(n-l2)/1000;l2=n;a2+=dt;if(a2>=s.t)a2=s.t,run2=false;draw2(s.q*a2/s.t,a2);if(run2)requestAnimationFrame(f2)}
+let ex;
+function newEx(){const k=R(0,2),I=R(2,9),t=R(2,10),q=I*t;
+ ex=k==0?{s:`q = ${q} C, t = ${t} s. I = ? (A)`,a:I,st:`I = q / t = ${q} / ${t} = ${I} A`}
+ :k==1?{s:`I = ${I} A, t = ${t} s. q = ? (C)`,a:q,st:`q = I · t = ${I} · ${t} = ${q} C`}
+ :{s:`q = ${q} C, I = ${I} A. t = ? (s)`,a:t,st:`t = q / I = ${q} / ${I} = ${t} s`};
+ $("ex").textContent=ex.s;$("exa").value="";$("exr").textContent=""}
+$("exn").onclick=newEx;newEx();
+$("exc").onclick=()=>{const v=+$("exa").value.replace(",",".");$("exr").innerHTML=v==ex.a?'<span class="ok">✔ To‘g‘ri!</span>':`<span class="bad">✘ Noto‘g‘ri.</span> ${ex.st}`};
+let un;
+function newUn(){const k=R(0,3),n=R(1,9)*(k<2?100:1);
+ un=[{s:`${n} mA = ? A`,a:n/1000,st:`1 mA = 0,001 A, demak ${n} · 0,001 = ${fmt(n/1000)} A`},
+ {s:`${n/100} A = ? mA`,a:n*10,st:`1 A = 1000 mA, demak ${n/100} · 1000 = ${n*10} mA`},
+ {s:`${n} kA = ? A`,a:n*1000,st:`1 kA = 1000 A, demak ${n} · 1000 = ${n*1000} A`},
+ {s:`${n*1000} A = ? kA`,a:n,st:`1 kA = 1000 A, demak ${n*1000} : 1000 = ${n} kA`}][k];
+ $("un").textContent=un.s;$("una").value="";$("unr").textContent=""}
+$("unn").onclick=newUn;newUn();
+$("unc").onclick=()=>{const v=+$("una").value.replace(",",".");$("unr").innerHTML=Math.abs(v-un.a)<1e-9?'<span class="ok">✔ To‘g‘ri!</span>':`<span class="bad">✘ Noto‘g‘ri.</span> ${un.st}`};
+
+/* ---- 3-bo'lim ---- */
+function circ(svg,o){ // o:{par,rev,closed,glow,hl}
+ const w=C.tx,a=o.warn?"#c62828":C.ac;let h=`<g stroke="${w}" stroke-width="3" fill="none">
+ <path d="M40 40H${o.closed?300:150}M${o.closed?0:180} 40H300V190H40V40"/>${o.closed?'':`<path d="M150 40L178 22"/>`}</g>`;
+ h+=`<g stroke="${w}" stroke-width="3"><line x1="30" y1="95" x2="50" y2="95"/><line x1="36" y1="115" x2="44" y2="115" stroke-width="6"/></g><text x="55" y="100" fill="${w}" font-size="16">+</text><text x="55" y="122" fill="${w}" font-size="16">–</text><text x="2" y="170" fill="${C.mut}" font-size="12">Manba</text>`;
+ h+=`<circle cx="300" cy="115" r="22" fill="${o.glow?'#ffe066':C.bg}" stroke="${w}" stroke-width="3"/><path d="M288 103L312 127M312 103L288 127" stroke="${w}" stroke-width="2"/><text x="270" y="155" fill="${C.mut}" font-size="12">Lampochka</text>`;
+ const x=o.par?240:170,p=o.rev?["–","+"]:["+","–"];
+ if(o.par){h+=`<path d="M240 40V93M240 137V190" stroke="${w}" stroke-width="3"/>`;var cy=115,L=[232,252]}
+ else{h+=`<rect x="140" y="170" width="60" height="40" fill="${C.bg}"/>`;var cy=190,L=[188,152]}
+ const pl=o.par?[[x,70,p[0]],[x,170,p[1]]]:[[152,176,p[1]],[190,176,p[0]]];
+ h+=`<circle cx="${x}" cy="${cy}" r="22" fill="${C.bg}" stroke="${a}" stroke-width="4"/><text x="${x}" y="${cy+8}" text-anchor="middle" font-size="22" font-weight="700" fill="${a}">A</text>`;
+ if(o.par)h+=`<text x="${x-30}" y="75" fill="${a}" font-size="16" font-weight="700">${p[0]}</text><text x="${x-30}" y="165" fill="${a}" font-size="16" font-weight="700">${p[1]}</text>`;
+ else h+=`<text x="${x-34}" y="${cy-2}" fill="${a}" font-size="16" font-weight="700">${p[1]}</text><text x="${x+24}" y="${cy-2}" fill="${a}" font-size="16" font-weight="700">${p[0]}</text>`;
+ svg.innerHTML=h}
+const steps=[
+ [{par:0,closed:1,glow:1},"Ampermetrning belgisi — aylanada «A» harfi. Asbobda «+» va «–» qutblar bor."],
+ [{par:0,closed:1,glow:1},"Ampermetr o‘lchanayotgan tok o‘tadigan joyga KETMA-KET ulanadi (zanjirni uzib, orasiga qo‘yiladi)."],
+ [{par:0,closed:1,glow:1},"«+» qutb manbaning «+» tomoniga, «–» qutb «–» tomoniga qarab ulanadi. Aks holda mili teskari og‘adi."],
+ [{par:1,closed:1,warn:1},"❌ Parallel ulash MUMKIN EMAS! Ampermetrning qarshiligi juda kichik, katta tok o‘tib, qisqa tutashuv bo‘ladi va asbob kuyadi."],
+ [{par:0,closed:1,glow:1},"Shkala bo‘limi qiymati: eng yaqin ikki raqam ayirmasini orasidagi bo‘laklar soniga bo‘ling. Masalan, (1 – 0) A : 10 = 0,1 A."]];
+let si=0,tm=null;
+function show(){circ($("d3"),steps[si][0]);$("cap").textContent=(si+1)+"/"+steps.length+" — "+steps[si][1]}
+function start3(){if(tm)return;tm=setInterval(()=>{si=(si+1)%steps.length;show()},3500)}
+$("b3s").onclick=start3;$("b3p").onclick=()=>{clearInterval(tm);tm=null};$("b3r").onclick=()=>{clearInterval(tm);tm=null;si=0;show();start3()};show();
+let S={par:0,rev:0,closed:1};
+function sim(){let m,c;
+ if(S.par){m="⚠ Qisqa tutashuv! Ampermetr lampochkaga PARALLEL ulangan. Uning qarshiligi juda kichik, shuning uchun katta tok o‘tadi va asbob kuyadi. Ampermetr faqat KETMA-KET ulanadi.";c="bad"}
+ else if(!S.closed){m="Kalit ochiq — zanjir uzilgan, tok yo‘q. Ampermetr 0 A ko‘rsatadi. Kalitni yoping.";c="mut"}
+ else if(S.rev){m="Qutblar teskari ulangan: asbob mili noldan chapga og‘adi va egilib qolishi mumkin. «+» ni manbaning «+» tomoniga ulang.";c="bad"}
+ else{m="✔ To‘g‘ri ulangan! Ampermetr ketma-ket, qutblar to‘g‘ri. Lampochka yonadi, asbob tok kuchini ko‘rsatadi: I = 0,5 A.";c="ok"}
+ $("res").innerHTML=`<span class="${c}">${m}</span>`;
+ circ($("sim"),{par:S.par,rev:S.rev,closed:S.closed,glow:!S.par&&S.closed&&!S.rev,warn:S.par});
+ $("tg1").textContent="Ulanish: "+(S.par?"parallel":"ketma-ket");$("tg2").textContent="Qutblar: "+(S.rev?"teskari":"to‘g‘ri");$("tg3").textContent="Kalit: "+(S.closed?"yopiq":"ochiq")}
+$("tg1").onclick=()=>{S.par^=1;sim()};$("tg2").onclick=()=>{S.rev^=1;sim()};$("tg3").onclick=()=>{S.closed^=1;sim()};sim();
+let dv;
+function dial(){dv=R(1,19)/10;let h=`<path d="M30 150A120 120 0 0 1 270 150" fill="none" stroke="${C.tx}" stroke-width="3"/>`;
+ for(let k=0;k<=20;k++){const g=Math.PI*(1-k/20),L=k%5==0?16:9,x1=150+120*Math.cos(g),y1=150-120*Math.sin(g);
+ h+=`<line x1="${x1}" y1="${y1}" x2="${150+(120-L)*Math.cos(g)}" y2="${150-(120-L)*Math.sin(g)}" stroke="${C.tx}" stroke-width="2"/>`;
+ if(k%5==0)h+=`<text x="${150+88*Math.cos(g)}" y="${150-88*Math.sin(g)+5}" text-anchor="middle" font-size="14" fill="${C.tx}">${k/10}</text>`}
+ const g=Math.PI*(1-dv/2);h+=`<line x1="150" y1="150" x2="${150+105*Math.cos(g)}" y2="${150-105*Math.sin(g)}" stroke="${C.ac}" stroke-width="4"/><circle cx="150" cy="150" r="7" fill="${C.ac}"/><text x="150" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="${C.pr}">A</text>`;
+ $("dial").innerHTML=h;$("da").value="";$("dr").textContent=""}
+$("dn").onclick=dial;dial();
+$("dc").onclick=()=>{const v=+$("da").value.replace(",",".");$("dr").innerHTML=Math.abs(v-dv)<1e-9?'<span class="ok">✔ To‘g‘ri!</span>':`<span class="bad">✘ Noto‘g‘ri.</span> To‘g‘ri javob: ${fmt(dv)} A (har bir bo‘lak 0,1 A).`};
+new MutationObserver(()=>{}).observe(document.documentElement,{attributes:true});
+$("th").addEventListener("click",()=>{dial();show();sim()});
+
+/* ---- Test ---- */
+const Q=[
+ {q:"Tok kuchi nima?",o:["Kesimdan 1 s da o‘tgan zaryad miqdori","Zanjirdagi lampochkalar soni","Manbaning o‘lchami"],a:0,e:"Tok kuchi — kesimdan 1 sekundda o‘tgan zaryad miqdori."},
+ {q:"q = 12 C, t = 4 s bo‘lsa, tok kuchi qancha?",o:["48 A","3 A","8 A"],a:1,e:"I = q / t = 12 / 4 = 3 A."},
+ {q:"2500 mA necha amper?",o:["2,5 A","25 A","2500 A"],a:0,e:"1 mA = 0,001 A, shuning uchun 2500 mA = 2,5 A."},
+ {q:"Ampermetr o‘lchanayotgan zanjirga parallel ulanadi.",t:1,a:false,e:"Noto‘g‘ri tasdiq: ampermetr faqat ketma-ket ulanadi. Parallel ulansa qisqa tutashuv bo‘ladi."},
+ {q:"Shartli ravishda tok manbaning «+» qutbidan «–» qutbiga yo‘nalgan deb olinadi.",t:1,a:true,e:"Bu to‘g‘ri tasdiq. (Metallarda haqiqatda elektronlar teskari harakatlanadi.)"}];
+let pts=0,done=0;
+function quiz(){pts=0;done=0;$("score").textContent="";const z=$("quiz");z.innerHTML="";
+ Q.forEach((it,i)=>{const d=document.createElement("div");d.className="card";d.innerHTML=`<b>${i+1}. ${it.q}</b>`;
+ const opts=it.t?["To‘g‘ri","Noto‘g‘ri"]:it.o;const ans=it.t?(it.a?0:1):it.a;const fb=document.createElement("div");
+ opts.forEach((t,k)=>{const b=document.createElement("button");b.className="opt";b.textContent=t;b.onclick=()=>{
+  if(d.dataset.d)return;d.dataset.d=1;done++;const ok=k==ans;if(ok)pts++;
+  fb.innerHTML=ok?'<span class="ok">✔ To‘g‘ri!</span>':`<span class="bad">✘ Noto‘g‘ri.</span> ${it.e}`;
+  if(done==Q.length)$("score").textContent=`Natija: ${pts} / ${Q.length}`};d.appendChild(b)});
+ d.appendChild(fb);z.appendChild(d)})}
+$("qr").onclick=quiz;quiz();
+</script><div id="xtra"></div><script>window.XD={"s": 9783, "w": [["AMPER", "Tok kuchi birligi"], ["AMPERMETR", "Tok kuchini o'lchash asbobi"], ["KETMA-KET", "Ampermetr zanjirga shunday ulanadi"], ["ZARYAD", "I = q/t formulasidagi q"], ["VAQT", "I = q/t formulasidagi t"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

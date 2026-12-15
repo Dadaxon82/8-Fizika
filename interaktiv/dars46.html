@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><title>Elektroliz. Faradeyning 1-qonuni</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f4f7fb;--card:#fff;--tx:#17233a;--mu:#5a6a85;--ac:#2563eb;--ac2:#f59e0b;--ok:#16a34a;--no:#dc2626;--bd:#d7e0ee}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1729;--card:#18233b;--tx:#e8eefb;--mu:#9fb0cf;--ac:#60a5fa;--ac2:#fbbf24;--bd:#2b3b5c}}
+:root[data-theme="dark"]{--bg:#0f1729;--card:#18233b;--tx:#e8eefb;--mu:#9fb0cf;--ac:#60a5fa;--ac2:#fbbf24;--bd:#2b3b5c}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:18px 14px 6px;text-align:center}h1{margin:0;font-size:1.4rem}header p{margin:4px 0 0;color:var(--mu);font-size:.9rem}
+nav{display:flex;gap:6px;padding:10px 12px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;overflow-x:auto}
+nav button{flex:1;min-width:84px;padding:9px 6px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;font-weight:600;font-size:.85rem;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+main{max-width:860px;margin:0 auto;padding:0 12px 24px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;margin:12px 0}
+h2{font-size:1.15rem;margin:0 0 8px}h3{font-size:1rem;margin:0 0 6px;color:var(--ac)}
+.def{border-left:4px solid var(--ac2);padding-left:10px;margin:6px 0}
+b.t{color:var(--ac)}
+canvas{width:100%;height:auto;border-radius:12px;display:block;background:#e8f1fb}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.row label{display:flex;flex-direction:column;font-size:.85rem;color:var(--mu);flex:1;min-width:140px}
+input[type=range]{width:100%}select{padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:1rem}
+.btn{padding:9px 14px;border:0;border-radius:10px;background:var(--ac);color:#fff;font-weight:600;cursor:pointer;font-size:.9rem}
+.btn.g{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.out{background:var(--bg);border-radius:10px;padding:8px 10px;font-weight:600;margin-top:6px}
+.formula{font-size:1.5rem;text-align:center;font-weight:700;color:var(--ac);margin:8px 0}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media(max-width:560px){.g2{grid-template-columns:1fr}}
+.q{margin:10px 0}.q p{margin:0 0 6px;font-weight:600}
+.q button{display:block;width:100%;text-align:left;margin:4px 0;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:.92rem;cursor:pointer}
+.q button.r{background:var(--ok);color:#fff;border-color:var(--ok)}.q button.w{background:var(--no);color:#fff;border-color:var(--no)}
+.fb{font-size:.85rem;color:var(--mu);min-height:1em}
+.bar{height:14px;border-radius:7px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac2)}
+.pn{display:flex;justify-content:space-between;margin:14px 0}
+.leg{font-size:.8rem;color:var(--mu)}
+</style></head><body>
+<header><h1>⚡ Elektroliz. Faradeyning 1-qonuni</h1><p>8-sinf fizika · interaktiv dars</p></header>
+<nav id="nav"><button class="on">1. Elektroliz</button><button>2. Faradey qonuni</button><button>3. Qo'llanilishi</button><button>4. Xulosa · Test</button></nav>
+<main>
+
+<section id="s1" class="on">
+<div class="card"><h2>Elektroliz nima?</h2>
+<p><b class="t">Elektrolit</b> — tarkibida erkin ionlar bo'lgan, tok o'tkazadigan suyuqlik (masalan, mis kuporosi CuSO₄ eritmasi). Suvga tushganda modda <b class="t">dissotsiatsiyalanadi</b> (ionlarga ajraladi): CuSO₄ → Cu²⁺ + SO₄²⁻.</p>
+<p><b class="t">Ion</b> — zaryadlangan atom yoki atomlar guruhi. <b class="t">Katod</b> — manbaning manfiy (−) qutbiga ulangan elektrod, <b class="t">anod</b> — musbat (+) qutbiga ulangan elektrod.</p>
+<div class="def"><b>Elektroliz</b> — elektrolitdan tok o'tganda elektrodlarda modda ajralib chiqish hodisasi. Musbat ionlar katodga, manfiy ionlar anodga harakatlanadi. Katodda Cu²⁺ ionlari elektron olib, sof mis (Cu) bo'lib o'tiradi.</div></div>
+<div class="card"><h3>Animatsiya va simulyatsiya</h3>
+<canvas id="c1" width="640" height="300"></canvas>
+<div class="row"><button class="btn" id="pw">Tokni yoqish</button><label>Kuchlanish U: <span id="uv">6</span> V<input type="range" id="u" min="1" max="12" value="6"></label><button class="btn g" id="r1">Qayta boshlash</button></div>
+<div class="out" id="o1"></div>
+<div class="leg">🟠 Cu²⁺ (musbat ion) · 🔵 SO₄²⁻ (manfiy ion). Kuchlanish ortsa, ionlar tezroq harakatlanadi va tok kuchi ortadi.</div></div>
+<div class="card"><h3>Nazorat savollari</h3><div id="q1"></div></div>
+</section>
+
+<section id="s2">
+<div class="card"><h2>Faradeyning 1-qonuni</h2>
+<p>Katodda ajralgan modda massasi elektrolitdan o'tgan <b class="t">zaryad miqdori</b> q ga to'g'ri proporsional.</p>
+<div class="formula">m = k·q = k·I·t</div>
+<p>m — massa (kg), I — tok kuchi (A), t — vaqt (s), q = I·t — zaryad (Kl). <b class="t">k</b> — <b class="t">elektrokimyoviy ekvivalent</b> (kg/Kl): 1 Kl zaryad o'tganda ajralgan modda massasi. Har bir modda uchun k o'z qiymatiga ega.</p></div>
+<div class="card"><h3>Simulyatsiya</h3>
+<div class="row"><label>Modda<select id="mat"><option value="0.329">Mis (Cu)</option><option value="1.118">Kumush (Ag)</option><option value="0.304">Nikel (Ni)</option><option value="0.338">Rux (Zn)</option></select></label>
+<label>Tok kuchi I: <span id="Iv">2</span> A<input type="range" id="I" min="0.5" max="10" step="0.5" value="2"></label>
+<label>Vaqt t: <span id="tv">1800</span> s<input type="range" id="t" min="60" max="3600" step="60" value="1800"></label></div>
+<div class="row"><button class="btn" id="play">▶ Jarayonni ko'rsatish</button><button class="btn g" id="r2">Qayta boshlash</button></div>
+<div class="bar"><i id="bar"></i></div>
+<div class="out" id="o2"></div>
+<div class="g2" style="margin-top:8px"><canvas id="c2a" width="320" height="220"></canvas><canvas id="c2b" width="320" height="220"></canvas></div></div>
+<div class="card"><h3>Masala namunalari</h3>
+<p><b>1-masala.</b> Mis kuporosi eritmasidan I = 2 A tok 30 min o'tdi. Katodda qancha mis ajraladi? (k = 0,329·10⁻⁶ kg/Kl)<br>
+<i>Yechim:</i> t = 30·60 = 1800 s; m = k·I·t = 0,329·10⁻⁶ · 2 · 1800 ≈ 1,18·10⁻³ kg ≈ 1,18 g.</p>
+<p><b>2-masala.</b> Elektrolizda 1000 Kl zaryad o'tganda katodda 1,118 g kumush ajraldi. k ni toping.<br>
+<i>Yechim:</i> m = 1,118·10⁻³ kg; k = m/q = 1,118·10⁻³ / 1000 = 1,118·10⁻⁶ kg/Kl.</p></div>
+<div class="card"><h3>Nazorat savollari</h3><div id="q2"></div></div>
+</section>
+
+<section id="s3">
+<div class="card"><h2>Elektrolizning qo'llanilishi</h2>
+<p>Jarayonni tanlang — sxema va izoh o'zgaradi. Pastdagi simulyatsiyada tok va vaqt orqali qoplama qalinligini boshqaring (buyum sirti 100 cm² deb olingan).</p>
+<div class="row"><label>Jarayon<select id="ps"><option>Galvanostegiya (nikel bilan qoplash)</option><option>Galvanoplastika (nusxa olish)</option><option>Rafinirlash (misni tozalash)</option><option>Alyuminiy olish</option></select></label></div>
+<canvas id="c3" width="640" height="300"></canvas>
+<div class="out" id="ptx"></div>
+<div class="row"><label>Tok kuchi I: <span id="I3v">2</span> A<input type="range" id="I3" min="0.5" max="10" step="0.5" value="2"></label>
+<label>Vaqt t: <span id="t3v">1800</span> s<input type="range" id="t3" min="60" max="7200" step="60" value="1800"></label><button class="btn g" id="r3">Qayta boshlash</button></div>
+<div class="out" id="o3"></div>
+<div class="leg">Qalinlik: d = m/(ρ·S) = k·I·t/(ρ·S). ρ — zichlik, S — sirt yuzi.</div></div>
+<div class="card"><h3>Hayotiy ahamiyati va xavfsizlik</h3>
+<p>• <b>Galvanostegiya</b> — buyumni zanglashdan saqlash va chiroyli ko'rinish uchun nikel, xrom bilan qoplash.<br>
+• <b>Galvanoplastika</b> — relyefli buyumlardan aniq metall nusxa olish (haykal, matritsa).<br>
+• <b>Rafinirlash</b> — texnik misni elektroliz bilan sof holga keltirish; elektr simlari uchun zarur.<br>
+• <b>Alyuminiy</b> Al₂O₃ eritmasini elektroliz qilib olinadi.</p>
+<p><b>Xavfsizlik:</b> eritmalar zaharli va kuydiruvchi — qo'lqop va ko'zoynak taqing; ishlatilgan eritmani suv havzalariga to'kmang (atrof-muhitni ifloslaydi); ho'l qo'l bilan elektr jihozlarga tegmang, kattalar nazoratida ishlang.</p></div>
+<div class="card"><h3>Nazorat savollari</h3><div id="q3"></div></div>
+</section>
+
+<section id="s4">
+<div class="card"><h2>Qisqa xulosa</h2>
+<p>• Elektroliz — elektrolitdan tok o'tganda elektrodlarda modda ajralishi.<br>• Kationlar katodga (−), anionlar anodga (+) boradi.<br>• Faradey 1-qonuni: m = k·I·t, k — elektrokimyoviy ekvivalent (kg/Kl).<br>• Qo'llanish: galvanostegiya, galvanoplastika, rafinirlash, alyuminiy olish.</p></div>
+<div class="card"><h3>Yakuniy test (5 ta savol)</h3><div id="q4"></div><div class="out" id="score">Natija: 0 / 5</div><button class="btn g" id="r4" style="margin-top:8px">Qayta boshlash</button></div>
+</section>
+<div class="pn"><button class="btn g" id="prev">← Oldingi</button><button class="btn" id="next">Keyingi →</button></div>
+</main>
+<script>
+const $=id=>document.getElementById(id),cx=id=>$(id).getContext('2d');
+let cur=1;
+const tabs=[...document.querySelectorAll('#nav button')];
+function go(n){cur=n;tabs.forEach((b,i)=>b.classList.toggle('on',i==n-1));[1,2,3,4].forEach(i=>$('s'+i).classList.toggle('on',i==n));$('prev').style.visibility=n==1?'hidden':'visible';$('next').style.visibility=n==4?'hidden':'visible';scrollTo(0,0)}
+tabs.forEach((b,i)=>b.onclick=()=>go(i+1));$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+/* ---- 1-bo'lim ---- */
+const C1=cx('c1');let on=false,dep=0,ions=[];
+function spawn(k){return{k,x:150+Math.random()*340,y:90+Math.random()*180}}
+function init1(){on=false;dep=0;$('pw').textContent='Tokni yoqish';ions=[];for(let i=0;i<18;i++){ions.push(spawn(1));ions.push(spawn(-1))}}
+function d1(){const c=C1,U=+$('u').value;c.clearRect(0,0,640,300);
+c.fillStyle='#bcd9f5';c.fillRect(100,70,440,210);c.strokeStyle='#44546a';c.lineWidth=3;c.strokeRect(100,70,440,210);
+c.fillStyle='#6b7280';c.fillRect(118,40,18,200);c.fillRect(504,40,18,200);
+c.fillStyle='#d97706';c.fillRect(136,60,Math.min(dep,22),160);
+c.fillStyle='#17233a';c.font='bold 13px sans-serif';c.fillText('Katod (−)',92,30);c.fillText('Anod (+)',478,30);
+c.fillStyle=on?'#16a34a':'#9ca3af';c.fillRect(250,12,140,26);c.fillStyle='#fff';c.fillText(on?'Tok manbasi: yoniq':'Tok manbasi: o\'chiq',258,30);
+const v=on?U*0.35:0;
+for(const p of ions){p.x+=(Math.random()-.5)*3-(p.k)*v;p.y+=(Math.random()-.5)*3;p.y=Math.max(85,Math.min(265,p.y));
+if(p.x<140&&p.k==1){dep+=on?0.12:0;Object.assign(p,spawn(1),{x:490})}
+if(p.x>500&&p.k==-1){Object.assign(p,spawn(-1),{x:150})}
+p.x=Math.max(140,Math.min(500,p.x));
+c.beginPath();c.arc(p.x,p.y,10,0,7);c.fillStyle=p.k==1?'#f59e0b':'#3b82f6';c.fill();c.fillStyle='#fff';c.font='bold 9px sans-serif';c.fillText(p.k==1?'2+':'2−',p.x-6,p.y+3)}
+$('o1').textContent=on?`U = ${U} V, tok kuchi I ≈ ${(U*0.25).toFixed(1)} A · Katodda mis qatlami: ${dep.toFixed(1)} birlik`:'Tok o\'chiq: ionlar tartibsiz harakat qilmoqda, elektrodlarda o\'zgarish yo\'q.'}
+$('pw').onclick=()=>{on=!on;$('pw').textContent=on?'Tokni o\'chirish':'Tokni yoqish'};
+$('u').oninput=()=>$('uv').textContent=$('u').value;
+$('r1').onclick=()=>{init1();$('u').value=6;$('uv').textContent=6};init1();
+/* ---- 2-bo'lim ---- */
+let tt=null,playing=false;
+const nm=()=>$('mat').options[$('mat').selectedIndex].text;
+function graph(id,xmax,xl,fx,xs){const c=cx(id),W=320,H=220,k=+$('mat').value*1e-6,I=+$('I').value;
+c.clearRect(0,0,W,H);c.fillStyle='#fff';c.fillRect(0,0,W,H);c.strokeStyle='#44546a';c.lineWidth=1.5;c.beginPath();c.moveTo(40,10);c.lineTo(40,185);c.lineTo(310,185);c.stroke();
+const mmax=k*I*3600*1000;c.fillStyle='#17233a';c.font='11px sans-serif';
+c.fillText('m, g',4,14);c.fillText(xl,230,208);c.fillText('0',32,198);c.fillText(xmax.toFixed(0),284,198);c.fillText(mmax.toFixed(2),4,40);
+c.strokeStyle='#2563eb';c.lineWidth=2.5;c.beginPath();c.moveTo(40,185);c.lineTo(300,40+(0));c.stroke();
+const T=tt==null?+$('t').value:tt,px=40+260*T/3600,py=185-145*T/3600;
+c.fillStyle='#f59e0b';c.beginPath();c.arc(px,py,6,0,7);c.fill();return}
+function d2(){const k=+$('mat').value*1e-6,I=+$('I').value,t=+$('t').value;
+if(playing){tt+=t/200;if(tt>=t){tt=t;playing=false}}
+const T=tt==null?t:tt,q=I*T,m=k*q*1000;
+$('Iv').textContent=I;$('tv').textContent=t;
+$('o2').innerHTML=`${nm()}: k = ${(k*1e6).toFixed(3)}·10⁻⁶ kg/Kl · q = I·t = ${q.toFixed(0)} Kl · <b>m = ${m.toFixed(3)} g</b> (${(m/1000).toExponential(2)} kg)`;
+$('bar').firstElementChild.style.width=Math.min(100,m/(k*10*3600*1000)*100)+'%';
+graph('c2a',3600,'t, s');graph('c2b',3600*I,'q, Kl')}
+function r2(){tt=null;playing=false}
+['mat','I','t'].forEach(i=>$(i).oninput=r2);
+$('play').onclick=()=>{tt=0;playing=true};
+$('r2').onclick=()=>{$('mat').selectedIndex=0;$('I').value=2;$('t').value=1800;r2()};
+/* ---- 3-bo'lim ---- */
+const P=[
+{n:'Galvanostegiya',an:'Ni anod',ca:'Buyum (katod)',el:'NiSO₄ eritmasi',k:.304,rho:8900,tx:'Buyum katod bo\'ladi; nikel anoddan erib, buyum sirtiga qoplanadi.'},
+{n:'Galvanoplastika',an:'Cu anod',ca:'Matritsa (katod)',el:'CuSO₄ eritmasi',k:.329,rho:8960,tx:'Matritsa katodda qalin mis qatlami bilan qoplanadi, so\'ng nusxa ajratib olinadi.'},
+{n:'Rafinirlash',an:'Texnik mis (anod)',ca:'Sof mis (katod)',el:'CuSO₄ eritmasi',k:.329,rho:8960,tx:'Anod eriydi, sof mis katodda cho\'kadi, aralashmalar vannaning tagiga cho\'kadi.'},
+{n:'Alyuminiy',an:'Grafit anod',ca:'Vanna tubi (katod)',el:'Al₂O₃ erigan kriolitda',k:.093,rho:2700,tx:'Erigan eritmada Al³⁺ ionlari katodda alyuminiy bo\'lib ajraladi.'}];
+const C3=cx('c3');let pts=[];
+function init3(){pts=[];for(let i=0;i<24;i++)pts.push({x:150+Math.random()*340,y:90+Math.random()*180})}
+function d3(){const p=P[$('ps').selectedIndex],I=+$('I3').value,t=+$('t3').value,S=0.01,m=p.k*1e-6*I*t,d=m/(p.rho*S)*1e6,c=C3;
+c.clearRect(0,0,640,300);c.fillStyle='#bcd9f5';c.fillRect(100,70,440,210);c.strokeStyle='#44546a';c.lineWidth=3;c.strokeRect(100,70,440,210);
+c.fillStyle='#6b7280';c.fillRect(150,45,22,170);c.fillStyle='#9ca3af';c.fillRect(470,45,22,170);
+const th=Math.min(26,d/6);c.fillStyle='#d97706';c.fillRect(172,45,th,170);
+c.fillStyle='#17233a';c.font='bold 12px sans-serif';c.fillText(p.ca+' (−)',90,30);c.fillText(p.an+' (+)',400,30);c.fillText(p.el,230,295);
+for(const q of pts){q.x-=1.4;q.y+=(Math.random()-.5)*2;if(q.x<175+th){q.x=465;q.y=90+Math.random()*170}
+c.beginPath();c.arc(q.x,q.y,6,0,7);c.fillStyle='#f59e0b';c.fill()}
+$('ps').onchange=()=>{$('ptx').textContent=p.tx};$('ptx').textContent=p.tx;
+$('I3v').textContent=I;$('t3v').textContent=t;
+$('o3').innerHTML=`m = k·I·t = ${(m*1000).toFixed(2)} g · qoplama qalinligi <b>d ≈ ${d.toFixed(1)} µm</b> (1 µm = 10⁻⁶ m)`}
+$('r3').onclick=()=>{$('I3').value=2;$('t3').value=1800;$('ps').selectedIndex=0;init3()};init3();
+/* ---- testlar ---- */
+const Q={q1:[["Elektrolitda katodga qaysi ionlar harakatlanadi?",["Musbat ionlar","Manfiy ionlar","Neytral atomlar"],0],["Kuchlanish oshirilsa, ionlar tezligi...",["kamayadi","o'zgarmaydi","ortadi"],2],["Katod tok manbasining qaysi qutbiga ulanadi?",["Musbat (+)","Manfiy (−)","Hech qaysi"],1]],
+q2:[["Faradey 1-qonuni formulasi qaysi?",["m = k·I·t","m = I/(k·t)","m = k/q"],0],["k ning birligi qaysi?",["A/s","kg/Kl","Kl/kg"],1],["Tok kuchi 2 marta ortsa (t o'zgarmas), massa...",["2 marta ortadi","o'zgarmaydi","2 marta kamayadi"],0]],
+q3:[["Buyumni nikel bilan qoplash qanday ataladi?",["Galvanostegiya","Rafinirlash","Galvanoplastika"],0],["Relyefli buyumdan metall nusxa olish:",["Rafinirlash","Galvanoplastika","Payvandlash"],1],["Elektroliz bilan ishlashda nima muhim?",["Qo'lqop va ko'zoynak taqish","Ho'l qo'l bilan ishlash","Eritmani kanalizatsiyaga to'kish"],0]],
+q4:[["Elektroliz nima?",["Tokning issiqlik ta'siri","Elektrolitdan tok o'tganda elektrodlarda modda ajralishi","Jismlarning ishqalanib zaryadlanishi"],1],["Anodda qaysi ionlar to'planadi?",["Kationlar","Anionlar","Elektronlar"],1],["I = 5 A, t = 100 s bo'lsa, q = ?",["20 Kl","105 Kl","500 Kl"],2],["k = 0,3·10⁻⁶ kg/Kl, q = 1000 Kl bo'lsa, m = ?",["0,3 g","3 g","0,03 g"],0],["Alyuminiy qanday olinadi?",["Al₂O₃ eritmasini elektroliz qilib","Suvni qaynatib","Mis bilan qotishtirib"],0]]};
+let score=0,done={};
+function mk(id){const box=$(id);box.innerHTML='';if(id=='q4'){score=0;done={};$('score').textContent='Natija: 0 / 5'}
+Q[id].forEach((q,qi)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<p>${qi+1}. ${q[0]}</p>`;const fb=document.createElement('div');fb.className='fb';
+q[1].forEach((o,oi)=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{if(d.dataset.d)return;d.dataset.d=1;const ok=oi==q[2];b.classList.add(ok?'r':'w');
+if(!ok)d.querySelectorAll('button')[q[2]].classList.add('r');fb.textContent=ok?'✅ To\'g\'ri!':'❌ Noto\'g\'ri. To\'g\'ri javob: '+q[1][q[2]];
+if(id=='q4'&&ok){score++;$('score').textContent='Natija: '+score+' / 5'}};d.appendChild(b)});d.appendChild(fb);box.appendChild(d)})}
+['q1','q2','q3','q4'].forEach(mk);$('r4').onclick=()=>mk('q4');
+go(1);
+(function loop(){if(cur==1)d1();if(cur==2)d2();if(cur==3)d3();requestAnimationFrame(loop)})();
+</script><div id="xtra"></div><script>window.XD={"s": 25415, "w": [["ELEKTROLIZ", "Tok ta'sirida modda ajralish jarayoni"], ["KATOD", "Manfiy elektrod"], ["ANOD", "Musbat elektrod"], ["FARADEY", "Elektroliz qonunlari muallifi"], ["MASSA", "Ajralgan moddaning ... si zaryadga proporsional"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

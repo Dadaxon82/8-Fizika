@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gazlarda elektr toki</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f7fb;--fg:#1d2433;--card:#fff;--bd:#d9deea;--ac:#2f6fed;--cv:#eef1f8;--ok:#1b9e5a;--no:#d62839}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10131a;--fg:#e6e9f2;--card:#1a1f2b;--bd:#2d3548;--cv:#0c0f15}}
+:root[data-theme=dark]{--bg:#10131a;--fg:#e6e9f2;--card:#1a1f2b;--bd:#2d3548;--cv:#0c0f15}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:14px}
+h1{font-size:1.4rem;margin:.2em 0}h2{font-size:1.1rem;margin:.2em 0 .4em}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin:10px 0}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button{font:inherit;border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:10px;padding:8px 12px;cursor:pointer}
+button.on,button.pri{background:var(--ac);color:#fff;border-color:var(--ac)}
+nav button{flex:1;min-width:100px}
+canvas{width:100%;height:auto;border-radius:10px;background:var(--cv);display:block}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.lg span{display:inline-flex;align-items:center;gap:4px;margin-right:12px;font-size:.88rem}
+.lg i{width:12px;height:12px;border-radius:50%;display:inline-block}
+label{display:block;font-size:.92rem;flex:1;min-width:200px}input[type=range]{width:100%}
+.ro{font-size:1.15rem}.ro b{color:var(--ac)}
+.q{margin:8px 0}.q button{display:block;width:100%;text-align:left;margin:4px 0}
+.q button.ok{border-color:var(--ok);background:rgba(27,158,90,.2)}.q button.no{border-color:var(--no);background:rgba(214,40,57,.2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.warn{border-left:4px solid #f4a261}
+section{display:none}section.show{display:block}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+</style></head><body><main>
+<h1>⚡ Gazlarda elektr toki</h1>
+<p style="margin:0">8-sinf fizika · interaktiv darslik</p>
+<nav id="tabs"></nav>
+<section id="s0"></section><section id="s1"></section><section id="s2"></section>
+</main>
+<script>
+const $=(s,r=document)=>r.querySelector(s),R=Math.random,col={e:'#2f6fed',i:'#e5383b',a:'#8d99ae'};
+const run=[true,true,true];let cur=0,T=0;
+const LEG='<div class="lg"><span><i style="background:#2f6fed"></i>Elektron (−)</span><span><i style="background:#e5383b"></i>Musbat ion (+)</span><span><i style="background:#8d99ae"></i>Neytral atom</span></div>';
+const BTN=n=>`<div class="row"><button class="pri" onclick="run[${n}]=true">▶ Boshlash</button><button onclick="run[${n}]=false">⏸ To‘xtatish</button><button onclick="reset(${n})">↺ Qayta boshlash</button></div>`;
+const QZ=[[
+ ['Oddiy sharoitda gaz qanday modda?',['O‘tkazgich','Dielektrik','Yarimo‘tkazgich'],1],
+ ['Gazda tok hosil bo‘lishi uchun nima kerak?',['Faqat elektr maydon','Erkin zaryadli zarralar va elektr maydon','Faqat yuqori bosim'],1],
+ ['Ionlovchi ta’sir o‘chirilsa, tok nima bo‘ladi?',['Ortadi','O‘zgarmaydi','Rekombinatsiya tufayli to‘xtaydi'],2]],[
+ ['Gazlarda tok tashuvchilar qaysilar?',['Faqat elektronlar','Elektronlar va musbat ionlar','Faqat neytral atomlar'],1],
+ ['Elektronlar qaysi elektrodga harakatlanadi?',['Anodga (+)','Katodga (−)','Hech qaysisiga'],0],
+ ['Zarbali ionlanishda nima sodir bo‘ladi?',['Elektron atom bilan to‘qnashib, yangi ion va elektron hosil qiladi','Ionlar yo‘qoladi','Tok kamayadi'],0]],[
+ ['Mustaqil razryad uchun tashqi ionlovchi:',['Doim kerak','Kerak emas','Faqat kunduzi kerak'],1],
+ ['Lyuminessent lampa va neon reklamada qaysi razryad?',['Yaltiroq','Uchqunli','Toj'],0],
+ ['Payvandlash va projektorda qaysi razryad?',['Toj','Yoy','Uchqunli'],1]]];
+const QH=n=>'<div class="card"><h2>✅ Mustahkamlash</h2>'+QZ[n].map((q,i)=>`<div class="q"><b>${i+1}. ${q[0]}</b>`+q[1].map((o,j)=>`<button onclick="ans(this,${n},${i},${j})">${o}</button>`).join('')+'</div>').join('')+'</div>';
+function ans(b,n,i,j){const ok=QZ[n][i][2]==j;b.classList.add(ok?'ok':'no');b.textContent+=ok?' ✔ To‘g‘ri!':' ✘ Qayta urinib ko‘ring'}
+// ---- HTML
+$('#tabs').innerHTML=['1. Tushuncha va shartlar','2. Ionlanish mexanizmi','3. Razryad turlari'].map((t,i)=>`<button onclick="tab(${i})">${t}</button>`).join('');
+$('#s0').innerHTML=`<div class="card"><h2>Gazlarda elektr toki haqida tushuncha</h2>
+<p>Oddiy sharoitda gaz <b>neytral atom va molekulalardan</b> iborat, unda erkin zaryadlar yo‘q — shuning uchun gaz <b>dielektrik</b> bo‘ladi va tok o‘tmaydi (ampermetr 0 ni ko‘rsatadi).</p>
+<p><b>Tok hosil bo‘lish shartlari:</b> 1) gazda erkin zaryadli zarralar (ionlar, elektronlar) bo‘lishi; 2) elektrodlar orasida elektr maydon mavjud bo‘lishi.</p></div>
+<div class="card"><canvas id="c0" width="640" height="300"></canvas>${LEG}${BTN(0)}
+<div class="row"><button id="ib" class="pri" onclick="ion1=!ion1;this.textContent=ion1?'☢ Ionlovchini o‘chirish':'☢ Ionlovchini yoqish'">☢ Ionlovchini yoqish</button>
+<span class="ro">Tok kuchi: <b id="r0">0.0</b> A·10⁻³ (mA)</span></div>
+<p style="margin:0;font-size:.9rem">Ionlovchi (masalan, ultrabinafsha nur) yoqilganda neytral atomlardan ion va elektron hosil bo‘ladi — tok paydo bo‘ladi. O‘chirilganda zaryadlar elektrodlarga yetib boradi yoki rekombinatsiyalanadi, tok to‘xtaydi. Kuchlanish: U = 500 V.</p></div>${QH(0)}`;
+$('#s1').innerHTML=`<div class="card"><h2>Gazlarning ionlanishi va tok o‘tkazish mexanizmi</h2>
+<p><b>Ionlanish</b> — neytral atomdan elektron ajralib, <span style="color:#e5383b">musbat ion</span> va <span style="color:#2f6fed">erkin elektron</span> hosil bo‘lishi. Sabablari: yuqori harorat, rentgen va ultrabinafsha nurlar, radioaktiv nurlanish.</p>
+<p>Maydon ta’sirida elektronlar <b>anodga</b>, musbat ionlar <b>katodga</b> yo‘naladi. Qarama-qarshi zaryadlar uchrashsa, ular birlashib neytral atom hosil qiladi — bu <b>rekombinatsiya</b>. Kuchlanish katta bo‘lsa, tez elektron atomga urilib uni ionlaydi — <b>zarbali ionlanish</b>.</p></div>
+<div class="card"><canvas id="c1" width="640" height="300"></canvas>${LEG}${BTN(1)}
+<div class="row"><label>Kuchlanish U: <b id="vv">300</b> V<input id="V" type="range" min="0" max="100" value="30"></label>
+<label>Ionlovchi intensivligi: <b id="iv">5</b><input id="Ion" type="range" min="0" max="10" value="5"></label></div>
+<div class="ro">Tok kuchi: <b id="r1">0.0</b> mA · <span id="md"></span></div>
+<canvas id="g" width="320" height="170" style="margin-top:8px"></canvas>
+<p style="margin:4px 0 0;font-size:.85rem">Grafik: I(U). Slayderni 0 dan 1000 V gacha surib, nuqtalarni to‘ldiring: avval tok o‘sadi, so‘ng to‘yinadi, yuqori kuchlanishda zarbali ionlanish tufayli yana keskin ortadi.</p></div>${QH(1)}`;
+const TY=[
+['⚡ Uchqunli','Chaqmoq','Kuchlanish juda katta (havoning teshilish maydoni ≈ 3 MV/m ga yetganda) uchqun kanali hosil bo‘ladi.','Chaqmoq, bujiyadagi uchqun. Ehtiyot bo‘ling: chaqmoq vaqtida daraxt ostida, ochiq maydonda turmang.'],
+['✨ Toj','Uchli o‘tkazgich atrofida','Nihoyatda notekis maydon: uchli joyda maydon kuchli, atrofdagi gaz ionlanib tojsimon yorug‘lik beradi.','Elektrofiltrlar (tutun tozalash), changyutgich; yuqori kuchlanishli liniyalarda energiya yo‘qotilishiga sabab.'],
+['🔥 Yoy','Ko‘mir elektrodlar orasida','Elektrodlar avval tegizilib, so‘ng ajratiladi; katod qizib, termoelektron emissiya beradi. Tok kuchi katta, kuchlanish nisbatan kichik.','Payvandlash, projektor va kino proyektori, yoy pechlari.'],
+['💡 Yaltiroq','Kam bosimli gaz','Gaz bosimi kichik (≈ bir necha yuz Pa), kuchlanish yuzlab volt: gaz bo‘ylab bir tekis nur chiqadi.','Lyuminessent lampalar, neon reklama, gaz yoritgichlar.']];
+$('#s2').innerHTML=`<div class="card"><h2>Mustaqil razryad turlari va qo‘llanilishi</h2>
+<div class="two"><div class="card" style="margin:0"><b>Nomustaqil razryad</b><br>Faqat tashqi ionlovchi ta’sirida davom etadi; ionlovchi o‘chsa — tok to‘xtaydi.</div>
+<div class="card" style="margin:0"><b>Mustaqil razryad</b><br>Tashqi ionlovchi kerak emas: zarbali ionlanish va katoddan elektron chiqishi hisobiga o‘zi davom etadi.</div></div></div>
+<div class="card"><div class="grid" id="cards">${TY.map((t,i)=>`<button onclick="pick(${i})">${t[0]}</button>`).join('')}</div>
+<canvas id="c2" width="640" height="300" style="background:#0b0e17;margin-top:8px"></canvas>${BTN(2)}
+<div id="info"></div></div>
+<div class="card warn"><b>⚠ Xavfsizlik:</b> chaqmoq paytida ochiq joyda, yakka daraxt va metall buyumlar yonida turmang, uyga yoki yopiq binoga kiring. Yuqori kuchlanish simlariga va ularning uzilgan uchlariga yaqinlashmang — razryad masofadan ham o‘tishi mumkin. Payvandlash yoyiga to‘g‘ridan-to‘g‘ri qaramang (ko‘z va teri kuyadi).</div>${QH(2)}`;
+function tab(n){cur=n;document.querySelectorAll('section').forEach((s,i)=>s.classList.toggle('show',i==n));document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('on',i==n));scrollTo(0,0)}
+// ---- Particle model
+function mk(){const s={p:[],ema:0};for(let k=0;k<40;k++)atom(s);return s}
+function atom(s,x,y){s.p.push({t:'a',x:x??60+R()*520,y:y??15+R()*270,vx:(R()-.5)*1.2,vy:(R()-.5)*1.2})}
+function pair(s,x,y){s.p.push({t:'e',x,y},{t:'i',x,y})}
+const cl=(v,a,b)=>Math.min(b,Math.max(a,v));
+function step(s,V,rate,imp,rec){
+ let c=0;const P=s.p;
+ for(const q of P){
+  if(q.t=='a'){q.x+=q.vx;q.y+=q.vy;if(q.x<56||q.x>584)q.vx*=-1;if(q.y<10||q.y>290)q.vy*=-1}
+  else if(q.t=='e'){q.x+=V*.05+(R()-.5)*1.6;q.y=cl(q.y+(R()-.5)*2,8,292);if(q.x<56)q.x=56;if(q.x>588){c++;q.d=1}
+   else if(imp&&V>60&&P.length<420&&R()<(V-60)*.0002)pair(s,q.x,q.y)}
+  else{q.x-=V*.015+(R()-.5)*.8;q.y=cl(q.y+(R()-.5)*1.5,8,292);if(q.x>584)q.x=584;if(q.x<52){c++;q.d=1;atom(s)}}
+ }
+ if(rec){const E=P.filter(q=>q.t=='e'&&!q.d),I=P.filter(q=>q.t=='i'&&!q.d);
+  for(const i of I)for(const e of E)if(!i.d&&!e.d&&Math.abs(i.x-e.x)<7&&Math.abs(i.y-e.y)<7){i.d=e.d=1;atom(s,i.x,i.y)}}
+ if(R()<rate){const A=P.filter(q=>q.t=='a'&&!q.d);if(A.length){const a=A[(R()*A.length)|0];a.d=1;pair(s,a.x,a.y)}}
+ s.p=P.filter(q=>!q.d);
+ if(s.p.filter(q=>q.t=='a').length<25)atom(s);
+ s.ema=s.ema*.97+c*.03;return s.ema*100;
+}
+function draw(cx,s,ionOn){
+ const fg=getComputedStyle(document.body).color;cx.clearRect(0,0,640,300);
+ if(ionOn){cx.fillStyle='rgba(255,190,0,.2)';cx.fillRect(52,276,536,24);cx.fillStyle=fg;cx.font='13px sans-serif';cx.textAlign='center';cx.fillText('☢ ionlovchi nur ☢',320,293)}
+ cx.fillStyle='#6b7a99';cx.fillRect(40,0,12,300);cx.fillRect(588,0,12,300);
+ cx.fillStyle=fg;cx.font='bold 13px sans-serif';cx.textAlign='center';cx.fillText('− Katod',46,-0+14);cx.fillText('+ Anod',594,14);
+ for(const q of s.p){cx.beginPath();cx.arc(q.x,q.y,q.t=='e'?3:q.t=='i'?5:5,0,7);cx.fillStyle=col[q.t];cx.fill()}
+}
+// ---- States
+let S=[mk(),mk()],ion1=false,Iv=0,pts=Array(101).fill(null),sel=0,t3=0,bolt=[];
+function reset(n){if(n<2){S[n]=mk();if(n==1)pts=Array(101).fill(null);if(n==0){ion1=false;$('#ib').textContent='☢ Ionlovchini yoqish'}}run[n]=true;t3=0}
+const c0=$('#c0').getContext('2d'),c1=$('#c1').getContext('2d'),c2=$('#c2').getContext('2d'),gx=$('#g').getContext('2d');
+$('#V').oninput=e=>$('#vv').textContent=e.target.value*10;$('#Ion').oninput=e=>$('#iv').textContent=e.target.value;
+function graph(){
+ const fg=getComputedStyle(document.body).color,w=320,h=170;gx.clearRect(0,0,w,h);gx.strokeStyle=fg;gx.fillStyle=fg;gx.font='11px sans-serif';
+ gx.beginPath();gx.moveTo(35,10);gx.lineTo(35,h-25);gx.lineTo(w-10,h-25);gx.stroke();
+ gx.fillText('I, mA',2,12);gx.fillText('U, V',w-40,h-8);gx.fillText('0',28,h-12);gx.fillText('1000',w-40,h-27);
+ const mx=Math.max(10,...pts.filter(v=>v!=null));gx.fillStyle='#2f6fed';
+ pts.forEach((v,i)=>{if(v!=null){gx.beginPath();gx.arc(35+i*(w-50)/100,h-25-v/mx*(h-40),2.2,0,7);gx.fill()}});
+}
+function bolt1(){bolt=[];let x=320+(R()-.5)*120,y=60;bolt.push([x,y]);while(y<260){x+=(R()-.5)*50;y+=14+R()*14;bolt.push([x,y])}}
+function line(pts,w,c,b){c2.beginPath();pts.forEach((p,i)=>i?c2.lineTo(p[0],p[1]):c2.moveTo(p[0],p[1]));c2.lineWidth=w;c2.strokeStyle=c;c2.shadowBlur=b;c2.shadowColor=c;c2.stroke();c2.shadowBlur=0}
+function scene3(t){
+ c2.clearRect(0,0,640,300);c2.fillStyle='#ccd3e6';c2.font='13px sans-serif';c2.textAlign='center';
+ if(sel==0){const k=t%110;if(k==0)bolt1();
+  c2.fillStyle='#39425a';[[200,40,90],[320,32,100],[440,42,90]].forEach(a=>{c2.beginPath();c2.ellipse(a[0],a[1],a[2],30,0,0,7);c2.fill()});
+  c2.fillStyle='#2b3a2b';c2.fillRect(0,270,640,30);c2.fillStyle='#ccd3e6';c2.fillText('Bulut (+ / −)',320,100-30);c2.fillText('Yer',320,292);
+  const a=Math.max(0,1-k/35);if(a>0){c2.globalAlpha=a;line(bolt,3,'#fff6c0',22);c2.globalAlpha=1}else{c2.fillText('Zaryad to‘planmoqda…',320,160)}}
+ else if(sel==1){c2.strokeStyle='#9aa4c0';c2.lineWidth=4;c2.beginPath();c2.moveTo(40,150);c2.lineTo(600,150);c2.stroke();
+  c2.fillStyle='#2b3a2b';c2.fillRect(0,275,640,25);
+  for(let i=0;i<44;i++){const x=45+i*12.7,a=.18+.17*Math.sin(t*.2+i*2.7),g=c2.createRadialGradient(x,150,0,x,150,22);
+   g.addColorStop(0,`rgba(190,150,255,${a+.3})`);g.addColorStop(1,'rgba(150,100,255,0)');c2.fillStyle=g;c2.fillRect(x-24,126,48,48)}
+  c2.fillStyle='#ccd3e6';c2.fillText('Yuqori kuchlanishli sim — atrofida toj razryadi',320,60)}
+ else if(sel==2){c2.fillStyle='#555d73';c2.fillRect(70,140,180,20);c2.fillRect(390,140,180,20);
+  const g=c2.createRadialGradient(320,150,0,320,150,90);g.addColorStop(0,'rgba(255,240,200,.9)');g.addColorStop(1,'rgba(255,160,60,0)');c2.fillStyle=g;c2.fillRect(220,60,200,180);
+  const p=[[250,150]];for(let x=262;x<390;x+=12)p.push([x,150+(R()-.5)*26]);p.push([390,150]);line(p,4,'#fffbe0',25);
+  for(let i=0;i<6;i++){const x=300+R()*40,y=150+(R()-.5)*90;c2.fillStyle='#ffd27a';c2.fillRect(x,y,2,2)}
+  c2.fillStyle='#ccd3e6';c2.fillText('Ko‘mir elektrodlar',160,190);c2.fillText('Elektr yoy (≈ 4000 °C)',320,60)}
+ else{c2.strokeStyle='#8fa0c8';c2.lineWidth=3;c2.beginPath();c2.roundRect(70,110,500,80,40);c2.stroke();
+  for(let x=95;x<555;x+=6){const a=.35+.35*Math.sin(x*.045-t*.12);c2.fillStyle=`rgba(255,90,150,${a})`;c2.fillRect(x,114,6,72)}
+  c2.fillStyle='#6b7a99';c2.fillRect(50,125,20,50);c2.fillRect(570,125,20,50);
+  for(let i=0;i<22;i++){const x=80+((i*23+t*3)%480);c2.fillStyle='#2f6fed';c2.beginPath();c2.arc(x,125+((i*37)%50),2.5,0,7);c2.fill()}
+  c2.fillStyle='#ccd3e6';c2.fillText('Kam bosimli gaz trubkasi (neon / lyuminessent lampa)',320,70);c2.fillText('− katod',60,205);c2.fillText('+ anod',580,205)}
+}
+function pick(i){sel=i;t3=0;const t=TY[i];$('#info').innerHTML=`<h2>${t[0]} razryad <small style="font-weight:400">· ${t[1]}</small></h2><p><b>Hosil bo‘lish sharti:</b> ${t[2]}</p><p><b>Qo‘llanilishi:</b> ${t[3]}</p>`;document.querySelectorAll('#cards button').forEach((b,j)=>b.classList.toggle('on',j==i))}
+pick(0);tab(0);
+function loop(){
+ T++;
+ if(cur==0){if(run[0])Iv=step(S[0],50,ion1?.05:0,0,1);draw(c0,S[0],ion1);$('#r0').textContent=(ion1||Iv>.3?Iv:0).toFixed(1)}
+ if(cur==1){const V=+$('#V').value,io=+$('#Ion').value;
+  if(run[1]){const I=step(S[1],V,io*.01,1,V<=60);$('#r1').textContent=I.toFixed(1);if(T%4==0)pts[V]=I;
+   $('#md').textContent=V==0?'maydon yo‘q':V<20?'rekombinatsiya ustun':V<=60?'to‘yinish':'zarbali ionlanish'}
+  draw(c1,S[1],io>0);graph()}
+ if(cur==2){if(run[2])t3++;scene3(t3)}
+ requestAnimationFrame(loop)}
+loop();
+</script><div id="xtra"></div><script>window.XD={"s": 29323, "w": [["IONLANISH", "Gaz atomlaridan elektron ajralishi"], ["RAZRYAD", "Gazdagi tok o'tishi"], ["PLAZMA", "Ionlashgan gaz"], ["UCHQUN", "Qisqa muddatli gaz razryadi"], ["NEON", "Reklama naylaridagi gaz"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iste'molchilarni ketma-ket ulash</title>
+<style>
+:root{--ink:#12263a;--paper:#f3f7fa;--panel:#fff;--wire:#1f6f8b;--amber:#f2a900;--ok:#1f8a4c;--bad:#c93a4e;--soft:#dde8ef;--mid:#4a5f72}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Trebuchet MS",Verdana,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:1.9rem}h2{font-size:1.5rem}h3{font-size:1.15rem}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:8px 10px;background:var(--ink);overflow-x:auto}
+nav a{flex:1 0 auto;min-height:44px;display:flex;align-items:center;justify-content:center;padding:0 16px;border-radius:8px;color:#fff;text-decoration:none;font-weight:bold;background:#24425e}
+nav a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+header{padding:22px 16px 6px;max-width:900px;margin:auto}
+main{max-width:900px;margin:auto;padding:0 14px 40px}
+section{padding:26px 0;border-bottom:3px solid var(--soft)}
+.def{background:#e6f2f7;border-left:6px solid var(--wire);padding:10px 14px;margin:12px 0;border-radius:0 8px 8px 0}
+.def b{color:var(--wire)}
+.board{background:var(--panel);border:2px solid var(--soft);border-radius:12px;padding:10px;margin:12px 0}
+canvas{width:100%;display:block}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+button{min-height:46px;padding:0 18px;border:0;border-radius:10px;background:var(--wire);color:#fff;font:bold 1rem inherit;cursor:pointer}
+button.alt{background:var(--bad)}button.gray{background:var(--mid)}
+label{display:flex;flex-direction:column;gap:2px;font-weight:bold;min-width:200px;flex:1}
+input[type=range]{width:100%;height:34px;accent-color:var(--wire)}
+.read{font-weight:bold;background:var(--soft);padding:8px 12px;border-radius:8px;margin:8px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{border:1px solid #b9ccd8;padding:6px 4px;text-align:center}th{background:var(--soft)}
+.tw{overflow-x:auto}
+.bars{display:flex;gap:16px;align-items:flex-end;height:130px;padding:6px 10px;border-bottom:3px solid var(--ink)}
+.bar{flex:1;max-width:110px;border-radius:6px 6px 0 0;color:#fff;font-weight:bold;text-align:center;padding-top:4px;transition:height .25s,background .25s;min-height:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pro{border-top:5px solid var(--ok);background:#fff;padding:8px 14px;border-radius:8px}
+.con{border-top:5px solid var(--bad);background:#fff;padding:8px 14px;border-radius:8px}
+.app{background:#fff;border:2px solid var(--soft);border-radius:10px;padding:10px 14px;margin:10px 0}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:0;margin:6px 0}
+.chain span{background:var(--soft);border:2px solid var(--wire);border-radius:6px;padding:3px 9px;font-weight:bold;font-size:.9rem}
+.chain i{width:16px;height:3px;background:var(--wire)}
+.sol{background:#fff8e1;border-left:6px solid var(--amber);padding:8px 14px;margin:10px 0;border-radius:0 8px 8px 0}
+.q{background:#fff;border:2px solid var(--soft);border-radius:10px;padding:10px 14px;margin:12px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--soft);color:var(--ink);font-weight:normal}
+.opt.right{background:var(--ok);color:#fff}.opt.wrong{background:var(--bad);color:#fff}
+.exp{margin:6px 0 0;font-weight:bold}
+@media(max-width:560px){.two{grid-template-columns:1fr}h1{font-size:1.5rem}body{font-size:16px}}
+</style>
+</head>
+<body>
+<nav aria-label="Bo'limlar">
+<a href="#b1">1-bo'lim</a><a href="#b2">2-bo'lim</a><a href="#b3">3-bo'lim</a><a href="#test">Test</a>
+</nav>
+<header>
+<h1>Iste'molchilarni ketma-ket ulash</h1>
+<p>8-sinf fizika. Animatsiyalarni kuzating, tugma va slayderlar bilan o'zingiz sinab ko'ring.</p>
+</header>
+<main>
+
+<!-- 1-BO'LIM -->
+<section id="b1">
+<h2>1. Ketma-ket ulash va elektr zanjiri</h2>
+<div class="def"><b>Elektr zanjiri</b> — tok manbasi, kalit, iste'molchi va simlardan iborat berk yo'l. Misol: velosiped zanjiri uzilsa, g'ildirak aylanmaydi.</div>
+<div class="def"><b>Ketma-ket ulash</b> — iste'molchilar bir-biriga navbatma-navbat ulanadi va tok yo'li bitta bo'ladi. Misol: bir qatorda turgan o'quvchilar chelakni qo'ldan-qo'lga uzatadi: hamma bitta yo'ldan o'tadi.</div>
+<p>Pastdagi rasmda sariq nuqtalar — zaryadlar. Kalit yoqilganda ular yagona yo'l bo'ylab harakatlanadi.</p>
+<div class="board"><canvas id="c1" data-h="220" aria-label="Ketma-ket zanjir animatsiyasi"></canvas></div>
+<div class="ctl">
+<button id="sw1">Kalitni o'chirish</button>
+<button id="burn1" class="alt">Lampochkani kuydirish</button>
+<button id="rst1" class="gray">Tiklash</button>
+<label>Lampochkalar soni: <span id="n1v">2</span><input id="n1" type="range" min="1" max="3" value="2"></label>
+</div>
+<div class="read" id="msg1" role="status"></div>
+<h3>Zanjirning elektr sxemasi</h3>
+<p>Fiziklar rasm o'rniga shartli belgilardan foydalanadi: manba (uzun chiziq — plyus), kalit, lampochka (to'rtburchak — rezistor), ampermetr (A) va voltmetr (V).</p>
+<div class="board"><canvas id="c1b" data-h="250" aria-label="Zanjir sxemasi"></canvas></div>
+<div class="def"><b>Ampermetr</b> tok kuchini o'lchaydi va zanjirga ketma-ket ulanadi. <b>Voltmetr</b> kuchlanishni o'lchaydi va iste'molchiga parallel ulanadi.</div>
+</section>
+
+<!-- 2-BO'LIM -->
+<section id="b2">
+<h2>2. Tok kuchi va kuchlanishning taqsimlanishi</h2>
+<div class="def"><b>Tok kuchi (I)</b> — zanjirdan o'tayotgan tok miqdori, birligi amper (A). Misol: quvurdan oqayotgan suv miqdori.</div>
+<div class="def"><b>Kuchlanish (U)</b> — tokni harakatga keltiruvchi "bosim", birligi volt (V). <b>Qarshilik (R)</b> — tokka to'siq, birligi om (Ω). Misol: tor quvur suvga ko'proq qarshilik qiladi.</div>
+<p><b>Qonuniyatlar:</b></p>
+<ul>
+<li>I = I₁ = I₂ — tok hamma joyda bir xil;</li>
+<li>U = U₁ + U₂ — umumiy kuchlanish qismlar yig'indisiga teng;</li>
+<li>R = R₁ + R₂ — umumiy qarshilik qo'shiladi;</li>
+<li>U₁ / U₂ = R₁ / R₂ — kuchlanish qarshilikka mutanosib taqsimlanadi.</li>
+</ul>
+<p>Om qonuni: I = U / R. Slayderlarni suring — ko'rsatkichlar o'zgaradi.</p>
+<div class="board"><canvas id="c2" data-h="250" aria-label="Tok va kuchlanish sxemasi"></canvas></div>
+<div class="ctl">
+<label>Manba kuchlanishi: <span id="uv">6</span> V<input id="u" type="range" min="1" max="12" value="6"></label>
+<label>R₁: <span id="r1v">5</span> Ω<input id="r1" type="range" min="1" max="20" value="5"></label>
+<label>R₂: <span id="r2v">10</span> Ω<input id="r2" type="range" min="1" max="20" value="10"></label>
+</div>
+<div class="board">
+<div class="bars" aria-hidden="true"><div class="bar" id="bar1"></div><div class="bar" id="bar2"></div></div>
+<p class="read" id="ratio" role="status"></p>
+</div>
+<div class="tw"><table>
+<tr><th>I</th><th>U₁</th><th>U₂</th><th>U</th><th>R₁</th><th>R₂</th><th>R</th></tr>
+<tr id="trow"></tr>
+</table></div>
+<h3>Masalalar</h3>
+<div class="sol"><b>1-masala.</b> U = 12 V, R₁ = 2 Ω, R₂ = 4 Ω. I, U₁, U₂ topilsin.<br>
+1) R = R₁ + R₂ = 2 + 4 = 6 Ω<br>2) I = U / R = 12 / 6 = 2 A<br>3) U₁ = I · R₁ = 2 · 2 = 4 V; U₂ = I · R₂ = 2 · 4 = 8 V<br>Tekshirish: 4 + 8 = 12 V ✓</div>
+<div class="sol"><b>2-masala.</b> U = 9 V, R₁ = 10 Ω, R₂ = 20 Ω. U₁ va U₂ topilsin.<br>
+1) R = 10 + 20 = 30 Ω<br>2) I = 9 / 30 = 0,3 A<br>3) U₁ = 0,3 · 10 = 3 V; U₂ = 0,3 · 20 = 6 V<br>Qarshilik 2 marta katta, kuchlanish ham 2 marta katta ✓</div>
+<div class="sol"><b>3-masala.</b> I = 0,5 A, U₁ = 2 V, U₂ = 3 V. U, R₁, R₂, R topilsin.<br>
+1) U = U₁ + U₂ = 2 + 3 = 5 V<br>2) R₁ = U₁ / I = 2 / 0,5 = 4 Ω; R₂ = 3 / 0,5 = 6 Ω<br>3) R = 4 + 6 = 10 Ω (tekshirish: 5 / 0,5 = 10 Ω ✓)</div>
+</section>
+
+<!-- 3-BO'LIM -->
+<section id="b3">
+<h2>3. Afzalliklari, kamchiliklari va qo'llanilishi</h2>
+<div class="two">
+<div class="pro"><h3>Afzalliklari</h3><ul>
+<li>Sxemasi sodda.</li>
+<li>Bitta kalit hammasini boshqaradi.</li>
+<li>Kuchlanishni bir necha iste'molchi o'rtasida bo'lish mumkin.</li>
+<li>Batareyalarni ketma-ket ulab kuchlanishni oshirish mumkin.</li></ul></div>
+<div class="con"><h3>Kamchiliklari</h3><ul>
+<li>Bittasi ishdan chiqsa, hammasi to'xtaydi.</li>
+<li>Iste'molchi ko'paysa, har biriga tushadigan kuchlanish kamayadi, lampochkalar xira yonadi.</li>
+<li>Iste'molchilarni alohida yoqib-o'chirib bo'lmaydi.</li></ul></div>
+</div>
+<p>Tajriba: manba 6 V, har bir lampochka 3 Ω. Lampochkalar sonini o'zgartiring.</p>
+<div class="board"><canvas id="c3" data-h="220" aria-label="Lampochkalar soniga qarab yorqinlik"></canvas></div>
+<div class="ctl">
+<label>Lampochkalar soni: <span id="n3v">3</span><input id="n3" type="range" min="1" max="5" value="3"></label>
+<button id="rm3" class="alt">Bitta lampochkani ol</button>
+</div>
+<div class="read" id="msg3" role="status"></div>
+<h3>Amaliy qo'llanilishi</h3>
+<div class="app"><b>Gulchambar (eski turdagi).</b> Ko'p kichik lampochka ketma-ket ulangan. Bittasi kuyib qolsa, hammasi o'chadi.
+<div class="chain"><span>Manba</span><i></i><span>Lampa</span><i></i><span>Lampa</span><i></i><span>Lampa</span><i></i><span>...</span></div></div>
+<div class="app"><b>Qo'l fonarining batareyalari.</b> Uchta 1,5 V li batareya ketma-ket ulansa: 1,5 + 1,5 + 1,5 = 4,5 V.
+<div class="chain"><span>1,5 V</span><i></i><span>1,5 V</span><i></i><span>1,5 V</span><i></i><span>Lampa</span></div></div>
+<div class="app"><b>Kalit va lampochka.</b> Kalit lampochka bilan ketma-ket ulanadi, shuning uchun u tokni yoqadi va uzadi.
+<div class="chain"><span>Manba</span><i></i><span>Kalit</span><i></i><span>Lampa</span></div></div>
+<div class="app"><b>Saqlagich (predoxranitel).</b> Tok haddan oshsa, saqlagich eriydi, zanjir uziladi va asbob buzilishdan saqlanadi.
+<div class="chain"><span>Manba</span><i></i><span>Saqlagich</span><i></i><span>Asbob</span></div></div>
+<h3>Ketma-ket va parallel ulash</h3>
+<div class="tw"><table>
+<tr><th></th><th>Ketma-ket</th><th>Parallel</th></tr>
+<tr><td>Tok yo'li</td><td>Bitta</td><td>Bir nechta tarmoq</td></tr>
+<tr><td>Tok kuchi</td><td>Hamma joyda bir xil</td><td>Tarmoqlarga bo'linadi</td></tr>
+<tr><td>Kuchlanish</td><td>Taqsimlanadi</td><td>Har birida bir xil</td></tr>
+<tr><td>Bittasi uzilsa</td><td>Hammasi to'xtaydi</td><td>Qolganlari ishlaydi</td></tr>
+</table></div>
+</section>
+
+<!-- TEST -->
+<section id="test" style="border-bottom:0">
+<h2>Test</h2>
+<p>5 ta savol. Javobni bosing — natija darrov ko'rinadi.</p>
+<div id="quiz"></div>
+<div class="read" id="score" hidden></div>
+<button id="retry" class="gray" hidden>Qayta urinish</button>
+</section>
+</main>
+<div style="max-width:1100px;margin:14px auto;padding:12px 14px;border:2px solid rgba(128,128,128,.45);border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:18px;line-height:1.4;box-sizing:border-box"><span aria-hidden="true" style="font-size:24px">📺</span><b style="flex:1;min-width:160px">Video dars: Iste’molchilarni ketma-ket ulash</b><a href="https://youtu.be/f7XLWwNvYrQ?si=D3aH_Vp2O-FzFPBF" target="_blank" rel="noopener" style="display:inline-block;background:#1d6fd8;color:#fff;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px">▶ Videoni ochish</a></div>
+
+<script>
+"use strict";
+/* ===== Yordamchi funksiyalar ===== */
+const $ = id => document.getElementById(id);
+const fmt = (x, d = 2) => x.toFixed(d).replace('.', ',');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches; // harakatni kamaytirish
+const INK = '#12263a', WIRE = '#1f6f8b', AMB = '#f2a900';
+const SUB = ['', '₁', '₂', '₃', '₄', '₅'];
+
+/* ===== Umumiy zanjir chizish =====
+   o: n (iste'molchilar), st (holatlar: 0 soz, 1 kuygan, 2 olingan), on (kalit),
+   br (yorqinlik 0..1), flow (tezlik), sym (sxema), volt, texts */
+let phase = 0;
+function drawCirc(ctx, w, h, o) {
+  const m = 46, x0 = m, x1 = w - m;
+  const y0 = o.volt ? 78 : 50, y1 = o.volt ? h - 66 : h - 40;
+  const ym = (y0 + y1) / 2, cx = (x0 + x1) / 2;
+  const W = x1 - x0, H = y1 - y0;
+  ctx.clearRect(0, 0, w, h);
+  ctx.lineWidth = 3; ctx.strokeStyle = WIRE; ctx.lineJoin = 'round';
+  ctx.strokeRect(x0, y0, W, H); // simlar
+  const boxes = [{ x: x0, y: ym, a: 14, b: 26 }];
+  const xs = [];
+  for (let i = 0; i < o.n; i++) xs.push(x0 + (i + 1) * W / (o.n + 1));
+  xs.forEach(x => boxes.push({ x, y: y0, a: 24, b: 14 }));
+  if (!o.volt) boxes.push({ x: cx, y: y1, a: 26, b: 12 });
+  if (o.sym && o.ammeter) boxes.push({ x: x1, y: ym, a: 18, b: 18 });
+  ctx.font = 'bold 13px Trebuchet MS, Verdana, sans-serif';
+  ctx.textAlign = 'center'; ctx.fillStyle = INK;
+
+  // manba (batareya)
+  ctx.fillStyle = '#fff'; ctx.fillRect(x0 - 14, ym - 26, 28, 52);
+  ctx.strokeStyle = INK; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.moveTo(x0 - 14, ym - 8); ctx.lineTo(x0 + 14, ym - 8); ctx.stroke();
+  ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(x0 - 7, ym + 8); ctx.lineTo(x0 + 7, ym + 8); ctx.stroke();
+  ctx.fillStyle = INK; ctx.fillText('+', x0 + 24, ym - 4); ctx.fillText('−', x0 + 24, ym + 16);
+
+  // kalit
+  if (!o.volt) {
+    ctx.fillStyle = '#fff'; ctx.fillRect(cx - 26, y1 - 12, 52, 24);
+    ctx.strokeStyle = INK; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(cx - 22, y1); ctx.lineTo(o.on ? cx + 22 : cx + 18, o.on ? y1 : y1 - 16); ctx.stroke();
+    ctx.fillStyle = INK;
+    [-22, 22].forEach(d => { ctx.beginPath(); ctx.arc(cx + d, y1, 3.5, 0, 6.3); ctx.fill(); });
+    ctx.fillText(o.on ? 'Kalit: yoqilgan' : 'Kalit: o\'chiq', cx, y1 + 26);
+  }
+
+  // iste'molchilar
+  xs.forEach((x, i) => {
+    const s = o.st ? o.st[i] : 0;
+    if (o.sym) { // rezistor belgisi
+      ctx.fillStyle = '#fff'; ctx.fillRect(x - 24, y0 - 10, 48, 20);
+      ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(x - 22, y0 - 9, 44, 18);
+      ctx.fillStyle = INK; if (o.labels) ctx.fillText(o.labels[i], x, y0 + 32);
+    } else {
+      const a = (o.br && s === 0) ? (typeof o.br === 'number' ? o.br : o.br[i]) : 0;
+      if (a > 0) {
+        const g = ctx.createRadialGradient(x, y0, 2, x, y0, 36);
+        g.addColorStop(0, 'rgba(255,214,64,' + (0.25 + 0.6 * a) + ')'); g.addColorStop(1, 'rgba(255,214,64,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y0, 36, 0, 6.3); ctx.fill();
+      }
+      ctx.beginPath(); ctx.arc(x, y0, 16, 0, 6.3);
+      ctx.fillStyle = s === 2 ? '#fff' : (a > 0 ? 'rgba(255,224,102,' + (0.35 + 0.65 * a) + ')' : s === 1 ? '#c5ced5' : '#e3e9ee');
+      ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 2.5;
+      if (s === 2) ctx.setLineDash([4, 4]); ctx.stroke(); ctx.setLineDash([]);
+      if (s !== 2) { // spiral
+        ctx.beginPath(); ctx.moveTo(x - 8, y0 + 6); ctx.lineTo(x - 4, y0 - 5); ctx.lineTo(x, y0 + 5);
+        ctx.lineTo(x + 4, y0 - 5); ctx.lineTo(x + 8, y0 + 6); ctx.stroke();
+      }
+      if (s === 1) { ctx.strokeStyle = '#c93a4e'; ctx.lineWidth = 3; ctx.beginPath();
+        ctx.moveTo(x - 10, y0 - 10); ctx.lineTo(x + 10, y0 + 10); ctx.moveTo(x + 10, y0 - 10); ctx.lineTo(x - 10, y0 + 10); ctx.stroke(); }
+    }
+    if (o.volt && o.vtext) { // parallel voltmetr
+      const vy = y0 - 34;
+      ctx.strokeStyle = '#8a5a00'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(x - 24, y0); ctx.lineTo(x - 24, vy); ctx.lineTo(x - 17, vy);
+      ctx.moveTo(x + 24, y0); ctx.lineTo(x + 24, vy); ctx.lineTo(x + 17, vy); ctx.stroke();
+      ctx.beginPath(); ctx.arc(x, vy, 17, 0, 6.3); ctx.fillStyle = '#fff'; ctx.fill(); ctx.stroke();
+      ctx.fillStyle = INK; ctx.fillText('V', x, vy + 5);
+      ctx.fillText(o.vtext[i], x, vy - 24);
+    }
+  });
+
+  // ampermetr
+  if (o.sym && o.ammeter) {
+    ctx.beginPath(); ctx.arc(x1, ym, 17, 0, 6.3); ctx.fillStyle = '#fff'; ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.stroke();
+    ctx.fillStyle = INK; ctx.fillText('A', x1, ym + 5);
+    if (o.atext) ctx.fillText(o.atext, x1, ym + 36);
+  }
+  // umumiy voltmetr
+  if (o.volt && o.utext) {
+    const vy = y1 + 36;
+    ctx.strokeStyle = '#8a5a00'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(x0, y1); ctx.lineTo(x0, vy); ctx.lineTo(cx - 17, vy);
+    ctx.moveTo(x1, y1); ctx.lineTo(x1, vy); ctx.lineTo(cx + 17, vy); ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, vy, 17, 0, 6.3); ctx.fillStyle = '#fff'; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = INK; ctx.fillText('V', cx, vy + 5);
+    ctx.textAlign = 'left'; ctx.fillText(o.utext, cx + 26, vy + 5); ctx.textAlign = 'center';
+  }
+
+  // zaryadlar (nuqtalar)
+  const per = 2 * (W + H), M = 26;
+  for (let k = 0; k < M; k++) {
+    const d = ((phase + k / M) % 1) * per; let px, py, r = d;
+    if (r < W) { px = x0 + r; py = y0; } else { r -= W;
+      if (r < H) { px = x1; py = y0 + r; } else { r -= H;
+        if (r < W) { px = x1 - r; py = y1; } else { r -= W; px = x0; py = y1 - r; } } }
+    if (boxes.some(b => Math.abs(px - b.x) < b.a && Math.abs(py - b.y) < b.b)) continue;
+    ctx.beginPath(); ctx.arc(px, py, 3.6, 0, 6.3); ctx.fillStyle = AMB; ctx.fill();
+    ctx.strokeStyle = '#8a5a00'; ctx.lineWidth = 1; ctx.stroke();
+  }
+}
+
+/* ===== Canvaslarni ro'yxatga olish va chizish sikli ===== */
+const views = [];
+function reg(id, getOpts) { views.push({ cv: $(id), get: getOpts, dpr: 1, w: 0, h: 0 }); }
+function fit() {
+  views.forEach(v => {
+    const r = v.cv.getBoundingClientRect(); v.dpr = window.devicePixelRatio || 1;
+    v.w = r.width; v.h = +v.cv.dataset.h;
+    v.cv.width = Math.round(v.w * v.dpr); v.cv.height = Math.round(v.h * v.dpr);
+    v.cv.style.height = v.h + 'px';
+  });
+}
+let last = 0, speed = 0;
+function loop(t) {
+  const dt = Math.min(0.05, (t - last) / 1000); last = t;
+  phase = (phase + speed * dt) % 1;
+  views.forEach(v => {
+    if (!v.w) return;
+    const ctx = v.cv.getContext('2d'); ctx.setTransform(v.dpr, 0, 0, v.dpr, 0, 0);
+    const o = v.get(); if (v.cv.id !== 'c2') speed = RM ? 0 : o.flow; // tezlik
+    drawCirc(ctx, v.w, v.h, o);
+  });
+  requestAnimationFrame(loop);
+}
+const closed = (on, st, n) => on && st.slice(0, n).every(s => s === 0);
+
+/* ===== 1-bo'lim ===== */
+const s1 = { on: true, n: 2, st: [0, 0, 0] };
+function msg1() {
+  const n = s1.n, ok = closed(s1.on, s1.st, n);
+  let t = ok ? 'Tok bor: ' + n + ' ta lampochka birdek yonyapti.'
+    : !s1.on ? 'Kalit o\'chiq: zanjir uzilgan, tok yo\'q.'
+    : 'Lampochka kuygan: zanjir uzildi va hamma lampochka o\'chdi.';
+  $('msg1').textContent = t; $('sw1').textContent = s1.on ? 'Kalitni o\'chirish' : 'Kalitni yoqish';
+}
+$('sw1').onclick = () => { s1.on = !s1.on; msg1(); };
+$('n1').oninput = e => { s1.n = +e.target.value; s1.st = [0, 0, 0]; $('n1v').textContent = s1.n; msg1(); };
+$('burn1').onclick = () => {
+  const ok = []; for (let i = 0; i < s1.n; i++) if (s1.st[i] === 0) ok.push(i);
+  if (ok.length) s1.st[ok[Math.floor(Math.random() * ok.length)]] = 1; msg1();
+};
+$('rst1').onclick = () => { s1.st = [0, 0, 0]; s1.on = true; msg1(); };
+const o1 = () => { const c = closed(s1.on, s1.st, s1.n); return { n: s1.n, st: s1.st, on: s1.on, br: c ? 1 : 0, flow: c ? 0.12 : 0 }; };
+reg('c1', o1);
+reg('c1b', () => { const o = o1(); o.sym = true; o.ammeter = true; o.labels = ['R1', 'R2', 'R3'].map(x => x); return o; });
+
+/* ===== 2-bo'lim ===== */
+function calc() {
+  const U = +$('u').value, R1 = +$('r1').value, R2 = +$('r2').value, R = R1 + R2, I = U / R;
+  return { U, R1, R2, R, I, U1: I * R1, U2: I * R2 };
+}
+function upd2() {
+  const c = calc();
+  $('uv').textContent = c.U; $('r1v').textContent = c.R1; $('r2v').textContent = c.R2;
+  $('trow').innerHTML = [fmt(c.I) + ' A', fmt(c.U1) + ' V', fmt(c.U2) + ' V', fmt(c.U) + ' V', c.R1 + ' Ω', c.R2 + ' Ω', c.R + ' Ω']
+    .map(x => '<td>' + x + '</td>').join('');
+  const b1 = $('bar1'), b2 = $('bar2');
+  b1.style.height = (c.U1 / c.U * 100) + '%'; b2.style.height = (c.U2 / c.U * 100) + '%';
+  b1.textContent = 'U₁ ' + fmt(c.U1, 1); b2.textContent = 'U₂ ' + fmt(c.U2, 1);
+  b1.style.background = c.R1 >= c.R2 ? '#c93a4e' : '#1f6f8b'; b2.style.background = c.R2 >= c.R1 ? '#c93a4e' : '#1f6f8b';
+  $('ratio').textContent = 'U₁ : U₂ = ' + fmt(c.U1, 1) + ' : ' + fmt(c.U2, 1) + ' = R₁ : R₂ = ' + c.R1 + ' : ' + c.R2 +
+    '.  Qarshilik katta bo\'lgan iste\'molchida kuchlanish ham katta (qizil ustun).';
+}
+['u', 'r1', 'r2'].forEach(id => $(id).oninput = upd2);
+reg('c2', () => {
+  const c = calc(); speed = RM ? 0 : Math.min(0.16, 0.03 + c.I * 0.02);
+  return { n: 2, st: [0, 0], on: true, sym: true, volt: true, ammeter: true, labels: ['R₁ = ' + c.R1 + ' Ω', 'R₂ = ' + c.R2 + ' Ω'],
+    vtext: ['U₁ = ' + fmt(c.U1) + ' V', 'U₂ = ' + fmt(c.U2) + ' V'], atext: 'I = ' + fmt(c.I) + ' A', utext: 'U = ' + fmt(c.U) + ' V', flow: 0 };
+});
+
+/* ===== 3-bo'lim ===== */
+const s3 = { n: 3, st: [0, 0, 0, 0, 0] };
+function msg3() {
+  const n = s3.n, ok = closed(true, s3.st, n), I = 6 / (3 * n);
+  $('msg3').textContent = ok
+    ? 'Lampochkalar: ' + n + '  |  Tok: ' + fmt(I) + ' A  |  Har biriga: ' + fmt(6 / n, 1) + ' V  |  Yorqinlik: ' + Math.round(100 / (n * n)) + '%'
+    : 'Lampochka olindi: zanjir uzildi, tok 0 A, hamma lampochka o\'chdi.';
+  $('rm3').textContent = s3.st[0] === 2 ? 'Lampochkani joyiga qo\'yish' : 'Bitta lampochkani ol';
+}
+$('n3').oninput = e => { s3.n = +e.target.value; s3.st = [0, 0, 0, 0, 0]; $('n3v').textContent = s3.n; msg3(); };
+$('rm3').onclick = () => { s3.st[0] = s3.st[0] === 2 ? 0 : 2; msg3(); };
+reg('c3', () => {
+  const n = s3.n, c = closed(true, s3.st, n), I = 2 / n;
+  return { n, st: s3.st, on: true, br: c ? 1 / (n * n) : 0, flow: c ? 0.04 + I * 0.08 : 0 };
+});
+
+/* ===== Test ===== */
+const Q = [
+  { q: 'Ketma-ket ulangan zanjirda tok kuchi haqida qaysi gap to\'g\'ri?', o: ['Har bir iste\'molchida har xil', 'Hamma joyda bir xil', 'Eng katta qarshilikda eng katta', 'Manbadan uzoqlashgan sari kamayadi'], a: 1, e: 'Yo\'l bitta bo\'lgani uchun tok hamma joyda bir xil: I = I₁ = I₂.' },
+  { q: 'R₁ = 2 Ω va R₂ = 4 Ω ketma-ket ulangan. Umumiy qarshilik qancha?', o: ['2 Ω', '6 Ω', '8 Ω', '1,33 Ω'], a: 1, e: 'Ketma-ket ulashda qarshiliklar qo\'shiladi: R = 2 + 4 = 6 Ω.' },
+  { q: 'Manba 12 V, birinchi lampochkada U₁ = 5 V. Ikkinchisida U₂ qancha?', o: ['17 V', '5 V', '7 V', '60 V'], a: 2, e: 'U = U₁ + U₂, demak U₂ = 12 − 5 = 7 V.' },
+  { q: 'Ketma-ket ulangan lampochkalardan biri kuyib qolsa, qolganlari yonishda davom etadi.', tf: true, a: 1, e: 'Noto\'g\'ri. Zanjir uziladi va hamma lampochka o\'chadi.' },
+  { q: 'Ketma-ket ulangan lampochkalar soni ortsa, har biri xiraroq yonadi.', tf: true, a: 0, e: 'To\'g\'ri. Umumiy qarshilik ortadi, tok kamayadi, har biriga tushadigan kuchlanish ham kamayadi.' }
+];
+let done = 0, score = 0;
+function renderQuiz() {
+  done = 0; score = 0; $('score').hidden = true; $('retry').hidden = true;
+  const box = $('quiz'); box.innerHTML = '';
+  Q.forEach((it, qi) => {
+    const d = document.createElement('div'); d.className = 'q';
+    const p = document.createElement('p'); p.innerHTML = '<b>' + (qi + 1) + '.</b> ' + it.q; d.appendChild(p);
+    const ex = document.createElement('p'); ex.className = 'exp'; ex.setAttribute('role', 'status');
+    (it.tf ? ['To\'g\'ri', 'Noto\'g\'ri'] : it.o).forEach((txt, oi) => {
+      const b = document.createElement('button'); b.className = 'opt'; b.textContent = txt;
+      b.onclick = () => {
+        d.querySelectorAll('.opt').forEach((x, xi) => { x.disabled = true; if (xi === it.a) x.classList.add('right'); });
+        const good = oi === it.a; if (!good) b.classList.add('wrong'); else score++;
+        ex.textContent = (good ? 'To\'g\'ri! ' : 'Noto\'g\'ri. ') + it.e; ex.style.color = good ? '#1f8a4c' : '#c93a4e';
+        if (++done === Q.length) { $('score').hidden = false; $('score').textContent = 'Natija: ' + score + ' / ' + Q.length; $('retry').hidden = false; }
+      };
+      d.appendChild(b);
+    });
+    d.appendChild(ex); box.appendChild(d);
+  });
+}
+$('retry').onclick = () => { renderQuiz(); $('test').scrollIntoView(); };
+
+/* ===== Ishga tushirish ===== */
+renderQuiz(); msg1(); upd2(); msg3(); fit();
+addEventListener('resize', fit);
+requestAnimationFrame(loop);
+</script>
+<div id="xtra"></div><script>window.XD={"s": 14668, "w": [["KETMA-KET", "Bitta tarmoqli ulash"], ["TOK", "Hamma iste'molchida bir xil kattalik"], ["YIG'INDI", "Umumiy qarshilik qarshiliklarning ... ga teng"], ["KUCHLANISH", "Iste'molchilar orasida taqsimlanadi"], ["GIRLYANDA", "Ketma-ket ulangan lampalar"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body>
+</html>

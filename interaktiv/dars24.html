@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Iste'molchilarni parallel ulash</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--tx:#10243e;--ac:#1259c3;--ok:#0b7a3b;--bad:#c0262d;--bd:#c9d4e3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1623;--card:#172336;--tx:#eef3fa;--ac:#7db3ff;--ok:#5fd88d;--bad:#ff8087;--bd:#34476a}}
+:root[data-theme="dark"]{--bg:#0e1623;--card:#172336;--tx:#eef3fa;--ac:#7db3ff;--ok:#5fd88d;--bad:#ff8087;--bd:#34476a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:12px}h1{font-size:1.4em;margin:6px 0}h2{font-size:1.2em}
+.tabs{display:flex;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;z-index:2}
+button{font:inherit;border:2px solid var(--ac);background:var(--card);color:var(--tx);border-radius:10px;padding:8px 12px;cursor:pointer;margin:3px}
+.tabs button{flex:1}.tabs button.on,.opt.sel{background:var(--ac);color:var(--bg)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:12px 0}
+canvas{width:100%;height:auto;border:1px solid var(--bd);border-radius:10px;background:#fff}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.g2{grid-template-columns:1fr}}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--bd);padding:6px;text-align:center}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+.sec{display:none}.sec.on{display:block}input[type=range]{width:100%}
+.bar{height:16px;background:var(--bd);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.box{border-left:5px solid var(--ac);padding:6px 10px;background:var(--bg);margin:8px 0}
+.q{margin:10px 0}.opt{display:block;width:100%;text-align:left}details{margin:6px 0}
+</style></head><body><main>
+<h1>⚡ Iste'molchilarni parallel ulash</h1>
+<div class="tabs"><button class="on" data-t="1">1</button><button data-t="2">2</button><button data-t="3">3</button></div>
+
+<!-- 1-BO'LIM -->
+<section class="sec on" id="s1"><div class="card"><h2>1. Parallel ulash tushunchasi</h2>
+<p>Iste'molchilarning <b>boshlari bir tugunga</b>, <b>oxirlari boshqa tugunga</b> ulansa, bu <b>parallel ulash</b> deyiladi. Tugun — tok tarmoqlanadigan yoki birlashadigan nuqta (qizil nuqtalar, M va N). Har bir iste'molchi o'z yopiq zanjirini hosil qiladi. Shuning uchun biri uzilsa, qolganlari ishlaydi. Nuqtalar tok yo'nalishini (+ dan − ga) ko'rsatadi.</p>
+<div class="g2"><div><b>Ketma-ket</b><canvas id="c1a" width="420" height="280"></canvas></div><div><b>Parallel</b><canvas id="c1b" width="420" height="280"></canvas></div></div>
+<button data-a="add">＋ Lampa</button><button data-a="rem">－ Lampa</button><button data-a="sw" id="sw1"></button><div id="bk1"></div><p id="st1" class="box"></p></div>
+<div class="card"><h2>O'zingni tekshir</h2><div id="q1"></div></div></section>
+
+<!-- 2-BO'LIM -->
+<section class="sec" id="s2"><div class="card"><h2>2. Tok kuchi va kuchlanish</h2>
+<p>Parallel ulashda: <b>U = U₁ = U₂</b>, <b>I = I₁ + I₂</b>, <b>1/R = 1/R₁ + 1/R₂</b>. Ikki rezistor uchun <b>R = R₁·R₂/(R₁+R₂)</b>. Har bir tarmoqda I = U/R (Om qonuni). Qarshiligi kichik tarmoqdan katta tok o'tadi.</p>
+<canvas id="c2" width="420" height="280"></canvas>
+<p>Kuchlanish U: <b id="uo"></b> V<input type="range" id="u" min="1" max="24" value="12"></p>
+<p>R₁: <b id="r1o"></b> Ω<input type="range" id="r1" min="2" max="30" value="6"></p>
+<p>R₂: <b id="r2o"></b> Ω<input type="range" id="r2" min="2" max="30" value="12"></p>
+<div class="w"><table id="tb"></table></div><p id="chk"></p><p id="xul" class="box"></p>
+<p class="box"><b>Muhim xulosa:</b> parallel ulashda umumiy qarshilik eng kichik qarshilikdan ham kichik. Masalan, 6 Ω va 12 Ω: R = 72/18 = 4 Ω &lt; 6 Ω. Tarmoq qo'shilsa, tok yo'li ko'payadi.</p></div>
+<div class="card"><h2>Masalalar</h2>
+<details><summary><b>1-masala.</b> U = 12 V, R₁ = 6 Ω, R₂ = 12 Ω. I₁, I₂, I va R = ?</summary><p>1) I₁ = U/R₁ = 12/6 = 2 A<br>2) I₂ = 12/12 = 1 A<br>3) I = I₁ + I₂ = 3 A<br>4) R = R₁R₂/(R₁+R₂) = 72/18 = 4 Ω (tekshiruv: 12/3 = 4 Ω ✔)</p></details>
+<details><summary><b>2-masala.</b> U = 24 V, R₁ = 20 Ω, R₂ = 30 Ω. Umumiy tok va R = ?</summary><p>1) I₁ = 24/20 = 1,2 A<br>2) I₂ = 24/30 = 0,8 A<br>3) I = 1,2 + 0,8 = 2 A<br>4) R = U/I = 24/2 = 12 Ω (formula: 600/50 = 12 Ω ✔)</p></details></div>
+<div class="card"><h2>O'zingni tekshir</h2><div id="q2"></div></div></section>
+
+<!-- 3-BO'LIM -->
+<section class="sec" id="s3"><div class="card"><h2>3. Afzalliklari va qo'llanilishi</h2>
+<p class="ok">✔ Afzalliklari:</p><ul><li>Har bir iste'molchi bir xil kuchlanishda ishlaydi.</li><li>Biri o'chsa yoki buzilsa, boshqalari ishlaydi.</li><li>Har birini alohida yoqib-o'chirish mumkin.</li></ul>
+<p class="bad">✖ Kamchiliklari:</p><ul><li>Asbob ko'paysa, umumiy tok oshadi.</li><li>Simlar qiziydi, qisqa tutashuv xavfi bor, saqlagich yoki avtomat kerak.</li></ul></div>
+<div class="card"><h2>"Elektr tarmog'i" simulyatsiyasi</h2>
+<button data-m="home">🏠 Uy (220 V)</button><button data-m="car">🚗 Avtomobil (12 V)</button>
+<canvas id="c3" width="420" height="280"></canvas><div id="bt3"></div><div class="bar"><i id="bar3"></i></div><p id="in3"></p><p id="wr3"></p></div>
+<div class="card"><h2>Bayram girlyandasi (4 lampa)</h2><div class="g2"><div><b>Ketma-ket</b><canvas id="c3a" width="420" height="280"></canvas></div><div><b>Parallel</b><canvas id="c3b" width="420" height="280"></canvas></div></div>
+<button data-g="1">Bitta lampani uzish / ulash</button><p class="box">Ketma-ketda bitta lampa uzilsa, butun girlyanda o'chadi. Lampalar kuchlanishni bo'lishgani uchun xira yonadi. Parallelda boshqalari to'liq yorqin yonadi.</p></div>
+<div class="card"><h2>🛡 Xavfsizlik qoidalari</h2><ul><li>Bitta rozetkaga ko'p quvvatli asbobni ulama.</li><li>Shikastlangan sim va vilkani ishlatma.</li><li>Ho'l qo'l bilan elektr asbobiga tegma.</li><li>Avtomat saqlagich uzilsa, sababini topib, keyin yoq.</li></ul></div>
+<div class="card"><h2>O'zingni tekshir</h2><div id="q3"></div></div></section>
+
+<!-- YAKUN -->
+<div class="card"><h2>📝 Mini-test (5 savol)</h2><div id="qf"></div></div>
+<div class="card"><h2>Ketma-ket va parallel ulash</h2><div class="w"><table>
+<tr><th></th><th>Ketma-ket</th><th>Parallel</th></tr>
+<tr><td>Tok kuchi</td><td>I = I₁ = I₂</td><td>I = I₁ + I₂</td></tr>
+<tr><td>Kuchlanish</td><td>U = U₁ + U₂</td><td>U = U₁ = U₂</td></tr>
+<tr><td>Qarshilik</td><td>R = R₁ + R₂</td><td>1/R = 1/R₁ + 1/R₂</td></tr>
+<tr><td>Umumiy R</td><td>Eng kattasidan katta</td><td>Eng kichigidan kichik</td></tr>
+<tr><td>Biri uzilsa</td><td>Hammasi o'chadi</td><td>Qolganlari ishlaydi</td></tr>
+<tr><td>Qo'llanishi</td><td>Girlyanda, saqlagich</td><td>Uy tarmog'i, avtomobil</td></tr></table></div></div>
+</main>
+<div style="max-width:1100px;margin:14px auto;padding:12px 14px;border:2px solid rgba(128,128,128,.45);border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:18px;line-height:1.4;box-sizing:border-box"><span aria-hidden="true" style="font-size:24px">📺</span><b style="flex:1;min-width:160px">Video dars: Iste’molchilarni parallel ulash</b><a href="https://youtu.be/G7EZSYm0xSE?si=EGj1G0I5bZHLWg04" target="_blank" rel="noopener" style="display:inline-block;background:#1d6fd8;color:#fff;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px">▶ Videoni ochish</a></div>
+<script>
+const $=s=>document.querySelector(s);
+// ---------- Chizish yordamchilari ----------
+const scenes=[];
+function mk(id,f){const cn=document.getElementById(id),S={c:cn.getContext('2d'),W:cn.width,H:cn.height,ph:[],dt:0};S.draw=()=>f(S);scenes.push(S);return S}
+function wire(c,p){c.beginPath();p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.stroke()}
+const d2=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+function len(p){let L=0;for(let i=1;i<p.length;i++)L+=d2(p[i],p[i-1]);return L}
+function at(p,s){const L=len(p);s=((s%L)+L)%L;for(let i=1;i<p.length;i++){const d=d2(p[i],p[i-1]);if(s<=d){const k=s/d;return[p[i-1][0]+k*(p[i][0]-p[i-1][0]),p[i-1][1]+k*(p[i][1]-p[i-1][1])]}s-=d}return p[0]}
+function txt(c,s,x,y,al,sz,col){c.font=`bold ${sz||13}px system-ui`;c.textAlign=al||'center';c.fillStyle=col||'#10243e';c.fillText(s,x,y)}
+// Zaryad nuqtalari: tok katta bo'lsa tezroq va zichroq
+function dots(S,i,p,I){if(I<=0)return;S.ph[i]=(S.ph[i]||0)+S.dt*Math.min(200,30+I*35);const n=Math.min(16,Math.max(3,Math.round(I*2.5)+3)),g=len(p)/n,c=S.c;c.fillStyle='#d9480f';for(let k=0;k<n;k++){const q=at(p,S.ph[i]+k*g);c.beginPath();c.arc(q[0],q[1],4,0,7);c.fill()}}
+function bulb(c,x,y,g,bk){if(g>0){const r=c.createRadialGradient(x,y,2,x,y,36);r.addColorStop(0,`rgba(255,200,0,${.35+.5*Math.min(1,g)})`);r.addColorStop(1,'rgba(255,200,0,0)');c.fillStyle=r;c.fillRect(x-38,y-38,76,76)}
+c.fillStyle=g>0?'#ffd84a':'#e6ebf2';c.strokeStyle='#10243e';c.lineWidth=2;c.beginPath();c.arc(x,y,15,0,7);c.fill();c.stroke();c.beginPath();c.moveTo(x-10,y-10);c.lineTo(x+10,y+10);c.moveTo(x+10,y-10);c.lineTo(x-10,y+10);c.stroke();
+if(bk){c.strokeStyle='#c0262d';c.lineWidth=3;wire(c,[[x-20,y+18],[x+20,y-18]])}}
+function meter(c,x,y,l){c.fillStyle='#fff';c.strokeStyle='#10243e';c.lineWidth=2;c.beginPath();c.arc(x,y,14,0,7);c.fill();c.stroke();txt(c,l,x,y+5,'center',14)}
+function base(S,on,U,T,B,M){const c=S.c;c.fillStyle='#fff';c.fillRect(0,0,S.W,S.H);c.lineWidth=3;c.strokeStyle='#10243e';c.lineJoin='round';
+wire(c,[[30,M-8],[30,T],[55,T]]);wire(c,[[30,M+8],[30,B]]);wire(c,[[18,M-8],[42,M-8]]);c.lineWidth=6;wire(c,[[24,M+8],[36,M+8]]);c.lineWidth=3;
+txt(c,'+',50,M-4,'left',16);txt(c,'−',50,M+18,'left',16);txt(c,U,56,M+36,'left',13,'#1259c3');
+c.fillStyle='#10243e';[[55,T],[95,T]].forEach(q=>{c.beginPath();c.arc(q[0],q[1],4,0,7);c.fill()});
+c.lineWidth=4;wire(c,on?[[55,T],[95,T]]:[[55,T],[88,T-22]]);c.lineWidth=3;txt(c,on?'kalit':'kalit (ochiq)',75,T-28,'center',12)}
+// Parallel zanjir
+function par(S,br,o){o=o||{};const c=S.c,W=S.W,H=S.H,T=50,B=H-50,M=H/2,n=br.length,x0=110,xe=o.meters?W-90:W-40,on=o.on!==false;
+const xs=br.map((_,i)=>n>1?x0+i*(xe-x0)/(n-1):(x0+xe)/2);base(S,on,o.U||'',T,B,M);
+wire(c,[[95,T],[xs[n-1],T]]);wire(c,[[30,B],[xs[n-1],B]]);
+br.forEach((b,i)=>{const x=xs[i];wire(c,[[x,T],[x,B]]);dots(S,i,[[30,M-8],[30,T],[x,T],[x,B],[30,B],[30,M+8]],b.I)});
+br.forEach((b,i)=>{const x=xs[i];if(o.res){c.fillStyle='#fff';c.fillRect(x-17,M-11,34,22);c.strokeRect(x-17,M-11,34,22)}else bulb(c,x,M,b.g,b.bk);
+txt(c,b.label,x,M+38,'center',12);
+if(o.meters){meter(c,x,T+30,'A');txt(c,b.I.toFixed(2)+' A',x+18,T+34,'left',12,'#0b7a3b');
+c.save();c.setLineDash([4,4]);c.lineWidth=1.5;wire(c,[[x,T+56],[x+48,T+56],[x+48,M-14]]);wire(c,[[x+48,M+14],[x+48,B-20],[x,B-20]]);c.restore();meter(c,x+48,M,'V');txt(c,b.U.toFixed(1)+' V',x+48,M+32,'center',12,'#1259c3')}});
+if(o.meters){meter(c,30,T+30,'A');txt(c,o.tot.toFixed(2)+' A',46,T+60,'left',12,'#0b7a3b')}
+if(n>1&&o.nodes){c.fillStyle='#c0262d';xs.forEach(x=>[T,B].forEach(y=>{c.beginPath();c.arc(x,y,5,0,7);c.fill()}));txt(c,'M',xs[0],T-10,'center',15,'#c0262d');txt(c,'N',xs[0],B+22,'center',15,'#c0262d')}}
+// Ketma-ket zanjir
+function ser(S,n,bk,I,on){const c=S.c,W=S.W,T=50,B=S.H-50,M=S.H/2,xr=W-40;base(S,on,'6 V',T,B,M);
+wire(c,[[95,T],[xr,T],[xr,B],[30,B]]);dots(S,0,[[30,M-8],[30,T],[xr,T],[xr,B],[30,B],[30,M+8]],I);
+for(let i=0;i<n;i++){const x=n>1?140+i*(xr-70-140)/(n-1):(95+xr)/2;bulb(c,x,T,I,bk[i]);txt(c,'L'+(i+1),x,T+34,'center',12)}}
+// ---------- Asosiy sikl ----------
+let last=0;function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;scenes.forEach(S=>{if(S.c.canvas.offsetParent){S.dt=dt;S.draw()}});requestAnimationFrame(loop)}
+// ---------- 1-bo'lim ----------
+const s1={n:2,on:true,bk:[0,0,0]};
+mk('c1a',S=>ser(S,s1.n,s1.bk,s1.on&&!s1.bk.slice(0,s1.n).some(x=>x)?1/s1.n:0,s1.on));
+mk('c1b',S=>par(S,[...Array(s1.n)].map((_,i)=>{const I=s1.on&&!s1.bk[i]?1:0;return{I,g:I,label:'L'+(i+1),bk:s1.bk[i]}}),{on:s1.on,nodes:1,U:'6 V'}));
+function upd1(){$('#sw1').textContent='Kalit: '+(s1.on?'yoqilgan':'o\'chirilgan');
+$('#bk1').innerHTML=[...Array(s1.n)].map((_,i)=>`<button data-k="${i}">L${i+1}: ${s1.bk[i]?'ulash':'uzish'}</button>`).join('');
+const br=s1.bk.slice(0,s1.n),ps=s1.on?br.filter(x=>!x).length:0,ss=s1.on&&!br.some(x=>x)?s1.n:0;
+$('#st1').innerHTML=`Ketma-ket: yonayotgan lampa <b>${ss}/${s1.n}</b>${s1.n>1&&ss?' (xira)':''}. Parallel: yonayotgan lampa <b>${ps}/${s1.n}</b>.`}
+$('#s1').addEventListener('click',e=>{const t=e.target,a=t.dataset.a;if(a=='add'&&s1.n<3)s1.n++;else if(a=='rem'&&s1.n>1)s1.n--;else if(a=='sw')s1.on=!s1.on;else if(t.dataset.k!=null)s1.bk[+t.dataset.k]^=1;else return;upd1()});
+// ---------- 2-bo'lim ----------
+const s2={};
+function upd2(){const U=+$('#u').value,R1=+$('#r1').value,R2=+$('#r2').value;$('#uo').textContent=U;$('#r1o').textContent=R1;$('#r2o').textContent=R2;
+const I1=U/R1,I2=U/R2,I=I1+I2,R=R1*R2/(R1+R2);Object.assign(s2,{U,R1,R2,I1,I2,I});
+$('#tb').innerHTML=`<tr><th>I₁</th><th>I₂</th><th>I umumiy</th><th>U₁</th><th>U₂</th><th>R umumiy</th></tr><tr><td>${I1.toFixed(2)} A</td><td>${I2.toFixed(2)} A</td><td>${I.toFixed(2)} A</td><td>${U} V</td><td>${U} V</td><td>${R.toFixed(2)} Ω</td></tr>`;
+$('#chk').innerHTML=Math.abs(I1+I2-U/R)<1e-9?`<span class="ok">✔ I₁ + I₂ = ${I1.toFixed(2)} + ${I2.toFixed(2)} = ${I.toFixed(2)} A = I umumiy</span>`:'<span class="bad">✖ Mos emas</span>';
+$('#xul').innerHTML=`R = ${R1}·${R2}/${R1+R2} = <b>${R.toFixed(2)} Ω</b> &lt; ${Math.min(R1,R2)} Ω (eng kichik qarshilik).`}
+['u','r1','r2'].forEach(i=>$('#'+i).oninput=upd2);
+mk('c2',S=>par(S,[{I:s2.I1,U:s2.U,label:'R₁='+s2.R1+' Ω'},{I:s2.I2,U:s2.U,label:'R₂='+s2.R2+' Ω'}],{res:1,meters:1,nodes:1,tot:s2.I,U:s2.U+' V'}));
+// ---------- 3-bo'lim ----------
+const D={home:{U:220,lim:16,d:[['Lampa',60],['Choynak',2000],['Televizor',150],['Dazmol',1800]]},car:{U:12,lim:30,d:[['Faralar',110],['Radio',36],['Signal',60],['Isitgich',180]]}};
+let m='home',on=[0,0,0,0],trip=0,tripI=0;
+const cur=()=>on.reduce((s,v,i)=>s+v*D[m].d[i][1]/D[m].U,0);
+function upd3(){const k=D[m];let I=cur();if(I>k.lim&&!trip){trip=1;tripI=I;on=[0,0,0,0];I=0}
+$('#bt3').innerHTML=k.d.map((d,i)=>`<button data-d="${i}">${d[0]} (${d[1]} W): ${on[i]?'o\'chirish':'ulash'}</button>`).join('')+(trip?'<button data-r="1">Avtomatni qayta yoqish</button>':'');
+$('#bar3').style.width=Math.min(100,I/k.lim*100)+'%';$('#in3').innerHTML=`Umumiy tok: <b>${I.toFixed(1)} A</b> (chegara: ${k.lim} A)`;
+$('#wr3').innerHTML=trip?`<span class="bad">⚠ Ortiqcha yuklanish! Tok ${tripI.toFixed(1)} A bo'ldi, avtomat uzildi. Qayta yoqishdan oldin yukni kamaytiring.</span>`:I>.8*k.lim?'<span class="bad">Diqqat: tok chegaraga yaqin!</span>':'<span class="ok">Tarmoq me\'yorda.</span>'}
+mk('c3',S=>{const k=D[m];par(S,k.d.map((d,i)=>{const I=on[i]?d[1]/k.U:0;return{I,g:I>0?1:0,label:d[0]+' '+I.toFixed(1)+'A'}}),{on:!trip,U:k.U+' V',nodes:1})});
+$('#s3').addEventListener('click',e=>{const t=e.target.dataset;if(t.m){m=t.m;on=[0,0,0,0];trip=0}else if(t.d!=null){if(!trip)on[+t.d]^=1}else if(t.r)trip=0;else if(t.g)gb^=1;else return;upd3()});
+let gb=0;
+mk('c3a',S=>ser(S,4,[0,0,gb,0],gb?0:.25,true));
+mk('c3b',S=>par(S,[0,1,2,3].map(i=>{const I=gb&&i==2?0:1;return{I,g:I,label:'L'+(i+1),bk:gb&&i==2}}),{nodes:1,U:'6 V'}));
+// ---------- Savollar ----------
+function quiz(id,qs,fin){const el=$('#'+id),ans=[];
+el.innerHTML=qs.map((q,i)=>`<div class="q"><b>${i+1}. ${q.q}</b>${q.o.map((o,j)=>`<button class="opt" data-i="${i}" data-j="${j}">${o}</button>`).join('')}<div id="${id}f${i}"></div></div>`).join('')+(fin?'<button id="fin">Natijani ko\'rish</button><div id="res"></div>':'');
+el.onclick=e=>{const b=e.target.closest('.opt');if(b){const i=+b.dataset.i,j=+b.dataset.j;ans[i]=j;el.querySelectorAll(`.opt[data-i="${i}"]`).forEach(x=>x.classList.toggle('sel',x===b));
+if(!fin)$('#'+id+'f'+i).innerHTML=j==qs[i].a?`<span class="ok">✔ To'g'ri!</span> ${qs[i].e}`:`<span class="bad">✖ Noto'g'ri.</span> ${qs[i].e}`}
+if(e.target.id=='fin'){let s=0,h='';qs.forEach((q,i)=>{if(ans[i]==q.a)s++;else h+=`<p><span class="bad">${i+1}-savol:</span> sizning javob: ${ans[i]==null?'yo\'q':q.o[ans[i]]}. To'g'ri javob: <b>${q.o[q.a]}</b>. ${q.e}</p>`});
+$('#res').innerHTML=`<p class="box"><b>Natija: ${s}/${qs.length}</b></p>`+(h||'<p class="ok">Barakalla! Xato yo\'q.</p>')}}}
+quiz('q1',[{q:'Parallel ulashda iste\'molchilarning boshlari qanday ulanadi?',o:['Bir tugunga','Birin-ketin','Turli batareyalarga'],a:0,e:'Boshlari bir tugunga, oxirlari boshqa tugunga ulanadi.'},
+{q:'Parallel zanjirda bitta lampa uzilsa, qolganlari...',o:['Yonishda davom etadi','Hammasi o\'chadi','Xira yonadi'],a:0,e:'Har bir tarmoq mustaqil yopiq zanjir.'},
+{q:'Tugun nima?',o:['Tok tarmoqlanadigan yoki birlashadigan nuqta','Batareya qutbi','Kalit'],a:0,e:'Rasmda qizil nuqtalar bilan belgilangan.'}]);
+quiz('q2',[{q:'U = 12 V, R = 6 Ω bo\'lsa, tok kuchi qancha?',o:['2 A','0,5 A','72 A'],a:0,e:'I = U/R = 12/6 = 2 A.'},
+{q:'Ikkita 10 Ω rezistor parallel ulansa, R = ?',o:['5 Ω','20 Ω','10 Ω'],a:0,e:'R = 10·10/20 = 5 Ω. U eng kichikdan ham kichik.'},
+{q:'I = 3 A, I₁ = 2 A bo\'lsa, I₂ = ?',o:['1 A','5 A','6 A'],a:0,e:'I₂ = I − I₁ = 3 − 2 = 1 A.'}]);
+quiz('q3',[{q:'Uyda asboblar qanday ulanadi?',o:['Parallel','Ketma-ket','Aralash emas, bittadan'],a:0,e:'Hammasi 220 V ishlaydi va alohida yoqiladi.'},
+{q:'Tarmoqqa asbob ko\'p ulansa, umumiy tok...',o:['Oshadi','Kamayadi','O\'zgarmaydi'],a:0,e:'I = I₁ + I₂ + ... yig\'indisi oshadi.'},
+{q:'Avtomat saqlagich nima qiladi?',o:['Tok oshsa zanjirni uzadi','Kuchlanishni oshiradi','Qarshilikni oshiradi'],a:0,e:'Simlar qizib ketmasligi uchun himoya qiladi.'}]);
+quiz('qf',[{q:'R₁ = 4 Ω, R₂ = 12 Ω parallel. R = ?',o:['16 Ω','3 Ω','8 Ω'],a:1,e:'R = 48/16 = 3 Ω.'},
+{q:'Parallel ulashda hamma tarmoqda bir xil bo\'ladi:',o:['Tok kuchi','Kuchlanish','Qarshilik'],a:1,e:'U = U₁ = U₂.'},
+{q:'Umumiy tok formulasi:',o:['I = I₁ = I₂','I = I₁ + I₂','I = I₁ · I₂'],a:1,e:'Tok tugunda bo\'linadi, keyin qo\'shiladi.'},
+{q:'Parallel ulashda umumiy qarshilik...',o:['Eng kattasidan katta','Eng kichigidan kichik','Qarshiliklar yig\'indisi'],a:1,e:'Tok o\'tadigan yo\'llar ko\'payadi.'},
+{q:'Parallel girlyandada bitta lampa uzilsa:',o:['Hammasi o\'chadi','Qolganlari yonadi','Hammasi xira'],a:1,e:'Tarmoqlar mustaqil.'}],1);
+// ---------- Bo'limlarni almashtirish ----------
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button,.sec').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#s'+b.dataset.t).classList.add('on')});
+upd1();upd2();upd3();requestAnimationFrame(loop);
+</script><div id="xtra"></div><script>window.XD={"s": 15645, "w": [["PARALLEL", "Tarmoqlangan ulash"], ["KUCHLANISH", "Hamma tarmoqda bir xil kattalik"], ["TARMOQ", "Tok ajraladigan yo'l"], ["XONADON", "Iste'molchilar odatda shunday ulanadi"], ["YIG'INDI", "Umumiy tok tarmoqlardagi toklarning ... i"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

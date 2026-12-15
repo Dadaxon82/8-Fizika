@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masalalar yechish: Joul–Lens qonuni</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>🧮 Masalalar yechish: Joul–Lens qonuni</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="card"><h2>🎯 Dars maqsadi</h2><p>Ajralgan issiqlik miqdori, suvni isitish va isitgich FIK iga oid masalalar.</p></div>
+<div class="card"><h2>📐 Asosiy formulalar</h2><table><tr><th>Formula</th><th>Ma’nosi</th><th>Birlik</th></tr><tr><td class='fm'>Q = I²·R·t</td><td style='text-align:left'>Joul–Lens qonuni</td><td>J</td></tr><tr><td class='fm'>Q = U·I·t = U²·t / R</td><td style='text-align:left'>boshqa ko‘rinishlari</td><td>J</td></tr><tr><td class='fm'>Q = c·m·Δt</td><td style='text-align:left'>isitishga ketgan issiqlik (suv: c = 4200 J/(kg·°C))</td><td>J</td></tr><tr><td class='fm'>η = Q_foyd / (P·t)</td><td style='text-align:left'>isitgichning FIK i</td><td>—</td></tr></table></div>
+<div class="card"><h3>🧭 Masala yechish algoritmi</h3>
+<ol>
+<li><b>Qisqa yozuv:</b> «Berilgan» va «Topish kerak» ni yozing.</li>
+<li><b>Birliklar:</b> hamma kattaliklarni SI ga keltiring (mA→A, mkC→C, sm²→m², min→s).</li>
+<li><b>Formula:</b> berilganlar va noma’lumni bog‘lovchi formulani tanlang.</li>
+<li><b>Ifodalash:</b> noma’lumni formuladan ajrating (kerak bo‘lsa).</li>
+<li><b>Hisoblash:</b> sonlarni qo‘yib hisoblang, birligini yozing.</li>
+<li><b>Tekshirish:</b> javob mantiqiymi? (masalan, parallel ulashda umumiy R kichikroq bo‘lishi kerak.)</li>
+</ol></div>
+<div class="card"><h3>⚠️ Maslahat va tipik xatolar</h3><ul><li>Ketma-ket ulashda tok bir xil → Q ~ R. Parallel ulashda U bir xil → Q ~ 1/R.</li><li>Suv isitish masalasida: P·t·η = c·m·Δt.</li><li>FIK ni kasr (0,8) yoki foizda (80 %) berish mumkin — hisoblashda kasrga o‘tkazing.</li></ul></div>
+</section>
+<section class="tab" id="s1">
+<div class="card"><p>Har bir masalaning to‘liq yechimi keltirilgan. Avval o‘zingiz yechib ko‘ring, so‘ng solishtiring.</p></div><div id="wk"></div>
+</section>
+<section class="tab" id="s2">
+<div class="card"><p>Javobni son ko‘rinishida kiriting (o‘nlik kasr uchun vergul yoki nuqta; masalan, <b>2,5</b> yoki <b>3·10^-6</b>). Xato qilsangiz — «💡 Formula» tugmasini bosing. «🔄 Yangi variant» boshqa sonlar bilan shu masalaning o‘zini beradi.</p><div class="row"><b>Bajarildi:</b> <span class="big" id="dn">0</span><span class="big">/</span><span class="big" id="tt">0</span></div></div><div id="pr"></div>
+</section>
+<section class="tab" id="s3">
+<div id="qz"></div>
+</section>
+<section class="tab" id="s4">
+<div class="card"><p>Uyga vazifa: daftaringizda yechib, javobingizni tekshiring («Javobni ko‘rsat» ni bosing).</p></div><div id="hw"></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+initTabs(["1. Eslab qoling", "2. Namunalar", "3. Mashqlar", "4. Test", "5. Uyga vazifa"]);
+
+const WK=[[{"t": "Qarshiligi 10 Ω bo‘lgan o‘tkazgichdan 2 A tok 30 s davomida o‘tdi. Ajralgan issiqlik miqdori qancha?", "g": ["I = 2 A", "R = 10 Ω", "t = 30 s"], "f": "Q = ? (J)", "s": ["Joul–Lens qonuni: Q = I²·R·t", "Q = 2² · 10 · 30 = 1200 J"], "a": 1200.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}], [{"t": "1 kg suvni 50 °C ga isitish uchun qancha issiqlik kerak? (c = 4200 J/(kg·°C))", "g": ["m = 1 kg", "Δt = 50 °C", "c = 4200 J/(kg·°C)"], "f": "Q = ? (J)", "s": ["Q = c·m·Δt", "Q = 4200 · 1 · 50 = 210 000 J"], "a": 210000.0, "u": "J", "h": "Q = c·m·Δt", "tol": 0.02}], [{"t": "Quvvati 1000 W bo‘lgan isitgichning FIK i 80 %. U 1 kg suvni 60 °C ga isitishi uchun qancha vaqt (s) kerak? (c = 4200 J/(kg·°C))", "g": ["P = 1000 W", "η = 80 %", "m = 1 kg", "Δt = 60 °C"], "f": "t = ? (s)", "s": ["Foydali issiqlik: Q = c·m·Δt = 252 000 J", "η = Q / (P·t)  ⇒  t = Q / (η·P)", "t = 252 000 / (0,8 · 1000) = 315 s"], "a": 315.0, "u": "s", "h": "η = Q / (P·t)", "tol": 0.02}]];const PR=[[{"t": "Qarshiligi 20 Ω bo‘lgan o‘tkazgichdan 3 A tok 10 s davomida o‘tdi. Ajralgan issiqlik miqdori qancha?", "g": ["I = 3 A", "R = 20 Ω", "t = 10 s"], "f": "Q = ? (J)", "s": ["Joul–Lens qonuni: Q = I²·R·t", "Q = 3² · 20 · 10 = 1800 J"], "a": 1800.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}, {"t": "Qarshiligi 40 Ω bo‘lgan o‘tkazgichdan 0,5 A tok 120 s davomida o‘tdi. Ajralgan issiqlik miqdori qancha?", "g": ["I = 0,5 A", "R = 40 Ω", "t = 120 s"], "f": "Q = ? (J)", "s": ["Joul–Lens qonuni: Q = I²·R·t", "Q = 0,5² · 40 · 120 = 1200 J"], "a": 1200.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}, {"t": "Qarshiligi 10 Ω bo‘lgan o‘tkazgichdan 2 A tok 30 s davomida o‘tdi. Ajralgan issiqlik miqdori qancha?", "g": ["I = 2 A", "R = 10 Ω", "t = 30 s"], "f": "Q = ? (J)", "s": ["Joul–Lens qonuni: Q = I²·R·t", "Q = 2² · 10 · 30 = 1200 J"], "a": 1200.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}], [{"t": "Qarshiligi 6 Ω bo‘lgan spiral 12 V kuchlanishga ulandi. 50 s da qancha issiqlik ajraladi?", "g": ["U = 12 V", "R = 6 Ω", "t = 50 s"], "f": "Q = ? (J)", "s": ["Q = U²·t / R", "Q = 12² · 50 / 6 = 1200 J"], "a": 1200.0, "u": "J", "h": "Q = U²·t / R", "tol": 0.02}, {"t": "Qarshiligi 18 Ω bo‘lgan spiral 36 V kuchlanishga ulandi. 30 s da qancha issiqlik ajraladi?", "g": ["U = 36 V", "R = 18 Ω", "t = 30 s"], "f": "Q = ? (J)", "s": ["Q = U²·t / R", "Q = 36² · 30 / 18 = 2160 J"], "a": 2160.0, "u": "J", "h": "Q = U²·t / R", "tol": 0.02}, {"t": "Qarshiligi 44 Ω bo‘lgan spiral 220 V kuchlanishga ulandi. 10 s da qancha issiqlik ajraladi?", "g": ["U = 220 V", "R = 44 Ω", "t = 10 s"], "f": "Q = ? (J)", "s": ["Q = U²·t / R", "Q = 220² · 10 / 44 = 11 000 J"], "a": 11000.0, "u": "J", "h": "Q = U²·t / R", "tol": 0.02}], [{"t": "Quvvati 2100 W bo‘lgan elektr isitgich 1,5 kg suvni 40 °C ga isitadi. Isitgichning FIK 100% deb olib, isitish vaqtini toping. (c = 4200 J/(kg·°C))", "g": ["P = 2100 W", "m = 1,5 kg", "Δt = 40 °C"], "f": "t = ? (s)", "s": ["Suv olgan issiqlik: Q = c·m·Δt = 4200 · 1,5 · 40 = 252 000 J", "Isitgich bergan energiya: A = P·t. Q = A  ⇒  t = Q / P", "t = 252 000 / 2100 = 120 s"], "a": 120.0, "u": "s", "h": "P·t = c·m·Δt", "tol": 0.02}, {"t": "Quvvati 800 W bo‘lgan elektr isitgich 0,4 kg suvni 50 °C ga isitadi. Isitgichning FIK 100% deb olib, isitish vaqtini toping. (c = 4200 J/(kg·°C))", "g": ["P = 800 W", "m = 0,4 kg", "Δt = 50 °C"], "f": "t = ? (s)", "s": ["Suv olgan issiqlik: Q = c·m·Δt = 4200 · 0,4 · 50 = 84 000 J", "Isitgich bergan energiya: A = P·t. Q = A  ⇒  t = Q / P", "t = 84 000 / 800 = 105 s"], "a": 105.0, "u": "s", "h": "P·t = c·m·Δt", "tol": 0.02}, {"t": "Quvvati 1000 W bo‘lgan elektr isitgich 1 kg suvni 50 °C ga isitadi. Isitgichning FIK 100% deb olib, isitish vaqtini toping. (c = 4200 J/(kg·°C))", "g": ["P = 1000 W", "m = 1 kg", "Δt = 50 °C"], "f": "t = ? (s)", "s": ["Suv olgan issiqlik: Q = c·m·Δt = 4200 · 1 · 50 = 210 000 J", "Isitgich bergan energiya: A = P·t. Q = A  ⇒  t = Q / P", "t = 210 000 / 1000 = 210 s"], "a": 210.0, "u": "s", "h": "P·t = c·m·Δt", "tol": 0.02}], [{"t": "Quvvati 1500 W bo‘lgan isitgichning FIK i 70 %. U 2 kg suvni 50 °C ga isitishi uchun qancha vaqt (s) kerak? (c = 4200 J/(kg·°C))", "g": ["P = 1500 W", "η = 70 %", "m = 2 kg", "Δt = 50 °C"], "f": "t = ? (s)", "s": ["Foydali issiqlik: Q = c·m·Δt = 420 000 J", "η = Q / (P·t)  ⇒  t = Q / (η·P)", "t = 420 000 / (0,7 · 1500) = 400 s"], "a": 400.0, "u": "s", "h": "η = Q / (P·t)", "tol": 0.02}, {"t": "Quvvati 2000 W bo‘lgan isitgichning FIK i 84 %. U 3 kg suvni 40 °C ga isitishi uchun qancha vaqt (s) kerak? (c = 4200 J/(kg·°C))", "g": ["P = 2000 W", "η = 84 %", "m = 3 kg", "Δt = 40 °C"], "f": "t = ? (s)", "s": ["Foydali issiqlik: Q = c·m·Δt = 504 000 J", "η = Q / (P·t)  ⇒  t = Q / (η·P)", "t = 504 000 / (0,84 · 2000) = 300 s"], "a": 300.0, "u": "s", "h": "η = Q / (P·t)", "tol": 0.02}, {"t": "Quvvati 1000 W bo‘lgan isitgichning FIK i 80 %. U 1 kg suvni 60 °C ga isitishi uchun qancha vaqt (s) kerak? (c = 4200 J/(kg·°C))", "g": ["P = 1000 W", "η = 80 %", "m = 1 kg", "Δt = 60 °C"], "f": "t = ? (s)", "s": ["Foydali issiqlik: Q = c·m·Δt = 252 000 J", "η = Q / (P·t)  ⇒  t = Q / (η·P)", "t = 252 000 / (0,8 · 1000) = 315 s"], "a": 315.0, "u": "s", "h": "η = Q / (P·t)", "tol": 0.02}], [{"t": "R₁ = 5 Ω va R₂ = 15 Ω rezistorlar ketma-ket ulangan. Birinchi rezistorda 60 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 5 Ω", "R₂ = 15 Ω", "Q₁ = 60 J"], "f": "Q₂ = ? (J)", "s": ["Ketma-ket ulashda tok va vaqt bir xil: Q = I²Rt ~ R", "Q₂ / Q₁ = R₂ / R₁  ⇒  Q₂ = 60 · 15 / 5 = 180 J"], "a": 180.0, "u": "J", "h": "Q₂ / Q₁ = R₂ / R₁", "tol": 0.02}, {"t": "R₁ = 20 Ω va R₂ = 10 Ω rezistorlar ketma-ket ulangan. Birinchi rezistorda 80 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 20 Ω", "R₂ = 10 Ω", "Q₁ = 80 J"], "f": "Q₂ = ? (J)", "s": ["Ketma-ket ulashda tok va vaqt bir xil: Q = I²Rt ~ R", "Q₂ / Q₁ = R₂ / R₁  ⇒  Q₂ = 80 · 10 / 20 = 40 J"], "a": 40.0, "u": "J", "h": "Q₂ / Q₁ = R₂ / R₁", "tol": 0.02}, {"t": "R₁ = 10 Ω va R₂ = 30 Ω rezistorlar ketma-ket ulangan. Birinchi rezistorda 100 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 10 Ω", "R₂ = 30 Ω", "Q₁ = 100 J"], "f": "Q₂ = ? (J)", "s": ["Ketma-ket ulashda tok va vaqt bir xil: Q = I²Rt ~ R", "Q₂ / Q₁ = R₂ / R₁  ⇒  Q₂ = 100 · 30 / 10 = 300 J"], "a": 300.0, "u": "J", "h": "Q₂ / Q₁ = R₂ / R₁", "tol": 0.02}], [{"t": "R₁ = 20 Ω va R₂ = 40 Ω rezistorlar parallel ulangan. Birinchi rezistorda ma’lum vaqtda 60 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 20 Ω", "R₂ = 40 Ω", "Q₁ = 60 J"], "f": "Q₂ = ? (J)", "s": ["Parallel ulashda kuchlanish va vaqt bir xil: Q = U²t/R ~ 1/R", "Q₂ / Q₁ = R₁ / R₂  ⇒  Q₂ = 60 · 20 / 40 = 30 J"], "a": 30.0, "u": "J", "h": "Q₂ / Q₁ = R₁ / R₂", "tol": 0.02}, {"t": "R₁ = 15 Ω va R₂ = 5 Ω rezistorlar parallel ulangan. Birinchi rezistorda ma’lum vaqtda 30 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 15 Ω", "R₂ = 5 Ω", "Q₁ = 30 J"], "f": "Q₂ = ? (J)", "s": ["Parallel ulashda kuchlanish va vaqt bir xil: Q = U²t/R ~ 1/R", "Q₂ / Q₁ = R₁ / R₂  ⇒  Q₂ = 30 · 15 / 5 = 90 J"], "a": 90.0, "u": "J", "h": "Q₂ / Q₁ = R₁ / R₂", "tol": 0.02}, {"t": "R₁ = 10 Ω va R₂ = 30 Ω rezistorlar parallel ulangan. Birinchi rezistorda ma’lum vaqtda 90 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 10 Ω", "R₂ = 30 Ω", "Q₁ = 90 J"], "f": "Q₂ = ? (J)", "s": ["Parallel ulashda kuchlanish va vaqt bir xil: Q = U²t/R ~ 1/R", "Q₂ / Q₁ = R₁ / R₂  ⇒  Q₂ = 90 · 10 / 30 = 30 J"], "a": 30.0, "u": "J", "h": "Q₂ / Q₁ = R₁ / R₂", "tol": 0.02}], [{"t": "Nixrom (ρ = 1,1 Ω·mm²/m) simdan isitgich spirali yasaldi: uzunligi 11 m, kesim yuzi 0,11 mm². U 220 V kuchlanishga ulandi. 30 s da qancha issiqlik ajraladi?", "g": ["l = 11 m", "S = 0,11 mm²", "U = 220 V", "t = 30 s"], "f": "Q = ? (J)", "s": ["R = ρ·l / S = 1,1 · 11 / 0,11 = 110 Ω", "Q = U²·t / R = 220² · 30 / 110 = 13 200 J"], "a": 13200.0, "u": "J", "h": "R = ρl/S,  Q = U²t/R", "tol": 0.02}, {"t": "Nixrom (ρ = 1,1 Ω·mm²/m) simdan isitgich spirali yasaldi: uzunligi 2,2 m, kesim yuzi 0,1 mm². U 220 V kuchlanishga ulandi. 10 s da qancha issiqlik ajraladi?", "g": ["l = 2,2 m", "S = 0,1 mm²", "U = 220 V", "t = 10 s"], "f": "Q = ? (J)", "s": ["R = ρ·l / S = 1,1 · 2,2 / 0,1 = 24,2 Ω", "Q = U²·t / R = 220² · 10 / 24,2 = 20 000 J"], "a": 20000.0, "u": "J", "h": "R = ρl/S,  Q = U²t/R", "tol": 0.02}, {"t": "Nixrom (ρ = 1,1 Ω·mm²/m) simdan isitgich spirali yasaldi: uzunligi 5,5 m, kesim yuzi 0,11 mm². U 220 V kuchlanishga ulandi. 60 s da qancha issiqlik ajraladi?", "g": ["l = 5,5 m", "S = 0,11 mm²", "U = 220 V", "t = 60 s"], "f": "Q = ? (J)", "s": ["R = ρ·l / S = 1,1 · 5,5 / 0,11 = 55 Ω", "Q = U²·t / R = 220² · 60 / 55 = 52 800 J"], "a": 52800.0, "u": "J", "h": "R = ρl/S,  Q = U²t/R", "tol": 0.02}]];const HW=[{"t": "Qarshiligi 40 Ω bo‘lgan o‘tkazgichdan 0,5 A tok 120 s davomida o‘tdi. Ajralgan issiqlik miqdori qancha?", "g": ["I = 0,5 A", "R = 40 Ω", "t = 120 s"], "f": "Q = ? (J)", "s": ["Joul–Lens qonuni: Q = I²·R·t", "Q = 0,5² · 40 · 120 = 1200 J"], "a": 1200.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}, {"t": "Qarshiligi 18 Ω bo‘lgan spiral 36 V kuchlanishga ulandi. 30 s da qancha issiqlik ajraladi?", "g": ["U = 36 V", "R = 18 Ω", "t = 30 s"], "f": "Q = ? (J)", "s": ["Q = U²·t / R", "Q = 36² · 30 / 18 = 2160 J"], "a": 2160.0, "u": "J", "h": "Q = U²·t / R", "tol": 0.02}, {"t": "Quvvati 800 W bo‘lgan elektr isitgich 0,4 kg suvni 50 °C ga isitadi. Isitgichning FIK 100% deb olib, isitish vaqtini toping. (c = 4200 J/(kg·°C))", "g": ["P = 800 W", "m = 0,4 kg", "Δt = 50 °C"], "f": "t = ? (s)", "s": ["Suv olgan issiqlik: Q = c·m·Δt = 4200 · 0,4 · 50 = 84 000 J", "Isitgich bergan energiya: A = P·t. Q = A  ⇒  t = Q / P", "t = 84 000 / 800 = 105 s"], "a": 105.0, "u": "s", "h": "P·t = c·m·Δt", "tol": 0.02}, {"t": "R₁ = 20 Ω va R₂ = 10 Ω rezistorlar ketma-ket ulangan. Birinchi rezistorda 80 J issiqlik ajraldi. Shu vaqtda ikkinchisida qancha issiqlik ajraladi?", "g": ["R₁ = 20 Ω", "R₂ = 10 Ω", "Q₁ = 80 J"], "f": "Q₂ = ? (J)", "s": ["Ketma-ket ulashda tok va vaqt bir xil: Q = I²Rt ~ R", "Q₂ / Q₁ = R₂ / R₁  ⇒  Q₂ = 80 · 10 / 20 = 40 J"], "a": 40.0, "u": "J", "h": "Q₂ / Q₁ = R₂ / R₁", "tol": 0.02}, {"t": "Nixrom (ρ = 1,1 Ω·mm²/m) simdan isitgich spirali yasaldi: uzunligi 2,2 m, kesim yuzi 0,1 mm². U 220 V kuchlanishga ulandi. 10 s da qancha issiqlik ajraladi?", "g": ["l = 2,2 m", "S = 0,1 mm²", "U = 220 V", "t = 10 s"], "f": "Q = ? (J)", "s": ["R = ρ·l / S = 1,1 · 2,2 / 0,1 = 24,2 Ω", "Q = U²·t / R = 220² · 10 / 24,2 = 20 000 J"], "a": 20000.0, "u": "J", "h": "R = ρl/S,  Q = U²t/R", "tol": 0.02}];const QS=[{"q": "Joul–Lens qonuni formulasi:", "o": ["Q = I·R·t", "Q = I²·R·t", "Q = I·R²·t", "Q = I / (R·t)"], "a": 1, "e": "Ajralgan issiqlik tok kuchi kvadrati, qarshilik va vaqtga to‘g‘ri proporsional.", "k": "joul"}, {"q": "Tok kuchi 2 marta oshirilsa (R, t o‘zgarmas), ajralgan issiqlik...", "o": ["4 marta ortadi", "2 marta ortadi", "o‘zgarmaydi", "2 marta kamayadi"], "a": 0, "e": "Q ~ I².", "k": "joul"}];
+renderWorked('wk',WK);
+let solved={};$('tt').textContent=PR.length;
+PR.forEach((vs,i)=>makeProblem($('pr'),vs,i+1,{vi:0,onDone:ok=>{if(ok){solved[i]=1;$('dn').textContent=Object.keys(solved).length}}}));
+const H=$('hw');HW.forEach((p,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3><details><summary>Javobni ko‘rsat</summary><div class="sol">'+solHTML(p)+'</div></details>';H.appendChild(d)});
+renderQuiz('qz',QS);
+
+</script></body></html>

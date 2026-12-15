@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masalalar yechish: xonadon zanjirlari va xavfsizlik</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>🧮 Masalalar yechish: xonadon zanjirlari va xavfsizlik</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="card"><h2>🎯 Dars maqsadi</h2><p>Uy zanjirlarida umumiy tok, saqlagich, qisqa tutashuv va elektr energiya uchun to‘lovni hisoblash.</p></div>
+<div class="card"><h2>📐 Asosiy formulalar</h2><table><tr><th>Formula</th><th>Ma’nosi</th><th>Birlik</th></tr><tr><td class='fm'>I = (P₁ + P₂ + …) / U</td><td style='text-align:left'>parallel ulangan asboblarning umumiy toki</td><td>A</td></tr><tr><td class='fm'>P_max = U·I_max</td><td style='text-align:left'>saqlagich ruxsat etgan eng katta quvvat</td><td>W</td></tr><tr><td class='fm'>I = U / R</td><td style='text-align:left'>qisqa tutashuvda R → 0, I juda katta</td><td>A</td></tr><tr><td class='fm'>to‘lov = W · narx</td><td style='text-align:left'>W — kVt·soatda</td><td>so‘m</td></tr></table></div>
+<div class="card"><h3>🧭 Masala yechish algoritmi</h3>
+<ol>
+<li><b>Qisqa yozuv:</b> «Berilgan» va «Topish kerak» ni yozing.</li>
+<li><b>Birliklar:</b> hamma kattaliklarni SI ga keltiring (mA→A, mkC→C, sm²→m², min→s).</li>
+<li><b>Formula:</b> berilganlar va noma’lumni bog‘lovchi formulani tanlang.</li>
+<li><b>Ifodalash:</b> noma’lumni formuladan ajrating (kerak bo‘lsa).</li>
+<li><b>Hisoblash:</b> sonlarni qo‘yib hisoblang, birligini yozing.</li>
+<li><b>Tekshirish:</b> javob mantiqiymi? (masalan, parallel ulashda umumiy R kichikroq bo‘lishi kerak.)</li>
+</ol></div>
+<div class="card"><h3>⚠️ Maslahat va tipik xatolar</h3><ul><li>Asboblar parallel ulangan: quvvatlar qo‘shiladi, kuchlanish 220 V bir xil.</li><li>Odam tanasi qarshiligi taxminan 1000 Ω; 10 mA dan katta tok xavfli.</li><li>Narxlar masalada shartli berilgan — real tarifni elektr ta’minoti tashkilotidan aniqlang.</li></ul></div>
+</section>
+<section class="tab" id="s1">
+<div class="card"><p>Har bir masalaning to‘liq yechimi keltirilgan. Avval o‘zingiz yechib ko‘ring, so‘ng solishtiring.</p></div><div id="wk"></div>
+</section>
+<section class="tab" id="s2">
+<div class="card"><p>Javobni son ko‘rinishida kiriting (o‘nlik kasr uchun vergul yoki nuqta; masalan, <b>2,5</b> yoki <b>3·10^-6</b>). Xato qilsangiz — «💡 Formula» tugmasini bosing. «🔄 Yangi variant» boshqa sonlar bilan shu masalaning o‘zini beradi.</p><div class="row"><b>Bajarildi:</b> <span class="big" id="dn">0</span><span class="big">/</span><span class="big" id="tt">0</span></div></div><div id="pr"></div>
+</section>
+<section class="tab" id="s3">
+<div id="qz"></div>
+</section>
+<section class="tab" id="s4">
+<div class="card"><p>Uyga vazifa: daftaringizda yechib, javobingizni tekshiring («Javobni ko‘rsat» ni bosing).</p></div><div id="hw"></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+initTabs(["1. Eslab qoling", "2. Namunalar", "3. Mashqlar", "4. Test", "5. Uyga vazifa"]);
+
+const WK=[[{"t": "Xonadonda bir vaqtda quvvatlari 1500, 500, 200 W bo‘lgan asboblar yoqilgan (parallel ulangan, tarmoq 220 V). Umumiy tok kuchi qancha?", "g": ["P = 1500 + 500 + 200 W", "U = 220 V"], "f": "I = ? (A)", "s": ["Umumiy quvvat: P = 2200 W", "I = P / U = 2200 / 220 = 10 A"], "a": 10.0, "u": "A", "h": "I = (P₁ + P₂ + …) / U", "tol": 0.02}], [{"t": "Uzaytirgich simining qarshiligi 0,2 Ω. Undan 10 A tok 600 s davomida o‘tsa, sim qancha issiqlik (J) ajratadi?", "g": ["R = 0,2 Ω", "I = 10 A", "t = 600 s"], "f": "Q = ? (J)", "s": ["Q = I²·R·t", "Q = 10² · 0,2 · 600 = 12 000 J"], "a": 12000.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}], [{"t": "Qisqa tutashuv paytida 220 V kuchlanishli manbaga ulangan simlarning qarshiligi atigi 0,1 Ω bo‘lib qoldi. Zanjirdan o‘tadigan tok kuchi qancha?", "g": ["U = 220 V", "R = 0,1 Ω"], "f": "I = ? (A)", "s": ["I = U / R", "I = 220 / 0,1 = 2200 A", "Bunday katta tok simlarni qizdirib yong‘in chiqarishi mumkin — shuning uchun saqlagichlar o‘rnatiladi."], "a": 2200.0, "u": "A", "h": "I = U / R", "tol": 0.02}]];const PR=[[{"t": "Xonadonda bir vaqtda quvvatlari 2000, 1000, 300 W bo‘lgan asboblar yoqilgan (parallel ulangan, tarmoq 220 V). Umumiy tok kuchi qancha?", "g": ["P = 2000 + 1000 + 300 W", "U = 220 V"], "f": "I = ? (A)", "s": ["Umumiy quvvat: P = 3300 W", "I = P / U = 3300 / 220 = 15 A"], "a": 15.0, "u": "A", "h": "I = (P₁ + P₂ + …) / U", "tol": 0.02}, {"t": "Xonadonda bir vaqtda quvvatlari 2200, 1800, 400 W bo‘lgan asboblar yoqilgan (parallel ulangan, tarmoq 220 V). Umumiy tok kuchi qancha?", "g": ["P = 2200 + 1800 + 400 W", "U = 220 V"], "f": "I = ? (A)", "s": ["Umumiy quvvat: P = 4400 W", "I = P / U = 4400 / 220 = 20 A"], "a": 20.0, "u": "A", "h": "I = (P₁ + P₂ + …) / U", "tol": 0.02}, {"t": "Xonadonda bir vaqtda quvvatlari 1500, 500, 200 W bo‘lgan asboblar yoqilgan (parallel ulangan, tarmoq 220 V). Umumiy tok kuchi qancha?", "g": ["P = 1500 + 500 + 200 W", "U = 220 V"], "f": "I = ? (A)", "s": ["Umumiy quvvat: P = 2200 W", "I = P / U = 2200 / 220 = 10 A"], "a": 10.0, "u": "A", "h": "I = (P₁ + P₂ + …) / U", "tol": 0.02}], [{"t": "Xonadon zanjiri 10 A li avtomat (saqlagich) bilan himoyalangan. 220 V tarmoqda bir vaqtda yoqish mumkin bo‘lgan asboblarning eng katta umumiy quvvati qancha?", "g": ["I_max = 10 A", "U = 220 V"], "f": "P_max = ? (W)", "s": ["P = U·I", "P = 220 · 10 = 2200 W"], "a": 2200.0, "u": "W", "h": "P = U·I", "tol": 0.02}, {"t": "Xonadon zanjiri 25 A li avtomat (saqlagich) bilan himoyalangan. 220 V tarmoqda bir vaqtda yoqish mumkin bo‘lgan asboblarning eng katta umumiy quvvati qancha?", "g": ["I_max = 25 A", "U = 220 V"], "f": "P_max = ? (W)", "s": ["P = U·I", "P = 220 · 25 = 5500 W"], "a": 5500.0, "u": "W", "h": "P = U·I", "tol": 0.02}, {"t": "Xonadon zanjiri 16 A li avtomat (saqlagich) bilan himoyalangan. 220 V tarmoqda bir vaqtda yoqish mumkin bo‘lgan asboblarning eng katta umumiy quvvati qancha?", "g": ["I_max = 16 A", "U = 220 V"], "f": "P_max = ? (W)", "s": ["P = U·I", "P = 220 · 16 = 3520 W"], "a": 3520.0, "u": "W", "h": "P = U·I", "tol": 0.02}], [{"t": "Uzaytirgich simining qarshiligi 0,5 Ω. Undan 20 A tok 60 s davomida o‘tsa, sim qancha issiqlik (J) ajratadi?", "g": ["R = 0,5 Ω", "I = 20 A", "t = 60 s"], "f": "Q = ? (J)", "s": ["Q = I²·R·t", "Q = 20² · 0,5 · 60 = 12 000 J"], "a": 12000.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}, {"t": "Uzaytirgich simining qarshiligi 0,1 Ω. Undan 15 A tok 100 s davomida o‘tsa, sim qancha issiqlik (J) ajratadi?", "g": ["R = 0,1 Ω", "I = 15 A", "t = 100 s"], "f": "Q = ? (J)", "s": ["Q = I²·R·t", "Q = 15² · 0,1 · 100 = 2250 J"], "a": 2250.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}, {"t": "Uzaytirgich simining qarshiligi 0,2 Ω. Undan 10 A tok 600 s davomida o‘tsa, sim qancha issiqlik (J) ajratadi?", "g": ["R = 0,2 Ω", "I = 10 A", "t = 600 s"], "f": "Q = ? (J)", "s": ["Q = I²·R·t", "Q = 10² · 0,2 · 600 = 12 000 J"], "a": 12000.0, "u": "J", "h": "Q = I²·R·t", "tol": 0.02}], [{"t": "Qisqa tutashuv paytida 12 V kuchlanishli manbaga ulangan simlarning qarshiligi atigi 0,02 Ω bo‘lib qoldi. Zanjirdan o‘tadigan tok kuchi qancha?", "g": ["U = 12 V", "R = 0,02 Ω"], "f": "I = ? (A)", "s": ["I = U / R", "I = 12 / 0,02 = 600 A", "Bunday katta tok simlarni qizdirib yong‘in chiqarishi mumkin — shuning uchun saqlagichlar o‘rnatiladi."], "a": 600.0, "u": "A", "h": "I = U / R", "tol": 0.02}, {"t": "Qisqa tutashuv paytida 220 V kuchlanishli manbaga ulangan simlarning qarshiligi atigi 0,44 Ω bo‘lib qoldi. Zanjirdan o‘tadigan tok kuchi qancha?", "g": ["U = 220 V", "R = 0,44 Ω"], "f": "I = ? (A)", "s": ["I = U / R", "I = 220 / 0,44 = 500 A", "Bunday katta tok simlarni qizdirib yong‘in chiqarishi mumkin — shuning uchun saqlagichlar o‘rnatiladi."], "a": 500.0, "u": "A", "h": "I = U / R", "tol": 0.02}, {"t": "Qisqa tutashuv paytida 220 V kuchlanishli manbaga ulangan simlarning qarshiligi atigi 0,1 Ω bo‘lib qoldi. Zanjirdan o‘tadigan tok kuchi qancha?", "g": ["U = 220 V", "R = 0,1 Ω"], "f": "I = ? (A)", "s": ["I = U / R", "I = 220 / 0,1 = 2200 A", "Bunday katta tok simlarni qizdirib yong‘in chiqarishi mumkin — shuning uchun saqlagichlar o‘rnatiladi."], "a": 2200.0, "u": "A", "h": "I = U / R", "tol": 0.02}], [{"t": "Inson tanasining qarshiligi taxminan 1000 Ω deb olinsa, 36 V kuchlanishda tana orqali o‘tadigan tok necha milliamper (mA) bo‘ladi?", "g": ["U = 36 V", "R = 1000 Ω"], "f": "I = ? (mA)", "s": ["I = U / R", "I = 36 / 1000 = 0,036 A = 36 mA", "10 mA dan katta tok xavfli, 100 mA va undan katta tok hayot uchun o‘ta xavfli."], "a": 36.0, "u": "mA", "h": "I = U / R", "tol": 0.02}, {"t": "Inson tanasining qarshiligi taxminan 1200 Ω deb olinsa, 12 V kuchlanishda tana orqali o‘tadigan tok necha milliamper (mA) bo‘ladi?", "g": ["U = 12 V", "R = 1200 Ω"], "f": "I = ? (mA)", "s": ["I = U / R", "I = 12 / 1200 = 0,01 A = 10 mA", "10 mA dan katta tok xavfli, 100 mA va undan katta tok hayot uchun o‘ta xavfli."], "a": 10.0, "u": "mA", "h": "I = U / R", "tol": 0.02}, {"t": "Inson tanasining qarshiligi taxminan 1000 Ω deb olinsa, 220 V kuchlanishda tana orqali o‘tadigan tok necha milliamper (mA) bo‘ladi?", "g": ["U = 220 V", "R = 1000 Ω"], "f": "I = ? (mA)", "s": ["I = U / R", "I = 220 / 1000 = 0,22 A = 220 mA", "10 mA dan katta tok xavfli, 100 mA va undan katta tok hayot uchun o‘ta xavfli."], "a": 220.0, "u": "mA", "h": "I = U / R", "tol": 0.02}], [{"t": "Quvvati 60 W bo‘lgan 5 ta lampochka kuniga 4 soatdan yonadi. 1 kVt·soat narxi (shartli) 800 so‘m bo‘lsa, bir kunlik to‘lov necha so‘m?", "g": ["P = 60 W × 5 ta = 300 W", "t = 4 soat", "narx = 800 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["W = P·t = 0,3 kVt · 4 soat = 1,2 kVt·soat", "To‘lov = 1,2 · 800 = 960 so‘m"], "a": 960.0, "u": "so‘m", "h": "W = P·t,  to‘lov = W·narx", "tol": 0.02}, {"t": "Quvvati 20 W bo‘lgan 10 ta lampochka kuniga 6 soatdan yonadi. 1 kVt·soat narxi (shartli) 900 so‘m bo‘lsa, bir kunlik to‘lov necha so‘m?", "g": ["P = 20 W × 10 ta = 200 W", "t = 6 soat", "narx = 900 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["W = P·t = 0,2 kVt · 6 soat = 1,2 kVt·soat", "To‘lov = 1,2 · 900 = 1080 so‘m"], "a": 1080.0, "u": "so‘m", "h": "W = P·t,  to‘lov = W·narx", "tol": 0.02}, {"t": "Quvvati 100 W bo‘lgan 4 ta lampochka kuniga 5 soatdan yonadi. 1 kVt·soat narxi (shartli) 1000 so‘m bo‘lsa, bir kunlik to‘lov necha so‘m?", "g": ["P = 100 W × 4 ta = 400 W", "t = 5 soat", "narx = 1000 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["W = P·t = 0,4 kVt · 5 soat = 2 kVt·soat", "To‘lov = 2 · 1000 = 2000 so‘m"], "a": 2000.0, "u": "so‘m", "h": "W = P·t,  to‘lov = W·narx", "tol": 0.02}], [{"t": "Elektr hisoblagichning oy boshidagi ko‘rsatishi 2000 kVt·soat, oy oxirida 2150 kVt·soat bo‘ldi. 1 kVt·soat energiya narxi (shartli) 1000 so‘m bo‘lsa, oy uchun to‘lov necha so‘m?", "g": ["W₁ = 2000 kVt·soat", "W₂ = 2150 kVt·soat", "narx = 1000 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["Sarflangan energiya: W = W₂ − W₁ = 150 kVt·soat", "To‘lov = 150 · 1000 = 150 000 so‘m"], "a": 150000.0, "u": "so‘m", "h": "to‘lov = (W₂ − W₁)·narx", "tol": 0.02}, {"t": "Elektr hisoblagichning oy boshidagi ko‘rsatishi 500 kVt·soat, oy oxirida 620 kVt·soat bo‘ldi. 1 kVt·soat energiya narxi (shartli) 900 so‘m bo‘lsa, oy uchun to‘lov necha so‘m?", "g": ["W₁ = 500 kVt·soat", "W₂ = 620 kVt·soat", "narx = 900 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["Sarflangan energiya: W = W₂ − W₁ = 120 kVt·soat", "To‘lov = 120 · 900 = 108 000 so‘m"], "a": 108000.0, "u": "so‘m", "h": "to‘lov = (W₂ − W₁)·narx", "tol": 0.02}, {"t": "Elektr hisoblagichning oy boshidagi ko‘rsatishi 1250 kVt·soat, oy oxirida 1380 kVt·soat bo‘ldi. 1 kVt·soat energiya narxi (shartli) 800 so‘m bo‘lsa, oy uchun to‘lov necha so‘m?", "g": ["W₁ = 1250 kVt·soat", "W₂ = 1380 kVt·soat", "narx = 800 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["Sarflangan energiya: W = W₂ − W₁ = 130 kVt·soat", "To‘lov = 130 · 800 = 104 000 so‘m"], "a": 104000.0, "u": "so‘m", "h": "to‘lov = (W₂ − W₁)·narx", "tol": 0.02}]];const HW=[{"t": "Xonadonda bir vaqtda quvvatlari 2200, 1800, 400 W bo‘lgan asboblar yoqilgan (parallel ulangan, tarmoq 220 V). Umumiy tok kuchi qancha?", "g": ["P = 2200 + 1800 + 400 W", "U = 220 V"], "f": "I = ? (A)", "s": ["Umumiy quvvat: P = 4400 W", "I = P / U = 4400 / 220 = 20 A"], "a": 20.0, "u": "A", "h": "I = (P₁ + P₂ + …) / U", "tol": 0.02}, {"t": "Xonadon zanjiri 25 A li avtomat (saqlagich) bilan himoyalangan. 220 V tarmoqda bir vaqtda yoqish mumkin bo‘lgan asboblarning eng katta umumiy quvvati qancha?", "g": ["I_max = 25 A", "U = 220 V"], "f": "P_max = ? (W)", "s": ["P = U·I", "P = 220 · 25 = 5500 W"], "a": 5500.0, "u": "W", "h": "P = U·I", "tol": 0.02}, {"t": "Qisqa tutashuv paytida 220 V kuchlanishli manbaga ulangan simlarning qarshiligi atigi 0,44 Ω bo‘lib qoldi. Zanjirdan o‘tadigan tok kuchi qancha?", "g": ["U = 220 V", "R = 0,44 Ω"], "f": "I = ? (A)", "s": ["I = U / R", "I = 220 / 0,44 = 500 A", "Bunday katta tok simlarni qizdirib yong‘in chiqarishi mumkin — shuning uchun saqlagichlar o‘rnatiladi."], "a": 500.0, "u": "A", "h": "I = U / R", "tol": 0.02}, {"t": "Inson tanasining qarshiligi taxminan 1200 Ω deb olinsa, 12 V kuchlanishda tana orqali o‘tadigan tok necha milliamper (mA) bo‘ladi?", "g": ["U = 12 V", "R = 1200 Ω"], "f": "I = ? (mA)", "s": ["I = U / R", "I = 12 / 1200 = 0,01 A = 10 mA", "10 mA dan katta tok xavfli, 100 mA va undan katta tok hayot uchun o‘ta xavfli."], "a": 10.0, "u": "mA", "h": "I = U / R", "tol": 0.02}, {"t": "Quvvati 20 W bo‘lgan 10 ta lampochka kuniga 6 soatdan yonadi. 1 kVt·soat narxi (shartli) 900 so‘m bo‘lsa, bir kunlik to‘lov necha so‘m?", "g": ["P = 20 W × 10 ta = 200 W", "t = 6 soat", "narx = 900 so‘m/kVt·soat"], "f": "to‘lov = ? (so‘m)", "s": ["W = P·t = 0,2 kVt · 6 soat = 1,2 kVt·soat", "To‘lov = 1,2 · 900 = 1080 so‘m"], "a": 1080.0, "u": "so‘m", "h": "W = P·t,  to‘lov = W·narx", "tol": 0.02}];const QS=[{"q": "Xonadonda iste’molchilar tarmoqqa qanday ulanadi?", "o": ["Ketma-ket", "Parallel", "Faqat aralash", "Ulanmaydi"], "a": 1, "e": "Parallel ulashda har bir asbob 220 V ni oladi va mustaqil ishlaydi.", "k": "uy"}, {"q": "Saqlagich (avtomat) zanjirga qanday ulanadi?", "o": ["Parallel", "Ketma-ket", "Voltmetr bilan birga", "Yerga"], "a": 1, "e": "Tok oshib ketsa, saqlagich zanjirni uzishi uchun u asosiy zanjirga ketma-ket ulanadi.", "k": "uy"}, {"q": "Odam uchun xavfsiz hisoblangan kuchlanish (nam xonalarda):", "o": ["220 V", "380 V", "1000 V", "36 V dan oshmasligi kerak"], "a": 3, "e": "Quruq xonada 42 V, nam xonada 12–36 V gacha kuchlanish xavfsiz hisoblanadi.", "k": "xavf"}, {"q": "Elektr asboblarini nam qo‘l bilan ushlash nima uchun xavfli?", "o": ["Asbob salqinlashadi", "Magnit maydon paydo bo‘ladi", "Xavfli emas", "Nam teri qarshiligi kichik bo‘lib, tana orqali katta tok o‘tadi"], "a": 3, "e": "Qarshilik kamaysa I = U/R ortadi.", "k": "xavf"}];
+renderWorked('wk',WK);
+let solved={};$('tt').textContent=PR.length;
+PR.forEach((vs,i)=>makeProblem($('pr'),vs,i+1,{vi:0,onDone:ok=>{if(ok){solved[i]=1;$('dn').textContent=Object.keys(solved).length}}}));
+const H=$('hw');HW.forEach((p,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3><details><summary>Javobni ko‘rsat</summary><div class="sol">'+solHTML(p)+'</div></details>';H.appendChild(d)});
+renderQuiz('qz',QS);
+
+</script></body></html>
