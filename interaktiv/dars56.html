@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Yerning magnit maydoni</title>
+<style>
+:root{--bg:#f4f6fa;--fg:#1b2030;--cd:#fff;--mu:#566078;--ac:#2f6fed;--ln:#d5dbe8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10141f;--fg:#e6eaf3;--cd:#1b2232;--mu:#9aa5bd;--ac:#6c9bff;--ln:#2f3a52;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10141f;--fg:#e6eaf3;--cd:#1b2232;--mu:#9aa5bd;--ac:#6c9bff;--ln:#2f3a52;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:12px}
+h1{font-size:20px;margin:6px 0 10px}h3{font-size:16px;margin:18px 0 6px}
+button{font:inherit;padding:7px 12px;border:1px solid var(--ln);border-radius:8px;background:var(--cd);color:var(--fg);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.tabs,.bar,.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+section{display:none}section.on{display:block}
+.th{color:var(--mu);margin:6px 0}
+canvas{width:100%;height:auto;background:var(--cd);border:1px solid var(--ln);border-radius:12px;touch-action:none;display:block}
+label{display:flex;gap:6px;align-items:center}
+.q{background:var(--cd);border:1px solid var(--ln);border-radius:10px;padding:10px;margin:8px 0}
+.q button{display:block;width:100%;text-align:left;margin:5px 0}
+.q .ok{background:#2e9e5b;color:#fff}.q .no{background:#d64545;color:#fff}.e{margin:4px 0 0;color:var(--mu)}
+.bw{height:12px;background:var(--ln);border-radius:6px;margin:4px 0 8px}.bw i{display:block;height:100%;min-width:4px;border-radius:6px}
+.sm{font-size:12px;color:var(--mu)}
+</style></head><body><main>
+<h1>🧭 Yerning magnit maydoni</h1>
+<div class="tabs" id="tabs"><button class="on">1. Hosil bo‘lishi</button><button>2. Qutblar va xususiyatlar</button><button>3. Ahamiyati</button></div>
+<div class="bar"><button id="go">▶ Boshlash</button><button id="st">⏸ To‘xtatish</button><button id="rs">↺ Qayta boshlash</button></div>
+
+<section class="on"><p class="th">Yer ulkan magnit kabi: uning atrofida magnit maydon bor, u magnitosfera deb ataluvchi fazogacha tarqaladi. Maydon Yerning suyuq tashqi yadrosidagi erigan temir‑nikel oqimlari (konveksiya) va Yer aylanishi hosil qiladigan elektr toklaridan paydo bo‘ladi (geodinamo, sodda tushuntirish). Uning maydoni sterjen magnit maydoniga o‘xshaydi.</p>
+<canvas id="c1" width="400" height="300"></canvas>
+<div class="ctl"><label>Yadro oqimi tezligi <input type="range" id="v1" min="0" max="100" value="60"></label><label><input type="checkbox" id="r1" checked> Yer aylanishi</label><label><input type="checkbox" id="f1" checked> Kuch chiziqlari</label><label><input type="checkbox" id="l1" checked> Ichki qatlamlar</label></div>
+<p id="o1"></p><p class="sm">Qatlamlar: po‘st (jigarrang), mantiya (to‘q sariq), suyuq tashqi yadro (sariq, nuqtalar — oqim), qattiq ichki yadro (och).</p><div id="q1"></div></section>
+
+<section><p class="th">Geografik va magnit qutblar bir joyda emas: shimoliy geografik qutb yaqinida Yerning <b>janubiy</b> magnit qutbi joylashgan, shuning uchun kompas strelkasining N uchi shimolga qaraydi. Magnit o‘q geografik o‘qqa ≈11° qiya. Kuch chiziqlari ekvatorda gorizontal, qutbda vertikal (D — magnit og‘ish, I — magnit mayl). Maydon induksiyasi B ≈ 25–65 µT. Qutblar sekin siljiydi va tarixda o‘rin almashgan. Kompasni sudrang yoki slayderni suring.</p>
+<canvas id="c2" width="400" height="300"></canvas>
+<div class="ctl"><label>Kenglik <input type="range" id="lat" min="-90" max="90" value="45"></label></div>
+<p id="o2"></p>
+<div class="sm" id="b2">Yer</div><div class="bw"><i id="be" style="background:#1b8a4b"></i></div><div class="sm">Muzlatgich magniti ≈ 5 mT (Yernikidan ≈100 marta kuchli)</div><div class="bw"><i style="width:100%;background:#d64545"></i></div>
+<div id="q2"></div></section>
+
+<section><p class="th">Magnitosfera Quyosh shamoli (zaryadli zarralar oqimi) va kosmik nurlarni og‘dirib, atmosfera va tirik organizmlarni himoya qiladi. Qutblar yaqinida ayrim zarralar atmosferaga kirib, gaz bilan to‘qnashadi — qutb yog‘dusi (aurora). Kompas dengizchilik, aviatsiya va turizmda yo‘l topishga yordam beradi; ba’zi qushlar, dengiz toshbaqalari va baliqlar yo‘lni magnit maydon bo‘yicha topadi. Quyosh alangalanishidan magnit bo‘ronlar aloqa, sun’iy yo‘ldosh va elektr tarmoqlariga ta’sir qilishi mumkin; odam sog‘lig‘iga ta’siri haqidagi fikrlar esa hali to‘liq isbotlanmagan.</p>
+<canvas id="c3" width="400" height="300"></canvas>
+<div class="ctl"><label>Quyosh shamoli kuchi <input type="range" id="w3" min="1" max="5" value="3"></label><button id="m3">Magnit maydon: yoqilgan</button></div>
+<p id="o3"></p><p class="sm"><b style="color:#e5a000">●</b> Quyosh shamoli · <b style="color:#3ddc97">▬</b><b style="color:#a259ff">▬</b> aurora · <b style="color:#5b8bd6">┅</b> kuch chiziqlari · qizil halqa — atmosferaga zarba.</p>
+<h3>Kompas bilan yo‘l topish</h3><p class="th">Strelkaning qizil uchi shimolni ko‘rsatadi. ★ maqsad shimolga nisbatan qaysi tomonda?</p>
+<canvas id="c4" width="400" height="300"></canvas>
+<div class="ctl" id="ans"></div><div class="ctl"><button id="aw">Anomaliyadan uzoqlashish</button><button id="nx">Yangi topshiriq</button></div><p id="o4"></p>
+<p class="sm"><b>Hayotiy misollar:</b> kompas, aviatsiya navigatsiyasi, qushlar migratsiyasi, magnit bo‘ron prognozi.</p>
+<div id="q3"></div></section>
+
+<p class="sm"><b style="color:#e5383b">■</b> N — qizil, <b style="color:#2f6fed">■</b> S — ko‘k, <b style="color:#1b8a4b">■</b> B vektori. Raqamlar (25–65 µT, ≈11°) taxminiy. B — magnit induksiya, I — magnit mayl, D — magnit og‘ish.</p>
+</main>
+<script>
+const $=s=>document.querySelector(s),dk=matchMedia('(prefers-color-scheme: dark)'),PI=Math.PI;
+const P=()=>{const t=document.documentElement.dataset.theme,d=t?t=='dark':dk.matches;return d?{fg:'#e6eaf3',ln:'#9cc2ff',cd:'#1b2232'}:{fg:'#1b2030',ln:'#5b8bd6',cd:'#fff'}};
+function G(id){const c=$(id);return{c,f(){const d=devicePixelRatio||1,w=c.clientWidth;if(!w)return 0;const W=Math.round(w*d);if(c.width!=W){c.width=W;c.height=Math.round(W*.75)}const x=c.getContext('2d');x.setTransform(c.width/400,0,0,c.width/400,0,0);x.clearRect(0,0,400,300);return x}}}
+const g1=G('#c1'),g2=G('#c2'),g3=G('#c3'),g4=G('#c4');
+let run=true,ph=0,tab=0;
+// dipol kuch chiziqlari: r = L sin²θ, janubdan shimolga yo‘nalgan
+function dip(x,cx,cy,R,tilt,Ls,a,ph){x.save();x.translate(cx,cy);x.rotate(tilt);const c=P().ln;x.strokeStyle=c;x.fillStyle=c;x.lineWidth=1.2;x.globalAlpha=a;
+for(const L of Ls)for(const s of[-1,1]){const t0=Math.asin(Math.sqrt(1/L));x.setLineDash([6,5]);x.lineDashOffset=-ph;x.beginPath();
+for(let i=0;i<=40;i++){const t=PI-t0-(PI-2*t0)*i/40,r=L*Math.sin(t)**2*R,px=s*r*Math.sin(t),py=-r*Math.cos(t);i?x.lineTo(px,py):x.moveTo(px,py)}x.stroke();
+x.setLineDash([]);const ex=s*L*R;x.beginPath();x.moveTo(ex,-6);x.lineTo(ex-3.5,2);x.lineTo(ex+3.5,2);x.fill()}
+x.restore()}
+const circ=(x,X,Y,r,c)=>{x.fillStyle=c;x.beginPath();x.arc(X,Y,r,0,7);x.fill()};
+function d1(){const x=g1.f();if(!x)return;const v=$('#v1').value/100,rot=$('#r1').checked,S=v*(rot?1:.55),cx=200,cy=150,R=56;
+if($('#f1').checked)dip(x,cx,cy,R,0,S>.6?[1.6,2.2,2.8,3.4]:[1.8,2.6],.15+.85*S,ph);
+if($('#l1').checked){circ(x,cx,cy,R,'#8a6a4a');circ(x,cx,cy,R*.97,'#c4673a');circ(x,cx,cy,R*.55,'#f0a830');circ(x,cx,cy,R*.25,'#f5ecd0');
+for(let i=0;i<12;i++){const k=i%2?-1:1,a=i*.5236+k*ph*.04*(.2+v*2)*(rot?1.6:1),r=R*(i%2?.47:.36);circ(x,cx+r*Math.cos(a),cy+r*Math.sin(a),2.6,'#7a3b00')}}
+else circ(x,cx,cy,R,'#3d7fc4');
+$('#o1').textContent='Magnit maydon kuchi: '+['juda kuchsiz','kuchsiz','o‘rtacha','kuchli'][Math.min(3,S*4|0)]}
+function d2(){const x=g2.f();if(!x)return;const T=11*PI/180,cx=200,cy=150,R=62,l=$('#lat').value*PI/180;
+dip(x,cx,cy,R,T,[1.7,2.4,3.1],.8,ph);circ(x,cx,cy,R,'#3d7fc4');
+x.strokeStyle=P().fg;x.lineWidth=1;x.setLineDash([3,3]);x.beginPath();x.moveTo(cx,cy-R-30);x.lineTo(cx,cy+R+30);x.stroke();x.setLineDash([]);
+x.save();x.translate(cx,cy);x.rotate(T);x.lineWidth=3;x.strokeStyle='#2f6fed';x.beginPath();x.moveTo(0,-R-30);x.lineTo(0,0);x.stroke();x.strokeStyle='#e5383b';x.beginPath();x.moveTo(0,0);x.lineTo(0,R+30);x.stroke();x.restore();
+x.font='11px system-ui';x.fillStyle=P().fg;x.fillText('geografik o‘q',cx-78,cy-R-26);x.fillText('shimoliy geografik qutb',8,14);
+x.fillStyle='#2f6fed';x.font='bold 13px system-ui';x.fillText('S',cx+20,cy-R-30);x.fillStyle='#e5383b';x.fillText('N',cx-30,cy+R+40);
+const rx=Math.cos(l),ry=Math.sin(l),ax=Math.sin(T),ay=Math.cos(T),mr=-(ax*rx+ay*ry),Bx=3*mr*rx+ax,By=3*mr*ry+ay,Bm=Math.hypot(Bx,By),ux=Bx/Bm,uy=-By/Bm;
+const X=cx+(R+15)*rx,Y=cy-(R+15)*ry;circ(x,X,Y,13,P().cd);x.strokeStyle=P().fg;x.lineWidth=1;x.beginPath();x.arc(X,Y,13,0,7);x.stroke();
+x.lineWidth=3;x.strokeStyle='#2f6fed';x.beginPath();x.moveTo(X-ux*10,Y-uy*10);x.lineTo(X,Y);x.stroke();x.strokeStyle='#e5383b';x.beginPath();x.moveTo(X,Y);x.lineTo(X+ux*10,Y+uy*10);x.stroke();
+x.strokeStyle='#1b8a4b';x.lineWidth=2.5;x.beginPath();x.moveTo(X+ux*15,Y+uy*15);x.lineTo(X+ux*(15+Bm*14),Y+uy*(15+Bm*14));x.stroke();circ(x,X+ux*(15+Bm*14),Y+uy*(15+Bm*14),3,'#1b8a4b');
+const I=Math.asin((Bx*rx+By*ry)/Bm)*180/PI,b=30*Bm;
+$('#o2').textContent=`Kenglik ${Math.round(l*180/PI)}°: mayl I ≈ ${Math.abs(I).toFixed(0)}° (${I<0?'Yerga qarab':'Yerdan chiqib'}), B ≈ ${b.toFixed(0)} µT. Og‘ish D — joyga qarab ≈ 0…11° (sifat darajasida).`;
+$('#be').style.width=b/50+'%';$('#b2').textContent='Yer ≈ '+b.toFixed(0)+' µT'}
+$('#c2').addEventListener('pointermove',e=>{if(!e.buttons)return;sp2(e)});$('#c2').addEventListener('pointerdown',sp2);
+function sp2(e){const r=e.target.getBoundingClientRect(),X=(e.clientX-r.left)/r.width*400,Y=(e.clientY-r.top)/r.width*400;$('#lat').value=Math.max(-90,Math.min(90,Math.atan2(150-Y,Math.max(X-200,1))*180/PI))}
+// 3-bo‘lim: Quyosh shamoli
+let P3=[],on=true,hit=0,pol=0,aur=0,dmg=0;
+function d3(){const x=g3.f();if(!x)return;const w=+$('#w3').value,cx=290,cy=150,Re=26,Ra=31,Rm=Re*(4.6-.4*w),sp=1.5+.5*w;
+if(run){if(Math.random()<w*.3&&P3.length<160)P3.push({x:0,y:12+Math.random()*276,vx:sp,vy:0,s:0,pc:Math.random()<.35});
+P3=P3.filter(p=>{p.x+=p.vx;p.y+=p.vy;const dx=p.x-cx,dy=p.y-cy,d=Math.hypot(dx,dy)||1,nx=dx/d,ny=dy/d;if(p.x>405||p.y<-5||p.y>305)return 0;
+if(d<=Ra){if(p.s){pol++;aur++}else{hit++;dmg++}return 0}
+if(on){if(p.s){const tx=cx-p.x,ty=cy+p.sg*Re-p.y,l=Math.hypot(tx,ty);p.vx=tx/l*sp;p.vy=ty/l*sp}
+else if(d<Rm*1.05&&nx<.05){if(Math.abs(nx)<.3&&p.pc){p.s=1;p.sg=ny<0?-1:1}else{p.x=cx+nx*Rm;p.y=cy+ny*Rm;const t=ny<0?[-ny,nx]:[ny,-nx];p.vx=t[0]*sp;p.vy=t[1]*sp}}}
+return 1});aur*=.985;dmg*=.98}
+if(on){dip(x,cx,cy,Re,0,[2,3],.5,ph);x.strokeStyle=P().fg;x.globalAlpha=.6;x.setLineDash([4,4]);x.beginPath();x.arc(cx,cy,Rm,PI/2,PI*1.5);x.stroke();x.setLineDash([]);x.globalAlpha=1}
+circ(x,cx,cy,Re,'#3d7fc4');x.lineWidth=3;x.strokeStyle='#6fb7ff';x.beginPath();x.arc(cx,cy,Ra,0,7);x.stroke();
+if(dmg>.05){x.strokeStyle='#ff4040';x.globalAlpha=Math.min(1,dmg/5);x.beginPath();x.arc(cx,cy,Ra+1,0,7);x.stroke();x.globalAlpha=1}
+const hw=(7+4*w)*PI/180,al=Math.min(1,aur/4);x.globalAlpha=al;x.lineWidth=3+Math.min(6,aur);
+for(const [c,r] of [['#3ddc97',Ra+3],['#a259ff',Ra+9]]){x.strokeStyle=c;for(const m of[-PI/2,PI/2]){x.beginPath();x.arc(cx,cy,r,m-hw,m+hw);x.stroke()}}x.globalAlpha=1;
+for(const p of P3)circ(x,p.x,p.y,p.s?2.4:1.8,p.s?'#ff7a00':'#ffb020');
+x.fillStyle=P().fg;x.font='12px system-ui';x.fillText('☀ Quyosh shamoli →',8,16);
+$('#o3').textContent=`Atmosferaga to‘g‘ridan-to‘g‘ri yetgan zarralar: ${hit} · qutblarga kirgan (aurora): ${pol}`}
+$('#m3').onclick=e=>{on=!on;e.target.textContent='Magnit maydon: '+(on?'yoqilgan':'o‘chirilgan')};
+// kompas mini-o‘yin
+const dirs=['Shimol','Shimoli-sharq','Sharq','Janubi-sharq','Janub','Janubi-g‘arb','G‘arb','Shimoli-g‘arb'];let rot,beta,anom,away,dev,sc=0,tr=0,done;
+function nr(){rot=Math.random()*2*PI;beta=Math.random()*2*PI;anom=Math.random()<.5;away=false;dev=(Math.random()<.5?-1:1)*.75;done=false;$('#o4').textContent=`Hisob: ${sc}/${tr}`}
+$('#ans').innerHTML=dirs.map((d,i)=>`<button data-i="${i}">${d}</button>`).join('');
+$('#ans').onclick=e=>{const i=e.target.dataset.i;if(i==null||done)return;done=true;tr++;const k=Math.round((((beta-rot)%(2*PI))+2*PI)%(2*PI)/(PI/4))%8;if(i==k)sc++;
+$('#o4').textContent=(i==k?'✅ To‘g‘ri! ':'❌ Noto‘g‘ri, to‘g‘ri javob: '+dirs[k]+'. ')+(anom&&!away?'Eslatma: temir ruda strelkani og‘dirgan edi. ':'')+`Hisob: ${sc}/${tr}`};
+$('#aw').onclick=()=>{if(!anom){$('#o4').textContent='Bu yerda anomaliya yo‘q.';return}away=true};$('#nx').onclick=nr;
+function d4(){const x=g4.f();if(!x)return;x.strokeStyle=P().fg;x.globalAlpha=.12;x.lineWidth=1;for(let i=0;i<=400;i+=40){x.beginPath();x.moveTo(i,0);x.lineTo(i,300);x.stroke()}for(let i=0;i<=300;i+=40){x.beginPath();x.moveTo(0,i);x.lineTo(400,i);x.stroke()}x.globalAlpha=1;
+const tx=200+110*Math.sin(beta),ty=150-110*Math.cos(beta);x.font='24px system-ui';x.fillStyle='#e5a000';x.fillText('★',tx-12,ty+8);
+if(anom&&!away){x.fillStyle='#8a6a4a';x.beginPath();x.moveTo(240,175);x.lineTo(268,170);x.lineTo(280,192);x.lineTo(250,205);x.fill();x.fillStyle=P().fg;x.font='11px system-ui';x.fillText('temir ruda',236,220)}
+circ(x,200,150,26,P().cd);x.strokeStyle=P().fg;x.lineWidth=1.5;x.beginPath();x.arc(200,150,26,0,7);x.stroke();
+const a=rot+(anom&&!away?dev:0),ux=Math.sin(a),uy=-Math.cos(a);x.lineWidth=4;x.strokeStyle='#2f6fed';x.beginPath();x.moveTo(200-ux*20,150-uy*20);x.lineTo(200,150);x.stroke();x.strokeStyle='#e5383b';x.beginPath();x.moveTo(200,150);x.lineTo(200+ux*20,150+uy*20);x.stroke()}
+// mustahkamlash savollari
+function quiz(id,Q){Q.forEach(([q,o,a,e],i)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<b>${i+1}. ${q}</b>`+o.map((t,j)=>`<button data-j="${j}">${t}</button>`).join('')+'<p class="e"></p>';
+d.onclick=ev=>{const j=ev.target.dataset.j;if(j==null)return;d.querySelectorAll('button').forEach((b,k)=>{b.disabled=true;b.classList.toggle('ok',k==a);if(k==j&&k!=a)b.classList.add('no')});d.querySelector('.e').textContent=(j==a?'✅ ':'❌ ')+e};$(id).append(d)})}
+quiz('#q1',[['Yer magnit maydoni asosan qayerdagi harakatdan hosil bo‘ladi?',['Qattiq ichki yadro','Suyuq tashqi yadro oqimlari','Atmosfera shamollari'],1,'Tashqi yadrodagi erigan temir‑nikel oqimlari elektr toklarini hosil qiladi (geodinamo).'],['Yer maydoni qaysi jismning maydoniga o‘xshaydi?',['Sterjen magnit','Yassi oyna','Zaryadlangan sharcha'],0,'Yer maydoni dipol, ya’ni sterjen magnit maydoniga o‘xshaydi.'],['Kuch chiziqlari qanday chiziqlar?',['Yopiq va kesishmaydigan','Kesishadigan','Faqat to‘g‘ri'],0,'Magnit kuch chiziqlari yopiq bo‘lib, hech qachon kesishmaydi.']]);
+quiz('#q2',[['Shimoliy geografik qutb yaqinida qaysi magnit qutb joylashgan?',['Janubiy','Shimoliy','Hech qaysi'],0,'Kompasning N uchi shimolga qaraydi, chunki qarama-qarshi qutblar tortishadi: u Yerning janubiy magnit qutbi tomon buriladi.'],['Ekvatorda kuch chiziqlari Yer yuziga nisbatan qanday?',['Gorizontal','Vertikal','45° burchak ostida'],0,'Ekvatorda chiziqlar gorizontal (I ≈ 0°), qutbda vertikal (I ≈ 90°).'],['Yer maydoni induksiyasi taxminan qancha?',['≈ 25–65 µT','≈ 5 mT','≈ 5 T'],0,'Yer maydoni juda kuchsiz: muzlatgich magnitidan ≈100 marta kuchsizroq.']]);
+quiz('#q3',[['Magnitosferaning asosiy vazifasi nima?',['Quyosh shamoli zarralarini og‘diradi','Yerni isitadi','Yomg‘ir hosil qiladi'],0,'Zaryadli zarralar magnit maydonda og‘adi, shu sababli atmosfera va tirik organizmlar himoyalanadi.'],['Qutb yog‘dusi qayerda ko‘p ko‘rinadi?',['Qutblar yaqinida','Ekvatorda','Faqat okeanda'],0,'Zarralar kuch chiziqlari bo‘ylab qutblarga kiradi va atmosfera gazlari bilan to‘qnashib yorug‘lik beradi.'],['Magnit bo‘ron nimaga ta’sir qilishi mumkin?',['Aloqa va sun’iy yo‘ldoshlarga','Faqat toshlarga','Hech nimaga'],0,'Quyosh alangalanishlari aloqa, sun’iy yo‘ldosh va elektr tarmoqlarida nosozlik keltirishi mumkin.']]);
+// boshqaruv
+$('#tabs').onclick=e=>{const i=[...$('#tabs').children].indexOf(e.target);if(i<0)return;tab=i;[...$('#tabs').children].forEach((b,k)=>b.classList.toggle('on',k==i));document.querySelectorAll('section').forEach((s,k)=>s.classList.toggle('on',k==i))};
+$('#go').onclick=()=>run=true;$('#st').onclick=()=>run=false;$('#rs').onclick=()=>{run=true;ph=0;P3=[];hit=pol=aur=dmg=0};
+nr();(function loop(){if(run)ph++;[d1,d2,d3][tab]();if(tab==2)d4();requestAnimationFrame(loop)})();
+</script><div id="xtra"></div><script>window.XD={"s": 34208, "w": [["MAGNITOSFERA", "Yerni Quyosh shamolidan himoya qiladi"], ["KOMPAS", "Yer maydonini sezuvchi asbob"], ["QUTB", "Geografik va magnit ... mos kelmaydi"], ["SHAMOL", "Quyosh zarralari oqimi"], ["OG'ISH", "Kompasning meridiandan chetlanishi"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masalalar yechish: elektroliz va Faradey qonunlari</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>🧮 Masalalar yechish: elektroliz va Faradey qonunlari</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="card"><h2>🎯 Dars maqsadi</h2><p>Faradeyning 1- va 2-qonunlari bo‘yicha masalalar yechish.</p></div>
+<div class="card"><h2>📐 Asosiy formulalar</h2><table><tr><th>Formula</th><th>Ma’nosi</th><th>Birlik</th></tr><tr><td class='fm'>m = k·I·t</td><td style='text-align:left'>Faradeyning 1-qonuni</td><td>kg yoki g</td></tr><tr><td class='fm'>k = M / (F·n)</td><td style='text-align:left'>Faradeyning 2-qonuni (F = 96 500 C/mol)</td><td>g/C</td></tr><tr><td class='fm'>m = M·I·t / (F·n)</td><td style='text-align:left'>umumiy formula</td><td>g</td></tr><tr><td class='fm'>h = m / (ρ·S)</td><td style='text-align:left'>qoplama qalinligi</td><td>m</td></tr></table></div>
+<div class="card"><h3>🧭 Masala yechish algoritmi</h3>
+<ol>
+<li><b>Qisqa yozuv:</b> «Berilgan» va «Topish kerak» ni yozing.</li>
+<li><b>Birliklar:</b> hamma kattaliklarni SI ga keltiring (mA→A, mkC→C, sm²→m², min→s).</li>
+<li><b>Formula:</b> berilganlar va noma’lumni bog‘lovchi formulani tanlang.</li>
+<li><b>Ifodalash:</b> noma’lumni formuladan ajrating (kerak bo‘lsa).</li>
+<li><b>Hisoblash:</b> sonlarni qo‘yib hisoblang, birligini yozing.</li>
+<li><b>Tekshirish:</b> javob mantiqiymi? (masalan, parallel ulashda umumiy R kichikroq bo‘lishi kerak.)</li>
+</ol></div>
+<div class="card"><h3>⚠️ Maslahat va tipik xatolar</h3><ul><li>1 mg/C = 10⁻⁶ kg/C. Vaqtni sekundga o‘tkazing: 1 min = 60 s, 1 soat = 3600 s.</li><li>Valentlik n — ionning zaryadi (Cu²⁺ uchun n = 2).</li><li>k qiymatlari (mg/C): Cu 0,33; Ag 1,12; Ni 0,30; Zn 0,34; Al 0,093.</li></ul></div>
+</section>
+<section class="tab" id="s1">
+<div class="card"><p>Har bir masalaning to‘liq yechimi keltirilgan. Avval o‘zingiz yechib ko‘ring, so‘ng solishtiring.</p></div><div id="wk"></div>
+</section>
+<section class="tab" id="s2">
+<div class="card"><p>Javobni son ko‘rinishida kiriting (o‘nlik kasr uchun vergul yoki nuqta; masalan, <b>2,5</b> yoki <b>3·10^-6</b>). Xato qilsangiz — «💡 Formula» tugmasini bosing. «🔄 Yangi variant» boshqa sonlar bilan shu masalaning o‘zini beradi.</p><div class="row"><b>Bajarildi:</b> <span class="big" id="dn">0</span><span class="big">/</span><span class="big" id="tt">0</span></div></div><div id="pr"></div>
+</section>
+<section class="tab" id="s3">
+<div id="qz"></div>
+</section>
+<section class="tab" id="s4">
+<div class="card"><p>Uyga vazifa: daftaringizda yechib, javobingizni tekshiring («Javobni ko‘rsat» ni bosing).</p></div><div id="hw"></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+initTabs(["1. Eslab qoling", "2. Namunalar", "3. Mashqlar", "4. Test", "5. Uyga vazifa"]);
+
+const WK=[[{"t": "Mis tuzi eritmasidan 2 A tok 30 min davomida o‘tdi. Katodda qancha modda (gramm) ajraladi? (k = 0,33 mg/C)", "g": ["I = 2 A", "t = 30 min = 1800 s", "k = 0,33 mg/C"], "f": "m = ? (g)", "s": ["q = I·t = 2 · 1800 = 3600 C", "m = k·q = 0,33 · 3600 = 1188 mg = 1,188 g"], "a": 1.188, "u": "g", "h": "m = k·I·t", "tol": 0.02}], [{"t": "Mis uchun molyar massa M = 64 g/mol, valentlik n = 2. Faradeyning 2-qonuniga ko‘ra elektrokimyoviy ekvivalent k necha mg/C? (F = 96 500 C/mol)", "g": ["M = 64 g/mol", "n = 2", "F = 96 500 C/mol"], "f": "k = ? (mg/C)", "s": ["k = M / (F·n)", "k = 64 / (96 500 · 2) = 3,316·10⁻⁴ g/C = 0,3316 mg/C"], "a": 0.331606217617, "u": "mg/C", "h": "k = M / (F·n)", "tol": 0.02}], [{"t": "Mis tuzi eritmasidan 9,65 A tok 1000 s o‘tdi (M = 64 g/mol, n = 2, F = 96 500 C/mol). Katodda necha gramm modda ajraladi?", "g": ["I = 9,65 A", "t = 1000 s", "M = 64 g/mol", "n = 2"], "f": "m = ? (g)", "s": ["q = I·t = 9650 C", "m = M·q / (F·n) = 64 · 9650 / (96 500 · 2) = 3,2 g"], "a": 3.2, "u": "g", "h": "m = M·I·t / (F·n)", "tol": 0.02}]];const PR=[[{"t": "Mis tuzi eritmasidan 5 A tok 60 min davomida o‘tdi. Katodda qancha modda (gramm) ajraladi? (k = 0,33 mg/C)", "g": ["I = 5 A", "t = 60 min = 3600 s", "k = 0,33 mg/C"], "f": "m = ? (g)", "s": ["q = I·t = 5 · 3600 = 18 000 C", "m = k·q = 0,33 · 18 000 = 5940 mg = 5,94 g"], "a": 5.94, "u": "g", "h": "m = k·I·t", "tol": 0.02}, {"t": "Kumush tuzi eritmasidan 1 A tok 10 min davomida o‘tdi. Katodda qancha modda (gramm) ajraladi? (k = 1,12 mg/C)", "g": ["I = 1 A", "t = 10 min = 600 s", "k = 1,12 mg/C"], "f": "m = ? (g)", "s": ["q = I·t = 1 · 600 = 600 C", "m = k·q = 1,12 · 600 = 672 mg = 0,672 g"], "a": 0.672, "u": "g", "h": "m = k·I·t", "tol": 0.02}, {"t": "Mis tuzi eritmasidan 2 A tok 30 min davomida o‘tdi. Katodda qancha modda (gramm) ajraladi? (k = 0,33 mg/C)", "g": ["I = 2 A", "t = 30 min = 1800 s", "k = 0,33 mg/C"], "f": "m = ? (g)", "s": ["q = I·t = 2 · 1800 = 3600 C", "m = k·q = 0,33 · 3600 = 1188 mg = 1,188 g"], "a": 1.188, "u": "g", "h": "m = k·I·t", "tol": 0.02}], [{"t": "Kumush eritmasidan 2 A tok o‘tkazilganda katodda 2,24 g modda ajraldi. Tok qancha vaqt (s) o‘tgan? (k = 1,12 mg/C)", "g": ["m = 2240 mg", "I = 2 A", "k = 1,12 mg/C"], "f": "t = ? (s)", "s": ["m = k·I·t  ⇒  t = m / (k·I)", "t = 2240 / (1,12 · 2) = 1000 s"], "a": 1000.0, "u": "s", "h": "t = m / (k·I)", "tol": 0.02}, {"t": "Nikel eritmasidan 1 A tok o‘tkazilganda katodda 0,9 g modda ajraldi. Tok qancha vaqt (s) o‘tgan? (k = 0,3 mg/C)", "g": ["m = 900 mg", "I = 1 A", "k = 0,3 mg/C"], "f": "t = ? (s)", "s": ["m = k·I·t  ⇒  t = m / (k·I)", "t = 900 / (0,3 · 1) = 3000 s"], "a": 3000.0, "u": "s", "h": "t = m / (k·I)", "tol": 0.02}, {"t": "Mis eritmasidan 4 A tok o‘tkazilganda katodda 3,96 g modda ajraldi. Tok qancha vaqt (s) o‘tgan? (k = 0,33 mg/C)", "g": ["m = 3960 mg", "I = 4 A", "k = 0,33 mg/C"], "f": "t = ? (s)", "s": ["m = k·I·t  ⇒  t = m / (k·I)", "t = 3960 / (0,33 · 4) = 3000 s"], "a": 3000.0, "u": "s", "h": "t = m / (k·I)", "tol": 0.02}], [{"t": "Kumush eritmasidan tok 500 s o‘tganda katodda 1,12 g modda ajraldi. Tok kuchi qancha? (k = 1,12 mg/C)", "g": ["m = 1120 mg", "t = 500 s", "k = 1,12 mg/C"], "f": "I = ? (A)", "s": ["I = m / (k·t)", "I = 1120 / (1,12 · 500) = 2 A"], "a": 2.0, "u": "A", "h": "I = m / (k·t)", "tol": 0.02}, {"t": "Nikel eritmasidan tok 2000 s o‘tganda katodda 1,8 g modda ajraldi. Tok kuchi qancha? (k = 0,3 mg/C)", "g": ["m = 1800 mg", "t = 2000 s", "k = 0,3 mg/C"], "f": "I = ? (A)", "s": ["I = m / (k·t)", "I = 1800 / (0,3 · 2000) = 3 A"], "a": 3.0, "u": "A", "h": "I = m / (k·t)", "tol": 0.02}, {"t": "Mis eritmasidan tok 1000 s o‘tganda katodda 0,66 g modda ajraldi. Tok kuchi qancha? (k = 0,33 mg/C)", "g": ["m = 660 mg", "t = 1000 s", "k = 0,33 mg/C"], "f": "I = ? (A)", "s": ["I = m / (k·t)", "I = 660 / (0,33 · 1000) = 2 A"], "a": 2.0, "u": "A", "h": "I = m / (k·t)", "tol": 0.02}], [{"t": "Elektroliz tajribasida 1 A tok 1000 s o‘tganda katodda 1,12 g modda ajraldi. Shu moddaning elektrokimyoviy ekvivalenti k necha mg/C?", "g": ["m = 1,12 g = 1120 mg", "I = 1 A", "t = 1000 s"], "f": "k = ? (mg/C)", "s": ["q = I·t = 1000 C", "k = m / q = 1120 / 1000 = 1,12 mg/C"], "a": 1.12, "u": "mg/C", "h": "k = m / (I·t)", "tol": 0.02}, {"t": "Elektroliz tajribasida 2 A tok 1000 s o‘tganda katodda 0,6 g modda ajraldi. Shu moddaning elektrokimyoviy ekvivalenti k necha mg/C?", "g": ["m = 0,6 g = 600 mg", "I = 2 A", "t = 1000 s"], "f": "k = ? (mg/C)", "s": ["q = I·t = 2000 C", "k = m / q = 600 / 2000 = 0,3 mg/C"], "a": 0.3, "u": "mg/C", "h": "k = m / (I·t)", "tol": 0.02}, {"t": "Elektroliz tajribasida 2 A tok 1000 s o‘tganda katodda 0,66 g modda ajraldi. Shu moddaning elektrokimyoviy ekvivalenti k necha mg/C?", "g": ["m = 0,66 g = 660 mg", "I = 2 A", "t = 1000 s"], "f": "k = ? (mg/C)", "s": ["q = I·t = 2000 C", "k = m / q = 660 / 2000 = 0,33 mg/C"], "a": 0.33, "u": "mg/C", "h": "k = m / (I·t)", "tol": 0.02}], [{"t": "Kumush uchun molyar massa M = 108 g/mol, valentlik n = 1. Faradeyning 2-qonuniga ko‘ra elektrokimyoviy ekvivalent k necha mg/C? (F = 96 500 C/mol)", "g": ["M = 108 g/mol", "n = 1", "F = 96 500 C/mol"], "f": "k = ? (mg/C)", "s": ["k = M / (F·n)", "k = 108 / (96 500 · 1) = 0,001119 g/C = 1,119 mg/C"], "a": 1.11917098446, "u": "mg/C", "h": "k = M / (F·n)", "tol": 0.02}, {"t": "Rux uchun molyar massa M = 65 g/mol, valentlik n = 2. Faradeyning 2-qonuniga ko‘ra elektrokimyoviy ekvivalent k necha mg/C? (F = 96 500 C/mol)", "g": ["M = 65 g/mol", "n = 2", "F = 96 500 C/mol"], "f": "k = ? (mg/C)", "s": ["k = M / (F·n)", "k = 65 / (96 500 · 2) = 3,368·10⁻⁴ g/C = 0,3368 mg/C"], "a": 0.336787564767, "u": "mg/C", "h": "k = M / (F·n)", "tol": 0.02}, {"t": "Mis uchun molyar massa M = 64 g/mol, valentlik n = 2. Faradeyning 2-qonuniga ko‘ra elektrokimyoviy ekvivalent k necha mg/C? (F = 96 500 C/mol)", "g": ["M = 64 g/mol", "n = 2", "F = 96 500 C/mol"], "f": "k = ? (mg/C)", "s": ["k = M / (F·n)", "k = 64 / (96 500 · 2) = 3,316·10⁻⁴ g/C = 0,3316 mg/C"], "a": 0.331606217617, "u": "mg/C", "h": "k = M / (F·n)", "tol": 0.02}], [{"t": "Kumush tuzi eritmasidan 9,65 A tok 2000 s o‘tdi (M = 108 g/mol, n = 1, F = 96 500 C/mol). Katodda necha gramm modda ajraladi?", "g": ["I = 9,65 A", "t = 2000 s", "M = 108 g/mol", "n = 1"], "f": "m = ? (g)", "s": ["q = I·t = 19 300 C", "m = M·q / (F·n) = 108 · 19 300 / (96 500 · 1) = 21,6 g"], "a": 21.6, "u": "g", "h": "m = M·I·t / (F·n)", "tol": 0.02}, {"t": "Rux tuzi eritmasidan 9,65 A tok 2000 s o‘tdi (M = 65 g/mol, n = 2, F = 96 500 C/mol). Katodda necha gramm modda ajraladi?", "g": ["I = 9,65 A", "t = 2000 s", "M = 65 g/mol", "n = 2"], "f": "m = ? (g)", "s": ["q = I·t = 19 300 C", "m = M·q / (F·n) = 65 · 19 300 / (96 500 · 2) = 6,5 g"], "a": 6.5, "u": "g", "h": "m = M·I·t / (F·n)", "tol": 0.02}, {"t": "Mis tuzi eritmasidan 9,65 A tok 1000 s o‘tdi (M = 64 g/mol, n = 2, F = 96 500 C/mol). Katodda necha gramm modda ajraladi?", "g": ["I = 9,65 A", "t = 1000 s", "M = 64 g/mol", "n = 2"], "f": "m = ? (g)", "s": ["q = I·t = 9650 C", "m = M·q / (F·n) = 64 · 9650 / (96 500 · 2) = 3,2 g"], "a": 3.2, "u": "g", "h": "m = M·I·t / (F·n)", "tol": 0.02}], [{"t": "Buyum sirti 50 sm² bo‘lib, uni nikellash uchun 2 A tok 1000 s o‘tkazildi. Qoplama qalinligi necha mikrometr (mkm)? (k = 0,3 mg/C, qoplama zichligi ρ = 8900 kg/m³)", "g": ["k = 0,3 mg/C = 3·10⁻⁷ kg/C", "I = 2 A, t = 1000 s", "ρ = 8900 kg/m³", "S = 50 sm² = 0,005 m²"], "f": "h = ? (mkm)", "s": ["m = k·I·t = 3·10⁻⁷ · 2000 = 6·10⁻⁴ kg", "V = m / ρ = 6·10⁻⁴ / 8900 = 6,742·10⁻⁸ m³", "h = V / S = 6,742·10⁻⁸ / 0,005 = 1,348·10⁻⁵ m = 13,48 mkm"], "a": 13.4831460674, "u": "mkm", "h": "m = kIt,  h = m / (ρ·S)", "tol": 0.02}, {"t": "Buyum sirti 100 sm² bo‘lib, uni kumushlash uchun 1 A tok 2000 s o‘tkazildi. Qoplama qalinligi necha mikrometr (mkm)? (k = 1,12 mg/C, qoplama zichligi ρ = 10 500 kg/m³)", "g": ["k = 1,12 mg/C = 1,12·10⁻⁶ kg/C", "I = 1 A, t = 2000 s", "ρ = 10 500 kg/m³", "S = 100 sm² = 0,01 m²"], "f": "h = ? (mkm)", "s": ["m = k·I·t = 1,12·10⁻⁶ · 2000 = 0,00224 kg", "V = m / ρ = 0,00224 / 10 500 = 2,133·10⁻⁷ m³", "h = V / S = 2,133·10⁻⁷ / 0,01 = 2,133·10⁻⁵ m = 21,33 mkm"], "a": 21.3333333333, "u": "mkm", "h": "m = kIt,  h = m / (ρ·S)", "tol": 0.02}, {"t": "Buyum sirti 40 sm² bo‘lib, uni mislash uchun 2 A tok 1000 s o‘tkazildi. Qoplama qalinligi necha mikrometr (mkm)? (k = 0,33 mg/C, qoplama zichligi ρ = 8900 kg/m³)", "g": ["k = 0,33 mg/C = 3,3·10⁻⁷ kg/C", "I = 2 A, t = 1000 s", "ρ = 8900 kg/m³", "S = 40 sm² = 0,004 m²"], "f": "h = ? (mkm)", "s": ["m = k·I·t = 3,3·10⁻⁷ · 2000 = 6,6·10⁻⁴ kg", "V = m / ρ = 6,6·10⁻⁴ / 8900 = 7,416·10⁻⁸ m³", "h = V / S = 7,416·10⁻⁸ / 0,004 = 1,854·10⁻⁵ m = 18,54 mkm"], "a": 18.5393258427, "u": "mkm", "h": "m = kIt,  h = m / (ρ·S)", "tol": 0.02}]];const HW=[{"t": "Kumush tuzi eritmasidan 1 A tok 10 min davomida o‘tdi. Katodda qancha modda (gramm) ajraladi? (k = 1,12 mg/C)", "g": ["I = 1 A", "t = 10 min = 600 s", "k = 1,12 mg/C"], "f": "m = ? (g)", "s": ["q = I·t = 1 · 600 = 600 C", "m = k·q = 1,12 · 600 = 672 mg = 0,672 g"], "a": 0.672, "u": "g", "h": "m = k·I·t", "tol": 0.02}, {"t": "Nikel eritmasidan 1 A tok o‘tkazilganda katodda 0,9 g modda ajraldi. Tok qancha vaqt (s) o‘tgan? (k = 0,3 mg/C)", "g": ["m = 900 mg", "I = 1 A", "k = 0,3 mg/C"], "f": "t = ? (s)", "s": ["m = k·I·t  ⇒  t = m / (k·I)", "t = 900 / (0,3 · 1) = 3000 s"], "a": 3000.0, "u": "s", "h": "t = m / (k·I)", "tol": 0.02}, {"t": "Nikel eritmasidan tok 2000 s o‘tganda katodda 1,8 g modda ajraldi. Tok kuchi qancha? (k = 0,3 mg/C)", "g": ["m = 1800 mg", "t = 2000 s", "k = 0,3 mg/C"], "f": "I = ? (A)", "s": ["I = m / (k·t)", "I = 1800 / (0,3 · 2000) = 3 A"], "a": 3.0, "u": "A", "h": "I = m / (k·t)", "tol": 0.02}, {"t": "Rux uchun molyar massa M = 65 g/mol, valentlik n = 2. Faradeyning 2-qonuniga ko‘ra elektrokimyoviy ekvivalent k necha mg/C? (F = 96 500 C/mol)", "g": ["M = 65 g/mol", "n = 2", "F = 96 500 C/mol"], "f": "k = ? (mg/C)", "s": ["k = M / (F·n)", "k = 65 / (96 500 · 2) = 3,368·10⁻⁴ g/C = 0,3368 mg/C"], "a": 0.336787564767, "u": "mg/C", "h": "k = M / (F·n)", "tol": 0.02}, {"t": "Rux tuzi eritmasidan 9,65 A tok 2000 s o‘tdi (M = 65 g/mol, n = 2, F = 96 500 C/mol). Katodda necha gramm modda ajraladi?", "g": ["I = 9,65 A", "t = 2000 s", "M = 65 g/mol", "n = 2"], "f": "m = ? (g)", "s": ["q = I·t = 19 300 C", "m = M·q / (F·n) = 65 · 19 300 / (96 500 · 2) = 6,5 g"], "a": 6.5, "u": "g", "h": "m = M·I·t / (F·n)", "tol": 0.02}];const QS=[{"q": "Elektrolit nima?", "o": ["Tok o‘tkazmaydigan modda", "Tarkibida erkin ionlar bo‘lgan, tok o‘tkazadigan eritma yoki suyuqlik", "Faqat toza suv", "Metall plastinka"], "a": 1, "e": "Kislota, ishqor va tuzlar eritmalari elektrolitlardir.", "k": "suyuq"}, {"q": "Toza distillangan suv elektr tokini deyarli o‘tkazmaydi. Tuz solinsa...", "o": ["baribir o‘tkazmaydi", "tok o‘tkazadi, chunki ionlar paydo bo‘ladi", "qarshilik ortadi", "suv qaynaydi"], "a": 1, "e": "Tuz suvda dissotsiatsiyalanib, ionlarga ajraladi.", "k": "suyuq"}, {"q": "Faradeyning 1-qonuni:", "o": ["m = k·I/t", "m = k/(I·t)", "m = k·I·t", "m = k·I²·t"], "a": 2, "e": "Katodda ajralgan modda massasi elektrolitdan o‘tgan zaryadga (q = I·t) to‘g‘ri proporsional.", "k": "elektroliz"}, {"q": "Elektrolitdan o‘tgan zaryad 2 marta oshsa, katodda ajralgan massa...", "o": ["4 marta ortadi", "o‘zgarmaydi", "2 marta ortadi", "2 marta kamayadi"], "a": 2, "e": "m ~ q.", "k": "elektroliz"}];
+renderWorked('wk',WK);
+let solved={};$('tt').textContent=PR.length;
+PR.forEach((vs,i)=>makeProblem($('pr'),vs,i+1,{vi:0,onDone:ok=>{if(ok){solved[i]=1;$('dn').textContent=Object.keys(solved).length}}}));
+const H=$('hw');HW.forEach((p,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3><details><summary>Javobni ko‘rsat</summary><div class="sol">'+solHTML(p)+'</div></details>';H.appendChild(d)});
+renderQuiz('qz',QS);
+
+</script></body></html>

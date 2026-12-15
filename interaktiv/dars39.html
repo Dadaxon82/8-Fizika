@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joul–Lens qonunining tatbiqlari</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef3f7;--card:#fff;--ink:#14212e;--mut:#51606e;--cold:#1f6feb;--hot:#e8590c;--red:#c92a2a;--ok:#2b8a3e;--line:#d3dde6;--fbox:#fff3e6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1822;--card:#16252f;--ink:#e8eef3;--mut:#9fb0be;--cold:#5b9bff;--hot:#ff8a3d;--red:#ff6b6b;--ok:#69db7c;--line:#2b3d4a;--fbox:#2a2118}}
+:root[data-theme="dark"]{--bg:#0e1822;--card:#16252f;--ink:#e8eef3;--mut:#9fb0be;--cold:#5b9bff;--hot:#ff8a3d;--red:#ff6b6b;--ok:#69db7c;--line:#2b3d4a;--fbox:#2a2118}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:22px 16px 10px;max-width:880px;margin:auto}
+h1{font:700 clamp(24px,5vw,36px)/1.15 Georgia,"Times New Roman",serif;margin:0 0 4px}
+h1 span{color:var(--hot)}
+header p{margin:0;color:var(--mut)}
+nav{display:flex;gap:8px;max-width:880px;margin:10px auto;padding:0 16px;flex-wrap:wrap}
+nav button{flex:1 1 150px;padding:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:600 15px inherit;font-family:inherit;cursor:pointer}
+nav button.on{border-color:var(--hot);background:var(--hot);color:#fff}
+main{max-width:880px;margin:auto;padding:0 16px 40px}
+section{display:none}section.on{display:block}
+h2{font:700 24px Georgia,serif;margin:18px 0 6px}
+h3{font-size:18px;margin:26px 0 8px;padding-left:10px;border-left:5px solid var(--cold)}
+h3.s{border-color:var(--hot)}h3.q{border-color:var(--ok)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.f{background:var(--fbox);border:2px dashed var(--hot);border-radius:10px;padding:10px 14px;margin:10px 0;font:600 20px Georgia,serif;text-align:center}
+.f small{display:block;font:14px system-ui;color:var(--mut);font-weight:400}
+.hot{color:var(--hot);font-weight:700}.cold{color:var(--cold);font-weight:700}
+canvas{width:100%;display:block;border-radius:12px;background:#0f2030}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.ctl button,.btn{padding:9px 14px;border:0;border-radius:8px;background:var(--cold);color:#fff;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.ctl button.r{background:var(--hot)}
+.ctl label{font-size:14px;color:var(--mut)}
+.row{display:grid;grid-template-columns:150px 1fr 90px;gap:8px;align-items:center;margin:8px 0}
+.row output{font-weight:700;text-align:right}
+@media(max-width:520px){.row{grid-template-columns:1fr 80px}.row input[type=range]{grid-column:1/3}}
+input[type=range]{width:100%;accent-color:var(--hot);min-height:28px}
+select,input[type=number]{padding:8px;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;max-width:100%}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.res div{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:14px;color:var(--mut)}
+.res b{display:block;font-size:20px;color:var(--ink)}
+.bar{height:22px;background:var(--bg);border-radius:6px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cold),var(--hot),var(--red));transition:width .2s}
+.warn{color:var(--red);font-weight:700}
+.sol{background:var(--bg);border-left:5px solid var(--hot);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:16px}
+.sol p{margin:2px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left}
+.qq{margin:12px 0}.qq .o{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.qq .o button{text-align:left;padding:10px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.qq .o button.good{border-color:var(--ok);background:rgba(43,138,62,.15)}
+.qq .o button.bad{border-color:var(--red);background:rgba(201,42,42,.15)}
+.ex{font-size:15px;color:var(--mut);margin-top:4px}
+.fin{background:var(--card);border:3px solid var(--hot);border-radius:16px;padding:16px;margin:26px 0}
+:focus-visible{outline:3px solid var(--cold);outline-offset:2px}
+</style></head><body>
+<header><h1>Joul–Lens qonuni: <span>issiqlik</span> hayotimizda</h1><p>8-sinf fizika · interaktiv dars</p></header>
+<nav id="nav"></nav>
+<main>
+
+<section id="s1">
+<div class="vid-card" style="margin:0 0 16px;padding:12px;border:1px solid #cfd8e4;border-radius:12px;background:rgba(127,127,127,.07)"><div style="font-weight:800;margin-bottom:8px">🎥 Video dars</div><div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden"><iframe src="https://www.youtube.com/embed/DUccVUDJDuc" title="Video dars" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div style="margin-top:8px;font-size:14px"><a href="https://www.youtube.com/watch?v=DUccVUDJDuc" target="_blank" rel="noopener">▶ YouTube’da ochish</a></div></div>
+
+<h2>1. Joul–Lens qonuni va uning mazmuni</h2>
+<h3>Nazariya</h3>
+<div class="card">Tok o'tganda o'tkazgichdagi erkin <span class="cold">elektronlar</span> kristall panjara ionlariga urilib, ularning tebranishini kuchaytiradi. Natijada o'tkazgich <span class="hot">qiziydi</span>: elektr energiyasi ichki (issiqlik) energiyaga aylanadi. Energiyaning saqlanish qonuni shuni talab qiladi: sarflangan elektr energiyasi = ajralgan issiqlik.
+<div class="f">Q = I² · R · t<small>Q – joul (J), I – amper (A), R – om (Ω), t – sekund (s)</small></div>
+<b>Qonun:</b> o'tkazgichda ajralgan issiqlik miqdori tok kuchi kvadratiga, o'tkazgich qarshiligiga va tok o'tish vaqtiga to'g'ri proporsional. Qonunni 1841-yilda ingliz fizigi <span class="hot">Jeyms Joul</span> va 1842-yilda rus fizigi <span class="hot">Emil Lens</span> bir-biridan mustaqil kashf etgan.</div>
+<h3 class="s">Animatsiya: elektronlar va ionlar</h3>
+<div id="a1"></div>
+<h3 class="s">Simulyatsiya</h3>
+<div class="card">
+<div class="row"><label for="i1">Tok kuchi I (A)</label><input id="i1" type="range" min="0.1" max="10" step="0.1" value="2"><output id="o_i1"></output></div>
+<div class="row"><label for="r1">Qarshilik R (Ω)</label><input id="r1" type="range" min="1" max="100" step="1" value="10"><output id="o_r1"></output></div>
+<div class="row"><label for="t1">Vaqt t (s)</label><input id="t1" type="range" min="1" max="600" step="1" value="30"><output id="o_t1"></output></div>
+<div class="f" id="q1">Q = </div>
+<div class="bar"><i id="b1"></i></div><div class="ex">Ustun uzunligi logarifmik shkalada (eng katta Q ≈ 6 000 000 J).</div>
+<table><tr><th>O'zgarish</th><th>Yangi Q</th><th>Necha marta</th></tr><tbody id="cmp1"></tbody></table>
+</div>
+<h3 class="q">Mustahkamlash</h3><div id="quiz1"></div>
+</section>
+
+<section id="s2">
+<h2>2. Qizish va issiqlik miqdorini hisoblash</h2>
+<h3>Nazariya</h3>
+<div class="card">Qarshilik material va o'lchamga bog'liq: <span class="hot">R = ρ·l / S</span> (ρ – solishtirma qarshilik, l – uzunlik, S – ko'ndalang kesim). Bir xil tokda qarshiligi katta sim ko'proq qiziydi. Hisoblashda qulay formulani tanlang:
+<div class="f">Q = I²Rt &nbsp; | &nbsp; Q = U·I·t &nbsp; | &nbsp; Q = U²t / R<small>I va R ma'lum – birinchi; U va I – ikkinchi; U va R – uchinchi. Suvni qizdirish: Q = c·m·Δt</small></div>
+<b>Ulanish:</b> ketma-ket ulashda tok bir xil, shuning uchun <span class="hot">katta R</span> da ko'proq issiqlik ajraladi (Q = I²Rt). Parallel ulashda kuchlanish bir xil, shuning uchun <span class="hot">kichik R</span> da ko'proq issiqlik ajraladi (Q = U²t/R).</div>
+<h3 class="s">Animatsiya: bir xil tok, turli materiallar</h3>
+<div id="a2"></div>
+<h3 class="s">Namunaviy masalalar</h3>
+<div class="sol"><b>1-masala.</b><p>Berilgan: I = 2 A, R = 10 Ω, t = 30 s. Q – ?</p><p>Formula: Q = I²Rt</p><p>Hisoblash: Q = 2²·10·30 = 4·300 = 1200 J</p><p><b>Javob: 1200 J</b></p></div>
+<div class="sol"><b>2-masala.</b><p>Berilgan: U = 220 V, I = 5 A, t = 10 s. Q – ?</p><p>Formula: Q = U·I·t</p><p>Hisoblash: Q = 220·5·10 = 11 000 J</p><p><b>Javob: 11 kJ</b></p></div>
+<div class="sol"><b>3-masala.</b><p>Berilgan: U = 220 V, R = 48,4 Ω, t = 60 s. Q – ?</p><p>Formula: Q = U²t / R</p><p>Hisoblash: Q = 220²·60 / 48,4 = 48 400·60 / 48,4 = 60 000 J</p><p><b>Javob: 60 kJ</b></p></div>
+<h3 class="s">Simulyatsiya: simni suvli idishda qizdirish</h3>
+<div class="card">
+<div class="row"><label for="mat">Material</label><select id="mat"><option value="0.017">Mis (ρ=0,017)</option><option value="0.055">Volfram (ρ=0,055)</option><option value="1.1" selected>Nikrom (ρ=1,1)</option></select><span></span></div>
+<div class="row"><label for="l2">Uzunlik l (m)</label><input id="l2" type="range" min="0.5" max="20" step="0.5" value="5"><output id="o_l2"></output></div>
+<div class="row"><label for="s2">Kesim S (mm²)</label><input id="s2" type="range" min="0.1" max="5" step="0.1" value="0.5"><output id="o_s2"></output></div>
+<div class="row"><label for="u2">Kuchlanish U (V)</label><input id="u2" type="range" min="1" max="220" step="1" value="12"><output id="o_u2"></output></div>
+<div class="row"><label for="t2">Vaqt t (s)</label><input id="t2" type="range" min="1" max="600" step="1" value="120"><output id="o_t2"></output></div>
+<div class="row"><label for="m2">Suv massasi m (g)</label><input id="m2" type="range" min="50" max="1000" step="10" value="200"><output id="o_m2"></output></div>
+<div class="res" id="res2"></div>
+<canvas id="cv2" width="640" height="240"></canvas>
+<div class="ex">Taxmin: issiqlik butunlay suvga o'tadi, c = 4200 J/(kg·°C), boshlang'ich harorat 20 °C. Suv 100 °C da qaynaydi. ρ birligi: Ω·mm²/m.</div>
+</div>
+<h3 class="q">Mustahkamlash</h3><div id="quiz2"></div>
+</section>
+
+<section id="s3">
+<h2>3. Isitkich, dazmol va boshqa jihozlarda</h2>
+<h3>Nazariya</h3>
+<div class="card">Isitkich, dazmol, choynak va pechlarda qizdirish elementi <span class="hot">nikrom spiral</span> bo'ladi: nikromning ρ katta va u yuqori haroratda ham kuymaydi. Ulash simlari esa <span class="cold">mis</span>dan: ρ kichik, shuning uchun deyarli qizimaydi. Cho'g'lanma lampada volfram spirali oq cho'g'languncha qiziydi. Payvandlashda katta tok kontaktni eritadi. <b>Saqlagich</b> (predoxranitel) esa tok oshganda yengil eriydigan sim bilan zanjirni uzadi.
+<div class="f">E = P · t &nbsp; ; &nbsp; 1 kVt·soat = 3 600 000 J<small>P – kVt, t – soat, to'lov = E · tarif</small></div></div>
+<h3 class="s">Animatsiya: dazmol termoregulyatori</h3>
+<div id="a3"></div>
+<div class="ex">Bimetall plastina qizganda egilib kontaktni uzadi, sovigach yana ulaydi, harorat doim tanlangan oraliqda qoladi.</div>
+<h3 class="s">Simulyatsiya: energiya va to'lov</h3>
+<div class="card">
+<div class="row"><label for="dev">Jihoz</label><select id="dev"><option value="2">Elektr isitkich</option><option value="1.8">Dazmol</option><option value="2.2">Elektr choynak</option><option value="0.06">Cho'g'lanma lampa</option><option value="3">Payvandlash apparati</option><option value="2.5">Elektr pech</option></select><span></span></div>
+<div class="row"><label for="p3">Quvvat P (kVt)</label><input id="p3" type="range" min="0.05" max="5" step="0.05" value="2"><output id="o_p3"></output></div>
+<div class="row"><label for="t3">Vaqt (daqiqa)</label><input id="t3" type="range" min="1" max="600" step="1" value="60"><output id="o_t3"></output></div>
+<div class="row"><label for="tar">Tarif (so'm/kVt·s)</label><input id="tar" type="number" min="0" value="1000"><span></span></div>
+<div class="res" id="res3"></div><div class="ex">To'lov taxminiy; tarifni o'zingiz kiriting.</div>
+</div>
+<h3 class="s">Nima uchun spiral nikromdan, sim misdan?</h3>
+<div class="card" id="qa"></div>
+<div class="card"><b class="warn">Xavfli tomonlari.</b> Ortiqcha yuklanish (bitta rozetkaga ko'p jihoz) va qisqa tutashuv (R juda kichik, I juda katta) simlarni qizdirib, yong'inga olib keladi. Qoidalar: saqlagich va avtomat qo'ying; shikastlangan simdan foydalanmang; ishlatilmagan jihozni o'chiring; ho'l qo'l bilan tegmang; tejamkor jihoz tanlang.</div>
+<h3 class="q">Mustahkamlash</h3><div id="quiz3"></div>
+<div class="fin"><h2 style="margin-top:0">Yakuniy natija</h2><p id="total">Hali javob berilmagan.</p>
+<b>Esda tuting:</b><ul><li>Q = I²Rt: tok 2 marta oshsa, Q 4 marta ortadi.</li><li>Elektr energiyasi ichki energiyaga aylanadi, energiya saqlanadi.</li><li>Ketma-ket – katta R da, parallel – kichik R da ko'proq issiqlik.</li><li>Isitkichda nikrom, ulash simida mis; saqlagich yong'indan himoya qiladi.</li></ul></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=(v,d=1)=>(+v).toLocaleString('uz-UZ',{maximumFractionDigits:d});
+/* navigatsiya */
+['1. Qonun','2. Hisoblash','3. Tatbiqlar'].forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>show(i);$('nav').appendChild(b)});
+function show(i){document.querySelectorAll('section').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>b.classList.toggle('on',k==i));window.scrollTo(0,0)}
+show(0);
+/* slayder yordamchisi */
+function bind(ids,fn,units){ids.forEach(id=>{const el=$(id);const upd=()=>{const o=$('o_'+id);if(o)o.textContent=fmt(el.value,2)+' '+(units[id]||'');fn()};el.addEventListener('input',upd);upd()})}
+/* animatsiya fabrikasi */
+function anim(host,H,init,step){
+ const d=$(host);d.innerHTML='<canvas width="640" height="'+H+'"></canvas><div class="ctl"><button>Boshlash</button><button>To\'xtatish</button><button class="r">Qayta boshlash</button><label>Tezlik <input type="range" min="0.2" max="3" step="0.1" value="1" style="width:110px"></label></div>';
+ const c=d.querySelector('canvas'),x=c.getContext('2d'),bs=d.querySelectorAll('button'),sp=d.querySelector('input');
+ let st={},run=true,last=0;init(st);
+ bs[0].onclick=()=>run=true;bs[1].onclick=()=>run=false;bs[2].onclick=()=>{init(st);run=true};
+ (function loop(ts){const dt=Math.min(.05,(ts-last)/1000||0)*sp.value;last=ts;if(run)step(st,dt);x.clearRect(0,0,640,H);step.draw(x,st);requestAnimationFrame(loop)})(0);
+ return step}
+function heatCol(h){h=Math.max(0,Math.min(1,h));const a=h<.5?[70,130,230]:[245,150,40],b=h<.5?[245,150,40]:[255,60,50],k=h<.5?h*2:(h-.5)*2;return 'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*k)).join(',')+')'}
+/* 1-animatsiya */
+(function(){
+ const s=function(st,dt){st.t=(st.t||0)+dt;st.e.forEach(e=>{e.x+=e.vx*dt*60;e.y+=e.vy*dt*60;if(e.y<62||e.y>158)e.vy=-e.vy;if(e.x>626){e.x=14}
+  st.ions.forEach(p=>{const dx=e.x-p.x,dy=e.y-p.y;if(dx*dx+dy*dy<100){e.vx=1+Math.random()*1.4;e.vy=(Math.random()-.5)*2.6;e.x+=dx>0?3:-3;st.h=Math.min(1,st.h+.0012)}})})};
+ s.draw=function(x,st){x.fillStyle=heatCol(st.h);x.globalAlpha=.35;x.fillRect(16,52,608,116);x.globalAlpha=1;x.strokeStyle=heatCol(st.h);x.lineWidth=3;x.strokeRect(16,52,608,116);
+  st.ions.forEach(p=>{const a=1+st.h*5;x.fillStyle='#c9d6e2';x.beginPath();x.arc(p.x+Math.sin(st.t*14+p.k)*a,p.y+Math.cos(st.t*12+p.k)*a,7,0,7);x.fill()});
+  x.fillStyle='#4dabf7';st.e.forEach(e=>{x.beginPath();x.arc(e.x,e.y,3.5,0,7);x.fill()});
+  x.fillStyle='#fff';x.font='15px system-ui';x.fillText('Elektronlar (ko\'k) ionlarga uriladi → tebranish kuchayadi',16,28);x.fillText('Harorat: '+(st.h<.33?'sovuq':st.h<.7?'iliq':'qizigan'),16,198);
+  x.fillStyle='#223a50';x.fillRect(150,184,300,12);x.fillStyle=heatCol(st.h);x.fillRect(150,184,300*st.h,12)};
+ anim('a1',210,st=>{st.h=0;st.t=0;st.ions=[];for(let i=0;i<14;i++)for(let j=0;j<4;j++)st.ions.push({x:45+i*43,y:75+j*28,k:i*3+j});st.e=[];for(let i=0;i<16;i++)st.e.push({x:Math.random()*600,y:65+Math.random()*90,vx:1.6,vy:(Math.random()-.5)})},s)})();
+/* 1-simulyatsiya */
+bind(['i1','r1','t1'],()=>{const I=+$('i1').value,R=+$('r1').value,t=+$('t1').value,Q=I*I*R*t;
+ $('q1').textContent='Q = '+fmt(I,1)+'² · '+fmt(R,0)+' · '+fmt(t,0)+' = '+fmt(Q,0)+' J';
+ $('b1').style.width=(Math.log10(Q+1)/Math.log10(6000001)*100)+'%';
+ $('cmp1').innerHTML=[['I ×2 (tok 2 marta oshsa)',4*Q],['R ×2 (qarshilik 2 marta oshsa)',2*Q],['t ×2 (vaqt 2 marta oshsa)',2*Q]].map(r=>'<tr><td>'+r[0]+'</td><td>'+fmt(r[1],0)+' J</td><td><b class="hot">×'+fmt(r[1]/Q,0)+'</b></td></tr>').join('')},{i1:'A',r1:'Ω',t1:'s'});
+/* 2-animatsiya */
+(function(){
+ const M=[['Mis',.017,'#d9822b'],['Volfram',.055,'#9aa5b1'],['Nikrom',1.1,'#7a8b99']];
+ const s=function(st,dt){st.t+=dt;M.forEach((m,i)=>{const tg=Math.sqrt(m[1]/1.1);st.h[i]+=(tg-st.h[i])*dt*.5})};
+ s.draw=function(x,st){x.fillStyle='#fff';x.font='15px system-ui';x.fillText('Bir xil I, bir xil t, bir xil o\'lcham. Q = I²Rt, R = ρ·l/S',14,24);
+  M.forEach((m,i)=>{const y=60+i*58;x.fillStyle='#223a50';x.fillRect(120,y,420,22);x.fillStyle=heatCol(st.h[i]);x.shadowColor=heatCol(st.h[i]);x.shadowBlur=st.h[i]*18;x.fillRect(120,y,420,22);x.shadowBlur=0;
+   x.fillStyle='#fff';x.fillText(m[0],14,y+17);x.fillText('ρ='+m[1],552,y+17)});
+  x.fillText('Qarshiligi eng katta sim (nikrom) eng ko\'p qiziydi',14,232)};
+ anim('a2',250,st=>{st.t=0;st.h=[0,0,0]},s)})();
+/* 2-simulyatsiya */
+bind(['l2','s2','u2','t2','m2','mat'],()=>{
+ const rho=+$('mat').value,l=+$('l2').value,S=+$('s2').value,U=+$('u2').value,t=+$('t2').value,m=+$('m2').value/1000;
+ const R=rho*l/S,I=U/R,P=U*U/R,Q=P*t,dT=Q/(4200*m),T=Math.min(100,20+dT);
+ $('res2').innerHTML=[['R = ρ·l/S',fmt(R,3)+' Ω'],['I = U/R',fmt(I,2)+' A'],['Q = U²t/R',fmt(Q,0)+' J'],['Δt = Q/(c·m)',fmt(dT,1)+' °C'],['Suv harorati',fmt(T,1)+' °C'+(20+dT>=100?' (qaynadi)':'')]].map(r=>'<div>'+r[0]+'<b>'+r[1]+'</b></div>').join('')+(I>20?'<div class="warn">Tok juda katta (>20 A): sim xavfli qiziydi!</div>':'');
+ const c=$('cv2'),x=c.getContext('2d');x.clearRect(0,0,640,240);x.strokeStyle='#5b7389';x.beginPath();x.moveTo(50,10);x.lineTo(50,210);x.lineTo(630,210);x.stroke();
+ x.fillStyle='#fff';x.font='13px system-ui';x.fillText('100°',14,24);x.fillText('20°',20,208);x.fillText('t = '+t+' s',560,228);x.fillText('Suv harorati T(t)',60,22);
+ x.strokeStyle='#ff922b';x.lineWidth=3;x.beginPath();for(let k=0;k<=100;k++){const tt=t*k/100,T2=Math.min(100,20+P*tt/(4200*m));const X=50+580*k/100,Y=210-190*(T2-20)/80;k?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()},
+ {l2:'m',s2:'mm²',u2:'V',t2:'s',m2:'g'});
+/* 3-animatsiya */
+(function(){
+ const s=function(st,dt){st.hist.length>=1;st.T+=(st.on?14:-5)*dt;if(st.on&&st.T>=150)st.on=false;if(!st.on&&st.T<=125)st.on=true;st.acc+=dt;if(st.acc>.1){st.acc=0;st.hist.push(st.T);if(st.hist.length>300)st.hist.shift()}};
+ s.draw=function(x,st){x.fillStyle='#fff';x.font='15px system-ui';x.fillText('Harorat: '+fmt(st.T,0)+' °C — spiral '+(st.on?'ULANGAN (qiziydi)':'UZILGAN (soviydi)'),14,24);
+  x.fillStyle=st.on?'#51cf66':'#ff6b6b';x.beginPath();x.arc(600,20,9,0,7);x.fill();
+  x.strokeStyle='#5b7389';x.strokeRect(14,40,420,150);x.strokeStyle='#ffd43b';x.setLineDash([5,4]);[125,150].forEach(v=>{const y=190-(v-20)/160*150;x.beginPath();x.moveTo(14,y);x.lineTo(434,y);x.stroke()});x.setLineDash([]);
+  x.strokeStyle='#ff922b';x.lineWidth=2.5;x.beginPath();st.hist.forEach((v,i)=>{const X=14+i*420/300,Y=190-(Math.max(20,Math.min(180,v))-20)/160*150;i?x.lineTo(X,Y):x.moveTo(X,Y)});x.stroke();x.lineWidth=1;
+  const bend=Math.max(0,Math.min(1,(st.T-110)/50))*26;x.strokeStyle='#adb5bd';x.lineWidth=6;x.beginPath();x.moveTo(470,150);x.quadraticCurveTo(540,150-bend,590,150-bend*1.6);x.stroke();
+  x.fillStyle='#fff';x.font='13px system-ui';x.fillText('Bimetall plastina',478,175);x.fillText('kontakt',545,100);x.fillStyle=st.on?'#51cf66':'#ff6b6b';x.fillRect(560,106,40,6);x.lineWidth=1;x.fillStyle='#ffd43b';x.fillText('150° – uziladi, 125° – ulanadi',20,56)};
+ anim('a3',230,st=>{st.T=20;st.on=true;st.hist=[];st.acc=0},s)})();
+/* 3-simulyatsiya */
+$('dev').onchange=()=>{$('p3').value=$('dev').value;$('p3').dispatchEvent(new Event('input'))};
+bind(['p3','t3','tar'],()=>{const P=+$('p3').value,min=+$('t3').value,E=P*min/60,tar=+$('tar').value||0;
+ $('res3').innerHTML=[['Energiya E = P·t',fmt(E,2)+' kVt·soat'],['Issiqlik Q',fmt(E*3.6,2)+' MJ'],['Tok (220 V)',fmt(P*1000/220,1)+' A'],['Taxminiy to\'lov',fmt(E*tar,0)+' so\'m']].map(r=>'<div>'+r[0]+'<b>'+r[1]+'</b></div>').join('')},{p3:'kVt',t3:'daq'});
+/* savol-javob */
+(function(){const qa=[['Nega spiral nikromdan?','Nikromning solishtirma qarshiligi katta (R katta, Q=I²Rt ko\'p) va u 1000 °C atrofida ham yonib ketmaydi.'],['Nega ulash simi misdan?','Misning qarshiligi kichik: sim deyarli qizimaydi, energiya isitkich spiraliga yetib boradi.'],['Nima bo\'lardi, agar spiral misdan bo\'lsa?','Qarshilik juda kichik, tok juda katta, ammo kerakli qizish olinmaydi va mis tez oksidlanadi.']];
+ $('qa').innerHTML=qa.map((r,i)=>'<p><button class="btn" data-i="'+i+'">'+r[0]+'</button><span id="qa'+i+'" style="display:block;margin-top:4px"></span></p>').join('');
+ $('qa').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('qa'+b.dataset.i).textContent=qa[b.dataset.i][1]})})();
+/* mustahkamlash */
+const score={};
+function quiz(id,qs,calc){const h=$(id);let html='';qs.forEach((q,i)=>{html+='<div class="qq card"><b>'+(i+1)+'. '+q.q+'</b><div class="o">'+q.o.map((o,k)=>'<button data-k="'+k+'">'+o+'</button>').join('')+'</div><div class="ex"></div></div>'});
+ html+='<div class="qq card"><b>Masala. '+calc.q+'</b><div class="ctl"><input type="number" step="any" id="in_'+id+'" placeholder="Javob"> <b>'+calc.u+'</b><button>Tekshirish</button></div><div class="ex"></div></div>';h.innerHTML=html;score[id]=0;
+ h.querySelectorAll('.qq').forEach((card,i)=>{if(i<qs.length){const q=qs[i];card.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(card.dataset.d)return;card.dataset.d=1;const ok=+b.dataset.k===q.a;b.classList.add(ok?'good':'bad');card.querySelectorAll('button')[q.a].classList.add('good');card.querySelector('.ex').textContent=(ok?'To\'g\'ri! ':'Noto\'g\'ri. ')+q.e;if(ok)score[id]++;tot()})}
+  else{const btn=card.querySelector('button');btn.onclick=()=>{if(card.dataset.d)return;const v=parseFloat($('in_'+id).value);if(isNaN(v))return;card.dataset.d=1;const ok=Math.abs(v-calc.a)<=calc.a*.01;card.querySelector('.ex').innerHTML=(ok?'To\'g\'ri! ':'Noto\'g\'ri. ')+calc.e;card.querySelector('.ex').style.color=ok?'var(--ok)':'var(--red)';if(ok)score[id]++;tot()}}})}
+function tot(){const s=Object.values(score).reduce((a,b)=>a+b,0);$('total').textContent='Natija: '+s+' / 12 ball'+(s>=10?'. Ajoyib!':s>=7?'. Yaxshi, xatolarni qayta ko\'ring.':'. Nazariyani takrorlang.')}
+quiz('quiz1',[{q:'Tok kuchi 2 marta oshsa, Q necha marta ortadi?',o:['2 marta','4 marta','8 marta'],a:1,e:'Q ~ I², demak 2² = 4.'},{q:'Joul–Lens qonunining formulasi qaysi?',o:['Q = I·R·t','Q = I²·R·t','Q = I·R²·t'],a:1,e:'Tok kvadratda kiradi: Q = I²Rt.'},{q:'Issiqlik miqdori qanday birlikda o\'lchanadi?',o:['Joul','Amper','Om'],a:0,e:'Q energiya turi, birligi joul (J).'}],{q:'I = 3 A, R = 20 Ω, t = 10 s. Q = ?',u:'J',a:1800,e:'Q = 3²·20·10 = 1800 J.'});
+quiz('quiz2',[{q:'Bir xil tok va vaqtda qaysi sim eng ko\'p qiziydi?',o:['Mis','Nikrom','Teng qiziydi'],a:1,e:'Nikromning ρ va R si eng katta.'},{q:'Ketma-ket ulangan o\'tkazgichlarda qaysi birida ko\'proq issiqlik ajraladi?',o:['Qarshiligi kattasida','Qarshiligi kichigida','Bir xil'],a:0,e:'Tok bir xil, Q = I²Rt – R katta bo\'lsa Q katta.'},{q:'Parallel ulashda-chi?',o:['Qarshiligi kattasida','Qarshiligi kichigida','Bir xil'],a:1,e:'U bir xil, Q = U²t/R – R kichik bo\'lsa Q katta.'}],{q:'U = 220 V, R = 44 Ω, t = 20 s. Q = ?',u:'J',a:22000,e:'Q = U²t/R = 48 400·20/44 = 22 000 J.'});
+quiz('quiz3',[{q:'Nega isitkich spirali nikromdan yasaladi?',o:['Qarshiligi katta va kuymaydi','Arzon bo\'lgani uchun','Tok o\'tkazmagani uchun'],a:0,e:'Katta ρ ko\'p issiqlik beradi, yuqori haroratga chidaydi.'},{q:'Saqlagichning vazifasi nima?',o:['Tokni oshirish','Tok oshganda zanjirni uzish','Kuchlanishni oshirish'],a:1,e:'Ortiqcha tokda sim eriydi va zanjir uziladi.'},{q:'Qisqa tutashuvda nima sodir bo\'ladi?',o:['Tok kamayadi','Tok juda oshib, sim qiziydi','Hech narsa'],a:1,e:'R juda kichik, I juda katta, Q = I²Rt keskin ortadi.'}],{q:'2 kVt quvvatli dazmol 3 soat ishladi. Sarflangan energiya = ?',u:'kVt·soat',a:6,e:'E = P·t = 2·3 = 6 kVt·soat.'});
+</script><div id="xtra"></div><script>window.XD={"s": 20530, "w": [["JOUL", "Qonunni kashf etgan ingliz olimi"], ["LENS", "Qonunni kashf etgan rus olimi"], ["ISSIQLIK", "Tokdan ajraladigan Q"], ["DAZMOL", "Tok qizdiradigan maishiy asbob"], ["SPIRAL", "Isitgichdagi o'ralgan sim"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

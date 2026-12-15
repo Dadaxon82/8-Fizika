@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Elektr kuchlanish va uni o‘lchash</title><style>
+:root{--bg:#f4f8ff;--fg:#10223d;--card:#fff;--pri:#1565c0;--pri2:#e3f0ff;--ok:#1b8a3a;--bad:#c62828;--line:#b7c7de;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1726;--fg:#eef3fb;--card:#17243a;--pri:#64b5f6;--pri2:#1d3555;--ok:#66d17f;--bad:#ff8a80;--line:#3a4f6e}}
+:root[data-theme="dark"]{--bg:#0e1726;--fg:#eef3fb;--card:#17243a;--pri:#64b5f6;--pri2:#1d3555;--ok:#66d17f;--bad:#ff8a80;--line:#3a4f6e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.5 system-ui,"Segoe UI",Arial,sans-serif}
+header{padding:14px 16px 4px}h1{font-size:1.4rem;margin:0}h2{font-size:1.2rem;margin:.2em 0}
+nav{display:flex;gap:8px;padding:8px 16px;flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+button{font:inherit;font-weight:600;min-height:48px;padding:8px 16px;border-radius:12px;border:2px solid var(--pri);background:var(--card);color:var(--pri);cursor:pointer}
+button.on,button.p{background:var(--pri);color:var(--bg)}
+main{max-width:900px;margin:auto;padding:0 16px 40px}.sec{display:none}.sec.act{display:block}
+.box{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg.f{width:100%;height:auto;display:block}
+input[type=range]{width:100%;height:36px}input[type=number]{font:inherit;width:110px;padding:8px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--fg)}
+.cards{display:grid;gap:8px}.card{padding:10px 12px;border-radius:12px;border:2px solid var(--line);opacity:.45;transition:.3s}.card.hi{opacity:1;border-color:var(--pri);background:var(--pri2)}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}.big{font-size:1.5rem;font-weight:800;text-align:center}
+.q button{display:block;width:100%;text-align:left;margin:6px 0}.q button.r{background:var(--ok);border-color:var(--ok);color:#fff}.q button.w{background:var(--bad);border-color:var(--bad);color:#fff}
+.nd{cursor:pointer}
+</style></head><body>
+<header><h1>⚡ Elektr kuchlanish va uni o‘lchash</h1><div>8-sinf fizika · interaktiv dars</div></header>
+<nav id="nav"><button data-s="s1" class="on">1. Tushuncha</button><button data-s="s2">2. Birlik va formula</button><button data-s="s3">3. Voltmetr</button><button data-s="s4">Test</button></nav>
+<main>
+<section class="sec act" id="s1"><h2>1. Elektr kuchlanish nima?</h2>
+<div class="box"><b>Suv nasosi bilan o‘xshatish:</b> nasos suvni bosim bilan haydaydi. <b>Tok manbai</b> ham zaryadlarni «haydaydi». Manba ichida tashqi kuch zaryadlarni ajratadi: bir qutbda «+», ikkinchisida «–» to‘planadi. Zanjir ulansa, zaryadlar qutbdan qutbga harakatlanadi (elektr toki). <b>Elektr kuchlanish</b> — zaryadni ko‘chirishda elektr maydonning bajargan ishini ko‘rsatadigan kattalik. Kuchlanish katta bo‘lsa, maydon har bir zaryadga ko‘proq ish bajaradi.</div>
+<div class="box"><canvas id="cv" width="640" height="300"></canvas>
+<div class="row"><button class="p" id="b1a">▶ Boshlash</button><button id="b1b">⏸ To‘xtatish</button><button id="b1c">↺ Qayta boshlash</button></div>
+<label>Manba kuchlanishi: <b id="uv">6 V</b><input type="range" id="us" min="0" max="12" value="6"></label>
+<div id="u1t" class="big"></div><div>Sariq zaryadlar — manba ichida (tashqi kuch ko‘taradi). Qizillar — zanjirda. Kuchlanish oshsa, zaryadlar tezroq harakatlanadi va lampochka yorqinroq yonadi.</div></div></section>
+
+<section class="sec" id="s2"><h2>2. Birlik va formula</h2>
+<div class="box"><div class="cards" id="c2"><div class="card"><b>A</b> — elektr maydonning bajargan ishi. Birligi: joul (J).</div><div class="card"><b>q</b> — ko‘chirilgan elektr zaryadi. Birligi: kulon (C).</div><div class="card"><div class="big">U = A / q</div>Kuchlanish = ish ÷ zaryad.</div><div class="card"><b>1 volt (V):</b> 1 C zaryadni ko‘chirishda 1 J ish bajarilsa, kuchlanish 1 V bo‘ladi. 1 V = 1 J / 1 C.</div><div class="card"><b>Karrali va ulushli birliklar:</b> 1 kV = 1000 V · 1 mV = 0,001 V</div></div>
+<div class="row"><button class="p" id="b2a">▶ Boshlash</button><button id="b2b">⏸ To‘xtatish</button><button id="b2c">↺ Qayta boshlash</button></div></div>
+<div class="box"><b>Hisoblagich.</b> Qiymatlarni kiriting:
+<div class="row">A = <input type="number" id="iA" value="12" min="0" step="any"> J &nbsp; q = <input type="number" id="iq" value="4" min="0" step="any"> C <button class="p" id="calc">Hisobla</button></div><div id="sol"></div></div>
+<div class="box"><b>Birliklarni almashtirish mashqi</b><div id="cv-q" class="big"></div><div class="row"><input type="number" id="cv-a" step="any"> <span id="cv-u"></span><button class="p" id="cv-ok">Tekshirish</button><button id="cv-n">Keyingisi</button></div><div id="cv-r"></div></div></section>
+
+<section class="sec" id="s3"><h2>3. Voltmetr bilan o‘lchash</h2>
+<div class="box"><div class="cards" id="c3"><div class="card"><b>Belgisi:</b> doira ichida V harfi. Voltmetr — kuchlanishni o‘lchaydigan asbob.</div><div class="card"><b>Tuzilishi:</b> shkala, mil (strelka) va ikki qutb: «+» va «–».</div><div class="card"><b>Parallel ulanadi:</b> voltmetr kuchlanishi o‘lchanadigan qismga (masalan, lampochkaga) parallel ulanadi.</div><div class="card"><b>Qutblar:</b> «+» qutb manbaning «+» tomoniga, «–» qutb «–» tomoniga ulanadi.</div><div class="card"><b>Shkala bo‘limi:</b> ikki yaqin raqam farqini oraliqdagi bo‘limlar soniga bo‘ling. Masalan, (1 V) ÷ 5 = 0,2 V.</div></div>
+<div class="row"><button class="p" id="b3a">▶ Boshlash</button><button id="b3b">⏸ To‘xtatish</button><button id="b3c">↺ Qayta boshlash</button></div></div>
+<div class="box"><b>Simulyatsiya.</b> Manba 4,5 V. Avval voltmetrning uchini tanlang («+» yoki «–»), so‘ng zanjirdagi nuqtani (P, X, N) bosing.
+<svg class="f" viewBox="0 0 600 270" id="ck"></svg>
+<div class="row"><button id="vp" class="on">«+» uchi</button><button id="vm">«–» uchi</button><button id="sw">Kalit: yoqish</button><button id="se">Ketma-ket ulash</button><button id="cl">Tozalash</button></div>
+<div id="msg" class="big"></div><svg class="f" viewBox="0 0 300 180" id="g1" style="max-width:360px;margin:auto"></svg></div>
+<div class="box"><b>Shkaladan o‘qish mashqi</b> (0–10 V)<svg class="f" viewBox="0 0 300 180" id="g2" style="max-width:360px;margin:auto"></svg><div class="row">Ko‘rsatkich: <input type="number" id="ra" step="any"> V <button class="p" id="rok">Tekshirish</button><button id="rh">Maslahat</button><button id="rn">Keyingisi</button></div><div id="rr"></div></div></section>
+
+<section class="sec" id="s4"><h2>Yakuniy test</h2><div id="qz"></div><div id="res" class="big"></div></section>
+</main>
+<div style="max-width:1100px;margin:14px auto;padding:12px 14px;border:2px solid rgba(128,128,128,.45);border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:18px;line-height:1.4;box-sizing:border-box"><span aria-hidden="true" style="font-size:24px">📺</span><b style="flex:1;min-width:160px">Video dars: Elektr kuchlanish va uni o’lchash</b><a href="https://youtu.be/vYR75aPzOJ0?si=o_o9fVtdVkLJJi8K" target="_blank" rel="noopener" style="display:inline-block;background:#1d6fd8;color:#fff;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:12px">▶ Videoni ochish</a></div>
+<script>
+const $=i=>document.getElementById(i);
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("on",x==b));document.querySelectorAll(".sec").forEach(s=>s.classList.toggle("act",s.id==b.dataset.s));scrollTo(0,0)});
+// ---- 1-bo‘lim
+const cv=$("cv"),cx=cv.getContext("2d");let run=false,off=0,last=0;
+function P(s){s=((s%1360)+1360)%1360;if(s<160)return[60,230-s,1];s-=160;if(s<520)return[60+s,70];s-=520;if(s<160)return[580,70+s];s-=160;return[580-s,230]}
+function U(){return +$("us").value}
+function draw(){const u=U();cx.clearRect(0,0,640,300);cx.strokeStyle="#7a8ba6";cx.lineWidth=4;cx.strokeRect(60,70,520,160);
+cx.fillStyle="#ffd54f";cx.fillRect(38,95,44,110);cx.strokeStyle="#333";cx.lineWidth=3;cx.strokeRect(38,95,44,110);
+cx.fillStyle="#333";cx.font="bold 22px sans-serif";cx.textAlign="center";cx.fillText("+",60,88);cx.fillText("–",60,252);cx.font="14px sans-serif";cx.fillText("MANBA (nasos)",60,280);
+cx.beginPath();cx.arc(580,150,28,0,7);cx.fillStyle="rgba(255,220,60,"+(.12+u/12*.88)+")";cx.fill();cx.strokeStyle="#333";cx.stroke();cx.fillStyle="#333";cx.fillText("lampa",580,200);
+for(let i=0;i<24;i++){const p=P(off+i*1360/24);cx.beginPath();cx.arc(p[0],p[1],8,0,7);cx.fillStyle=p[2]?"#ff9800":"#e53935";cx.fill();cx.fillStyle="#fff";cx.font="bold 12px sans-serif";cx.fillText("+",p[0],p[1]+4)}
+$("uv").textContent=u+" V";$("u1t").textContent="1 C ni ko‘chirishda A = "+u+" J → U = "+u+" V"}
+function loop(t){if(run){off+=U()*10*Math.min(.05,(t-last)/1000)}last=t;draw();requestAnimationFrame(loop)}
+$("b1a").onclick=()=>run=true;$("b1b").onclick=()=>run=false;$("b1c").onclick=()=>{off=0;run=true};requestAnimationFrame(loop);
+// ---- bosqichma-bosqich animatsiya
+function stepper(id,a,b,c){const cs=[...$(id).children];let i=-1,t=null;const show=()=>cs.forEach((x,k)=>x.classList.toggle("hi",k<=i&&k>i-1||k==i));const go=()=>{clearInterval(t);t=setInterval(()=>{if(i<cs.length-1){i++;show()}else clearInterval(t)},1800)};
+$(a).onclick=()=>{if(i>=cs.length-1)i=-1;go()};$(b).onclick=()=>clearInterval(t);$(c).onclick=()=>{i=-1;show();go()}}
+stepper("c2","b2a","b2b","b2c");stepper("c3","b3a","b3b","b3c");
+// ---- 2-bo‘lim
+const f=n=>String(+n.toFixed(6)).replace(".",",");
+$("calc").onclick=()=>{const A=+$("iA").value,q=+$("iq").value;$("sol").innerHTML=q<=0?'<span class="bad">q noldan katta bo‘lishi kerak.</span>':`<div>1) Formula: U = A / q</div><div>2) Qo‘yamiz: U = ${f(A)} J / ${f(q)} C</div><div class="ok">3) Natija: U = ${f(A/q)} V</div>`};$("calc").onclick();
+const cvs=[[2500,"mV","V",2.5],[3,"V","mV",3000],[0.5,"kV","V",500],[12000,"V","kV",12],[750,"mV","V",.75],[6,"kV","V",6000],[220,"V","kV",.22],[0.4,"V","mV",400]];let ci=0;
+function nq(){ci=Math.floor(Math.random()*cvs.length);const c=cvs[ci];$("cv-q").textContent=f(c[0])+" "+c[1]+" = ?";$("cv-u").textContent=c[2];$("cv-a").value="";$("cv-r").textContent=""}
+$("cv-ok").onclick=()=>{const c=cvs[ci],v=parseFloat(String($("cv-a").value).replace(",","."));$("cv-r").innerHTML=Math.abs(v-c[3])<1e-9?'<span class="ok">To‘g‘ri! ✔</span>':`<span class="bad">Noto‘g‘ri.</span> To‘g‘ri javob: ${f(c[3])} ${c[2]} (1 kV = 1000 V, 1 V = 1000 mV).`};$("cv-n").onclick=nq;nq();
+// ---- shkala (voltmetr)
+function gauge(el,v,max){let s="",R=Math.PI/180,pt=(r,d)=>[150+r*Math.sin(d*R),160-r*Math.cos(d*R)];s+='<path d="M'+pt(125,-62)+' A125 125 0 0 1 '+pt(125,62)+'" fill="none" stroke="currentColor" stroke-width="2"/>';
+for(let i=0;i<=max*5;i++){const d=-60+120*i/(max*5),M=i%5==0,a=pt(120,d),b=pt(M?104:112,d);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="currentColor" stroke-width="${M?2:1}"/>`;if(M){const l=pt(90,d);s+=`<text x="${l[0]}" y="${l[1]+4}" font-size="12" text-anchor="middle" fill="currentColor">${i/5}</text>`}}
+const n=pt(112,-60+120*Math.max(-.3,Math.min(max,v))/max);s+=`<line x1="150" y1="160" x2="${n[0]}" y2="${n[1]}" stroke="#e53935" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="160" r="7" fill="currentColor"/><text x="150" y="130" text-anchor="middle" font-size="22" font-weight="bold" fill="currentColor">V</text>`;el.innerHTML=s}
+let rv=0;function nr(){rv=Math.round((Math.random()*9.6+.2)/.2)*.2;rv=Math.round(rv*10)/10;gauge($("g2"),rv,10);$("ra").value="";$("rr").textContent=""}
+$("rok").onclick=()=>{const v=parseFloat(String($("ra").value).replace(",","."));$("rr").innerHTML=Math.abs(v-rv)<.05?'<span class="ok">To‘g‘ri! ✔</span>':`<span class="bad">Noto‘g‘ri.</span> To‘g‘ri javob: ${f(rv)} V. Bo‘lim qiymati 0,2 V.`};
+$("rh").onclick=()=>$("rr").textContent="1 V oralig‘ida 5 ta bo‘lim bor: 1 V ÷ 5 = 0,2 V. Milgacha bo‘limlarni sanang.";$("rn").onclick=nr;nr();
+// ---- voltmetr simulyatsiyasi
+const N={P:[120,70],X:[460,70],N:[300,230]},pot={P:4.5,N:0};let pl={p:null,m:null},sel="p",closed=false,ser=false;
+function ck(){const g=$("ck"),lit=closed&&!ser;let s=`<g stroke="currentColor" stroke-width="3" fill="none"><path d="M60 230H300H520V178M520 122V70H460M460 70H360M270 70H120M120 70H60V150M60 150V230"/><circle cx="520" cy="150" r="28" fill="${lit?"#ffe066":"none"}"/><path d="M505 135l30 30M535 135l-30 30"/><line x1="40" y1="150" x2="80" y2="150"/><line x1="50" y1="165" x2="70" y2="165" stroke-width="6"/></g><text x="86" y="145" font-size="18" fill="currentColor">+</text><text x="86" y="185" font-size="18" fill="currentColor">–</text><text x="520" y="205" font-size="14" text-anchor="middle" fill="currentColor">lampa</text><text x="20" y="200" font-size="13" fill="currentColor">manba</text>`;
+s+=closed?'<line x1="270" y1="70" x2="360" y2="70" stroke="currentColor" stroke-width="4"/>':'<line x1="270" y1="70" x2="350" y2="40" stroke="currentColor" stroke-width="4"/>';s+='<text x="315" y="100" font-size="14" text-anchor="middle" fill="currentColor">kalit</text>';
+if(ser){s+='<circle cx="300" cy="230" r="26" fill="var(--card)" stroke="currentColor" stroke-width="3"/><text x="300" y="238" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">V</text>'}
+else{s+='<circle cx="300" cy="150" r="26" fill="var(--card)" stroke="currentColor" stroke-width="3"/><text x="300" y="158" font-size="22" font-weight="bold" text-anchor="middle" fill="currentColor">V</text><text x="272" y="140" font-size="14" fill="#e53935">+</text><text x="320" y="140" font-size="14" fill="currentColor">–</text>';
+if(pl.p){const n=N[pl.p];s+=`<line x1="274" y1="150" x2="${n[0]}" y2="${n[1]}" stroke="#e53935" stroke-width="3"/>`}if(pl.m){const n=N[pl.m];s+=`<line x1="326" y1="150" x2="${n[0]}" y2="${n[1]}" stroke="#1e88e5" stroke-width="3"/>`}}
+for(const k in N){s+=`<g class="nd" data-n="${k}"><circle cx="${N[k][0]}" cy="${N[k][1]}" r="20" fill="var(--pri2)" stroke="var(--pri)" stroke-width="3"/><text x="${N[k][0]}" y="${N[k][1]+5}" text-anchor="middle" font-weight="bold" font-size="16" fill="var(--fg)">${k}</text></g>`}
+g.innerHTML=s;g.querySelectorAll(".nd").forEach(e=>e.onclick=()=>{if(ser)return;pl[sel]=e.dataset.n;if(sel=="p"&&!pl.m)setSel("m");evalc()})}
+function setSel(x){sel=x;$("vp").classList.toggle("on",x=="p");$("vm").classList.toggle("on",x=="m")}
+function evalc(){let m="",v=0,c="";const X=closed?4.5:0;
+if(ser){m="Xato! Ketma-ket ulangan voltmetr zanjirni uzadi: tok deyarli o‘tmaydi, lampa yonmaydi. Voltmetr faqat PARALLEL ulanadi.";c="bad"}
+else if(!pl.p||!pl.m){m="Ikkala uchni ham ulang. P — manbaning «+» tomoni, N — «–» tomoni, X — lampa oldi.";c=""}
+else if(pl.p==pl.m){m="Xato! Ikkala uch bir nuqtaga ulangan: kuchlanish 0.";c="bad"}
+else{const p={P:4.5,N:0,X:X};v=p[pl.p]-p[pl.m];
+if(v<-1e-9){m="Xato! Qutblar teskari: mil teskari burilmoqda. «+» uchi «+» tomonga ulanishi kerak.";c="bad"}
+else{const t=[pl.p,pl.m].sort().join("");const w=t=="NP"?"manbaga":t=="NX"?"lampaga":"kalitga";m=`To‘g‘ri! Voltmetr ${w} parallel ulangan: ${f(v)} V.`+(t=="NX"&&!closed?" Kalit ochiq, lampadan tok o‘tmayapti — kuchlanish 0.":"");c="ok"}}
+$("msg").className="big "+c;$("msg").textContent=m;gauge($("g1"),Math.max(v,v<0?-.3:0),6);ck()}
+$("vp").onclick=()=>setSel("p");$("vm").onclick=()=>setSel("m");
+$("sw").onclick=()=>{closed=!closed;$("sw").textContent=closed?"Kalit: o‘chirish":"Kalit: yoqish";evalc()};
+$("se").onclick=()=>{ser=true;evalc()};$("cl").onclick=()=>{ser=false;pl={p:null,m:null};setSel("p");evalc()};evalc();
+// ---- test
+const Q=[["Kuchlanish formulasi qaysi?",["U = A / q","U = A · q","U = q / A"],0,"Kuchlanish — ishning zaryadga nisbati: U = A / q."],
+["1 volt nima?",["1 C zaryadni ko‘chirishda 1 J ish","1 J zaryadni ko‘chirishda 1 C ish","1 s da 1 C zaryad o‘tishi"],0,"1 V = 1 J / 1 C."],
+["Voltmetr zanjirga ketma-ket ulanadi.",["To‘g‘ri","Noto‘g‘ri"],1,"Voltmetr o‘lchanadigan qismga PARALLEL ulanadi."],
+["3500 mV necha volt?",["35 V","3,5 V","0,35 V"],1,"1 mV = 0,001 V, shuning uchun 3500 mV = 3,5 V."],
+["Voltmetrning «+» qutbi manbaning «+» qutbi tomoniga ulanadi.",["To‘g‘ri","Noto‘g‘ri"],0,"Qutblar teskari ulansa, mil teskari buriladi."]];
+let sc=0,dn=0;Q.forEach((q,i)=>{const d=document.createElement("div");d.className="box q";d.innerHTML=`<b>${i+1}. ${q[0]}</b>`;q[1].forEach((o,k)=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{if(d.dataset.d)return;d.dataset.d=1;dn++;const bs=d.querySelectorAll("button");bs[q[2]].classList.add("r");if(k==q[2]){sc++;d.insertAdjacentHTML("beforeend",'<div class="ok">To‘g‘ri! ✔</div>')}else{b.classList.add("w");d.insertAdjacentHTML("beforeend",`<div class="bad">Noto‘g‘ri. ${q[3]}</div>`)}
+if(dn==Q.length)$("res").textContent=`Natija: ${sc} / ${Q.length} `+(sc==5?"🏆 Ajoyib!":sc>=3?"👍 Yaxshi!":"Mavzuni yana takrorlang.")};d.appendChild(b)});$("qz").appendChild(d)});
+</script><div id="xtra"></div><script>window.XD={"s": 8806, "w": [["VOLT", "Kuchlanish birligi"], ["VOLTMETR", "Kuchlanishni o'lchash asbobi"], ["PARALLEL", "Voltmetr iste'molchiga shunday ulanadi"], ["ISH", "Zaryadni ko'chirishda maydon bajaradi"], ["KUCHLANISH", "Ish va zaryad nisbati"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

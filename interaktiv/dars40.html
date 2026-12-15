@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xonadondagi elektr zanjirlar</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#eef3f8;--card:#fff;--ink:#0f1b2d;--mut:#51607a;--wire:#37404f;--cur:#f59e0b;--bad:#dc2626;--ok:#16a34a;--acc:#1d4ed8;--line:#cdd7e4;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=dark]{--bg:#0c1422;--card:#142036;--ink:#e8eef8;--mut:#9fb0c9;--wire:#8b97aa;--cur:#fbbf24;--bad:#f87171;--ok:#4ade80;--acc:#60a5fa;--line:#263552;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif}
+main{max-width:860px;margin:auto;padding:10px 12px 40px}
+h1{font-size:1.35rem;margin:6px 0}h3{color:var(--acc);margin:0 0 8px}
+nav{display:flex;gap:6px;flex-wrap:wrap;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:8px 0;z-index:5}
+button,select{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+nav button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 22%,var(--card))}
+button.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 22%,var(--card))}
+.tab{display:none}.tab.on{display:block}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+canvas{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;display:block}
+.fm{font:italic 1.1rem Georgia,serif;background:color-mix(in srgb,var(--cur) 14%,var(--card));border-left:4px solid var(--cur);padding:8px 12px;margin:8px 0}
+.ctl,.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left}
+.q{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}.q button{display:block;width:100%;text-align:left;margin:4px 0}
+.ex{color:var(--mut);margin:4px 0}.hl{color:var(--bad);font-weight:700}.g{color:var(--ok);font-weight:700}
+.bar{height:20px;background:var(--line);border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;transition:width .2s}
+.lampo{width:48px;height:48px;border-radius:50%;border:3px solid var(--wire);background:var(--card)}
+.lampo.on{background:var(--cur);box-shadow:0 0 24px var(--cur)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.grid button{text-align:center;font-size:1.5rem}
+.grid small{display:block;font-size:.8rem}
+input[type=range]{width:160px}input[type=number]{font:inherit;padding:7px;width:110px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+</style></head><body><main>
+<div class="row"><h1>⚡ Xonadondagi elektr zanjirlar va ulashlar</h1><button id="th" aria-label="Mavzu">🌓</button></div>
+<nav><button data-t="1" class="on">1. Zanjir</button><button data-t="2">2. Ulash usullari</button><button data-t="3">3. Xavfsizlik</button><button data-t="4">Natija</button></nav>
+
+<section class="tab on" id="t1">
+<div class="vid-card" style="margin:0 0 16px;padding:12px;border:1px solid #cfd8e4;border-radius:12px;background:rgba(127,127,127,.07)"><div style="font-weight:800;margin-bottom:8px">🎥 Video dars</div><div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden"><iframe src="https://www.youtube.com/embed/cM6MTe3SPRw" title="Video dars" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div style="margin-top:8px;font-size:14px"><a href="https://www.youtube.com/watch?v=cM6MTe3SPRw" target="_blank" rel="noopener">▶ YouTube’da ochish</a></div></div>
+
+<div class="step"><h3>Nazariya</h3>
+<p><b>Elektr zanjiri</b> — <span class="hl">manba</span>, <span class="hl">o'tkazgich simlar</span>, <span class="hl">iste'molchi</span>, <span class="hl">kalit</span> va himoya qurilmalari (saqlagich, avtomat)dan iborat berk yo'l. Tok faqat berk zanjirdan o'tadi.</p>
+<p>Energiya yo'li: <b>elektr tarmog'i (220 V) → kirish simi → hisoblagich → avtomat/saqlagich → taqsimlash shiti → rozetka va yoritish liniyalari.</b></p></div>
+<div class="step"><h3>Animatsiya: xonadon sxemasi</h3>
+<canvas id="c1" width="640" height="260"></canvas>
+<div class="row"><button id="swb">Kalitni o'chirish</button></div><p class="ex" id="st1">Kalit yopiq: lampa yonadi. Rozetka liniyasi lampadan mustaqil ishlaydi.</p>
+<table><tr><th>Element</th><th>Belgi</th><th>Element</th><th>Belgi</th></tr>
+<tr><td>Batareya</td><td>⊣⊢</td><td>Lampa</td><td>⊗</td></tr><tr><td>Kalit</td><td>⟋</td><td>Saqlagich</td><td>▭ (ichida chiziq)</td></tr>
+<tr><td>Rezistor</td><td>▭</td><td>Ampermetr / Voltmetr</td><td>Ⓐ / Ⓥ</td></tr></table></div>
+<div class="step"><h3>Simulyatsiya: zanjir yig'ish</h3>
+<div class="row"><label><input type="checkbox" id="s1m" checked> Manba</label><label><input type="checkbox" id="s1l" checked> Lampa</label>
+<label>Kalit <select id="s1k"><option value="0">yo'q</option><option value="1">ochiq</option><option value="2" selected>yopiq</option></select></label>
+<label>Saqlagich <select id="s1f"><option value="0">yo'q</option><option value="1" selected>sog'</option><option value="2">kuygan</option></select></label></div>
+<div class="row"><div class="lampo" id="s1lamp"></div><b id="s1o"></b></div></div>
+<div class="step"><h3>Mustahkamlash</h3><div id="q1"></div></div>
+</section>
+
+<section class="tab" id="t2">
+<div class="step"><h3>Nazariya</h3>
+<p><b>Ketma-ket ulash</b>: tok hamma joyda bir xil, kuchlanishlar qo'shiladi, qarshiliklar qo'shiladi.</p>
+<div class="fm">I = I₁ = I₂ &nbsp; U = U₁ + U₂ &nbsp; R = R₁ + R₂</div>
+<p><b>Parallel ulash</b>: kuchlanish hamma shoxobchada bir xil, toklar qo'shiladi, umumiy qarshilik kamayadi.</p>
+<div class="fm">U = U₁ = U₂ &nbsp; I = I₁ + I₂ &nbsp; 1/R = 1/R₁ + 1/R₂</div></div>
+<div class="step"><h3>Animatsiya: lampa kuyganda</h3>
+<canvas id="c2" width="640" height="260"></canvas>
+<div class="row" id="b2"><span>Ketma-ket:</span><button data-s="0" data-i="0">1</button><button data-s="0" data-i="1">2</button><button data-s="0" data-i="2">3</button>
+<span>Parallel:</span><button data-s="1" data-i="0">1</button><button data-s="1" data-i="1">2</button><button data-s="1" data-i="2">3</button></div>
+<p class="ex">Raqamli tugma — shu lampani kuydiradi/tiklaydi. Ketma-ketda bittasi uzilsa hammasi o'chadi, parallelda qolganlari yonadi. (Lampa 10 Ω, manba 30 V.)</p></div>
+<div class="step"><h3>Simulyatsiya: hisoblagich</h3>
+<div class="row"><label>U <input type="range" id="u2" min="1" max="220" value="60"> <b id="u2v"></b></label></div>
+<div class="row"><label>R₁ <input type="range" id="r1" min="1" max="100" value="10"> <b id="r1v"></b></label><label>R₂ <input type="range" id="r2" min="1" max="100" value="20"> <b id="r2v"></b></label><label>R₃ <input type="range" id="r3" min="1" max="100" value="30"> <b id="r3v"></b></label></div>
+<div class="row"><select id="m2"><option value="s">Ketma-ket</option><option value="p">Parallel</option></select></div>
+<div id="o2"></div></div>
+<div class="step"><h3>Xonadonda qanday?</h3>
+<p>Rozetka va yoritgichlar <b>parallel</b> ulanadi: har biri 220 V oladi, bittasini o'chirish boshqalarga ta'sir qilmaydi. Kalit va saqlagich himoya qiladigan qismga <b>ketma-ket</b> ulanadi, shunda uzilganda o'sha qismdan tok to'xtaydi. Yangi yil girlyandasi ketma-ket: bitta lampa kuysa, hammasi o'chadi.</p></div>
+<div class="step"><h3>Namunaviy masalalar</h3>
+<p><b>1) Ketma-ket.</b> Berilgan: R₁=10 Ω, R₂=20 Ω, U=60 V. Formula: R=R₁+R₂, I=U/R, U₁=IR₁. Hisoblash: R=30 Ω, I=60/30=2 A, U₁=20 V, U₂=40 V. <b>Javob: 2 A.</b></p>
+<p><b>2) Parallel.</b> Berilgan: R₁=30 Ω, R₂=60 Ω, U=60 V. Formula: 1/R=1/R₁+1/R₂. Hisoblash: 1/R=3/60, R=20 Ω; I₁=2 A, I₂=1 A, I=3 A. <b>Javob: R=20 Ω, I=3 A.</b></p>
+<p><b>3) Aralash.</b> Berilgan: R₁=4 Ω ketma-ket, R₂=6 Ω va R₃=12 Ω parallel, U=24 V. Formula: R₂₃=R₂R₃/(R₂+R₃), R=R₁+R₂₃. Hisoblash: R₂₃=4 Ω, R=8 Ω, I=3 A, U₁=12 V, U₂₃=12 V, I₂=2 A, I₃=1 A. <b>Javob: I=3 A.</b></p></div>
+<div class="step"><h3>Mustahkamlash</h3><div id="q2"></div></div>
+</section>
+
+<section class="tab" id="t3">
+<div class="step"><h3>Nazariya</h3>
+<p>Xavf manbalari: <b>ortiqcha yuklanish</b>, <b>qisqa tutashuv</b>, shikastlangan izolyatsiya, ho'l qo'l, noto'g'ri uzaytirgichlar.</p>
+<div class="fm">Q = I²·R·t &nbsp;&nbsp; I = P / U</div>
+<p>Tok ikki baravar oshsa, sim to'rt baravar ko'p issiqlik chiqaradi. Himoya: <b>saqlagich</b>, <b>avtomat</b> (me'yordan oshsa zanjirni uzadi), <b>yerga ulash</b> (xavfli tokni yerga yo'naltiradi), <b>UZO</b> (kirayotgan va chiqayotgan tok farqini sezib, bir zumda o'chiradi). Odam tanasidan o'tgan kichik tok ham zararli bo'lishi mumkin, shuning uchun qoidalarga amal qilish yetarli — qo'rqish shart emas.</p></div>
+<div class="step"><h3>Animatsiya: himoya qanday ishlaydi</h3>
+<canvas id="c3" width="640" height="260"></canvas>
+<div class="row" id="m3"><button>a) Ko'p jihoz</button><button>b) Qisqa tutashuv</button><button>c) Yerga ulash va UZO</button></div></div>
+<div class="step"><h3>Simulyatsiya 1: xonadon yuklamasi</h3><div id="ld"></div>
+<div class="bar"><i id="lb"></i></div><p><b id="lo"></b></p></div>
+<div class="step"><h3>Simulyatsiya 2: xavfni top</h3><p class="ex">Faqat xavfli holatlarni bosing. Topildi: <b id="hf">0</b>/4</p>
+<div class="grid" id="hz"></div><p class="ex" id="hm"></p></div>
+<div class="step"><h3>Qoidalar</h3><ul>
+<li>Ho'l qo'l bilan rozetka va jihozlarga tegmang.</li><li>Bitta rozetkaga ko'p quvvatli jihoz ulamang.</li>
+<li>Shikastlangan sim va rozetkani ishlatmang, kattalarga ayting.</li><li>Elektr ta'mirini o'zboshimchalik bilan qilmang.</li>
+<li>Tok urganda: avval manbani o'chiring, odamga to'g'ridan-to'g'ri tegmang, <b>101 / 112</b> ga qo'ng'iroq qiling.</li></ul></div>
+<div class="step"><h3>Mustahkamlash</h3><div id="q3"></div></div>
+</section>
+
+<section class="tab" id="t4">
+<div class="step"><h3>Umumiy natija</h3><p style="font-size:2rem;margin:0"><b id="tot">0 / 16</b></p><p id="det" class="ex"></p></div>
+<div class="step"><h3>Esda tuting</h3><ul>
+<li>Tok faqat berk zanjirdan o'tadi; kalit zanjirni ulaydi va uzadi.</li>
+<li>Ketma-ket: I bir xil, U va R qo'shiladi. Parallel: U bir xil, I qo'shiladi, R kamayadi.</li>
+<li>Xonadonda iste'molchilar parallel ulanadi, himoya qurilmasi ketma-ket.</li>
+<li>I = P/U; tok avtomat me'yoridan oshsa, avtomat o'chadi.</li><li>Xavfsizlik: quruq qo'l, sog'lom sim, ortiqcha yuklamasiz.</li></ul></div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const f=n=>String(Math.round(n*100)/100);
+const th=document.documentElement;
+if(matchMedia('(prefers-color-scheme: dark)').matches)th.dataset.theme='dark';
+$('#th').onclick=()=>th.dataset.theme=th.dataset.theme=='dark'?'light':'dark';
+$$('nav button').forEach(b=>b.onclick=()=>{$$('nav button').forEach(x=>x.classList.toggle('on',x==b));$$('.tab').forEach(t=>t.classList.toggle('on',t.id=='t'+b.dataset.t));scrollTo(0,0)});
+const C={};
+function readC(){const s=getComputedStyle(th);['wire','cur','bad','ok','acc','ink','mut','card','line'].forEach(k=>C[k]=s.getPropertyValue('--'+k).trim())}
+/* animatsiya yordamchilari */
+const A=[];
+function anim(id,draw,init){const c=document.getElementById(id);const o={x:c.getContext('2d'),t:0,run:true,sp:1,draw};
+const d=document.createElement('div');d.className='ctl';
+d.innerHTML=`<button>Boshlash</button><button>To'xtatish</button><button>Qayta boshlash</button><label>Tezlik <input type="range" min=".2" max="3" step=".1" value="1"></label>`;
+const b=d.querySelectorAll('button');b[0].onclick=()=>o.run=true;b[1].onclick=()=>o.run=false;b[2].onclick=()=>{o.t=0;o.run=true;init&&init(o)};
+d.querySelector('input').oninput=e=>o.sp=+e.target.value;c.after(d);A.push(o);return o}
+let last=0;
+function loop(ts){const dt=Math.min(.05,(ts-last)/1000||0);last=ts;readC();A.forEach(o=>{if(o.run)o.t+=dt*o.sp;o.x.clearRect(0,0,640,260);o.draw(o.x,o.t,o)});requestAnimationFrame(loop)}
+function line(x,p,col,w){x.strokeStyle=col;x.lineWidth=w;x.lineJoin='round';x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke()}
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+function plen(p){let L=0;for(let i=1;i<p.length;i++)L+=dist(p[i],p[i-1]);return L}
+function at(p,d){for(let i=1;i<p.length;i++){const l=dist(p[i],p[i-1]);if(d<=l){const k=d/l;return[p[i-1][0]+(p[i][0]-p[i-1][0])*k,p[i-1][1]+(p[i][1]-p[i-1][1])*k]}d-=l}return p[p.length-1]}
+function flow(x,p,t,v){if(!v)return;const L=plen(p),g=26;x.fillStyle=C.cur;for(let d=(t*v*40)%g;d<L;d+=g){const q=at(p,d);x.beginPath();x.arc(q[0],q[1],4,0,7);x.fill()}}
+function txt(x,t,cx,cy,col,sz){x.font=(sz||13)+'px system-ui';x.fillStyle=col||C.ink;x.textAlign='center';x.textBaseline='middle';x.fillText(t,cx,cy)}
+function box(x,cx,cy,t,col){x.font='12px system-ui';const w=x.measureText(t).width+14;x.fillStyle=C.card;x.strokeStyle=col||C.wire;x.lineWidth=2;x.beginPath();x.rect(cx-w/2,cy-15,w,30);x.fill();x.stroke();txt(x,t,cx,cy,C.ink,12)}
+function lamp(x,cx,cy,a,dead){x.beginPath();x.arc(cx,cy,17,0,7);x.fillStyle=C.card;x.fill();if(!dead){x.globalAlpha=.25+.75*a;x.fillStyle=C.cur;x.fill();x.globalAlpha=1}
+x.strokeStyle=C.wire;x.lineWidth=3;x.stroke();x.beginPath();x.moveTo(cx-12,cy-12);x.lineTo(cx+12,cy+12);x.moveTo(cx+12,cy-12);x.lineTo(cx-12,cy+12);x.stroke()}
+/* 1-bo'lim animatsiya */
+let sw=true;
+$('#swb').onclick=()=>{sw=!sw;$('#swb').textContent=sw?"Kalitni o'chirish":"Kalitni yoqish";$('#st1').textContent=sw?"Kalit yopiq: lampa yonadi. Rozetka liniyasi lampadan mustaqil ishlaydi.":"Kalit ochiq: lampa shoxobchasi uzildi, lampa o'chdi. Rozetka ishlashda davom etadi."};
+anim('c1',(x,t)=>{
+line(x,[[60,70],[580,70],[580,190],[60,190],[60,70]],C.wire,4);line(x,[[480,70],[480,190]],C.wire,4);
+flow(x,[[60,70],[580,70],[580,190],[60,190],[60,70]],t,1);
+if(sw)flow(x,[[60,70],[480,70],[480,190],[60,190],[60,70]],t,1);
+x.fillStyle=C.card;x.fillRect(475,94,10,28);
+x.strokeStyle=sw?C.ok:C.bad;x.lineWidth=4;x.beginPath();x.moveTo(480,94);x.lineTo(sw?480:498,sw?122:112);x.stroke();
+lamp(x,480,160,1,!sw);
+box(x,60,130,'Tarmoq 220 V');box(x,170,70,'Hisoblagich');box(x,275,70,'Avtomat');box(x,370,70,'Shit');box(x,580,130,'Rozetka');
+txt(x,'Kalit',440,108);txt(x,'Lampa',440,160);txt(x,'Yoritish liniyasi',480,225,C.mut);txt(x,'Rozetka liniyasi',580,225,C.mut);txt(x,"Kirish simi → hisoblagich → avtomat → shit → liniyalar",300,20,C.mut)});
+/* 1-bo'lim simulyatsiya */
+function s1(){const m=$('#s1m').checked,l=$('#s1l').checked,k=+$('#s1k').value,fu=+$('#s1f').value;let msg,on=false;
+if(!m)msg="Manba yo'q: tok hosil qiluvchi element yo'q.";
+else if(!l)msg="Lampa (iste'molchi) yo'q: bunday zanjir qisqa tutashuvga o'xshaydi — xavfli!";
+else if(k==1)msg="Kalit ochiq: zanjir uzilgan, tok o'tmaydi.";
+else if(fu==2)msg="Saqlagich kuygan: zanjir uzilgan. Yangisini kattalar almashtiradi.";
+else{msg="Zanjir berk: tok o'tadi, lampa yonadi.";on=true}
+$('#s1o').textContent=msg;$('#s1lamp').classList.toggle('on',on)}
+$$('#t1 .step:nth-of-type(3) input,#t1 .step:nth-of-type(3) select').forEach(e=>e.onchange=s1);s1();
+/* 2-bo'lim animatsiya */
+const dead=[[0,0,0],[0,0,0]];
+$$('#b2 button').forEach(b=>b.onclick=()=>{const a=dead[+b.dataset.s],i=+b.dataset.i;a[i]=!a[i];b.classList.toggle('bad',a[i])});
+anim('c2',(x,t)=>{
+const sd=dead[0],pd=dead[1],sOn=!sd.some(v=>v),Is=sOn?1:0;
+txt(x,'Ketma-ket',160,22,C.acc,15);txt(x,'Parallel',480,22,C.acc,15);
+const sp=[[30,60],[290,60],[290,200],[30,200],[30,60]];line(x,sp,C.wire,4);flow(x,sp,t,Is);
+[90,160,230].forEach((cx,i)=>lamp(x,cx,60,.55,sd[i]));box(x,30,130,'30 V');
+line(x,[[350,60],[610,60]],C.wire,4);line(x,[[350,200],[610,200]],C.wire,4);line(x,[[350,60],[350,200]],C.wire,4);
+let n=0;[420,490,560].forEach((cx,i)=>{line(x,[[cx,60],[cx,200]],C.wire,4);if(!pd[i]){n++;flow(x,[[350,60],[cx,60],[cx,200],[350,200],[350,60]],t,1)}});
+[420,490,560].forEach((cx,i)=>lamp(x,cx,130,1,pd[i]));box(x,350,130,'30 V');
+txt(x,`A: ${f(Is)} A | har lampada: ${f(Is*10)} V`,160,235,C.ink,12);
+txt(x,`A: ${f(n*3)} A | har lampada: ${n?30:0} V`,480,235,C.ink,12);
+txt(x,sOn?'Hammasi yonadi (xira)':'Hammasi o\'chdi',160,252,sOn?C.ok:C.bad,12);txt(x,n?`${n} ta lampa yonadi`:"Hammasi o'chdi",480,252,n?C.ok:C.bad,12)});
+/* 2-bo'lim simulyatsiya */
+function s2(){const U=+$('#u2').value,R=[1,2,3].map(i=>+$('#r'+i).value),par=$('#m2').value=='p';
+$('#u2v').textContent=U+' V';R.forEach((r,i)=>$('#r'+(i+1)+'v').textContent=r+' Ω');
+let Rt,I,Ui,Ii;
+if(par){Rt=1/R.reduce((a,r)=>a+1/r,0);I=U/Rt;Ui=R.map(()=>U);Ii=R.map(r=>U/r)}else{Rt=R.reduce((a,b)=>a+b,0);I=U/Rt;Ii=R.map(()=>I);Ui=R.map(r=>I*r)}
+const sU=Ui.reduce((a,b)=>a+b,0),sI=Ii.reduce((a,b)=>a+b,0);
+let h='<table><tr><th></th><th>R, Ω</th><th>U, V</th><th>I, A</th></tr>';
+R.forEach((r,i)=>h+=`<tr><td>R${i+1}</td><td>${r}</td><td>${f(Ui[i])}</td><td>${f(Ii[i])}</td></tr>`);
+h+=`<tr><td><b>Umumiy</b></td><td><b>${f(Rt)}</b></td><td><b>${U}</b></td><td><b>${f(I)}</b></td></tr></table>`;
+h+=par?`<p class="g">Tekshiruv: I₁+I₂+I₃ = ${f(sI)} A = I ✓ (kuchlanish hammasida ${U} V)</p>`:`<p class="g">Tekshiruv: U₁+U₂+U₃ = ${f(sU)} V = U ✓ (tok hammasida ${f(I)} A)</p>`;
+$('#o2').innerHTML=h}
+$$('#t2 .step:nth-of-type(4) input,#m2').forEach(e=>e.oninput=s2);s2();
+/* 3-bo'lim animatsiya */
+let mode=0;
+const M=[{lim:16,u:'A',f:t=>2+3*t,ok:"Jihozlar qo'shilmoqda: tok ortadi, sim qiziydi",tr:"Tok 16 A dan oshdi: avtomat zanjirni uzdi"},
+{lim:16,u:'A',f:t=>t<1?3:400,ok:"Qisqa tutashuv sodir bo'lmoqda...",tr:"Tok keskin ortdi: avtomat bir zumda uzdi"},
+{lim:30,u:'mA',f:t=>t<1?0:(t-1)*15,ok:"Izolyatsiya shikastlandi: tok korpusga sizmoqda",tr:"Sizish 30 mA ga yetdi: UZO o'chirdi, yerga ulash korpusni himoyalaydi"}];
+const c3=anim('c3',(x,t,o)=>{const m=M[mode];const I0=m.f(t);if(o.trip===undefined&&I0>=m.lim)o.trip=t;const tr=o.trip!==undefined,I=tr?0:I0,r=Math.min(I/m.lim,1);
+line(x,[[60,100],[580,100]],C.wire,10);x.globalAlpha=r;line(x,[[60,100],[580,100]],C.bad,10);x.globalAlpha=1;
+if(!tr)flow(x,[[60,100],[580,100]],t,.3+r*2);
+box(x,60,100,'220 V');box(x,300,100,tr?(mode==2?'UZO: O\'CHDI':'Avtomat: O\'CHDI'):(mode==2?'UZO: ulangan':'Avtomat: ulangan'),tr?C.bad:C.ok);box(x,580,100,mode==2?'Korpus':'Jihozlar');
+const W=520,mx=m.lim*1.2;x.strokeStyle=C.line;x.lineWidth=2;x.strokeRect(60,160,W,20);x.fillStyle=r>.8?C.bad:C.ok;x.fillRect(60,160,Math.min(I0,mx)/mx*W*(tr?0:1),20);
+x.strokeStyle=C.bad;x.beginPath();x.moveTo(60+m.lim/mx*W,152);x.lineTo(60+m.lim/mx*W,188);x.stroke();
+txt(x,`I = ${f(tr?0:I0)} ${m.u}   (chegara: ${m.lim} ${m.u})`,320,205,C.ink,14);
+txt(x,tr?m.tr:m.ok,320,240,tr?C.bad:C.mut,13)},o=>delete o.trip);
+$$('#m3 button').forEach((b,i)=>b.onclick=()=>{mode=i;c3.t=0;delete c3.trip;c3.run=true});
+/* yuklama */
+const L=[["Choynak",2000],["Dazmol",1800],["Konditsioner",1500],["Kir yuvish mashinasi",2100],["Muzlatgich",150],["Televizor",100],["LED lampalar (5 ta)",50]];
+$('#ld').innerHTML=L.map((l,i)=>`<label style="display:block"><input type="checkbox" data-p="${l[1]}"> ${l[0]} — ${l[1]} Vt</label>`).join('');
+function ld(){const P=$$('#ld input:checked').reduce((a,e)=>a+ +e.dataset.p,0),I=P/220,bad=I>16;
+$('#lb').style.width=Math.min(I/24*100,100)+'%';$('#lb').style.background=bad?C.bad:C.ok;
+$('#lo').innerHTML=`P = ${P} Vt, I = P/U = ${P}/220 = ${f(I)} A<br>`+(bad?`<span class="hl">Avtomat (16 A) o'chdi! Bir necha jihozni o'chiring.</span>`:`<span class="g">Avtomat ulangan (16 A dan oshmadi).</span>`)}
+$$('#ld input').forEach(e=>e.onchange=ld);readC();ld();
+/* xavf o'yini */
+const Z=[["🖐️💧🔌","Ho'l qo'l bilan rozetka",1,"Suv tokni o'tkazadi — qo'lingiz quruq bo'lsin."],["🔌🔌🔌","Uzaytirgichga ko'p jihoz",1,"Ortiqcha yuklanish simni qizdiradi."],["〰️⚡","Shikastlangan sim",1,"Ishlatmang, kattalarga ayting."],["🕳️🔌","Ochiq rozetka",1,"Bolalar uchun xavfli — himoya qopqog'i qo'ying."],["💡","Lampa yonib turibdi",0,"Bu normal."],["🫖","Choynak rozetkada",0,"Sim sog', jihoz o'z rozetkasida — normal."]];
+let found=0;
+Z.forEach(z=>{const b=document.createElement('button');b.innerHTML=`${z[0]}<small>${z[1]}</small>`;b.onclick=()=>{if(b.dataset.d)return;b.dataset.d=1;b.classList.add(z[2]?'ok':'bad');if(z[2]){found++;$('#hf').textContent=found}$('#hm').textContent=(z[2]?"Topdingiz! ":"Bu xavfli emas. ")+z[3]};$('#hz').append(b)});
+/* test va natija */
+const sc={},seen={};
+function add(s){sc[s]=(sc[s]||0)+1;const t=(sc[1]||0)+(sc[2]||0)+(sc[3]||0);$('#tot').textContent=t+' / 16';$('#det').textContent=`1-bo'lim: ${sc[1]||0}/5 | 2-bo'lim: ${sc[2]||0}/5 | 3-bo'lim: ${sc[3]||0}/6`+(t>=13?" — Ajoyib natija!":t>=9?" — Yaxshi, xatolarni qayta ko'ring.":" — Nazariyani qayta o'qib chiqing.")}
+function quiz(s,id,qs,c){const el=$('#'+id);
+qs.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<p><b>${i+1}.</b> ${q[0]}</p>`;
+q[1].forEach((o,j)=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{if(d.dataset.d)return;d.dataset.d=1;const ok=j==q[2];if(ok)add(s);b.classList.add(ok?'ok':'bad');d.querySelectorAll('button')[q[2]].classList.add('ok');d.insertAdjacentHTML('beforeend',`<p class="ex">${ok?"To'g'ri! ":"Noto'g'ri. "}${q[3]}</p>`)};d.append(b)});el.append(d)});
+const d=document.createElement('div');d.className='q';d.innerHTML=`<p><b>Masala.</b> ${c[0]}</p><input type="number" step="any"> ${c[3]} <button>Tekshirish</button><p class="ex"></p>`;
+const inp=d.querySelector('input'),out=d.querySelector('.ex');let done=0;
+d.querySelector('button').onclick=()=>{const v=parseFloat(inp.value);if(isNaN(v)){out.textContent="Son kiriting.";return}
+if(Math.abs(v-c[1])<=c[2]){out.textContent="To'g'ri! "+c[4];if(!done){done=1;add(s)}}else out.textContent="Noto'g'ri. Qayta urinib ko'ring (tahlil: "+c[4].split('.')[0]+")."};
+el.append(d)}
+quiz(1,'q1',[["Kalit zanjirda qanday vazifani bajaradi?",["Tok hosil qiladi","Zanjirni ulaydi va uzadi","Energiyani hisoblaydi","Kuchlanishni oshiradi"],1,"Kalit zanjirni berkitadi yoki uzadi."],
+["Xonadonda sarflangan energiyani qaysi qurilma o'lchaydi?",["Saqlagich","Hisoblagich","Kalit","Rozetka"],1,"Buni hisoblagich (schyotchik) o'lchaydi."],
+["Xonadonda tarmoq kuchlanishi qancha?",["12 V","110 V","220 V","1000 V"],2,"Xonadon tarmog'ida 220 V."],
+["Kalit ochiq bo'lsa lampa nega yonmaydi?",["Lampa buzilgan","Zanjir uzilgan, tok o'tmaydi","Kuchlanish oshgan","Tok juda katta"],1,"Tok faqat berk zanjirdan o'tadi."]],
+["Choynakning qarshiligi 22 Ω, kuchlanish 220 V. Tok kuchi qancha?",10,.01,"A","I = U/R = 220/22 = 10 A."]);
+quiz(2,'q2',[["Ketma-ket ulashda qaysi kattalik hamma iste'molchida bir xil?",["Kuchlanish","Tok kuchi","Quvvat","Qarshilik"],1,"Ketma-ketda tok bir xil."],
+["Parallel ulashda umumiy qarshilik...",["eng kichik qarshilikdan ham kichik","yig'indiga teng","eng kattasiga teng","o'zgarmaydi"],0,"Parallel ulashda yo'llar ko'payadi, R kamayadi."],
+["Rozetkalar nega parallel ulanadi?",["Sim tejash uchun","Har biri 220 V oladi va bir-biriga bog'liq emas","Tok kamayishi uchun","Qarshilik oshishi uchun"],1,"Parallelda kuchlanish hammasida bir xil."],
+["Girlyandada bitta lampa kuysa...",["hammasi o'chadi","faqat o'sha o'chadi","hammasi yorqinroq","hech narsa o'zgarmaydi"],0,"Girlyanda ketma-ket: zanjir uziladi."]],
+["R₁=20 Ω va R₂=30 Ω parallel ulangan, U=60 V. Umumiy tok kuchi qancha?",5,.01,"A","I₁=3 A, I₂=2 A, I=5 A (R=12 Ω)."]);
+const TN=["To'g'ri","Noto'g'ri"];
+quiz(3,'q3',[["Ho'l qo'l bilan rozetkaga tegish xavfsiz.",TN,1,"Suv tokni o'tkazadi, xavfli."],
+["Avtomat tok me'yoridan oshganda zanjirni o'zi uzadi.",TN,0,"Aynan shu uning vazifasi."],
+["Bitta rozetkaga ko'p quvvatli jihoz ulash simni qizdiradi.",TN,0,"Q = I²Rt: tok ortsa sim ko'p qiziydi."],
+["Shikastlangan simni izolentada o'zim ta'mirlab ishlataveraman.",TN,1,"Kattalarga murojaat qiling."],
+["Tok urganda avval odamni tokdan ajratish (manbani o'chirish), keyin 101/112 ga qo'ng'iroq qilish kerak.",TN,0,"Avval o'zingiz xavfsiz bo'ling, so'ng yordam chaqiring."]],
+["Choynak 2000 Vt, dazmol 1800 Vt, televizor 200 Vt bitta liniyaga ulandi (220 V). Umumiy tok qancha? (Avtomat 16 A)",18.18,.1,"A","P=4000 Vt, I=4000/220≈18,2 A. Bu 16 A dan ko'p — avtomat yetmaydi, o'chadi."]);
+requestAnimationFrame(loop);
+</script><div id="xtra"></div><script>window.XD={"s": 21507, "w": [["SAQLAGICH", "Ortiqcha tokdan himoya qiluvchi"], ["ROZETKA", "Asbobni tarmoqqa ulash joyi"], ["FAZA", "Kuchlanish ostidagi sim"], ["YERLASH", "Metall korpusni Yerga ulash"], ["HISOBLAGICH", "Elektr energiyasini o'lchaydi"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

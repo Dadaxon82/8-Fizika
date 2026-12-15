@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masalalar yechish: magnit maydon va Amper kuchi</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>🧮 Masalalar yechish: magnit maydon va Amper kuchi</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="card"><h2>🎯 Dars maqsadi</h2><p>Amper kuchi, magnit induksiya va magnit oqimiga oid masalalar.</p></div>
+<div class="card"><h2>📐 Asosiy formulalar</h2><table><tr><th>Formula</th><th>Ma’nosi</th><th>Birlik</th></tr><tr><td class='fm'>F = B·I·l·sin α</td><td style='text-align:left'>Amper kuchi (tik holatda sin α = 1)</td><td>N</td></tr><tr><td class='fm'>B = F / (I·l)</td><td style='text-align:left'>magnit induksiya</td><td>T</td></tr><tr><td class='fm'>Φ = B·S</td><td style='text-align:left'>magnit oqimi (tik holat)</td><td>Vb</td></tr><tr><td class='fm'>1 T = 1 N / (A·m)</td><td style='text-align:left'>tesla</td><td>—</td></tr></table></div>
+<div class="card"><h3>🧭 Masala yechish algoritmi</h3>
+<ol>
+<li><b>Qisqa yozuv:</b> «Berilgan» va «Topish kerak» ni yozing.</li>
+<li><b>Birliklar:</b> hamma kattaliklarni SI ga keltiring (mA→A, mkC→C, sm²→m², min→s).</li>
+<li><b>Formula:</b> berilganlar va noma’lumni bog‘lovchi formulani tanlang.</li>
+<li><b>Ifodalash:</b> noma’lumni formuladan ajrating (kerak bo‘lsa).</li>
+<li><b>Hisoblash:</b> sonlarni qo‘yib hisoblang, birligini yozing.</li>
+<li><b>Tekshirish:</b> javob mantiqiymi? (masalan, parallel ulashda umumiy R kichikroq bo‘lishi kerak.)</li>
+</ol></div>
+<div class="card"><h3>⚠️ Maslahat va tipik xatolar</h3><ul><li>α — o‘tkazgich (tok) va maydon chiziqlari orasidagi burchak. Parallel bo‘lsa F = 0.</li><li>Kuch yo‘nalishi — chap qo‘l qoidasi.</li><li>Uzunlikni metrda (sm → m) yozing.</li></ul></div>
+</section>
+<section class="tab" id="s1">
+<div class="card"><p>Har bir masalaning to‘liq yechimi keltirilgan. Avval o‘zingiz yechib ko‘ring, so‘ng solishtiring.</p></div><div id="wk"></div>
+</section>
+<section class="tab" id="s2">
+<div class="card"><p>Javobni son ko‘rinishida kiriting (o‘nlik kasr uchun vergul yoki nuqta; masalan, <b>2,5</b> yoki <b>3·10^-6</b>). Xato qilsangiz — «💡 Formula» tugmasini bosing. «🔄 Yangi variant» boshqa sonlar bilan shu masalaning o‘zini beradi.</p><div class="row"><b>Bajarildi:</b> <span class="big" id="dn">0</span><span class="big">/</span><span class="big" id="tt">0</span></div></div><div id="pr"></div>
+</section>
+<section class="tab" id="s3">
+<div id="qz"></div>
+</section>
+<section class="tab" id="s4">
+<div class="card"><p>Uyga vazifa: daftaringizda yechib, javobingizni tekshiring («Javobni ko‘rsat» ni bosing).</p></div><div id="hw"></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+initTabs(["1. Eslab qoling", "2. Namunalar", "3. Mashqlar", "4. Test", "5. Uyga vazifa"]);
+
+const WK=[[{"t": "Magnit induksiyasi 0,5 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,2 m o‘tkazgichdan 4 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 0,5 T", "I = 4 A", "l = 0,2 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 0,5 · 4 · 0,2 = 0,4 N"], "a": 0.4, "u": "N", "h": "F = B·I·l", "tol": 0.02}], [{"t": "Induksiyasi 0,4 T maydonda uzunligi 0,5 m o‘tkazgichdan 5 A tok o‘tmoqda. O‘tkazgich maydon chiziqlari bilan 30° burchak hosil qiladi. Amper kuchi qancha?", "g": ["B = 0,4 T", "I = 5 A", "l = 0,5 m", "α = 30°, sin 30° = 0,5"], "f": "F = ? (N)", "s": ["F = B·I·l·sin α", "F = 0,4 · 5 · 0,5 · 0,5 = 0,5 N"], "a": 0.5, "u": "N", "h": "F = B·I·l·sin α", "tol": 0.02}], [{"t": "Induksiyasi 0,4 T bo‘lgan bir jinsli maydonga yuzi 0,02 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 0,4 T", "S = 0,02 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 0,4 · 0,02 = 0,008 Vb = 8 mVb"], "a": 8.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}]];const PR=[[{"t": "Magnit induksiyasi 0,2 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,5 m o‘tkazgichdan 10 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 0,2 T", "I = 10 A", "l = 0,5 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 0,2 · 10 · 0,5 = 1 N"], "a": 1.0, "u": "N", "h": "F = B·I·l", "tol": 0.02}, {"t": "Magnit induksiyasi 0,1 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,3 m o‘tkazgichdan 2 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 0,1 T", "I = 2 A", "l = 0,3 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 0,1 · 2 · 0,3 = 0,06 N"], "a": 0.06, "u": "N", "h": "F = B·I·l", "tol": 0.02}, {"t": "Magnit induksiyasi 0,5 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,2 m o‘tkazgichdan 4 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 0,5 T", "I = 4 A", "l = 0,2 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 0,5 · 4 · 0,2 = 0,4 N"], "a": 0.4, "u": "N", "h": "F = B·I·l", "tol": 0.02}], [{"t": "Maydonga tik joylashgan, uzunligi 0,5 m o‘tkazgichdan 6 A tok o‘tganda unga 1,2 N kuch ta’sir qildi. Magnit induksiya qancha?", "g": ["F = 1,2 N", "I = 6 A", "l = 0,5 m"], "f": "B = ? (T)", "s": ["F = B·I·l  ⇒  B = F / (I·l)", "B = 1,2 / (6 · 0,5) = 0,4 T"], "a": 0.4, "u": "T", "h": "B = F / (I·l)", "tol": 0.02}, {"t": "Maydonga tik joylashgan, uzunligi 0,3 m o‘tkazgichdan 2 A tok o‘tganda unga 0,06 N kuch ta’sir qildi. Magnit induksiya qancha?", "g": ["F = 0,06 N", "I = 2 A", "l = 0,3 m"], "f": "B = ? (T)", "s": ["F = B·I·l  ⇒  B = F / (I·l)", "B = 0,06 / (2 · 0,3) = 0,1 T"], "a": 0.1, "u": "T", "h": "B = F / (I·l)", "tol": 0.02}, {"t": "Maydonga tik joylashgan, uzunligi 0,2 m o‘tkazgichdan 5 A tok o‘tganda unga 0,3 N kuch ta’sir qildi. Magnit induksiya qancha?", "g": ["F = 0,3 N", "I = 5 A", "l = 0,2 m"], "f": "B = ? (T)", "s": ["F = B·I·l  ⇒  B = F / (I·l)", "B = 0,3 / (5 · 0,2) = 0,3 T"], "a": 0.3, "u": "T", "h": "B = F / (I·l)", "tol": 0.02}], [{"t": "Induksiyasi 0,3 T bo‘lgan maydonga tik joylashgan, uzunligi 0,4 m o‘tkazgichga 0,6 N kuch ta’sir qilmoqda. O‘tkazgichdagi tok kuchi qancha?", "g": ["F = 0,6 N", "B = 0,3 T", "l = 0,4 m"], "f": "I = ? (A)", "s": ["F = B·I·l  ⇒  I = F / (B·l)", "I = 0,6 / (0,3 · 0,4) = 5 A"], "a": 5.0, "u": "A", "h": "I = F / (B·l)", "tol": 0.02}, {"t": "Induksiyasi 0,5 T bo‘lgan maydonga tik joylashgan, uzunligi 1 m o‘tkazgichga 2 N kuch ta’sir qilmoqda. O‘tkazgichdagi tok kuchi qancha?", "g": ["F = 2 N", "B = 0,5 T", "l = 1 m"], "f": "I = ? (A)", "s": ["F = B·I·l  ⇒  I = F / (B·l)", "I = 2 / (0,5 · 1) = 4 A"], "a": 4.0, "u": "A", "h": "I = F / (B·l)", "tol": 0.02}, {"t": "Induksiyasi 0,4 T bo‘lgan maydonga tik joylashgan, uzunligi 0,5 m o‘tkazgichga 1,2 N kuch ta’sir qilmoqda. O‘tkazgichdagi tok kuchi qancha?", "g": ["F = 1,2 N", "B = 0,4 T", "l = 0,5 m"], "f": "I = ? (A)", "s": ["F = B·I·l  ⇒  I = F / (B·l)", "I = 1,2 / (0,4 · 0,5) = 6 A"], "a": 6.0, "u": "A", "h": "I = F / (B·l)", "tol": 0.02}], [{"t": "Induksiyasi 0,2 T maydonda tik joylashgan, 10 A tok o‘tayotgan o‘tkazgichga 0,6 N kuch ta’sir qiladi. O‘tkazgichning uzunligi qancha?", "g": ["F = 0,6 N", "B = 0,2 T", "I = 10 A"], "f": "l = ? (m)", "s": ["l = F / (B·I)", "l = 0,6 / (0,2 · 10) = 0,3 m"], "a": 0.3, "u": "m", "h": "l = F / (B·I)", "tol": 0.02}, {"t": "Induksiyasi 0,5 T maydonda tik joylashgan, 1,5 A tok o‘tayotgan o‘tkazgichga 0,15 N kuch ta’sir qiladi. O‘tkazgichning uzunligi qancha?", "g": ["F = 0,15 N", "B = 0,5 T", "I = 1,5 A"], "f": "l = ? (m)", "s": ["l = F / (B·I)", "l = 0,15 / (0,5 · 1,5) = 0,2 m"], "a": 0.2, "u": "m", "h": "l = F / (B·I)", "tol": 0.02}, {"t": "Induksiyasi 0,4 T maydonda tik joylashgan, 5 A tok o‘tayotgan o‘tkazgichga 0,8 N kuch ta’sir qiladi. O‘tkazgichning uzunligi qancha?", "g": ["F = 0,8 N", "B = 0,4 T", "I = 5 A"], "f": "l = ? (m)", "s": ["l = F / (B·I)", "l = 0,8 / (0,4 · 5) = 0,4 m"], "a": 0.4, "u": "m", "h": "l = F / (B·I)", "tol": 0.02}], [{"t": "Induksiyasi 1 T maydonda uzunligi 0,5 m o‘tkazgichdan 4 A tok o‘tmoqda. O‘tkazgich maydon chiziqlari bilan 30° burchak hosil qiladi. Amper kuchi qancha?", "g": ["B = 1 T", "I = 4 A", "l = 0,5 m", "α = 30°, sin 30° = 0,5"], "f": "F = ? (N)", "s": ["F = B·I·l·sin α", "F = 1 · 4 · 0,5 · 0,5 = 1 N"], "a": 1.0, "u": "N", "h": "F = B·I·l·sin α", "tol": 0.02}, {"t": "Induksiyasi 0,2 T maydonda uzunligi 1 m o‘tkazgichdan 10 A tok o‘tmoqda. O‘tkazgich maydon chiziqlari bilan 30° burchak hosil qiladi. Amper kuchi qancha?", "g": ["B = 0,2 T", "I = 10 A", "l = 1 m", "α = 30°, sin 30° = 0,5"], "f": "F = ? (N)", "s": ["F = B·I·l·sin α", "F = 0,2 · 10 · 1 · 0,5 = 1 N"], "a": 1.0, "u": "N", "h": "F = B·I·l·sin α", "tol": 0.02}, {"t": "Induksiyasi 0,4 T maydonda uzunligi 0,5 m o‘tkazgichdan 5 A tok o‘tmoqda. O‘tkazgich maydon chiziqlari bilan 30° burchak hosil qiladi. Amper kuchi qancha?", "g": ["B = 0,4 T", "I = 5 A", "l = 0,5 m", "α = 30°, sin 30° = 0,5"], "f": "F = ? (N)", "s": ["F = B·I·l·sin α", "F = 0,4 · 5 · 0,5 · 0,5 = 0,5 N"], "a": 0.5, "u": "N", "h": "F = B·I·l·sin α", "tol": 0.02}], [{"t": "Induksiyasi 0,5 T bo‘lgan bir jinsli maydonga yuzi 0,1 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 0,5 T", "S = 0,1 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 0,5 · 0,1 = 0,05 Vb = 50 mVb"], "a": 50.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}, {"t": "Induksiyasi 0,1 T bo‘lgan bir jinsli maydonga yuzi 0,04 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 0,1 T", "S = 0,04 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 0,1 · 0,04 = 0,004 Vb = 4 mVb"], "a": 4.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}, {"t": "Induksiyasi 0,4 T bo‘lgan bir jinsli maydonga yuzi 0,02 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 0,4 T", "S = 0,02 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 0,4 · 0,02 = 0,008 Vb = 8 mVb"], "a": 8.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}]];const HW=[{"t": "Magnit induksiyasi 0,1 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,3 m o‘tkazgichdan 2 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 0,1 T", "I = 2 A", "l = 0,3 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 0,1 · 2 · 0,3 = 0,06 N"], "a": 0.06, "u": "N", "h": "F = B·I·l", "tol": 0.02}, {"t": "Maydonga tik joylashgan, uzunligi 0,3 m o‘tkazgichdan 2 A tok o‘tganda unga 0,06 N kuch ta’sir qildi. Magnit induksiya qancha?", "g": ["F = 0,06 N", "I = 2 A", "l = 0,3 m"], "f": "B = ? (T)", "s": ["F = B·I·l  ⇒  B = F / (I·l)", "B = 0,06 / (2 · 0,3) = 0,1 T"], "a": 0.1, "u": "T", "h": "B = F / (I·l)", "tol": 0.02}, {"t": "Induksiyasi 0,5 T bo‘lgan maydonga tik joylashgan, uzunligi 1 m o‘tkazgichga 2 N kuch ta’sir qilmoqda. O‘tkazgichdagi tok kuchi qancha?", "g": ["F = 2 N", "B = 0,5 T", "l = 1 m"], "f": "I = ? (A)", "s": ["F = B·I·l  ⇒  I = F / (B·l)", "I = 2 / (0,5 · 1) = 4 A"], "a": 4.0, "u": "A", "h": "I = F / (B·l)", "tol": 0.02}, {"t": "Induksiyasi 0,5 T maydonda tik joylashgan, 1,5 A tok o‘tayotgan o‘tkazgichga 0,15 N kuch ta’sir qiladi. O‘tkazgichning uzunligi qancha?", "g": ["F = 0,15 N", "B = 0,5 T", "I = 1,5 A"], "f": "l = ? (m)", "s": ["l = F / (B·I)", "l = 0,15 / (0,5 · 1,5) = 0,2 m"], "a": 0.2, "u": "m", "h": "l = F / (B·I)", "tol": 0.02}, {"t": "Induksiyasi 0,1 T bo‘lgan bir jinsli maydonga yuzi 0,04 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 0,1 T", "S = 0,04 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 0,1 · 0,04 = 0,004 Vb = 4 mVb"], "a": 4.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}];const QS=[{"q": "Doimiy magnitning bir xil nomli qutblari...", "o": ["tortishadi", "itarishadi", "ta’sirlashmaydi", "neytrallashadi"], "a": 1, "e": "N–N yoki S–S itarishadi; N–S tortishadi.", "k": "magnit"}, {"q": "Magnit ikkiga bo‘linsa nima hosil bo‘ladi?", "o": ["Bitta N va bitta S qism", "Ikkita kichik magnit (har biri ikki qutbli)", "Ikkita faqat N qutbli bo‘lak", "Magnitlik yo‘qoladi"], "a": 1, "e": "Alohida (yakka) magnit qutb mavjud emas.", "k": "magnit"}, {"q": "Magnit induksiya B ning SI dagi birligi:", "o": ["Veber (Wb)", "Tesla (T)", "Amper (A)", "Genri (H)"], "a": 1, "e": "1 T = 1 N / (1 A · 1 m).", "k": "parametr"}, {"q": "Magnit induksiya B nimani xarakterlaydi?", "o": ["Magnit maydonning kuch tavsifini", "Tokning ishini", "Zaryadni", "Haroratni"], "a": 0, "e": "B — vektor kattalik, uning yo‘nalishi strelkaning N qutbi ko‘rsatgan yo‘nalishdir.", "k": "parametr"}, {"q": "Yerning geografik shimoliy qutbiga yaqinda qanday magnit qutb joylashgan?", "o": ["Janubiy (S) magnit qutb", "Shimoliy (N) magnit qutb", "Hech qanday", "Ikkala qutb"], "a": 0, "e": "Kompas strelkasining N qutbi aynan shu S magnit qutbga tortiladi.", "k": "yer"}, {"q": "Kompas strelkasining shimoliy (N) uchi qayerga qaraydi?", "o": ["Janubga", "Sharqqa", "Taxminan geografik shimolga", "G‘arbga"], "a": 2, "e": "Strelka Yerning magnit maydoni yo‘nalishini ko‘rsatadi.", "k": "yer"}, {"q": "Ersted tajribasining mohiyati:", "o": ["Tokli o‘tkazgich atrofida magnit maydon mavjud", "Magnit tok hosil qiladi", "Tok issiqlik beradi", "Zaryadlar itarishadi"], "a": 0, "e": "1820-yilda Ersted tokli sim yonidagi kompas strelkasi burilishini kuzatdi.", "k": "tokmagnit"}, {"q": "To‘g‘ri tokli o‘tkazgich atrofida magnit kuch chiziqlari qanday shaklda?", "o": ["O‘tkazgichga parallel to‘g‘ri chiziqlar", "O‘tkazgichni o‘rab olgan konsentrik aylanalar", "O‘tkazgichdan radial chiqadigan nurlar", "Kvadrat shakl"], "a": 1, "e": "Chiziq yo‘nalishi parma (o‘ng qo‘l) qoidasi bilan topiladi.", "k": "tokmagnit"}, {"q": "Amper kuchi formulasi:", "o": ["F = B·I / l", "F = B·I·l·sin α", "F = q·v·B", "F = I·R·t"], "a": 1, "e": "α — o‘tkazgich va maydon chiziqlari orasidagi burchak.", "k": "amper"}, {"q": "Amper kuchi yo‘nalishi qaysi qoida bilan aniqlanadi?", "o": ["Parma qoidasi", "Chap qo‘l qoidasi", "Om qonuni", "Joul qonuni"], "a": 1, "e": "Maydon chiziqlari kaftga kirsa, to‘rt barmoq tok bo‘ylab bo‘lsa, bosh barmoq kuch yo‘nalishini ko‘rsatadi.", "k": "amper"}];
+renderWorked('wk',WK);
+let solved={};$('tt').textContent=PR.length;
+PR.forEach((vs,i)=>makeProblem($('pr'),vs,i+1,{vi:0,onDone:ok=>{if(ok){solved[i]=1;$('dn').textContent=Object.keys(solved).length}}}));
+const H=$('hw');HW.forEach((p,i)=>{const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3><details><summary>Javobni ko‘rsat</summary><div class="sol">'+solHTML(p)+'</div></details>';H.appendChild(d)});
+renderQuiz('qz',QS);
+
+</script></body></html>

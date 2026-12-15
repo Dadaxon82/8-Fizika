@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elektr sig'imi va kondensatorlar</title>
+<style>
+:root{--bg:#eef3f8;--card:#fff;--ink:#14293d;--mut:#586a7c;--ac:#1a6fe0;--pos:#e5484d;--neg:#2b7de9;--ok:#1b8a4b;--bad:#c93636;--ln:#d2dce6;--soft:#e6eef9;--c1:#1a6fe0;--c2:#e8890c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1822;--card:#16232f;--ink:#e6eef6;--mut:#9fb2c4;--ac:#5aa2ff;--ln:#2a3b4b;--soft:#1d3047;--c1:#5aa2ff;--c2:#ffa63d}}
+:root[data-theme="dark"]{--bg:#0e1822;--card:#16232f;--ink:#e6eef6;--mut:#9fb2c4;--ac:#5aa2ff;--ln:#2a3b4b;--soft:#1d3047;--c1:#5aa2ff;--c2:#ffa63d}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:8px;padding:8px 12px;background:var(--bg);border-bottom:1px solid var(--ln);overflow-x:auto}
+nav a,button,select,input{font:inherit}
+nav a{flex:none;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:600}
+main{max-width:760px;margin:0 auto;padding:12px}
+h1{font-size:1.5rem;margin:12px 0 4px}h2{font-size:1.25rem;margin:0 0 8px}h3{font-size:1.05rem;margin:14px 0 6px}
+section{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:16px;margin:14px 0}
+.f{font-size:1.15rem;font-weight:700;background:var(--soft);border-radius:10px;padding:8px 12px;display:inline-block;margin:4px 0}
+svg,canvas{width:100%;height:auto;display:block;background:var(--bg);border-radius:12px}
+label{display:block;margin:10px 0 2px;font-weight:600}
+input[type=range]{width:100%;height:36px;accent-color:var(--ac)}
+input[type=number],select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--ln);background:var(--card);color:var(--ink)}
+button{min-height:46px;padding:10px 16px;border-radius:12px;border:0;background:var(--ac);color:#fff;font-weight:600;cursor:pointer;margin:4px 4px 4px 0}
+button.s{background:var(--soft);color:var(--ink)}button.on{outline:3px solid var(--ac)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.out{background:var(--soft);border-radius:12px;padding:10px 12px;margin:8px 0}
+.qz{border-top:1px dashed var(--ln);padding-top:8px;margin-top:8px}
+.qz button{display:block;width:100%;text-align:left;background:var(--soft);color:var(--ink)}
+.qz button.ok{background:var(--ok);color:#fff}.qz button.bad{background:var(--bad);color:#fff}
+.fb{margin:4px 0;color:var(--mut)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:var(--soft);border-radius:12px;padding:10px}.card b{display:block}
+.sol{color:var(--mut);margin-top:6px}.good{color:var(--ok);font-weight:700}.no{color:var(--bad);font-weight:700}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+<nav><a href="#b1">1. Sig'im</a><a href="#b2">2. Kondensator</a><a href="#b3">3. Hisoblash va qo'llanish</a></nav>
+<main>
+<h1>Elektr sig'imi va kondensatorlar</h1>
+<p style="color:var(--mut);margin:0">8-sinf fizika. Slayderlarni suring va natijani kuzating.</p>
+
+<section id="b1">
+<div class="vid-card" style="margin:0 0 16px;padding:12px;border:1px solid #cfd8e4;border-radius:12px;background:rgba(127,127,127,.07)"><div style="font-weight:800;margin-bottom:8px">🎥 Video dars</div><div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden"><iframe src="https://www.youtube.com/embed/rC3ch29WiFg" title="Video dars" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div style="margin-top:8px;font-size:14px"><a href="https://www.youtube.com/watch?v=rC3ch29WiFg" target="_blank" rel="noopener">▶ YouTube’da ochish</a></div></div>
+<h2>1. Elektr sig'imi va uning birligi</h2>
+<p>Sig'im — o'tkazgichning zaryad to'plash qobiliyati. Zaryad q ko'paysa, kuchlanish U ham shuncha ko'payadi. Nisbat esa o'zgarmaydi.</p>
+<div class="f">C = q / U</div>
+<p>C faqat o'tkazgichning o'lchami, shakli va muhitiga bog'liq. Birligi — farad: 1 F = 1 Kl / 1 V. 1 mkF = 10⁻⁶ F, 1 nF = 10⁻⁹ F, 1 pF = 10⁻¹² F.</p>
+<p><b>O'xshatma:</b> zaryad — suv, kuchlanish — suv balandligi, sig'im — idish kengligi.</p>
+<svg id="s1" viewBox="0 0 340 210" role="img" aria-label="Shar va idish o'xshatmasi"></svg>
+<label>Zaryad q: <span id="qv"></span></label><input id="q" type="range" min="0.1" max="5" step="0.1" value="1">
+<label>Shar radiusi R: <span id="rv"></span></label><input id="r" type="range" min="1" max="10" step="0.5" value="5">
+<button id="ramp">Zaryadlash animatsiyasi</button>
+<div class="out" id="o1"></div>
+<h3>Birlik o'giruvchi</h3>
+<div class="grid"><input id="cv" type="number" inputmode="decimal" value="4.7" aria-label="Qiymat"><select id="cu"><option value="1">F</option><option value="1e-6" selected>mkF</option><option value="1e-9">nF</option><option value="1e-12">pF</option></select></div>
+<div class="out" id="o1c"></div>
+<h3>O'zingni tekshir</h3><div id="z1"></div></section>
+
+<section id="b2"><h2>2. Kondensator: tuzilishi, turlari, ishlashi</h2>
+<p><b>Tuzilishi:</b> ikkita o'tkazgich (qoplama) va ular orasida dielektrik. Sxemada ikkita parallel chiziq (||) bilan belgilanadi.</p>
+<div class="grid">
+<div class="card"><b>Havo</b>Havo dielektrik. Radio sozlagichlari.</div>
+<div class="card"><b>Qog'oz</b>Qog'oz qatlami. Oddiy elektr qurilmalar.</div>
+<div class="card"><b>Slyuda</b>Slyuda plastinka. Yuqori chastotali sxemalar.</div>
+<div class="card"><b>Keramik</b>Keramika qatlami. Kichik, telefon va kompyuter platalari.</div>
+<div class="card"><b>Elektrolitik</b>Qutbli: + va − ni almashtirib bo'lmaydi. Katta sig'im, filtrlarda.</div>
+<div class="card"><b>O'zgaruvchan</b>Sig'imi buraladi. Radiopriyomnikni sozlash.</div></div>
+<p><b>Ishlashi:</b> batareyaga ulansa, qoplamalarda teng va qarama-qarshi zaryadlar to'planadi. Lampochka orqali esa zaryadsizlanadi.</p>
+<div class="f">C = ε·ε₀·S / d</div>
+<svg id="s2" viewBox="0 0 340 200" role="img" aria-label="Kondensator zanjiri"></svg>
+<button id="b_ch">Zaryadlash (kalit 1)</button><button id="b_di" class="s">Zaryadsizlash (kalit 2)</button>
+<div class="out" id="o2"></div>
+<canvas id="g" width="340" height="130" aria-label="U(t) va tok grafigi"></canvas>
+<p class="fb">Ko'k chiziq — kuchlanish U, to'q sariq — tok I (nisbiy).</p>
+<label>Qoplama yuzi S: <span id="Sv"></span></label><input id="S" type="range" min="10" max="200" step="10" value="100">
+<label>Masofa d: <span id="dv"></span></label><input id="d" type="range" min="0.5" max="5" step="0.5" value="1">
+<label>Dielektrik</label><select id="eps"><option value="1">Havo (ε = 1)</option><option value="2">Qog'oz (ε = 2)</option><option value="6">Slyuda (ε = 6)</option><option value="10">Keramika (ε = 10)</option></select>
+<div class="out" id="o2c"></div>
+<h3>O'zingni tekshir</h3><div id="z2"></div></section>
+
+<section id="b3"><h2>3. Sig'imni aniqlash va qo'llanilishi</h2>
+<div class="grid">
+<div class="card"><b>1) C = q / U</b>Zaryad va kuchlanish ma'lum bo'lsa.</div>
+<div class="card"><b>2) C = ε·ε₀·S / d</b>Yassi kondensator. ε₀ = 8,85·10⁻¹² F/m.</div>
+<div class="card" style="border-left:6px solid var(--c1)"><b>3) Ketma-ket</b>1/C = 1/C₁ + 1/C₂. Sig'im kamayadi.</div>
+<div class="card" style="border-left:6px solid var(--c2)"><b>4) Parallel</b>C = C₁ + C₂. Sig'im yig'iladi.</div></div>
+<p><b>Nega?</b> Parallelda qoplama yuzi S qo'shiladi, sig'im ortadi. Ketma-ketda oraliq masofa d qo'shiladi, sig'im kamayadi.</p>
+<h3>Sig'im hisoblagichi</h3>
+<div class="grid"><button id="m1" class="on">q va U</button><button id="m2" class="s">S, d va ε</button></div>
+<div id="in1"><label>q (mkKl)</label><input id="a1" type="number" inputmode="decimal" value="6"><label>U (V)</label><input id="a2" type="number" inputmode="decimal" value="200"></div>
+<div id="in2" hidden><label>S (sm²)</label><input id="a3" type="number" inputmode="decimal" value="100"><label>d (mm)</label><input id="a4" type="number" inputmode="decimal" value="1"><label>ε</label><input id="a5" type="number" inputmode="decimal" value="2"></div>
+<div class="out" id="o3a"></div>
+<h3>Ketma-ket va parallel ulash</h3>
+<svg id="s3" viewBox="0 0 340 120" role="img" aria-label="Ulanish sxemasi"></svg>
+<div class="grid"><button id="sm">Ketma-ket</button><button id="pm" class="s">Parallel</button></div>
+<label>C₁: <span id="c1v"></span></label><input id="c1" type="range" min="1" max="20" step="1" value="6">
+<label>C₂: <span id="c2v"></span></label><input id="c2" type="range" min="1" max="20" step="1" value="3">
+<label>Kuchlanish U: <span id="uv"></span></label><input id="u" type="range" min="1" max="12" step="1" value="9">
+<button id="stp" class="s">Qadamlarni yashirish</button>
+<div class="out" id="o3b"></div>
+<h3>Qayerda ishlatiladi?</h3>
+<div class="grid">
+<div class="card"><b>Fotoapparat chaqmog'i</b>Sekin zaryadlanadi, yorug'lik uchun energiyani bir zumda beradi.</div>
+<div class="card"><b>Radiopriyomnik</b>Sozlash konturida o'zgaruvchan kondensator kerakli stansiyani tanlaydi.</div>
+<div class="card"><b>Tekislash filtri</b>O'zgaruvchan tokdan to'g'rilangan tok pulsatsiyasini silliqlaydi.</div>
+<div class="card"><b>Sensorli ekran</b>Barmoq sig'imni o'zgartiradi, ekran joyni shu orqali topadi.</div>
+<div class="card"><b>Mikrofon</b>Tovush qoplamani titratadi, sig'im o'zgarib signal hosil bo'ladi.</div>
+<div class="card"><b>Defibrillyator</b>Yurakka kerakli energiyani kondensatordan bir zumda yuboradi.</div></div>
+<h3>Mashqlar</h3><div id="ex"></div>
+<h3>O'zingni tekshir</h3><div id="z3"></div></section>
+</main>
+<script>
+const $=i=>document.getElementById(i),E0=8.85e-12,css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fx=(x,d=3)=>String(Number(x.toPrecision(d))).replace('.',',');
+const pf=v=>parseFloat(String(v).replace(',','.'));
+function fC(F){const u=[['F',1],['mkF',1e-6],['nF',1e-9],['pF',1e-12]];for(const[n,k]of u)if(F>=k*0.9999)return fx(F/k)+' '+n;return fx(F/1e-12)+' pF'}
+function quiz(id,L){const el=$(id);L.forEach(it=>{const d=document.createElement('div');d.className='qz';d.innerHTML='<p>'+it.q+'</p>';const f=document.createElement('p');f.className='fb';it.o.forEach((t,j)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{const bs=d.querySelectorAll('button');bs.forEach(x=>x.disabled=true);bs[it.a].classList.add('ok');if(j!=it.a)b.classList.add('bad');f.textContent=(j==it.a?"To'g'ri! ":"Noto'g'ri. ")+it.w};d.appendChild(b)});d.appendChild(f);el.appendChild(d)})}
+
+/* 1-bo'lim */
+const UM=4500;
+function draw1(){const q=pf($('q').value)*1e-9,R=pf($('r').value)/100,C=4*Math.PI*E0*R,U=q/C;
+$('qv').textContent=fx(pf($('q').value),2)+' nKl';$('rv').textContent=fx(R*100,2)+' sm';
+const rr=10+R*100*3.2,w=40+R*100*10,h=Math.min(1,U/UM)*140,sg=css('--pos');let pl='';
+const n=Math.round(q*1e9*3);for(let i=0;i<n;i++){const a=i*2.4,rad=rr*0.65*Math.sqrt((i+1)/(n+1));pl+=`<text x="${80+Math.cos(a)*rad}" y="${95+Math.sin(a)*rad+4}" font-size="11" fill="${sg}" text-anchor="middle">+</text>`}
+$('s1').innerHTML=`<circle cx="80" cy="95" r="${rr}" fill="${css('--soft')}" stroke="${css('--ac')}" stroke-width="3"/>${pl}<text x="80" y="195" text-anchor="middle" fill="${css('--ink')}" font-size="12">o'tkazgich shar</text>
+<rect x="${250-w/2}" y="40" width="${w}" height="150" fill="none" stroke="${css('--ink')}" stroke-width="3"/><rect x="${250-w/2+1.5}" y="${190-h}" width="${w-3}" height="${h}" fill="${css('--ac')}" opacity=".6"/><text x="250" y="30" text-anchor="middle" fill="${css('--ink')}" font-size="12">idish: suv = q, balandlik = U</text>`;
+$('o1').innerHTML=`Voltmetr: <b>U = ${fx(U,3)} V</b><br>q = ${fx(q*1e9,3)} nKl<br>C = q / U = <b>${fC(C)}</b>`}
+['q','r'].forEach(i=>$(i).oninput=draw1);
+$('ramp').onclick=()=>{const t0=performance.now(),qa=$('q');(function f(t){const p=Math.min(1,(t-t0)/3000);qa.value=0.1+4.9*p;draw1();if(p<1)requestAnimationFrame(f)})(t0)};
+function conv(){const F=pf($('cv').value)*pf($('cu').value);$('o1c').innerHTML=isNaN(F)?'Son kiriting.':[['F',1],['mkF',1e-6],['nF',1e-9],['pF',1e-12]].map(([n,k])=>fx(F/k,4)+' '+n).join('<br>')}
+$('cv').oninput=$('cu').onchange=conv;
+quiz('z1',[{q:"Zaryad 2 marta ortdi. Sig'im qanday o'zgaradi?",o:["2 marta ortadi","O'zgarmaydi","2 marta kamayadi"],a:1,w:"U ham 2 marta ortadi, nisbat q/U o'zgarmaydi."},{q:"1 nF necha farad?",o:["10⁻⁶ F","10⁻⁹ F","10⁻¹² F"],a:1,w:"nano = 10⁻⁹."}]);
+
+/* 2-bo'lim */
+let sw=0,U=0,hist=[],tn=performance.now();const EM=9;
+const getC=()=>pf($('eps').value)*E0*(pf($('S').value)*1e-4)/(pf($('d').value)*1e-3);
+function tau(){const C=getC(),k=(Math.log10(C)-Math.log10(1.7e-12))/(Math.log10(7.1e-9)-Math.log10(1.7e-12));return 0.4+2*Math.min(1,Math.max(0,k))}
+function draw2(I){const ink=css('--ink'),dc=['#cfe3f7','#e7d9a6','#d8c6f0','#f2c9b5'][['1','2','6','10'].indexOf($('eps').value)],w=30+pf($('S').value)*0.5,g=8+pf($('d').value)*5,t=100-g/2,b=100+g/2;
+let ch='';const n=Math.round(U/EM*8);for(let i=0;i<n;i++){const x=170-w/2+(i+.5)*w/n;ch+=`<text x="${x}" y="${t-5}" font-size="12" text-anchor="middle" fill="${css('--pos')}">+</text><text x="${x}" y="${b+14}" font-size="14" text-anchor="middle" fill="${css('--neg')}">−</text>`}
+const lamp=Math.min(1,(sw==2?U/EM:0));
+$('s2').innerHTML=`<g stroke="${ink}" stroke-width="2.5" fill="none"><path d="M40 30V78M40 122V175H170V${b}M170 30V${t}M40 30H100M190 30H300V78M300 122V175H170"/><path d="M26 82h28M32 92h16M26 102h28M32 112h16" stroke-width="3"/><line x1="170" y1="30" x2="${sw==2?190:100}" y2="${sw==2?30:30}" stroke="${css('--ac')}" stroke-width="4"/></g>
+<rect x="${170-w/2}" y="${t}" width="${w}" height="${g}" fill="${dc}"/><rect x="${170-w/2}" y="${t-3}" width="${w}" height="4" fill="${ink}"/><rect x="${170-w/2}" y="${b-1}" width="${w}" height="4" fill="${ink}"/>${ch}
+<circle cx="170" cy="30" r="5" fill="${ink}"/><circle cx="100" cy="30" r="4" fill="${sw==1?css('--ac'):'none'}" stroke="${ink}"/><circle cx="190" cy="30" r="4" fill="${sw==2?css('--ac'):'none'}" stroke="${ink}"/>
+<text x="100" y="18" text-anchor="middle" font-size="12" fill="${ink}">1</text><text x="190" y="18" text-anchor="middle" font-size="12" fill="${ink}">2</text>
+<circle cx="300" cy="100" r="22" fill="#ffd34d" fill-opacity="${.1+.9*lamp}" stroke="${ink}" stroke-width="2.5"/><path d="M290 90l20 20M310 90l-20 20" stroke="${ink}" stroke-width="2"/><text x="40" y="195" font-size="12" fill="${ink}">batareya ${EM} V</text>`;
+const C=getC();$('o2').innerHTML=`U = <b>${fx(U,3)} V</b>, q = ${fx(C*U*1e9,3)} nKl, tok ≈ ${Math.round(I*100)}%`;
+$('Sv').textContent=$('S').value+' sm²';$('dv').textContent=$('d').value+' mm';
+$('o2c').innerHTML=`C = ε·ε₀·S / d = <b>${fC(C)}</b>`}
+function gr(){const c=$('g'),x=c.getContext('2d'),W=c.width,H=c.height;x.clearRect(0,0,W,H);x.strokeStyle=css('--ln');x.lineWidth=1;x.strokeRect(0.5,0.5,W-1,H-1);
+const t=performance.now()/1000,T=8;[['u',css('--ac')],['i','#e8890c']].forEach(([k,col])=>{x.beginPath();x.strokeStyle=col;x.lineWidth=2.5;let f=1;hist.forEach(p=>{const X=W-(t-p.t)/T*W,Y=H-8-(H-16)*p[k];if(X<0)return;f?(x.moveTo(X,Y),f=0):x.lineTo(X,Y)});x.stroke()})}
+function loop(now){const dt=Math.min(.05,(now-tn)/1000);tn=now;let I=0;
+if(sw==1){const I0=EM;I=(EM-U)/EM;U+=(EM-U)*(1-Math.exp(-dt/tau()))}
+if(sw==2){I=U/EM;U*=Math.exp(-dt/(tau()*.35))}
+hist.push({t:now/1000,u:U/EM,i:I});while(hist.length&&now/1000-hist[0].t>8)hist.shift();draw2(I);gr();requestAnimationFrame(loop)}
+$('b_ch').onclick=()=>{sw=1};$('b_di').onclick=()=>{sw=2};
+['S','d'].forEach(i=>$(i).oninput=()=>{});
+quiz('z2',[{q:"Qoplamalar orasida nima bo'ladi?",o:["Dielektrik","Metall sim","Zaryadlangan suv"],a:0,w:"Dielektrik qoplamalarni ajratib turadi va sig'imni oshiradi."},{q:"Masofa d kamaysa, C...",o:["ortadi","kamayadi","o'zgarmaydi"],a:0,w:"C = ε·ε₀·S / d, d maxrajda."}]);
+
+/* 3-bo'lim */
+let m1=1,ser=1,show=1;
+function calc(){let h;if(m1){const q=pf($('a1').value)*1e-6,U=pf($('a2').value),C=q/U;h=isFinite(C)?`C = q / U = ${fx(pf($('a1').value))}·10⁻⁶ Kl / ${fx(U)} V<br>C = <b>${fC(C)}</b>`:'To\'g\'ri son kiriting.'}
+else{const S=pf($('a3').value)*1e-4,d=pf($('a4').value)*1e-3,e=pf($('a5').value),C=e*E0*S/d;h=isFinite(C)?`S = ${fx(S,3)} m², d = ${fx(d,3)} m<br>C = ε·ε₀·S / d = ${fx(e)}·8,85·10⁻¹²·${fx(S,3)} / ${fx(d,3)}<br>C = <b>${fC(C)}</b>`:'To\'g\'ri son kiriting.'}
+$('o3a').innerHTML=h}
+$('m1').onclick=()=>{m1=1;$('m1').className='on';$('m2').className='s';$('in1').hidden=0;$('in2').hidden=1;calc()};
+$('m2').onclick=()=>{m1=0;$('m2').className='on';$('m1').className='s';$('in1').hidden=1;$('in2').hidden=0;calc()};
+document.querySelectorAll('#in1 input,#in2 input').forEach(e=>e.oninput=calc);
+function cap(x,y,c,v){return `<g stroke="${c}" stroke-width="5"><line x1="${x}" y1="${y-18}" x2="${x}" y2="${y+18}"/><line x1="${x+10}" y1="${y-18}" x2="${x+10}" y2="${y+18}"/></g><text x="${x+5}" y="${y+36}" font-size="12" text-anchor="middle" fill="${c}">${v} mkF</text>`}
+function sp(){const a=pf($('c1').value),b=pf($('c2').value),u=pf($('u').value),k1=css('--c1'),k2=css('--c2'),ink=css('--ink');
+$('c1v').textContent=a+' mkF';$('c2v').textContent=b+' mkF';$('uv').textContent=u+' V';
+$('s3').innerHTML=ser?`<g stroke="${ink}" stroke-width="2.5" fill="none"><path d="M20 50H125M145 50H205M225 50H320"/></g>${cap(125,50,k1,a)}${cap(205,50,k2,b)}`:`<g stroke="${ink}" stroke-width="2.5" fill="none"><path d="M20 60H140V25H165M185 25H300M140 60V95H165M185 95H300"/><path d="M300 25V95M20 60H20"/></g>${cap(165,25,k1,a)}${cap(165,95,k2,b)}`.replace(/y="(\d+)" font-size="12"/g,'y="$1" font-size="12"');
+const C=ser?a*b/(a+b):a+b,W=C*1e-6*u*u/2;let s;
+s=ser?`Ketma-ket: d yig'indisi ortadi, shuning uchun C kamayadi.<br>1/C = 1/${a} + 1/${b}<br>C = ${a}·${b} / (${a}+${b})<br>`:`Parallel: qoplama yuzi S qo'shiladi, shuning uchun C ortadi.<br>C = ${a} + ${b}<br>`;
+$('o3b').innerHTML=(show?s:'')+`<b>C = ${fx(C,3)} mkF</b><br>Energiya: W = C·U² / 2 = ${fx(W*1e6,3)} mkJ`}
+$('sm').onclick=()=>{ser=1;$('sm').className='';$('pm').className='s';sp()};
+$('pm').onclick=()=>{ser=0;$('pm').className='';$('sm').className='s';sp()};
+$('stp').onclick=()=>{show=!show;$('stp').textContent=show?'Qadamlarni yashirish':'Qadamlarni ko\'rsatish';sp()};
+['c1','c2','u'].forEach(i=>$(i).oninput=sp);
+const EXS=[{t:"1) Kondensatorga 6 mkKl zaryad berildi, kuchlanish 200 V. Sig'im necha nF?",a:30,u:'nF',s:"C = q / U = 6·10⁻⁶ / 200 = 3·10⁻⁸ F = 30 nF."},{t:"2) C₁ = 6 mkF va C₂ = 3 mkF ketma-ket ulangan. Umumiy sig'im necha mkF?",a:2,u:'mkF',s:"C = C₁·C₂ / (C₁+C₂) = 18 / 9 = 2 mkF."},{t:"3) Yassi kondensator: S = 100 sm², d = 1 mm, ε = 2. Sig'im necha pF? (ε₀ = 8,85·10⁻¹² F/m)",a:177,u:'pF',s:"S = 0,01 m², d = 0,001 m. C = 2·8,85·10⁻¹²·0,01 / 0,001 = 1,77·10⁻¹⁰ F = 177 pF."}];
+EXS.forEach((e,i)=>{const d=document.createElement('div');d.className='qz';d.innerHTML=`<p>${e.t}</p><input type="number" inputmode="decimal" aria-label="Javob (${e.u})" placeholder="Javob, ${e.u}"><button>Tekshirish</button><div class="fb"></div>`;const inp=d.querySelector('input'),fb=d.querySelector('.fb');d.querySelector('button').onclick=()=>{const v=pf(inp.value);fb.innerHTML=Math.abs(v-e.a)<=e.a*0.02?`<span class="good">To'g'ri!</span> ${e.s}`:`<span class="no">Noto'g'ri.</span> <span class="sol">Yechim: ${e.s}</span>`};$('ex').appendChild(d)});
+quiz('z3',[{q:"Parallel ulashda umumiy sig'im qanday topiladi?",o:["C = C₁ + C₂","1/C = 1/C₁ + 1/C₂","C = C₁ − C₂"],a:0,w:"Qoplama yuzlari qo'shiladi."},{q:"Energiyani bir zumda beradigan qurilma qaysi?",o:["Fotoapparat chaqmog'i","Voltmetr","Kalit"],a:0,w:"Chaqmoq kondensatori sekin zaryadlanib, bir zumda razryadlanadi."}]);
+draw1();conv();calc();sp();requestAnimationFrame(loop);
+</script><div id="xtra"></div><script>window.XD={"s": 17599, "w": [["FARAD", "Sig'im birligi"], ["KONDENSATOR", "Zaryad to'plovchi qurilma"], ["QOPLAMA", "Kondensatorning o'tkazuvchi plastinasi"], ["DIELEKTRIK", "Qoplamalar orasidagi izolyator"], ["SIG'IM", "Zaryadning kuchlanishga nisbati"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

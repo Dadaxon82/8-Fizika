@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tokli ramkaning aylanma harakati</title>
+<style>
+:root{--bg:#f2f7f6;--pn:#fff;--tx:#10262e;--mu:#4d6670;--ac:#0b7a75;--N:#d6403a;--S:#2b62c9;--F:#e08a00;--fl:#7fa6a8;--bd:#cfe0de;--ok:#1b8a4b;--no:#c03030;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1a1f;--pn:#15272e;--tx:#e6f1f0;--mu:#9bb5b8;--ac:#4fd1c5;--N:#e5534b;--S:#4d82e6;--F:#ffb02e;--fl:#5d8a8d;--bd:#2a4249;--ok:#4cc27a;--no:#ef6b6b;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.55 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+header{padding:14px 16px 0;max-width:900px;margin:auto}
+h1{margin:0;font-size:1.5rem}.sub{margin:2px 0 10px;color:var(--mu)}
+h2{font-size:1.35rem;margin:6px 0 10px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{flex:1;min-width:84px}
+.pb{height:6px;background:var(--bd);border-radius:3px;margin:10px 0}
+.pb i{display:block;height:100%;width:0;background:var(--ac);border-radius:3px;transition:width .4s}
+main{max-width:900px;margin:auto;padding:0 16px 40px}
+.pg{display:none}.pg.on{display:block}
+.card{background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:6px 16px;margin:10px 0}
+canvas{width:100%;height:auto;background:var(--pn);border:1px solid var(--bd);border-radius:12px;display:block;margin:10px 0}
+button{font:inherit;background:var(--pn);color:var(--tx);border:2px solid var(--ac);border-radius:10px;padding:8px 12px;cursor:pointer}
+button:hover{background:var(--ac);color:var(--pn)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--F);outline-offset:2px}
+button.act{background:var(--ac);color:var(--pn)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.ctl label{display:flex;flex-direction:column;flex:1;min-width:200px}
+input[type=range]{width:100%;accent-color:var(--ac)}
+.out{background:var(--pn);border-left:5px solid var(--F);border-radius:6px;padding:8px 12px;margin:8px 0}
+.tag{font-weight:bold;color:var(--ac);margin:14px 0 2px}
+.quiz .q{background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin:10px 0}
+.quiz .o{display:block;width:100%;text-align:left;margin:6px 0}
+.quiz .o.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.quiz .o.no{background:var(--no);border-color:var(--no);color:#fff}
+.ex{margin:6px 0 0;color:var(--mu)}
+.big{font-size:1.4rem;font-weight:bold;color:var(--ac)}
+details{background:var(--pn);border:1px solid var(--bd);border-radius:10px;padding:8px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:bold}
+li{margin:4px 0}
+@media(prefers-reduced-motion:reduce){.pb i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Bir jinsli magnit maydonda tokli ramkaning aylanma harakati</h1>
+<p class="sub">8-sinf fizika, interaktiv dars</p>
+<nav id="nav"></nav>
+<div class="pb"><i id="pbar"></i></div>
+</header>
+<main>
+
+<section class="pg on" id="p0">
+<h2>1-bo'lim. Bir jinsli maydon va tokli ramka</h2>
+<div class="card">
+<p><b>Bir jinsli magnit maydon</b> — induksiya chiziqlari o'zaro parallel va bir xil zichlikda bo'lgan maydon (tekis magnit qutblari orasida). Magnit induksiya <b>B</b> hamma nuqtada bir xil, birligi <b>tesla (T)</b>.</p>
+<p><b>Tokli ramka</b> — tok o'tadigan to'g'ri to'rtburchak o'tkazgich. <b>φ</b> — ramka tekisligi va maydon chiziqlari orasidagi burchak.</p>
+<p>Eslatma: tokli o'tkazgichga Amper kuchi ta'sir qiladi: <b>F = B·I·l</b>, yo'nalishi chap qo'l qoidasi bilan topiladi.</p>
+</div>
+<p class="tag">Animatsiya va simulyatsiya</p>
+<canvas id="c1" width="640" height="380" aria-label="Magnit maydondagi ramka, yon ko'rinish"></canvas>
+<div class="ctl"><button id="a1g">Boshlash</button><button id="a1s">To'xtatish</button><button id="a1r">Qayta boshlash</button></div>
+<div class="ctl">
+<label>Magnit induksiya B = <b id="v1b"></b> T<input id="s1b" type="range" min="0.1" max="2" step="0.1" value="1"></label>
+<label>Burchak φ = <b id="v1p"></b>°<input id="s1p" type="range" min="0" max="90" value="35"></label>
+</div>
+<div class="ctl"><button id="t1">Tok yo'nalishini o'zgartirish</button><button id="p1a">φ = 0° (parallel)</button><button id="p1b">φ = 90° (tik)</button></div>
+<div class="out" id="o1"></div>
+<p class="ex">Rasm ramkani yon tomondan ko'rsatadi: ⊙ tok bizga qarab, ⊗ bizdan uzoqqa. Qarama-qarshi tomonlarda tok qarama-qarshi yo'nalgan, shuning uchun Amper kuchlari ham qarama-qarshi.</p>
+<p class="tag">Mustahkamlash</p><div class="quiz" id="qz0"></div>
+</section>
+
+<section class="pg" id="p1">
+<h2>2-bo'lim. Kuch momenti va ramkaning aylanishi</h2>
+<div class="card">
+<p>Ramkaning ikki tomoniga qarama-qarshi kuchlar ta'sir qiladi. Ular <b>juft kuch</b> hosil qilib, ramkani <b>aylantiradi</b>.</p>
+<p>Kuch momenti: <b>M = F·d</b> (F — kuch, d — kuch yelkasi, birligi N·m). Ramka uchun: <b>M = B·I·S·cos φ</b>.</p>
+<p><b>φ = 0°</b> (ramka maydonga parallel): cos φ = 1, M <b>maksimal</b>.<br><b>φ = 90°</b> (ramka maydonga tik): cos φ = 0, <b>M = 0</b> — muvozanat holati.</p>
+<p>Inersiya tufayli ramka muvozanat holatidan o'tib ketadi, keyin kuchlar uni qaytaradi va u tebranib, to'xtaydi.</p>
+</div>
+<p class="tag">Animatsiya va simulyatsiya</p>
+<canvas id="c2" width="640" height="380" aria-label="Ramka aylanishi, kuchlar va yelka"></canvas>
+<div class="ctl"><button id="a2g">Boshlash</button><button id="a2s">To'xtatish</button><button id="a2r">Qayta boshlash</button></div>
+<div class="ctl">
+<label>B = <b id="v2b"></b> T<input id="s2b" type="range" min="0.1" max="2" step="0.1" value="1"></label>
+<label>I = <b id="v2i"></b> A<input id="s2i" type="range" min="0" max="10" step="0.5" value="5"></label>
+<label>S = <b id="v2s"></b> sm²<input id="s2s" type="range" min="10" max="100" step="5" value="50"></label>
+<label>φ = <b id="v2p"></b>°<input id="s2p" type="range" min="0" max="90" value="30"></label>
+</div>
+<div class="out" id="o2"></div>
+<canvas id="g2" width="640" height="220" aria-label="M(φ) grafigi"></canvas>
+<details><summary>Masala 1</summary><p>B = 0,5 T, I = 4 A, S = 100 sm² = 0,01 m², φ = 0° (ramka maydonga parallel). M = ?</p>
+<p>M = B·I·S·cos φ = 0,5 · 4 · 0,01 · 1 = <b>0,02 N·m</b> (bu maksimal qiymat).</p></details>
+<details><summary>Masala 2</summary><p>B = 0,2 T, I = 5 A, S = 200 sm² = 0,02 m², φ = 60°. M = ?</p>
+<p>M = 0,2 · 5 · 0,02 · cos 60° = 0,02 · 0,5 = <b>0,01 N·m</b>.</p></details>
+<p class="tag">Mustahkamlash</p><div class="quiz" id="qz1"></div>
+</section>
+
+<section class="pg" id="p2">
+<h2>3-bo'lim. Elektr dvigatel</h2>
+<div class="card">
+<p>Elektr dvigatel magnit maydonda aylanuvchi tokli ramkaga asoslangan. Qismlari:</p>
+<ul><li><b>induktor (stator)</b> — maydon hosil qiluvchi qo'zg'almas magnit;</li><li><b>yakor (rotor)</b> — aylanuvchi ramka;</li><li><b>kollektor</b> — ikkita yarim halqa;</li><li><b>cho'tkalar</b> — yarim halqalarga tegib, tok keltiradi.</li></ul>
+<p><b>Kollektorning roli:</b> ramka muvozanat holatidan o'tganda tok yo'nalishini o'zgartiradi, shuning uchun kuchlar ramkani to'xtatmay, aylantirishda davom ettiradi.</p>
+</div>
+<p class="tag">Animatsiya va simulyatsiya</p>
+<canvas id="c3" width="640" height="380" aria-label="Elektr dvigatel ramkasi"></canvas>
+<canvas id="c3b" width="640" height="200" aria-label="Kollektor va cho'tkalar"></canvas>
+<div class="ctl"><button id="a3g">Boshlash</button><button id="a3s">To'xtatish</button><button id="a3r">Qayta boshlash</button></div>
+<div class="ctl"><button id="k1">1-qadam</button><button id="k2">2-qadam</button><button id="k3">3-qadam</button><button id="k4">4-qadam</button></div>
+<div class="ctl">
+<label>Tok kuchi I = <b id="v3i"></b> A<input id="s3i" type="range" min="1" max="10" value="5"></label>
+</div>
+<div class="ctl"><button id="pw">Tok manbasi: yoqilgan</button><button id="pl">Qutblarni almashtirish</button><button id="cm">Kollektorni o'chirish</button></div>
+<div class="out" id="o3"></div>
+<h3>Qo'llanilishi</h3>
+<ul>
+<li><b>Transport:</b> tramvay, elektromobil — dvigatel g'ildiraklarni aylantiradi.</li>
+<li><b>Maishiy texnika:</b> kir yuvish mashinasi, changyutgich, ventilyator. Dazmolda dvigatel yo'q, u Joul–Lens qonuniga ko'ra qiziydi.</li>
+<li><b>Sanoat:</b> stanoklar va kranlar og'ir ishni elektr dvigatel bilan bajaradi.</li>
+<li><b>Robotlar va o'yinchoqlar:</b> kichik dvigatellar harakatni ta'minlaydi.</li>
+</ul>
+<h3>Foydasi</h3>
+<ul><li><b>Ekologik:</b> ishlayotganda zararli gaz chiqarmaydi.</li><li><b>FIK yuqori:</b> issiqlik dvigatellariga qaraganda ancha samarali.</li><li><b>Ixcham:</b> kichik va yengil qilib yasash mumkin.</li></ul>
+<p class="tag">Mustahkamlash</p><div class="quiz" id="qz2"></div>
+</section>
+
+<section class="pg" id="p3">
+<h2>Xulosa</h2>
+<div class="card">
+<ul>
+<li>Bir jinsli maydonda induksiya chiziqlari parallel, B hamma joyda bir xil (birlik: tesla).</li>
+<li>Ramkaning qarama-qarshi tomonlariga qarama-qarshi Amper kuchlari ta'sir qiladi: <span class="big">F = B·I·l</span></li>
+<li>Juft kuch ramkani aylantiradi. Kuch momenti: <span class="big">M = F·d</span> (N·m)</li>
+<li>Ramka uchun: <span class="big">M = B·I·S·cos φ</span></li>
+<li>φ = 0° (parallel): M maksimal. φ = 90° (tik): M = 0, muvozanat.</li>
+<li>Elektr dvigatel: induktor, yakor, kollektor, cho'tkalar. Kollektor tok yo'nalishini o'zgartirib, aylanishni davom ettiradi.</li>
+</ul></div>
+</section>
+
+<section class="pg" id="p4">
+<h2>Yakuniy test</h2>
+<div class="quiz" id="qz3"></div>
+<div class="out" id="res" hidden></div>
+</section>
+</main>
+
+<script>
+const $=id=>document.getElementById(id),D=Math.PI/180,css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function arrow(c,x1,y1,x2,y2,col,w){c.strokeStyle=c.fillStyle=col;c.lineWidth=w||4;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();const a=Math.atan2(y2-y1,x2-x1);c.beginPath();c.moveTo(x2,y2);c.lineTo(x2-14*Math.cos(a-.4),y2-14*Math.sin(a-.4));c.lineTo(x2-14*Math.cos(a+.4),y2-14*Math.sin(a+.4));c.closePath();c.fill()}
+// side view: th = angle between frame plane and field; o={b,s,F,dx,cur,arc,arm}
+function scene(cv,th,o){
+ const c=cv.getContext('2d'),W=cv.width,H=cv.height,cx=W/2+(o.dx||0),cy=H/2,R=95,b=o.b,tx=css('--tx');
+ c.clearRect(0,0,W,H);c.lineCap='round';c.setLineDash([]);
+ const L=b>0?0:1;
+ [[0,L],[W-56,1-L]].forEach(([x,i])=>{c.fillStyle=css(i?'--S':'--N');c.fillRect(x,30,56,H-60);c.fillStyle='#fff';c.font='bold 30px sans-serif';c.textAlign='center';c.fillText(i?'S':'N',x+28,cy+10)});
+ c.strokeStyle=c.fillStyle=css('--fl');c.lineWidth=1.5;
+ for(let y=46;y<=H-40;y+=26){c.beginPath();c.moveTo(56,y);c.lineTo(W-56,y);c.stroke();[.3,.5,.7].forEach(f=>{const x=W*f;c.beginPath();c.moveTo(x+b*9,y);c.lineTo(x-b*5,y-5);c.lineTo(x-b*5,y+5);c.fill()})}
+ const ax=cx+R*Math.cos(th),ay=cy-R*Math.sin(th),bx=2*cx-ax,by=2*cy-ay;
+ c.fillStyle=tx;c.font='bold 18px sans-serif';c.textAlign='left';
+ if(o.arc){c.fillText('φ = '+Math.round(th/D)+'°',70,50);
+  c.strokeStyle=tx;c.lineWidth=2;c.setLineDash([6,5]);c.beginPath();c.moveTo(cx,cy);c.lineTo(cx+R,cy);c.stroke();c.setLineDash([]);
+  c.beginPath();c.arc(cx,cy,48,-th,0,th<0);c.stroke()}
+ if(o.arm){c.strokeStyle=css('--F');c.lineWidth=2;c.setLineDash([5,4]);c.beginPath();c.moveTo(cx,cy+26);c.lineTo(ax,cy+26);c.moveTo(ax,cy+16);c.lineTo(ax,cy+36);c.moveTo(cx,cy+16);c.lineTo(cx,cy+36);c.stroke();c.setLineDash([]);c.fillStyle=css('--F');c.fillText('d',(cx+ax)/2-4,cy+54)}
+ c.strokeStyle=tx;c.lineWidth=7;c.beginPath();c.moveTo(ax,ay);c.lineTo(bx,by);c.stroke();
+ c.fillStyle=css('--ac');c.beginPath();c.arc(cx,cy,6,0,7);c.fill();
+ [[ax,ay,o.s],[bx,by,-o.s]].forEach(([x,y,d])=>{
+  c.fillStyle=css('--pn');c.strokeStyle=tx;c.lineWidth=2.5;c.beginPath();c.arc(x,y,15,0,7);c.fill();c.stroke();
+  if(o.cur!==false){c.fillStyle=c.strokeStyle=tx;if(d>0){c.beginPath();c.arc(x,y,4.5,0,7);c.fill()}else{c.beginPath();c.moveTo(x-8,y-8);c.lineTo(x+8,y+8);c.moveTo(x+8,y-8);c.lineTo(x-8,y+8);c.stroke()}
+   if(o.F){const sg=d*b;arrow(c,x,y-sg*17,x,y-sg*(17+o.F),css('--F'),5)}}});
+}
+// ---------- navigation ----------
+const T=['1-bo\'lim','2-bo\'lim','3-bo\'lim','Xulosa','Test'],seen=new Set([0]);let cur=0;
+T.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>go(i);$('nav').appendChild(b)});
+function go(i){cur=i;seen.add(i);document.querySelectorAll('.pg').forEach((p,k)=>p.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>b.classList.toggle('act',k==i));$('pbar').style.width=seen.size/T.length*100+'%';scrollTo(0,0)}
+go(0);
+// ---------- section 1 ----------
+const S1={dx:0,run:false,s:1};
+$('a1g').onclick=()=>{if(S1.dx>=0)S1.dx=-250;S1.run=true};$('a1s').onclick=()=>S1.run=false;$('a1r').onclick=()=>{S1.dx=-250;S1.run=true};
+$('t1').onclick=()=>S1.s*=-1;$('p1a').onclick=()=>{$('s1p').value=0};$('p1b').onclick=()=>{$('s1p').value=90};
+function draw1(){const B=+$('s1b').value,p=+$('s1p').value;$('v1b').textContent=B.toFixed(1);$('v1p').textContent=p;
+ const inF=S1.dx>-150;scene($('c1'),p*D,{b:1,s:S1.s,F:inF?20+35*B:0,dx:S1.dx,arc:1,cur:inF});
+ let t=inF?'Chap qo\'l qoidasi: B chiziqlari kaftga kiradi, to\'rt barmoq tok bo\'ylab, bosh barmoq kuchni ko\'rsatadi. O\'ng tomon: kuch '+(S1.s>0?'yuqoriga':'pastga')+', chap tomon: '+(S1.s>0?'pastga':'yuqoriga')+'. ':'Ramka maydon tashqarisida: kuch yo\'q. ';
+ if(inF)t+=p==0?'Ramka maydonga PARALLEL: juft kuch eng qulay ta\'sir qiladi.':p==90?'Ramka maydonga TIK: kuchlar bir chiziq bo\'ylab ta\'sir qiladi, aylantirmaydi.':'Kuchlar ramkani aylantiradi.';
+ $('o1').textContent=t}
+// ---------- section 2 ----------
+const S2={th:30*D,w:0,run:false};
+function sync2(){S2.th=+$('s2p').value*D;S2.w=0}
+$('a2g').onclick=()=>{sync2();S2.run=true};$('a2s').onclick=()=>S2.run=false;$('a2r').onclick=()=>{$('s2p').value=30;S2.run=false;sync2()};
+$('s2p').oninput=()=>{if(!S2.run)sync2()};
+function step2(dt){if(!S2.run)return;const B=+$('s2b').value,I=+$('s2i').value,S=+$('s2s').value/1e4,k=I>0?1.5+25*B*I*S:0;
+ S2.w+=(k*Math.cos(S2.th)-.8*S2.w)*dt;S2.th+=S2.w*dt;
+ if(Math.abs(S2.w)<.02&&Math.abs(S2.th-Math.PI/2)<.01&&k>0){S2.run=false;S2.th=Math.PI/2}
+ if(k==0){S2.run=false}
+ $('s2p').value=Math.max(0,Math.min(90,S2.th/D))}
+function draw2(){const B=+$('s2b').value,I=+$('s2i').value,Sc=+$('s2s').value,S=Sc/1e4,th=S2.th;
+ $('v2b').textContent=B.toFixed(1);$('v2i').textContent=I;$('v2s').textContent=Sc;$('v2p').textContent=Math.round(th/D);
+ scene($('c2'),th,{b:1,s:1,F:I>0?10+4*B*I:0,arc:1,arm:1,cur:I>0});
+ const cs=Math.cos(th),M=B*I*S*cs,Mm=B*I*S;
+ $('o2').innerHTML='1) S = '+Sc+' sm² = '+S.toFixed(4)+' m²<br>2) cos '+Math.round(th/D)+'° = '+cs.toFixed(2)+'<br>3) M = B·I·S·cos φ = '+B.toFixed(1)+' · '+I+' · '+S.toFixed(4)+' · '+cs.toFixed(2)+' = <b>'+M.toFixed(4)+' N·m</b>'+(Math.abs(cs)<.02?'<br>Muvozanat holati: M = 0.':cs<0?'<br>φ > 90°: moment ramkani muvozanatga qaytaradi.':'');
+ const g=$('g2').getContext('2d'),W=640,H=220,l=60,r=20,t=24,bt=40;g.clearRect(0,0,W,H);
+ g.strokeStyle=g.fillStyle=css('--tx');g.lineWidth=2;g.font='15px sans-serif';
+ g.beginPath();g.moveTo(l,t);g.lineTo(l,H-bt);g.lineTo(W-r,H-bt);g.stroke();
+ g.fillText('M',24,t+10);g.fillText('φ',W-r-10,H-bt+26);g.fillText('0°',l-8,H-bt+20);g.fillText('90°',W-r-30,H-bt+20);g.fillText('Mmax = '+Mm.toFixed(3),l+10,t+4);
+ g.strokeStyle=css('--ac');g.lineWidth=3;g.beginPath();
+ for(let p=0;p<=90;p+=3){const x=l+(W-l-r)*p/90,y=H-bt-(H-bt-t-14)*Math.cos(p*D);p?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();
+ const pp=Math.max(0,Math.min(90,th/D)),px=l+(W-l-r)*pp/90,py=H-bt-(H-bt-t-14)*Math.cos(pp*D);
+ g.fillStyle=css('--F');g.beginPath();g.arc(px,py,8,0,7);g.fill()}
+// ---------- section 3 ----------
+const S3={th:20*D,w:0,on:true,b:1,comm:true,paused:false};
+$('a3g').onclick=()=>{S3.paused=false;S3.on=true;pwt()};$('a3s').onclick=()=>S3.paused=true;
+$('a3r').onclick=()=>{S3.th=20*D;S3.w=0;S3.paused=false;S3.on=true;pwt();$('o3').textContent=''};
+$('pw').onclick=()=>{S3.on=!S3.on;pwt()};function pwt(){$('pw').textContent='Tok manbasi: '+(S3.on?'yoqilgan':'o\'chirilgan')}
+$('pl').onclick=()=>S3.b*=-1;
+$('cm').onclick=()=>{S3.comm=!S3.comm;$('cm').textContent=S3.comm?'Kollektorni o\'chirish':'Kollektorni yoqish'};
+const ST=[[0,'1-qadam. Ramka maydonga parallel: moment maksimal. A uchida tok bizga qarab, kuchlar ramkani aylantiradi.'],[90,'2-qadam. Ramka maydonga tik: M = 0 (muvozanat). Cho\'tkalar yarim halqalar orasidagi tirqishga keladi. Inersiya ramkani oldinga olib o\'tadi.'],[180,'3-qadam. Yarim halqalar o\'rin almashdi, tok yo\'nalishi teskari bo\'ldi. Kuchlar yo\'nalishi o\'zgarmadi, aylanish davom etadi.'],[270,'4-qadam. Yana muvozanat holati va yana kontakt almashinuvi: yangi aylanish boshlanadi.']];
+ST.forEach((s,i)=>{$('k'+(i+1)).onclick=()=>{S3.th=s[0]*D;S3.w=0;S3.paused=true;S3.on=true;pwt();$('o3').textContent=s[1]}});
+function step3(dt){if(S3.paused)return;const I=+$('s3i').value,cs=Math.cos(S3.th),tau=S3.on?S3.b*I*.8*(S3.comm?Math.abs(cs):cs):0;
+ S3.w+=(tau-.5*S3.w)*dt;S3.th+=S3.w*dt}
+function draw3(){const I=+$('s3i').value;$('v3i').textContent=I;const cs=Math.cos(S3.th),s=S3.comm?(cs>=0?1:-1):1;
+ scene($('c3'),S3.th,{b:S3.b,s:s,F:S3.on?10+6*I:0,arc:0,cur:S3.on});
+ const c=$('c3b').getContext('2d'),cx=320,cy=100,r=55,tx=css('--tx');c.clearRect(0,0,640,200);c.lineWidth=22;
+ if(S3.comm){[0,1].forEach(i=>{c.strokeStyle=css(i?'--ac':'--F');c.beginPath();c.arc(cx,cy,r,-S3.th+i*Math.PI-Math.PI/2+.07,-S3.th+i*Math.PI+Math.PI/2-.07);c.stroke()})}
+ else{c.strokeStyle=css('--fl');c.beginPath();c.arc(cx,cy,r,0,7);c.stroke()}
+ c.fillStyle=S3.on?tx:css('--fl');c.fillRect(cx+r+12,cy-9,46,18);c.fillRect(cx-r-58,cy-9,46,18);
+ c.fillStyle=tx;c.font='bold 17px sans-serif';c.textAlign='center';c.fillText(S3.on?'cho\'tka +':'cho\'tka',cx+r+90,cy+6);c.fillText(S3.on?'cho\'tka −':'cho\'tka',cx-r-92,cy+6);
+ c.fillText(S3.comm?'kollektor (yarim halqalar)':'kollektor yo\'q: tok yo\'nalishi o\'zgarmaydi',cx,190);
+ if(S3.comm){c.fillStyle=css('--F');c.fillText('A',cx+(r+30)*Math.cos(S3.th),cy-(r+30)*Math.sin(S3.th)+6);c.fillStyle=css('--ac');c.fillText('B',cx-(r+30)*Math.cos(S3.th),cy+(r+30)*Math.sin(S3.th)+6)}
+ if(!S3.paused&&$('o3').textContent.indexOf('-qadam')<0||!$('o3').textContent){
+  $('o3').textContent=!S3.on?'Tok yo\'q: kuch yo\'q, ramka inersiya bilan sekin to\'xtaydi.':!S3.comm?(Math.abs(S3.w)<.05?'Kollektor yo\'q: ramka muvozanat holatida (M = 0) to\'xtab qoldi. Tok yo\'nalishi o\'zgarmagani uchun kuchlar uni orqaga qaytaradi.':'Kollektor yo\'q: ramka tebranmoqda, tez orada to\'xtaydi.'):'Dvigatel ishlayapti: kollektor tok yo\'nalishini o\'zgartirib, ramkani aylantirib turadi. Aylanish: '+(S3.b>0?'soat strelkasiga teskari':'soat strelkasi bo\'ylab')+'.'}}
+// ---------- loop ----------
+let last=0;
+function loop(t){const dt=Math.min(.05,(t-last)/1000||0);last=t;
+ if(cur==0){if(S1.run){S1.dx=Math.min(0,S1.dx+dt*90);if(S1.dx==0)S1.run=false}draw1()}
+ else if(cur==1){step2(dt);draw2()}
+ else if(cur==2){step3(dt);draw3()}
+ requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+// ---------- quizzes ----------
+const Q=[
+[["Bir jinsli magnit maydonda induksiya chiziqlari qanday?",["Egri, zichligi turlicha","O'zaro parallel, bir xil zichlikda","Aylana shaklida","Bir nuqtadan chiqadi"],1,"B hamma nuqtada bir xil, chiziqlar parallel va bir xil zich."],
+["Ramkaning qarama-qarshi tomonlaridagi Amper kuchlari qanday?",["Bir tomonga yo'nalgan","Qarama-qarshi yo'nalgan","Nolga teng","Ixtiyoriy"],1,"Tomonlarda tok qarama-qarshi yo'nalgan, shuning uchun kuchlar ham qarama-qarshi bo'ladi."],
+["Magnit induksiya birligi qaysi?",["Amper","Tesla","Om","Vatt"],1,"B tesla (T) bilan o'lchanadi."]],
+[["Ramka maydon chiziqlariga parallel (φ = 0°) bo'lsa, kuch momenti qanday?",["Maksimal","Nolga teng","Manfiy","Aniqlab bo'lmaydi"],0,"cos 0° = 1, shuning uchun M = B·I·S eng katta."],
+["Ramka maydon chiziqlariga tik (φ = 90°) bo'lsa nima bo'ladi?",["M maksimal","M = 0, muvozanat holati","Ramka tezlashadi","Tok yo'qoladi"],1,"cos 90° = 0, M = 0."],
+["Boshqa kattaliklar o'zgarmasa, B ni 2 marta oshirsak M qanday o'zgaradi?",["2 marta kamayadi","O'zgarmaydi","2 marta ortadi","4 marta ortadi"],2,"M = B·I·S·cos φ formulasida M ga B to'g'ri proporsional."]],
+[["Kollektorning vazifasi nima?",["Tokni kuchaytirish","Ramka muvozanat holatidan o'tganda tok yo'nalishini o'zgartirish","Magnit maydon hosil qilish","Ramkani sovitish"],1,"Shu tufayli kuchlar ramkani to'xtatmay, aylantirishda davom ettiradi."],
+["Dvigatelning aylanuvchi qismi qaysi?",["Induktor (stator)","Yakor (rotor)","Cho'tka","Doimiy magnit"],1,"Yakor (ramka) aylanadi, induktor qo'zg'almas."],
+["Qutblarni almashtirsak nima bo'ladi?",["Aylanish yo'nalishi teskari bo'ladi","Dvigatel to'xtaydi","Tezlik 2 marta ortadi","Hech narsa o'zgarmaydi"],0,"Maydon yo'nalishi o'zgarsa, kuchlar yo'nalishi ham o'zgaradi."]],
+[["Tokli ramka uchun kuch momenti formulasi qaysi?",["M = B·I·S·cos φ","M = B·S / I","M = I·S / B","M = B + I + S"],0,"Ramka uchun M = B·I·S·cos φ."],
+["Kuch momentining birligi qaysi?",["N","N·m","T","A"],1,"M = F·d, shuning uchun birligi N·m."],
+["Qaysi qurilmada elektr dvigatel yo'q?",["Changyutgich","Kir yuvish mashinasi","Elektr dazmol","Ventilyator"],2,"Dazmolda spiral Joul–Lens qonuniga ko'ra qiziydi, aylanuvchi qism yo'q."],
+["Dvigatelda kollektor bo'lmasa nima bo'ladi?",["Ramka tebranib, muvozanat holatida to'xtaydi","Ramka tezroq aylanadi","Ramka teskari aylanadi","Hech narsa o'zgarmaydi"],0,"Tok yo'nalishi o'zgarmasa, muvozanat holatidan o'tgach kuchlar ramkani orqaga qaytaradi."],
+["Juft kuch tokli ramkani nima qiladi?",["Cho'zadi","Aylantiradi","Siqadi","Qizdiradi"],1,"Qarama-qarshi kuchlar juftligi aylantiruvchi moment hosil qiladi."]]];
+Q.forEach((arr,qi)=>{const box=$('qz'+qi);let done=0,ok=0;
+ arr.forEach((q,n)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<b>'+(n+1)+'. '+q[0]+'</b>';
+  const ex=document.createElement('div');ex.className='ex';
+  q[1].forEach((o,k)=>{const b=document.createElement('button');b.className='o';b.textContent=o;
+   b.onclick=()=>{if(d.dataset.d)return;d.dataset.d=1;const bs=d.querySelectorAll('.o');bs[q[2]].classList.add('ok');if(k!=q[2])b.classList.add('no');else ok++;
+    ex.textContent=(k==q[2]?'To\'g\'ri. ':'Noto\'g\'ri. ')+q[3];done++;
+    if(qi==3&&done==arr.length){const r=$('res');r.hidden=false;const p=Math.round(ok/arr.length*100);r.innerHTML='<span class="big">Natija: '+ok+' / '+arr.length+' ('+p+'%)</span><br>'+(p>=80?'Ajoyib, mavzu yaxshi o\'zlashtirilgan.':p>=60?'Yaxshi. 2-bo\'limni yana bir bor ko\'rib chiqing.':'Nazariya va simulyatsiyalarni qayta ko\'rib chiqing.')}};
+   d.appendChild(b)});d.appendChild(ex);box.appendChild(d)})});
+</script>
+<div id="xtra"></div><script>window.XD={"s": 37139, "w": [["RAMKA", "Magnit maydonda aylanuvchi tokli kontur"], ["MOMENT", "Aylantiruvchi kuch ... i"], ["DVIGATEL", "Elektr energiyasini harakatga aylantiradi"], ["KOLLEKTOR", "Yarim halqali qism"], ["MAGNIT", "Ramkani aylantiruvchi maydon manbai"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body>
+</html>

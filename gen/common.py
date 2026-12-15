@@ -9,6 +9,7 @@ CODE = "8-sinf"
 
 NAV = [
     ("annotatsiya.html", "Darslik haqida"),
+    ("reja.html", "Taqvim-mavzu reja"),
     ("index.html#mavzular", "Mavzular"),
     ("index.html#laboratoriya", "Laboratoriya"),
     ("laboratoriya.html", "O‘lchash va xavfsizlik"),

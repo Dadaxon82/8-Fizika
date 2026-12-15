@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elektrolizdan turmushda va texnikada foydalanish</title>
+<style>
+:root{--bg:#f5f9ff;--card:#fff;--tx:#14213d;--pr:#1565c0;--ac:#e65100;--ok:#2e7d32;--bad:#c62828;--bd:#cfd8e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10182a;--card:#1a2540;--tx:#e8eefc;--bd:#3a4a70;--pr:#64b5f6}}
+*{box-sizing:border-box}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,Arial,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index5;z-index:5;display:flex;gap:6px;padding:8px;background:var(--card);border-bottom:2px solid var(--bd)}
+nav a{flex:1;text-align:center;padding:10px 4px;border-radius:10px;background:var(--pr);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+main{max-width:900px;margin:auto;padding:10px}
+section{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:14px 0}
+h1{font-size:22px;text-align:center;margin:12px 8px}h2{font-size:19px;color:var(--pr);margin-top:0}h3{font-size:16px;margin:14px 0 6px}
+canvas{width:100%;max-width:100%;border:1px solid var(--bd);border-radius:10px;background:#fff;display:block}
+button,select{font:inherit;padding:10px 14px;margin:3px;border-radius:10px;border:1px solid var(--pr);background:var(--card);color:var(--tx);cursor:pointer;min-height:44px}
+button.p{background:var(--pr);color:#fff}button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+input[type=range]{width:100%}input[type=number]{font:inherit;padding:8px;width:120px;border-radius:8px;border:1px solid var(--bd)}
+.row{margin:6px 0}.res{background:rgba(21,101,192,.1);border-radius:10px;padding:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid var(--bd);padding:6px;text-align:left}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 4px}.fr span:first-child{border-bottom:2px solid currentColor;padding:0 4px}
+.warn{background:#fff3e0;color:#5d3a00;border-left:5px solid var(--ac);padding:10px;border-radius:8px}
+.q{border-top:1px dashed var(--bd);padding:8px 0}.q button{display:block;width:100%;text-align:left}
+.good{color:var(--ok);font-weight:600}.no{color:var(--bad);font-weight:600}
+.ov{overflow-x:auto}.tabs button{flex:1}
+</style></head><body>
+<nav><a href="#b1">1. Hodisa</a><a href="#b2">2. Turmush</a><a href="#b3">3. Texnika</a></nav>
+<main>
+<h1>Elektrolizdan turmushda va texnikada foydalanish</h1>
+<div class="warn">⚠️ Eslatma: elektroliz vannalari bilan haqiqiy tajriba faqat o'qituvchi nazoratida va himoya vositalarida (ko'zoynak, qo'lqop) o'tkaziladi: kislota, ishqor va xlor xavfli!</div>
+
+<section id="b1"><h2>1. Elektroliz hodisasi va uning fizik mohiyati</h2>
+<p><b>Elektrolit</b> — eritmasi yoki suyuqlanmasi tok o'tkazadigan modda. U suvda <b>ionlarga</b> (zaryadli zarralarga) ajraladi — bu elektrolitik dissotsiatsiya. Tok ulanganda ionlar yo'nalgan harakatga keladi: kationlar (+) <b>katod</b> (−) ga, anionlar (−) <b>anod</b> (+) ga boradi.</p>
+<p>Katodda: Cu²⁺ + 2e⁻ → Cu (qaytarilish). Anodda: 2Cl⁻ − 2e⁻ → Cl₂ (oksidlanish). <b>Elektroliz</b> — tok ta'sirida moddaning parchalanishi.</p>
+<p>Massa: m = <span class="fr"><span>M·I·t</span><span>F·n</span></span>, F = 96500 C/mol</p>
+<h3>Animatsiya: CuCl₂ eritmali vanna</h3>
+<canvas id="c1" width="600" height="260"></canvas>
+<div><button class="p" onclick="ctl(0,1)">Boshlash</button><button onclick="ctl(0,0)">To'xtatish</button><button onclick="rst(0)">Qayta boshlash</button></div>
+<h3>Simulyatsiya</h3>
+<div class="row">Elektrolit: <select id="el" onchange="s1r()"><option value="0">CuSO₄</option><option value="1">AgNO₃</option><option value="2">NaCl eritmasi</option><option value="3">Suv + H₂SO₄</option></select>
+<button id="sw" class="on" onclick="s1sw()">Tok ulangan</button></div>
+<div class="row">Kuchlanish U: <b id="uv">6</b> V<input type="range" id="u" min="1" max="12" value="6" oninput="s1r()"></div>
+<div class="row">Tok kuchi I: <b id="iv">2</b> A<input type="range" id="i" min="0.5" max="10" step="0.5" value="2" oninput="s1r()"></div>
+<div class="res" id="r1"></div>
+<canvas id="g1" width="600" height="220"></canvas>
+<div id="q1"></div></section>
+
+<section id="b2"><h2>2. Elektrolizning turmushda qo'llanilishi</h2>
+<p>Elektrolizdan foydalaniladi: taqinchoq, qoshiq-sanchqilarni kumush/oltin bilan qoplash; kran va mashina detallarini <b>xromlash</b>; konserva idishlarini qalaylash; zanglashdan himoya (<b>sinklash</b> — ruxlash); suvdan vodorod va kislorod olish; zargarlikda tozalash va bezash.</p>
+<p>Qatlam: h = <span class="fr"><span>m</span><span>ρ·S</span></span>; 1 mkm = 10⁻⁴ sm.</p>
+<h3>Animatsiya: qoshiqni kumushlash va suv elektrolizi</h3>
+<canvas id="c2" width="600" height="260"></canvas>
+<div><button class="p" onclick="ctl(1,1)">Boshlash</button><button onclick="ctl(1,0)">To'xtatish</button><button onclick="rst(1)">Qayta boshlash</button></div>
+<h3>Simulyatsiya: qoplash hisoblagichi</h3>
+<div class="row">Metall: <select id="mt" onchange="s2r()"><option>Ni</option><option>Ag</option><option>Zn</option><option>Cr</option><option>Cu</option></select>
+<button id="goal" onclick="this.classList.toggle('on');s2r()">Maqsad: 10 mkm</button></div>
+<div class="row">Yuza S: <b id="sv">100</b> sm²<input type="range" id="s" min="10" max="500" step="10" value="100" oninput="s2r()"></div>
+<div class="row">Tok I: <b id="i2v">2</b> A<input type="range" id="i2" min="0.5" max="10" step="0.5" value="2" oninput="s2r()"></div>
+<div class="row">Vaqt t: <b id="tv">600</b> s<input type="range" id="t" min="30" max="7200" step="30" value="600" oninput="s2r()"></div>
+<div class="res" id="r2"></div>
+<canvas id="g2" width="600" height="220"></canvas>
+<div id="q2"></div></section>
+
+<section id="b3"><h2>3. Texnikada: metallarni ajratib olish, qoplash va tozalash</h2>
+<p>(a) <b>Ajratib olish:</b> alyuminiy — Al₂O₃ ning kriolitdagi suyuqlanmasidan; natriy — NaCl suyuqlanmasidan. (b) <b>Galvanostegiya</b> — buyumni metall bilan qoplash; <b>galvanoplastika</b> — nusxa olish. (c) <b>Rafinirlash</b> — tozalash: qora mis (anod) → toza mis (katod); loyqada Ag, Au qoladi. (d) NaCl eritmasidan xlor va ishqor olinadi.</p>
+<h3>Animatsiya: mis rafinirlash</h3>
+<canvas id="c3" width="600" height="260"></canvas>
+<div><button class="p" onclick="ctl(2,1)">Boshlash</button><button onclick="ctl(2,0)">To'xtatish</button><button onclick="rst(2)">Qayta boshlash</button><button id="alb" onclick="alT()">Alyuminiy olish sxemasi</button></div>
+<h3>Simulyatsiya</h3>
+<div class="tabs" style="display:flex"><button id="tb0" class="on" onclick="tab(0)">Rafinirlash</button><button id="tb1" onclick="tab(1)">Alyuminiy</button><button id="tb2" onclick="tab(2)">Masalalar</button></div>
+<div id="p0"><div class="row">Tok I: <b id="ri">1000</b> A<input type="range" id="rI" min="100" max="5000" step="100" value="1000" oninput="rf()"></div>
+<div class="row">Vaqt t: <b id="rt">10</b> soat<input type="range" id="rT" min="1" max="48" value="10" oninput="rf()"></div>
+<div class="row">U: <b id="ru">0.3</b> V<input type="range" id="rU" min="0.2" max="0.5" step="0.05" value="0.3" oninput="rf()"></div>
+<div class="res" id="r3"></div><canvas id="g3" width="600" height="200"></canvas></div>
+<div id="p1" hidden><div class="row">Alyuminiy massasi: <b id="am">100</b> kg<input type="range" id="aM" min="10" max="1000" step="10" value="100" oninput="al()"></div>
+<div class="row">Tok I: <b id="ai">50</b> kA<input type="range" id="aI" min="10" max="200" step="10" value="50" oninput="al()"></div>
+<div class="res" id="r4"></div></div>
+<div id="p2" hidden><div class="row"><select id="ps" onchange="pr()"></select></div>
+<div class="res" id="r5"></div>
+<div class="row">Javobingiz: <input type="number" step="any" id="pa"> <span id="pu"></span> <button class="p" onclick="chk()">Tekshir</button><button onclick="sol()">Yechimni ko'rsat</button></div>
+<div id="r6"></div>
+<h3>O'z kalkulyatoringiz</h3>
+<div class="row"><select id="km"><option>Cu</option><option>Ag</option><option>Zn</option><option>Al</option><option>Ni</option><option>Cr</option></select>
+I(A) <input type="number" id="kI" value="2" style="width:80px"> t(s) <input type="number" id="kT" value="1000" style="width:90px"> <button class="p" onclick="kc()">Hisobla</button></div><div id="r7"></div></div>
+<div id="q3"></div></section>
+
+<section><h2>Asosiy xulosalar</h2><ul>
+<li>Elektroliz — elektrolitda tok ta'sirida moddaning parchalanishi: katodda qaytarilish, anodda oksidlanish.</li>
+<li>m = M·I·t/(F·n) — ajralgan modda massasi (Faradey qonunlari).</li>
+<li>Qoplash, xromlash, sinklash — buyumni zanglashdan saqlaydi va bezaydi.</li>
+<li>Rafinirlash mis va boshqa metallarni tozalaydi; alyuminiy faqat elektroliz yordamida olinadi.</li></ul></section>
+
+<section><h2>Yakuniy test (har bir to'g'ri javob 20 ball)</h2><div id="ft"></div><div class="res" id="fs">Ball: 0 / 100</div></section>
+</main>
+<script>
+const F=96500,D={Cu:[64,2,8.9],Ag:[108,1,10.5],Zn:[65,2,7.1],Al:[27,3,0],Ni:[59,2,8.9],Cr:[52,6,7.2]};
+const mass=(k,I,t)=>D[k][0]*I*t/(F*D[k][1]);
+const $=id=>document.getElementById(id),f2=x=>(+x).toFixed(x<1?4:2);
+function graph(id,xs,ys,xl,yl){const c=$(id),g=c.getContext('2d'),W=c.width,H=c.height;g.clearRect(0,0,W,H);g.fillStyle='#fff';g.fillRect(0,0,W,H);
+const mx=Math.max(...ys,1e-9),xm=Math.max(...xs,1e-9);g.strokeStyle='#888';g.beginPath();g.moveTo(50,10);g.lineTo(50,H-30);g.lineTo(W-10,H-30);g.stroke();
+g.fillStyle='#222';g.font='12px Arial';g.fillText(yl+' (max '+f2(mx)+')',55,20);g.fillText(xl+' (max '+f2(xm)+')',W-170,H-10);
+g.strokeStyle='#1565c0';g.lineWidth=3;g.beginPath();xs.forEach((x,i)=>{const px=50+x/xm*(W-70),py=H-30-ys[i]/mx*(H-60);i?g.lineTo(px,py):g.moveTo(px,py)});g.stroke();g.lineWidth=1}
+// animatsiyalar
+const A=[{run:1,t:0},{run:1,t:0},{run:1,t:0,al:0}],P=[];
+function ctl(i,v){A[i].run=v}function rst(i){A[i].t=0;A[i].run=1;if(i==0)ini()}
+function ini(){P.length=0;for(let i=0;i<40;i++)P.push({x:90+Math.random()*420,y:50+Math.random()*150,c:i%2,vx:Math.random()-.5,vy:Math.random()-.5})}ini();
+function tank(g,w,h){g.fillStyle='#e3f2fd';g.fillRect(60,40,w,h);g.strokeStyle='#37474f';g.strokeRect(60,40,w,h)}
+function d0(g){const a=A[0];g.fillStyle='#e3f2fd';g.fillRect(70,40,460,170);g.strokeStyle='#37474f';g.strokeRect(70,40,460,170);
+g.fillStyle='#555';g.fillRect(100,20,16,150);g.fillRect(484,20,16,150);
+g.fillStyle='#b87333';const L=Math.min(a.t/20,14);g.fillRect(100-L,20,L,150);g.fillStyle='#c62828';g.font='bold 20px Arial';g.fillText('Katod −',70,15);g.fillStyle='#1565c0';g.fillText('Anod +',455,15);
+P.forEach(p=>{if(a.run){p.x+=p.vx*1.2+(p.c==0?-.8:.8);p.y+=p.vy;if(p.x<120){p.x=480;p.y=50+Math.random()*130;p.vx=p.vy=0}else if(p.x>480&&p.c){p.x=125;p.y=50+Math.random()*130}
+if(p.y<45||p.y>205)p.vy*=-1;if(p.x<125)p.x=480;}
+g.fillStyle=p.c?'#2e7d32':'#e65100';g.beginPath();g.arc(p.x,p.y,6,0,7);g.fill();g.fillStyle='#fff';g.font='9px Arial';g.fillText(p.c?'−':'+',p.x-3,p.y+3)});
+for(let i=0;i<4;i++){const y=170-((a.t*2+i*40)%150);g.fillStyle='rgba(120,200,120,.7)';g.beginPath();g.arc(492+Math.sin(y)*4,y,4,0,7);g.fill()}
+g.fillStyle='#222';g.font='13px Arial';g.fillText('Cu²⁺ (to\'q sariq +) → katod; Cl⁻ (yashil −) → anod; tok yo\'nalishi: + → −',75,240);g.fillText('Katod: Cu²⁺+2e⁻→Cu   Anod: 2Cl⁻−2e⁻→Cl₂',75,225)}
+function d1(g){const a=A[1];g.fillStyle='#e3f2fd';g.fillRect(20,60,360,170);g.strokeRect(20,60,360,170);
+g.fillStyle='#cfd8dc';g.fillRect(50,40,14,120);g.fillText('Anod Ag (+)',30,32);
+const k=Math.min(a.t/400,1),r=Math.round(150+k*95);g.fillStyle='rgb('+r+','+r+','+(r+5)+')';g.fillRect(250,40,14,50);g.beginPath();g.ellipse(257,125,26,38,0,0,7);g.fill();
+g.strokeStyle='#bbb';g.lineWidth=2+k*7;g.beginPath();g.ellipse(257,125,26,38,0,0,7);g.stroke();g.lineWidth=1;g.fillStyle='#222';g.fillText('Qoshiq − katod',215,32);g.fillText('AgNO₃: Ag⁺ → qoshiqqa',90,215);
+if(a.run)for(let i=0;i<5;i++){const x=70+((a.t*1.5+i*40)%170);g.fillStyle='#78909c';g.beginPath();g.arc(x,80+i*20,5,0,7);g.fill()}
+g.fillStyle='#222';g.fillText('Suv elektrolizi',430,25);[[440,'H₂ (2 hajm)',90],[510,'O₂ (1 hajm)',45]].forEach(([x,n,h],j)=>{g.strokeRect(x,50,40,170);const hh=Math.min(a.t/6,h*(1.7/1))*(j?.5:1)*.9;g.fillStyle=j?'#ffcc80':'#90caf9';g.fillRect(x,220-Math.min(hh,170),40,Math.min(hh,170));g.fillStyle='#222';g.font='11px Arial';g.fillText(n,x-8,240)});g.font='13px Arial';g.fillText('Katod(−) Anod(+)',440,258)}
+function d2(g){const a=A[2];if(a.al){g.fillStyle='#ffe0b2';g.fillRect(40,100,520,120);g.strokeRect(40,100,520,120);g.fillStyle='#424242';[110,200,300,390].forEach(x=>g.fillRect(x,50,24,110));g.fillStyle='#222';g.font='13px Arial';g.fillText('Grafit anodlar (+): O₂/CO₂',90,40);g.fillText('Suyuqlanma: Al₂O₃ + kriolit (~950 °C)',150,120);g.fillStyle='#b0bec5';g.fillRect(40,205,520,15);g.fillText('Katod (−): suyuq Al tubida to\'planadi',150,250);g.fillText('Katod: Al³⁺ + 3e⁻ → Al',160,236);return}
+const k=Math.min(a.t/500,1);g.fillStyle='#e3f2fd';g.fillRect(40,60,520,170);g.strokeRect(40,60,520,170);
+g.fillStyle='#8d5a3b';g.fillRect(80+k*8,30,60-k*16,150);g.fillStyle='#4e342e';g.fillRect(70,215,100,10+k*14);
+g.fillStyle='#b87333';g.fillRect(450-k*14,30,14+k*14,150);g.fillStyle='#222';g.font='13px Arial';g.fillText('Anod + (qora mis)',60,22);g.fillText('Katod − (toza mis)',430,22);g.fillText('loyqa: Ag, Au',180,225);g.fillText('Anod: Cu−2e⁻→Cu²⁺   Katod: Cu²⁺+2e⁻→Cu',130,250);
+if(a.run)for(let i=0;i<8;i++){const x=150+((a.t*1.5+i*40)%290);g.fillStyle='#e65100';g.beginPath();g.arc(x,90+(i*17)%80,5,0,7);g.fill()}}
+const DR=[d0,d1,d2];
+function loop(){DR.forEach((d,i)=>{const c=$('c'+(i+1)),g=c.getContext('2d');g.clearRect(0,0,600,260);g.lineWidth=1;g.strokeStyle='#37474f';g.font='13px Arial';if(A[i].run)A[i].t+=1;d(g)});requestAnimationFrame(loop)}
+function alT(){A[2].al=!A[2].al;$('alb').textContent=A[2].al?'Mis rafinirlash sxemasi':'Alyuminiy olish sxemasi'}
+// 1-sim
+const E=[['Cu','Katod: Cu (mis)','Anod: O₂ (kislorod)',32],['Ag','Katod: Ag (kumush)','Anod: O₂ (kislorod)',32],['H','Katod: H₂ (vodorod)','Anod: Cl₂ (xlor)',0],['H','Katod: H₂ (vodorod)','Anod: O₂ (kislorod)',0]];
+let on=true;const D1={H:[2,2]};
+function s1sw(){on=!on;$('sw').textContent=on?'Tok ulangan':'Tok uzilgan';$('sw').classList.toggle('on',on);s1r()}
+function s1r(){const e=E[$('el').value],I=+$('i').value,U=+$('u').value;$('iv').textContent=I;$('uv').textContent=U;
+const M=e[0]=='H'?2:D[e[0]][0],n=e[0]=='H'?2:D[e[0]][1],xs=[],ys=[];for(let t=0;t<=1800;t+=100){xs.push(t);ys.push(on?M*I*t/(F*n):0)}
+const m=ys[ys.length-1];$('r1').innerHTML=on?`${e[1]}<br>${e[2]}<br>P = U·I = ${f2(U*I)} W<br>30 min (1800 s) da m = ${f2(m)} g`:'<span class="no">Tok uzilgan — elektroliz to\'xtadi, m o\'smaydi (0 g).</span>';
+A[0].run=on;graph('g1',xs,on?ys:ys.map(()=>0),'t, s','m, g')}
+// 2-sim
+function s2r(){const k=$('mt').value,S=+$('s').value,I=+$('i2').value;$('sv').textContent=S;$('i2v').textContent=I;let t=+$('t').value;const rho=D[k][2],goal=$('goal').classList.contains('on');
+const tg=10e-4*rho*S*F*D[k][1]/(D[k][0]*I);if(goal&&0){}
+$('tv').textContent=t;const m=mass(k,I,t),h=m/(rho*S),mk=h*1e4,xs=[],ys=[];for(let i=0;i<=10;i++){xs.push(t*i/10);ys.push(mass(k,I,t*i/10)/(rho*S)*1e4)}
+let msg='';if(goal){const d=mk-10;msg=Math.abs(d)<0.5?'<br><span class="good">✔ Maqsadga erishdingiz (≈10 mkm)!</span>':`<br>Maqsad 10 mkm: hozir ${d<0?'kam':'ko\'p'} (${f2(mk)} mkm). Kerakli vaqtni toping.`}
+$('r2').innerHTML=`m = M·I·t/(F·n) = ${f2(m)} g<br>h = m/(ρ·S) = ${f2(h*10)} mm = <b>${f2(mk)} mkm</b> (h = ${h.toExponential(2)} sm)${msg}`;graph('g2',xs,ys,'t, s','h, mkm');A[1].t=Math.min(mk*40,500)}
+// 3-sim
+function tab(i){[0,1,2].forEach(j=>{$('p'+j).hidden=j!=i;$('tb'+j).classList.toggle('on',j==i)})}
+function rf(){const I=+$('rI').value,T=+$('rT').value,U=+$('rU').value;$('ri').textContent=I;$('rt').textContent=T;$('ru').textContent=U;const m=mass('Cu',I,T*3600)/1000,W=U*I*T/1000,xs=[],ys=[];for(let i=0;i<=10;i++){xs.push(T*i/10);ys.push(mass('Cu',I,T*i/10*3600)/1000)}
+$('r3').innerHTML=`Toza mis: m = ${f2(m)} kg<br>W = U·I·t = ${f2(W)} kWh`;graph('g3',xs,ys,'t, soat','m, kg')}
+function al(){const M=+$('aM').value,I=+$('aI').value;$('am').textContent=M;$('ai').textContent=I;const Q=M*1000*3*F/27,t=Q/(I*1000);$('r4').innerHTML=`Q = m·n·F/M = ${Q.toExponential(3)} C<br>t = Q/I = ${f2(t)} s = ${f2(t/3600)} soat`}
+const PB=[
+{t:'Mis: I = 2 A, t = 30 min. Ajralgan m (g) ni toping.',k:'Cu',I:2,tt:1800,ask:'m',u:'g'},
+{t:'Kumush: m = 4,32 g ajratish uchun I = 2 A da t (s) topilsin.',k:'Ag',I:2,m:4.32,ask:'t',u:'s'},
+{t:'Rux: I = 5 A, t = 1 soat. m (g) ni toping.',k:'Zn',I:5,tt:3600,ask:'m',u:'g'},
+{t:'Nikel: S = 50 sm², h = 20 mkm, I = 3 A. t (s) topilsin.',k:'Ni',I:3,S:50,h:20,ask:'t',u:'s'}];
+function ans(p){let m=p.m,st=[`Berilgan: ${p.k}: M=${D[p.k][0]} g/mol, n=${D[p.k][1]}, I=${p.I} A, F=96500 C/mol`];
+if(p.h){m=D[p.k][2]*p.S*p.h*1e-4;st.push(`m = ρ·S·h = ${D[p.k][2]}·${p.S}·${p.h}·10⁻⁴ = ${f2(m)} g`)}
+if(p.ask=='m'){m=mass(p.k,p.I,p.tt);st.push(`Formula: m = M·I·t/(F·n)`,`Hisob: ${D[p.k][0]}·${p.I}·${p.tt}/(96500·${D[p.k][1]}) = ${f2(m)}`);return{a:m,s:st}}
+const t=m*F*D[p.k][1]/(D[p.k][0]*p.I);st.push(`Formula: t = m·F·n/(M·I)`,`Hisob: ${f2(m)}·96500·${D[p.k][1]}/(${D[p.k][0]}·${p.I}) = ${f2(t)}`);return{a:t,s:st}}
+let cp=0;function pr(){cp=+$('ps').value;$('r5').textContent=PB[cp].t;$('pu').textContent=PB[cp].u;$('r6').innerHTML='';$('pa').value=''}
+function chk(){const a=ans(PB[cp]).a,v=+$('pa').value;$('r6').innerHTML=$('pa').value&&Math.abs(v-a)/a<=.02?'<span class="good">✔ To\'g\'ri!</span>':'<span class="no">✘ Noto\'g\'ri, qayta urinib ko\'ring.</span>'}
+function sol(){const r=ans(PB[cp]);$('r6').innerHTML=r.s.join('<br>')+`<br><b>Javob: ${f2(r.a)} ${PB[cp].u}</b><br>Birlik tekshiruvi: A·s = C → g ✔`}
+function kc(){const k=$('km').value,m=mass(k,+$('kI').value,+$('kT').value);$('r7').innerHTML=`m = ${D[k][0]}·${$('kI').value}·${$('kT').value}/(96500·${D[k][1]}) = <b>${f2(m)} g</b>`}
+// savollar
+function quiz(id,qs,final){const el=$(id);let sc=0;qs.forEach((q,qi)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<b>'+(qi+1)+'. '+q[0]+'</b>';q[1].forEach((o,oi)=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;const ok=oi==q[2];b.className=ok?'on':'';const r=document.createElement('div');r.innerHTML=ok?'<span class="good">✔ To\'g\'ri.</span> '+q[3]:'<span class="no">✘ Noto\'g\'ri.</span> '+q[3];d.appendChild(r);if(final&&ok){sc+=20;$('fs').textContent='Ball: '+sc+' / 100'}};d.appendChild(b)});el.appendChild(d)})}
+quiz('q1',[['Katodda nima sodir bo\'ladi?',['Oksidlanish','Qaytarilish','Bug\'lanish'],1,'Kationlar elektron biriktiradi — qaytarilish.'],['Anionlar qayerga boradi?',['Katodga','Anodga','Joyida qoladi'],1,'Manfiy ionlar musbat elektrod — anodga tortiladi.'],['Tok uzilsa nima bo\'ladi?',['Elektroliz davom etadi','Elektroliz to\'xtaydi','Massa ortadi'],1,'Ionlarning yo\'nalgan harakati to\'xtaydi.']]);
+quiz('q2',[['Xromlashdan maqsad?',['Buyumni zanglashdan saqlash va yaltiratish','Buyumni eritish','Tokni kuchaytirish'],0,'Xrom qatlami mustahkam va chiroyli.'],['Qoshiq kumushlanganda u qaysi elektrod?',['Anod','Katod','Elektrolit'],1,'Qoplanadigan buyum katod bo\'ladi.'],['Suv elektrolizida H₂:O₂ hajmlari nisbati?',['1:1','2:1','1:2'],1,'H₂O → 2H₂ + O₂.']]);
+quiz('q3',[['Rafinirlashda qora mis qaysi elektrod?',['Anod','Katod','Eritma'],0,'Anod eriydi, toza mis katodga cho\'kadi.'],['Alyuminiy qanday olinadi?',['Al₂O₃ suyuqlanmasi elektrolizi','Suv elektrolizi','Qizdirish'],0,'Kriolitda eritilgan Al₂O₃ elektroliz qilinadi.'],['Anod loyqasida nima qoladi?',['Ag, Au','Suv','Xlor'],0,'Qimmatbaho metallar erimay cho\'kadi.']]);
+quiz('ft',[['Faradeyning birlashgan qonuni formulasi?',['m = M·I·t/(F·n)','m = U·I·t','m = ρ·S'],0,'m — ajralgan modda massasi.'],['F doimiysi taxminan?',['9650 C/mol','96500 C/mol','965 C/mol'],1,'Faradey soni.'],['Galvanostegiya nima?',['Buyumni metall bilan qoplash','Metall tozalash','Suv parchalash'],0,'Qoplash — galvanostegiya.'],['1 mkm necha sm?',['10⁻² sm','10⁻⁴ sm','10⁻⁶ sm'],1,'1 mkm = 10⁻⁶ m = 10⁻⁴ sm.'],['Elektrolitda tok kim hisobiga o\'tadi?',['Ionlar harakati','Faqat elektronlar','Atomlar'],0,'Ionlarning yo\'nalgan harakati.']],true);
+PB.forEach((p,i)=>{const o=document.createElement('option');o.value=i;o.textContent='Masala '+(i+1);$('ps').appendChild(o)});
+s1r();s2r();rf();al();pr();loop();
+</script><div id="xtra"></div><script>window.XD={"s": 27369, "w": [["NIKELLASH", "Buyumni nikel bilan qoplash"], ["XROMLASH", "Buyumni xrom bilan qoplash"], ["RAFINIRLASH", "Metallni tozalash"], ["ALYUMINIY", "Elektroliz bilan olinadigan yengil metall"], ["GALVANOPLASTIKA", "Nusxa olish usuli"]]};(function(){
+var D=window.XD,R=document.getElementById('xtra'),r=D.s;
+function rnd(){r=r*16807%2147483647;return r/2147483647}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(rnd()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var st=document.createElement('style');st.textContent='#xtra{max-width:860px;margin:18px auto;padding:0 12px 40px;font:16px/1.4 system-ui,sans-serif;color:var(--tx,#17202c)}#xtra .xc{background:var(--card,#fff);border:1px solid var(--bd,#cfd8e4);border-radius:16px;padding:14px;margin:12px 0}#xtra h2{font-size:21px;margin:0 0 8px}#xtra h3{font-size:17px;margin:0 0 8px}#xtra button{font:inherit;font-weight:700;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--bd,#cfd8e4);background:var(--card,#fff);color:inherit;cursor:pointer;margin:3px 3px 3px 0}#xtra button.sel{border-color:var(--ac,#2f4bff);background:var(--ac,#2f4bff);color:#fff}#xtra button.ok{border-color:#23864f;background:#23864f;color:#fff}#xtra .g{overflow-x:auto;padding-bottom:6px}#xtra table{border-collapse:collapse}#xtra td{width:34px;height:34px;padding:0;position:relative}#xtra td.c{border:1px solid var(--mu,#5a6676);background:#fff}#xtra td input{width:100%;height:100%;border:0;background:transparent;text-align:center;font:700 17px system-ui;text-transform:uppercase;color:#17202c;padding:0}#xtra td i{position:absolute;top:0;left:2px;font:700 9px system-ui;color:#555;font-style:normal}#xtra td.w input{background:#ffd6d6}#xtra td.v input{background:#c9f2d9}#xtra .m{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xtra .m button{text-align:left;font-weight:600}#xtra input.a{font:inherit;min-height:40px;border:2px solid var(--bd,#cfd8e4);border-radius:10px;padding:0 8px;width:150px;background:#fff;color:#17202c;text-transform:uppercase}#xtra p{margin:4px 0}';document.head.appendChild(st);
+function E(t,h,p){var e=document.createElement(t);if(h!=null)e.innerHTML=h;(p||R).appendChild(e);return e}
+function C(h){var c=E('div');c.className='xc';if(h)E('h3',h,c);return c}
+E('h2','🧩 Mustahkamlash: krossvord va o‘yinlar');
+var W=D.w.map(function(x){return{w:x[0].replace(/[^A-Z]/g,''),c:x[1]}});
+/* crossword */
+function build(){var best=null;for(var a=0;a<200;a++){var o=sh(W.slice()).sort(function(p,q){return a<60?q.w.length-p.w.length:0}),g={},P=[];
+function ok(w,x,y,d){for(var i=0;i<w.length;i++){var cx=x+(d?0:i),cy=y+(d?i:0),k=g[cx+','+cy];if(k){if(k.l!==w[i]||k.d[d])return 0}else if(d?(g[(cx-1)+','+cy]||g[(cx+1)+','+cy]):(g[cx+','+(cy-1)]||g[cx+','+(cy+1)]))return 0}return !g[(x-(d?0:1))+','+(y-(d?1:0))]&&!g[(x+(d?0:w.length))+','+(y+(d?w.length:0))]}
+function put(q,x,y,d){for(var i=0;i<q.w.length;i++){var k=x+(d?0:i)+','+(y+(d?i:0));g[k]=g[k]||{l:q.w[i],d:{}};g[k].d[d]=1}P.push({w:q.w,c:q.c,x:x,y:y,d:d})}
+put(o[0],0,0,0);for(var n=1;n<o.length;n++){var q=o[n],done=0;for(var p=0;p<P.length&&!done;p++)for(var j=0;j<P[p].w.length&&!done;j++)for(var i=0;i<q.w.length&&!done;i++)if(P[p].w[j]===q.w[i]){var d=1-P[p].d,x=P[p].d?P[p].x-i:P[p].x+j,y=P[p].d?P[p].y+j:P[p].y-i;if(ok(q.w,x,y,d)){put(q,x,y,d);done=1}}}
+var sc=P.length*100;P.forEach(function(z){sc-=0});if(!best||sc>best.sc)best={sc:sc,P:P};if(P.length===W.length)break}return best.P}
+var P=build(),mx=1e9,my=1e9,Mx=-1e9,My=-1e9;P.forEach(function(z){mx=Math.min(mx,z.x);my=Math.min(my,z.y);Mx=Math.max(Mx,z.x+(z.d?0:z.w.length-1));My=Math.max(My,z.y+(z.d?z.w.length-1:0))});
+var cell={},num={};P.forEach(function(z){z.x-=mx;z.y-=my;for(var i=0;i<z.w.length;i++)cell[(z.x+(z.d?0:i))+','+(z.y+(z.d?i:0))]=z.w[i]});
+P.sort(function(a,b){return a.y-b.y||a.x-b.x});var nn=0;P.forEach(function(z){var k=z.x+','+z.y;if(!num[k])num[k]=++nn;z.n=num[k]});
+var cc=C('Krossvord');var gd=E('div','',cc);gd.className='g';var tb=E('table','',gd),inp={};
+for(var y=0;y<=My-my;y++){var tr=E('tr','',tb);for(var x=0;x<=Mx-mx;x++){var td=E('td','',tr),k=x+','+y;if(cell[k]){td.className='c';td.innerHTML=(num[k]?'<i>'+num[k]+'</i>':'')+'<input maxlength="1" aria-label="harf">';var i=td.querySelector('input');i.dataset.k=k;inp[k]=i;i.oninput=function(){this.parentNode.className='c';this.value=this.value.replace(/[^A-Za-z]/g,'');if(this.value){var n=this.parentNode.nextSibling;while(n&&!n.querySelector('input'))n=n.nextSibling;if(n)n.querySelector('input').focus()}}}}}
+[[0,'Gorizontal →'],[1,'Vertikal ↓']].forEach(function(t){E('p','<b>'+t[1]+'</b>',cc);P.filter(function(z){return z.d===t[0]}).forEach(function(z){E('p',z.n+'. '+z.c+' <small>('+z.w.length+' harf)</small>',cc)})});
+var rs=E('p','',cc);function bt(t,f,p){var b=E('button',t,p||cc);b.onclick=f;return b}
+bt('✔ Tekshirish',function(){var ok=0,t=0;for(var k in cell){t++;var v=inp[k].value.toUpperCase();inp[k].parentNode.className='c'+(v?(v===cell[k]?' v':' w'):'');if(v===cell[k])ok++}rs.textContent=ok+' / '+t+' harf to‘g‘ri'+(ok===t?' — barakalla! 🎉':'')},rs);
+bt('💡 Javoblar',function(){for(var k in cell)inp[k].value=cell[k]},rs);
+/* matching */
+var mc=C('O‘yin 1: Tushuncha va ta’rifni juftlang'),ms=null,left=0,mv=0,mi=E('p','',mc),mg=E('div','',mc);mg.className='m';var A=sh(W.map(function(x,i){return[i,x.w.charAt(0)+x.w.slice(1).toLowerCase()]})),B=sh(W.map(function(x,i){return[i,x.c]}));
+var bs=[];A.forEach(function(a,i){[a,B[i]].forEach(function(z,s){var b=E('button',z[1],mg);b.dataset.i=z[0];b.dataset.s=s;bs.push(b);b.onclick=function(){if(b.className==='ok')return;if(!ms){ms=b;b.className='sel';return}if(ms===b){b.className='';ms=null;return}if(ms.dataset.s===b.dataset.s){ms.className='';ms=b;b.className='sel';return}mv++;if(ms.dataset.i===b.dataset.i){ms.className=b.className='ok';left++}else ms.className='';ms=null;mi.textContent='Urinishlar: '+mv+' · Topilgan juftlar: '+left+' / '+W.length+(left===W.length?' 🎉':'')}})});
+/* scramble */
+var sc=C('O‘yin 2: Harflarni to‘g‘ri tartibga keltiring');W.forEach(function(x){var s=x.w,t=s;for(var n=0;n<9&&t===s;n++)t=sh(s.split('')).join('');var p=E('p','<b>'+t+'</b> — '+x.c+' ',sc),i=E('input','',p);i.className='a';i.placeholder='Javob';var o=E('span','',p);i.oninput=function(){o.textContent=i.value.toUpperCase().replace(/[^A-Z]/g,'')===s?' ✅':''}});
+/* true/false */
+var tf=C('O‘yin 3: To‘g‘ri yoki noto‘g‘ri?'),Q=W.map(function(x,i){var f=rnd()<.5,o=f?W[(i+1+Math.floor(rnd()*(W.length-1)))%W.length]:x;return{t:'«'+x.w.charAt(0)+x.w.slice(1).toLowerCase()+'» — '+o.c,a:o===x}});
+Q.forEach(function(q){var p=E('p',q.t+' ',tf),o=E('span','',p);[[1,'To‘g‘ri'],[0,'Noto‘g‘ri']].forEach(function(z){bt(z[1],function(){o.textContent=(!!z[0]===q.a)?' ✅':' ❌'},p)})});
+})();
+</script></body></html>

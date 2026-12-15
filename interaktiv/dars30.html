@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kondensatorlarni parallel va ketma-ket ulash</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+</style></head><body>
+<header><h1>⚡ Kondensatorlarni parallel va ketma-ket ulash</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="vid-card" style="margin:0 0 16px;padding:12px;border:1px solid #cfd8e4;border-radius:12px;background:rgba(127,127,127,.07)"><div style="font-weight:800;margin-bottom:8px">🎥 Video dars</div><div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden"><iframe src="https://www.youtube.com/embed/u5iYf5qX3QM" title="Video dars" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div><div style="margin-top:8px;font-size:14px"><a href="https://www.youtube.com/watch?v=u5iYf5qX3QM" target="_blank" rel="noopener">▶ YouTube’da ochish</a></div></div>
+
+<div class="card"><h2>1. Parallel ulash</h2><p>Kondensatorlarning bir xil ishorali qoplamalari bir-biriga ulanadi. Hamma kondensatorda <b>kuchlanish bir xil</b>, zaryadlar esa <b>qo‘shiladi</b>.</p>
+<svg viewBox="0 0 420 170" role="img" aria-label="Parallel" style="width:100%;max-width:546px;margin:auto;color:var(--tx)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,sans-serif"><polyline points="40,30 200,30"/><polyline points="40,30 40,98"/><line x1="26" y1="75" x2="54" y2="75"/><line x1="32" y1="83" x2="48" y2="83" stroke-width="4"/><polyline points="40,115 40,140 200,140"/><polyline points="90,30 90,60"/><line x1="70" y1="60" x2="110" y2="60"/><line x1="70" y1="72" x2="110" y2="72"/><polyline points="90,72 90,140"/><text x="125" y="70" font-size="14" text-anchor="middle" fill="currentColor" stroke="none">C₁</text><polyline points="160,30 160,60"/><line x1="140" y1="60" x2="180" y2="60"/><line x1="140" y1="72" x2="180" y2="72"/><polyline points="160,72 160,140"/><text x="195" y="70" font-size="14" text-anchor="middle" fill="currentColor" stroke="none">C₂</text></svg><div class="f">C = C₁ + C₂ + …</div><p class="mut">Sababi: qoplamalar yuzi qo‘shilgandek bo‘ladi. Sig‘im ortadi.</p></div>
+</section>
+<section class="tab" id="s1">
+<div class="card"><h2>2. Ketma-ket ulash</h2><p>Kondensatorlar zanjir kabi bir-biriga ulanadi. Hammasida <b>zaryad bir xil</b>, kuchlanishlar esa <b>qo‘shiladi</b>.</p>
+<svg viewBox="0 0 420 120" role="img" aria-label="Ketma-ket" style="width:100%;max-width:546px;margin:auto;color:var(--tx)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" font-family="system-ui,sans-serif"><polyline points="40,30 120,30"/><line x1="120" y1="18" x2="120" y2="42"/><line x1="132" y1="18" x2="132" y2="42"/><polyline points="132,30 200,30"/><line x1="200" y1="18" x2="200" y2="42"/><line x1="212" y1="18" x2="212" y2="42"/><polyline points="212,30 300,30 300,100 40,100 40,60"/><line x1="26" y1="45" x2="54" y2="45"/><line x1="32" y1="53" x2="48" y2="53" stroke-width="4"/><text x="126" y="12" font-size="13" text-anchor="middle" fill="currentColor" stroke="none">C₁</text><text x="206" y="12" font-size="13" text-anchor="middle" fill="currentColor" stroke="none">C₂</text></svg><div class="f">1/C = 1/C₁ + 1/C₂ + …</div><div class="f">C = C₁·C₂ / (C₁ + C₂)</div><p class="mut">Umumiy sig‘im eng kichik sig‘imdan ham kichik. Bir xil n ta kondensator uchun C = C₀ / n.</p></div>
+</section>
+<section class="tab" id="s2">
+<div class="card"><h2>3. Simulyatsiya</h2><div class="row"><button id="m1">Parallel</button><button class="sec" id="m2">Ketma-ket</button></div>
+<label>C₁ = <span class="big" id="c1v">4</span> mkF</label><input type="range" id="c1" min="1" max="20" value="4">
+<label>C₂ = <span class="big" id="c2v">6</span> mkF</label><input type="range" id="c2" min="1" max="20" value="6">
+<label>Manba kuchlanishi U = <span class="big" id="uv">12</span> V</label><input type="range" id="u" min="2" max="30" value="12">
+<div id="out"></div><canvas id="cv" width="600" height="170"></canvas></div>
+<div class="card"><h3>Mustahkamlash</h3><div id="pr"></div></div>
+</section>
+<section class="tab" id="s3">
+<div id="qz"></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888'}
+function graph(cv,pts,o){o=o||{};const ctx=cv.getContext('2d'),w=cv.width,h=cv.height,L=46,B=34,T=12,R=12;ctx.clearRect(0,0,w,h);
+ const tx=cssv('--tx'),bd=cssv('--bd'),ac=cssv('--ac'),pr=cssv('--pr');
+ const xm=o.xmax||Math.max(1,...pts.map(p=>p[0]))*1.1,ym=o.ymax||Math.max(1e-9,...pts.map(p=>p[1]))*1.15;
+ const X=x=>L+(w-L-R)*x/xm,Y=y=>h-B-(h-B-T)*y/ym;
+ ctx.strokeStyle=bd;ctx.fillStyle=tx;ctx.font='12px system-ui';ctx.lineWidth=1;
+ for(let i=0;i<=5;i++){const gx=xm*i/5,gy=ym*i/5;ctx.beginPath();ctx.moveTo(X(gx),T);ctx.lineTo(X(gx),h-B);ctx.stroke();ctx.beginPath();ctx.moveTo(L,Y(gy));ctx.lineTo(w-R,Y(gy));ctx.stroke();
+  ctx.textAlign='center';ctx.fillText(+gx.toFixed(2),X(gx),h-B+14);ctx.textAlign='right';ctx.fillText(+gy.toFixed(2),L-5,Y(gy)+4)}
+ ctx.strokeStyle=tx;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(L,T);ctx.lineTo(L,h-B);ctx.lineTo(w-R,h-B);ctx.stroke();
+ ctx.textAlign='center';ctx.fillText(o.xl||'',L+(w-L-R)/2,h-4);ctx.save();ctx.translate(12,T+(h-B-T)/2);ctx.rotate(-Math.PI/2);ctx.fillText(o.yl||'',0,0);ctx.restore();
+ if(o.line&&pts.length>=2){ctx.strokeStyle=pr;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(X(0),Y(0));ctx.lineTo(X(xm),Y(o.line*xm));ctx.stroke()}
+ if(o.curve&&pts.length>=2){const s=pts.slice().sort((a,b)=>a[0]-b[0]);ctx.strokeStyle=pr;ctx.lineWidth=2;ctx.beginPath();s.forEach((p,i)=>i?ctx.lineTo(X(p[0]),Y(p[1])):ctx.moveTo(X(p[0]),Y(p[1])));ctx.stroke()}
+ ctx.fillStyle=ac;pts.forEach(p=>{ctx.beginPath();ctx.arc(X(p[0]),Y(p[1]),5,0,7);ctx.fill()})}
+function tableHTML(head,rows){return '<table><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>'}
+
+initTabs(["1. Parallel", "2. Ketma-ket", "3. Simulyatsiya", "4. Test"]);
+
+let mode=0;function sim(){const c1=+$('c1').value,c2=+$('c2').value,U=+$('u').value;$('c1v').textContent=c1;$('c2v').textContent=c2;$('uv').textContent=U;$('m1').className=mode==0?'':'sec';$('m2').className=mode==1?'':'sec';
+ let C,q,q1,q2,U1,U2;if(mode==0){C=c1+c2;U1=U2=U;q1=c1*U;q2=c2*U;q=q1+q2}else{C=c1*c2/(c1+c2);q=C*U;q1=q2=q;U1=q/c1;U2=q/c2}
+ $('out').innerHTML='<table><tr><th></th><th>C₁</th><th>C₂</th><th>Umumiy</th></tr><tr><td>Sig‘im, mkF</td><td>'+c1+'</td><td>'+c2+'</td><td><b>'+fmt(C,3)+'</b></td></tr><tr><td>Kuchlanish, V</td><td>'+fmt(U1,3)+'</td><td>'+fmt(U2,3)+'</td><td>'+U+'</td></tr><tr><td>Zaryad, mkC</td><td>'+fmt(q1,3)+'</td><td>'+fmt(q2,3)+'</td><td>'+fmt(q,3)+'</td></tr></table>';
+ const x=$('cv').getContext('2d');x.clearRect(0,0,600,170);x.font='13px system-ui';const mx=Math.max(U1,U2,U,1),mq=Math.max(q1,q2,q,1);
+ const bars=[['U₁',U1,mx,'--pr'],['U₂',U2,mx,'--pr'],['q₁',q1,mq,'--ac'],['q₂',q2,mq,'--ac']];bars.forEach((b,i)=>{x.fillStyle=cssv(b[3]);x.fillRect(60,10+i*38,b[1]/b[2]*480,24);x.fillStyle=cssv('--tx');x.fillText(b[0]+' = '+fmt(b[1],3),8,28+i*38)})}
+['c1','c2','u'].forEach(i=>$(i).oninput=sim);$('m1').onclick=()=>{mode=0;sim()};$('m2').onclick=()=>{mode=1;sim()};
+renderQuiz('qz',[{"q": "Parallel ulangan kondensatorlarda nima bir xil?", "o": ["Kuchlanish", "Zaryad", "Sig‘im", "Qoplama yuzi"], "a": 0, "e": "Hammasi bir xil ikki nuqtaga ulangan."}, {"q": "Ketma-ket ulangan kondensatorlarda nima bir xil?", "o": ["Zaryad", "Kuchlanish", "Sig‘im", "Energiya"], "a": 0, "e": "Oraliq qoplamalar neytral bo‘lgani uchun q bir xil."}, {"q": "C₁ = 4 mkF, C₂ = 6 mkF parallel: C = ?", "o": ["10 mkF", "2,4 mkF", "24 mkF", "5 mkF"], "a": 0, "e": "C = C₁ + C₂."}, {"q": "C₁ = 4 mkF, C₂ = 6 mkF ketma-ket: C = ?", "o": ["2,4 mkF", "10 mkF", "24 mkF", "5 mkF"], "a": 0, "e": "C = 24/10."}, {"q": "Sig‘imni oshirish uchun kondensatorlarni qanday ulash kerak?", "o": ["Parallel", "Ketma-ket", "Farqi yo‘q", "Ulab bo‘lmaydi"], "a": 0, "e": "Parallel ulashda sig‘imlar qo‘shiladi."}, {"q": "Ishchi kuchlanishi past kondensatorlardan yuqori kuchlanishga mos batareya yig‘ish uchun...", "o": ["ketma-ket ulanadi", "parallel ulanadi", "bitta qoldiriladi", "tok oshiriladi"], "a": 0, "e": "Ketma-ket ulanganda umumiy kuchlanish kondensatorlar orasida taqsimlanadi."}]);$('pr').innerHTML='';[[{"t": "Sig‘imlari 4, 6 mkF bo‘lgan kondensatorlar parallel ulangan. Batareyaning umumiy sig‘imi necha mkF?", "g": ["C = 4, 6 mkF"], "f": "C = ? (mkF)", "s": ["Parallel ulashda sig‘imlar qo‘shiladi: C = C₁ + C₂ + …", "C = 4 + 6 = 10 mkF"], "a": 10.0, "u": "mkF", "h": "C = C₁ + C₂", "tol": 0.02}], [{"t": "Sig‘imlari 4 mkF va 4 mkF bo‘lgan kondensatorlar ketma-ket ulangan. Umumiy sig‘im necha mkF?", "g": ["C₁ = 4 mkF", "C₂ = 4 mkF"], "f": "C = ? (mkF)", "s": ["Ketma-ket ulashda: 1/C = 1/C₁ + 1/C₂", "C = C₁C₂ / (C₁ + C₂) = 4·4 / 8 = 2 mkF"], "a": 2.0, "u": "mkF", "h": "C = C₁·C₂ / (C₁ + C₂)", "tol": 0.02}], [{"t": "C₁ = 6 mkF va C₂ = 3 mkF kondensatorlar ketma-ket ulangan, bu guruhga C₃ = 4 mkF kondensator parallel ulangan. Umumiy sig‘im necha mkF?", "g": ["C₁ = 6 mkF", "C₂ = 3 mkF", "C₃ = 4 mkF"], "f": "C = ? (mkF)", "s": ["Ketma-ket qism: C₁₂ = 6·3/9 = 2 mkF", "Parallel: C = C₁₂ + C₃ = 2 + 4 = 6 mkF"], "a": 6.0, "u": "mkF", "h": "C = C₁C₂/(C₁+C₂) + C₃", "tol": 0.02}]].forEach((vs,i)=>makeProblem($('pr'),vs,i+1,{vi:0}));sim();
+
+</script></body></html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>7-nazorat ishi · BSB-4</title>
+<style>
+:root{box-sizing:border-box;--bg:#f4f8ff;--card:#fff;--tx:#12263f;--mut:#4a5d78;--pr:#1565c0;--ac:#e65100;--ok:#1b8a3a;--bad:#c62828;--bd:#c9d6ea;--hl:#fff7ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}}
+:root[data-theme="dark"]{--bg:#0e1624;--card:#17233a;--tx:#eef4ff;--mut:#a9bad6;--pr:#6cb2ff;--ac:#ffb066;--ok:#5fdc84;--bad:#ff8a80;--bd:#2c3d5c;--hl:#26212a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.5 system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+header{padding:12px 16px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+nav{display:flex;gap:8px;padding:0 16px 8px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:var(--pr);color:#fff;border:0;border-radius:12px;padding:10px 16px;min-height:46px;cursor:pointer;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button{color:#08121f}}
+:root[data-theme="dark"] button{color:#08121f}
+button.sec{background:var(--card);color:var(--tx);border:2px solid var(--bd)}
+:root[data-theme="dark"] button.sec{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.sec{color:var(--tx)}}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-theme="dark"] nav button.on{color:#1b1000}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav button.on{color:#1b1000}}
+button:disabled{opacity:.45;cursor:default}
+main{padding:0 16px 32px;max-width:940px;margin:auto}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:12px 0}
+h2{font-size:1.2rem;margin:.2em 0 .5em}h3{font-size:1.05rem;margin:.2em 0 .4em}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+canvas,svg{max-width:100%;height:auto;display:block}
+input[type=number],input[type=text],select,textarea{background:var(--bg);border:2px solid var(--bd);border-radius:10px;padding:8px 10px;min-height:46px}
+input[type=number],input[type=text]{width:150px}
+textarea{width:100%;min-height:80px}
+input[type=range]{width:100%;height:34px}
+.big{font-size:1.5rem;font-weight:700;color:var(--ac)}
+.f{font-size:1.7rem;text-align:center;font-weight:700;color:var(--pr);margin:.3em 0}
+.fm{font-size:1.15rem;font-weight:700;color:var(--pr)}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+.hl{background:var(--hl);border-left:5px solid var(--ac);padding:8px 12px;border-radius:8px;margin:8px 0}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;background:var(--card);color:var(--tx);border:2px solid var(--bd);font-weight:500}
+:root[data-theme="dark"] .opt{color:var(--tx)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .opt{color:var(--tx)}}
+.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:center}
+th{background:var(--bg)}
+.tagrow{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--bd);border-radius:999px;padding:2px 10px;color:var(--mut)}
+.sol{background:var(--bg);border-radius:10px;padding:8px 12px;margin:8px 0;border:1px dashed var(--bd)}
+.sol p{margin:.2em 0}
+.pn{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:.95rem;margin-right:6px}
+details{margin:6px 0}summary{cursor:pointer;font-weight:600;color:var(--pr)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.meter{background:var(--bg);border-radius:10px;height:22px;overflow:hidden;border:1px solid var(--bd)}
+.meter>i{display:block;height:100%;background:var(--ac);width:0;transition:width .3s}
+@media print{header,nav,.noprint,button{display:none!important}section.tab{display:block!important}body{background:#fff;color:#000}.card{break-inside:avoid}}
+
+div.opt{padding:10px 14px;border:2px solid var(--bd);border-radius:12px;margin:6px 0;cursor:pointer;background:var(--card)}
+div.opt.sel{border-color:var(--pr);background:rgba(21,101,192,.12)}
+div.opt.good{border-color:var(--ok);background:rgba(27,138,58,.15)}
+div.opt.wrong{border-color:var(--bad);background:rgba(198,40,40,.15)}
+.timer{font-size:1.4rem;font-weight:800;color:var(--ac)}
+.tg{font-size:.8rem;color:var(--mut)}
+</style></head><body>
+<header><h1>📝 7-nazorat ishi · BSB-4</h1><button class="sec" id="th" onclick="theme()">🌓 Rejim</button></header>
+<nav id="nav"></nav>
+<main>
+<section class="tab" id="s0">
+<div class="card"><h2>7-nazorat ishi · BSB-4</h2><p><b>Qamrov:</b> 54–59-darslar: magnit maydon, uning parametrlari, Yer magnit maydoni, tokning magnit maydoni, Amper kuchi.</p>
+<p>Bo‘lim yakuniy summativ baholash: <b>A</b> bo‘lim — 15 ta test (1 ball), <b>B</b> bo‘lim — 4 ta masala (2 ball). Baho: ≥ 86 % — «5», ≥ 71 % — «4», ≥ 55 % — «3».</p>
+<div class="row"><button id="mb1">📖 O‘rganish rejimi</button><button class="sec" id="mb2">⏱ Nazorat rejimi (30 min)</button><button class="sec" id="rs">🔄 Yangi variant</button><button class="sec noprint" id="pr">🖨 Chop etish</button></div>
+<p class="mut"><b>O‘rganish rejimi:</b> har bir javobdan so‘ng darhol to‘g‘ri javob va tushuntirish ko‘rsatiladi; masalalarda formula va yechim bor. <b>Nazorat rejimi:</b> vaqt cheklangan, natija oxirida baho va takrorlash tavsiyasi bilan beriladi.</p>
+<div class="timer" id="tm" style="display:none"></div><p id="pg" class="mut"></p></div>
+<div id="body"></div><div class="row"><button id="fin" style="display:none">✅ Yakunlash</button></div><div id="res"></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const SUPM={'-':'⁻','0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+function fmt(x,sig){sig=sig||4;if(!isFinite(x))return '—';if(x===0)return '0';const ax=Math.abs(x);
+ if(ax>=1e7||ax<1e-3){const e=Math.floor(Math.log10(ax));let m=x/Math.pow(10,e);let ms=String(+m.toPrecision(sig)).replace('.',',');const es=String(e).split('').map(c=>SUPM[c]).join('');if(ms==='1')return '10'+es;return ms+'·10'+es}
+ let r=+x.toPrecision(sig);let s=String(r);if(s.indexOf('e')>=0)s=r.toFixed(6).replace(/0+$/,'').replace(/\.$/,'');
+ if(Number.isInteger(r)&&Math.abs(r)>=10000)s=r.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+ return s.replace('.',',').replace('-','−')}
+function parseNum(s){s=String(s).trim().toLowerCase().replace(/\s+/g,'').replace(/−/g,'-');if(!s)return NaN;
+ s=s.replace(/(\d)[·×x*]10\^?(-?\d+)/,'$1e$2').replace(/(\d)\*10\*\*(-?\d+)/,'$1e$2');
+ s=s.replace(',','.');
+ if(!/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/.test(s))return NaN;return parseFloat(s)}
+function theme(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'}
+function initTabs(names){names.forEach((n,i)=>{const b=document.createElement('button');b.className='sec';b.textContent=n;b.onclick=()=>go(i);$('nav').appendChild(b)});
+ window.go=function(i){document.querySelectorAll('section.tab').forEach((s,k)=>s.classList.toggle('on',k==i));[...$('nav').children].forEach((b,k)=>{b.classList.toggle('on',k==i);b.classList.toggle('sec',k!=i)});window.scrollTo(0,0)};go(0)}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+/* ---- masala: namunaviy yechim ---- */
+function solHTML(p){let h='<div class="sol"><p><b>Berilgan:</b> '+p.g.map(esc).join(', ')+'</p><p><b>Topish kerak:</b> '+esc(p.f)+'</p><p><b>Yechish:</b></p>'+p.s.map(x=>'<p>'+esc(x)+'</p>').join('')+'<p class="ok">Javob: '+fmt(p.a)+' '+esc(p.u)+'</p></div>';return h}
+function renderWorked(id,list){const c=$(id);list.forEach((vs,i)=>{const p=vs[0];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(i+1)+'</span>'+esc(p.t)+'</h3>'+(p.h?'<p class="mut">Formula: <span class="fm">'+esc(p.h)+'</span></p>':'')+solHTML(p);c.appendChild(d)})}
+/* ---- masala: mashq (tekshiradigan) ---- */
+function makeProblem(host,vs,num,opts){opts=opts||{};let vi=opts.vi||0;const d=document.createElement('div');d.className='card';host.appendChild(d);
+ function draw(){const p=vs[vi%vs.length];d.innerHTML='<h3><span class="pn">'+num+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><div class="row"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" aria-label="Javob"> <button class="chk">Tekshirish</button>'+(p.h?'<button class="sec hint">💡 Formula</button>':'')+'<button class="sec shw">Yechimni ko‘rsat</button>'+(!opts.noNew&&vs.length>1?'<button class="sec nw">🔄 Yangi variant</button>':'')+'</div><div class="res"></div>';
+  const inp=d.querySelector('input'),res=d.querySelector('.res');
+  const chk=()=>{const x=parseNum(inp.value);if(isNaN(x)){res.innerHTML='<span class="bad">Raqam kiriting (masalan: 2,5 yoki 3·10^-6).</span>';return}
+   const ok=Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);
+   if(ok){res.innerHTML='<span class="ok">✔ To‘g‘ri! '+fmt(p.a)+' '+esc(p.u)+'</span>';if(opts.onDone)opts.onDone(true)}else{res.innerHTML='<span class="bad">✘ Noto‘g‘ri. Qayta urinib ko‘ring (formula yoki birliklarni tekshiring).</span>';if(opts.onDone)opts.onDone(false)}};
+  d.querySelector('.chk').onclick=chk;inp.onkeydown=e=>{if(e.key==='Enter')chk()};
+  const h=d.querySelector('.hint');if(h)h.onclick=()=>{res.innerHTML='<div class="hl">Formula: <span class="fm">'+esc(p.h)+'</span></div>'};
+  d.querySelector('.shw').onclick=()=>{res.innerHTML=solHTML(p)};
+  const nw=d.querySelector('.nw');if(nw)nw.onclick=()=>{vi++;draw()}}
+ draw();return d}
+function renderProblems(id,list){const c=$(id);list.forEach((vs,i)=>makeProblem(c,vs,i+1))}
+/* ---- test ---- */
+function renderQuiz(id,qs,title){const c=$(id);let order,score,done;
+ function start(){order=shuffle(qs.map((_,i)=>i));score=0;done=0;c.innerHTML='';
+  order.forEach((qi,n)=>{const q=qs[qi];const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+   const idx=shuffle(q.o.map((_,i)=>i));const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+   idx.forEach(oi=>{const b=document.createElement('button');b.className='opt';b.textContent=q.o[oi];b.onclick=()=>{if(d.dataset.done)return;d.dataset.done=1;done++;[...box.children].forEach((bb,k)=>{if(idx[k]===q.a)bb.classList.add('good')});
+     if(oi===q.a){score++;ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>'}else{b.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'</div>'}
+     upd()};box.appendChild(b)});c.appendChild(d)});
+  const f=document.createElement('div');f.className='card';f.innerHTML='<div class="big" id="'+id+'_sc">0 / '+qs.length+'</div><div class="meter"><i id="'+id+'_mt"></i></div><p id="'+id+'_ms" class="mut"></p><button class="sec" id="'+id+'_rs">↺ Qayta boshlash</button>';c.appendChild(f);$(id+'_rs').onclick=start}
+ function upd(){$(id+'_sc').textContent=score+' / '+qs.length;$(id+'_mt').style.width=(100*done/qs.length)+'%';if(done===qs.length){const p=score/qs.length;$(id+'_ms').textContent=p>=.86?'Ajoyib! Baho: 5':p>=.71?'Yaxshi. Baho: 4':p>=.55?'Qoniqarli. Baho: 3 — mavzuni takrorlang.':'Mavzuni qayta o‘qib chiqing va yana urinib ko‘ring.'}}
+ start()}
+
+initTabs(["Nazorat ishi"]);
+const CFG={"mcq": [{"q": "Magnit maydon kuch chiziqlari qanday xususiyatga ega?", "o": ["Yopiq chiziqlar", "Musbat zaryaddan chiqadi, manfiyda tugaydi", "To‘g‘ri chiziq", "Bir-birini kesadi"], "a": 0, "e": "Magnit chiziqlari tashqarida N dan S ga, magnit ichida S dan N ga yo‘nalgan yopiq chiziqlardir.", "k": "magnit"}, {"q": "Magnit induksiya formulasi (o‘tkazgich maydonga tik):", "o": ["B = F·I·l", "B = I·l / F", "B = F / (I·l)", "B = F / I"], "a": 2, "e": "Amper kuchi F = B·I·l dan.", "k": "parametr"}, {"q": "Magnit og‘ish (deklinatsiya) nima?", "o": ["Strelka og‘irligi", "Tok kuchi", "Yer radiusi", "Magnit va geografik meridianlar orasidagi burchak"], "a": 3, "e": "Magnit va geografik qutblar mos tushmaydi.", "k": "yer"}, {"q": "Tok yo‘nalishi o‘zgartirilsa, uning magnit maydoni...", "o": ["qarama-qarshi yo‘nalishga o‘zgaradi", "o‘zgarmaydi", "yo‘qoladi", "ikki marta kuchayadi"], "a": 0, "e": "Maydon yo‘nalishi tok yo‘nalishiga bog‘liq.", "k": "tokmagnit"}, {"q": "Tokli o‘tkazgich magnit maydon chiziqlariga PARALLEL joylashgan bo‘lsa, unga ta’sir etuvchi kuch:", "o": ["eng katta", "B·I·l ga teng", "faqat yo‘nalishi o‘zgaradi", "nolga teng"], "a": 3, "e": "α = 0°, sin 0° = 0.", "k": "amper"}, {"q": "Magnit strelka (kompas) nimani ko‘rsatadi?", "o": ["Magnit maydon yo‘nalishini", "Elektr zaryadini", "Tok kuchini", "Harorat"], "a": 0, "e": "Strelkaning N qutbi shu nuqtada magnit maydon yo‘nalishini ko‘rsatadi.", "k": "magnit"}, {"q": "Magnit oqimi:", "o": ["Φ = B / S", "Φ = B + S", "Φ = B·S (tik holatda)", "Φ = I·U"], "a": 2, "e": "Φ ning birligi — veber (Wb).", "k": "parametr"}, {"q": "Yerning magnit maydoni nimadan himoya qiladi?", "o": ["Yomg‘irdan", "Zilziladan", "Quyosh shamoli va kosmik zaryadli zarralardan", "Tovushdan"], "a": 2, "e": "Maydon zaryadli zarralarni og‘dirib, tirik organizmlarni himoya qiladi.", "k": "yer"}, {"q": "G‘altak (solenoid)dan tok o‘tganda u...", "o": ["faqat bitta qutbli bo‘ladi", "doimiy magnit kabi ikki qutbli bo‘ladi", "magnit xossa ko‘rsatmaydi", "zaryadlanadi"], "a": 1, "e": "G‘altakning bir uchi N, ikkinchisi S qutb bo‘ladi (parma qoidasi).", "k": "tokmagnit"}, {"q": "Tok yo‘nalishi teskari o‘zgartirilsa, Amper kuchi...", "o": ["o‘zgarmaydi", "nolga teng bo‘ladi", "2 marta ortadi", "teskari yo‘nalishda bo‘ladi"], "a": 3, "e": "Yo‘nalish tok yo‘nalishiga bog‘liq.", "k": "amper"}, {"q": "Quyidagilardan qaysi biri magnitga kuchli tortiladi?", "o": ["Mis", "Temir", "Shisha", "Alyuminiy folga"], "a": 1, "e": "Temir, nikel, kobalt ferromagnetiklar hisoblanadi.", "k": "magnit"}, {"q": "Magnit maydon kuch chiziqlari zich joylashgan joyda maydon...", "o": ["kuchsizroq bo‘ladi", "nolga teng", "kuchliroq bo‘ladi", "o‘zgarmaydi"], "a": 2, "e": "Chiziqlar zichligi B ning kattaligiga mos keladi.", "k": "parametr"}, {"q": "Qutb shu’lasi nima bilan bog‘liq?", "o": ["Muzlarning erishi bilan", "Chaqmoq bilan", "Vulqonlar bilan", "Quyosh zarralarining Yer magnit maydonida qutblar tomon harakati bilan"], "a": 3, "e": "Zarralar atmosfera gazlarini ionlab, yorug‘lik chiqaradi.", "k": "yer"}, {"q": "Parma (o‘ng qo‘l) qoidasiga ko‘ra, bosh barmoq tok bo‘ylab yo‘naltirilsa, to‘rt barmoq nimani ko‘rsatadi?", "o": ["Kuch yo‘nalishini", "Zaryad ishorasini", "Magnit maydon chiziqlari yo‘nalishini", "Quvvatni"], "a": 2, "e": "To‘g‘ri tok uchun shunday.", "k": "tokmagnit"}, {"q": "Induksiyasi 0,5 T maydonda tik joylashgan 0,2 m o‘tkazgichdan 4 A tok o‘tmoqda. F = ?", "o": ["0,04 N", "4 N", "0,4 N", "0,25 N"], "a": 2, "e": "F = B·I·l = 0,5 · 4 · 0,2 = 0,4 N.", "k": "amper"}], "probs": [[{"t": "Magnit induksiyasi 1,5 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,4 m o‘tkazgichdan 3 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 1,5 T", "I = 3 A", "l = 0,4 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 1,5 · 3 · 0,4 = 1,8 N"], "a": 1.8, "u": "N", "h": "F = B·I·l", "tol": 0.02}, {"t": "Magnit induksiyasi 0,8 T bo‘lgan bir jinsli maydonga maydon chiziqlariga tik joylashgan, uzunligi 0,25 m o‘tkazgichdan 5 A tok o‘tmoqda. O‘tkazgichga ta’sir qiluvchi Amper kuchi qancha?", "g": ["B = 0,8 T", "I = 5 A", "l = 0,25 m"], "f": "F = ? (N)", "s": ["O‘tkazgich maydonga tik (α = 90°, sin 90° = 1): F = B·I·l", "F = 0,8 · 5 · 0,25 = 1 N"], "a": 1.0, "u": "N", "h": "F = B·I·l", "tol": 0.02}], [{"t": "Maydonga tik joylashgan, uzunligi 0,5 m o‘tkazgichdan 3 A tok o‘tganda unga 0,9 N kuch ta’sir qildi. Magnit induksiya qancha?", "g": ["F = 0,9 N", "I = 3 A", "l = 0,5 m"], "f": "B = ? (T)", "s": ["F = B·I·l  ⇒  B = F / (I·l)", "B = 0,9 / (3 · 0,5) = 0,6 T"], "a": 0.6, "u": "T", "h": "B = F / (I·l)", "tol": 0.02}, {"t": "Maydonga tik joylashgan, uzunligi 0,5 m o‘tkazgichdan 2 A tok o‘tganda unga 0,4 N kuch ta’sir qildi. Magnit induksiya qancha?", "g": ["F = 0,4 N", "I = 2 A", "l = 0,5 m"], "f": "B = ? (T)", "s": ["F = B·I·l  ⇒  B = F / (I·l)", "B = 0,4 / (2 · 0,5) = 0,4 T"], "a": 0.4, "u": "T", "h": "B = F / (I·l)", "tol": 0.02}], [{"t": "Induksiyasi 0,5 T maydonda uzunligi 0,5 m o‘tkazgichdan 8 A tok o‘tmoqda. O‘tkazgich maydon chiziqlari bilan 90° burchak hosil qiladi. Amper kuchi qancha?", "g": ["B = 0,5 T", "I = 8 A", "l = 0,5 m", "α = 90°, sin 90° = 1"], "f": "F = ? (N)", "s": ["F = B·I·l·sin α", "F = 0,5 · 8 · 0,5 · 1 = 2 N"], "a": 2.0, "u": "N", "h": "F = B·I·l·sin α", "tol": 0.02}, {"t": "Induksiyasi 0,6 T maydonda uzunligi 0,4 m o‘tkazgichdan 5 A tok o‘tmoqda. O‘tkazgich maydon chiziqlari bilan 30° burchak hosil qiladi. Amper kuchi qancha?", "g": ["B = 0,6 T", "I = 5 A", "l = 0,4 m", "α = 30°, sin 30° = 0,5"], "f": "F = ? (N)", "s": ["F = B·I·l·sin α", "F = 0,6 · 5 · 0,4 · 0,5 = 0,6 N"], "a": 0.6, "u": "N", "h": "F = B·I·l·sin α", "tol": 0.02}], [{"t": "Induksiyasi 2 T bo‘lgan bir jinsli maydonga yuzi 0,003 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 2 T", "S = 0,003 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 2 · 0,003 = 0,006 Vb = 6 mVb"], "a": 6.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}, {"t": "Induksiyasi 0,8 T bo‘lgan bir jinsli maydonga yuzi 0,05 m² bo‘lgan ramka maydon chiziqlariga tik joylashtirilgan. Ramkani kesib o‘tuvchi magnit oqimi necha mVb (milliveber)?", "g": ["B = 0,8 T", "S = 0,05 m²"], "f": "Φ = ? (mVb)", "s": ["Ramka maydonga tik: Φ = B·S", "Φ = 0,8 · 0,05 = 0,04 Vb = 40 mVb"], "a": 40.0, "u": "mVb", "h": "Φ = B·S", "tol": 0.02}]], "pk": ["J1", "J2", "J5", "J7"], "mins": 30};const PTAG={"A1": "zaryad", "A2": "zaryad", "A3": "kulon", "A4": "kulon", "A5": "kulon", "A6": "kulon", "A7": "maydon", "A7b": "maydon", "A8": "maydon", "A9": "maydon", "A10": "maydon", "B1": "tokkuchi", "B2": "tokkuchi", "B3": "tokkuchi", "B4": "tokkuchi", "B7": "tokkuchi", "B5": "kuchlanish", "B6": "kuchlanish", "C1": "om", "C2": "om", "C3": "om", "C6": "om", "C4": "qarshilik", "C5": "qarshilik", "D1": "ketma", "D2": "ketma", "D3": "ketma", "D9": "ketma", "D4": "parallel", "D5": "parallel", "D6": "parallel", "D7": "parallel", "D8": "parallel", "E1": "sigim", "E2": "sigim", "E3": "sigim", "E4": "sigim", "E5": "sigim", "E7": "sigim", "E8": "sigim", "F1": "ish", "F4": "ish", "F9": "ish", "F2": "quvvat", "F3": "quvvat", "F5": "quvvat", "F6": "quvvat", "F7": "quvvat", "F8": "quvvat", "G1": "joul", "G2": "joul", "G3": "joul", "G4": "joul", "G5": "joul", "G6": "joul", "G7": "joul", "G8": "joul", "G9": "joul", "H1": "uy", "H2": "uy", "H3": "uy", "H4": "uy", "H6": "uy", "H5": "xavf", "I1": "elektroliz", "I2": "elektroliz", "I3": "elektroliz", "I4": "elektroliz", "I5": "elektroliz", "I6": "elektroliz", "I7": "elektroliz", "J1": "amper", "J2": "amper", "J3": "amper", "J4": "amper", "J5": "amper", "J7": "parametr", "J6": "lorens", "J8": "ramka", "K1": "dvigatel", "K2": "dvigatel", "K3": "dvigatel", "K4": "dvigatel"};
+const TAGINFO={"zaryad": [2, "Elektr zaryad"], "kulon": [3, "Kulon qonuni"], "maydon": [5, "Elektr maydon"], "taqsimlanish": [6, "O‘tkazgichlarda zaryadlarning taqsimlanishi"], "tabiat": [8, "Tabiatdagi elektr hodisalari"], "tok": [10, "Elektr toki, tok manbalari"], "kuchlanish": [12, "Kuchlanish"], "tokkuchi": [13, "Tok kuchi"], "qarshilik": [16, "Elektr qarshilik"], "reostat": [18, "Rezistor, reostat, potensiometr"], "om": [19, "Om qonuni"], "ketma": [23, "Ketma-ket ulash"], "parallel": [24, "Parallel ulash"], "sigim": [29, "Sig‘im, kondensatorlar"], "ish": [33, "Tokning ishi"], "quvvat": [34, "Tokning quvvati"], "joul": [37, "Joul–Lens qonuni"], "uy": [40, "Xonadon zanjirlari"], "xavf": [41, "Elektr xavfsizlik"], "metall": [44, "Metallarda tok"], "suyuq": [45, "Suyuqliklarda tok"], "elektroliz": [46, "Elektroliz, Faradey qonunlari"], "vakuum": [50, "Vakuumda tok"], "gaz": [52, "Gazlarda tok"], "razryad": [53, "Razryad turlari"], "magnit": [54, "Magnit maydon, doimiy magnit"], "parametr": [55, "Magnit maydon parametrlari"], "yer": [56, "Yerning magnit maydoni"], "tokmagnit": [57, "Tokning magnit maydoni"], "amper": [58, "Amper kuchi"], "ramka": [61, "Tokli ramka"], "lorens": [62, "Lorens kuchi"], "elektromagnit": [63, "Elektromagnit, rele"], "dvigatel": [65, "Elektr dvigateli"]};
+let mode='study',MQ=[],PQ=[],ans={},pans={},finished=false,t0=0,tick=null,vsel=3;
+function lessonOf(tag){const t=TAGINFO[tag];return t?t[0]+'-dars: '+t[1]:''}
+function build(){clearInterval(tick);finished=false;ans={};pans={};$('body').innerHTML='';$('res').innerHTML='';
+ MQ=shuffle(CFG.mcq.map((q,i)=>Object.assign({},q,{id:i})));
+ MQ.forEach(q=>{const idx=shuffle(q.o.map((_,i)=>i));q._idx=idx});
+ PQ=CFG.probs.map(vs=>vs[vsel%vs.length]);
+ $('mb1').className=mode=='study'?'':'sec';$('mb2').className=mode=='exam'?'':'sec';
+ $('tm').style.display=mode=='exam'?'block':'none';$('fin').style.display=mode=='exam'?'inline-block':'none';
+ const h=document.createElement('div');h.innerHTML='<h2>A bo‘lim. Test savollari ('+MQ.length+' ta, har biri 1 ball)</h2>';$('body').appendChild(h);
+ MQ.forEach((q,n)=>{const d=document.createElement('div');d.className='card';d.id='q'+n;d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(q.q)+'</h3>';
+  const box=document.createElement('div');d.appendChild(box);const ex=document.createElement('div');d.appendChild(ex);
+  q._idx.forEach((oi,k)=>{const o=document.createElement('div');o.className='opt';o.setAttribute('role','button');o.tabIndex=0;o.textContent=String.fromCharCode(65+k)+') '+q.o[oi];
+   const act=()=>{if(finished)return;if(mode=='study'){if(ans[n]!==undefined)return;ans[n]=oi;[...box.children].forEach((bb,j)=>{if(q._idx[j]===q.a)bb.classList.add('good')});
+     if(oi===q.a)ex.innerHTML='<div class="hl"><span class="ok">✔ To‘g‘ri.</span> '+esc(q.e)+'</div>';else{o.classList.add('wrong');ex.innerHTML='<div class="hl"><span class="bad">✘ Noto‘g‘ri.</span> '+esc(q.e)+'<br><span class="tg">Takrorlang: '+esc(lessonOf(q.k))+'</span></div>'}progress()}
+    else{ans[n]=oi;[...box.children].forEach((bb,j)=>bb.classList.toggle('sel',j===k))}};
+   o.onclick=act;o.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}};box.appendChild(o)});$('body').appendChild(d)});
+ const h2=document.createElement('div');h2.innerHTML='<h2>B bo‘lim. Masalalar ('+PQ.length+' ta, har biri 2 ball)</h2><p class="mut">Javobni son ko‘rinishida kiriting (masalan, 2,5 yoki 3·10^-6).</p>';$('body').appendChild(h2);
+ PQ.forEach((p,n)=>{if(mode=='study'){makeProblem($('body'),[p],n+1,{noNew:true,onDone:ok=>{if(ok)pans[n]=1;progress()}})}
+  else{const d=document.createElement('div');d.className='card';d.innerHTML='<h3><span class="pn">'+(n+1)+'</span>'+esc(p.t)+'</h3><p class="mut">Javob birligi: <b>'+esc(p.u)+'</b></p><input type="text" inputmode="decimal" autocomplete="off" placeholder="Javob" id="pa'+n+'"><div id="px'+n+'"></div>';$('body').appendChild(d)}});
+ if(mode=='exam'){const m=CFG.mins*60;t0=Date.now();tick=setInterval(()=>{const left=Math.max(0,m-Math.floor((Date.now()-t0)/1000));$('tm').textContent='⏱ '+String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0');if(left<=0)finish()},500)}
+ progress()}
+function progress(){if(mode=='study'){const a=Object.keys(ans).length,c=MQ.filter((q,n)=>ans[n]===q.a).length;$('pg').innerHTML='Test: <b>'+a+'/'+MQ.length+'</b> javob, to‘g‘ri <b>'+c+'</b> · Masalalar: to‘g‘ri <b>'+Object.keys(pans).length+'/'+PQ.length+'</b>'}else $('pg').textContent=finished?'Yakunlandi':'Javoblaringizni belgilang va «Yakunlash» ni bosing.'}
+function finish(){if(finished)return;finished=true;clearInterval(tick);let s=0,sp=0;const wrong={};
+ MQ.forEach((q,n)=>{const d=$('q'+n),box=d.children[1],ex=d.children[2];const ok=ans[n]===q.a;if(ok)s++;else wrong[q.k]=1;
+  [...box.children].forEach((bb,j)=>{bb.classList.remove('sel');if(q._idx[j]===q.a)bb.classList.add('good');else if(ans[n]===q._idx[j])bb.classList.add('wrong')});
+  ex.innerHTML='<div class="hl">'+(ok?'<span class="ok">✔ To‘g‘ri.</span> ':'<span class="bad">✘ '+(ans[n]===undefined?'Javob berilmadi.':'Noto‘g‘ri.')+'</span> ')+esc(q.e)+'</div>'});
+ PQ.forEach((p,n)=>{const inp=$('pa'+n);const x=parseNum(inp.value);const ok=!isNaN(x)&&Math.abs(x-p.a)<=p.tol*Math.abs(p.a)+(p.a===0?1e-9:0);if(ok)sp++;else wrong[PTAG[CFG.pk[n]]]=1;inp.disabled=true;
+  $('px'+n).innerHTML=(ok?'<p class="ok">✔ To‘g‘ri.</p>':'<p class="bad">✘ '+(isNaN(x)?'Javob berilmadi.':'Noto‘g‘ri.')+'</p>')+solHTML(p)});
+ const tot=MQ.length+2*PQ.length,got=s+2*sp,pc=Math.round(100*got/tot),g=pc>=86?5:pc>=71?4:pc>=55?3:2;const sec=Math.floor((Date.now()-t0)/1000);
+ const rev=Object.keys(wrong).map(lessonOf).filter(x=>x);
+ $('res').innerHTML='<div class="card"><h2>📊 Natija</h2><p class="big">'+got+' / '+tot+' ball · '+pc+' % · Baho: '+g+'</p><p>Test: '+s+'/'+MQ.length+' · Masalalar: '+sp+'/'+PQ.length+' · Sarflangan vaqt: '+Math.floor(sec/60)+' min '+sec%60+' s</p>'+
+  (rev.length?'<div class="hl"><b>Takrorlash tavsiyasi:</b><ul>'+rev.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>':'<p class="ok">Ajoyib! Hamma mavzu o‘zlashtirilgan.</p>')+'<p class="mut">Pastda har bir savol bo‘yicha to‘g‘ri javob va tushuntirish berilgan. «O‘rganish rejimi»da xatolar ustida ishlashingiz mumkin.</p></div>';
+ $('res').scrollIntoView();progress();$('fin').style.display='none'}
+$('mb1').onclick=()=>{mode='study';build()};$('mb2').onclick=()=>{mode='exam';vsel=vsel==3?4:3;build()};$('fin').onclick=()=>{if(confirm('Ishni yakunlaysizmi?'))finish()};
+$('rs').onclick=()=>{vsel=vsel==3?4:3;build()};$('pr').onclick=()=>{mode='exam';build();window.print()};
+build();
+
+</script></body></html>
