@@ -19,4 +19,4 @@ So‘ng http://localhost:8000/ manzilini oching. Hamma havola nisbiy. Asosiy dar
 `mavzu1.html`, `lab1.html` kabi eski manzillar yangi sahifalarga olib boradi. Avvalgi nashr git tarixida turadi.
 
 ## Litsenziya
-Mazmun CC BY-NC-SA 4.0 (`LICENSE`), kod MIT (`LICENSE-CODE`). Litsenziya va tuzuvchi nomini loyiha egasi tasdiqlashi kerak.
+Mazmun CC BY-NC-SA 4.0 (`LICENSE`), kod MIT (`LICENSE-CODE`). Elektron nashrni tuzuvchi: Meliqo‘ziyev D.J. Ikkalasini loyiha egasi 2026-12-22 da tasdiqlagan.
