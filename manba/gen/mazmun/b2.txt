@@ -1,0 +1,614 @@
+@2.1 elektronlar
+S Kalitni bossangiz, chiroq darhol yonadi. Elektronlar shuncha tez yugurarmikan?
+N elektr toki hosil bo'lishining ikki shartini aytaman
+N tartibsiz va tartibli harakatni farqlayman
+N tokning issiqlik, kimyoviy va magnit ta'sirini misolda ko'rsataman
+H Tok nima?|Zaryadli zarralarning *tartibli* harakati **elektr toki** deyiladi. Tok bo'lmaganda ham metalldagi elektronlar harakatda, lekin tartibsiz: umumiy siljish yo'q.
+F f2_1
+H Ikki shart|Tok uchun moddada erkin zaryadli zarralar va ularni bir tomonga suradigan elektr maydon kerak. **Tok manbai** maydonni doimo saqlab turadi. Zaryadlangan elektrometr sim orqali yerga ulansa, maydon tez yo'qoladi va tok to'xtaydi.
+H Nega chiroq darhol yonadi?|Elektronlar sekundiga millimetr ulushicha siljiydi. Elektr maydon esa sim bo'ylab yorug'lik tezligiga yaqin tezlikda tarqaladi va hamma elektronni deyarli bir vaqtda harakatga keltiradi.
+H Tokning ta'sirlari|Tokni uning ta'siridan bilamiz: *issiqlik* (dazmol), *kimyoviy* (metall qoplash), *magnit* (elektromagnit, dvigatel).
+R Maydon bor va yo'q @on=0,I=1 #on,I
+q Sim stol ustida yotibdi. Elektronlar harakatda, ammo tok yo'q. Nega?
+t Maydon ulanganda elektronlar... // birinchi marta harakatlana boshlaydi // tartibsiz harakatga umumiy siljish qo'shiladi* // to'xtab qoladi
+b "Maydon" ni yo'q holatida kuzating, keyin ulang.
+k Bir tomonga siljish qachon paydo bo'lishini yozing.
+e Tartibsiz harakatda kesimdan ikki tomonga teng zarra o'tadi, oqim nol. Maydon hammasini bir tomonga biroz suradi va tok paydo bo'ladi.
+x Tok bo'lmasa, elektronlar qotib turadi // Ular doim tartibsiz harakatda, faqat umumiy siljish yo'q.
+y Kesimdan 1 s da 1,6 C zaryad o'tdi. Nechta elektron o'tgan? // 1e19 ta // $1,6/1,6·10^{-19} = 10^{19}$.
+R Tok kuchi ortsa @on=1,I=0.5 #I
+q Kuchli va kuchsiz tokda elektronlar soni farq qiladimi yoki tezligimi?
+t Bitta simda tok 2 marta ortsa, elektronlarning o'rtacha siljish tezligi... // 2 marta ortadi* // o'zgarmaydi // kamayadi
+b Maydonni ulab, tokni 0,5 dan 2 A ga oshiring.
+k Siljish tezligi va kesimdan o'tgan elektronlar sonini yozing.
+e Erkin elektronlar soni simning moddasiga bog'liq va o'zgarmaydi. Shuning uchun ko'proq zaryad o'tishi uchun ular tezroq siljishi kerak.
+x Tok ortsa, simda yangi elektronlar paydo bo'ladi // Elektronlar soni o'sha-o'sha, siljishi tezlashadi.
+y Elektron 0,1 mm/s tezlikda siljiydi. 3 m simni necha soatda o'tadi? // 8.3 h // $3000/0,1 = 30 000 s ≈ 8,3$ soat.
+R Yo'nalishlar @on=1,I=1 #I,on
+q Sxemada tok "+" dan "–" ga ketadi. Elektronlar ham shundaymi?
+t Metallda elektronlar siljishi tok yo'nalishiga... // mos keladi // qarama-qarshi* // tik
+b Maydonni ulab, sariq (tok) va ko'k (elektron) strelkalarni kuzating.
+k Ikkala strelka yo'nalishini chizing.
+e Tok yo'nalishi musbat zarralar harakati bo'yicha qabul qilingan. Elektron manfiy, shuning uchun teskari tomonga siljiydi.
+x Tok yo'nalishi noto'g'ri, uni tuzatish kerak // Bu kelishuv, hisoblarga xalal bermaydi.
+y Tuzli suvda tokni qanday zarralar tashiydi? // - // Musbat va manfiy ionlar, ular qarama-qarshi tomonlarga harakatlanadi.
+U Modeldagi zarralar soni ko'z ilg'ashi uchun juda kamaytirilgan, tezligi esa oshirilgan. Haqiqiy simning 1 mm³ hajmida $10^{20}$ ga yaqin erkin elektron bor. // Modelda siljish 1000 marta tezlashtirilgan. Ekranda 0,1 m/s bo'lsa, haqiqiy tezlik qancha? // 0.0001 m/s // $0,1/1000 = 10^{-4} m/s$, ya'ni 0,1 mm/s.
+I Chiroq darhol yonadi, demak, elektronlar yorug'lik tezligida uchadi. // Maydon tez tarqaladi, elektronlar esa sekundiga millimetr ulushicha siljiydi. Suv to'la shlang ochilganda uchidan suv darhol oqishi bunga o'xshaydi.
+X Tok bo'lmasa, elektronlar harakatsiz // Ular tartibsiz harakatlanadi. Tok uchun tartibli siljish kerak.
+X Lampochka tokni "yeb" qo'yadi // Zaryadlar saqlanadi: lampochkaga qancha kirsa, shuncha chiqadi. Energiya boshqa turga aylanadi.
+X Shisha tayoqchani batareyaga ulasak, tok o'tadi // Maydon bor, lekin erkin zaryadli zarralar yo'q.
+T Tok bo'lishi uchun qaysi ikki shart kerak? // erkin zaryadli zarralar va elektr maydon // issiqlik va magnit // metall va suv // lampochka va kalit // Zarra ham, uni suradigan maydon ham zarur.
+T Fenda tokning qaysi ta'sirlari ishlatiladi? // issiqlik va magnit // kimyoviy va magnit // faqat issiqlik // faqat kimyoviy // Spiral qiziydi, dvigatel aylanadi.
+T Akkumulatorni zaryadlashda qaysi ta'sir asosiy? // kimyoviy // magnit // issiqlik // yorug'lik // Moddalar kimyoviy o'zgarib, energiya to'planadi.
+T Kesimdan ikki tomonga teng sonda elektron o'tmoqda. Tok kuchi qancha? // 0 // maksimal // elektronlar soniga teng // manfiy // Umumiy zaryad oqimi nolga teng.
+T Zaryadlangan elektrometr yerga ulandi. Nega tok tez to'xtaydi? // maydonni saqlab turadigan manba yo'q // sim kuyib ketadi // elektronlar yo'qoladi // yer tok o'tkazmaydi // Zaryad tugashi bilan maydon ham yo'qoladi.
+T Kalit ulanganda sim uchidagi lampochka nega darhol yonadi? // maydon sim bo'ylab juda tez tarqaladi // elektronlar kalitdan lampochkagacha uchib boradi // lampochkada zaxira tok bor // sim qisqa // Lampochkadagi elektronlar ham shu zahoti siljiy boshlaydi.
+T Elektron 0,2 mm/s tezlikda siljiydi. 1 minutda qancha yo'l bosadi? // 12 mm // 0,2 mm // 12 m // 3,3 mm // $0,2·60 = 12$.
+T O'xshatish: tok suv oqimi bo'lsa, nasos zanjirning qaysi qismiga mos? // tok manbaiga // kalitga // simga // lampochkaga // Manba oqimni uzluksiz saqlaydi.
+B Metallda tokni nima tashiydi? // Erkin elektronlar.
+B Tokning uch ta'sirini ayting. // Issiqlik, kimyoviy va magnit.
+B Elektron maydonga nisbatan qayoqqa siljiydi? // Maydon yo'nalishiga qarshi.
+A Uyda yangi chiroq o'rnatildi, kalit 8 m narida. Ukangiz: "Sim uzun, chiroq kechikib yonadi", dedi. Unga qanday tushuntirasiz? // Maydon 8 m ni sekundning yuz milliondan bir necha ulushida o'tadi, kechikish sezilmaydi. Elektronlar esa sim ichida oldindan bor.
+@2.2 zanjir
+S Fonarda batareya ham, lampochka ham butun. Nega u baribir yonmasligi mumkin?
+N tok manbaidagi energiya aylanishini tushuntiraman
+N elektr zanjir sxemasini o'qiyman va chizaman
+N zanjirdagi uzilish va qisqa tutashuvni topaman
+H Tok manbai|Manba zaryadlarni ajratib, ikki qutbga to'playdi. Bunga boshqa energiya sarflanadi: batareyada kimyoviy, quyosh panelida yorug'lik, elektrofor mashinada mexanik energiya.
+F f2_2
+H Galvanik element va akkumulator|Galvanik elementda moddalar tugasa, u yaroqsiz bo'ladi. Akkumulatordan teskari tok o'tkazilsa, moddalar tiklanadi va u qayta zaryadlanadi.
+H Elektr zanjir|Eng sodda zanjirda manba, iste'molchi, kalit va simlar bor. Tok faqat *berk* zanjirda oqadi. Lampochkani chetlab o'tadigan sim qisqa tutashuv hosil qiladi: lampochka o'chadi, manba qizib ketadi.
+F f2_3
+H Sxema|Zanjir shartli belgilar bilan chiziladi. Manba belgisida uzun ingichka chiziq "+", qisqa yo'g'on chiziq "–".
+F f2_4
+R Berk va ochiq zanjir @k=0,f=0,n=2 #k
+q Kalit "ochiq" degani tok o'tadi deganimi?
+t Kalit ochiq bo'lsa, lampochka... // yonadi // yonmaydi* // xira yonadi
+b Nosozlik yo'q holatda kalitni avval ochiq qoldiring, keyin ulang.
+k Lampochka va zarralar harakatini ikki holatda yozing.
+e Ochiq kalit zanjirni uzadi. Tok uchun manbaning bir qutbidan ikkinchisigacha uzluksiz yo'l kerak.
+x Bitta sim ham lampochkani yoqa oladi // Berk yo'l kerak: tok "+" qutbdan chiqib, "–" qutbga qaytadi.
+y Kalit qaysi simga qo'yilsa, bitta lampochkani o'chiradi? // - // Tarmoqlanmagan zanjirning istalgan joyiga: har qanday uzilish tokni to'xtatadi.
+R Nosozlikni topamiz @k=1,f=1,n=2 #f
+q Kalit ulangan, chiroq yonmayapti. Usta nimadan boshlaydi?
+t Sim uzilgan bo'lsa, zanjirdagi tok... // yarmiga tushadi // nolga teng* // ortadi
+b "Nosozlik" ro'yxatidan uzilgan simni, keyin qisqa tutashuvni tanlang.
+k Har bir holatda lampochka va batareya bilan nima bo'lishini yozing.
+e Uzilishda tok yo'q. Qisqa tutashuvda tok lampochkani chetlab o'tadi va juda katta bo'ladi.
+x Lampochka yonmasa, tok albatta yo'q // Qisqa tutashuvda lampochka o'chiq, ammo batareyadan katta tok o'tadi.
+y Batareya qizib, lampochka yonmayapti. Sababi nima? // - // Qisqa tutashuv: tok lampochkani chetlab o'tmoqda. Zanjirni darhol uzish kerak.
+R Elementlar soni @k=1,f=0,n=1 #n,k
+q Fonarga ikkinchi element qo'shilsa, nima o'zgaradi?
+t Ketma-ket elementlar ko'paysa, lampochka... // yorqinroq yonadi* // xiraroq yonadi // o'zgarmaydi
+b Elementlar sonini 1 dan 3 ga oshiring.
+k Batareya kuchlanishi va lampochka yorug'ligini yozing.
+e Ketma-ket ulangan elementlar kuchlanishi qo'shiladi: $U = n·1,5 V$. Tok ham ortadi.
+x Istalgancha element qo'ysa bo'ladi // Lampochka me'yordan katta tokda kuyib qoladi.
+y Batareyada to'rtta 1,5 V li element ketma-ket. Kuchlanish qancha? // 6 V // $4·1,5 = 6 V$.
+U Zanjirni tekshirishda faqat lampochkaga qarab xulosa chiqarilmaydi: kuygan lampochka ham yonmaydi. Kamida ikki mustaqil belgi kerak. // Uchta element 1,48 V, 1,52 V va 1,50 V ko'rsatdi. O'rtacha qiymatni toping. // 1.5 V // $(1,48 + 1,52 + 1,50)/3 = 1,50 V$.
+I Akkumulator va oddiy batareya bir xil, ikkalasini ham bemalol qayta zaryadlash mumkin. // Noto'g'ri. Bir marta ishlatiladigan elementni zaryadlash xavfli: u qizib yorilishi mumkin. Buyum ustidagi "qayta zaryadlanadi" belgisini tekshirish kerak.
+X Kalit ochiq bo'lsa, tok o'tadi // Elektrda "ochiq" zanjir uzilganini bildiradi.
+X Manba zaryad yaratadi // Manba bor zaryadlarni ajratib, harakatga keltiradi.
+X Qisqa tutashuv simning kalta ekanini bildiradi // Bu tok iste'molchini chetlab, juda kichik qarshilikdan o'tishidir.
+T Tok manbaidan tashqarida tok qaysi yo'nalishda deb qabul qilingan? // "+" qutbdan "–" qutbga // "–" qutbdan "+" qutbga // ikkala tomonga // yo'nalishi yo'q // Bu kelishuv sxemalarda ishlatiladi.
+T Quyosh panelida qaysi energiya elektr energiyaga aylanadi? // yorug'lik // kimyoviy // mexanik // issiqlik // Panel yorug'likni to'g'ridan-to'g'ri elektr energiyaga aylantiradi.
+T Sxemada manbaning uzun ingichka chizig'i nimani bildiradi? // musbat qutbni // manfiy qutbni // kalitni // simlar birikishini // Qisqa yo'g'on chiziq manfiy qutb.
+T Lampochkaga parallel ravishda yalang'och sim ulandi. Nima bo'ladi? // lampochka o'chadi, manba qiziydi // lampochka yorqinroq yonadi // hech narsa o'zgarmaydi // tok to'xtaydi // Tok qarshiligi kichik simdan o'tadi.
+T Akkumulatorning galvanik elementdan asosiy farqi nima? // qayta zaryadlanadi // qutblari yo'q // tok bermaydi // faqat suvda ishlaydi // Teskari tok moddalarni tiklaydi.
+T Zanjirda ikki lampochka bitta kalit bilan o'chishi kerak. Kalit qayerda turadi? // umumiy simda // faqat birinchi lampochka tarmog'ida // manba ichida // istalgan tarmoqda // Umumiy tok uzilsa, ikkalasi ham o'chadi.
+T Beshta 1,5 V li element ketma-ket. Kuchlanish qancha? // 7,5 V // 1,5 V // 0,3 V // 5 V // $5·1,5 = 7,5$.
+T Lampochka yonmayapti, batareya sovuq. Qaysi taxmin mosroq? // zanjir biror joyda uzilgan // qisqa tutashuv bor // batareya juda kuchli // tok me'yordan katta // Qisqa tutashuvda batareya qizib ketar edi.
+B Zanjirning to'rt asosiy qismi? // Manba, iste'molchi, kalit, ulovchi simlar.
+B Batareyani nega olovga tashlab bo'lmaydi? // U yorilib, zaharli modda chiqarishi va kuydirishi mumkin.
+B Sxema nima uchun kerak? // Zanjirni hammaga tushunarli belgilar bilan tez va aniq ko'rsatish uchun.
+A Pultga yangi batareya qo'yildi, lekin ishlamayapti. Tekshirish tartibini yozing. // Avval qutblar to'g'riligi, keyin kontaktlar tozaligi va tegib turishi, so'ng batareya kuchlanishi voltmetr bilan tekshiriladi. Bittadan o'zgartirib boriladi, aks holda sabab bilinmaydi.
+@2.3 kuchlanish
+S Barmoq batareya 1,5 V, rozetka 220 V. Bu sonlar bir kulon zaryad haqida nima deydi?
+N kuchlanishni ish va zaryad orqali tushuntiraman
+N $U = A/q$ formulasini uch ko'rinishda qo'llayman
+N voltmetrni to'g'ri ulab, ko'rsatishni o'qiyman
+H Kuchlanish|Zanjir qismidan 1 C zaryad o'tganda bajarilgan ish shu qismdagi **kuchlanishga** teng. Kuchlanish 12 V bo'lsa, har bir kulon 12 J ish bajaradi.
+H Birligi|1 V = 1 J/C. Kichik kuchlanish millivoltda (1 mV = 0,001 V), katta kuchlanish kilovoltda (1 kV = 1000 V) beriladi.
+H O'lchash|**Voltmetr** ikki nuqta orasidagi farqni ko'rsatadi, shuning uchun iste'molchiga *parallel* ulanadi. "+" qisqichi manbaning musbat qutbi tomonga qaraydi.
+F f2_5
+H Elementlarni ulash|Ketma-ket ulangan elementlar kuchlanishi qo'shiladi. Teskari qo'yilgan element boshqasini yo'qqa chiqaradi.
+R Elementlar qo'shilganda @n=1,t=0,q=10 #n
+q O'yinchoqqa nega to'rtta batareya kerak?
+t Elementlar soni 2 marta ortsa, kuchlanish... // 2 marta ortadi* // o'zgarmaydi // 4 marta ortadi
+b Teskari elementlar 0 da. Elementlar sonini 1 dan 6 gacha oshiring.
+k Voltmetr ko'rsatishlarini jadvalga yozing.
+e Har bir element zaryadning har kuloniga 1,5 J qo'shadi. Natija $U = 1,5·n$.
+x Batareya qancha katta bo'lsa, kuchlanishi shuncha katta // Bir turdagi katta va kichik element ham 1,5 V beradi. Kattasi ko'proq zaryad beradi.
+y Radio 9 V da ishlaydi. Nechta 1,5 V li element kerak? // 6 ta // $9/1,5 = 6$.
+R Teskari element @n=5,t=1,q=10 #t,n
+q Bitta batareya teskari qo'yildi. O'yinchoq butunlay to'xtaydimi?
+t 5 ta elementdan bittasi teskari bo'lsa, kuchlanish... // 6 V // 7,5 V // 4,5 V*
+b 5 ta elementda teskarilar sonini 0, 1, 2 qiling.
+k Har safar voltmetrni o'qing.
+e Teskari element o'zining 1,5 V ini ham bermaydi, yana 1,5 V ni yo'qqa chiqaradi: $4·1,5 – 1,5 = 4,5 V$.
+x Teskari element shunchaki ishlamaydi // U boshqa elementga qarshi ishlaydi, kuchlanish 3 V ga kamayadi.
+y 4 ta elementdan bittasi teskari. Kuchlanish qancha? // 3 V // $3·1,5 – 1,5 = 3 V$.
+R Kuchlanish va ish @n=4,t=0,q=10 #q,n
+q 6 V li batareyadan ko'proq zaryad o'tsa, kuchlanish ortadimi?
+t O'tgan zaryad 2 marta ortsa, ish... // o'zgarmaydi // 2 marta ortadi* // 2 marta kamayadi
+b Elementlar sonini saqlab, zaryadni 10 dan 40 C ga oshiring.
+k Ish va kuchlanishni yozib, $A/q$ nisbatni toping.
+e Ish $A = q·U$ bo'yicha ortadi, $A/q$ esa o'zgarmaydi. Kuchlanish aynan shu nisbat.
+x Kuchlanish katta bo'lsa, energiya ham albatta katta // Energiya o'tgan zaryadga ham bog'liq.
+y 40 C o'tganda 180 J ish bajarildi. Kuchlanish qancha? // 4.5 V // $180/40 = 4,5 V$.
+U Voltmetr bo'limi 0,2 V bo'lsa, o'qish xatosi odatda yarim bo'lim, ±0,1 V. Kichik kuchlanishga chegarasi yaqin asbob tanlanadi. // Voltmetr 1,4 V ni ±0,1 V xato bilan ko'rsatdi. Nisbiy xato necha foiz? // 7.1 % // $0,1/1,4·100% ≈ 7,1%$.
+I 9 V li batareya 1,5 V li elementdan 6 marta ko'p energiya saqlaydi. // Har doim emas. $A = q·U$: energiya beriladigan zaryadga ham bog'liq. Katta 1,5 V li element ko'proq zaryad berib, ko'proq energiya saqlashi mumkin.
+X Voltmetr ketma-ket ulanadi // Uning qarshiligi juda katta, ketma-ket ulansa, tokni deyarli to'xtatadi.
+X Kuchlanish sim ichida oqadi // Oqadigan narsa zaryad. Kuchlanish ikki nuqta orasidagi farqdir.
+X 35 kV = 35 000 000 V // 1 kV = 1000 V, demak, 35 kV = 35 000 V.
+T Kuchlanish 5 V. Bu nimani bildiradi? // har bir kulon zaryad 5 J ish bajaradi // 1 s da 5 C zaryad o'tadi // qarshilik 5 Ω // 5 C zaryad 1 J ish bajaradi // $U = A/q$.
+T 30 C zaryad 220 V ostida o'tdi. Ish qancha? // 6600 J // 7,3 J // 250 J // 660 J // $30·220 = 6600$.
+T Voltmetr lampochkaga qanday ulanadi? // parallel // ketma-ket // faqat kalit bilan // manba ichiga // U ikki nuqta orasidagi kuchlanishni o'lchaydi.
+T 0,25 V necha millivolt? // 250 // 25 // 2,5 // 0,00025 // $0,25·1000 = 250$.
+T 6 ta 1,5 V li elementdan 2 tasi teskari. Kuchlanish qancha? // 3 V // 6 V // 9 V // 4,5 V // $4·1,5 – 2·1,5 = 3$.
+T 12 V li akkumulator 2,4 kJ ish bajardi. Qancha zaryad o'tdi? // 200 C // 28,8 C // 0,005 C // 2000 C // $2400/12 = 200$.
+T 1,5 V ni o'lchash uchun qaysi asbob aniqroq? // chegarasi 2 V, bo'limi 0,1 V // chegarasi 15 V, bo'limi 1 V // chegarasi 300 V, bo'limi 10 V // chegarasi 1 V, bo'limi 0,02 V // Qiymat chegaradan oshmaydi va bo'limi kichik.
+T Bir xil kuchlanishda qaysi batareya ko'proq ish bajara oladi? // ko'proq zaryad bera oladigani // yengilrog'i // kichikrog'i // rangi yorqinrog'i // $A = q·U$.
+B Kuchlanishni nima bilan o'lchaymiz? // Voltmetr bilan, iste'molchiga parallel ulab.
+B 1 V nimaga teng? // 1 C zaryad 1 J ish bajargandagi kuchlanishga.
+B Teskari elementni qanday topamiz? // Voltmetr simlari yo'nalishini o'zgartirmay har birini o'lchaymiz, teskarisida ishora manfiy chiqadi.
+A Quvvat banki va telefon akkumulatorining ikkalasida ham 3,7 V yozilgan, sig'imi esa 10 000 va 4000 mA·soat. Safarga nega banki foydali? // Kuchlanish bir xil, lekin banki 2,5 marta ko'p zaryad beradi, demak, energiyasi ham 2,5 marta ko'p. Yo'qotishlar sababli telefonni amalda ikki martaga yaqin zaryadlaydi.
+@2.4 tok
+S Telefon akkumulatorida nega "mA·soat" yoziladi? Bu tokmi yoki zaryadmi?
+N tok kuchini $I = q/t$ formulasi bilan hisoblayman
+N mA·soat ni kulonga o'tkazaman
+N ampermetrni to'g'ri ulashni asoslayman
+H Tok kuchi|O'tkazgich kesimidan 1 sekundda o'tgan zaryad **tok kuchi** deyiladi. 1 A = 1 C/s. Vaqt sekundda, zaryad kulonda olinadi.
+H Zaryad va grafik|O'zgarmas tokda $q = I·t$. *I–t* grafigida zaryad chiziq ostidagi yuzaga teng. Tok bosqichma-bosqich o'zgarsa, yuzalar qo'shiladi.
+F w2_4b
+H O'lchash|**Ampermetr** iste'molchiga *ketma-ket* ulanadi, shunda hamma tok u orqali o'tadi. Uning qarshiligi juda kichik, shuning uchun manba qutblariga bevosita ulanmaydi.
+H Akkumulator sig'imi|mA·soat zaryad birligi: $1 mA·soat = 0,001 A·3600 s = 3,6 C$. 3000 mA·soat 10 800 C ga teng.
+R Tok ortsa @I=0.5,t=60 #I
+q Ingichka va keng ariqdan bir minutda bir xil suv o'tadimi? Zaryad-chi?
+t Bir xil vaqtda tok 2 marta ortsa, o'tgan zaryad... // 2 marta ortadi* // o'zgarmaydi // 2 marta kamayadi
+b Vaqtni 60 s da saqlab, tokni 0,5, 1 va 2 A qiling.
+k Zaryad va kesimdan o'tgan elektronlar sonini yozing.
+e $q = I·t$: vaqt o'zgarmasa, zaryad tokka to'g'ri proporsional.
+x Tok kuchi simdagi hamma zaryadni ko'rsatadi // U bir sekundda kesimdan o'tgan zaryadni ko'rsatadi.
+y Fonar lampochkasidan 0,3 A tok o'tadi. 60 s da qancha zaryad o'tadi? // 18 C // $0,3·60 = 18 C$.
+R Vaqt uzaysa @I=1,t=30 #t
+q Chiroq uzoqroq yonsa, tok kuchi ortadimi?
+t Vaqt 2 marta uzaysa, tok kuchi... // 2 marta ortadi // o'zgarmaydi* // 2 marta kamayadi
+b Tokni 1 A da saqlab, vaqtni 30 dan 120 s gacha oshiring.
+k Zaryad va $q/t$ nisbatni yozing.
+e Zaryad vaqt bilan ortadi, nisbat esa 1 A ligicha qoladi. *q–t* grafigi to'g'ri chiziq, qiyaligi tok kuchiga teng.
+x Vaqtni minutda qo'ysa ham bo'ladi // Amper sekundda aniqlangan: 1 minutni 60 s qilib yoziladi.
+y 2 minutda 600 C o'tdi. Tok kuchini toping. // 5 A // $600/120 = 5 A$.
+R Ampermetr joyi @I=0.4,t=60 #I
+q Lampochkadan oldin va keyin tok farq qiladimi?
+t Lampochkadan keyingi ampermetr... // kamroq ko'rsatadi // xuddi shuncha ko'rsatadi* // ko'proq ko'rsatadi
+b Modeldagi ikki ampermetrni kuzatib, tokni o'zgartiring.
+k Ikkala ko'rsatishni yonma-yon yozing.
+e Zaryad hech qayerda to'planib qolmaydi. Tarmoqlanmagan zanjirning hamma joyida tok bir xil.
+x Lampochka tokning bir qismini sarflaydi // Energiya sarflanadi, zaryad oqimi kamaymaydi.
+y 3000 mA·soat li akkumulator 50 mA tok bersa, necha soat ishlaydi? // 60 h // $3000/50 = 60$ soat.
+U Vaqt va zaryad xatolari tok kuchida qo'shiladi. Sekundomerni kalit bilan bir paytda bosish kerak. // $q = 18 C$ (±2%), $t = 60 s$ (±1%). Tok kuchining eng katta nisbiy xatosi necha foiz? // 3 % // $2 + 1 = 3%$.
+I 4000 mA·soat bu 4 A tok degani. // Bu zaryad: $4 A·3600 s = 14 400 C$. Tok qurilma qancha olishiga bog'liq: 0,2 A olinsa, 20 soatga yetadi.
+X Ampermetr parallel ulanadi // Qarshiligi juda kichik, parallel ulansa, qisqa tutashuv yuz beradi va asbob kuyadi.
+X Minut va soatni bemalol qo'ysa bo'ladi // Amper = kulon/sekund. 1 soat = 3600 s.
+X 2500 μA = 2,5 A // 1 mA = 1000 μA, demak, 2500 μA = 2,5 mA.
+T Simdan 2 minutda 36 C o'tdi. Tok kuchi qancha? // 0,3 A // 18 A // 72 A // 3 A // $36/120 = 0,3$.
+T 1 mA·soat necha kulon? // 3,6 // 3600 // 0,001 // 60 // $0,001·3600 = 3,6$.
+T Ampermetr zanjirga qanday ulanadi? // ketma-ket // parallel // manbaga bevosita // istalgancha // Hamma tok asbobdan o'tishi kerak.
+T *I–t* grafigi ostidagi yuza nimani beradi? // o'tgan zaryadni // kuchlanishni // qarshilikni // quvvatni // $q = I·t$ to'g'ri to'rtburchak yuzidir.
+T Tarmoqlanmagan zanjirda birinchi ampermetr 0,4 A. Ikkinchisi-chi? // 0,4 A // 0,2 A // 0,8 A // 0 // Tok hamma joyda bir xil.
+T 1,6 A tokda kesimdan 1 s da nechta elektron o'tadi? // $10^{19}$ // $1,6·10^{19}$ // $10^{18}$ // $2,56·10^{-19}$ // $1,6/1,6·10^{-19} = 10^{19}$.
+T Tok 10 s davomida 2 A, keyin 5 s davomida 4 A bo'ldi. Zaryad qancha? // 40 C // 6 C // 90 C // 45 C // $20 + 20 = 40$.
+T Shu holda o'rtacha tok kuchi qancha? // taxminan 2,7 A // 3 A // 6 A // 2 A // $40/15 ≈ 2,7$, chunki vaqt oraliqlari teng emas.
+B 40 mA necha amper? // 0,04 A.
+B Ampermetrni batareyaga bevosita ulasa nima bo'ladi? // Juda katta tok o'tib, asbob va batareya shikastlanadi.
+B Akkumulator sig'imi nimani bildiradi? // U bera oladigan zaryadni.
+A Kutish holatida telefon 50 mA, video ko'rganda 500 mA oladi. Safarda qo'ng'iroq uchun zaryadni qanday tejaysiz? Hisob bilan ko'rsating. // 3000 mA·soat kutishda 60 soat, videoda 6 soat. 2 soat video 1000 mA·soat, ya'ni uchdan birini oladi. Videoni cheklash eng samarali.
+@2.5 qarshilik
+S Uzun uzaytirgich nega qiziydi, yo'g'on sim esa sovuq turadi?
+N qarshilik uzunlik, kesim yuzi va moddaga qanday bog'liqligini tushuntiraman
+N $R = ρ·l/S$ formulasi bilan hisoblayman
+N jadvaldan foydalanib sim moddasini tanlayman
+H Qarshilik nima?|Elektronlar siljiyotganda metall ionlari ularga to'sqinlik qiladi. Shu xossa **elektr qarshilik** bilan ifodalanadi, birligi om (Ω).
+H O'lchamlarga bog'liqlik|Sim qancha uzun bo'lsa, qarshilik shuncha katta. Kesim yuzi qancha katta bo'lsa, shuncha kichik. Diametr 2 marta ortsa, yuza 4 marta ortadi.
+F f2_6
+H Moddaga bog'liqlik|**Solishtirma qarshilik** ρ uzunligi 1 m, kesimi 1 m² bo'lgan sim qarshiligiga teng. Mis uchun $1,7·10^{-8}$, aluminiy uchun $2,8·10^{-8}$, nikelin uchun $4·10^{-7}$, nixrom uchun $1,1·10^{-6} Ω·m$.
+H Birliklar|Kesim yuzi ko'pincha mm² da beriladi: $1 mm² = 10^{-6} m²$. Hisobdan oldin albatta m² ga o'tkazing.
+R Uzunlik @m=2,l=2,S=0.5 #l
+q Uzaytirgich 2 marta uzun olinsa, qarshiligi qanday o'zgaradi?
+t Uzunlik 2 marta ortsa, R... // 2 marta ortadi* // 4 marta ortadi // o'zgarmaydi
+b Modda va kesimni saqlab, uzunlikni 2, 4 va 8 m qiling.
+k R qiymatlarini yozib, $R/l$ nisbatni toping.
+e Uzun simda elektronlar ko'proq ionga duch keladi. $R/l$ nisbat o'zgarmaydi.
+x Simning uzunligi muhim emas, u baribir metall // 200 m li mis simning qarshiligi 2 m linikidan 100 marta katta.
+y 4 m sim 3,2 Ω. Shu simning 10 metri necha om? // 8 Ω // $3,2/4·10 = 8 Ω$.
+R Yo'g'onlik @m=2,l=5,S=0.2 #S
+q Dazmol simi nega telefon simidan yo'g'on?
+t Kesim yuzi 3 marta ortsa, R... // 3 marta ortadi // 3 marta kamayadi* // 9 marta kamayadi
+b Uzunlikni 5 m da saqlab, kesimni 0,2 dan 0,6 mm² ga oshiring.
+k R va $R·S$ ko'paytmani yozing.
+e Yo'g'on simda elektronlar uchun yo'l keng. Qarshilik yuzaga teskari proporsional.
+x Diametr 2 marta ortsa, R 2 marta kamayadi // Yuza $2^2 = 4$ marta ortadi, R ham 4 marta kamayadi.
+y Simning diametri 2 marta oshirildi, avval 12 Ω edi. Yangi qarshilik qancha? // 3 Ω // $12/4 = 3 Ω$.
+R Modda @m=0,l=10,S=0.5 #m
+q Isitgich spiralini misdan yasasa bo'ladimi?
+t Bir xil o'lchamda qaysi simning qarshiligi eng katta? // mis // aluminiy // nixrom*
+b O'lchamlarni saqlab, moddani misdan nixromgacha almashtiring.
+k Har bir modda uchun R ni yozib, kichigidan kattasiga tartiblang.
+e Nixromning solishtirma qarshiligi misnikidan taxminan 65 marta katta, shuning uchun u kuchli qiziydi.
+x Qarshiligi katta modda yomon modda // Maqsadga bog'liq: simga mis, isitgichga nixrom kerak.
+y Uzunligi 200 m, kesimi 4 mm² mis simning qarshiligi qancha? // 0.85 Ω // $1,7·10^{-8}·200/4·10^{-6} = 0,85 Ω$.
+U Simning diametri shtangensirkul bilan o'lchanadi. Yuza diametr kvadratiga bog'liq, shuning uchun diametrdagi xato yuzada ikki baravar bo'ladi. // Diametr 3% xato bilan o'lchandi. Kesim yuzidagi xato taxminan necha foiz? // 6 % // $2·3 = 6%$.
+I Uzunligi 100 m, kesimi 1,7 mm² mis sim qarshiligi $1,7·10^{-8}·100/1,7 = 10^{-6} Ω$. // Kesim m² ga o'tkazilmagan. To'g'risi $1,7·10^{-8}·100/1,7·10^{-6} = 1 Ω$. 100 m sim uchun milliondan bir om juda kichik, shu ham shubha uyg'otishi kerak.
+X Yo'g'on simning qarshiligi katta // Kesim yuzi katta bo'lsa, qarshilik kichik.
+X 1 mm² = $10^{-3}$ m² // $(10^{-3} m)^2 = 10^{-6} m²$. Daraja ham kvadratga ko'tariladi.
+X Sim kesilsa, ρ ham o'zgaradi // ρ moddaning xossasi. Kesilganda faqat uzunlik va R o'zgaradi.
+T Uzunligi 3 marta, kesimi ham 3 marta orttirilgan simning qarshiligi qanday o'zgaradi? // o'zgarmaydi // 9 marta ortadi // 3 marta ortadi // 9 marta kamayadi // $3/3 = 1$.
+T 2,5 mm² necha m²? // $2,5·10^{-6}$ // $2,5·10^{-3}$ // $2,5·10^{-4}$ // $2,5·10^{6}$ // $1 mm² = 10^{-6} m²$.
+T Nixrom sim: 2 m, 0,1 mm². Qarshiligi qancha? // 22 Ω // 0,22 Ω // 2,2 Ω // 220 Ω // $1,1·10^{-6}·2/10^{-7} = 22$.
+T Sim ikki buklab o'raldi (uzunligi yarim, kesimi ikki baravar). Qarshilik? // 4 marta kamayadi // 2 marta kamayadi // o'zgarmaydi // 4 marta ortadi // $(1/2)/2 = 1/4$.
+T Uzatish liniyasiga nega ko'pincha aluminiy olinadi? // yengil va arzon // qarshiligi misnikidan kichik // erimaydi // magnitga tortiladi // Zichligi misnikidan 3 marta kichik.
+T Solishtirma qarshilik nimaga bog'liq? // moddaga // simning uzunligiga // kesim yuziga // tok kuchiga // U moddani tavsiflaydi.
+T *R–l* grafigi qanday? // koordinata boshidan o'tuvchi to'g'ri chiziq // gorizontal chiziq // tushuvchi egri chiziq // aylana // $R$ uzunlikka to'g'ri proporsional.
+T Noma'lum sim: 4 m, 0,5 mm², 3,2 Ω. Bu qaysi modda? // nikelin // mis // aluminiy // nixrom // $ρ = 3,2·5·10^{-7}/4 = 4·10^{-7}$.
+B Uzaytirgich uzun bo'lsa, nega qiziydi? // Qarshiligi katta, unda ko'proq energiya issiqlikka aylanadi.
+B Isitgich uchun qaysi modda? // Nixrom: solishtirma qarshiligi katta, erishi va oksidlanishi qiyin.
+B Qarshilikning birligi? // Om (Ω).
+A Hovlidagi nasos uchun 50 m sim kerak. Do'konda kesimi 0,75 va 2,5 mm² mis sim bor. Qaysi birini olasiz? // 2,5 mm²: qarshiligi 3,3 marta kichik, kam qiziydi va kuchlanish kam yo'qoladi. Qimmatroq bo'lsa ham xavfsiz. O'rnatishni elektrik bajaradi.
+@2.6 reostat
+S Kinoteatrda chiroqlar asta-sekin so'nadi. Buni qaysi asbob bajaradi?
+N rezistor, reostat va potensiometrni vazifasiga qarab farqlayman
+N reostatning ulangan qismi qarshiligini topaman
+N tok va kuchlanishni rostlash sxemasini o'qiyman
+H Rezistor|**Rezistor** ma'lum qarshilikka ega asbob. U tokni kerakli qiymatda ushlab turadi. Qarshiligi rangli halqalar yoki yozuv bilan ko'rsatiladi.
+H Reostat|**Reostat** surgichli sim g'altak. Surgich tok o'tadigan sim uzunligini, demak, qarshilikni o'zgartiradi. U zanjirga ketma-ket ulanadi.
+F f2_7
+H Potensiometr|**Potensiometr** manba kuchlanishining kerakli qismini olib beradi. Uning ikki cheti manbaga, surgichi esa iste'molchiga ulanadi. Ovoz balandligi murvati shunga misol.
+H Xavfsiz boshlash|Zanjirni ulashdan oldin surgichni eng katta qarshilikka qo'ying. Shunda boshida katta tok o'tmaydi.
+R Surgich va tok @x=100,mode=0 #x
+q Surgich surilganda chiroq nega yorishadi yoki xiralashadi?
+t Ulangan qism qisqarsa, tok kuchi... // ortadi* // kamayadi // o'zgarmaydi
+b Reostat rejimida surgichni 100% dan 0% ga suring.
+k Ulangan qarshilik, tok va yorug'likni yozing.
+e Ulangan sim qisqarsa, qarshilik kamayadi va tok ortadi.
+x Surgich o'ngga surilsa, qarshilik doim ortadi // Muhimi tok o'tayotgan qismning uzunligi. Ulanish tomoni almashsa, natija teskari bo'ladi.
+y To'liq qarshiligi 40 Ω reostatning to'rtdan bir qismi ulangan. Qarshilik qancha? // 10 Ω // $40/4 = 10 Ω$.
+R Potensiometr @x=50,mode=1 #x
+q Kuchlanishning faqat bir qismini olsa bo'ladimi?
+t Surgich o'rtada bo'lsa, 12 V dan qancha olinadi? // 12 V // 6 V* // 3 V
+b Rejimni potensiometrga o'tkazib, surgichni 25, 50 va 100% ga qo'ying.
+k Chiqish kuchlanishini voltmetrdan o'qing.
+e Kuchlanish sim bo'ylab tekis taqsimlanadi. Surgich pastki uchdan qancha uzoq bo'lsa, shuncha katta qismi olinadi.
+x Potensiometr kuchlanishni oshiradi // U manbadagidan ortig'ini bera olmaydi, faqat qismini oladi.
+y Surgich 1/3 qismida, manba 12 V. Olinadigan kuchlanish qancha? // 4 V // $12/3 = 4 V$.
+R Qaysi rejim kerak @x=30,mode=0 #mode,x
+q Bir xil asbobni ikki xil ulasa, vazifasi o'zgaradimi?
+t Lampochkani noldan boshlab yoqish uchun qaysi biri qulay? // reostat // potensiometr* // oddiy rezistor
+b Ikkala rejimda surgichni 0% va 100% ga olib boring.
+k Qaysi rejimda kuchlanish nolgacha tushishini yozing.
+e Reostat tokni kamaytiradi, lekin nolga tushirmaydi. Potensiometr kuchlanishni 0 dan to'liq qiymatgacha beradi.
+x Rezistor bilan ham ravon rostlasa bo'ladi // Rezistorning qarshiligi o'zgarmas, rostlash uchun reostat yoki potensiometr kerak.
+y 20 cm li g'altakning 5 cm qismi ulangan, to'liq qarshilik 40 Ω. Ulangan qism qancha? // 10 Ω // $40·5/20 = 10 Ω$.
+U Surgich holati chizg'ich bilan ±2 mm aniqlikda o'qiladi. 20 cm li g'altakda bu 1%. // 40 Ω li reostatda holat xatosi 1%. Qarshilikdagi xato necha om? // 0.4 Ω // $40·0,01 = 0,4 Ω$.
+I Reostatni ulashdan oldin surgichni eng kichik qarshilikka qo'yish kerak, shunda chiroq yaxshi yonadi. // Xavfli maslahat. Boshida eng katta qarshilik qo'yiladi, aks holda katta tok lampochkani kuydirishi mumkin.
+X Reostat iste'molchiga parallel ulanadi // Tokni rostlash uchun u ketma-ket ulanadi.
+X Surgich elektr energiya ishlab chiqaradi // U faqat ulangan sim uzunligini o'zgartiradi.
+X Rezistor va reostat bir narsa // Rezistor qarshiligi o'zgarmas, reostatniki o'zgaradi.
+T Ovoz balandligi murvati qaysi asbobga misol? // potensiometr // saqlagich // ampermetr // kondensator // U signal kuchlanishining qismini oladi.
+T 60 Ω li reostatning uchdan ikki qismi ulangan. Qarshilik? // 40 Ω // 20 Ω // 60 Ω // 90 Ω // $60·2/3 = 40$.
+T Surgich surilib, ulangan sim qisqardi. Lampochka qanday yonadi? // yorqinroq // xiraroq // o'zgarishsiz // o'chadi // Qarshilik kamayib, tok ortdi.
+T Reostat simi uchun nega mis olinmaydi? // solishtirma qarshiligi juda kichik, sim juda uzun bo'lardi // mis tok o'tkazmaydi // mis magnitlanadi // mis juda yengil // 40 Ω uchun yuzlab metr mis kerak bo'lar edi.
+T Zanjir ulanayotganda surgich qayerda turishi kerak? // eng katta qarshilikda // eng kichik qarshilikda // o'rtada // farqi yo'q // Boshlang'ich tok kichik bo'ladi.
+T Manba 9 V, potensiometr surgichi 2/3 qismida. Chiqish kuchlanishi? // 6 V // 3 V // 9 V // 13,5 V // $9·2/3 = 6$.
+T Tokni ma'lum qiymatda ushlash uchun qaysi biri yetarli? // rezistor // reostat // kalit // voltmetr // Uning qarshiligi o'zgarmas.
+T Surgich o'ngga surildi, tok kamaydi. Bundan nima kelib chiqadi? // tok g'altakning chap uchidan kirib, surgichdan chiqmoqda // manba tugagan // reostat buzilgan // tok o'ng uchdan kirmoqda // O'ngga surilganda ulangan qism uzaygan.
+B Reostat zanjirga qanday ulanadi? // Ketma-ket.
+B Potensiometr nimani rostlaydi? // Kuchlanishni.
+B Rezistorning vazifasi? // Tokni ma'lum qiymatda cheklash.
+A Yotoqxona chirog'ining yorug'ligini kamaytirish uchun reostat yoki elektron rostlagich tanlash kerak. Qaysi biri tejamli? // Elektron rostlagich. Reostatda energiyaning bir qismi behuda issiqlikka aylanadi va u qiziydi. Tarmoq ulanishini elektrik bajaradi.
+@2.7 om
+S Batareya 6 V, rezistor 12 Ω. O'lchamasdan turib tok kuchini aytib bo'ladimi?
+N Om qonunini uch ko'rinishda qo'llayman
+N $I(U)$ grafigidan qarshilikni topaman
+N qarshilik kuchlanishga bog'liq emasligini dalillayman
+H Tajriba|Rezistorning qarshiligini o'zgartirmay, kuchlanishni oshiramiz. Kuchlanish 2 marta ortsa, tok ham 2 marta ortadi. Kuchlanishni saqlab, qarshilikni 2 marta oshirsak, tok 2 marta kamayadi.
+H Om qonuni|O'tkazgichdagi tok kuchi uchlaridagi kuchlanishga to'g'ri, qarshilikka teskari proporsional. Qonun harorati o'zgarmagan metall o'tkazgich uchun aniq bajariladi.
+F f2_8
+H Grafik|Gorizontal o'qda *U*, vertikal o'qda *I* bo'lsa, grafik koordinata boshidan o'tuvchi to'g'ri chiziq. Qiyaligi $1/R$: tik chiziqda qarshilik kichik.
+H Qarshilikni topish|$R = U/I$ qarshilikni *o'lchash* usuli. Kuchlanish ortsa, tok ham shuncha ortadi, nisbat o'zgarmaydi. Lampochkada tola qizigani uchun qarshilik ortadi va grafik egiladi.
+R Kuchlanish ortsa @U=6,R=12 #U
+q Kuchlanish 6 V dan 12 V ga oshirildi. Tok qanchaga yetadi?
+t U 2 marta ortsa, I... // 2 marta ortadi* // o'zgarmaydi // 4 marta ortadi
+b Qarshilikni 12 Ω da saqlab, kuchlanishni 0 dan 12 V gacha oshiring.
+k 3, 6, 9 va 12 V dagi tokni o'qib, grafik nuqtalarini belgilang.
+e Nuqtalar bitta to'g'ri chiziqda yotadi: tok kuchlanishga to'g'ri proporsional. 6 V da 0,5 A, 12 V da 1 A.
+x Kuchlanish ortsa, qarshilik ham ortadi // $U/I$ nisbat bir xil qoladi: $6/0,5 = 12$ va $12/1 = 12 Ω$.
+y Qarshiligi 55 Ω o'tkazgichdan 4 A o'tishi uchun qancha kuchlanish kerak? // 220 V // $4·55 = 220 V$.
+R Qarshilik ortsa @U=12,R=6 #R
+q Bir xil batareyaga kattaroq qarshilik ulansa, tok qanday o'zgaradi?
+t R 3 marta ortsa, I... // 3 marta ortadi // 3 marta kamayadi* // o'zgarmaydi
+b Kuchlanishni 12 V da saqlab, R ni 6, 12 va 24 Ω qiling.
+k Tok qiymatlarini va $I·R$ ko'paytmani yozing.
+e $I·R$ har safar 12 V ga teng: tok qarshilikka teskari proporsional.
+x Qarshilik ortsa, manba kuchlanishi kamayadi // Kuchlanishni manba belgilaydi, bu modelda u o'zgarmaydi.
+y 24 V va 8 Ω. Tok kuchini toping. // 3 A // $24/8 = 3 A$.
+R Grafikdan qarshilik @U=10,R=20 #R,U
+q Ikki o'tkazgich grafigi berilgan. Qaysi birining qarshiligi katta?
+t *I(U)* grafigi yotiqroq bo'lsa, qarshilik... // kichikroq // kattaroq* // bir xil
+b R ni 5 Ω, keyin 20 Ω qilib, U ni 10 V da saqlang.
+k Ikkala chiziqning qiyaligini solishtiring.
+e Yotiq chiziqda bir xil kuchlanishga kichik tok mos keladi, demak, qarshilik katta. Qiyalik $1/R$.
+x Tik chiziq katta qarshilikni bildiradi // O'qlar almashsa shunday bo'lardi. Bu yerda vertikal o'qda tok turibdi.
+y Grafikda 10 V ga 0,5 A mos keladi. Qarshilik qancha? // 20 Ω // $10/0,5 = 20 Ω$.
+U Bitta o'lchash o'rniga bir necha nuqta olinib, ular yaqinidan to'g'ri chiziq o'tkaziladi. Chetda qolgan nuqta qayta o'lchanadi. // Uch o'lchashdan 11,8; 12,1 va 12,1 Ω chiqdi. O'rtacha qarshilikni toping. // 12 Ω // $(11,8 + 12,1 + 12,1)/3 = 12,0 Ω$.
+I $R = U/I$, demak, kuchlanish 2 marta oshsa, qarshilik ham 2 marta oshadi. // Noto'g'ri. Kuchlanish oshganda tok ham 2 marta oshadi, nisbat o'zgarmaydi. Tekshirish: 6 V da 0,5 A, 12 V da 1 A, ikkalasida ham 12 Ω.
+X Tok qarshilikka to'g'ri proporsional // Teskari proporsional: qarshilik katta bo'lsa, tok kichik.
+X kΩ ni omga o'tkazish shart emas // 1,5 kΩ = 1500 Ω. O'tkazilmasa, tok 1000 marta katta chiqadi.
+X Om qonuni lampochkada bajarilmaydi, demak, u noto'g'ri // Tola qizib, qarshiligi o'zgaradi. Har bir harorat uchun $I = U/R$ bajariladi.
+T 9 V va 45 Ω. Tok kuchi qancha? // 0,2 A // 5 A // 405 A // 0,02 A // $9/45 = 0,2$.
+T 3 V, 1,5 kΩ. Tok kuchi? // 2 mA // 2 A // 0,5 mA // 4,5 A // $3/1500 = 0,002 A$.
+T *I(U)* grafigining qiyaligi nimaga teng? // $1/R$ // $R$ // $U$ // $I·R$ // $I = U·(1/R)$.
+T Rezistorda 220 V va 0,5 A. Qarshiligi? // 440 Ω // 110 Ω // 220 Ω // 44 Ω // $220/0,5 = 440$.
+T Kuchlanish 3 marta oshirildi, tok ham 3 marta oshdi. Qarshilik? // o'zgarmadi // 3 marta ortdi // 9 marta ortdi // 3 marta kamaydi // $U/I$ nisbat saqlandi.
+T Jadval: 2 V – 0,13 A; 4 V – 0,27 A; 8 V – 0,45 A. Qaysi natija shubhali? // 8 V dagisi // 2 V dagisi // 4 V dagisi // hammasi to'g'ri // 15 Ω bo'yicha 8 V da 0,53 A bo'lishi kerak.
+T Uzunligi 100 m, kesimi 1,7 mm² mis simga 5 V berildi. Tok? // 5 A // 0,05 A // 500 A // 1 A // $R = 1 Ω$, $I = 5 A$.
+T Tokni 2 marta kamaytirishning qaysi yo'li to'g'ri? // qarshilikni 2 marta oshirish // qarshilikni 2 marta kamaytirish // kuchlanishni 2 marta oshirish // ikkalasini 2 marta oshirish // $I = U/R$.
+B Om qonunini so'z bilan ayting. // Tok kuchi kuchlanishga to'g'ri, qarshilikka teskari proporsional.
+B 6 V, 12 Ω: tok qancha? // 0,5 A yoki 500 mA.
+B Qarshilik kuchlanishga bog'liqmi? // Harorat o'zgarmasa, yo'q.
+A Telefon zaryadlagichi 5 V, 2 A deb yozilgan. Ukangiz shu simga 5 V li, qarshiligi 1 Ω bo'lgan isitgich ulamoqchi. Ruxsat berasizmi? // Yo'q. Tok $5/1 = 5 A$ bo'ladi, bu 2 A dan 2,5 marta ko'p. Zaryadlagich o'chadi yoki qizib ketadi.
+@2.8 ketma
+S Eski archa shodasida bitta chiroq kuysa, nega hammasi o'chadi?
+N ketma-ket zanjirdagi tok, kuchlanish va qarshilikni topaman
+N katta qarshilikka katta kuchlanish tushishini tushuntiraman
+N iste'molchini himoya qiladigan rezistorni tanlayman
+H Bitta yo'l|Ketma-ket ulashda iste'molchilar birin-ketin turadi. Tok uchun faqat bitta yo'l bor, shuning uchun hammasidan bir xil tok o'tadi.
+F f2_9
+H Kuchlanish bo'linadi|Manba kuchlanishi iste'molchilardagi kuchlanishlar yig'indisiga teng. Tok bir xil bo'lgani uchun qarshiligi katta iste'molchiga kattaroq kuchlanish tushadi.
+H Umumiy qarshilik|Qarshiliklar qo'shiladi: $R = R_1 + R_2$. Umumiy qarshilik har biridan katta.
+H Qo'llanishi|Lampochka yoki LED ni katta kuchlanishli manbaga ulash uchun ketma-ket rezistor qo'yiladi: ortiqcha kuchlanish rezistorga tushadi. Kamchiligi: bittasi uzilsa, hammasi o'chadi.
+R Tok hamma joyda bir xil @U=12,R1=4,R2=8 #R1
+q Birinchi rezistordan keyin tok kamayib qoladimi?
+t Ikkinchi rezistordagi tok birinchisidagiga nisbatan... // kichik // teng* // katta
+b $R_1$ ni 4 dan 16 Ω gacha oshiring.
+k Tok va ikkala voltmetrni yozing.
+e Zaryad zanjirda to'planmaydi, demak, tok bir xil. $R_1$ ortsa, umumiy qarshilik ortib, tok hamma joyda birga kamayadi.
+x Tokning bir qismi birinchi rezistorda qoladi // Kamayadigan narsa energiya, tok emas.
+y 4 Ω va 8 Ω ketma-ket, 12 V. Tok kuchi qancha? // 1 A // $12/(4 + 8) = 1 A$.
+R Kuchlanish qanday bo'linadi @U=12,R1=4,R2=8 #R2,U
+q 12 V ikki rezistorga teng bo'linadimi?
+t $R_2 = 2R_1$ bo'lsa, $U_2$... // $U_1$ ga teng // $U_1$ dan 2 marta katta* // $U_1$ dan 2 marta kichik
+b $R_1 = 4 Ω$ da qoldirib, $R_2$ ni 4, 8 va 20 Ω qiling.
+k $U_1$, $U_2$ va yig'indisini yozing.
+e Tok bir xil, $U = I·R$. Shuning uchun kuchlanishlar qarshiliklar nisbatida bo'linadi, yig'indisi doim 12 V.
+x Manbaga yaqin rezistor ko'proq kuchlanish oladi // Joyi emas, qarshiligi muhim.
+y 6 Ω va 12 Ω ketma-ket, 9 V. 12 Ω dagi kuchlanish qancha? // 6 V // $I = 0,5 A$, $U_2 = 0,5·12 = 6 V$.
+R Himoya rezistori @U=6,R1=10,R2=2 #R2
+q 2,5 V li lampochkani 6 V li batareyaga ulasa bo'ladimi?
+t Ketma-ket qarshilik oshsa, lampochkadagi kuchlanish... // ortadi // kamayadi* // o'zgarmaydi
+b $R_1$ (lampochka) 10 Ω. $R_2$ ni lampochkada 2,5 V qolguncha oshiring.
+k $R_2$ ning kerakli qiymatini yozing.
+e Lampochkada 2,5 V va 0,25 A. Qolgan 3,5 V rezistorga tushadi: $R_2 = 3,5/0,25 = 14 Ω$.
+x Rezistor lampochkadan keyin qo'yilsa, himoya qilmaydi // Tok bir xil, shuning uchun oldin yoki keyin turishi farq qilmaydi.
+y 4,5 V li batareyaga 2,5 V, 0,25 A li lampochka ulandi. Himoya rezistori necha om? // 8 Ω // $(4,5 – 2,5)/0,25 = 8 Ω$.
+U Natijani tekshirish: $U_1 + U_2$ manba kuchlanishiga teng chiqishi kerak. Kichik farq o'lchash xatosidan yoki simlar qarshiligidan. // Voltmetrlar 3,9 V va 7,9 V, manba 12,0 V ni ko'rsatdi. Farq necha volt? // 0.2 V // $12,0 – (3,9 + 7,9) = 0,2 V$.
+I Ketma-ket ulangan 4 Ω va 8 Ω rezistorlarga 12 V dan tushadi, shuning uchun toklar 3 A va 1,5 A. // 12 V ikkalasiga birga tushadi. Umumiy qarshilik 12 Ω, tok 1 A, kuchlanishlar 4 V va 8 V. Tekshirish: $4 + 8 = 12 V$.
+X Har bir rezistorga manba kuchlanishi to'liq tushadi // Kuchlanish bo'linadi, yig'indisi manbanikiga teng.
+X Rezistor qo'shilsa, umumiy qarshilik kamayadi // Ketma-ket ulashda har doim ortadi.
+X Kichik qarshilikka katta kuchlanish tushadi // Aksincha: $U = I·R$, tok bir xil.
+T 10, 20 va 30 Ω ketma-ket. Umumiy qarshilik? // 60 Ω // 5,5 Ω // 20 Ω // 6000 Ω // Qarshiliklar qo'shiladi.
+T 12 Ω va 24 Ω ketma-ket, tok 0,5 A. Manba kuchlanishi? // 18 V // 6 V // 12 V // 72 V // $0,5·36 = 18$.
+T Bir xil 4 ta lampochka 220 V ga ketma-ket ulandi. Har biriga qancha tushadi? // 55 V // 220 V // 880 V // 110 V // $220/4 = 55$.
+T Shodadagi bitta lampochka kuydi. Nima bo'ladi? // hammasi o'chadi // qolganlari yorqinroq yonadi // faqat yonidagisi o'chadi // hech narsa o'zgarmaydi // Yagona yo'l uziladi.
+T 5 V li lampochkalardan 220 V uchun nechta kerak? // 44 ta // 5 ta // 220 ta // 22 ta // $220/5 = 44$.
+T $R_1 = 6 Ω$ da 3 V. Ketma-ket $R_2 = 10 Ω$ da qancha kuchlanish? // 5 V // 3 V // 1,8 V // 30 V // $I = 0,5 A$, $0,5·10 = 5$.
+T LED 2 V, 20 mA, manba 5 V. Rezistor necha om? // 150 Ω // 100 Ω // 250 Ω // 0,15 Ω // $(5 – 2)/0,02 = 150$.
+T Ketma-ket zanjirga yana bitta rezistor qo'shildi. Tok qanday o'zgaradi? // kamayadi // ortadi // o'zgarmaydi // nolga tushadi // Umumiy qarshilik ortadi.
+B Ketma-ket ulashda nima bir xil? // Tok kuchi.
+B Uydagi asboblar nega ketma-ket ulanmaydi? // Bittasi o'chsa, hammasi o'chardi va kuchlanish bo'linib ketardi.
+B Umumiy qarshilik qanday topiladi? // Hammasi qo'shiladi.
+A Eski shodada bitta lampochka kuydi. Qo'shningiz uning joyini sim bilan tutashtirmoqchi. Nima deysiz? // Tavsiya qilinmaydi: qolganlariga ko'proq kuchlanish tushadi, tok ortadi va ular tezroq kuyadi, sim qizib yong'in chiqishi mumkin. Xuddi shunday lampochka qo'yish kerak, avval shoda rozetkadan uziladi.
+@2.9 parallel
+S Oshxonada choynak o'chsa ham, muzlatgich ishlayveradi. Asboblar qanday ulangan?
+N parallel tarmoqlardagi toklarni hisoblayman
+N umumiy qarshilik eng kichigidan ham kichik ekanini tushuntiraman
+N ortiqcha yuklanish xavfini baholayman
+H Ikki tugun|Parallel ulashda iste'molchilar uchlari ikkita umumiy **tugunga** ulanadi. Shuning uchun hammasiga bir xil kuchlanish tushadi.
+F f2_10
+H Toklar qo'shiladi|Umumiy tok tarmoqlardagi toklar yig'indisiga teng. Qarshiligi kichik tarmoqdan katta tok o'tadi.
+H Umumiy qarshilik|Yangi tarmoq tok uchun yana bitta yo'l ochadi. Umumiy qarshilik kamayadi va eng kichik qarshilikdan ham kichik bo'ladi. Bir xil *n* ta qarshilik uchun $R = R_1/n$.
+H Uyda|Xonadon asboblari parallel ulanadi: har biri 220 V oladi va mustaqil ishlaydi. Ammo asboblar ko'paysa, umumiy tok ortib, simlar qiziydi.
+R Tarmoqlar mustaqil @U=12,R1=6,R2=12,K=1 #K
+q Bitta tarmoq uzilsa, ikkinchisidagi chiroq o'zgaradimi?
+t $R_2$ uzilganda $R_1$ dagi tok... // ortadi // o'zgarmaydi* // kamayadi
+b $R_2$ kalitini uzib-ulang.
+k Uchala ampermetrni ikki holatda yozing.
+e $R_1$ uchlarida kuchlanish o'sha-o'sha, demak, toki ham o'zgarmaydi. Faqat umumiy tok kamayadi.
+x Bitta tarmoq uzilsa, uning toki boshqasiga o'tadi // Har bir tarmoq toki $U/R$ bilan belgilanadi.
+y 12 V, tarmoqlarda 6 Ω va 12 Ω. Umumiy tok qancha? // 3 A // $2 + 1 = 3 A$.
+R Umumiy qarshilik @U=12,R1=6,R2=12,K=1 #R2,R1
+q Yana bitta qarshilik qo'shdik, umumiy qarshilik esa kamaydi. Qanday qilib?
+t 6 Ω va 12 Ω parallel ulansa, umumiy qarshilik... // 18 Ω // 9 Ω // 6 Ω dan kichik*
+b $R_1 = 6 Ω$ da qoldirib, $R_2$ ni 6, 12 va 24 Ω qiling.
+k Umumiy qarshilikni har safar $R_1$ bilan solishtiring.
+e Har bir tarmoq tokka qo'shimcha yo'l beradi. Umumiy tok $R_1$ ning o'zidagidan katta, demak, qarshilik kichik.
+x Umumiy qarshilik o'rtacha qiymatga teng // 6 va 12 Ω uchun 4 Ω chiqadi, bu o'rtacha 9 Ω emas.
+y 20 Ω va 5 Ω parallel. Umumiy qarshilik qancha? // 4 Ω // $20·5/25 = 4 Ω$.
+R Yuklama ortsa @U=12,R1=12,R2=12,K=1 #R1,R2
+q Uzaytirgichga ko'p asbob ulansa, nega qiziydi?
+t Tarmoqlar qarshiligi kamaysa, umumiy tok... // kamayadi // ortadi* // o'zgarmaydi
+b Kuchlanishni saqlab, $R_1$ va $R_2$ ni 12 dan 3 Ω ga kamaytiring.
+k Umumiy tokni va eng katta tarmoq tokini yozing.
+e Har bir quvvatli asbob kichik qarshilikdir. Toklar qo'shilib, umumiy sim me'yordan ortiq yuklanadi.
+x Asbob ko'paysa, har biriga kamroq kuchlanish tushadi // Parallel ulashda kuchlanish deyarli o'zgarmaydi, umumiy tok ortadi.
+y 10 A li uzaytirgichda choynak 8 A oladi. Yana qancha tok olsa bo'ladi? // 2 A // $10 – 8 = 2 A$.
+U Tarmoq toklari yig'indisi umumiy tokka teng chiqishi kerak. Har bir ampermetr ±0,05 A xato qilsa, yig'indida ±0,1 A gacha farq tabiiy. // Tarmoqlarda 2,05 A va 0,95 A. Yig'indini toping. // 3 A // $2,05 + 0,95 = 3,00 A$.
+I 6 Ω va 3 Ω parallel ulansa, $1/R = 1/6 + 1/3 = 0,5$, demak, $R = 0,5 Ω$. // Oxirgi qadam unutilgan: $1/R = 0,5$ bo'lsa, $R = 2 Ω$. Tekshirish: javob 3 Ω dan kichik va $6·3/9 = 2$.
+X Parallel ulashda qarshiliklar qo'shiladi // Teskari qiymatlar qo'shiladi: $1/R = 1/R_1 + 1/R_2$.
+X Tok eng qisqa simdan o'tadi // Tok hamma tarmoqqa bo'linadi, kichik qarshilikdan ko'proq o'tadi.
+X Umumiy qarshilik eng kattasiga teng // U har doim eng kichigidan ham kichik.
+T Uchta 12 Ω li rezistor parallel. Umumiy qarshilik? // 4 Ω // 36 Ω // 12 Ω // 0,25 Ω // $12/3 = 4$.
+T Parallel ulashda qaysi kattalik bir xil? // kuchlanish // tok kuchi // qarshilik // quvvat // Hammasi ikki umumiy tugunga ulangan.
+T Tarmoq toklari 0,5 A, 1,2 A va 0,3 A. Umumiy tok? // 2 A // 0,67 A // 1,2 A // 0,18 A // Toklar qo'shiladi.
+T 30 Ω va 60 Ω parallel, 60 V. Umumiy tok? // 3 A // 0,67 A // 2 A // 1 A // $2 + 1 = 3$.
+T Qandildagi 6 ta bir xil lampochka parallel, umumiy tok 0,3 A. Bittasida qancha? // 0,05 A // 1,8 A // 0,3 A // 0,5 A // $0,3/6 = 0,05$.
+T Uyga yana bir isitgich ulandi. Umumiy qarshilik qanday o'zgaradi? // kamayadi // ortadi // o'zgarmaydi // nolga teng bo'ladi // Yana bitta parallel yo'l ochildi.
+T Bir xil ikki lampochka va bitta batareya. Qaysi ulashda yorqinroq yonadi? // parallel // ketma-ket // farqi yo'q // ikkalasida ham yonmaydi // Har biriga to'liq kuchlanish tushadi.
+T 10 A li uzaytirgichga qaysi guruhni ulasa bo'ladi? // choynak 8 A va televizor 0,5 A // choynak 8 A va fen 5 A // fen 5 A va dazmol 8 A // ikkita choynak // $8,5 A < 10 A$.
+B Parallel tarmoqda bitta lampochka kuysa? // Qolganlari yonaveradi.
+B 10 Ω va 10 Ω parallel: nechaga teng? // 5 Ω.
+B Rozetkalar qanday ulangan? // Parallel, har birida 220 V.
+A Qishda bitta uzaytirgichga isitgich (2 kW), choynak (2 kW) va televizor ulanmoqchi. Uzaytirgichda "16 A" yozilgan. Qaror qabul qiling. // Isitgich va choynak 4000 W, ya'ni 18 A oladi, bu 16 A dan ko'p. Ularni bir vaqtda yoqib bo'lmaydi. Isitgichni devordagi alohida rozetkaga ulash kerak.
+@2.10 aralash
+S Uydagi saqlagich hamma asbobga ketma-ket, asboblar esa parallel. Bunday zanjirni qanday hisoblaymiz?
+N aralash zanjirni bosqichma-bosqich soddalashtiraman
+N har bir rezistordagi tok va kuchlanishni topaman
+N berilgan rezistorlardan kerakli qarshilikni yig'aman
+H Aralash ulash|Zanjirning bir qismi ketma-ket, boshqa qismi parallel ulangan bo'lsa, **aralash ulash** deyiladi.
+H Soddalashtirish|Avval tugunlar belgilanadi. Eng ichki guruh bitta teng qarshilik bilan almashtiriladi, sxema qayta chiziladi. Bu **ekvivalent sxema**. Jarayon bitta qarshilik qolguncha davom etadi.
+F f2_11
+H Orqaga qaytish|Umumiy tok topilgach, yo'l teskari bosiladi: ketma-ket qismda tok bir xil, parallel guruhda kuchlanish bir xil.
+H Tekshirish|Kuchlanishlar yig'indisi manbanikiga, tarmoq toklari yig'indisi umumiy tokka teng chiqishi kerak.
+R Guruhni almashtiramiz @U=18,R1=5,R2=20,R3=5 #R2,R3
+q Uchta rezistorni birdaniga qo'shib bo'ladimi?
+t 20 Ω va 5 Ω parallel guruhi nechaga teng? // 25 Ω // 4 Ω* // 12,5 Ω
+b $R_1 = 5 Ω$ da qoldirib, avval $R_2 = 20$, $R_3 = 5 Ω$ ni kuzating.
+k Guruh qarshiligi va umumiy qarshilikni yozing.
+e Guruh $20·5/25 = 4 Ω$, unga ketma-ket 5 Ω: jami 9 Ω.
+x Avval ketma-ket turgan $R_1$ va $R_2$ qo'shiladi // $R_1$ dan keyin tok bo'linadi. Avval parallel guruh almashtiriladi.
+y 4 Ω va 12 Ω parallel, ularga 5 Ω ketma-ket. Umumiy qarshilik? // 8 Ω // $4·12/16 = 3$; $3 + 5 = 8 Ω$.
+R Toklar bo'linishi @U=18,R1=5,R2=20,R3=5 #U
+q Umumiy tok 2 A bo'lsa, tarmoqlarda qanchadan?
+t Katta qarshilikli tarmoqdan... // kattaroq tok o'tadi // kichikroq tok o'tadi* // xuddi shunday tok o'tadi
+b Kuchlanishni 9 dan 18 V ga oshiring.
+k Umumiy tok, $I_2$ va $I_3$ ni yozing.
+e Guruhda kuchlanish bir xil: 8 V. Tarmoqlarda $8/20 = 0,4 A$ va $8/5 = 1,6 A$, jami 2 A.
+x Tok tarmoqlarga teng bo'linadi // Faqat qarshiliklar teng bo'lsa.
+y Umumiy tok 3 A, bitta tarmoqda 0,75 A. Ikkinchisida qancha? // 2.25 A // $3 – 0,75 = 2,25 A$.
+R Uch rezistordan nechta variant @U=12,R1=6,R2=6,R3=6 #R1,R2,R3
+q Uchta 6 Ω li rezistordan nechta turli qarshilik chiqadi?
+t Bittasi ketma-ket, ikkitasi parallel bo'lsa... // 9 Ω* // 18 Ω // 2 Ω
+b Uchala qarshilikni 6 Ω qilib, natijani o'qing.
+k Shu sxema qarshiligini yozib, qolgan sxemalarni qog'ozda hisoblang.
+e 18, 2, 9 va 4 Ω, jami to'rt xil. Modeldagi sxema 9 Ω beradi.
+x Uchta rezistordan faqat ikki xil qarshilik chiqadi // Aralash ulash yana ikki variant qo'shadi.
+y 2, 3 va 6 Ω parallel ulandi. Umumiy qarshilik? // 1 Ω // $1/2 + 1/3 + 1/6 = 1$.
+U Ko'p bosqichli hisobda oraliq natijani erta yaxlitlamang. Yaxlitlash faqat oxirida, 2–3 ta qiymatli raqamgacha qilinadi. // $R_{23} = 6,667 Ω$ va $R_1 = 3,333 Ω$. Yig'indini toping. // 10 Ω // $6,667 + 3,333 = 10,000 Ω$.
+I 5 Ω, 20 Ω va 5 Ω dan iborat aralash zanjir qarshiligi 30 Ω, chunki uchala son qo'shiladi. // Bu faqat ketma-ket ulash uchun to'g'ri. 20 va 5 Ω parallel: 4 Ω, jami 9 Ω. Sxemaga qaramay son qo'shish xato.
+X Hisob istalgan joydan boshlanadi // Avval sof ketma-ket yoki sof parallel guruh topiladi.
+X Parallel guruhdagi kuchlanish manbanikiga teng // Undan ketma-ket qismdagi kuchlanish ayriladi.
+X Sxema qayta chizilsa, qarshilik o'zgaradi // Ekvivalent sxemada umumiy qarshilik saqlanadi.
+T 6 Ω va 3 Ω parallel, 4 Ω ketma-ket. Umumiy qarshilik? // 6 Ω // 13 Ω // 1,3 Ω // 9 Ω // $2 + 4 = 6$.
+T Shu zanjirga 12 V berildi. Umumiy tok? // 2 A // 0,92 A // 72 A // 3 A // $12/6 = 2$.
+T Shu zanjirda parallel guruhdagi kuchlanish? // 4 V // 12 V // 8 V // 2 V // $2·2 = 4$.
+T Xonadonda saqlagich qanday ulanadi? // hamma asbobga ketma-ket // hamma asbobga parallel // faqat bitta asbobga // manbadan tashqarida // U umumiy tokni nazorat qiladi.
+T Uchta 6 Ω dan 4 Ω qanday olinadi? // ikkitasi ketma-ket, uchinchisi ularga parallel // hammasi parallel // ikkitasi parallel, biri ketma-ket // hammasi ketma-ket // $12·6/18 = 4$.
+T Ekvivalent sxemada nima saqlanadi? // umumiy qarshilik // rezistorlar soni // simlar uzunligi // sxema shakli // Shuning uchun umumiy tok ham o'zgarmaydi.
+T $R_1$ ketma-ket, $R_2 ∥ R_3$. $R_3$ uzildi. Umumiy tok qanday o'zgaradi? // kamayadi // ortadi // o'zgarmaydi // nolga tushadi // Parallel yo'l yopilib, umumiy qarshilik ortdi.
+T Yopiq qutida ikki bir xil rezistor bor, umumiy qarshilik 6 Ω. Har biri necha om bo'lishi mumkin? // 3 yoki 12 Ω // faqat 6 Ω // 2 yoki 3 Ω // 6 yoki 12 Ω // Ketma-ket bo'lsa 3, parallel bo'lsa 12.
+B Aralash zanjirda nimadan boshlaymiz? // Tugunlarni belgilab, eng ichki guruhdan.
+B Parallel guruhda nima bir xil? // Kuchlanish.
+B Javobni qanday tekshiramiz? // Kuchlanishlar va toklar yig'indisini solishtiramiz.
+A Avtomobil orqa oynasi isitgichida bir necha ingichka tasma parallel ulangan. Bitta tasma uzilsa, isitgich ishlaydimi? Bu yaxshi yechimmi? // Ishlaydi, faqat bitta chiziq isimay qoladi. Ketma-ket bo'lganda butun oyna isimas edi. Shuning uchun parallel yechim ishonchliroq.
+@2.11 kondensator
+S Fotoapparat chirog'i bir lahzada kuchli yonadi. Energiya qayerda kutib turgan edi?
+N kondensator zaryadni qanday to'plashini tushuntiraman
+N $C = q/U$ formulasi bilan sig'imni hisoblayman
+N yassi kondensator sig'imini o'zgartirish yo'llarini aytaman
+H Tuzilishi|**Kondensator** dielektrik bilan ajratilgan ikki o'tkazgich qoplamadan iborat. Manbaga ulansa, qoplamalarda teng va qarama-qarshi zaryadlar to'planadi.
+F f2_12
+H Sig'im|Zaryadning kuchlanishga nisbati **elektr sig'im** deyiladi. Birligi farad (F) juda katta, amalda μF, nF va pF ishlatiladi. *q* va *U* birga o'zgaradi, *C* esa o'zgarmaydi.
+H Nimaga bog'liq?|Yassi kondensatorda qoplama yuzasi *S* katta, oraliq *d* kichik va ε katta bo'lsa, sig'im katta bo'ladi.
+H Qo'llanishi|Fotochaqnoq, radioqabul qilgich, klaviatura va sensorli ekran. Xavf ham bor: katta kondensator manbadan uzilgandan keyin ham zaryadni saqlaydi.
+R Kuchlanish ortsa @S=100,d=0.5,m=0,U=10 #U
+q Kuchlanish oshirilsa, kondensator "kattalashadimi"?
+t U 2 marta ortsa, sig'im... // 2 marta ortadi // o'zgarmaydi* // 2 marta kamayadi
+b O'lchamlarni saqlab, U ni 10 dan 40 V ga oshiring.
+k q va $q/U$ ni yozing.
+e Zaryad kuchlanishga proporsional ortadi, nisbat esa o'zgarmaydi. Sig'im faqat tuzilishga bog'liq.
+x Zaryadsiz kondensatorning sig'imi nol // Sig'im bo'sh chelakning hajmi kabi, suv bo'lmasa ham bor.
+y 20 V da 60 μC to'plandi. Sig'im qancha? // 3 μF // $60/20 = 3 μF$.
+R Oraliq kamaysa @S=100,d=2,m=0,U=10 #d
+q Klaviatura tugmasi bosilganini mikrosxema qanday "biladi"?
+t Oraliq 4 marta kamaysa, sig'im... // 4 marta ortadi* // 4 marta kamayadi // 16 marta ortadi
+b Yuza va muhitni saqlab, oraliqni 2 dan 0,5 mm ga kamaytiring.
+k Sig'im qiymatlarini yozing.
+e Qoplamalar yaqinlashsa, qarama-qarshi zaryadlar bir-birini kuchliroq ushlaydi. Sig'im oraliqqa teskari proporsional.
+x Oraliq kamaysa, qoplamalar tutashadi va sig'im yo'qoladi // Dielektrik ularni ajratib turadi. Tegib ketsa, u endi kondensator emas.
+y Sig'im 100 pF edi, oraliq 2 marta kattalashdi. Yangi sig'im? // 50 pF // $100/2 = 50 pF$.
+R Dielektrik @S=50,d=2,m=0,U=20 #m,S
+q Qoplamalar orasiga shisha qo'yilsa, nima o'zgaradi?
+t Havo o'rniga shisha (ε = 7) olinsa, sig'im... // 7 marta ortadi* // 7 marta kamayadi // o'zgarmaydi
+b Muhitni havodan shishaga almashtiring, keyin yuzani 2 marta oshiring.
+k Uch holatdagi sig'imni yozing.
+e Dielektrik maydonni zaiflashtiradi, bir xil kuchlanishda ko'proq zaryad sig'adi.
+x Shisha tokni o'tkazmaydi, demak, kondensatorga yaramaydi // Aynan o'tkazmagani uchun kerak: zaryadlar ajralib turadi.
+y 4 μF li kondensatorda 0,1 mC. Kuchlanish qancha? // 25 V // $10^{-4}/4·10^{-6} = 25 V$.
+U Kondensatorlar odatda ±10% yoki ±20% aniqlikda ishlab chiqariladi. Korpusdagi sig'im taxminiy. // 100 μF ±10% li kondensatorning eng kichik sig'imi qancha? // 90 μF // $100 – 10 = 90 μF$.
+I Kondensatorga berilgan zaryad 3 marta oshirildi, demak, sig'im ham 3 marta oshdi. // Noto'g'ri. Kuchlanish ham 3 marta oshadi, $C = q/U$ o'zgarmaydi.
+X Kondensator tok manbai, batareya bilan bir xil // U zaryadni faqat saqlaydi va tez beradi, uni ishlab chiqarmaydi.
+X 1 μF = $10^{-3}$ F // μ (mikro) $10^{-6}$ ni bildiradi.
+X Manbadan uzilgan kondensator xavfsiz // Unda zaryad qoladi. Katta kondensatorli asbobni faqat usta ochadi.
+T 2 μF li kondensatorga 50 V berildi. Zaryadi? // 100 μC // 25 μC // 0,04 μC // 52 μC // $2·50 = 100$.
+T Yassi kondensatorda S ham, d ham 2 marta orttirildi. Sig'im? // o'zgarmaydi // 4 marta ortadi // 2 marta ortadi // 4 marta kamayadi // $C$ ga $S/d$ kiradi.
+T *q–U* grafigining qiyaligi nimaga teng? // sig'imga // qarshilikka // energiyaga // tok kuchiga // $q = C·U$.
+T Havo kondensatori 30 pF. Kerosin (ε = 2,1) quyilsa? // 63 pF // 14 pF // 30 pF // 32 pF // $30·2,1 = 63$.
+T Kondensator manbadan uzildi, oraliq 2 marta kattalashdi. Kuchlanish? // 2 marta ortadi // 2 marta kamayadi // o'zgarmaydi // nolga tushadi // q saqlanadi, C 2 marta kamayadi.
+T 0,6 mC zaryad 300 V da. Sig'im? // 2 μF // 180 μF // 0,5 μF // 20 μF // $6·10^{-4}/300 = 2·10^{-6}$.
+T O'zgarmas tok zanjirida kondensatordan nega doimiy tok o'tmaydi? // qoplamalar orasida dielektrik bor // u juda kichik // qutblari yo'q // zaryad saqlanmaydi // Faqat zaryadlanish paytida qisqa tok bo'ladi.
+T Suv to'kilgan klaviatura nega xato ishlaydi? // suvning ε si katta, sig'im o'zgaradi // suv klaviaturani og'irlashtiradi // suv sovuq // tugmalar rangi o'zgaradi // ε = 81, suv ham tok o'tkazadi.
+B Sig'imning birligi? // Farad (F).
+B Sig'imni oshirishning uch yo'li? // Yuzani oshirish, oraliqni kamaytirish, ε si katta dielektrik qo'yish.
+B Fotochaqnoqqa nega kondensator kerak? // U energiyani asta to'plab, bir lahzada beradi.
+A Sensorli ekran barmoqni sezadi, quruq yog'och tayoqchani sezmaydi. Sababini tushuntirib, qo'lqop uchun yechim taklif qiling. // Barmoq o'tkazgich, ekran ustidagi maydon va sig'imni o'zgartiradi. Yog'och dielektrik, ta'siri juda kichik. Qo'lqop uchiga tok o'tkazuvchi ip tikiladi.
+@2.12 kondulash
+S Omborda faqat 6 μF li kondensatorlar bor, bizga esa 9 μF kerak. Nima qilamiz?
+N parallel va ketma-ket ulangan kondensatorlar sig'imini hisoblayman
+N har bir kondensatordagi zaryad va kuchlanishni topaman
+N talabga mos batareya yig'aman
+H Parallel ulash|Qoplamalar yuzasi go'yo qo'shiladi, shuning uchun sig'imlar qo'shiladi: $C = C_1 + C_2$. Kuchlanish hammasida bir xil, zaryadlar qo'shiladi.
+F f2_13
+H Ketma-ket ulash|Har bir kondensatorda zaryad bir xil, kuchlanishlar qo'shiladi. Umumiy sig'im eng kichigidan ham kichik: $1/C = 1/C_1 + 1/C_2$.
+H Rezistorlar bilan taqqoslash|Qoidalar teskari: rezistorlar ketma-ket, kondensatorlar parallel ulanganda qo'shiladi.
+H Qaysi biri kerak?|Katta sig'im uchun parallel, katta kuchlanishga chidash uchun ketma-ket ulanadi, chunki har biriga kuchlanishning faqat bir qismi tushadi.
+R Parallel @mode=0,C1=4,C2=8,U=10 #C2,C1
+q Ikki chelakni yonma-yon qo'ysak, umumiy sig'imi ortadi. Kondensatorda-chi?
+t 4 μF va 8 μF parallel ulansa... // 2,7 μF // 12 μF* // 32 μF
+b Parallel rejimda $C_2$ ni 2 dan 8 μF ga oshiring.
+k Umumiy sig'im va ikkala zaryadni yozing.
+e Kuchlanish bir xil, zaryadlar qo'shiladi: $q = C_1·U + C_2·U$. Demak, sig'imlar ham qo'shiladi.
+x Parallel ulashda zaryad teng bo'linadi // Faqat sig'imlar teng bo'lsa. Aks holda katta sig'im ko'proq zaryad oladi.
+y 2, 3 va 5 μF parallel. Umumiy sig'im? // 10 μF // $2 + 3 + 5 = 10 μF$.
+R Ketma-ket @mode=1,C1=12,C2=6,U=12 #C1,C2
+q Kondensator qo'shdik, sig'im esa kamaydi. Nega?
+t 12 μF va 6 μF ketma-ket ulansa... // 18 μF // 9 μF // 4 μF*
+b Ketma-ket rejimda $C_1 = 12$, $C_2 = 6 μF$ qiling.
+k Umumiy sig'im, zaryad, $U_1$ va $U_2$ ni yozing.
+e Zaryad bir xil: 48 μC. Kuchlanishlar $48/12 = 4 V$ va $48/6 = 8 V$, jami 12 V.
+x Katta sig'imga katta kuchlanish tushadi // Zaryad bir xil, $U = q/C$: kichik sig'imga katta kuchlanish tushadi.
+y 6 μF li ikki kondensator ketma-ket. Umumiy sig'im? // 3 μF // $6/2 = 3 μF$.
+R Ulashni almashtiramiz @mode=0,C1=6,C2=6,U=10 #mode,U
+q Bir xil ikki kondensatorni qayta ulasak, zaryad necha marta o'zgaradi?
+t Parallel ulashdagi sig'im ketma-ketdagidan... // 2 marta katta // 4 marta katta* // teng
+b $C_1 = C_2 = 6 μF$. Rejimni parallel va ketma-ket orasida almashtiring.
+k Ikki rejimdagi umumiy sig'im va zaryadni yozing.
+e Parallelda $2C$, ketma-ketda $C/2$. Nisbati 4.
+x Ulash usuli zaryadga ta'sir qilmaydi // $q = C·U$: umumiy sig'im o'zgarsa, manbadan olinadigan zaryad ham o'zgaradi.
+y 4 μF va 12 μF ketma-ket, ularga 5 μF parallel. Umumiy sig'im? // 8 μF // $4·12/16 = 3$; $3 + 5 = 8 μF$.
+U Ikki sig'im ham ±10% aniqlikda bo'lsa, parallel yig'indi ham ±10% ga yaqin noaniqlikka ega. // 100 μF ±10% li ikki kondensator parallel. Eng katta umumiy sig'im qancha? // 220 μF // $110 + 110 = 220 μF$.
+I Kondensatorlar ketma-ket ulansa, sig'imlar rezistorlar kabi qo'shiladi: 6 + 6 = 12 μF. // Noto'g'ri. Ketma-ket ulashda 3 μF, parallel ulashda 12 μF. Tez tekshirish: ketma-ket natija eng kichik sig'imdan kichik bo'lishi kerak.
+X Rezistor qoidasi kondensatorga ham mos // Qoidalar teskari: parallel ulashda sig'imlar qo'shiladi.
+X Ketma-ket ulashda zaryadlar qo'shiladi // Zaryad hammasida bir xil, qo'shiladigani kuchlanish.
+X Hisob oxirida $1/C$ javob bo'ladi // Oxirida teskarisi olinadi: $1/C = 0,2$ bo'lsa, $C = 5 μF$.
+T 10, 15 va 30 μF ketma-ket. Umumiy sig'im? // 5 μF // 55 μF // 18 μF // 0,2 μF // $1/10 + 1/15 + 1/30 = 1/5$.
+T Kondensatorlar parallel ulanganda nima bir xil? // kuchlanish // zaryad // sig'im // energiya // Ular ikkita umumiy tugunga ulangan.
+T Ketma-ket 3 μF va 6 μF, umumiy zaryad 12 μC. 3 μF dagi kuchlanish? // 4 V // 2 V // 36 V // 6 V // $12/3 = 4$.
+T 20 V ga chidash uchun 10 V li kondensatorlar qanday ulanadi? // ikkitadan ketma-ket // hammasi parallel // bittadan // ulab bo'lmaydi // Har biriga 10 V tushadi.
+T 9 μF ni 6 μF li kondensatorlardan qanday olamiz? // ikkitasi ketma-ket, ularga bittasi parallel // uchalasi parallel // uchalasi ketma-ket // ikkitasi parallel // $3 + 6 = 9$.
+T Parallel ulangan 2 μF va 8 μF, 10 V. Umumiy zaryad? // 100 μC // 16 μC // 1 μC // 60 μC // $10·10 = 100$.
+T Ketma-ket ulangan bir xil *n* ta kondensatorning sig'imi? // $C/n$ // $n·C$ // $C$ // $C/n^2$ // Teskari qiymatlar *n* marta qo'shiladi.
+T Qaysi natija darhol xato ekani ko'rinib turibdi? // 4 va 6 μF ketma-ket: 5 μF // 4 va 6 μF parallel: 10 μF // 4 va 4 μF ketma-ket: 2 μF // 3 va 6 μF ketma-ket: 2 μF // Ketma-ket natija 4 μF dan kichik bo'lishi kerak.
+B Sig'imni oshirish uchun qanday ulaymiz? // Parallel.
+B Ketma-ket ulashda nima bir xil? // Zaryad.
+B Rezistorlar qoidasidan farqi? // Qo'shish qoidalari o'rin almashgan.
+A Karnay kuchaytirgichida 100 μF, 16 V li kondensator kuydi. Do'konda faqat 200 μF, 10 V lilari bor. Ishlatsa bo'ladimi? // Ikkitasini ketma-ket ulash mumkin: sig'im 100 μF, chidash kuchlanishi 20 V gacha. Bittasini qo'yib bo'lmaydi, 16 V uni ishdan chiqaradi. Almashtirishni usta bajaradi.

@@ -1,0 +1,156 @@
+#1.1
+Почему расчёсанная волосами расчёска притягивает кусочки бумаги и отклоняет струйку воды из крана?|Why does a comb that has combed hair attract bits of paper and bend a stream of tap water?
+объясняю, что при трении заряжаются оба тела|explain that rubbing charges both bodies
+определяю знаки зарядов по притяжению и отталкиванию|find the signs of charges from attraction and repulsion
+различаю проводник и диэлектрик с помощью электроскопа|tell a conductor from an insulator using an electroscope
+Больше заряд — больше угол|More charge, greater angle
+Дилноза провела расчёской один раз, Жасур — десять. У кого электроскоп раскроется сильнее?|Dilnoza rubbed the comb once, Jasur ten times. Whose electroscope opens more?
+Как изменится угол между лепестками, если натирать больше раз?|How does the leaf angle change if you rub more times?
+Не меняйте тип палочки. Увеличьте число натираний с 2 до 10.|Keep the same rod. Increase the number of rubs from 2 to 10.
+Каждый раз снимайте угол по шкале и запишите три пары значений.|Read the angle from the scale each time and record three pairs of values.
+Чем больше натирают, тем больше электронов переходит на палочку. Одноимённые заряды на лепестках растут и отталкиваются сильнее.|More rubbing moves more electrons to the rod. The like charges on the leaves grow and repel more strongly.
+Лепестки раскрываются только от положительного заряда // Раскрытие не зависит от знака: оба лепестка получают одинаковый заряд и всегда отталкиваются.|The leaves open only for a positive charge // Opening does not depend on the sign: both leaves get the same charge and always repel.
+Знак другой, результат тот же|Different sign, same result
+К электроскопу по очереди прикоснулись положительным стеклом и отрицательным эбонитом. Может ли прибор различить знак?|Positive glass and negative ebonite touch the electroscope in turn. Can the instrument tell the sign?
+Если вместо стекла взять эбонит, лепестки... // опадут // повернутся в другую сторону // снова раскроются|If ebonite is used instead of glass, the leaves... // close // turn the other way // open again
+Оставьте 5 натираний и замените стеклянную палочку эбонитовой.|Keep 5 rubs and change the rod from glass to ebonite.
+Сравните знаки на лепестках и угол.|Compare the signs on the leaves and the angle.
+Знак заряда сменился, но сразу у обоих лепестков. Сила отталкивания и угол остались прежними.|The sign changed, but on both leaves together. The repulsion and the angle stayed the same.
+Электроскоп сразу показывает знак заряда // Чтобы узнать знак, подносят тело с известным знаком и сравнивают.|An electroscope shows the sign of the charge at once // To find the sign, bring up a body of known sign and compare.
+Прикосновение пальца|A touch of a finger
+Раскрытые лепестки опали, как только их коснулся палец. Куда делся заряд?|The open leaves closed as soon as a finger touched. Where did the charge go?
+А если вместо пальца коснуться сухой стеклянной палочкой? // опадут // не изменятся // раскроются сильнее|What if a dry glass rod touches instead of a finger? // close // stay the same // open more
+В списке «Касание шарика» выберите сначала стекло, затем палец.|In the “Touching the ball” list choose glass first, then finger.
+Запишите, в каком случае угол стал нулевым.|Record in which case the angle dropped to zero.
+Тело человека — проводник, заряд уходит через него в землю. Сухое стекло — диэлектрик, заряд остаётся.|The human body is a conductor, so the charge goes through it to earth. Dry glass is an insulator, so the charge stays.
+Палец уничтожает заряд // Заряд не исчезает, он уходит через тело в землю.|The finger destroys the charge // The charge does not vanish; it spreads through the body to earth.
+#1.2
+Стекло зарядилось положительно. К нему добавились протоны или что-то ушло?|Glass became positively charged. Were protons added, or did something leave it?
+различаю строение атома и иона|tell the structure of an atom from that of an ion
+применяю закон сохранения заряда|use the law of conservation of charge
+нахожу число электронов по формуле $q = N·e$|find the number of electrons from $q = N·e$
+Электрон ушёл — ион положительный|An electron leaves: a positive ion
+Атом лития потерял один электрон. Каким стал заряд частицы?|A lithium atom lost one electron. What is the charge of the particle now?
+Если электронов на один меньше, чем протонов, заряд...|If there is one electron fewer than protons, the charge is...
+Оставьте 3 протона. Измените число электронов с 3 на 2, затем на 4.|Keep 3 protons. Change the number of electrons from 3 to 2, then to 4.
+Для каждого случая запишите знак и значение заряда.|Record the sign and value of the charge in each case.
+Заряд определяется разностью числа протонов и электронов: $q = (Z – N)·e$. Если электрон ушёл, преобладает положительный заряд.|The charge is set by the difference between protons and electrons: $q = (Z – N)·e$. If an electron leaves, positive charge prevails.
+К положительному иону добавлен лишний протон // Ядро не меняется. В положительном ионе не хватает электрона.|A positive ion has an extra proton // The nucleus does not change. A positive ion is short of an electron.
+Находим нейтральный атом|Finding the neutral atom
+В ядре кислорода 8 протонов. При скольких электронах он нейтрален?|An oxygen nucleus has 8 protons. How many electrons make it neutral?
+Сколько электронов в нейтральном атоме кислорода?|How many electrons are in a neutral oxygen atom?
+Протонов 8. Уменьшайте число электронов, пока заряд не станет нулевым.|There are 8 protons. Reduce the electrons until the charge is zero.
+Запишите оба числа в момент, когда заряд равен нулю.|Record both numbers when the charge is zero.
+В нейтральном атоме $Z = N$. Сумма положительных и отрицательных зарядов равна нулю.|In a neutral atom $Z = N$. The positive and negative charges add up to zero.
+В нейтральном атоме нет электронов // Электроны есть, просто их заряд равен заряду протонов.|A neutral atom has no electrons // It has electrons; their charge simply equals that of the protons.
+Заряд меняется порциями|Charge changes in whole steps
+Может ли существовать тело с зарядом $2,4·10^{-19} C$?|Can a body have a charge of $2,4·10^{-19} C$?
+Если электронов станет на один больше, на сколько изменится заряд? // на любое значение // ровно на $1,6·10^{-19} C$ // на половину элементарного заряда|If one electron is added, by how much does the charge change? // by any amount // by exactly $1,6·10^{-19} C$ // by half an elementary charge
+Меняйте число электронов по одному.|Change the number of electrons one at a time.
+Запишите три последовательных значения заряда и найдите разность.|Record three successive charge values and find the difference.
+Половина электрона не переходит. Поэтому заряд меняется «ступеньками» по $1,6·10^{-19} C$.|Half an electron cannot move. So the charge changes in “steps” of $1,6·10^{-19} C$.
+Бывает тело с зарядом 1,5e // Заряд тела кратен целому числу элементарных зарядов.|A body can have a charge of 1.5e // A body’s charge is a whole number of elementary charges.
+#1.3
+Если сблизить два заряженных шара вдвое, вырастет ли сила отталкивания тоже вдвое?|If two charged balls are moved twice as close, does the repulsion also double?
+объясняю, как сила зависит от зарядов и расстояния|explain how the force depends on charge and distance
+рассчитываю силу по закону Кулона|calculate force using Coulomb’s law
+показываю направление сил вектором|show the direction of forces with vectors
+Расстояние вдвое больше|Twice the distance
+Шарики раздвинули с 4 до 8 см. Станет ли сила вдвое меньше?|The balls are moved from 4 cm to 8 cm apart. Does the force halve?
+Если расстояние увеличить в 2 раза, сила...|If the distance doubles, the force...
+Не меняйте заряды. Установите расстояние 4, 8 и 16 см.|Keep the charges. Set the distance to 4, 8 and 16 cm.
+Запишите три значения силы и найдите отношение соседних.|Record three force values and find the ratio of neighbouring ones.
+Расстояние стоит в знаменателе в квадрате: $2^2 = 4$. Поэтому график круто падает, а затем становится пологим.|Distance is squared in the denominator: $2^2 = 4$. So the graph falls steeply and then flattens.
+Если расстояние уменьшить в 3 раза, сила вырастет в 3 раза // Сила вырастет в $3^2 = 9$ раз.|If the distance is 3 times less, the force is 3 times greater // The force increases $3^2 = 9$ times.
+Заряд вдвое больше|Twice the charge
+Если увеличить заряд только одного шарика, на какой шарик сила вырастет?|If only one ball’s charge is increased, on which ball does the force grow?
+Если $q_1$ увеличить в 2 раза, силы... // вырастет только первая // обе вырастут в 2 раза // обе вырастут в 4 раза|If $q_1$ doubles, the forces... // only the first grows // both double // both grow 4 times
+Оставьте расстояние 6 см. Увеличьте $q_1$ с 2 до 4 нКл.|Keep the distance at 6 cm. Increase $q_1$ from 2 to 4 nC.
+Сравните длину обеих стрелок и значение силы.|Compare the lengths of both arrows and the force value.
+Сила зависит от произведения $q_1·q_2$. На оба тела она действует одинаково, поэтому удлиняются обе стрелки.|The force depends on the product $q_1·q_2$. It acts equally on both bodies, so both arrows lengthen together.
+На больший заряд действует большая сила // Действие равно противодействию: на оба заряда действует одинаковая сила.|A greater force acts on the larger charge // Action equals reaction: the same force acts on both charges.
+Притягиваются или отталкиваются|Attract or repel
+Изменится ли модуль силы, если сменить знак одного заряда?|Does the size of the force change if one charge changes sign?
+Если вместо $q_2 = +4 nC$ взять –4 нКл... // модуль силы не изменится, направление сменится // сила исчезнет // сила увеличится в 2 раза|If –4 nC is used instead of $q_2 = +4 nC$... // the size stays the same, the direction reverses // the force disappears // the force doubles
+Измените $q_2$ с –4 на +4 нКл, остальные значения не трогайте.|Change $q_2$ from –4 nC to +4 nC and leave the other values alone.
+Запишите значение силы и направление стрелок.|Record the force and the direction of the arrows.
+Модуль считают по модулям зарядов, знаки задают только направление: разные притягиваются, одинаковые отталкиваются.|The size is found from the magnitudes of the charges; signs only set the direction: unlike attract, like repel.
+Если сила получилась отрицательной, она равна нулю // В расчёте берут модули. По знаку судят только о притяжении или отталкивании.|If the force comes out negative, it is zero // Magnitudes are used in the calculation. The sign only tells attraction from repulsion.
+#1.4
+Как шарик «чувствует» волосы, не касаясь их?|How does a balloon “feel” hair without touching it?
+изображаю электрическое поле силовыми линиями|draw electric fields with field lines
+рассчитываю напряжённость поля и силу|calculate field strength and force
+нахожу, во сколько раз среда ослабляет поле|find how many times a medium weakens the field
+С расстоянием поле слабеет|The field weakens with distance
+Во сколько раз различаются поля на расстоянии 10 и 20 см от заряда?|How many times do the fields at 10 cm and 20 cm from a charge differ?
+Если расстояние увеличить в 2 раза, E...|If the distance doubles, E...
+Не меняйте заряд и среду. Установите расстояние 10, 20 и 30 см.|Keep the charge and medium. Set the distance to 10, 20 and 30 cm.
+Запишите значения E и сравните произведение $E·r^2$.|Record the values of E and compare the product $E·r^2$.
+Произведение $E·r^2$ одинаково, значит, E обратно пропорциональна квадрату расстояния.|The product $E·r^2$ is constant, so E is inversely proportional to the square of the distance.
+Там, где кончаются силовые линии, кончается и поле // Линии — условное изображение. Вдали поле тоже есть, только очень слабое.|The field ends where the field lines end // Lines are only a picture. The field exists far away too, just very weak.
+Напряжённость — «почерк» заряда|Field strength depends on the charge
+Как изменятся силовые линии, если создающий поле заряд увеличить в 3 раза?|How do the field lines change if the charge producing the field triples?
+Если q увеличить в 3 раза, E в этой точке...|If q triples, E at the same point...
+Оставьте расстояние 12 см, увеличьте заряд с 2 до 6 нКл, затем смените знак.|Keep the distance at 12 cm, increase the charge from 2 to 6 nC, then change its sign.
+Запишите значение E и направление стрелок.|Record E and the direction of the arrows.
+E прямо пропорциональна заряду. У положительного заряда стрелки направлены наружу, у отрицательного — внутрь.|E is directly proportional to the charge. Arrows point outwards for a positive charge and inwards for a negative one.
+Если в точку поместить большой пробный заряд, E вырастет // Вырастет сила, но отношение $F/q$, то есть E, не изменится.|A larger test charge at the point increases E // The force increases, but the ratio $F/q$, that is E, does not change.
+Среда ослабляет поле|The medium screens the field
+Что станет с полем, если заряд погрузить в керосин, затем в воду?|What happens to the field if the charge is put in kerosene, then in water?
+В керосине (ε = 2,1) поле по сравнению с вакуумом... // в 2,1 раза сильнее // в 2,1 раза слабее // одинаковое|In kerosene (ε = 2.1), compared with a vacuum, the field is... // 2.1 times stronger // 2.1 times weaker // the same
+Сохраните заряд и расстояние. Смените среду: вакуум, керосин, вода.|Keep the charge and distance. Change the medium from vacuum to kerosene, then water.
+Запишите E в трёх средах и найдите отношение к значению в вакууме.|Record E in the three media and find the ratio to the vacuum value.
+Молекулы диэлектрика упорядочиваются вокруг заряда и частично экранируют его: $E = E_0/ε$.|Molecules of the dielectric line up around the charge and partly screen it: $E = E_0/ε$.
+Вода усиливает поле, потому что проводит ток // У воды ε = 81, поле точечного заряда ослабевает в 81 раз.|Water strengthens the field because it conducts // For water ε = 81; a point charge’s field is 81 times weaker.
+#1.5
+Почему человек в автомобиле не страдает, даже если в машину ударит молния?|Why is a person in a car unharmed even if lightning strikes it?
+объясняю, что заряд располагается на внешней поверхности проводника|explain that charge sits on the outer surface of a conductor
+поясняю, как защищает клетка Фарадея|explain how a Faraday cage protects
+показываю свойство острия на примере из жизни|give a real-life example of the effect of a sharp point
+Есть ли поле внутри|Is there a field inside
+Зонд движется от центра металлического шара наружу. Где прибор отклонится впервые?|A probe moves outwards from the centre of a metal sphere. Where does the meter first deflect?
+Внутри шара ($r < R$) напряжённость поля... // равна нулю // как на поверхности // наибольшая в центре|Inside the sphere ($r < R$) the field strength is... // zero // the same as at the surface // greatest at the centre
+Не меняйте заряд. Увеличьте расстояние зонда от 0 до 20 см. Радиус шара 10 см.|Keep the charge. Increase the probe distance from 0 to 20 cm. The sphere’s radius is 10 cm.
+Запишите E при 5, 9, 11 и 20 см.|Record E at 5, 9, 11 and 20 cm.
+Внутри поля всех зарядов взаимно уничтожаются. Снаружи они складываются и слабеют с расстоянием.|Inside, the fields of all the charges cancel out. Outside, they add up and weaken with distance.
+Внутри полого шара спрятан заряд // Избыточный заряд — на внешней поверхности. Шарик, коснувшийся внутренней стенки, заряда не получит.|Charge is hidden inside a hollow sphere // Excess charge is on the outer surface. A ball touching the inner wall gets no charge.
+Острие|A sharp point
+Шару и телу с остриём дали одинаковый заряд. Где легче возникнет искра?|A sphere and a pointed body get the same charge. Where does a spark form more easily?
+На теле с остриём заряд... // распределён равномерно // плотнее на острие // плотнее в середине|On the pointed body the charge is... // spread evenly // denser at the point // denser in the middle
+Смените форму: шар на тело с остриём. Заряд не меняйте.|Change the shape from sphere to pointed body. Keep the charge.
+Сравните густоту знаков и наибольшее поле у поверхности.|Compare how dense the signs are and the greatest surface field.
+У острия кривизна велика, заряды там теснятся. Поле усиливается и ионизирует воздух.|The point is sharply curved, so charges crowd there. The field becomes strong and ionises the air.
+Острие создаёт заряд // Количество заряда то же, меняется только распределение.|The point creates charge // The amount of charge is the same; only its distribution changes.
+Поле снаружи|The field outside
+Как спасателю узнать безопасное расстояние от заряженного шара?|How can a rescuer know a safe distance from a charged sphere?
+Если расстояние от центра увеличить с 15 до 30 см, E... // _ // _ // станет равной нулю|If the distance from the centre grows from 15 cm to 30 cm, E... // _ // _ // drops to zero
+Установите заряд 2 нКл, зонд — на 15 и 30 см.|Set the charge to 2 nC and the probe at 15 cm and 30 cm.
+Рассчитайте отношение двух значений.|Calculate the ratio of the two values.
+Снаружи шар действует как точечный заряд: $E$ обратно пропорциональна квадрату расстояния.|Outside, the sphere acts like a point charge: $E$ varies as the inverse square of distance.
+Клетка Фарадея защищает и человека снаружи // Защита есть только внутри оболочки. Снаружи поле существует.|A Faraday cage also protects a person outside // Protection exists only inside the shell. There is a field outside.
+#1.6
+Вы увидели молнию, а гром услышали позже. Можно ли по этому времени найти расстояние?|You saw lightning and heard thunder later. Can you find the distance from this time?
+объясняю по этапам, как возникает молния|explain step by step how lightning forms
+рассчитываю расстояние по времени между вспышкой и громом|calculate distance from the time between flash and thunder
+обосновываю правила защиты от молнии|give reasons for lightning safety rules
+Время говорит о расстоянии|Time tells the distance
+После вспышки вы начали считать. Если счёт длится дольше, опасность ближе или дальше?|You start counting after the flash. If the count is longer, is the danger nearer or farther?
+Если расстояние увеличить в 2 раза, время ожидания...|If the distance doubles, the waiting time...
+Установите 0,68 км и нажмите «Начать», затем повторите для 1,36 км.|Set 0.68 km and press “Start”, then repeat with 1.36 km.
+Запишите время, когда звук дошёл до наблюдателя.|Record the time when the sound reaches the observer.
+Скорость звука постоянна, значит, $t = s/v$: расстояние и время прямо пропорциональны.|The speed of sound is constant, so $t = s/v$: distance and time are directly proportional.
+Гром возникает после молнии // Они возникают почти одновременно, просто звук доходит медленнее.|Thunder forms after the lightning // Both form at almost the same time; sound just travels more slowly.
+Приближается ли туча|Is the cloud coming closer
+Сначала вы насчитали 10 с, затем 6 с. Куда движется туча?|You counted 10 s first, then 6 s. Which way is the cloud moving?
+Если время уменьшается, туча... // приближается // удаляется // стоит на месте|If the time gets shorter, the cloud is... // coming closer // moving away // staying in place
+Установите 3,4 км, затем 2,04 км и измерьте оба времени.|Set 3.4 km, then 2.04 km and measure both times.
+Запишите разность времён и расстояний.|Record the differences in time and distance.
+Время сократилось — значит, сократился путь звука. Туча приблизилась на 1360 м.|A shorter time means a shorter path for the sound. The cloud came 1360 m closer.
+Громкий звук всегда означает малое расстояние // Громкость зависит и от силы молнии. Расстояние показывает время.|A loud sound always means it is close // Loudness also depends on the strength of the lightning. Time shows the distance.
+Температура воздуха и звук|Air temperature and sound
+В жаркий день звук распространяется быстрее. Меняет ли это оценку?|Sound travels faster on a hot day. Does this change the estimate?
+Если скорость звука больше, время для того же расстояния...|If the speed of sound increases, the time for the same distance...
+Оставьте 1,7 км и увеличьте скорость с 330 до 350 м/с.|Keep 1.7 km and increase the speed from 330 to 350 m/s.
+Найдите разницу двух времён в процентах.|Find the difference between the two times as a percentage.
+Разница всего около 6%. Поэтому для быстрой оценки достаточно 340 м/с.|The difference is only about 6%. So 340 m/s is good enough for a quick estimate.
+Нужно обязательно учитывать время прихода света // Свет проходит 1 км за несколько миллионных долей секунды, это незаметно.|You must allow for the travel time of light // Light covers 1 km in a few millionths of a second, which is unnoticeable.

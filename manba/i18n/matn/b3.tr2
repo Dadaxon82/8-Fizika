@@ -1,0 +1,340 @@
+391 Что экономичнее греет зимой?|Which heats most economically in winter?
+392 лампа накаливания|filament lamp
+393 всё одинаково|all the same
+394 кондиционер (тепловой насос)|air conditioner (heat pump)
+395 спиральный обогреватель|coil heater
+396 Он переносит ещё и тепло наружного воздуха.|It also moves heat from the outside air.
+397 Что автоматически выключает чайник?|What switches a kettle off automatically?
+398 Биметаллический выключатель, который изгибается от пара.|A bimetallic switch that bends in the steam.
+399 Зачем удаляют накипь?|Why is limescale removed?
+400 Чтобы улучшить теплопередачу и сберечь энергию.|To improve heat transfer and save energy.
+401 Формула тепла, нужного для нагрева воды?|The formula for the heat needed to warm water?
+402 Почему делать нагревательный элемент из меди – плохая идея? Назовите две причины.|Why is it a bad idea to make a heating element from copper? Give two reasons.
+403 Сопротивление меди очень мало, ток чрезмерно возрастёт. Кроме того, медь плавится при 1085 °C и быстро окисляется при нагревании.|The resistance of copper is very low, so the current becomes far too large. Also, copper melts at 1085 °C and oxidises quickly when heated.
+404 Почему кипятильник, включённый без воды, быстро выходит из строя?|Why does an immersion heater switched on without water soon fail?
+405 Вода не отводит тепло, элемент перегревается и сгорает.|There is no water to carry the heat away, so the element overheats and burns out.
+406 Спираль нагревателя порвалась, мастер укоротил и соединил её. Увеличится или уменьшится теперь мощность? Безопасно ли это?|A heater coil broke; the repairer shortened and joined it. Does its power now increase or decrease? Is this safe?
+407 мощность|power
+408 безопасно ли|is it safe
+410 Сопротивление уменьшается, мощность {1} растёт. Опасно: ток увеличится, спираль и провода перегреются.|The resistance falls and the power {1} rises. Dangerous: the current increases and the coil and wires overheat.
+411 Отметьте требования к материалу нагревательного элемента: «большое», «малое», «высокая», «низкая».|Mark the requirements for a heating element material: “large”, “small”, “high”, “low”.
+412 удельное сопротивление должно быть ……;|its resistivity must be ……;
+413 температура плавления должна быть …….|its melting point must be …….
+414 высокая.|high.
+415 Нагревательные приборы|Heating appliances
+416 Преимущество|Advantage
+417 Опасность или недостаток|Danger or disadvantage
+418 сварочный аппарат|welding machine
+419 Чайник: быстро греет, высокий КПД; потребляет большой ток, пар обжигает. Утюг: температура регулируется; без присмотра может вызвать пожар. Сварка: прочное соединение; свет дуги обжигает глаза. Принимаются и другие верные ответы.|Kettle: heats fast, high efficiency; draws a large current, steam burns. Iron: adjustable temperature; may cause a fire if left unattended. Welding: a strong joint; the arc light burns the eyes. Other correct answers are accepted.
+420 На рис. 3.3 показана температура подошвы утюга мощностью 1200 Вт.|Fig. 3.3 shows the plate temperature of a 1200 W iron.
+421 Изменение температуры утюга|Change of iron temperature
+422 При какой температуре терморегулятор размыкает цепь и при какой замыкает?|At what temperature does the thermostat open the circuit, and at what temperature does it close it?
+423 размыкает|opens
+424 замыкает|closes
+426 Размыкает при 200 °C, замыкает при 180 °C.|It opens at 200 °C and closes at 180 °C.
+427 Сколько всего минут элемент был включён за первые 6 минут?|For how many minutes in total was the element on during the first 6 minutes?
+428 Сколько энергии израсходовано за это время? А если бы терморегулятора не было?|How much energy was used in this time? And without a thermostat?
+429 с терморегулятором|with the thermostat
+430 при непрерывной работе|running non-stop
+432 {1}; при непрерывной работе ушло бы 432 кДж, и утюг перегрелся бы.|{1}; running non-stop it would use 432 kJ and overheat.
+433 Мастер соединил порванную спираль, укоротив её на 20%. Прежняя мощность нагревателя 1000 Вт (220 В). Найдите новую мощность. Чем опасен такой ремонт?|A repairer joined a broken coil, making it 20% shorter. The heater’s power was 1000 W (220 V). Find the new power. Why is this repair dangerous?
+434 Сопротивление составит 0,8 прежнего, мощность {1}. Ток вырастет (с 4,5 А до 5,7 А), спираль и провода перегреваются, быстро сгорают, возможен пожар.|The resistance becomes 0.8 of the original, the power {1}. The current rises (from 4.5 A to 5.7 A); the coil and wires overheat, burn out soon, and there is a fire risk.
+435 Комнате за ночь нужно 6 кВт·ч тепла. Обычный обогреватель из 1 Дж электроэнергии даёт 1 Дж тепла, а кондиционер, перенося тепло, – 3 Дж.|A room needs 6 kW·h of heat overnight. An ordinary heater gives 1 J of heat from 1 J of electrical energy, while an air conditioner, by moving heat, gives 3 J.
+436 Сколько электроэнергии израсходует каждый?|How much electrical energy does each use?
+437 обогреватель|heater
+439 Обогреватель 6 кВт·ч, кондиционер 2 кВт·ч.|The heater 6 kW·h, the air conditioner 2 kW·h.
+440 Ученик сказал: «КПД кондиционера 300%, значит, он нарушает закон сохранения энергии». Ответьте ему.|A student said, “The efficiency of an air conditioner is 300%, so it breaks the law of conservation of energy.” Reply to them.
+441 Закон не нарушается: кондиционер не создаёт тепло из ничего, а переносит его из наружного воздуха в комнату. Из 3 Дж 1 Дж берётся из электроэнергии, 2 Дж – снаружи. Это число не КПД в обычном смысле.|The law is not broken: an air conditioner does not create heat from nothing but moves it from the outside air into the room. Of the 3 J, 1 J comes from electrical energy and 2 J from outside. This number is not efficiency in the usual sense.
+442 Спроектируйте для путешественников небольшой кипятильник, который работает от автомобильного аккумулятора 12 В и нагревает 0,3 кг воды от 20 °C до 80 °C за 10 минут. Потери не учитывайте.|Design a small heater for travellers that works from a 12 V car battery and heats 0.3 kg of water from 20 °C to 80 °C in 10 minutes. Ignore losses.
+443 Найдите нужную мощность.|Find the power needed.
+444 Вычислите силу тока и сопротивление спирали.|Calculate the current and resistance of the coil.
+445 Почему реальный кипятильник греет медленнее? Как улучшить ваш проект?|Why does a real heater work more slowly? How would you improve your design?
+446 Часть тепла уходит в посуду и воздух. Критерий: предложены теплоизоляция, крышка или увеличение мощности.|Some heat goes to the vessel and the air. Criterion: insulation, a lid or more power is suggested.
+447 Задание из учебника: энергетическая карта нашего дома|Textbook task: an energy map of our home
+448 Неделю ведите «дневник энергии»: запишите мощность не менее 6 приборов по этикеткам и отмечайте время их работы.|Keep an “energy diary” for a week: write down the power of at least 6 appliances from their labels and note how long they work.
+449 По {1} вычислите недельный расход каждого в кВт·ч и постройте столбчатую диаграмму.|Use {1} to calculate the weekly use of each in kW·h and draw a bar chart.
+450 Составьте план, уменьшающий расход на 15%. Обсудите его с семьёй.|Make a plan that cuts use by 15%. Discuss it with your family.
+451 Сравните диаграммы в паре: какой прибор у вас обоих на первом месте?|Compare charts in pairs: which appliance is first for both of you?
+452 Как изменится результат, если увеличить массу воды?|How does the result change if the mass of water increases?
+453 Семья 6 раз в день кипятит полный (1,5 литра) чайник, а использует каждый раз 0,5 литра. Дайте совет.|A family boils a full (1.5 litre) kettle 6 times a day but uses 0.5 litre each time. Give advice.
+454 высокая|high
+455 низкая|low
+456 сравните нагревательные приборы|compare heating appliances
+457 проанализируете график температуры утюга с терморегулятором|analyse the temperature graph of an iron with a thermostat
+458 выберете способ отопления по расходу энергии|choose a heating method by its energy use
+459 η·P·t = c·m·Δt.|η·P·t = c·m·Δt.
+460 Если кипятить столько, сколько нужно, уйдёт примерно в 3 раза меньше энергии. Полезно также удалять накипь и хранить кипяток в термосе.|Boiling only what is needed takes about 3 times less energy. It also helps to remove limescale and keep hot water in a thermos.
+461 Объясняю назначение нагревательного элемента и терморегулятора|I can explain what a heating element and a thermostat do
+462 Вычисляю время нагрева воды с учётом КПД|I can calculate the time to heat water using efficiency
+463 Сравниваю устройства по преимуществам и недостаткам|I can compare devices by their advantages and disadvantages
+464 домашняя цепь|household circuit
+465 Параллельные ветви|Parallel branches
+466 Каждый домашний прибор подключён параллельно между <b>фазным</b> и <b>нейтральным</b> проводами и получает 220 В. Складываются и мощности, и токи.|Every home appliance is connected in parallel between the <b>live</b> and <b>neutral</b> wires and gets 220 V. Both the powers and the currents add up.
+467 Упрощённая схема домашней цепи. Выключатели и предохранитель стоят в фазном проводе.|Simplified diagram of a household circuit. The switches and the fuse are in the live wire.
+468 Когда ток превышает норму, <b>предохранитель</b> размыкает цепь. В плавком предохранителе плавится проволочка, а автомат отключается сам. Его ток подбирают по сечению провода.|When the current is too large, the <b>fuse</b> breaks the circuit. In a melting fuse the wire melts, while a circuit breaker trips by itself. Its rating is chosen to suit the wire cross-section.
+469 Плавкий предохранитель.|A melting fuse.
+470 Заземление и УЗО|Earthing and the RCD
+471 Заземляющий провод защищает металлический корпус. <b>УЗО</b> сравнивает токи фазы и нейтрали и при разнице сразу размыкает цепь.|The earth wire protects the metal case. An <b>RCD</b> compares the live and neutral currents and breaks the circuit at once if they differ.
+472 Место выключателя|Where the switch goes
+473 Выключатель и предохранитель ставят в фазный провод. Тогда выключенный прибор не остаётся под напряжением.|The switch and fuse are placed in the live wire. Then an appliance that is off is not left live.
+474 Группа кухонных розеток защищена автоматом на 16 А. Одновременно включили чайник 2 кВт, микроволновку 900 Вт и тостер 1,1 кВт. Сработает ли автомат? Напряжение 220 В.|A group of kitchen sockets is protected by a 16 A breaker. A 2 kW kettle, a 900 W microwave and a 1.1 kW toaster are switched on together. Will the breaker trip? The voltage is 220 V.
+475 {1}, автомат отключится. Приборы нужно включать по очереди.|{1}, the breaker trips. Use the appliances one at a time.
+476 Не ставьте вместо сгоревшего предохранителя провод или гвоздь! Ток возрастёт без ограничения, и в доме может начаться пожар.|Never replace a blown fuse with a wire or a nail! The current would rise without limit and could start a fire.
+477 P = ΣP; I = P/U|P = ΣP; I = P/U
+478 Мощности типовые; считается, что автомат отключается сразу при I > F.|The powers are typical; the breaker is taken to trip at once when I > F.
+479 2000 Вт, 900 Вт и 1100 Вт, 220 В. Каков общий ток?|2000 W, 900 W and 1100 W, 220 V. What is the total current?
+480 Какова наибольшая общая мощность в киловаттах для группы на 16 А при 220 В?|What is the greatest total power, in kilowatts, for a 16 A group at 220 V?
+481 К удлинителю на 10 А подключён обогреватель 1500 Вт. Сколько ватт ещё можно добавить?|A 1500 W heater is connected to a 10 A extension lead. How many more watts can be added?
+482 Мощность на этикетке приблизительна, и напряжение сети меняется на ±10%. Если расчёт близок к пределу, оставляют запас.|The power on the label is approximate, and the mains voltage varies by ±10%. If the result is close to the limit, leave a margin.
+483 Сколько вольт составляет напряжение, на 10% меньшее 220 В?|How many volts is 10% below 220 V?
+484 Если предохранитель сгорел, можно временно поставить гвоздь.|If a fuse blows, a nail can be used for a while.
+485 Ни в коем случае. Гвоздь не расплавится и при очень большом токе, изоляция провода загорится. Нужно найти причину и поставить такой же предохранитель.|Absolutely not. A nail does not melt even at a very large current; the wire insulation catches fire. Find the cause and fit the same kind of fuse.
+486 В нейтральном проводе никогда не бывает тока|There is never a current in the neutral wire
+487 Ток работающего прибора проходит и по нейтральному проводу. Касаться его нельзя.|The current of a working appliance also passes through the neutral wire. It must not be touched.
+488 Предохранитель защищает человека от удара током|A fuse protects people from electric shock
+489 Он защищает провод от чрезмерного тока. Для человека нужны УЗО и заземление.|It protects the wire from excess current. People need an RCD and earthing.
+490 Если вынуть вилку, в розетке не остаётся напряжения|If the plug is pulled out, the socket has no voltage
+491 В розетке всегда есть 220 В.|A socket always has 220 V.
+492 Как соединены домашние приборы?|How are home appliances connected?
+493 смешанно, последовательно|mixed, in series
+494 не соединены|they are not connected
+495 Каждому нужно 220 В.|Each needs 220 V.
+496 В какой провод ставят выключатель?|In which wire is the switch placed?
+497 в заземляющий|the earth wire
+498 в фазный|the live wire
+499 в нейтральный|the neutral wire
+500 При выключении прибор отсоединяется от напряжения.|When switched off, the appliance is disconnected from the voltage.
+501 Для чего служит жёлто-зелёный провод?|What is the yellow-green wire for?
+502 Он защищает металлический корпус.|It protects the metal case.
+503 Что сравнивает УЗО?|What does an RCD compare?
+504 токи в фазном и нейтральном проводах|the currents in the live and neutral wires
+505 две розетки|two sockets
+506 температуру и время|temperature and time
+507 напряжение и мощность|voltage and power
+508 Разница означает, что ток «утекает».|A difference means that current is “leaking”.
+509 Какой предохранитель подходит утюгу 1100 Вт?|Which fuse suits a 1100 W iron?
+510 {1}, берут немного больший.|{1}, choose one slightly larger.
+511 Общая мощность 5,5 кВт. Ток при 220 В?|The total power is 5.5 kW. The current at 220 V?
+512 Автомат отключается снова и снова. Первый шаг?|A breaker keeps tripping. What is the first step?
+513 поставить автомат большего номинала|fit a larger breaker
+514 соединить проводом|bridge it with a wire
+515 удерживать автомат|hold the breaker on
+516 выключить часть приборов и найти причину|switch off some appliances and find the cause
+517 Это признак перегрузки или короткого замыкания.|This is a sign of overload or a short circuit.
+518 В комнате розетка работает, а лампа не горит. О чём это говорит?|In a room the socket works but the lamp does not. What does this show?
+519 они соединены последовательно|they are in series
+520 счётчик сломан|the meter is broken
+521 они в отдельных параллельных ветвях|they are in separate parallel branches
+522 станция отключилась|the power station is off
+523 Если одна ветвь оборвана, другая работает.|If one branch is broken, the other still works.
+524 Как работает плавкий предохранитель?|How does a melting fuse work?
+525 При большом токе тонкая проволока плавится и цепь размыкается.|If the current is too large, the thin wire melts and the circuit breaks.
+526 Какие два основных провода входят в дом?|Which two main wires enter a home?
+527 Фазный и нейтральный.|Live and neutral.
+528 Что ставят вместо сгоревшего предохранителя?|What replaces a blown fuse?
+529 Только новый на такой же ток.|Only a new one of the same rating.
+530 Какие две проблемы возникнут, если соединить домашние приборы последовательно?|Which two problems arise if home appliances are connected in series?
+531 Если отключится один, погаснут все; каждому не хватит напряжения, а ток будет одинаков.|If one is switched off, all go off; each gets too little voltage, and the current is the same.
+532 Какой предохранитель подходит телевизору 400 Вт: 1 А, 3 А или 16 А? Обоснуйте расчётом.|Which fuse suits a 400 W TV: 1 A, 3 A or 16 A? Justify with a calculation.
+533 {1}, значит, на 3 А. На 1 А сразу сгорит, а на 16 А сработает при неисправности слишком поздно.|{1}, so 3 A. A 1 A fuse blows at once, and a 16 A one acts too late in a fault.
+534 Стиральная машина с металлическим корпусом не заземлена. Что будет, если фазный провод коснётся корпуса?|A washing machine with a metal case is not earthed. What happens if the live wire touches the case?
+535 Корпус окажется под напряжением 220 В, и коснувшегося человека ударит током. Для этого и нужны заземление и устройство защитного отключения.|The case is at 220 V and anyone touching it gets a shock. That is why earthing and a residual current device are needed.
+536 Какие приборы погаснут, если сгорит предохранитель на рис. 3.3? А если разомкнуть выключатель лампочки?|Which appliances go off if the fuse in Fig. 3.3 blows? And if the bulb’s switch is opened?
+537 Если сгорит предохранитель, погаснут все. Если разомкнуть выключатель лампочки, погаснет только она.|If the fuse blows, all go off. If the bulb’s switch is opened, only the bulb goes out.
+538 Каково назначение предохранителя?|What is a fuse for?
+539 повышать напряжение|to raise the voltage
+540 экономить энергию|to save energy
+541 размыкать цепь, когда ток превышает норму|to break the circuit when the current is too large
+542 удерживать ток постоянным|to keep the current constant
+543 Соотнесите: впишите букву в пустую клетку. A) Плавится, когда ток превышает норму. B) Чувствует разницу токов фазы и нейтрали и отключает. D) Отводит в землю ток, попавший на корпус. E) Отключается сам, можно включить снова.|Match: write the letter in the empty box. A) Melts when the current is too large. B) Senses the difference between live and neutral currents and disconnects. D) Carries current from the case to the ground. E) Trips by itself and can be reset.
+544 плавкий предохранитель|melting fuse
+545 автоматический выключатель|circuit breaker
+546 заземляющий провод|earth wire
+547 плавкий предохранитель, автоматический выключатель, УЗО, заземляющий провод|melting fuse, circuit breaker, RCD, earth wire
+548 плавкий предохранитель – A; автомат – E; УЗО – B; заземляющий провод – D.|melting fuse – A; circuit breaker – E; RCD – B; earth wire – D.
+549 На рис. 3.4 домашняя цепь начерчена не полностью.|Fig. 3.4 shows an unfinished household circuit.
+550 Незаконченная схема|Unfinished circuit
+551 Начертите провода так, чтобы лампочкой управлял выключатель, а розетка работала всегда. Поставьте выключатель в правильный провод.|Draw the wires so that the switch controls the bulb while the socket always works. Put the switch in the correct wire.
+552 Фаза – выключатель – лампочка – нейтраль; розетка подключена отдельно между фазой и нейтралью, независимо от выключателя (после предохранителя).|Live – switch – bulb – neutral; the socket is connected separately between live and neutral, independent of the switch (after the fuse).
+553 Если поставить выключатель в нейтральный провод, лампа тоже гаснет. Почему это всё же опасно?|If the switch is put in the neutral wire, the lamp still goes out. Why is this dangerous all the same?
+554 Патрон выключенной лампы остаётся под фазой, и человека, меняющего лампочку, может ударить током.|The holder of the switched-off lamp stays live, and a person changing the bulb may get a shock.
+555 Для сети 220 В есть предохранители на 3 А, 5 А, 10 А и 16 А. Выберите самый подходящий для каждого прибора.|For a 220 V supply there are fuses of 3 A, 5 A, 10 A and 16 A. Choose the best one for each appliance.
+556 Выбор предохранителя|Choosing a fuse
+557 компьютер|computer
+558 водонагреватель|water heater
+559 компьютер, ток|computer, current
+560 компьютер, предохранитель|computer, fuse
+561 водонагреватель, ток|water heater, current
+562 водонагреватель, предохранитель|water heater, fuse
+563 компьютер, ток, компьютер, предохранитель, утюг, ток, утюг, предохранитель, водонагреватель, ток, водонагреватель, предохранитель|computer, current, computer, fuse, iron, current, iron, fuse, water heater, current, water heater, fuse
+564 Компьютер: 2 А, на 3 А. Утюг: 8 А, на 10 А. Водонагреватель: 15 А, на 16 А.|Computer: 2 A, use 3 A. Iron: 8 A, use 10 A. Water heater: 15 A, use 16 A.
+565 Приборы на кухне: электроплита 3 кВт, чайник 2 кВт, посудомоечная машина 1,8 кВт, микроволновка 0,9 кВт, холодильник 0,2 кВт. На каждую группу ставят автомат на 16 А.|Kitchen appliances: electric cooker 3 kW, kettle 2 kW, dishwasher 1.8 kW, microwave 0.9 kW, refrigerator 0.2 kW. Each group gets a 16 A breaker.
+566 Какую наибольшую мощность выдерживает один автомат?|What is the greatest power one breaker allows?
+567 Найдите общий ток, когда всё работает сразу. Сколько групп нужно самое меньшее?|Find the total current when everything works at once. What is the smallest number of groups needed?
+568 группы|groups
+569 Всего 7,9 кВт, {1}; не менее 3 групп ({2} недостаточно).|7.9 kW in total, {1}; at least 3 groups ({2} is not enough).
+570 Распределите приборы по группам и вычислите ток каждой группы.|Divide the appliances into groups and calculate the current of each group.
+571 Пример: плита + холодильник 3,2 кВт (14,5 А); чайник + микроволновка 2,9 кВт (13,2 А); посудомоечная машина 1,8 кВт (8,2 А). Верно и другое распределение, если каждая группа не превышает 3520 Вт.|Sample: cooker + refrigerator 3.2 kW (14.5 A); kettle + microwave 2.9 kW (13.2 A); dishwasher 1.8 kW (8.2 A). Another division is also correct if no group exceeds 3520 W.
+572 Устройство защитного отключения обнаружило ток 3,42 А в фазе и 3,39 А в нейтрали.|A residual current device detected 3.42 A in the live wire and 3.39 A in the neutral.
+573 Куда уходит остальной ток? Сколько это миллиампер?|Where does the rest of the current go? How many milliamperes is it?
+574 Через повреждённую изоляцию в землю или в землю через человека: 30 мА.|Through damaged insulation to the ground, or through a person to the ground: 30 mA.
+575 Отключится ли в этом случае автомат на 16 А? Почему нужны оба устройства?|Does a 16 A breaker trip in this case? Why are both devices needed?
+576 Не отключится, ток намного меньше 16 А. Автомат защищает провод от чрезмерного тока, а УЗО – человека от тока утечки.|It does not; the current is far below 16 A. The breaker protects the wire from excess current, and the RCD protects people from leakage current.
+577 Как изменится результат, если увеличить число включённых приборов?|How does the result change if more appliances are switched on?
+578 Сосед хочет подключить стиральную машину в ванной через удлинитель к незаземлённой розетке. Ваше мнение?|Your neighbour wants to connect a bathroom washing machine to an unearthed socket through an extension lead. What do you think?
+579 отключится|it trips
+580 не отключится|it does not trip
+581 дополните схему домашней цепи|complete a household circuit diagram
+582 рассчитаете и выберете подходящий предохранитель|calculate and choose the right fuse
+583 разделите цепь кухни на группы|divide a kitchen circuit into groups
+584 P = ΣP; I = P/U.|P = ΣP; I = P/U.
+585 Подключать нельзя. Если во влажном месте ток попадёт на корпус, он пройдёт в землю через человека. Нужны отдельная заземлённая розетка и УЗО, работу выполняет электрик.|It should not be connected. If current reaches the case in a damp place, it passes to the ground through a person. A separate earthed socket and an RCD are needed; an electrician does the work.
+586 В этом упражнении вы только чертите схемы и считаете. Не вскрывайте домашние розетки, выключатели и провода: это работа электрика.|In this exercise you only draw circuits and calculate. Do not open sockets, switches or wires at home: that is a job for an electrician.
+587 Объясняю параллельную схему домашней цепи|I can explain the parallel circuit of a home
+588 Вычисляю общий ток и предсказываю срабатывание предохранителя|I can calculate the total current and predict whether a fuse will act
+589 Различаю предохранитель, УЗО и заземление|I can tell a fuse, an RCD and earthing apart
+590 действие тока на человека|effect of current on people
+591 Опасность определяет ток|Current determines the danger
+592 1 мА уже ощущается, при 10–15 мА рука не может отпустить провод, 50–100 мА опасны для жизни.|1 mA can just be felt, at 10–15 mA the hand cannot let go of the wire, 50–100 mA is life-threatening.
+593 Влажная кожа|Wet skin
+594 Сопротивление сухой кожи велико, у мокрой оно в десятки раз меньше. Поэтому во влажном месте опасным может быть и низкое напряжение.|Dry skin has a high resistance; wet skin has tens of times less. So even a low voltage can be dangerous in a damp place.
+595 Если провода с повреждённой изоляцией коснутся друг друга, сопротивление резко упадёт, ток вырастет, провода раскалятся и загорятся.|If wires with damaged insulation touch, the resistance drops sharply, the current rises, and the wires overheat and burn.
+596 Порядок помощи|Order of first aid
+597 1) Отключите ток, 2) не касайтесь голыми руками, 3) позвоните 103, 4) проверьте дыхание и сознание, 5) будьте рядом до прихода врача. Не приближайтесь к высоковольтной линии.|1) Switch off the current, 2) do not touch with bare hands, 3) call 103, 4) check breathing and consciousness, 5) stay until the doctor arrives. Do not go near a high-voltage line.
+598 Допустимый ток для проводов (для учебных расчётов, приближённо)|Permitted current for wires (for exercises, approximate)
+599 Медь, А|Copper, A
+600 Алюминий, А|Aluminium, A
+601 Действие тока на человека (сетевой ток, приближённо)|Effect of current on people (mains current, approximate)
+602 Действие|Effect
+603 ощущается лёгкое покалывание|slight tingling is felt
+604 мышцы сводит, рука не может отпустить провод|muscles contract, the hand cannot let go of the wire
+605 нарушается работа сердца, жизнь в опасности|the heart is disturbed, life is in danger
+606 Примем сопротивление тела человека 20 кОм в сухом состоянии и 1 кОм в мокром. Какой ток пройдёт через тело в обоих случаях при касании провода под напряжением 220 В?|Take the resistance of the human body as 20 kΩ when dry and 1 kΩ when wet. What current passes through the body in each case on touching a 220 V wire?
+607 Закон Ома: {1}.|Ohm’s law: {1}.
+608 11 мА болезненны, рука может не отпустить провод. А 220 мА смертельны. Не касайтесь розетки и выключателя мокрыми руками!|11 mA is painful and the hand may not let go. 220 mA is fatal. Do not touch sockets and switches with wet hands!
+609 Правила безопасности - Не приближайтесь к оборванному проводу на земле, позовите взрослых и электрослужбу. Земля вокруг тоже может быть под напряжением. - Ничего не вставляйте в розетку и пустой патрон. Если в доме маленький ребёнок, поставьте на розетки заглушки. - Прежде чем забивать гвоздь в стену, проверьте, не проходит ли там провод. - Не пользуйтесь электроприборами в ванной, не ставьте там и телефон на зарядку. - Вынимайте вилку, держась за неё, а не за шнур. - Перед ремонтом отключите автомат. Ремонт должен выполнять специалист.|Safety rules - Do not go near a broken wire on the ground; call adults and the electricity service. The ground around it may also be live. - Do not put anything into a socket or an empty lamp holder. If there is a small child, fit socket covers. - Before driving a nail into a wall, check that no wire runs there. - Do not use electrical appliances in the bath, and do not charge a phone there. - Pull the plug itself, not the cord. - Switch off the breaker before repairs. Repairs must be done by a specialist.
+610 Сопротивление тела меняется в несколько раз в зависимости от человека, влажности кожи и места касания; как безопасное значение не используется.|Body resistance varies several times with the person, skin moisture and point of contact; it is not used as a safe value.
+611 220 В, 20 кОм. Сколько миллиампер ток?|220 V, 20 kΩ. How many milliamperes is the current?
+612 220 В, 1 кОм. Сколько миллиампер ток?|220 V, 1 kΩ. How many milliamperes is the current?
+613 42 В, 2 кОм. Сколько миллиампер ток?|42 V, 2 kΩ. How many milliamperes is the current?
+614 Сопротивление тела зависит от человека, влажности кожи, площади касания и различается в несколько раз. Этот расчёт приближённый, как «безопасное значение» он не используется.|Body resistance depends on the person, skin moisture and contact area and differs several times. This calculation is approximate and is not used as a “safe value”.
+615 Если сопротивление меняется от 1 до 5 кОм, каков наименьший ток при 220 В в миллиамперах?|If the resistance varies from 1 to 5 kΩ, what is the smallest current at 220 V, in milliamperes?
+616 {1}: опасно даже в лучшем случае.|{1}: dangerous even in the best case.
+617 Человек в резиновых тапочках может спокойно касаться провода.|A person in rubber slippers can safely touch a wire.
+618 Неверно. Тапочки могут быть влажными или тонкими, ток может пройти через вторую руку или стену. Провода под напряжением никогда не касаются.|Wrong. The slippers may be damp or thin, and current may pass through the other hand or a wall. Never touch a live wire.
+619 Птица остаётся жива, потому что её лапки – изоляторы|A bird survives because its feet are insulators
+620 Обе её лапки на одном проводе, напряжение между ними очень мало. Коснувшись другого провода или опоры, она погибнет.|Both its feet are on one wire and the voltage between them is very small. If it touches another wire or the pole, it dies.
+621 Поражённого током нужно сразу оттащить рукой|A person being shocked should be pulled away by hand at once
+622 Сначала отключают ток, иначе ударит и вас.|First switch off the current, otherwise you will be shocked too.
+623 Горящий электроприбор тушат водой|Water is used on a burning electrical appliance
+624 Вода проводит ток. Сначала отключают сеть, затем применяют порошковый или углекислотный огнетушитель.|Water conducts. First disconnect the supply, then use a powder or carbon dioxide extinguisher.
+625 Что непосредственно определяет опасность для человека?|What directly determines the danger to a person?
+626 цена электроэнергии|the price of electricity
+627 сила тока через тело|the current through the body
+628 цвет провода|the colour of the wire
+629 длина провода|the length of the wire
+630 Этот ток определяют напряжение и сопротивление.|Voltage and resistance determine this current.
+631 110 В, 5 кОм. Ток?|110 V, 5 kΩ. The current?
+632 Первое действие при помощи поражённому током?|The first thing to do for a person who is being shocked?
+633 дать воды|give water
+634 отключить ток|switch off the current
+635 закопать в землю|bury them in soil
+636 тянуть за руку|pull them by the hand
+637 Помогающий защищает и себя.|The helper must protect themselves too.
+638 На земле лежит оборванный провод. Что делаем?|A broken wire lies on the ground. What do we do?
+639 отодвинем палкой|push it aside with a stick
+640 перепрыгнем|jump over it
+641 возьмём в перчатках|pick it up with gloves
+642 не приближаясь, вызовем электрослужбу|keep away and call the electricity service
+643 Земля вокруг тоже может быть под напряжением.|The ground around it may also be live.
+644 Номер скорой помощи?|The ambulance number?
+645 101 – пожарная служба, 104 – газовая.|101 is the fire service, 104 the gas service.
+646 Что резко возрастает при коротком замыкании?|What rises sharply in a short circuit?
+647 знак заряда|the sign of the charge
+648 Сопротивление очень мало.|The resistance is very small.
+649 Каково наибольшее напряжение при 3 кОм, чтобы ток не превысил 15 мА?|What is the greatest voltage at 3 kΩ so that the current does not exceed 15 mA?
+650 Почему опасно пользоваться феном в ванной?|Why is it dangerous to use a hairdryer in the bathroom?
+651 сопротивление влажной кожи мало, и вода проводит ток|wet skin has low resistance and water conducts
+652 напряжение возрастает|the voltage rises
+653 фен остывает|the hairdryer cools down
+654 ток падает до нуля|the current falls to zero
+655 Через тело может пройти большой ток.|A large current may pass through the body.
+656 Загорелся электроприбор. Первый шаг?|An electrical appliance is on fire. The first step?
+657 Отключить от сети, не лить воду.|Disconnect it from the mains; do not use water.
+658 Какой ток опасен для жизни?|What current is life-threatening?
+659 Примерно 50 мА и более.|About 50 mA and above.
+660 Что делать с прибором, у которого повреждён провод?|What do we do with an appliance that has a damaged cord?
+661 Не пользоваться, отдать мастеру.|Do not use it; take it to a repairer.
+662 Птицы спокойно сидят на голом высоковольтном проводе. Почему их не бьёт током?|Birds sit safely on a bare high-voltage wire. Why are they not shocked?
+663 Обе лапки птицы на одном проводе, напряжение между ними очень мало. Она не касается земли или другого провода, поэтому заметного тока через тело нет.|Both the bird’s feet are on one wire and the voltage between them is very small. It does not touch the ground or another wire, so no noticeable current passes through its body.
+664 К алюминиевому проводу сечением 1,5 мм² при 220 В подключили приборы общей мощностью 1,8 кВт. По таблице 3.4 определите, безопасно ли это.|Appliances with a total power of 1.8 kW were connected at 220 V to an aluminium wire with a cross-section of 1.5 mm². Use Table 3.4 to decide whether this is safe.
+665 {1}, в таблице для алюминия 7 А. Опасно.|{1}; the table gives 7 A for aluminium. Dangerous.
+666 К дому в 100 м проведена двухпроводная алюминиевая линия (общая длина проводов 200 м, сечение 4 мм²). Какое напряжение теряется в линии при токе 10 А? ({1})|A two-wire aluminium line runs to a house 100 m away (total wire length 200 m, cross-section 4 mm²). What voltage is lost in the line at a current of 10 A? ({1})
+667 Теряется {1}, {2}.|{1}, {2} is lost.
+668 Одноклассник сказал: «Батарейка 9 В, значит, её можно спокойно замыкать накоротко». Ответьте ему.|A classmate said, “The battery is 9 V, so it is fine to short-circuit it.” Reply to them.
+669 Для человека 9 В не опасны, но при коротком замыкании ток велик: батарейка и провод нагреваются и могут обжечь, батарейка может лопнуть.|9 V is no danger to a person, but in a short circuit the current is large: the battery and wire heat up and can burn you, and the battery may burst.
+670 Человек, сушащий волосы в ванной, в опасности.|A person drying their hair in the bathroom is in danger.
+671 Объясните по закону Ома, как влажная кожа влияет на силу тока.|Use Ohm’s law to explain how wet skin affects the current.
+672 Сопротивление влажной кожи мало, по {1} ток возрастает.|Wet skin has low resistance, so by {1} the current increases.
+673 Если его ударит током, что вы сделаете первым и почему?|If they are shocked, what will you do first and why?
+674 Отключить автомат или выдернуть вилку, потому что при касании ударит и вас.|Switch off the breaker or pull the plug, because if you touch them you will be shocked too.
+675 Назовите устройство, предотвращающее такой случай, и опишите его работу.|Name a device that prevents such an accident and describe how it works.
+676 Устройство защитного отключения: если токи фазы и нейтрали различаются, оно размыкает цепь за долю секунды.|A residual current device: if the live and neutral currents differ, it breaks the circuit in a fraction of a second.
+677 Поражённого током нужно сразу схватить за руку и оторвать от провода.|A person being shocked should be grabbed by the hand at once and pulled off the wire.
+678 Y: сначала отключают ток, иначе ударит и спасателя.|Y: first switch off the current, otherwise the rescuer is shocked too.
+679 Если предохранитель сгорел, его можно временно заменить проводом.|If a fuse blows, it can be replaced with a wire for a while.
+680 Y: провод не расплавится, возможен пожар; ставят только подходящий предохранитель.|Y: the wire does not melt and a fire may start; only the correct fuse is fitted.
+681 Вилку нужно вынимать, держась за неё, а не за шнур.|Pull out the plug by holding the plug, not the cord.
+682 В цепи на рис. 3.5 последовательно соединены две одинаковые лампочки. Если замкнуть ключ <i>K</i>, концы 2-й лампочки соединятся проводом.|In the circuit in Fig. 3.5 two identical bulbs are in series. If switch <i>K</i> is closed, the ends of bulb 2 are joined by a wire.
+683 Лампочка, замкнутая накоротко|Short-circuited bulb
+684 Что произойдёт с каждой лампочкой при замыкании <i>K</i>?|What happens to each bulb when <i>K</i> is closed?
+685 лампочка 1|bulb 1
+686 лампочка 2|bulb 2
+688 Лампочка 2 погаснет, лампочка 1 загорится ярче.|Bulb 2 goes out and bulb 1 gets brighter.
+689 Батарея 6 В, сопротивление каждой лампочки 6 Ом. Найдите силу тока до и после замыкания ключа. Сопротивление проводов не учитывайте.|The battery is 6 V and each bulb is 6 Ω. Find the current before and after the switch is closed. Ignore the resistance of the wires.
+690 до|before
+691 после|after
+693 До {1}, после {2}.|Before {1}, after {2}.
+694 Почему опасно, если замкнуть и концы 1-й лампочки?|Why is it dangerous to join the ends of bulb 1 too?
+695 В цепи почти не останется сопротивления, ток резко возрастёт, провод и батарея раскалятся.|There is almost no resistance left in the circuit; the current rises sharply and the wire and battery overheat.
+696 Удлинитель сделан из медного провода 1 мм² (допустимый ток 6 А, напряжение 220 В).|An extension lead is made of 1 mm² copper wire (permitted current 6 A, voltage 220 V).
+697 Приборы какой общей мощности можно к нему подключить?|What total appliance power can be connected to it?
+698 К нему подключили обогреватель 2,2 кВт. Найдите силу тока и объясните опасность.|A 2.2 kW heater was connected to it. Find the current and explain the danger.
+699 {1}: выделяемое тепло пропорционально квадрату тока, в {2} раза больше допустимого, изоляция может расплавиться и загореться.|{1}: the heat released is proportional to the square of the current, {2} times more than permitted; the insulation may melt and catch fire.
+700 Ток через тело более 50 мА опасен для жизни. Сопротивление тела зависит от состояния кожи (приближённые значения).|A current above 50 mA through the body is life-threatening. Body resistance depends on the state of the skin (approximate values).
+701 Состояние кожи|State of the skin
+702 при 42 В, мА|at 42 V, mA
+703 при 220 В, мА|at 220 V, mA
+704 сухая|dry
+705 влажная|damp
+706 мокрая|wet
+707 Заполните таблицу и отметьте клетки, опасные для жизни.|Complete the table and mark the life-threatening cells.
+708 сухая, 42 В|dry, 42 V
+709 сухая, 220 В|dry, 220 V
+710 влажная, 42 В|damp, 42 V
+711 влажная, 220 В|damp, 220 V
+712 мокрая, 42 В|wet, 42 V
+713 мокрая, 220 В|wet, 220 V
+715 Сухая: 2,1 и 11 мА; влажная: 21 и 110 мА; мокрая: 52,5 и 275 мА. Опасно (более 50 мА): 110; 52,5; 275 мА.|Dry: 2.1 and 11 mA; damp: 21 and 110 mA; wet: 52.5 and 275 mA. Dangerous (above 50 mA): 110; 52.5; 275 mA.
+716 Всегда ли безопасно напряжение 42 В? Ответьте, опираясь на таблицу.|Is 42 V always safe? Answer using the table.
+717 Нет: при мокрой коже и 42 В дают ток более 50 мА, а уже при 21 мА рука может не отпустить провод.|No: with wet skin even 42 V gives more than 50 mA, and at 21 mA the hand may be unable to let go of the wire.
+718 Обоснуйте этим расчётом правило не пользоваться в ванной феном и зарядным устройством.|Use this calculation to justify the rule against using a hairdryer or phone charger in the bathroom.
+719 В ванной кожа мокрая, при 220 В ток достигает 275 мА, это в несколько раз выше опасного предела.|In the bathroom the skin is wet, and at 220 V the current reaches 275 mA, several times above the dangerous limit.
+720 Ситуация: ваш друг коснулся во дворе неисправного насоса и упал, рука осталась на проводе. Насос включён в розетку, автомат в доме. Запишите свои действия по порядку и укажите причину каждого.|Situation: your friend touched a faulty pump in the yard and fell, with a hand still on the wire. The pump is plugged into a socket, and the breaker is in the house. Write your actions in order and give the reason for each.
+721 Критерий: 1) не касается друга, отключает ток (автомат или вилка); 2) если отключить нельзя, отодвигает провод сухим деревом; 3) зовёт взрослых и звонит 103; 4) проверяет дыхание и сознание, помощь оказывает обученный человек; 5) осмотр врача. Первым шагом обязательно должно быть отключение тока.|Criterion: 1) does not touch the friend, switches off the current (breaker or plug); 2) if that is impossible, moves the wire away with dry wood; 3) calls adults and 103; 4) checks breathing and consciousness, a trained person gives aid; 5) a doctor’s check. The first step must be switching off the current.
+722 Задание из учебника: найдите опасность|Textbook task: find the danger
+723 В группе из трёх человек осмотрите одну комнату дома или школы (ничего не трогайте). Составьте список опасных ситуаций: перегруженный удлинитель, сломанная розетка, прибор у воды, шнур под ковром. Для каждой заполните столбцы: <i>опасность – физическая причина – решение</i>. Сообщите о найденном ответственным взрослым.|In a group of three, look over one room at home or school (do not touch anything). List the dangers: an overloaded extension lead, a broken socket, an appliance near water, a cord under a carpet. For each fill in the columns: <i>danger – physical reason – solution</i>. Tell the responsible adults what you found.
+724 Как изменится результат, если увеличить напряжение?|How does the result change if the voltage increases?
+725 Дома есть маленький ребёнок. Предложите три меры электробезопасности и объясните каждую.|There is a small child at home. Suggest three electrical safety measures and give the reason for each.
+726 безопасно|safe
+727 опасно|dangerous
+728 найдёте на схеме короткое замыкание|find a short circuit in a diagram
+729 вычислите ток через тело и оцените опасность|calculate the current through the body and assess the danger
+730 составите правильный порядок действий при несчастном случае|put the right actions in order for an accident
+731 Заглушки на розетки (туда не вставят металлический предмет), УЗО (сразу отключает при утечке), хранение проводов и зарядных устройств вне досягаемости ребёнка. Повреждённые провода заменяют.|Socket covers (no metal object can be pushed in), an RCD (cuts off at once if current leaks), keeping wires and chargers out of the child’s reach. Damaged wires are replaced.
+732 Опасность для человека определяется не самим напряжением, а током, прошедшим через тело. Мокрая кожа резко уменьшает сопротивление.|The danger to a person is determined not by the voltage itself but by the current through the body. Wet skin sharply lowers the resistance.
+733 Сравните свой порядок действий с порядком соседа. Совпадает ли первый шаг? Нет ли шага, который подвергает опасности самого спасателя?|Compare your order of actions with your partner’s. Is the first step the same? Is there any step that puts the rescuer in danger?
+734 Оцениваю ток через тело по закону Ома|I can estimate the current through the body with Ohm’s law
+735 Объясняю причину короткого замыкания|I can explain what causes a short circuit
+736 Называю правильный порядок действий при поражении током|I can state the right order of actions for electric shock
+737 Контрольная по главе 3|Chapter 3 test

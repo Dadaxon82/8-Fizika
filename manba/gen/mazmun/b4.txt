@@ -1,0 +1,408 @@
+@4.1 metall
+S Lampochka tolasi cho'g'langanda uning qarshiligi sovuq holatdagidan 10 martadan ko'proq katta. Nega?
+N metallda tokni erkin elektronlar tashishini tushuntiraman
+N Rikke tajribasining xulosasini asoslayman
+N harorat bilan qarshilik o'zgarishini sababi bilan aytaman
+H Metall ichida|Metall atomlari kristall panjara hosil qiladi. Har bir atom tashqi elektronidan ajralib, musbat ionga aylanadi. Bu elektronlar butun metall bo'ylab erkin yuradi.
+F f4_1
+H Rikke tajribasi|1901-yilda ustma-ust qo'yilgan mis va aluminiy silindrlardan bir yilga yaqin tok o'tkazildi. Silindrlar massasi o'zgarmadi. Demak, tokni ionlar emas, barcha metallda bir xil bo'lgan *elektronlar* tashiydi.
+H Harorat va qarshilik|Qizigan metallda ionlar kuchliroq tebranadi, elektronlar ularga tez-tez uriladi. Shuning uchun metall qarshiligi harorat bilan ortadi.
+H O'ta o'tkazuvchanlik|Juda past haroratda ba'zi metallar qarshiligi birdan nolga tushadi. Bu MRT apparatlarining kuchli g'altaklarida ishlatiladi.
+R Qizitamiz @T=20,R0=10,U=12 #T
+q Lampochka aynan yoqilgan paytda ko'proq kuyadi. Bunga harorat aloqadormi?
+t Metall qizisa, qarshiligi... // ortadi* // kamayadi // o'zgarmaydi
+b Kuchlanishni 12 V da saqlab, haroratni 20 dan 300 °C ga oshiring.
+k Qarshilik, tok va ionlar tebranishini yozing.
+e Ionlar kuchli tebranib, elektronlar yo'lini to'sadi. Sovuq tolada qarshilik kichik, shuning uchun yoqish paytida tok eng katta bo'ladi.
+x Issiq metallda elektronlar ko'payadi, demak, qarshilik kamayadi // Elektronlar soni deyarli o'zgarmaydi, to'qnashuvlar esa ko'payadi.
+y Tolaning sovuq qarshiligi 40 Ω, yonganda 484 Ω. Necha marta ortgan? // 12.1 marta // $484/40 = 12,1$.
+R Sovitamiz @T=100,R0=10,U=12 #T
+q Simni muzlatsak, tok ortadimi?
+t Harorat pasayganda tok kuchi... // ortadi* // kamayadi // o'zgarmaydi
+b Haroratni 100 dan –100 °C gacha tushiring.
+k Qarshilik va tokni yozib, *R–T* grafigini kuzating.
+e Ionlar tebranishi sustlashadi, qarshilik kamayadi va tok ortadi. Grafik to'g'ri chiziqqa yaqin.
+x 0 °C da qarshilik nolga teng // 0 °C Selsiy shkalasining shartli noli. Bu modelda 0 °C da $R_0$ teng.
+y 12 V da qarshilik 10 Ω dan 8 Ω ga tushdi. Tok qanchaga yetdi? // 1.5 A // $12/8 = 1,5 A$.
+R Nechta elektron @T=20,R0=20,U=12 #U
+q Kesimdan sekundiga nechta elektron o'tadi?
+t Kuchlanish 2 marta ortsa, elektronlar soni (1 s da)... // 2 marta ortadi* // o'zgarmaydi // 4 marta ortadi
+b Haroratni saqlab, kuchlanishni 6 dan 12 V ga oshiring.
+k Tokni yozib, $N = I/e$ ni hisoblang.
+e Tok 1 s da o'tgan zaryad, uni elektron zaryadiga bo'lsak, elektronlar soni chiqadi.
+x Elektronlar manbada yaratilib, simga quyiladi // Ular metallda oldindan bor, manba faqat harakatlantiradi.
+y Kesimdan 1 s da $5·10^{18}$ ta elektron o'tadi. Tok kuchi qancha? // 0.8 A // $5·10^{18}·1,6·10^{-19} = 0,8 A$.
+U O'lchash vaqtida tokning o'zi simni qizdiradi. Shuning uchun kalit qisqa vaqtga ulanadi va kichik tok olinadi. // Sovuq simda 5,0 Ω, uzoq ulab turilganda 5,2 Ω chiqdi. Farq necha foiz? // 4 % // $0,2/5·100% = 4%$.
+I Tok o'tganda mis atomlari sim bo'ylab ko'chadi, shuning uchun sim bir uchida ingichkalashadi. // Rikke tajribasi buning aksini ko'rsatgan: massa o'zgarmaydi, tokni elektronlar tashiydi.
+X Metallda tokni ionlar tashiydi // Ionlar joyida tebranadi, tokni erkin elektronlar tashiydi.
+X Metall manfiy zaryadlangan, chunki unda elektron ko'p // Ionlar musbat, metall umuman neytral.
+X O'ta o'tkazgich bu juda yaxshi mis // Bu alohida holat: qarshilik kritik haroratdan pastda aniq nolga tushadi.
+T Metallda erkin elektronlar qayerdan paydo bo'ladi? // atomlarning tashqi elektronlaridan // batareyadan // havodan // ionlarning parchalanishidan // Atomlar musbat ionga aylanadi.
+T Rikke tajribasida massa o'zgarganida qanday xulosa chiqardi? // tokni ionlar tashiydi // tokni elektronlar tashiydi // tok o'tmagan // silindrlar neytral // Ionlar bir metalldan ikkinchisiga ko'chgan bo'lardi.
+T Qaysi grafik metallga mos? // harorat ortsa, R ortadi // harorat ortsa, R kamayadi // R o'zgarmaydi // R doim nol // Ionlar tebranishi kuchayadi.
+T Zanjirda tok 0,32 A. 1 s da nechta elektron o'tadi? // $2·10^{18}$ // $5·10^{17}$ // $2·10^{19}$ // $3,2·10^{18}$ // $0,32/1,6·10^{-19}$.
+T Lampochka yoqilgan zahoti toki qanday o'zgaradi? // katta bo'lib, keyin kamayadi // kichik bo'lib, keyin ortadi // o'zgarmaydi // nol bo'ladi // Tola qizib, qarshiligi ortadi.
+T Elektronlar manbadan tashqarida qayoqqa siljiydi? // "–" dan "+" ga // "+" dan "–" ga // simga tik // hech qayoqqa // Tok yo'nalishi esa "+" dan "–" ga.
+T O'ta o'tkazgichli halqada tok nega uzoq saqlanadi? // qarshilik nol, energiya issiqlikka ketmaydi // batareya kuchli // sim yo'g'on // havo yo'q // $I^2·R = 0$.
+T Metall sim cho'zilib kesilsa, qaysi tomonida elektron qolmaydi? // bunday bo'lmaydi, ikkala bo'lak ham neytral // chap tomonida // o'ng tomonida // uzun bo'lagida // Elektronlar va ionlar butun hajmda teng taqsimlangan.
+B Metallda tok tashuvchi? // Erkin elektron.
+B Harorat ortsa, metall qarshiligi? // Ortadi.
+B O'ta o'tkazuvchanlikni kim kashf etgan? // Xeyke Kamerling-Onnes, 1911-yil.
+A Issiq yozda uzatish liniyasidagi energiya isrofi qishdagidan ko'p. Sababini tushuntiring va bitta chora ayting. // Simlar qizib, qarshiligi ortadi, $I^2·R$ ham ortadi. Yozda konditsionerlar tokni ham oshiradi. Chora: kuchlanishni oshirib uzatish yoki kesimi katta sim.
+@4.2 elektrolit
+S Bir stakan suvga tuz, ikkinchisiga shakar soldik. Nega faqat birida lampochka yonadi?
+N elektrolit va dissotsiatsiya tushunchalarini tushuntiraman
+N ionlar qaysi elektrodga borishini aytaman
+N elektrolit va metallni solishtiraman
+H Eriganda nima bo'ladi?|Osh tuzi suvda Na⁺ va Cl⁻ ionlariga ajraladi. Bu **dissotsiatsiya**. Shakar molekulalari esa butunligicha qoladi, ion hosil bo'lmaydi.
+F f4_2
+H Elektrolit|Eritmasi yoki suyuqlanmasi tok o'tkazadigan modda **elektrolit** deyiladi: tuzlar, kislotalar, ishqorlar.
+H Anod va katod|**Anod** musbat, **katod** manfiy elektrod. Musbat ionlar katodga, manfiy ionlar anodga boradi. Tok bilan birga modda ham ko'chadi.
+H Harorat|Elektrolit isitilsa, ionlar ko'payadi va tezlashadi, qarshilik kamayadi. Metallda teskarisi.
+R Tuz va shakar @x=0,n=20,U=6 #x
+q Tiniq eritmaning tok o'tkazishini ko'z bilan bilib bo'ladimi?
+t Shakar eritmasida lampochka... // yonadi // yonmaydi* // tuzdagidan yorqin yonadi
+b Moddani tuz, shakar va distillangan suvga almashtiring.
+k Ampermetr va zarralarni kuzating.
+e Tuz ionlarga ajraladi va tokni tashiydi. Shakar molekulasi neytral, elektr maydon uni surmaydi.
+x Har qanday suv tokni bir xil o'tkazadi // Toza suv yomon o'tkazadi, erigan tuzlar o'tkazuvchanlikni oshiradi.
+y Tuzli eritmadan 6 V da 0,3 A tok o'tdi. Eritma qarshiligi qancha? // 20 Ω // $6/0,3 = 20 Ω$.
+R Tuz ko'paysa @x=0,n=5,U=6 #n
+q Sho'rroq suv tokni yaxshiroq o'tkazadimi?
+t Tuz miqdori 2 marta oshsa, tok... // ortadi* // kamayadi // o'zgarmaydi
+b Tuz miqdorini 5 dan 40 g/l ga oshiring.
+k Ionlar soni va tokni yozing.
+e Ko'p tuz ko'p ion beradi, tok tashuvchilar ko'payadi. Juda quyuq eritmada o'sish sekinlashadi.
+x Tuz solinganda kuchlanish ortadi // Kuchlanishni manba belgilaydi, o'zgargani qarshilik.
+y Eritmadan 2 minut davomida 0,25 A tok o'tdi. Jami qancha zaryad ko'chdi? // 30 C // $0,25·120 = 30 C$.
+R Kuchlanish va ionlar @x=0,n=20,U=3 #U
+q Batareya qutblari almashsa, ionlar nima qiladi?
+t Kuchlanish oshsa, ionlar... // tezroq siljiydi* // sekinlashadi // yo'qoladi
+b Kuchlanishni 3 dan 12 V ga oshiring.
+k Ionlar yo'nalishi va tokni yozing.
+e Kuchliroq maydon ionlarni tezroq suradi. Na⁺ katodga, Cl⁻ anodga boradi.
+x Ikkala ion bir tomonga boradi // Zaryadlari qarama-qarshi, shuning uchun yo'nalishlari ham qarama-qarshi.
+y Eritma qarshiligi 25 Ω. 5 V da tok necha milliamper? // 200 mA // $5/25 = 0,2 A$.
+U Elektrodlar oralig'i va botish chuqurligi o'zgarsa, qarshilik ham o'zgaradi. Eritmalarni solishtirishda ularni bir xil saqlang. // Uch o'lchashda 0,29; 0,31 va 0,30 A chiqdi. O'rtachasini toping. // 0.3 A // $0,90/3 = 0,30 A$.
+I Quruq osh tuzi kristallari ham tok o'tkazadi, chunki unda ionlar bor. // Quruq kristallda ionlar joyiga mahkam, siljiy olmaydi. Suvda eriganda yoki eritilganda erkin bo'ladi.
+X Anod manfiy, katod musbat // Aksincha: anod "+", katod "–".
+X Suyuqlikda tokni elektronlar tashiydi // Elektrolitda tokni ikki ishorali ionlar tashiydi.
+X Dissotsiatsiya faqat tok ulanganda bo'ladi // Tuz suvda erishi bilan ajraladi, tok faqat ionlarni harakatlantiradi.
+T Qaysi biri elektrolit emas? // shakar eritmasi // osh tuzi eritmasi // sirka // sulfat kislota eritmasi // Shakar ionlarga ajralmaydi.
+T Na⁺ ioni qaysi tomonga harakatlanadi? // katodga // anodga // joyida turadi // yuqoriga // Katod manfiy.
+T Elektrolit isitildi. Qarshiligi? // kamaydi // ortdi // o'zgarmadi // nolga tushdi // Ionlar ko'payib, tezlashadi.
+T Metall va elektrolitning asosiy farqi? // elektrolitda tok bilan modda ko'chadi // elektrolitda zaryad yo'q // metallda ionlar siljiydi // farqi yo'q // Ionlar moddaning o'zi.
+T Eritmada elektrodlar oralig'i kamaytirildi. Tok? // ortadi // kamayadi // nolga tushadi // o'zgarmaydi // Tok yo'li qisqarib, qarshilik kamayadi.
+T Distillangan suv nega yomon o'tkazadi? // unda ionlar juda kam // u sovuq // u shaffof // u og'ir // Tok tashuvchilar yetishmaydi.
+T CuSO₄ eritmasida katodga qaysi ion boradi? // Cu²⁺ // SO₄²⁻ // Cl⁻ // elektron // Musbat ion.
+T Nam tuproq tokni quruqdan yaxshi o'tkazadi. Sababi? // suvda erigan tuzlar ion beradi // tuproq issiq // suv metall // havo ko'p // Shuning uchun yerga ulash nam qatlamgacha tushiriladi.
+B Elektrolitga uchta misol? // Osh tuzi eritmasi, sirka, akkumulator kislotasi.
+B Katodga qaysi ionlar boradi? // Musbat ionlar (kationlar).
+B Shakar eritmasi nega o'tkazmaydi? // Molekulalari ionlarga ajralmaydi.
+A Dengizda telefoni suvga tushgan sayohatchi uni darhol yoqib tekshirmoqchi. Nima maslahat berasiz? // Yoqmaslik kerak: sho'r suv elektrolit, qisqa tutashuv va korroziyaga olib keladi. Telefon o'chiriladi, ustaga beriladi. Toza suvdagidan xavf kattaroq.
+@4.3 elektroliz
+S Tok o'tkazilganda bitta plastinka og'irlashdi, ikkinchisi yengillashdi. Metall qayoqqa ko'chdi?
+N elektroliz jarayonini ionlar orqali tushuntiraman
+N $m = k·I·t$ formulasi bilan hisoblayman
+N birliklarni (mg/C, minut, gramm) to'g'ri ishlataman
+H Ikki plastinka|Mis sulfat eritmasidagi Cu²⁺ ionlari katoddan ikki elektron olib, mis atomiga aylanadi va o'tirib qoladi. Anoddagi mis atomlari esa ion bo'lib eritmaga o'tadi.
+F f4_3
+H Faradeyning birinchi qonuni|Ajralgan modda massasi o'tgan zaryadga proporsional: $m = k·q = k·I·t$.
+H Elektrokimyoviy ekvivalent|*k* 1 C zaryad ajratadigan massa. Mis uchun 0,329 mg/C, kumush uchun 1,118 mg/C, nikel uchun 0,304 mg/C, aluminiy uchun 0,093 mg/C.
+H Grafik|*m–q* grafigi koordinata boshidan o'tuvchi to'g'ri chiziq, qiyaligi *k* ga teng.
+R Tok ortsa @m=0,I=2,t=10 #I
+q Kattaroq tok metallni tezroq qoplaydimi?
+t Tok 3 marta ortsa, massa... // 3 marta ortadi* // 9 marta ortadi // o'zgarmaydi
+b Misni tanlab, vaqtni 10 minutda saqlang. Tokni 1, 2 va 3 A qiling.
+k Massa va $m/I$ nisbatni yozing.
+e Tok katta bo'lsa, vaqt birligida ko'proq zaryad, demak, ko'proq ion katodga yetadi.
+x Massa tok kvadratiga proporsional // Bu Joul–Lens qonunida shunday. Faradey qonunida bog'lanish chiziqli.
+y Mis uchun $k = 0,329 mg/C$. 5 A tok 40 minut o'tdi. Massa necha gramm? // 3.948 g // $0,329·5·2400 = 3948 mg ≈ 3,9 g$.
+R Vaqt uzaysa @m=0,I=2,t=10 #t
+q Qoplama yarim qalinlikka 10 minutda yetdi. Yana qancha kutamiz?
+t Massa 2 marta ortishi uchun vaqt... // 2 marta uzayadi* // 4 marta uzayadi // o'zgarmaydi
+b Tokni 2 A da saqlab, vaqtni 10 dan 40 minutga oshiring.
+k Zaryad va massani yozib, $m/q$ ni toping.
+e $m/q$ har safar bir xil, bu aynan moddaning elektrokimyoviy ekvivalenti.
+x Vaqtni minutda qo'ysa ham massa to'g'ri chiqadi // *k* mg/**C** da, kulon esa amper·sekund.
+y Kumush ($k = 1,118 mg/C$), 0,5 A. 1118 mg yig'ilishi uchun necha sekund kerak? // 2000 s // $1118/(1,118·0,5) = 2000 s$.
+R Modda almashsa @m=0,I=3,t=20 #m
+q Bir xil tok va vaqtda qaysi metall ko'p yig'iladi?
+t Mis, kumush va aluminiydan eng ko'pi... // mis // kumush* // aluminiy
+b Tok va vaqtni saqlab, metallarni almashtiring.
+k Har bir metall massasini yozing.
+e *k* moddaga bog'liq: kumushda eng katta, aluminiyda juda kichik.
+x Bir xil zaryad har doim bir xil massa ajratadi // Bir xil zaryad turli moddalarda turli massa ajratadi.
+y Noma'lum metalldan 1000 C da 304 mg ajraldi. *k* necha mg/C? // 0.304 mg/C // $304/1000 = 0,304$, bu nikel.
+U Katod tortishdan oldin yuvilib quritiladi. Kichik massada tarozi xatosi katta rol o'ynaydi. // Tarozi ±0,01 g, yig'ilgan mis 0,40 g. Nisbiy xato necha foiz? // 2.5 % // $0,01/0,40·100% = 2,5%$.
+I Eritmadagi mis tugaydi, chunki katodga doim mis o'tiradi. // Anod ham mis bo'lsa, u erib, eritmani to'ldiradi. Eritmadagi mis miqdori o'zgarmaydi.
+X Massa kuchlanishga proporsional // Massa zaryadga proporsional. Kuchlanish faqat tok orqali ta'sir qiladi.
+X Katod yengillashadi // Metall katodda yig'iladi, u og'irlashadi. Mis anod yengillashadi.
+X 0,329 mg/C = 0,329 g/C // 0,329 mg/C = 0,000329 g/C.
+T 200 C zaryad misdan ($k = 0,329 mg/C$) qancha ajratadi? // 65,8 mg // 608 mg // 6,58 mg // 0,658 mg // $0,329·200$.
+T Tok 2 marta kamaydi, vaqt 2 marta uzaydi. Massa? // o'zgarmaydi // 4 marta ortadi // 2 marta kamayadi // 2 marta ortadi // Zaryad o'sha-o'sha.
+T *m–q* grafigining qiyaligi nima? // elektrokimyoviy ekvivalent // tok kuchi // qarshilik // valentlik // $k = m/q$.
+T 2 A, 50 minut. O'tgan zaryad? // 6000 C // 100 C // 25 C // 3000 C // $2·3000$.
+T Anod grafit bo'lsa (mis emas), eritmadagi mis miqdori? // kamayib boradi // ortadi // o'zgarmaydi // nolga birdan tushadi // Grafit erimaydi, mis to'ldirilmaydi.
+T *k* ning SI birligi? // kg/C // kg·C // C/kg // A/kg // $m/q$.
+T Tajribada 0,66 g mis 2000 C da yig'ildi. *k*? // 0,33 mg/C // 3,3 mg/C // 1,32 mg/C // 0,033 mg/C // $660/2000$.
+T Nega katod massasi anod kamaygancha ortadi? // qancha ion chiqsa, shuncha ion o'tiradi // eritma bug'lanadi // katod qiziydi // tasodif // Ikkala jarayondan bir xil zaryad o'tadi.
+B Elektroliz nima? // Tok o'tganda elektrodlarda modda ajralishi.
+B Massa nimaga proporsional? // O'tgan zaryadga.
+B Qaysi elektrodda metall yig'iladi? // Katodda.
+A Usta zanglagan kalitni nikel bilan qoplamoqchi va tezroq bo'lsin deb tokni 10 marta oshirdi. Qoplama g'ovak chiqdi. Nima xato? // Massa tokka proporsional ortadi, lekin juda tez o'tirgan qatlam notekis va g'ovak bo'ladi. Me'yoriy tokda uzoqroq ushlash kerak.
+@4.4 vanna
+S Uch vannadan bir xil tok o'tdi, kumush esa misdan uch martadan ko'p yig'ildi. Nega?
+N Faradeyning ikkinchi qonunini molyar massa va valentlik bilan tushuntiraman
+N $k = M/(F·Z)$ ni hisoblayman
+N ketma-ket vannalardagi massalarni solishtiraman
+H Ikki sabab|Atom og'ir bo'lsa, bir xil sondagi atom ko'proq massa beradi. Ionning valentligi katta bo'lsa, bitta atomga ko'proq elektron ketadi va atomlar kamroq hosil bo'ladi.
+F f4_4
+H Faradeyning ikkinchi qonuni|$k = M/(F·Z)$: ekvivalent molyar massaga to'g'ri, valentlikka teskari proporsional.
+H Faradey doimiysi|1 mol elektronning zaryadi $F ≈ 96 500 C/mol$, u hamma modda uchun bir xil.
+H Solishtirish|Ketma-ket vannalardan bir xil zaryad o'tadi: $m_1·Z_1/M_1 = m_2·Z_2/M_2$.
+R Bir xil zaryad @q=10 #q
+q Uch vannadagi massalar nisbati zaryadga bog'liqmi?
+t Zaryad 2 marta ortsa, massalar nisbati... // o'zgarmaydi* // 2 marta ortadi // 2 marta kamayadi
+b Zaryadni 10 dan 40 kC ga oshiring.
+k Kumush, mis va aluminiy massalarini, $m_{Ag}/m_{Cu}$ ni yozing.
+e Uchala massa zaryad bilan birga ortadi. Nisbatni faqat $M/Z$ belgilaydi: $108/31,75 = 3,4$.
+x Uch vannada zaryad uchga bo'linadi // Ketma-ket ulashda har bir vannadan to'liq zaryad o'tadi.
+y 96 500 C zaryad necha gramm kumush ajratadi ($M = 108 g/mol$, $Z = 1$)? // 108 g // Aynan 1 mol.
+R Valentlik ta'siri @q=20 #q
+q Aluminiy olish uchun nega juda ko'p elektr energiya kerak?
+t 1 mol aluminiy (Z = 3) uchun 1 mol kumushga qaraganda zaryad... // 3 marta ko'p* // teng // 3 marta kam
+b 20 kC da har bir vannadagi atomlar miqdorini (mol) solishtiring.
+k Al, Cu va Ag uchun mol sonini yozing.
+e Al³⁺ uchta elektron oladi. Bir xil elektron soni kumushdan 3 marta kam aluminiy atomi beradi.
+x Aluminiy yengil bo'lgani uchun osonroq ajraladi // Yengil atom massani kamaytiradi, valentlik esa yana 3 marta kamaytiradi.
+y Mis: $M = 63,5 g/mol$, $Z = 2$. Ekvivalent necha mg/C? // 0.329 mg/C // $63,5/(96 500·2) = 3,29·10^{-4} g/C$.
+R Teskari hisob @q=5 #q
+q Bitta vannani tortib, boshqasidagi massani bilsa bo'ladimi?
+t Misda 6,35 g yig'ilsa, kumushda... // 6,35 g // 21,6 g* // 3,2 g
+b Mis massasi 6,35 g ga yaqin bo'ladigan zaryadni toping.
+k Shu paytdagi kumush massasini o'qing.
+e 6,35 g mis 0,1 mol, ya'ni 0,2 mol elektron. Shuncha elektron 0,2 mol, ya'ni 21,6 g kumush beradi.
+x Massalar molyar massalar nisbatida bo'ladi // Valentlik ham kerak: $M/Z$ nisbatida.
+y 6,35 g mis ajraldi. Ketma-ket vannada necha gramm aluminiy ($M = 27$, $Z = 3$) ajraladi? // 1.8 g // $0,2/3·27 = 1,8 g$.
+U Faradey doimiysi yaxlitlangan: 96 485 C/mol o'rniga 96 500 olinadi. // Bu yaxlitlash xatosi necha foiz? // 0.0155 % // $15/96 485·100% ≈ 0,016%$, maktab hisobida sezilmaydi.
+I Kumush misdan 1,7 marta og'ir, demak, 1,7 marta ko'p yig'iladi. // Valentlik unutilgan. Mis ioni 2 elektron, kumush 1 elektron oladi, shuning uchun nisbat $1,7·2 = 3,4$.
+X Valentlik katta bo'lsa, massa ham katta // Aksincha, har bir atomga ko'proq zaryad ketadi.
+X F har bir moddada boshqacha // Faradey doimiysi hamma modda uchun bir xil.
+X M ni g/mol da qoldirib, javobni kilogrammda yozsa bo'ladi // g/mol qo'yilsa, massa grammda chiqadi.
+T $F$ nimani bildiradi? // 1 mol elektron zaryadini // kuchni // 1 mol massasini // kuchlanishni // $6,02·10^{23}·1,6·10^{-19}$.
+T Nikel: $M = 58,7$, $Z = 2$. *k*? // 0,304 mg/C // 0,608 mg/C // 0,152 mg/C // 3,04 mg/C // $58,7/(193 000)$ g/C.
+T Bir xil zaryad: $M$ 2 marta, $Z$ ham 2 marta katta. Massa? // bir xil // 4 marta katta // 2 marta katta // 4 marta kichik // $M/Z$ o'zgarmaydi.
+T Ketma-ket vannalarda qaysi kattalik bir xil? // o'tgan zaryad // ajralgan massa // kuchlanish // valentlik // Tok va vaqt bir xil.
+T 1 mol Cu²⁺ ni metallga aylantirishga qancha zaryad kerak? // 193 000 C // 96 500 C // 48 250 C // 63,5 C // $2·96 500$.
+T Bir xil zaryadda qaysi biri eng kam massa beradi? // vodorod ($M = 1$, $Z = 1$) // mis // kumush // aluminiy // $M/Z = 1$ eng kichik.
+T Temir FeCl₂ va FeCl₃ dan olinadi. Bir xil zaryadda qaysi biri ko'p temir beradi? // FeCl₂ // FeCl₃ // teng // hech biri // $Z = 2$ da massa 1,5 marta ko'p.
+T Aluminiy idishni qayta ishlash nega foydali? // elektrolizga ketadigan energiya tejaladi // aluminiy og'irlashadi // valentligi kamayadi // F kamayadi // Qayta eritish ancha kam energiya oladi.
+B Faradey doimiysi qancha? // Taxminan 96 500 C/mol.
+B Massa valentlikka qanday bog'liq? // Teskari proporsional.
+B Kumush, mis, aluminiydan eng ko'pi? // Kumush.
+A Maktab bir oyda 500 ta aluminiy bankani (har biri 15 g) topshirdi. Yangi aluminiy uchun qancha zaryad tejaldi? // $7500 g$, $q = m·F·Z/M = 7500·96 500·3/27 ≈ 8·10^7 C$. Bu 10 A tok 3 oy uzluksiz oqqaniga teng.
+@4.5 qoplama
+S Velosiped rulidagi xrom nega zanglamaydi va u temirga qanday "yopishgan"?
+N galvanostegiya va galvanoplastikani farqlayman
+N qoplama qalinligi, massasi va vaqtini hisoblayman
+N texnologiyaning foyda va zararini baholayman
+H Metallni tozalash|Tozalanmagan mis anod, sof mis plastinka katod bo'ladi. Katodda 99,99% gacha sof mis yig'iladi.
+H Galvanostegiya|Buyumning o'zi katod qilinadi va ustiga nikel, xrom, kumushning yupqa qatlami o'tkaziladi. Qatlam bezaydi va zanglashdan saqlaydi.
+F w4_5
+H Galvanoplastika|Grafit bilan qoplangan qolip katod bo'ladi. Qatlam ko'chirib olinsa, aniq metall nusxa chiqadi. Uni 1838-yilda Boris Yakobi taklif qilgan.
+H Hisob|Qatlam massasi $m = ρ·S·h$, Faradey qonuni bo'yicha esa $m = k·I·t$. Ikkalasini tenglashtirib, vaqt yoki qalinlik topiladi.
+R Vaqt va qalinlik @I=0.5,t=20,S=50 #t
+q Kumush qoshiqni qalinroq qoplash uchun nima qilamiz?
+t Vaqt 2 marta uzaysa, qalinlik... // 2 marta ortadi* // o'zgarmaydi // 4 marta ortadi
+b Tok va yuzani saqlab, vaqtni 20 dan 60 minutga oshiring.
+k Massa va qalinlikni yozing.
+e Zaryad ko'payadi, ajralgan kumush ham ko'payadi. Yuza bir xil bo'lgani uchun qalinlik ortadi.
+x Qoplama bir lahzada paydo bo'ladi // U ionlar yetib kelgani sari atom-atom o'sadi.
+y $S = 50 cm²$, $h = 0,002 cm$, kumush zichligi 10,5 g/cm³. Massa qancha? // 1.05 g // $10,5·50·0,002 = 1,05 g$.
+R Yuza katta bo'lsa @I=1,t=20,S=50 #S
+q Bir xil tokda katta va kichik buyum bir xil qoplanadimi?
+t Yuza 2 marta katta bo'lsa, qalinlik... // 2 marta katta // 2 marta kichik* // bir xil
+b Tok va vaqtni saqlab, yuzani 50 dan 200 cm² ga oshiring.
+k Massa va qalinlikni yozing.
+e Massa o'zgarmaydi, chunki zaryad bir xil. U kattaroq yuzaga yoyiladi va yupqalashadi.
+x Katta buyumga ko'proq metall o'tiradi // Metall massasi yuzaga emas, zaryadga bog'liq.
+y Qalinlik 20 μm edi, yuza 4 marta kattalashdi. Yangi qalinlik necha μm? // 5 μm // $20/4 = 5$.
+R Tokni tanlash @I=0.5,t=30,S=100 #I,t
+q Tezroq qoplash uchun tokni xohlagancha oshirsa bo'ladimi?
+t Tok 2 marta ortsa, o'sha qalinlikka... // 2 marta tez yetamiz* // 2 marta sekin // bir vaqtda
+b Tok va vaqtni o'zgartirib, 10 μm qalinlikka ikki yo'l bilan yeting.
+k Ikkala holatda $I·t$ ko'paytmani yozing.
+e $I·t$ bir xil chiqadi. Amalda juda katta tokda qatlam g'ovak bo'ladi, shuning uchun me'yor bor.
+x Tok katta bo'lsa, sifat ham yaxshi // Juda tez o'sgan qatlam notekis bo'ladi.
+y 2 A tokda 30 minut kerak edi. 0,5 A da necha minut kerak? // 120 min // $I·t$ o'zgarmaydi: $60/0,5 = 120$ minut.
+U Buyum qirralarida qatlam qalinroq, chuqur joyida yupqaroq bo'ladi. Hisob *o'rtacha* qalinlikni beradi. // Uch joyda 9, 10 va 14 μm o'lchandi. O'rtacha qalinlik necha μm? // 11 μm // $33/3 = 11$.
+I Buyumni nikellash uchun uni anodga ulash kerak, chunki anod musbat. // Nikel ionlari musbat, ular manfiy katodga boradi. Buyum katodga, nikel plastinka anodga ulanadi.
+X Galvanostegiya va galvanoplastika bir narsa // Birinchisida qatlam buyumda qoladi, ikkinchisida ko'chirib olinadi.
+X Plastikni ham to'g'ridan-to'g'ri qoplash mumkin // Avval tok o'tkazadigan grafit yoki metall qatlami kerak.
+X Ishlatilgan eritmani kanalizatsiyaga to'kish mumkin // Unda zaharli metall ionlari bor, maxsus tozalanadi.
+T Kumush qoplashda anod qilib nima olinadi? // kumush plastinka // qoshiqning o'zi // yog'och // shisha // U erib, eritmani to'ldiradi.
+T Medal nusxasi qaysi usulda olinadi? // galvanoplastika // galvanostegiya // payvandlash // eritish // Qatlam qolipdan ko'chiriladi.
+T Qoplama uchta kattalikdan qaysi biriga bog'liq emas? // buyum rangiga // tokka // vaqtga // yuzaga // $h = k·I·t/(ρ·S)$.
+T Tok 2 marta, yuza ham 2 marta ortdi. Bir xil vaqtda qalinlik? // o'zgarmaydi // 4 marta ortadi // 2 marta kamayadi // 2 marta ortadi // $I/S$ bir xil.
+T Mis tozalashda oltin zarralari qayerda qoladi? // vanna tubida // katodda // havoda // simda // Ular erimaydi va cho'kadi.
+T 20 μm necha santimetr? // 0,002 // 0,02 // 0,2 // 0,0002 // $1 μm = 10^{-4} cm$.
+T Mis simlar uchun nega juda sof mis kerak? // qo'shimchalar qarshilikni oshiradi // sof mis og'irroq // sof mis magnitlanadi // rangi chiroyli // Kam energiya isrof bo'ladi.
+T Qoplama massasi 0,9 g, zichlik 9 g/cm³, yuza 100 cm². Qalinlik? // 10 μm // 1 μm // 100 μm // 0,1 μm // $0,9/900 = 0,001 cm$.
+B Buyum qaysi elektrodga ulanadi? // Katodga.
+B Galvanoplastika muallifi? // Boris Yakobi.
+B Aluminiy qanday olinadi? // Oksidi suyuqlanmasini elektroliz qilib.
+A Zavod qoplama sexini daryo yonida ochmoqchi. Uchta shart qo'ying. // Eritmani to'liq tozalash va qayta ishlatish; oqova suvni muntazam tekshirib, natijani ochiq e'lon qilish; ishchilar uchun himoya vositalari va havo almashtirish.
+@4.6 diod
+S Vakuumda bitta ham zaryadli zarra yo'q. Unda rentgen naychasida tok qanday o'tadi?
+N termoelektron emissiyani tushuntiraman
+N vakuumli diodning bir tomonga o'tkazishini asoslayman
+N dastadagi elektronlar soni va tokni hisoblayman
+H Vakuum izolator|Havosi so'rib olingan idishda zaryad tashuvchi yo'q. Tok uchun elektronlarni o'zimiz kiritishimiz kerak.
+H Termoelektron emissiya|Qizdirilgan metalldagi eng tez elektronlar metallni tark etadi. Harorat qancha yuqori bo'lsa, ular shuncha ko'p chiqadi.
+F f4_5
+H Vakuumli diod|Katod qizdiriladi. Anod musbat bo'lsa, elektronlar unga tortiladi va tok o'tadi. Anod manfiy bo'lsa, tok yo'q: diod *bir tomonga* o'tkazadi.
+H Elektron dasta|Vakuumda elektronlar to'qnashmay tezlashadi. Dasta rentgen naychasi va elektron mikroskopda ishlatiladi.
+R Anod ishorasi @U=20,T=2000 #U
+q Batareya qutblari almashsa, tok shunchaki teskari oqadimi?
+t Anod manfiy bo'lsa, tok... // teskari oqadi // bo'lmaydi* // ortadi
+b Harorat 2000 °C. Anod kuchlanishini –20 dan +20 V gacha o'zgartiring.
+k Tok va elektronlar harakatini yozing.
+e Elektronlar faqat qizigan katoddan chiqadi. Manfiy anod ularni itaradi, anodning o'zi esa sovuq va elektron chiqarmaydi.
+x Diod oddiy sim kabi ikki tomonga o'tkazadi // Faqat anod musbat bo'lganda o'tkazadi.
+y Anodga 1 s da $2·10^{16}$ ta elektron yetdi. Tok necha milliamper? // 3.2 mA // $2·10^{16}·1,6·10^{-19} = 3,2·10^{-3} A$.
+R Katod harorati @U=40,T=1000 #T
+q Radiolampa nega bir oz qizib, keyin ishlaydi?
+t Katod sovuq bo'lsa, tok... // katta // deyarli nol* // o'zgarmaydi
+b Kuchlanishni 40 V da saqlab, haroratni 1000 dan 2200 °C ga oshiring.
+k Tok qaysi haroratda sezilarli bo'lishini yozing.
+e Elektron metalldan chiqishi uchun yetarli energiya kerak. Uni yuqori harorat beradi.
+x Anod kuchlanishi elektronlarni katoddan sug'urib oladi, qizdirish shart emas // Oddiy kuchlanishda emissiya haroratga bog'liq.
+y 1 minutda 0,48 C zaryad o'tdi. Tok necha milliamper? // 8 mA // $0,48/60 = 0,008 A$.
+R To'yinish @U=0,T=2000 #U
+q Kuchlanishni cheksiz oshirsak, tok ham cheksiz ortadimi?
+t Kuchlanish katta bo'lganda tok... // cheksiz ortadi // o'zgarmay qoladi* // nolga tushadi
+b Haroratni saqlab, kuchlanishni 0 dan 100 V ga oshiring.
+k Tok o'smay qolgan kuchlanishni toping.
+e Katoddan chiqqan hamma elektron anodga yetib boradi. Yana oshirish uchun katodni qizdirish kerak.
+x Tok doim kuchlanishga proporsional // Vakuumli diod Om qonuniga bo'ysunmaydi.
+y To'yinish toki 16 mA. 1 s da katoddan nechta elektron chiqadi? // 1e17 ta // $0,016/1,6·10^{-19} = 10^{17}$.
+U Naychada ozgina havo qolsa, elektronlar molekulalarga uriladi va natija o'zgaradi. Shuning uchun vakuum sifati tekshiriladi. // Tok 5,0 mA, xatosi ±0,1 mA. Nisbiy xato necha foiz? // 2 % // $0,1/5·100% = 2%$.
+I Vakuumli diodda tokni musbat ionlar anoddan katodga tashiydi. // Vakuumda ion yo'q. Tokni qizigan katoddan chiqqan elektronlar tashiydi.
+X Vakuum eng yaxshi o'tkazgich, chunki hech narsa xalal bermaydi // Zaryad tashuvchi yo'q, shuning uchun u izolator.
+X Diodda anod ham qizdiriladi // Faqat katod qizdiriladi, aks holda tok ikki tomonga o'tardi.
+X Emissiyada metall elektronlari tugaydi // Zanjir yopiq, ketgan elektronlar manba orqali qaytadi.
+T Termoelektron emissiya nima? // qizigan metalldan elektron chiqishi // metallning erishi // ionlarning birlashishi // gazning ionlashishi // Suv bug'lanishiga o'xshaydi.
+T Diodda tok bo'lishi uchun anod qanday bo'lishi kerak? // musbat // manfiy // neytral // qizigan // Elektronlar unga tortiladi.
+T Diod nimaga ishlatilgan? // o'zgaruvchan tokni to'g'rilashga // suvni isitishga // zaryad saqlashga // magnitlashga // U bir tomonga o'tkazadi.
+T 6,4 mA tokda 1 s da nechta elektron yetadi? // $4·10^{16}$ // $4·10^{19}$ // $10^{16}$ // $1,6·10^{16}$ // $0,0064/1,6·10^{-19}$.
+T Harorat o'zgarmaydi, kuchlanish yanada oshirildi, tok o'zgarmadi. Bu? // to'yinish // qisqa tutashuv // rekombinatsiya // uzilish // Hamma elektron yetib bormoqda.
+T Elektron dasta magnit yaqinida nima qiladi? // buriladi // to'xtaydi // ko'payadi // rangini o'zgartiradi // 5-bobda ko'ramiz: Lorens kuchi.
+T Nima uchun naychadan havo so'rib olinadi? // elektronlar to'qnashmasligi va tola kuymasligi uchun // yengil bo'lishi uchun // tovush chiqmasligi uchun // sovitish uchun // Havoda qizigan tola tez oksidlanadi.
+T Bugun vakuum naycha qayerda ishlatiladi? // rentgen apparatida // telefon batareyasida // dazmolda // kompasda // Elektron dasta anodga urilib, rentgen nuri chiqaradi.
+B Vakuumda tokni nima tashiydi? // Katoddan chiqqan elektronlar.
+B Diod nechta tomonga o'tkazadi? // Faqat bittaga.
+B Hodisani kim kuzatgan? // Edison, 1883-yil.
+A Stomatolog rentgen olayotganda xonadan chiqadi va sizga qo'rg'oshin fartuk kiygizadi. Rentgendan butunlay voz kechish kerakmi? // Yo'q. Bitta surat dozasi kichik, foydasi katta. Shifokor kuniga o'nlab surat olgani uchun chiqadi. Fartuk ortiqcha nurlanishni kamaytiradi. Surat faqat zarur bo'lganda olinadi.
+@4.7 gaz
+S Gugurt alangasi yaqinlashganda zaryadlangan elektrometr nega darhol tushadi?
+N ionlashish va rekombinatsiyani tushuntiraman
+N gazda tok tashuvchilarni aytaman
+N to'rt muhitdagi tokni solishtiraman
+H Havo izolator|Odatda gaz atomlari neytral, tok tashuvchi deyarli yo'q.
+H Ionlashish|Qizdirish, ultrabinafsha, rentgen yoki radioaktiv nurlar atomdan elektron urib chiqaradi. Erkin elektron va musbat ion hosil bo'ladi. Bu ta'sir *ionlashtirgich* deyiladi.
+F f4_6
+H Rekombinatsiya|Elektron va ion uchrashib, yana neytral atomga aylanadi. Bunda ko'pincha yorug'lik chiqadi.
+H Muhitlarni solishtiramiz|Metallda elektronlar, elektrolitda ionlar, vakuumda elektronlar, gazda elektronlar va ionlar tokni tashiydi.
+R Ionlashtirgich @i=0,U=200 #i
+q Havo qachon o'tkazgichga aylanadi?
+t Ionlashtirgich yoqilsa, tok... // paydo bo'ladi* // yo'qoladi // o'zgarmaydi
+b Kuchlanishni 200 V da saqlab, ionlashtirgich kuchini 0 dan 100% ga oshiring.
+k Juftliklar soni va tokni yozing.
+e Kuchli ionlashtirgich ko'proq elektron–ion juftligi hosil qiladi, tok tashuvchilar ko'payadi.
+x Alanga havoni zaryadlaydi // U teng miqdorda elektron va musbat ion hosil qiladi, havo umuman neytral qoladi.
+y 1 s da elektrodga $10^{13}$ ta elektron yetdi. Tok necha mikroamper? // 1.6 μA // $10^{13}·1,6·10^{-19} = 1,6·10^{-6} A$.
+R Kuchlanish @i=50,U=0 #U
+q Ionlar bor, kuchlanish esa nol. Tok bo'ladimi?
+t Kuchlanish oshganda tok avval... // o'zgarmaydi // ortadi* // kamayadi
+b Ionlashtirgichni 50% da qoldirib, kuchlanishni 0 dan 400 V ga oshiring.
+k Tok o'sishi to'xtaydigan joyni belgilang.
+e Kichik kuchlanishda ko'p juftlik yo'lda qayta birlashadi. Kuchlanish oshganda hammasi elektrodga yetadi va tok to'yinadi.
+x Ion bo'lsa, tok albatta bor // Maydon bo'lmasa, zarralar tartibsiz harakatlanadi.
+y To'yinish toki 3,2 μA. Har sekundda necha juftlik hosil bo'ladi? // 2e13 ta // $3,2·10^{-6}/1,6·10^{-19} = 2·10^{13}$.
+R Ionlashtirgich o'chsa @i=80,U=200 #i
+q Alanga olib qo'yilsa, tok yana davom etadimi?
+t Ionlashtirgich o'chirilsa, tok tez... // to'xtaydi* // ortadi // yo'nalishini o'zgartiradi
+b Tok barqaror bo'lgach, ionlashtirgichni 0 ga tushiring.
+k Zarralar soni qanday o'zgarishini yozing.
+e Yangi juftlik hosil bo'lmaydi, borlari birlashadi yoki elektrodga yetadi. Gaz yana izolatorga aylanadi.
+x Bir marta ionlashgan gaz doim o'tkazgich bo'lib qoladi // Rekombinatsiya sekundning ulushlarida uni izolatorga qaytaradi.
+y Elektrometr alanga yaqinida 2 s da 6 nC yo'qotdi. O'rtacha tok necha nanoamper? // 3 nA // $6/2 = 3 nA$.
+U Havoda kosmik va tabiiy nurlar tufayli doim ozgina ion bor. Shuning uchun elektrometr alangasiz ham asta tushadi: bu fon hisobga olinadi. // Fon 0,2 nA, alanga bilan 3,2 nA. Alanga hissasi necha nanoamper? // 3 nA // $3,2 – 0,2 = 3,0 nA$.
+I Ionlashish va dissotsiatsiya bir xil hodisa: ikkalasida ham ion hosil bo'ladi. // Dissotsiatsiyada tuz *tayyor* ionlarga ajraladi. Ionlashishda neytral atomdan elektron urib chiqariladi, bunga tashqi energiya kerak.
+X Gazda tokni faqat ionlar tashiydi // Elektronlar ham tashiydi, ular ionlardan ancha tez.
+X Rekombinatsiyada zaryad yo'qoladi // Musbat va manfiy zaryadlar birlashib neytral atom hosil qiladi, yig'indi o'zgarmaydi.
+X Quruq havo hech qachon tok o'tkazmaydi // Juda kuchli maydonda u teshiladi: chaqmoq shunga misol.
+T Qaysi biri ionlashtirgich emas? // salqin qorong'i xona // alanga // rentgen nuri // radioaktiv modda // U atomga energiya bermaydi.
+T Ionlashishda bitta neytral atomdan nima hosil bo'ladi? // elektron va musbat ion // ikki elektron // ikki neytral atom // proton // Zaryadlar teng va qarama-qarshi.
+T Gazda manfiy ion qanday paydo bo'ladi? // elektron neytral atomga yopishadi // atom protonini yo'qotadi // ikki ion birlashadi // yorug'lik chiqadi // Atomda ortiqcha elektron paydo bo'ladi.
+T Elektrolit va gazning o'xshashligi? // ikkalasida ionlar bor // ikkalasida faqat elektron // ikkalasi ham metall // ikkalasida tashuvchi yo'q // Farqi: ionlar turlicha paydo bo'ladi.
+T Rekombinatsiyada energiya ko'pincha qanday chiqadi? // yorug'lik bo'lib // tok bo'lib // tovush bo'lib // chiqmaydi // Neon chiroq shundan nur sochadi.
+T Qaysi juftlik noto'g'ri? // vakuum – ionlar // metall – elektronlar // elektrolit – ionlar // gaz – elektronlar va ionlar // Vakuumda elektronlar.
+T Ionlashgan gazda kuchlanish yo'q. Zarralar? // tartibsiz harakatlanib, birlashadi // hammasi anodga boradi // to'xtaydi // yorug'lik tezligida uchadi // Maydon yo'q, tok ham yo'q.
+T Tutun datchigi ichida ozgina radioaktiv modda bor. Nega? // havoni ionlashtirib, doimiy kichik tok hosil qiladi // xonani isitadi // yorug'lik beradi // batareyani zaryadlaydi // Tutun kirsa, tok kamayib, signal beriladi.
+B Ionlashtirgichga uchta misol? // Alanga, ultrabinafsha nur, rentgen nuri.
+B Gazda tokni nima tashiydi? // Elektronlar va ionlar.
+B Rekombinatsiya nima? // Elektron va ionning birlashib, neytral atom hosil qilishi.
+A Do'stingiz ionlashtirgichli tutun datchigini "ichida radiatsiya bor" deb tashlamoqchi. Fikringiz? // Undagi modda miqdori juda kichik va yopiq, ishlatishda xavfi sezilmaydi, yong'indan esa hayotni saqlaydi. Uni ochish yoki oddiy axlatga tashlash mumkin emas, yo'riqnomaga ko'ra topshiriladi.
+@4.8 razryad
+S Neon reklama sokin yonadi, chaqmoq esa qarsillaydi. Ikkalasi ham gazdagi tok bo'lsa, farqi nimada?
+N mustaqil va nomustaqil razryadni farqlayman
+N tok–kuchlanish grafigini qismlarga ajratib o'qiyman
+N razryad turlarini belgisi bo'yicha taniyman
+H Grafikni o'qiymiz|OA qismida tok o'sadi, AB da to'yinadi, BC da keskin ortadi. BC da tezlashgan elektronlar atomlarni o'zi ionlashtiradi va zarralar ko'chkidek ko'payadi.
+F f4_7
+H Ikki turga bo'linishi|**Nomustaqil razryad** ionlashtirgich bo'lmasa to'xtaydi. **Mustaqil razryad** o'zi davom etadi.
+H Uchqun va yoy|Uchqun yuqori kuchlanishda, qisqa vaqt bo'ladi: chaqmoq, dvigatel shami. Yoy past kuchlanish va katta tokda uzoq yonadi: payvandlash.
+H Miltillama va toj|Miltillama razryad siyrak gazda sokin nur beradi: neon lampa. Toj razryad o'tkir uch yaqinida xira nurlanadi.
+R Kuchlanishni oshiramiz @d=2,U=2 #U
+q Havoni "teshish" uchun qancha kuchlanish kerak?
+t Kuchlanish yetarli bo'lganda uchqun... // asta yorishadi // birdan paydo bo'ladi* // hech qachon chiqmaydi
+b Oraliqni 2 mm da saqlab, kuchlanishni oshiring.
+k Uchqun paydo bo'lgan kuchlanishni yozing.
+e Quruq havoda 1 mm uchun taxminan 3 kV kerak. 2 mm da chegara 6 kV atrofida.
+x Kuchlanish kam bo'lsa, uchqun shunchaki kichik chiqadi // Chegaradan past bo'lsa, uchqun umuman bo'lmaydi.
+y Quruq havoda 5 mm oraliq taxminan necha kilovoltda teshiladi? // 15 kV // $3·5 = 15 kV$.
+R Oraliqni o'zgartiramiz @d=2,U=12 #d
+q Sinterdan sakragan uchqun uzunligiga qarab kuchlanishni baholasa bo'ladimi?
+t Oraliq 2 marta kattalashsa, teshilish kuchlanishi... // 2 marta ortadi* // o'zgarmaydi // 2 marta kamayadi
+b Kuchlanishni 12 kV da saqlab, oraliqni 1 dan 6 mm ga oshiring.
+k Uchqun yo'qoladigan oraliqni toping.
+e Maydon kuchlanganligi $E = U/d$. Oraliq uzaysa, maydon 3 kV/mm dan pastga tushadi.
+x Uchqun masofaga bog'liq emas // Bog'liq: katta oraliqqa katta kuchlanish kerak.
+y Kozok yechganda 4 mm uchqun chiqdi. Kuchlanish taxminan necha kilovolt? // 12 kV // $3·4 = 12 kV$. Zaryad juda kichik bo'lgani uchun u xavfli emas.
+R Qaysi razryad @d=1,U=3 #U,d
+q Dvigatel shami, neon lampa va payvandlash apparatida qaysi razryad ishlaydi?
+t Benzinli dvigatel shamida... // yoy // uchqun* // miltillama
+b Dvigatel shami uchun d = 1 mm qilib, eng kichik kuchlanishni toping.
+k Natijani 220 V bilan solishtiring.
+e 1 mm havoga 3 kV kerak. Shuning uchun mashinada 12 V ni minglab voltga oshiradigan g'altak bor. Siqilgan gazda yana ko'proq kerak.
+x Yoy razryadiga eng yuqori kuchlanish kerak // Yoy bir necha o'n voltda ham yonadi, unga katta tok kerak.
+y Yoy 25 V va 160 A da yonadi. Quvvati necha kilovatt? // 4 kW // $25·160 = 4000 W$.
+U Teshilish kuchlanishi namlik, bosim va elektrod shakliga bog'liq. 3 kV/mm taxminiy qiymat. // Nam havoda chegara 20% pasaydi. 5 mm uchun necha kilovolt? // 12 kV // $15·0,8 = 12 kV$.
+I Chaqmoq eng xavfsiz razryad, chunki u juda qisqa. // Qisqa bo'lsa ham toki o'n minglab amper. Bir zarba hayot uchun xavfli va yong'in chiqaradi.
+X Neon lampada gaz yonadi // Yonish yo'q. Atomlar energiya olib, yorug'lik chiqaradi.
+X Har qanday razryad mustaqil // Kichik kuchlanishda razryad ionlashtirgichsiz to'xtaydi.
+X Chaqmoqni telefon tortadi // Chaqmoq baland va o'tkir jismlarga ko'proq uradi. Ochiq joyda baland turish xavfli.
+T AB qismida nega tok o'smaydi? // hosil bo'lgan hamma zarra elektrodga yetgan // kuchlanish yo'q // gaz tugagan // sim uzilgan // Bu to'yinish toki.
+T Payvandlashda qaysi razryad? // yoy // toj // miltillama // uchqun // Katta tok, yuqori harorat.
+T Quruq havoda 1 cm oraliqni teshish uchun? // taxminan 30 kV // 3 kV // 300 V // 220 V // $3·10$.
+T Yuqori kuchlanishli simlar atrofidagi kechki nurlanish? // toj razryad // yoy // chaqmoq // rekombinatsiya emas, aks etish // O'tkir va ingichka joylarda maydon kuchli.
+T Mustaqil razryad belgisi? // ionlashtirgichsiz davom etadi // doim sovuq // faqat vakuumda bo'ladi // tok nolga teng // Elektronlar atomlarni o'zi ionlashtiradi.
+T Momaqaldiroqda qayerda turish xavfsizroq? // mashina yoki bino ichida // yolg'iz daraxt tagida // tepalikda // suvda // Metall kuzov tokni sirtidan o'tkazadi.
+T Neon va argon lampalar rangi nega har xil? // har bir gaz o'ziga xos yorug'lik chiqaradi // shishasi bo'yalgan // kuchlanishi har xil // harorati har xil // Atom turi rangni belgilaydi.
+T Chaqmoq $W = q·U$: 20 C, $10^8$ V. Energiya? // 2 GJ // 20 MJ // 2 MJ // 200 J // $20·10^8 = 2·10^9 J$.
+B Uchqunga misol? // Chaqmoq, dvigatel shami.
+B Yoyga misol? // Payvandlash.
+B Quruq havo 1 mm da nechada teshiladi? // Taxminan 3 kV da.
+A Momaqaldiroqda futbol maydonida qoldingiz. Yaqinda yolg'iz daraxt, uzoqda avtobus bor. Qaroringiz? // Avtobusga boriladi: metall kuzov himoya qiladi. Daraxt tagiga borilmaydi. Ulgurilmasa, daraxt va ustunlardan uzoqda cho'kkalab, oyoqlarni juftlab turiladi, yotib olinmaydi.

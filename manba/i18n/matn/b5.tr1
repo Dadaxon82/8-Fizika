@@ -1,0 +1,482 @@
+1 магнит и домены|magnets and domains
+2 Тело, долго сохраняющее намагниченность, – <b>постоянный магнит</b>. Он сильно притягивает железо, сталь, никель и кобальт. Медь и алюминий заметно не притягивает.|A body that stays magnetised for a long time is a <b>permanent magnet</b>. It strongly attracts iron, steel, nickel and cobalt. It does not noticeably attract copper or aluminium.
+3 Полюсы|Poles
+4 Действие сильнее всего на концах. Одноимённые полюсы отталкиваются, разноимённые притягиваются.|The effect is strongest at the ends. Like poles repel, unlike poles attract.
+5 А если разделить?|What if it is divided?
+6 Каждый кусок станет целым магнитом с двумя полюсами. После <i>n</i> разрезов получится {1} магнитов и {2} полюсов.|Each piece becomes a whole magnet with two poles. After <i>n</i> cuts there are {1} magnets and {2} poles.
+7 Домены|Domains
+8 Внутри железа есть маленькие магнитные области. Если они расположены беспорядочно, их действие взаимно гасится. Если выстроены в одну сторону, тело становится магнитом. Нагрев и удары нарушают порядок.|Inside iron there are tiny magnetic regions. If they are disordered, their effects cancel. If they line up one way, the body becomes a magnet. Heating and knocks destroy the order.
+9 Мнение «магнит притягивает все металлы» неверно. Поднесите магнит к алюминиевой банке или медному проводу.|The idea that “a magnet attracts all metals” is wrong. Try holding a magnet to an aluminium can or a copper wire.
+10 Число скрепок считается пропорциональным порядку доменов.|The number of paper clips is taken as proportional to the domain order.
+11 Магнит разрезали 4 раза. Сколько всего полюсов?|A magnet was cut 4 times. How many poles in total?
+12 При порядке 25% магнит держит 3 скрепки. Во сколько раз больше при 100% (считайте пропорциональным)?|At 25% order a magnet holds 3 paper clips. How many times more at 100% (assume proportional)?
+13 Сначала магнит поднимал 20 скрепок, после падения 14. На сколько процентов уменьшилась его сила?|A magnet first lifted 20 paper clips and 14 after being dropped. By what percent did its strength fall?
+14 Число скрепок целое, поэтому точность результата ±1 скрепка. Повторите измерение несколько раз.|The number of clips is whole, so the result is accurate to ±1 clip. Repeat the measurement several times.
+15 В трёх попытках 11, 13 и 12 скрепок. Среднее?|Three tries gave 11, 13 and 12 clips. The mean?
+16 Магнит притягивает все металлы, поэтому золотое кольцо можно найти магнитом.|A magnet attracts all metals, so a gold ring can be found with a magnet.
+17 Магнит заметно не притягивает золото, медь и алюминий. Это свойство используют наоборот: «золото», которое притянулось к магниту, поддельное.|A magnet does not noticeably attract gold, copper or aluminium. This is used the other way round: “gold” that sticks to a magnet is fake.
+18 Большой магнит всегда сильнее|A bigger magnet is always stronger
+19 Сила зависит и от вещества, и от порядка доменов: маленький неодимовый магнит сильнее большого обычного.|The strength also depends on the material and the domain order: a small neodymium magnet is stronger than a large ordinary one.
+20 Магнит притягивает только при касании|A magnet attracts only when it touches
+21 Он действует и на расстоянии.|It acts at a distance too.
+22 Синий полюс всегда N|The blue pole is always N
+23 На наших рисунках так, а в другом месте может быть наоборот. Смотрите на букву.|It is in our figures, but elsewhere it may be reversed. Look at the letter.
+24 Какое вещество сильно притягивается к магниту?|Which material is strongly attracted to a magnet?
+25 Железо, сталь, никель, кобальт.|Iron, steel, nickel, cobalt.
+26 Концы N двух магнитов сблизили. Что будет?|The N ends of two magnets were brought together. What happens?
+27 полюсы поменяются|the poles swap
+28 Одноимённые полюсы отталкиваются.|Like poles repel.
+29 Магнит разделили на 5 частей. Сколько полюсов N?|A magnet was divided into 5 pieces. How many N poles are there?
+30 В каждой части по одному N и S.|Each piece has one N and one S.
+31 Как узнать, какой из двух одинаковых стальных стержней – магнит?|How do you tell which of two identical steel rods is a magnet?
+32 взвесив|by weighing
+33 нагрев|by heating
+34 коснувшись концом одного середины другого|by touching the end of one to the middle of the other
+35 по цвету|by colour
+36 Середина магнита почти не притягивает.|The middle of a magnet hardly attracts.
+37 Почему магнит не хранят у огня?|Why is a magnet not kept near a fire?
+38 нарушается порядок доменов|the domain order is destroyed
+39 меняются полюсы|its poles swap
+40 он заряжается|it gets charged
+41 он тяжелеет|it gets heavier
+42 Он слабеет.|It gets weaker.
+43 Как устанавливается свободно подвешенный магнит?|How does a freely hanging magnet settle?
+44 вдоль север–юг|along north–south
+45 вдоль восток–запад|along east–west
+46 Земля – тоже магнит.|The Earth is a magnet too.
+47 Тело притянулось к обоим концам магнита. Оно?|A body was attracted to both ends of a magnet. It is…?
+48 точно медь|certainly copper
+49 точно магнит|certainly a magnet
+50 может быть ненамагниченным железом|possibly unmagnetised iron
+51 заряжено|charged
+52 Если бы это был магнит, от одного конца он бы отталкивался.|If it were a magnet, one end would repel it.
+53 Единственный признак, доказывающий, что тело – магнит?|The only sign that proves a body is a magnet?
+54 отталкивание|repulsion
+55 вес|weight
+56 блеск|shine
+57 притяжение|attraction
+58 Притягивается и обычное железо.|Ordinary iron is attracted too.
+59 Где магнит сильнее всего?|Where is a magnet strongest?
+60 У полюсов.|At its poles.
+61 Можно ли получить отдельный полюс N?|Can you get a single N pole?
+62 Нет.|No.
+63 Одноимённые полюсы?|Like poles?
+64 Отталкиваются.|They repel.
+65 Из трёх одинаковых стальных стержней магнитами являются только два. Как, не используя ничего другого, найти ненамагниченный?|Only two of three identical steel rods are magnets. How do you find the unmagnetised one using nothing else?
+66 Попарно сближайте концы стержней. В паре, где есть отталкивание, оба – магниты. Оставшийся, который притягивается к обоим полюсам, не намагничен.|Bring the ends of the rods together in pairs. In the pair that repels, both are magnets. The remaining one, attracted to both poles, is unmagnetised.
+67 Почему не рекомендуют стучать магнитом или хранить его в горячем месте?|Why is it advised not to knock a magnet or keep it in a hot place?
+68 Удары и нагрев нарушают порядок доменов, магнит слабеет.|Knocks and heat destroy the domain order and the magnet weakens.
+69 Как на мусорном заводе отделить железные банки от алюминиевых?|How can a recycling plant separate iron cans from aluminium ones?
+70 Электромагнитом: железо притягивается, алюминий остаётся.|With an electromagnet: iron is attracted, aluminium stays.
+71 Магнит разделили пополам. Что получится?|A magnet was cut in two. What do you get?
+72 отдельные полюсы N и S|separate N and S poles
+73 два целых магнита|two whole magnets
+74 два ненамагниченных куска|two unmagnetised pieces
+75 два магнита только с полюсом N|two magnets with only an N pole
+76 Подчеркните предметы, которые притягиваются к магниту: <i>стальная игла, медный провод, никелевая монета, алюминиевая ложка, железная скрепка, золотое кольцо, кусочек кобальта, стекло</i>.|Underline the objects attracted to a magnet: <i>steel needle, copper wire, nickel coin, aluminium spoon, iron clip, gold ring, piece of cobalt, glass</i>.
+77 стальная игла|steel needle
+78 медный провод|copper wire
+79 никелевая монета|nickel coin
+80 алюминиевая ложка|aluminium spoon
+81 железная скрепка|iron clip
+82 золотое кольцо|gold ring
+83 кусочек кобальта|piece of cobalt
+84 стальная игла, медный провод, никелевая монета, алюминиевая ложка, железная скрепка, золотое кольцо, кусочек кобальта, стекло|steel needle, copper wire, nickel coin, aluminium spoon, iron clip, gold ring, piece of cobalt, glass
+85 стальная игла, никелевая монета, железная скрепка, кусочек кобальта.|steel needle, nickel coin, iron clip, piece of cobalt.
+86 На рис. 5.1 магнит разделён на три части. На обоих концах каждой части напишите букву N или S.|In Fig. 5.1 a magnet is divided into three pieces. Write N or S at both ends of each piece.
+87 Разделённый магнит|Divided magnet
+88 левый конец каждой части|left end of each piece
+89 правый конец каждой части|right end of each piece
+90 левый конец каждой части, правый конец каждой части|left end of each piece, right end of each piece
+91 В каждой части слева S, справа N (порядок целого магнита сохраняется).|Each piece has S on the left and N on the right (the order of the whole magnet is kept).
+92 В левой половине рамки маленькими стрелками изобразите домены ненамагниченного гвоздя, в правой – намагниченного.|In the left half of the frame draw the domains of an unmagnetised nail with small arrows, and in the right half those of a magnetised nail.
+93 Слева стрелки направлены во все стороны, справа в основном в одну.|On the left the arrows point in all directions, on the right mostly one way.
+94 Железный гвоздь натирали магнитом и считали, сколько скрепок он поднимает.|An iron nail was stroked with a magnet and the clips it could lift were counted.
+95 Намагничивание гвоздя|Magnetising a nail
+96 Почему результат при 40 и 50 натираниях одинаков? Объясните с помощью доменов.|Why is the result the same for 40 and 50 strokes? Explain using domains.
+97 Почти все домены уже выстроились, сильнее гвоздь не намагничивается.|Almost all the domains are already lined up; the nail cannot be magnetised further.
+98 Гвоздь 5 раз сильно ударили о землю, и он поднял только 3 скрепки. Почему?|The nail was hit hard on the ground 5 times and lifted only 3 clips. Why?
+99 Удары частично нарушили порядок доменов.|The knocks partly destroyed the domain order.
+100 Есть три одинаковых на вид стержня: магнит, железо и медь. Составьте план, как их различить без других приборов. Указание: середина магнита почти не притягивает.|There are three rods that look the same: a magnet, iron and copper. Plan how to tell them apart with no other equipment. Hint: the middle of a magnet hardly attracts.
+101 Сближают попарно: стержень, который ни к чему не притягивается, – медь. Из оставшихся двух <i>концом</i> одного касаются <i>середины</i> другого: если притяжение сильное, стержень, которым касались, – магнит; если нет, он железный. Критерий: есть оба шага.|Bring them together in pairs: the one attracted to neither is copper. Touch the <i>end</i> of one of the other two to the <i>middle</i> of the other: if it attracts strongly, the rod whose end touched is the magnet; if not, it is iron. Criterion: both steps are there.
+102 На вертикальный стержень надели два кольцевых магнита. Верхний магнит висит в воздухе.|Two ring magnets were put on a vertical rod. The upper magnet floats.
+103 Какие полюсы магнитов обращены друг к другу?|Which poles of the magnets face each other?
+104 Одноимённые.|Like poles.
+105 Назовите силы, действующие на верхний магнит, и сравните их.|Name the forces on the upper magnet and compare them.
+106 Вниз – сила тяжести, вверх – сила магнитного отталкивания, они равны.|Gravity downwards and magnetic repulsion upwards; they are equal.
+107 Как изменится промежуток, если на верхний магнит положить медное кольцо такого же веса?|How does the gap change if a copper ring of the same weight is put on the upper magnet?
+108 Уменьшится: сила отталкивания теперь должна быть в 2 раза больше, а она растёт при сближении магнитов.|It gets smaller: the repulsion must now be 2 times larger, and it grows as the magnets get closer.
+109 Задание из учебника: магнит из гвоздя|Textbook task: a magnet from a nail
+110 Натрите железный гвоздь одним полюсом магнита <i>в одну сторону</i> 10, 20, 30, 40 раз.|Stroke an iron nail with one pole of a magnet <i>in one direction</i> 10, 20, 30, 40 times.
+111 Каждый раз записывайте, сколько скрепок поднимает гвоздь.|Each time write how many paper clips the nail lifts.
+112 Постройте график: число натираний – число скрепок. Растёт ли он бесконечно?|Draw a graph: number of strokes – number of clips. Does it grow without limit?
+113 Несколько раз сильно ударьте гвоздём о стол и проверьте снова. Объясните результат с помощью доменов.|Hit the nail hard on a table a few times and test again. Explain the result using domains.
+114 Как изменится результат, если увеличить число разрезов?|How does the result change if there are more cuts?
+115 Дедушка работал молотком и рассыпал по земле мелкие гвозди. Среди них есть кусочки меди и алюминия. Как быстро собрать гвозди?|Your grandfather was hammering and spilled small nails on the ground. There are bits of copper and aluminium among them. How do you gather the nails quickly?
+116 не притягивается|not attracted
+117 одноимённые полюсы|like poles
+118 разноимённые полюсы|unlike poles
+119 определите полюсы магнита и их взаимодействие|identify magnetic poles and how they act on each other
+120 объясните намагничивание с помощью доменов|explain magnetisation using domains
+121 составите план проверки неизвестных тел|plan how to test unknown bodies
+122 Железные гвозди собирают магнитом, завёрнутым в пакет; если пакет вывернуть, гвозди упадут. Медь и алюминий останутся, их соберём руками.|Gather the iron nails with a magnet wrapped in a bag; turn the bag inside out and the nails drop off. Copper and aluminium stay behind and are picked up by hand.
+123 Сравните с зарядом: кусок железа притягивается к обоим полюсам магнита. То, что тело – магнит, доказывает только <i>отталкивание</i>.|Compare with charge: a piece of iron is attracted to both poles of a magnet. Only <i>repulsion</i> proves that a body is a magnet.
+124 Называю, как взаимодействуют полюсы магнитов|I can say how magnetic poles act on each other
+125 Объясняю намагничивание с помощью доменов|I can explain magnetisation using domains
+126 Различаю вещества, которые притягиваются к магниту|I can pick out materials attracted to a magnet
+127 магнитное поле и компас|magnetic field and compass
+128 Вокруг магнита есть <b>магнитное поле</b>. Железные опилки выстраиваются вдоль его силовых линий.|Around a magnet there is a <b>magnetic field</b>. Iron filings line up along its field lines.
+129 Силовые линии постоянного магнита.|Field lines of a permanent magnet.
+130 Свойства линий|Properties of the lines
+131 Снаружи выходят из N и входят в S, внутри продолжаются от S к N. Они замкнуты, не пересекаются, и где они гуще, поле сильнее.|Outside they leave N and enter S; inside they continue from S to N. They are closed, never cross, and where they are denser the field is stronger.
+132 Силу и направление поля выражает <b>магнитная индукция</b> <i>B</i>, её единица – тесла (Тл). Поле Земли 25–65 мкТл, аппарат МРТ 1,5–3 Тл.|The strength and direction of the field are given by the <b>magnetic induction</b> <i>B</i>, in teslas (T). The Earth’s field is 25–65 μT, an MRI scanner 1.5–3 T.
+133 Однородное поле|Uniform field
+134 Поле, у которого <i>B</i> одинакова во всех точках, – <i>однородное</i>. Оно возникает между широкими плоскими полюсами.|A field with the same <i>B</i> at every point is <i>uniform</i>. It forms between wide flat poles.
+135 Магнитная индукция (приближённо)|Magnetic induction (approximate)
+136 Источник|Source
+137 поверхность Земли|Earth’s surface
+138 магнит на холодильнике|fridge magnet
+139 сильный неодимовый магнит|strong neodymium magnet
+140 до 1 Тл|up to 1 T
+141 аппарат МРТ|MRI scanner
+142 Не играйте с сильными неодимовыми магнитами: они могут защемить и поранить палец. Два проглоченных магнита повреждают кишечник, сразу звоните 103. Держите магнит подальше от банковской карты и кардиостимулятора.|Do not play with strong neodymium magnets: they can pinch and injure a finger. Two swallowed magnets damage the bowel; call 103 at once. Keep magnets away from bank cards and pacemakers.
+143 Приближение короткого магнита (диполя); поле Земли не добавлено.|Short magnet (dipole) approximation; the Earth’s field is not included.
+144 Почему две силовые линии не пересекаются?|Why do two field lines never cross?
+145 Если бы пересеклись, компас в одной точке должен был бы указывать сразу в две стороны.|If they crossed, a compass at that point would have to point two ways at once.
+146 На 4 см было 1 мТл. Сколько мТл на 8 см?|It was 1 mT at 4 cm. How many mT at 8 cm?
+147 Сколько микротесла в 0,05 мТл?|How many microteslas is 0.05 mT?
+148 Железные предметы и телефон рядом искажают показания компаса. Перед измерением их убирают подальше.|Iron objects and a phone nearby disturb a compass. Move them away before measuring.
+149 Три измерения направления дали 12°, 15° и 15°. Сколько градусов среднее?|Three measurements of direction gave 12°, 15° and 15°. How many degrees is the mean?
+150 Силовые линии начинаются на полюсе N и заканчиваются на полюсе S.|Field lines start at the N pole and end at the S pole.
+151 Это только наружная часть. Внутри магнита линии продолжаются от S к N и замыкаются.|That is only the outside part. Inside the magnet the lines go on from S to N and close.
+152 Силовые линии – настоящие нити|Field lines are real threads
+153 Это способ изображать поле. Опилки делают их видимыми.|They are a way of picturing the field. Filings make them visible.
+154 Между линиями поля нет|There is no field between the lines
+155 Поле непрерывно, просто не все линии чертят.|The field is continuous; we just do not draw every line.
+156 1 Тл – малая величина|1 T is a small value
+157 1 Тл примерно в 20 000 раз больше поля Земли.|1 T is about 20 000 times stronger than the Earth’s field.
+158 Куда направлены линии вне магнита?|Which way do the lines go outside a magnet?
+159 от N к S|from N to S
+160 с востока на запад|from east to west
+161 к центру|to the centre
+162 от S к N|from S to N
+163 Это показывает конец N компаса.|The N end of a compass shows this.
+164 Где линии гуще?|Where are the lines dense?
+165 у полюсов|near the poles
+166 посередине|in the middle
+167 вдали|far away
+168 нигде|nowhere
+169 Единица магнитной индукции?|The unit of magnetic induction?
+170 тесла|tesla
+171 ньютон|newton
+172 ампер|ampere
+173 вольт|volt
+174 Обозначается Тл.|Its symbol is T.
+175 Сколько тесла в 2,5 мТл?|How many teslas is 2.5 mT?
+176 Отличие электрических и магнитных линий?|How do electric and magnetic lines differ?
+177 электрические линии замкнуты|electric lines are closed
+178 магнитные линии пересекаются|magnetic lines cross
+179 магнитные линии замкнуты|magnetic lines are closed
+180 Отдельного полюса не бывает.|There is no single pole.
+181 Каковы линии однородного поля?|What are the lines of a uniform field like?
+182 сходятся в одной точке|they meet at one point
+183 беспорядочные|disordered
+184 параллельные, на равных расстояниях|parallel and evenly spaced
+185 <i>B</i> везде одинакова.|<i>B</i> is the same everywhere.
+186 Поле Земли 50 мкТл, магнита 5 мТл. Во сколько раз больше?|The Earth’s field is 50 μT, the magnet’s 5 mT. How many times larger?
+187 Почему плохо держать банковскую карту у магнита?|Why is it bad to keep a bank card near a magnet?
+188 карта расплавится|the card melts
+189 портится запись на магнитной полосе|the record on the magnetic strip is spoiled
+190 Меняется порядок доменов в полосе.|The domain order in the strip changes.
+191 Что показывают опилки?|What do filings show?
+192 Форму силовых линий.|The shape of the field lines.
+193 Пересекаются ли линии?|Do the lines cross?
+194 Чем опасен сильный неодимовый магнит?|What is the danger of a strong neodymium magnet?
+195 Защемляет пальцы, при проглатывании повреждает кишечник.|It pinches fingers and, if swallowed, damages the bowel.
+196 Почему силовые линии не пересекаются? Что показал бы компас в точке пересечения?|Why do field lines never cross? What would a compass show at a crossing?
+197 В точке пересечения поле имело бы два направления, а компас может показать только одно.|At a crossing the field would have two directions, but a compass can show only one.
+198 Во сколько раз поле МРТ (1,5 Тл) сильнее поля Земли (50 мкТл)?|How many times stronger is an MRI field (1.5 T) than the Earth’s (50 μT)?
+199 Полюсы N двух магнитов обращены друг к другу. Начертите силовые линии между ними.|The N poles of two magnets face each other. Draw the field lines between them.
+200 Линии расходятся и отклоняются в обе стороны. Посередине есть точка, где поле равно нулю.|The lines turn away from each other to both sides. In the middle there is a point where the field is zero.
+201 Сравните линии электрического и магнитного полей: одно сходство, одно различие.|Compare electric and magnetic field lines: one similarity, one difference.
+202 Сходство: густота показывает силу поля, не пересекаются. Различие: электрические линии начинаются и заканчиваются на зарядах, магнитные замкнуты.|Similar: density shows field strength; they never cross. Different: electric lines begin and end on charges, magnetic lines are closed.
+203 Какова единица магнитной индукции?|What is the unit of magnetic induction?
+204 фарад|farad
+205 ом|ohm
+206 кулон|coulomb
+207 Переведите единицы: 0,03 Тл = …… мТл; 50 мкТл = …… мТл; 1,5 Тл = …… мТл.|Convert: 0.03 T = …… mT; 50 μT = …… mT; 1.5 T = …… mT.
+208 Сравните электрические и магнитные силовые линии.|Compare electric and magnetic field lines.
+209 где начинаются и заканчиваются?|where do they begin and end?
+210 пересекаются ли?|do they cross?
+211 каково поле там, где они гуще?|what is the field like where they are dense?
+212 электрические линии начинаются|electric lines begin
+213 магнитные линии начинаются|magnetic lines begin
+214 обе|both
+215 электрические линии начинаются, магнитные линии начинаются, обе|electric lines begin, magnetic lines begin, both
+216 Электрические: начинаются на положительном заряде и заканчиваются на отрицательном; магнитные: замкнуты, без начала и конца. Ни те, ни другие не пересекаются. У обеих там, где гуще, поле сильнее.|Electric: begin on positive and end on negative charge; magnetic: closed, with no beginning or end. Neither kind crosses. For both, the field is strong where they are dense.
+217 На рис. 5.2 вокруг магнита расположены четыре компаса.|In Fig. 5.2 four compasses are placed around a magnet.
+218 Магнит и компасы|Magnet and compasses
+219 В каждом круге нарисуйте стрелку компаса (остриё стрелки – N).|Draw a compass needle in each circle (the arrowhead is N).
+220 A (вверху): влево; B (справа): вправо; D (внизу): влево; E (слева): вправо.|A (above): left; B (right): right; D (below): left; E (left): right.
+221 Начертите по одной силовой линии, выходящей из правого и входящей в левый конец магнита.|Draw one field line leaving the right end and one entering the left end of the magnet.
+222 Линия выходит из N (правый конец) и входит в S (левый конец).|The line leaves N (right end) and enters S (left end).
+223 Измерили поле при удалении от магнита.|The field was measured at growing distances from a magnet.
+224 Зависимость индукции от расстояния|Induction against distance
+225 Во сколько раз уменьшается <i>B</i>, когда расстояние увеличивается в 2 раза?|How many times does <i>B</i> fall when the distance grows 2 times?
+226 Поле Земли 0,05 мТл. Найдите поле магнита на расстоянии 16 см и сравните с полем Земли.|The Earth’s field is 0.05 mT. Find the magnet’s field at 16 cm and compare it with the Earth’s field.
+227 Слабее поля Земли|Weaker than the Earth’s field
+228 {1}, примерно в 3 раза слабее поля Земли.|{1}, about 3 times weaker than the Earth’s field.
+229 Инженер сказал, что банковская карта портится в поле сильнее 10 мТл. Магнит из таблицы 5.3 стоит в застёжке сумки.|An engineer said that a bank card is ruined in a field stronger than 10 mT. The magnet in Table 5.3 is fitted in a bag clasp.
+230 На каком наименьшем расстоянии в сантиметрах от магнита должна быть карта? Оцените по таблице.|At least how many centimetres from the magnet must the card be? Estimate from the table.
+231 На 1 см 64 мТл, на 2 см 8 мТл: не менее 2 см.|64 mT at 1 cm, 8 mT at 2 cm: at least 2 cm.
+232 Почему результат из таблицы нельзя применить к любому магниту?|Why can the result from the table not be applied to every magnet?
+233 Магниты различаются размером, формой и веществом, поэтому и поле у них разное.|Magnets differ in size, shape and material, so their fields differ too.
+234 Спланируйте опыт, который с помощью опилок и бумаги «покажет» поле подковообразного магнита. Что сделать, чтобы опилки не прилипли к магниту? Начертите ожидаемую картину.|Plan an experiment that uses filings and paper to “show” the field of a horseshoe magnet. How will you keep the filings off the magnet? Draw the pattern you expect.
+235 Магнит заворачивают в плёнку или кладут под бумагу, опилки насыпают на бумагу и слегка постукивают. Между полюсами линии густые и почти параллельные, снаружи изогнутые. Критерий: линии не пересекаются, полюсы подписаны.|Wrap the magnet in film or put it under paper, sprinkle filings on the paper and tap lightly. Between the poles the lines are dense and almost parallel, outside they curve. Criterion: lines do not cross, poles are labelled.
+236 Как изменится результат, если увеличить расстояние до компаса?|How does the result change if the distance to the compass increases?
+237 Младший брат проглотил два маленьких магнита от игрушки, но боли нет. Будете ждать?|Your little brother swallowed two small magnets from a toy but has no pain. Do you wait?
+238 на зарядах|on charges
+239 замкнуты, начала нет|closed, no beginning
+240 пересекаются|they cross
+241 не пересекаются|they do not cross
+242 изобразите направление компаса вокруг магнита|draw compass directions around a magnet
+243 переведёте единицы магнитной индукции|convert units of magnetic induction
+244 проанализируете по таблице зависимость поля от расстояния|analyse how the field depends on distance from a table
+245 Нет, сразу звоним 103. Магниты могут сжать стенку кишечника с двух сторон и пробить её. Боль появляется поздно.|No, call 103 at once. The magnets can pinch the bowel wall from both sides and make a hole. Pain comes late.
+246 1 Тл = 1000 мТл = 1 000 000 мкТл. Конец N компаса показывает направление силовой линии в данной точке.|1 T = 1000 mT = 1 000 000 μT. The N end of a compass shows the direction of the field line at that point.
+247 Изображаю магнитное поле силовыми линиями|I can show a magnetic field with field lines
+248 Нахожу направление поля с помощью компаса|I can find the field direction with a compass
+249 Использую единицу магнитной индукции|I can use the unit of magnetic induction
+250 Земля – большой магнит|The Earth is a big magnet
+251 Конец N притягивается только к полюсу S. Значит, на севере Земли находится <b>полюс S</b> магнита, на юге – полюс N.|An N end is attracted only to an S pole. So the magnet’s <b>S pole</b> is in the Earth’s north and its N pole in the south.
+252 Магнитные и географические полюсы не совпадают. Угол между направлением компаса и истинным севером называется <i>магнитным склонением</i>.|The magnetic and geographic poles do not coincide. The angle between the compass direction and true north is called the <i>magnetic declination</i>.
+253 Источник|Its source
+254 Потоки железа и никеля в жидком внешнем ядре Земли создают ток и магнитное поле. Полюсы смещаются.|Flows of iron and nickel in the Earth’s liquid outer core create a current and a magnetic field. The poles drift.
+255 Щит|A shield
+256 Поле отклоняет солнечный ветер. Часть частиц создаёт у полюсов <b>полярное сияние</b>. Магнитные бури влияют на связь и электросети.|The field deflects the solar wind. Some of the particles produce the <b>aurora</b> near the poles. Magnetic storms affect communications and power grids.
+257 Поле Земли представлено диполем; склонение на всём пути постоянно, угол на рисунке увеличен.|The Earth’s field is modelled as a dipole; the declination is constant along the way and the angle is drawn larger.
+258 Если склонение 6°, на сколько примерно километров отклонишься за 10 км ({1})?|With a declination of 6°, about how many kilometres off course are you after 10 km ({1})?
+259 На сколько километров уводит в сторону склонение 1° за 100 км ({1})?|How many kilometres off course does a 1° declination take you in 100 km ({1})?
+260 Азимут по компасу 40°, склонение 6° к востоку. Сколько градусов истинный азимут?|The compass bearing is 40° and the declination 6° east. How many degrees is the true bearing?
+261 Точность ручного компаса обычно ±2°. Поправка на склонение этого не исправит.|A hand compass is usually accurate to ±2°. Correcting for declination does not remove this.
+262 На сколько метров уводит ошибка ±2° за 5 км ({1})?|How many metres off course does a ±2° error take you in 5 km ({1})?
+263 Раз конец N компаса смотрит на север, на севере Земли находится полюс N.|Since the N end of a compass points north, there is an N pole in the Earth’s north.
+264 Одноимённые полюсы отталкиваются. Конец N притягивается, значит, там магнитный полюс S. А название «северный магнитный полюс» обозначает место.|Like poles repel. The N end is attracted, so there is a magnetic S pole there. The name “north magnetic pole” refers to its place.
+265 Поле Земли сильное, потому что Земля большая|The Earth’s field is strong because the Earth is big
+266 На поверхности оно лишь 25–65 мкТл, в сотни раз слабее магнита на холодильнике.|At the surface it is only 25–65 μT, hundreds of times weaker than a fridge magnet.
+267 Ядро Земли – обычный постоянный магнит|The Earth’s core is an ordinary permanent magnet
+268 Ядро очень горячее, при такой температуре железо не может быть постоянным магнитом. Поле создают токи.|The core is very hot; iron cannot be a permanent magnet at that temperature. Currents create the field.
+269 Полярное сияние – отражение солнечного света|The aurora is reflected sunlight
+270 Его создают заряженные частицы, ударяющие в газ атмосферы.|It is made by charged particles hitting the gas of the atmosphere.
+271 Куда смотрит конец S компаса?|Where does the S end of a compass point?
+272 на Солнце|to the Sun
+273 на юг|south
+274 на север|north
+275 на восток|east
+276 Конец N смотрит на север.|The N end points north.
+277 Что создаёт магнитное поле Земли?|What creates the Earth’s magnetic field?
+278 облака|clouds
+279 ветер|wind
+280 Луна|the Moon
+281 потоки в жидком ядре|flows in the liquid core
+282 Они создают электрические токи.|They create electric currents.
+283 Что такое магнитное склонение?|What is magnetic declination?
+284 погрешность компаса|a compass error
+285 расстояние между полюсами|the distance between the poles
+286 угол между магнитным и истинным севером|the angle between magnetic and true north
+287 наклон земной оси|the tilt of the Earth’s axis
+288 Меняется от места к месту.|It varies from place to place.
+289 Почему полярное сияние видно у полюсов?|Why is the aurora seen near the poles?
+290 там холодно|it is cold there
+291 ночи длинные|the nights are long
+292 чистый воздух|the air is clean
+293 линии направляют частицы туда|the lines guide particles there
+294 У полюсов линии поля входят в Землю.|The field lines enter the Earth at the poles.
+295 На что может влиять магнитная буря?|What can a magnetic storm affect?
+296 на радиосвязь и электросети|radio communication and power grids
+297 на солёность воды|the saltiness of water
+298 на скорость звука|the speed of sound
+299 на высоту гор|the height of mountains
+300 И на спутники.|Satellites too.
+301 В коробке компас всегда смотрит в одну сторону, даже если коробку поворачивать. О чём это говорит?|Inside a box a compass always points one way, even when the box is turned. What does this show?
+302 он подчиняется полю Земли|it follows the Earth’s field
+303 в коробке магнит|there is a magnet in the box
+304 компас сломан|the compass is broken
+305 он заряжен|it is charged
+306 Если бы в коробке был магнит, стрелка поворачивалась бы вместе с ней.|If there were a magnet in the box, the needle would turn with it.
+307 Что изменилось бы прежде всего без поля Земли?|What would change first without the Earth’s field?
+308 ослабла бы защита от солнечного ветра|protection from the solar wind would weaken
+309 день стал бы короче|the day would get shorter
+310 воздух замёрз бы|the air would freeze
+311 исчезло бы притяжение|gravity would vanish
+312 Атмосфера и техника страдали бы сильнее.|The atmosphere and technology would be affected more.
+313 Почему обновляют модель для навигации?|Why is the navigation model updated?
+314 компас стареет|the compass gets old
+315 исчезают материки|continents disappear
+316 магнитные полюсы смещаются|the magnetic poles move
+317 Земля замедляется|the Earth slows down
+318 До десятков километров в год.|Up to tens of kilometres a year.
+319 Какой магнитный полюс на севере Земли?|Which magnetic pole is in the Earth’s north?
+320 Что мешает компасу?|What disturbs a compass?
+321 Железные предметы, магниты, провода с током.|Iron objects, magnets, wires carrying current.
+322 Каково примерно поле Земли?|About how large is the Earth’s field?
+323 Почему магнитный полюс вблизи Северного полюса обозначают буквой S?|Why is the magnetic pole near the North Pole labelled S?
+324 К нему притягивается конец N компаса, а притягиваются только разноимённые полюсы.|The N end of a compass is attracted to it, and only unlike poles attract.
+325 Почему направление неверно, если рядом с компасом лежит железный нож или телефон?|Why is the direction wrong if an iron knife or a phone lies near the compass?
+326 Железо намагничивается, а в динамике телефона есть магнит. Их поле складывается с полем Земли.|Iron becomes magnetised, and a phone’s loudspeaker contains a magnet. Their field adds to the Earth’s.
+327 У Луны почти нет глобального магнитного поля. Работает ли там компас? Возможно ли на Луне полярное сияние?|The Moon has almost no global magnetic field. Does a compass work there? Could there be an aurora on the Moon?
+328 Компас не показывает устойчивого направления. Полярного сияния, как на Земле, не будет: нет ни глобального поля, ни плотной атмосферы.|A compass shows no steady direction. There is no aurora like the Earth’s: there is neither a global field nor a dense atmosphere.
+329 Куда указывает конец N компаса?|Where does the N end of a compass point?
+330 на магнитный полюс S Земли|to the Earth’s magnetic S pole
+331 на магнитный полюс N Земли|to the Earth’s magnetic N pole
+332 На рис. 5.3 показана Земля и условный магнит внутри неё.|Fig. 5.3 shows the Earth and an imaginary magnet inside it.
+333 Магнит Земли|The Earth’s magnet
+334 Впишите в пустые рамки магнитные полюсы (N или S).|Write the magnetic poles (N or S) in the empty boxes.
+335 на севере|in the north
+336 на юге|in the south
+337 на севере, на юге|in the north, in the south
+338 На севере S, на юге N.|S in the north, N in the south.
+339 Почему конец N компаса смотрит на север?|Why does the N end of a compass point north?
+340 На севере Земли находится полюс S магнита, а разноимённые полюсы притягиваются.|The magnet’s S pole is in the Earth’s north, and unlike poles attract.
+341 Верно (R) или неверно (Y)? Исправьте неверное.|True (R) or false (Y)? Correct the false ones.
+342 Магнитное поле Земли создаёт её твёрдая железная кора.|The Earth’s magnetic field is created by its solid iron crust.
+343 Y: его создают потоки железа и никеля в жидком внешнем ядре.|Y: it is created by flows of iron and nickel in the liquid outer core.
+344 Магнитные полюсы смещаются.|The magnetic poles move.
+345 В месте, где находится путешественник, магнитное склонение 10° к востоку. По компасу, без поправки, он прошёл «на север» 6 км.|Where a traveller is, the magnetic declination is 10° east. Following the compass without correction, they walked 6 km “north”.
+346 Начертите направление истинного севера и путь путешественника. Масштаб: 1 см – 1 км.|Draw the direction of true north and the traveller’s path. Scale: 1 cm to 1 km.
+347 Вертикальная линия (север) и линия 6 см, повёрнутая от неё на 10° вправо.|A vertical line (north) and a 6 cm line turned 10° to the right of it.
+348 На сколько километров путешественник отклонился от цели? Измерьте по чертежу.|How many kilometres off target is the traveller? Measure on your drawing.
+349 примерно 1 км (принимается 0,9–1,2 км).|about 1 km (0.9–1.2 km is accepted).
+350 Что нужно было сделать, чтобы избежать ошибки?|What should they have done to avoid the error?
+351 Идти с поправкой на 10° к западу (влево) от направления компаса.|Walk 10° to the west (left) of the compass direction.
+352 Представьте: магнитное поле Земли внезапно исчезло. Напишите, что произойдёт с каждым из этого и почему: компас, спутники, полярное сияние.|Imagine the Earth’s magnetic field suddenly vanished. Write what would happen to each of these and why: compass, satellites, aurora.
+353 Компас не показывает направление. До спутников долетает больше частиц солнечного ветра, их электроника повреждается. Сияние не собирается у полюсов, потому что нет поля, направляющего частицы к полюсам. Критерий: для каждого есть причина.|The compass shows no direction. More solar wind particles reach satellites and damage their electronics. The aurora does not gather at the poles because no field guides particles there. Criterion: a reason is given for each.
+354 Частицы железа в слоях старой лавы намагничены в разных направлениях. Какой вывод сделали учёные? С помощью доменов объясните, как возникает «память» лавы.|Iron particles in old lava layers are magnetised in different directions. What did scientists conclude? Use domains to explain how the lava’s “memory” forms.
+355 Магнитные полюсы Земли в прошлом несколько раз менялись местами. В горячей лаве нет магнитного порядка; при остывании частицы намагничиваются вдоль поля Земли того времени и «застывают» в этом состоянии.|The Earth’s magnetic poles have swapped several times in the past. Hot lava has no magnetic order; as it cools, the particles are magnetised along the Earth’s field of that time and “freeze” in that state.
+356 Как изменится результат, если увеличить магнитное склонение (к востоку +)?|How does the result change if the magnetic declination (east +) increases?
+357 Вы идёте в горах по компасу, телефон выключен. В одном месте стрелка резко отклонилась. Что вы сделаете?|You are walking in the mountains with a compass and your phone is off. At one place the needle swung sharply. What do you do?
+358 обозначите полюсы магнита Земли|label the poles of the Earth’s magnet
+359 найдёте построением ошибку из-за магнитного склонения|find by drawing the error caused by magnetic declination
+360 обоснуете значение поля Земли|justify why the Earth’s field matters
+361 Рядом может быть железная руда или металл. Отойду на несколько шагов и измерю снова, проверю по Солнцу и рельефу, не стану доверять одному показанию.|There may be iron ore or metal nearby. I move a few steps and measure again, check against the Sun and the terrain, and do not trust a single reading.
+362 Нахожу направление с учётом магнитного склонения|I can find a direction allowing for magnetic declination
+363 магнитное поле тока|magnetic field of a current
+364 Опыт Эрстеда|Oersted’s experiment
+365 Рядом с проводом с током компас поворачивается. Каждый движущийся заряд создаёт магнитное поле.|A compass turns near a wire carrying current. Every moving charge creates a magnetic field.
+366 Прямой провод|Straight wire
+367 Силовые линии – окружности вокруг провода. Чем больше ток и меньше расстояние, тем сильнее поле.|The field lines are circles around the wire. The larger the current and the smaller the distance, the stronger the field.
+368 Магнитное поле прямого тока.|Magnetic field of a straight current.
+369 Правило правой руки|Right-hand rule
+370 Если обхватить провод, направив большой палец по току, четыре пальца согнутся вдоль силовых линий.|Hold the wire with your thumb along the current; your four fingers curl along the field lines.
+371 Катушка|Coil
+372 Поля витков складываются. Катушка с током похожа на стержневой магнит. Плотность витков, ток и железный сердечник усиливают поле.|The fields of the turns add up. A coil carrying current is like a bar magnet. Closer turns, more current and an iron core strengthen the field.
+373 Магнитное поле катушки с током.|Magnetic field of a coil carrying current.
+374 Приближение длинного провода и длинной катушки; поле Земли не добавлено.|Long wire and long coil approximation; the Earth’s field is not included.
+375 Ток 5 А создаёт на 5 см 20 мкТл. Сколько мкТл при 15 А?|A 5 A current gives 20 μT at 5 cm. How many μT at 15 A?
+376 На 2 см 100 мкТл. Сколько мкТл на 10 см?|100 μT at 2 cm. How many μT at 10 cm?
+377 В катушке при 2 А 2,5 мТл. Сколько мТл при 3 А?|A coil has 2.5 mT at 2 A. How many mT at 3 A?
+378 В опыте с компасом действует и поле Земли. Если расположить провод вдоль линии север–юг, действие тока видно отчётливее.|The Earth’s field also acts in the compass experiment. The effect of the current shows better if the wire lies north–south.
+379 В трёх измерениях стрелка повернулась на 28°, 31° и 31°. Сколько градусов среднее?|In three measurements the needle turned 28°, 31° and 31°. How many degrees is the mean?
+380 Если рядом с заряженным неподвижным шаром поставить компас, он повернётся, ведь заряд создаёт магнитное поле.|A compass placed near a charged ball at rest will turn, because charge creates a magnetic field.
+381 Неподвижный заряд не создаёт магнитного поля, вокруг него только электрическое. Для магнитного поля заряд должен двигаться.|A charge at rest creates no magnetic field; there is only an electric field around it. For a magnetic field the charge must move.
+382 Линии поля направлены вдоль провода|The field lines run along the wire
+383 Они огибают провод.|They go round the wire.
+384 Внутри катушки поле равно нулю|The field inside a coil is zero
+385 Наоборот, внутри оно самое сильное и почти однородное.|On the contrary, it is strongest inside and almost uniform.
+386 Левой рукой получится тот же ответ|The left hand gives the same answer
+387 Для направления поля – <i>правая</i> рука. Левую используют для силы.|For the field direction use the <i>right</i> hand. The left hand is for the force.
+388 Ток идёт к нам. Каковы силовые линии?|The current flows towards us. What are the field lines like?
+389 линии, направленные к нам|lines pointing towards us
+390 окружности по часовой стрелке|clockwise circles
+391 окружности против часовой стрелки|anticlockwise circles
+392 линий нет|no lines
+393 Большой палец к нам, пальцы сгибаются против часовой.|Thumb towards us, fingers curl anticlockwise.
+394 Направление тока изменилось. Компас?|The current was reversed. The compass?
+395 сломается|breaks
+396 будет вращаться|keeps spinning
+397 Направление поля тоже меняется.|The field reverses too.
+398 Что не усиливает поле катушки?|What does not strengthen a coil’s field?
+399 уплотнить витки|packing the turns closer
+400 увеличить ток|increasing the current
+401 покрасить провод толще|painting the wire thicker
+402 вставить железный сердечник|adding an iron core
+403 Краска не влияет.|Paint has no effect.
+404 Кто заметил поворот компаса?|Which scientist saw the compass turn?
+405 Эрстед|Oersted
+406 Кулон|Coulomb
+407 Вольта|Volta
+408 Фарадей|Faraday
+409 1820 год.|1820.
+410 На что похоже поле соленоида?|What is the field of a solenoid like?
+411 на поле заряженного шара|a charged ball’s field
+412 на притяжение Земли|the Earth’s gravity
+413 ни на что|nothing
+414 на поле стержневого магнита|a bar magnet’s field
+415 На концах N и S.|N and S at the ends.
+416 10 А, r = 4 см – 50 мкТл. При r = 8 см и 20 А?|10 A, r = 4 cm gives 50 μT. At r = 8 cm and 20 A?
+417 Ток в 2 раза и расстояние в 2 раза больше.|The current is 2 times and the distance 2 times larger.
+418 Два провода рядом, токи противоположны. Общее поле вдали?|Two wires side by side with opposite currents. The total field far away?
+419 постоянный|steady
+420 Взаимно гасится. Поэтому парные провода скручивают.|They cancel. That is why paired wires are twisted.
+421 Четыре пальца правой руки согнуты по току в катушке. Большой палец?|The four fingers of the right hand curl along the coil’s current. The thumb shows…?
+422 север Земли|the Earth’s north
+423 показывает полюс N|the N pole
+424 полюс S|the S pole
+425 силу тока|the size of the current
+426 Правило для катушки.|The rule for a coil.
+427 Форма линий прямого тока?|The shape of the lines of a straight current?
+428 Окружность.|A circle.
+429 Что делает железный сердечник?|What does an iron core do?
+430 Усиливает поле в сотни раз.|It strengthens the field hundreds of times.
+431 Если ток выключить, поле?|If the current is switched off, the field…?
+432 Исчезнет.|Disappears.
+433 Над компасом идёт ток на север. Конец N стрелки повернётся на восток или на запад? Примените правило правой руки.|A current flows north above a compass. Does the N end of the needle turn east or west? Use the right-hand rule.
+434 На запад.|West.
+435 Назовите два способа поменять полюсы соленоида.|Give two ways to swap the poles of a solenoid.
+436 Изменить направление тока или намотать провод в обратную сторону.|Reverse the current or wind the wire the other way.
+437 В вертикальном проводе ток направлен вниз. Если смотреть сверху, силовые линии идут по часовой стрелке или против?|The current in a vertical wire flows down. Seen from above, are the field lines clockwise or anticlockwise?
+438 По часовой стрелке.|Clockwise.
+439 Вокруг неподвижного заряда есть только …… поле, а вокруг движущегося – ещё и …… поле.|Around a charge at rest there is only an …… field; around a moving charge there is also a …… field.
+440 неподвижный заряд|charge at rest
+441 дополнительно у движущегося заряда|extra for a moving charge
+442 неподвижный заряд, дополнительно у движущегося заряда|charge at rest, extra for a moving charge
+443 Силовые линии прямого тока – …… с центром на проводе.|The field lines of a straight current are …… centred on the wire.
+444 окружности.|circles.
+445 Усиливается (K) или ослабевает (S) поле катушки?|Does the coil’s field get stronger (K) or weaker (S)?
+446 увеличили силу тока|the current was increased
+447 вынули железный сердечник|the iron core was removed
+448 на катушку той же длины намотали больше витков|more turns were wound on a coil of the same length
+449 На рис. 5.4 показаны сечения проводов с током (A, B) и катушка (D). На обращённой к нам стороне катушки ток идёт вверх.|Fig. 5.4 shows cross-sections of wires with current (A, B) and a coil (D). On the side of the coil facing us the current flows up.
+450 Магнитное поле токов|Magnetic field of currents
+451 Начертите по одной силовой линии вокруг проводов A и B и укажите её направление.|Draw one field line around each of wires A and B and show its direction.
+452 A (⊙): против часовой стрелки; B (⊗): по часовой стрелке.|A (⊙): anticlockwise; B (⊗): clockwise.
+453 С какой стороны полюс N катушки?|On which side is the coil’s N pole?
+454 Слева.|On the left.
+455 Что изменится во всех трёх случаях, если поменять полюсы источника?|What changes in all three cases if the source terminals are swapped?
+456 Изменится направление тока, силовые линии пойдут в обратную сторону, полюсы катушки поменяются.|The current reverses, the field lines run the other way and the coil’s poles swap.
+457 Стрелка компаса у провода повернулась при включении тока. Ученик сказал: «Медный провод намагнитился». Возразите и предложите одно наблюдение для проверки вашего мнения.|A compass needle near a wire turned when the current was switched on. A student said, “The copper wire became magnetised.” Object, and suggest one observation to test your view.
+458 Медь не намагничивается, поле создаёт не провод, а ток. Наблюдение: если выключить ток, стрелка сразу вернётся; если изменить направление тока, повернётся в обратную сторону.|Copper does not become magnetised; the current, not the wire, makes the field. Observation: when the current stops, the needle returns at once; when it is reversed, the needle turns the other way.
+459 По двум параллельным проводам ⊙ и ⊙ (в одном направлении) идут равные токи.|Equal currents flow in two parallel wires ⊙ and ⊙ (same direction).
+460 Начертите сечения обоих проводов и по одной силовой линии у каждого.|Draw the cross-sections of both wires and one field line for each.
+461 Обе окружности против часовой стрелки.|Both circles are anticlockwise.
+462 Каким будет поле в точке посередине между проводами? Обоснуйте.|What is the field at the point midway between the wires? Justify.
+463 Нуль: посередине два поля равны и противоположны.|Zero: in the middle the two fields are equal and opposite.
+464 Что изменится в этой точке, если один из токов направить в обратную сторону?|What changes at this point if one current is reversed?
+465 Поля будут направлены в одну сторону, сложатся, и поле усилится в 2 раза.|The fields point the same way, add up and become 2 times as strong as one of them.
+466 Под высоковольтной линией компас отклонён от севера. К вечеру отклонение усилилось. Объясните причину. (Для простоты считайте направление тока постоянным.)|Under a high-voltage line a compass points away from north. In the evening the deflection grew. Explain why. (For simplicity take the current direction as constant.)
+467 Ток в линии создаёт магнитное поле, компас встаёт вдоль суммы полей Земли и линии. Вечером потребление растёт, ток и его поле усиливаются. (Примечание: на деле в линиях идёт переменный ток, стрелка не успевает за его быстрыми изменениями.)|The current in the line makes a magnetic field; the compass lies along the sum of the Earth’s field and the line’s. In the evening consumption rises, so the current and its field grow. (Note: real lines carry alternating current, and the needle cannot follow its fast changes.)
+468 Как изменится результат, если увеличить силу тока (знак – направление)?|How does the result change if the current (its sign shows direction) increases?
+469 Рядом с судовым компасом хотят проложить новый кабель. Что вы посоветуете?|A new cable is to be run past a ship’s compass. What do you advise?
+470 на запад|west
+471 ослабевает|gets weaker
+472 слева|on the left
+473 справа|on the right
+474 в 2 раза сильнее|2 times stronger
+475 найдёте направление поля прямого тока|find the direction of a straight current’s field
+476 определите полюсы катушки|identify the poles of a coil
+477 проверите способы усиления поля|check ways to strengthen the field
+478 Проложить кабель подальше от компаса, прямой и обратный провода скрутить вместе. Тогда поля токов взаимно погасятся. После монтажа обязательно проверить компас.|Run the cable further from the compass and twist the outgoing and return wires together. Then the fields of the currents cancel. The compass must be checked after installation.
+479 На рисунке знак ⊙ означает ток к нам, ⊗ – от нас. Вспомните остриё летящей к нам стрелы (точка) и оперение улетающей (крест).|In figures ⊙ means current towards us and ⊗ away from us. Think of the tip of an arrow flying at you (dot) and the feathers of one flying away (cross).
+480 Объясняю, что вокруг тока есть магнитное поле|I can explain that there is a magnetic field around a current
+481 Нахожу направление по правилу правой руки|I can find the direction with the right-hand rule
+482 Называю способы усилить поле катушки|I can name ways to strengthen a coil’s field

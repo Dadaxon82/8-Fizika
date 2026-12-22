@@ -1,0 +1,135 @@
+# reja bandlari nomlari va bosh harfli sarlavhalar
+{#}-band. {*}|Пункт {#}. {*}|Item {#}. {*}
+FIZIKA · 8-SINF|ФИЗИКА · 8 КЛАСС|PHYSICS · GRADE 8
+MASHQ DAFTARI · {#}-BOB|РАБОЧАЯ ТЕТРАДЬ · ГЛАВА {#}|WORKBOOK · CHAPTER {#}
+3D LABORATORIYA · {#}-BOB|3D-ЛАБОРАТОРИЯ · ГЛАВА {#}|3D LABORATORY · CHAPTER {#}
+8-SINF · FIZIKA · INTERAKTIV 3D DARSLIK|8 КЛАСС · ФИЗИКА · ИНТЕРАКТИВНЫЙ 3D-УЧЕБНИК|GRADE 8 · PHYSICS · INTERACTIVE 3D TEXTBOOK
+3D LABORATORIYA|3D-ЛАБОРАТОРИЯ|3D LABORATORY
+MASALALAR|ЗАДАЧИ|PROBLEMS
+NATIJALARIM|МОИ РЕЗУЛЬТАТЫ|MY RESULTS
+DARSLIK HAQIDA|ОБ УЧЕБНИКЕ|ABOUT THE TEXTBOOK
+Zaryad ko‘paysa, burchak ham ortadi|Больше заряд – больше и угол|More charge, larger angle
+Ishorasi boshqa, natijasi bir xil|Знак другой, результат тот же|Different sign, same result
+Barmoq tekkanda|Когда касается палец|When a finger touches
+Elektron ketsa, ion musbat|Ушёл электрон – ион положительный|Lose an electron: a positive ion
+Neytral atomni topamiz|Находим нейтральный атом|Finding the neutral atom
+Zaryad butun sonlarda o‘zgaradi|Заряд меняется целыми порциями|Charge changes in whole numbers
+Masofa ikki marta ortsa|Если расстояние вдвое больше|If the distance doubles
+Zaryad ikki marta ortsa|Если заряд вдвое больше|If the charge doubles
+Tortishadimi yoki itarishadimi|Притягиваются или отталкиваются|Attract or repel
+Masofa ortsa, maydon susayadi|Дальше – поле слабее|Further away, weaker field
+Kuchlanganlik zaryadning belgisi|Напряжённость и знак заряда|Field strength and the sign of charge
+Muhit maydonni to‘sadi|Среда ослабляет поле|The medium weakens the field
+Ichkarida maydon bormi|Есть ли поле внутри|Is there a field inside
+O‘tkir uch|Остриё|A sharp point
+Tashqaridagi maydon|Поле снаружи|The field outside
+Vaqt masofani aytadi|Время говорит о расстоянии|Time tells the distance
+Bulut yaqinlashyaptimi|Приближается ли туча|Is the cloud getting closer
+Havo harorati va tovush|Температура воздуха и звук|Air temperature and sound
+Maydon bor va yo‘q|Есть поле и нет поля|With and without a field
+Tok kuchi ortsa|Если увеличить силу тока|If the current increases
+Yo‘nalishlar|Направления|Directions
+Berk va ochiq zanjir|Замкнутая и разомкнутая цепь|Closed and open circuit
+Nosozlikni topamiz|Ищем неисправность|Finding the fault
+Elementlar soni|Число элементов|Number of cells
+Elementlar qo‘shilganda|Когда добавляют элементы|When cells are added
+Teskari element|Элемент наоборот|A reversed cell
+Kuchlanish va ish|Напряжение и работа|Voltage and work
+Tok ortsa|Если ток больше|If the current rises
+Vaqt uzaysa|Если время больше|If the time is longer
+Ampermetr joyi|Место амперметра|Where the ammeter goes
+Uzunlik|Длина|Length
+Yo‘g‘onlik|Толщина|Thickness
+Modda|Вещество|Material
+Surgich va tok|Ползунок и ток|Slider and current
+Potensiometr|Потенциометр|Potentiometer
+Qaysi rejim kerak|Какой режим нужен|Which mode is needed
+Kuchlanish ortsa|Если напряжение больше|If the voltage rises
+Qarshilik ortsa|Если сопротивление больше|If the resistance rises
+Grafikdan qarshilik|Сопротивление по графику|Resistance from the graph
+Tok hamma joyda bir xil|Ток везде одинаков|The current is the same everywhere
+Kuchlanish qanday bo‘linadi|Как делится напряжение|How the voltage is shared
+Himoya rezistori|Защитный резистор|Protective resistor
+Tarmoqlar mustaqil|Ветви независимы|Branches are independent
+Umumiy qarshilik|Общее сопротивление|Total resistance
+Yuklama ortsa|Если нагрузка больше|If the load grows
+Guruhni almashtiramiz|Заменяем группу|Replacing the group
+Toklar bo‘linishi|Как делятся токи|How the currents split
+Uch rezistordan nechta variant|Сколько вариантов из трёх резисторов|How many options with three resistors
+Oraliq kamaysa|Если зазор меньше|If the gap gets smaller
+Dielektrik|Диэлектрик|Dielectric
+Parallel|Параллельно|Parallel
+Ketma-ket|Последовательно|Series
+Ulashni almashtiramiz|Меняем соединение|Changing the connection
+Vaqt ortsa|Если время больше|If the time increases
+Noma’lumni topamiz|Находим неизвестное|Finding the unknown
+Quvvatli asbob|Мощный прибор|A powerful appliance
+Uzoq ishlasa|Если работает долго|If it runs for longer
+Hisob-kitob|Расчёт|The bill
+Tok kvadratda|Ток в квадрате|Current squared
+Sim va spiral|Провод и спираль|Wire and coil
+Foydali qismi|Полезная часть|The useful part
+Suv ko‘paysa|Если воды больше|If there is more water
+Quvvat ortsa|Если мощность больше|If the power rises
+Quyqa bossa|Если появилась накипь|If limescale builds up
+Asboblar birga|Приборы вместе|Appliances together
+Saqlagichni tanlash|Выбор предохранителя|Choosing the fuse
+Yukni taqsimlash|Распределение нагрузки|Sharing the load
+Kuchlanish va tok|Напряжение и ток|Voltage and current
+Ho‘l qo‘l|Мокрая рука|A wet hand
+Xavfsiz kuchlanish|Безопасное напряжение|Safe voltage
+Qizitamiz|Нагреваем|Heating
+Sovitamiz|Охлаждаем|Cooling
+Nechta elektron|Сколько электронов|How many electrons
+Tuz va shakar|Соль и сахар|Salt and sugar
+Tuz ko‘paysa|Если соли больше|If there is more salt
+Kuchlanish va ionlar|Напряжение и ионы|Voltage and ions
+Modda almashsa|Если сменить вещество|If the substance changes
+Bir xil zaryad|Одинаковый заряд|The same charge
+Valentlik ta’siri|Влияние валентности|The effect of valency
+Teskari hisob|Обратный расчёт|Working backwards
+Vaqt va qalinlik|Время и толщина|Time and thickness
+Yuza katta bo‘lsa|Если площадь больше|If the area is larger
+Tokni tanlash|Выбор тока|Choosing the current
+Anod ishorasi|Знак анода|The sign of the anode
+Katod harorati|Температура катода|Cathode temperature
+To‘yinish|Насыщение|Saturation
+Ionlashtirgich|Ионизатор|The ioniser
+Kuchlanish|Напряжение|Voltage
+Ionlashtirgich o‘chsa|Если выключить ионизатор|If the ioniser is off
+Kuchlanishni oshiramiz|Повышаем напряжение|Raising the voltage
+Oraliqni o‘zgartiramiz|Меняем промежуток|Changing the gap
+Qaysi razryad|Какой это разряд|Which discharge
+Kesamiz|Разрезаем|Cutting
+Domenlarni tizamiz|Выстраиваем домены|Lining up the domains
+Magnitni buzamiz|Портим магнит|Spoiling the magnet
+Kompasni aylantiramiz|Обводим компас вокруг|Moving the compass round
+Uzoqlashamiz|Удаляемся|Moving away
+Yer bilan solishtiramiz|Сравниваем с Землёй|Comparing with the Earth
+Og‘ish bilan yuramiz|Идём со склонением|Walking with declination
+Yo‘l uzaysa|Если путь длиннее|If the path is longer
+Tuzatma kiritamiz|Вводим поправку|Applying the correction
+Tok va maydon|Ток и поле|Current and field
+Masofa|Расстояние|Distance
+G‘altakka o‘raymiz|Наматываем катушку|Winding a coil
+Uzunlik va maydon|Длина и поле|Length and field
+Muallaq sim|Парящий провод|The floating wire
+Tok va kuch|Ток и сила|Current and force
+Burchak|Угол|Angle
+O‘ramlar soni|Число витков|Number of turns
+Tezlik|Скорость|Speed
+Maydon|Поле|Field
+Ishora|Знак|Sign
+O‘ramlar|Витки|Turns
+Tok|Ток|Current
+O‘zak va rele|Сердечник и реле|Core and relay
+Kollektorsiz va kollektorli|Без коллектора и с коллектором|Without and with a commutator
+Quvvat|Мощность|Power
+Aylanish tezligi|Скорость вращения|Rotation speed
+{#}D LABORATORIYA · {#}-BOB|{#}D-ЛАБОРАТОРИЯ · ГЛАВА {#}|{#}D LABORATORY · CHAPTER {#}
+Bet|Страница|Page
+Qidirish|Поиск|Search
+Kitobdagi raqam|Номер в книге|Number in the book
+Daraja|Уровень|Level
+Bob|Глава|Chapter
+{#}-BOB|ГЛАВА {#}|CHAPTER {#}

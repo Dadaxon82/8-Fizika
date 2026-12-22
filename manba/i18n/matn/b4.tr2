@@ -1,0 +1,467 @@
+471 Если <i>M</i> подставить в г/моль, <i>m</i> получится в граммах, а <i>k</i> в г/Кл. 1 г/Кл = 1000 мг/Кл.|If <i>M</i> is in g/mol, <i>m</i> comes out in grams and <i>k</i> in g/C. 1 g/C = 1000 mg/C.
+472 Сравниваю массы в последовательных ваннах|I can compare the masses in baths in series
+473 серебрение|silver plating
+474 Очистка металла|Purifying a metal
+475 Неочищенная медь служит анодом, пластинка чистой меди – катодом. На катоде осаждается медь чистотой до 99,99%.|Impure copper is the anode and a plate of pure copper the cathode. Copper up to 99.99% pure collects on the cathode.
+476 Само изделие делают катодом и наносят на него тонкий слой никеля, хрома или серебра. Слой украшает и защищает от ржавчины.|The object itself is made the cathode and covered with a thin layer of nickel, chromium or silver. The layer decorates it and protects it from rust.
+477 Катодом служит форма, покрытая графитом. Если снять слой, получится точная металлическая копия. Способ предложил в 1838 году Борис Якоби.|The cathode is a mould coated with graphite. When the layer is removed, it is an exact metal copy. Boris Jacobi proposed this in 1838.
+478 Расчёт|Calculation
+479 Масса слоя {1}, а по закону Фарадея {2}. Приравняв их, находят время или толщину.|The mass of the layer is {1}, and by Faraday’s law {2}. Setting them equal gives the time or thickness.
+480 Способ|Method
+481 Что стоит на катоде?|What is at the cathode?
+482 очистка|purification
+483 пластинка чистой меди|plate of pure copper
+484 чистый металл|pure metal
+485 само изделие|the object itself
+486 защитный слой|protective layer
+487 форма с графитом|mould with graphite
+488 металлическая копия|metal copy
+489 Медаль площадью поверхности 50 см² нужно покрыть слоем серебра толщиной 0,02 мм. Сколько времени займёт работа при токе 0,5 А? Плотность серебра 10,5 г/см³.|A medal with a surface area of 50 cm² needs a silver layer 0.02 mm thick. How long does it take at a current of 0.5 A? The density of silver is 10.5 g/cm³.
+490 примерно 31 минута.|about 31 minutes.
+491 Слой считается ровным; ухудшение качества при большом токе в модели не учтено.|The layer is taken as even; the loss of quality at large currents is not in the model.
+492 {1}, {2}, плотность серебра 10,5 г/см³. Какова масса?|{1}, {2}, the density of silver is 10.5 g/cm³. What is the mass?
+493 Толщина была 20 мкм, площадь увеличилась в 4 раза. Сколько мкм новая толщина?|The thickness was 20 μm and the area became 4 times larger. How many μm is the new thickness?
+494 При токе 2 А требовалось 30 минут. Сколько минут нужно при 0,5 А?|At 2 A it took 30 minutes. How many minutes are needed at 0.5 A?
+495 {1} не меняется: {2} минут.|{1} does not change: {2} minutes.
+496 На рёбрах изделия слой толще, в углублениях тоньше. Расчёт даёт <i>среднюю</i> толщину.|The layer is thicker on the edges and thinner in hollows. The calculation gives the <i>average</i> thickness.
+497 В трёх местах измерили 9, 10 и 14 мкм. Сколько мкм средняя толщина?|Measurements at three places gave 9, 10 and 14 μm. How many μm is the average thickness?
+498 Чтобы никелировать изделие, его нужно подключить к аноду, потому что анод положительный.|To nickel-plate an object it must be connected to the anode, because the anode is positive.
+499 Ионы никеля положительны, они идут к отрицательному катоду. Изделие подключают к катоду, никелевую пластинку – к аноду.|Nickel ions are positive and go to the negative cathode. The object is connected to the cathode and a nickel plate to the anode.
+500 Гальваностегия и гальванопластика – одно и то же|Electroplating and electroforming are the same thing
+501 В первом случае слой остаётся на изделии, во втором его снимают.|In the first the layer stays on the object; in the second it is removed.
+502 Пластик тоже можно покрывать напрямую|Plastic can also be plated directly
+503 Сначала нужен проводящий слой графита или металла.|First it needs a conducting layer of graphite or metal.
+504 Отработанный раствор можно слить в канализацию|Used solution can be poured down the drain
+505 В нём ядовитые ионы металлов, его очищают особым способом.|It contains toxic metal ions and is treated specially.
+506 Что берут анодом при серебрении?|What is used as the anode in silver plating?
+507 саму ложку|the spoon itself
+508 серебряную пластинку|a silver plate
+509 Она растворяется и пополняет раствор.|It dissolves and tops up the solution.
+510 Каким способом получают копию медали?|Which method makes a copy of a medal?
+511 сварка|welding
+512 плавление|melting
+513 Слой снимают с формы.|The layer is removed from the mould.
+514 От чего толщина покрытия не зависит?|What does the coating thickness not depend on?
+515 от цвета изделия|the colour of the object
+516 от тока|the current
+517 от времени|the time
+518 от площади|the area
+519 Ток вырос в 2 раза, площадь тоже в 2 раза. Толщина за то же время?|The current is doubled and so is the area. The thickness in the same time?
+520 {1} то же самое.|{1} is the same.
+521 Где остаются частицы золота при очистке меди?|Where do gold particles stay when copper is purified?
+522 в проводе|in the wire
+523 в воздухе|in the air
+524 на дне ванны|at the bottom of the bath
+525 Они не растворяются и оседают.|They do not dissolve and sink.
+526 Сколько сантиметров в 20 мкм?|How many centimetres is 20 μm?
+527 Почему для медных проводов нужна очень чистая медь?|Why do copper wires need very pure copper?
+528 чистая медь тяжелее|pure copper is heavier
+529 чистая медь намагничивается|pure copper becomes magnetised
+530 красивый цвет|it has a nice colour
+531 примеси увеличивают сопротивление|impurities raise the resistance
+532 Теряется меньше энергии.|Less energy is wasted.
+533 Масса покрытия 0,9 г, плотность 9 г/см³, площадь 100 см². Толщина?|The coating has mass 0.9 g, density 9 g/cm³ and area 100 cm². The thickness?
+534 К какому электроду подключают изделие?|To which electrode is the object connected?
+535 К катоду.|The cathode.
+536 Автор гальванопластики?|Who invented electroforming?
+537 Борис Якоби.|Boris Jacobi.
+538 Как получают алюминий?|How is aluminium obtained?
+539 Электролизом расплава его оксида.|By electrolysis of its molten oxide.
+540 Вы хотите покрыть ключ никелем. К какому полюсу подключите ключ? Из чего будут второй электрод и раствор?|You want to nickel-plate a key. To which terminal do you connect it? What are the other electrode and the solution made of?
+541 полюс, к которому подключают ключ|terminal for the key
+542 Ключ к отрицательному полюсу (катод). Второй электрод никелевый, раствор – соль никеля (NiSO₄).|The key to the negative terminal (cathode). The other electrode is nickel, the solution a nickel salt (NiSO₄).
+543 Почему восковую форму покрывают графитом?|Why is a wax mould coated with graphite?
+544 Воск не проводит ток, а графит создаёт проводящий слой.|Wax does not conduct, while graphite forms a conducting layer.
+545 Что произойдёт, если при очистке меди перепутать полюсы?|What happens if the terminals are swapped when purifying copper?
+546 Пластинка чистой меди растворится, а медь осядет на неочищенной. Процесс пойдёт в обратную сторону.|The pure copper plate dissolves and copper settles on the impure one. The process runs backwards.
+547 Определите способ: <i>очистка, гальваностегия, гальванопластика</i>.|Name the method: <i>purification, electroplating, electroforming</i>.
+548 Музей изготовил металлическую копию древней монеты.|A museum made a metal copy of an ancient coin.
+549 Руль велосипеда покрыли хромом.|Bicycle handlebars were coated with chromium.
+550 Черновую медную пластинку подключили анодом, на катоде собралась чистая медь.|A crude copper plate was connected as the anode, and pure copper collected on the cathode.
+551 очистка.|purification.
+552 Ученик хотел покрыть железную ложку медью и собрал установку на рис. 4.3.|A student wanted to copper-plate an iron spoon and set up the apparatus in Fig. 4.3.
+553 Установка, собранная учеником|The student’s apparatus
+554 В установке две ошибки. Найдите их.|There are two mistakes in the set-up. Find them.
+555 Ложка подключена к положительному полюсу (должна быть катодом); в растворе не соль меди, а поваренная соль.|The spoon is connected to the positive terminal (it should be the cathode); the solution is table salt, not a copper salt.
+556 Начертите правильную установку, подпишите электроды и раствор.|Draw the correct set-up and label the electrodes and the solution.
+557 Ложка подключена к «–», медная пластинка к «+», раствор CuSO₄.|The spoon is connected to “–”, the copper plate to “+”, the solution is CuSO₄.
+558 Деталь общей площадью 200 см² никелировали 1 час током 2 А. Плотность никеля 8,9 г/см³, {1}.|A part with a total area of 200 cm² was nickel-plated for 1 hour at 2 A. The density of nickel is 8.9 g/cm³, {1}.
+559 Вычислите толщину покрытия в микрометрах.|Calculate the coating thickness in micrometres.
+560 При получении алюминия напряжение на ванне 4,2 В, {1}.|In making aluminium the bath voltage is 4.2 V, {1}.
+561 Какой заряд нужен для получения 1 кг алюминия?|What charge is needed to obtain 1 kg of aluminium?
+562 Сколько энергии на это уходит? Дайте ответ в кВт·ч.|How much energy does this take? Give the answer in kW·h.
+563 Масса одной банки 15 г. Её переплавка экономит 95 процентов энергии, нужной для получения нового металла. Сколько часов проработает светодиодная лампа 8 Вт на энергии, сэкономленной с одной банки?|One drinks can has a mass of 15 g. Remelting it saves 95 percent of the energy needed to make new metal. For how many hours can the energy saved from one can run an 8 W LED bulb?
+564 В воде из гальванического цеха есть ионы металлов. Как использовать электролиз для очистки воды перед сбросом в реку? Напишите одно преимущество и один недостаток вашего предложения.|Water from a plating workshop contains metal ions. How could electrolysis be used to clean it before it goes into a river? Write one advantage and one disadvantage of your suggestion.
+565 Через воду пропускают ток, ионы металлов оседают на катоде, металл можно использовать повторно. Недостаток: расход энергии, а когда ионов остаётся очень мало, способ работает медленно. Критерий: упомянуты катод и ионы.|A current is passed through the water, the metal ions settle on the cathode and the metal can be reused. Disadvantage: energy use, and the method is slow when very few ions are left. Criterion: the cathode and ions are mentioned.
+566 Завод хочет открыть цех покрытий у реки. Поставьте три условия.|A factory wants to open a plating workshop by a river. Set three conditions.
+567 найдёте ошибки в установке для покрытия|find mistakes in a plating set-up
+568 вычислите толщину покрытия|calculate the coating thickness
+569 оцените пользу переработки металла через энергию|assess the benefit of recycling metal in terms of energy
+570 Полная очистка и повторное использование раствора; регулярная проверка сточных вод с открытой публикацией результатов; средства защиты и вентиляция для рабочих.|Full treatment and reuse of the solution; regular checks of waste water with results published openly; protective equipment and ventilation for workers.
+571 Различаю гальваностегию и гальванопластику|I can tell electroplating from electroforming
+572 Вычисляю толщину, массу и время покрытия|I can calculate the thickness, mass and time of a coating
+573 Оцениваю пользу и вред технологии|I can weigh the benefits and harms of a technology
+574 вакуумный диод|vacuum diode
+575 Вакуум – изолятор|A vacuum is an insulator
+576 В сосуде, из которого откачан воздух, нет носителей заряда. Чтобы шёл ток, электроны нужно внести самим.|A vessel with the air pumped out has no charge carriers. For a current, we must supply electrons ourselves.
+577 Самые быстрые электроны нагретого металла покидают его. Чем выше температура, тем больше их вылетает.|The fastest electrons of a heated metal leave it. The higher the temperature, the more of them escape.
+578 Катод нагревают. Если анод положителен, электроны притягиваются к нему и идёт ток. Если анод отрицателен, тока нет: диод пропускает ток <i>в одну сторону</i>.|The cathode is heated. If the anode is positive, electrons are attracted to it and a current flows. If the anode is negative, there is no current: a diode conducts <i>one way</i>.
+579 Электронный пучок|Electron beam
+580 В вакууме электроны ускоряются без столкновений. Пучок используют в рентгеновской трубке и электронном микроскопе.|In a vacuum electrons speed up without collisions. The beam is used in X-ray tubes and electron microscopes.
+581 В вакуумном диоде каждую секунду до анода долетает {1} электронов. Каков анодный ток?|In a vacuum diode {1} electrons reach the anode every second. What is the anode current?
+582 Значения тока подобраны для этой модели (по форме законов Ричардсона и трёх вторых).|The current values were chosen for this model (in the form of the Richardson and three-halves laws).
+583 За 1 с до анода долетело {1} электронов. Сколько миллиампер ток?|{1} electrons reached the anode in 1 s. How many milliamperes is the current?
+584 За 1 минуту прошёл заряд 0,48 Кл. Сколько миллиампер ток?|A charge of 0.48 C passed in 1 minute. How many milliamperes is the current?
+585 Ток насыщения 16 мА. Сколько электронов вылетает из катода за 1 с?|The saturation current is 16 mA. How many electrons leave the cathode in 1 s?
+586 Если в трубке останется немного воздуха, электроны сталкиваются с молекулами и результат меняется. Поэтому качество вакуума проверяют.|If a little air is left in the tube, electrons hit molecules and the result changes. So the quality of the vacuum is checked.
+587 Ток 5,0 мА, погрешность ±0,1 мА. Сколько процентов относительная погрешность?|The current is 5.0 mA with an error of ±0.1 mA. What is the relative error in percent?
+588 В вакуумном диоде ток переносят положительные ионы от анода к катоду.|In a vacuum diode the current is carried by positive ions from the anode to the cathode.
+589 В вакууме нет ионов. Ток переносят электроны, вылетевшие из горячего катода.|There are no ions in a vacuum. Electrons from the hot cathode carry the current.
+590 Вакуум – лучший проводник, ведь ничто не мешает|A vacuum is the best conductor because nothing gets in the way
+591 В нём нет носителей заряда, поэтому он изолятор.|It has no charge carriers, so it is an insulator.
+592 В диоде нагревают и анод|The anode is heated too in a diode
+593 Нагревают только катод, иначе ток шёл бы в обе стороны.|Only the cathode is heated, otherwise the current would flow both ways.
+594 При эмиссии в металле заканчиваются электроны|In emission the metal runs out of electrons
+595 Цепь замкнута, ушедшие электроны возвращаются через источник.|The circuit is closed; the electrons that left return through the source.
+596 Что такое термоэлектронная эмиссия?|What is thermionic emission?
+597 плавление металла|the melting of a metal
+598 ионизация газа|the ionisation of a gas
+599 вылет электронов из нагретого металла|electrons leaving a heated metal
+600 соединение ионов|ions joining together
+601 Похоже на испарение воды.|It is like the evaporation of water.
+602 Каким должен быть анод, чтобы в диоде шёл ток?|What must the anode be for a current to flow in a diode?
+603 нейтральным|neutral
+604 нагретым|hot
+605 Электроны притягиваются к нему.|Electrons are attracted to it.
+606 Для чего применяли диод?|What was the diode used for?
+607 для нагрева воды|heating water
+608 для намагничивания|magnetising
+609 для выпрямления переменного тока|rectifying alternating current
+610 для накопления заряда|storing charge
+611 Он пропускает ток в одну сторону.|It conducts one way.
+612 Сколько электронов долетает за 1 с при токе 6,4 мА?|How many electrons arrive in 1 s at a current of 6.4 mA?
+613 Температура не меняется, напряжение ещё увеличили, ток не изменился. Это?|The temperature is constant, the voltage was raised further, the current did not change. This is…?
+614 насыщение|saturation
+615 обрыв|a break
+616 Долетают все электроны.|All the electrons arrive.
+617 Что делает электронный пучок вблизи магнита?|What does an electron beam do near a magnet?
+618 усиливается|it multiplies
+619 отклоняется|it bends
+620 меняет цвет|it changes colour
+621 Увидим в главе 5: сила Лоренца.|We will see in Chapter 5: the Lorentz force.
+622 Зачем из трубки откачивают воздух?|Why is the air pumped out of the tube?
+623 чтобы электроны не сталкивались и нить не сгорела|so that electrons do not collide and the filament does not burn out
+624 для охлаждения|for cooling
+625 чтобы не было звука|so that there is no sound
+626 чтобы была лёгкой|to make it light
+627 В воздухе раскалённая нить быстро окисляется.|A hot filament oxidises quickly in air.
+628 Где сегодня применяют вакуумную трубку?|Where is a vacuum tube used today?
+629 в рентгеновском аппарате|in an X-ray machine
+630 в утюге|in an iron
+631 в батарее телефона|in a phone battery
+632 в компасе|in a compass
+633 Электронный пучок ударяет в анод и создаёт рентгеновские лучи.|The electron beam hits the anode and produces X-rays.
+634 Что переносит ток в вакууме?|What carries the current in a vacuum?
+635 Электроны, вылетевшие из катода.|Electrons from the cathode.
+636 В скольких направлениях проводит диод?|In how many directions does a diode conduct?
+637 Только в одном.|Only one.
+638 Кто наблюдал явление?|Who observed the effect?
+639 Эдисон, 1883 год.|Edison, 1883.
+640 Пойдёт ли ток в диоде, если не нагревать катод? Почему?|Does a current flow in a diode if the cathode is not heated? Why?
+641 Не пойдёт: электроны не вылетают, в вакууме нет носителей заряда.|No: electrons do not escape, and a vacuum has no charge carriers.
+642 Анодный ток 8 мА. Сколько электронов долетает до анода за 1 с?|The anode current is 8 mA. How many electrons reach the anode in 1 s?
+643 Назовите одно сходство и одно различие термоэлектронной эмиссии и испарения.|Give one similarity and one difference between thermionic emission and evaporation.
+644 Сходство: усиливается с ростом температуры, вылетают самые быстрые частицы. Различие: при испарении вылетают нейтральные молекулы, при эмиссии – заряженные электроны.|Similar: it grows with temperature and the fastest particles escape. Different: neutral molecules leave in evaporation, charged electrons in emission.
+645 Откуда берутся электроны в вакуумном диоде?|Where do the electrons in a vacuum diode come from?
+646 из атомов воздуха|atoms of air
+647 из нагретого катода|the heated cathode
+648 из анода|the anode
+649 из стеклянной колбы|the glass bulb
+650 Вакуум не проводит ток, потому что в нём нет …… частиц.|A vacuum does not conduct because it has no …… particles.
+651 переносящих заряд (заряженных)|charge-carrying (charged)
+652 Из нагретого …… вылетают электроны. С ростом температуры их вылетает …….|Electrons leave a heated ……. As temperature rises, …… of them escape.
+653 из чего|from what
+654 с ростом температуры|as temperature rises
+655 из чего, с ростом температуры|from what, as temperature rises
+656 металла (катода), больше.|metal (cathode), more.
+657 На рис. 4.4 вакуумный диод включён тремя способами.|Fig. 4.4 shows a vacuum diode connected in three ways.
+658 Включение диода|Connecting a diode
+659 Что покажет миллиамперметр в каждом случае: есть ток или нет? Запишите причину.|What does the milliammeter show in each case: a current or none? Write the reason.
+660 A: ток есть, катод нагрет, анод положителен, электроны притягиваются к аноду. B: тока нет, анод отрицателен, электроны отталкиваются. D: тока нет, катод не нагрет, эмиссии почти нет.|A: there is a current; the cathode is hot and the anode positive, so electrons are attracted to it. B: no current; the anode is negative and repels electrons. D: no current; the cathode is not heated, so there is almost no emission.
+661 Анодный ток диода 4 мА. Сколько электронов долетает до анода за 1 с? Какой заряд приходит на анод за 1 минуту?|The anode current of a diode is 4 mA. How many electrons reach the anode in 1 s? What charge arrives at the anode in 1 minute?
+662 Напряжение на рентгеновской трубке 60 кВ, ток 5 мА.|An X-ray tube works at 60 kV and 5 mA.
+663 Найдите мощность трубки.|Find the power of the tube.
+664 Какую энергию получает один электрон на пути от катода к аноду? ({1})|How much energy does one electron gain from cathode to anode? ({1})
+665 Лишь 1 процент энергии превращается в рентгеновские лучи. Сколько тепла выделяется на аноде каждую секунду? Как инженер может решить эту проблему?|Only 1 percent of the energy becomes X-rays. How much heat is released at the anode every second? How can an engineer solve this problem?
+666 {1}. Охлаждать анод водой или маслом, применять вращающийся анод, металл с высокой температурой плавления (вольфрам).|{1}. Cool the anode with water or oil, use a rotating anode, use a metal with a high melting point (tungsten).
+667 Как изменится работа диода, если воздух из трубки откачан не полностью? Подумайте о молекулах воздуха и нагретом катоде и запишите два последствия.|How does the diode behave if the air is not fully pumped out? Think about air molecules and the hot cathode and write two consequences.
+668 Электроны сталкиваются с молекулами, теряют энергию и ионизируют газ, током нельзя управлять; нагретый катод окисляется в кислороде и сгорает.|Electrons hit molecules, lose energy and ionise the gas, so the current cannot be controlled; the hot cathode oxidises in oxygen and burns out.
+669 Как изменится результат, если увеличить анодное напряжение?|How does the result change if the anode voltage increases?
+670 Стоматолог во время рентгена выходит из комнаты, а на вас надевает свинцовый фартук. Нужно ли совсем отказаться от рентгена?|During an X-ray the dentist leaves the room and puts a lead apron on you. Should X-rays be given up altogether?
+671 меньше|fewer
+672 больше|more
+673 ток есть|current flows
+674 тока нет|no current
+675 определите, когда через вакуумный диод идёт ток|decide when a vacuum diode conducts
+676 вычислите анодный ток и энергию электронов|calculate the anode current and the energy of the electrons
+677 Нет. Доза одного снимка мала, а польза велика. Врач выходит, потому что делает десятки снимков в день. Фартук уменьшает лишнее облучение. Снимок делают только при необходимости.|No. The dose of one image is small and the benefit large. The dentist leaves because they take dozens of images a day. The apron reduces unnecessary exposure. An image is taken only when needed.
+678 Объясняю термоэлектронную эмиссию|I can explain thermionic emission
+679 Обосновываю одностороннюю проводимость вакуумного диода|I can justify why a vacuum diode conducts one way
+680 Вычисляю число электронов в пучке и ток|I can calculate the number of electrons in a beam and the current
+681 Воздух – изолятор|Air is an insulator
+682 Обычно атомы газа нейтральны, носителей тока почти нет.|Gas atoms are normally neutral, so there are almost no charge carriers.
+683 Нагрев, ультрафиолетовые, рентгеновские или радиоактивные лучи выбивают электрон из атома. Образуются свободный электрон и положительный ион. Такое воздействие называют <i>ионизатором</i>.|Heating, ultraviolet, X-rays or radioactive radiation knock an electron out of an atom. A free electron and a positive ion form. Such an agent is called an <i>ioniser</i>.
+684 Движение частиц в ионизированном неоне.|Motion of particles in ionised neon.
+685 Электрон и ион встречаются и снова образуют нейтральный атом. При этом часто излучается свет.|An electron and an ion meet and form a neutral atom again. Light is often given out.
+686 Сравним среды|Comparing the media
+687 В металле ток переносят электроны, в электролите ионы, в вакууме электроны, в газе электроны и ионы.|The current is carried by electrons in a metal, ions in an electrolyte, electrons in a vacuum, and electrons and ions in a gas.
+688 Сравнение сред|Comparison of media
+689 Источник частиц|Source of particles
+690 есть всегда|always present
+691 электролит|electrolyte
+692 диссоциация|dissociation
+693 эмиссия|emission
+694 газ|gas
+695 электроны и ионы|electrons and ions
+696 ионизация|ionisation
+697 Не путайте диссоциацию с ионизацией. При диссоциации соль распадается на <i>готовые ионы</i>, внешнее воздействие не нужно, достаточно растворителя. При ионизации электрон <i>выбивают</i> из атома, и на это тратится энергия.|Do not confuse dissociation with ionisation. In dissociation a salt splits into <i>ready-made ions</i>; no outside agent is needed, a solvent is enough. In ionisation an electron is <i>knocked out</i> of an atom, and this takes energy.
+698 Форма зависимости качественная, значения подобраны для этой модели; самостоятельный разряд – в следующей модели.|The shape of the relation is qualitative and the values were chosen for this model; the self-sustained discharge is in the next model.
+699 За 1 с до электрода долетело {1} электронов. Сколько микроампер ток?|{1} electrons reached the electrode in 1 s. How many microamperes is the current?
+700 Ток насыщения 3,2 мкА. Сколько пар образуется каждую секунду?|The saturation current is 3.2 μA. How many pairs form every second?
+701 Электрометр рядом с пламенем за 2 с потерял 6 нКл. Сколько наноампер средний ток?|An electrometer near a flame lost 6 nC in 2 s. How many nanoamperes is the average current?
+702 \(6/2 = 3\ \text{нА}\).|\(6/2 = 3\ \text{nA}\).
+703 Из-за космических и природных излучений в воздухе всегда есть немного ионов. Поэтому электрометр медленно разряжается и без пламени: этот фон учитывают.|Because of cosmic and natural radiation the air always has a few ions. So an electrometer slowly discharges even without a flame: this background is taken into account.
+704 Фон 0,2 нА, с пламенем 3,2 нА. Сколько наноампер вклад пламени?|The background is 0.2 nA, with the flame 3.2 nA. How many nanoamperes is the flame’s share?
+705 \(3{,}2 - 0{,}2 = 3{,}0\ \text{нА}\).|\(3.2 - 0.2 = 3.0\ \text{nA}\).
+706 Ионизация и диссоциация – одно и то же явление: в обоих случаях образуются ионы.|Ionisation and dissociation are the same: ions form in both.
+707 При диссоциации соль распадается на <i>готовые</i> ионы. При ионизации из нейтрального атома выбивают электрон, для этого нужна внешняя энергия.|In dissociation a salt splits into <i>ready-made</i> ions. In ionisation an electron is knocked out of a neutral atom, which needs outside energy.
+708 В газе ток переносят только ионы|Only ions carry the current in a gas
+709 Его переносят и электроны, они намного быстрее ионов.|Electrons carry it too, and they are much faster than ions.
+710 При рекомбинации заряд исчезает|Charge disappears in recombination
+711 Положительный и отрицательный заряды соединяются в нейтральный атом, сумма не меняется.|Positive and negative charges join into a neutral atom; the total does not change.
+712 Сухой воздух никогда не проводит ток|Dry air never conducts
+713 В очень сильном поле происходит пробой: пример – молния.|In a very strong field it breaks down: lightning is an example.
+714 Что из этого не ионизатор?|Which is not an ioniser?
+715 рентгеновские лучи|X-rays
+716 радиоактивное вещество|a radioactive substance
+717 прохладная тёмная комната|a cool dark room
+718 пламя|a flame
+719 Она не даёт атому энергии.|It gives no energy to the atom.
+720 Что образуется из одного нейтрального атома при ионизации?|What forms from one neutral atom in ionisation?
+721 электрон и положительный ион|an electron and a positive ion
+722 два электрона|two electrons
+723 два нейтральных атома|two neutral atoms
+724 протон|a proton
+725 Заряды равны и противоположны.|The charges are equal and opposite.
+726 Как в газе появляется отрицательный ион?|How does a negative ion appear in a gas?
+727 электрон присоединяется к нейтральному атому|an electron attaches to a neutral atom
+728 излучается свет|light is given out
+729 соединяются два иона|two ions join
+730 атом теряет протон|an atom loses a proton
+731 У атома появляется лишний электрон.|The atom gets an extra electron.
+732 Сходство электролита и газа?|What do an electrolyte and a gas have in common?
+733 в обоих есть ионы|both have ions
+734 оба металлы|both are metals
+735 в обоих только электроны|both have only electrons
+736 в обоих нет носителей|neither has carriers
+737 Различие: ионы появляются по-разному.|The difference: the ions appear in different ways.
+738 В каком виде чаще выделяется энергия при рекомбинации?|How is energy often released in recombination?
+739 в виде тока|as current
+740 в виде света|as light
+741 не выделяется|it is not released
+742 в виде звука|as sound
+743 Поэтому светится неоновая лампа.|This is why a neon lamp glows.
+744 Какая пара неверна?|Which pair is wrong?
+745 электролит – ионы|electrolyte – ions
+746 газ – электроны и ионы|gas – electrons and ions
+747 металл – электроны|metal – electrons
+748 вакуум – ионы|vacuum – ions
+749 В вакууме – электроны.|In a vacuum it is electrons.
+750 В ионизированном газе нет напряжения. Частицы?|There is no voltage across an ionised gas. The particles?
+751 все идут к аноду|all go to the anode
+752 летят со скоростью света|fly at the speed of light
+753 движутся хаотично и соединяются|move randomly and recombine
+754 Нет поля – нет и тока.|No field, so no current.
+755 В датчике дыма есть немного радиоактивного вещества. Зачем?|A smoke detector contains a little radioactive material. Why?
+756 нагревает комнату|it heats the room
+757 даёт свет|it gives light
+758 заряжает батарею|it charges the battery
+759 ионизирует воздух и создаёт постоянный малый ток|it ionises the air and keeps a small steady current
+760 Когда попадает дым, ток уменьшается и подаётся сигнал.|When smoke enters, the current falls and the alarm sounds.
+761 Три примера ионизатора?|Three examples of ionisers?
+762 Пламя, ультрафиолетовые лучи, рентгеновские лучи.|A flame, ultraviolet, X-rays.
+763 Что переносит ток в газе?|What carries the current in a gas?
+764 Электроны и ионы.|Electrons and ions.
+765 Что такое рекомбинация?|What is recombination?
+766 Соединение электрона и иона в нейтральный атом.|An electron and an ion joining into a neutral atom.
+767 Почему электрометр быстрее разряжается, если рядом зажечь свечу?|Why does an electrometer discharge faster if a candle is lit nearby?
+768 Пламя ионизирует воздух, ионы противоположного знака притягиваются к электрометру и нейтрализуют его заряд.|The flame ionises the air; ions of the opposite sign are attracted to the electrometer and neutralise its charge.
+769 В воздухе всегда есть немного ионов. Что их создаёт? Назовите два источника.|There are always a few ions in the air. What makes them? Name two sources.
+770 Космические лучи и природная радиоактивность горных пород (а также ультрафиолет, молния).|Cosmic rays and the natural radioactivity of rocks (also ultraviolet and lightning).
+771 По таблице 4.3 составьте вопрос, ответ на который подходит только одной среде. Дайте его соседу.|Use Table 4.3 to write a question whose answer fits only one medium. Give it to your partner.
+772 Открытый вопрос. Пример: «В какой среде ток переносят только ионы, образовавшиеся при диссоциации?» Ответ: электролит.|Open question. Example: “In which medium is the current carried only by ions formed by dissociation?” Answer: an electrolyte.
+773 Посмотрите на график газового разряда (рис. 4.7).|Look at the gas discharge graph (Fig. 4.7).
+774 Почему возникает ток насыщения?|Why is there a saturation current?
+775 Все частицы, которые ионизатор создаёт каждую секунду, долетают до электрода; при росте напряжения новых частиц нет.|All the particles made by the ioniser each second reach the electrode; raising the voltage gives no extra ones.
+776 Сравните самостоятельный и несамостоятельный разряды.|Compare self-sustained and non-self-sustained discharges.
+777 Несамостоятельный разряд прекращается, если убрать ионизатор, а самостоятельный продолжается; в обоих ток переносят электроны и ионы.|A non-self-sustained discharge stops when the ioniser is removed; a self-sustained one goes on. In both, electrons and ions carry the current.
+778 Приведите два примера самостоятельного разряда из жизни.|Give two everyday examples of a self-sustained discharge.
+779 Молния, неоновая реклама, сварочная дуга и другие.|Lightning, neon signs, a welding arc and others.
+780 Назовите процесс: <i>ионизация, рекомбинация, диссоциация</i>.|Name the process: <i>ionisation, recombination, dissociation</i>.
+781 Поваренная соль в воде распалась на Na⁺ и Cl⁻.|Table salt split into Na⁺ and Cl⁻ in water.
+782 Рентгеновский луч выбил электрон из атома воздуха.|An X-ray knocked an electron out of an atom of air.
+783 Положительный ион встретил электрон, стал нейтральным атомом, и излучился свет.|A positive ion met an electron and became a neutral atom, and light was given out.
+784 Заполните сравнительную таблицу по памяти, затем проверьте по учебнику.|Complete the comparison table from memory, then check it with the textbook.
+785 Ток в разных средах|Current in different media
+786 Откуда они берутся?|Where do they come from?
+787 Переносится ли вещество?|Does matter move along?
+788 металл: переносится ли вещество|metal: does matter move along
+789 электролит: переносится ли вещество|electrolyte: does matter move along
+790 вакуум: переносится ли вещество|vacuum: does matter move along
+791 металл: переносится ли вещество, электролит: переносится ли вещество, вакуум: переносится ли вещество|metal: does matter move along, electrolyte: does matter move along, vacuum: does matter move along
+792 Металл: свободные электроны, есть всегда, нет. Электролит: положительные и отрицательные ионы, диссоциация, да. Вакуум: электроны, термоэлектронная эмиссия, нет. Газ: электроны и ионы, ионизация, ионы движутся, но вещество на электроде обычно не накапливается.|Metal: free electrons, always present, no. Electrolyte: positive and negative ions, dissociation, yes. Vacuum: electrons, thermionic emission, no. Gas: electrons and ions, ionisation; the ions move, but matter usually does not collect on the electrode.
+793 Заряженный электрометр наблюдали в трёх условиях и измерили время потери половины заряда.|A charged electrometer was observed under three conditions and the time to lose half its charge was measured.
+794 Время разрядки|Discharge time
+795 Условие|Condition
+796 сухая комната|dry room
+797 рядом включена ультрафиолетовая лампа|ultraviolet lamp on nearby
+798 рядом горит свеча|candle burning nearby
+799 8 секунд|8 seconds
+800 Почему времена так различаются? Свяжите с числом ионов.|Why do the times differ so much? Relate this to the number of ions.
+801 Лампа и пламя ионизируют воздух. Чем больше ионов, тем быстрее нейтрализуется заряд; в этом опыте больше всего ионов создало пламя.|The lamp and flame ionise the air. The more ions, the faster the charge is neutralised; in this experiment the flame made the most ions.
+802 И в сухой комнате заряд постепенно теряется. Запишите две причины.|Even in a dry room the charge is slowly lost. Write two reasons.
+803 В воздухе всегда есть немного ионов (их создаёт излучение горных пород и космоса); через изолятор заряд понемногу стекает.|The air always has a few ions (made by radiation from rocks and space); charge leaks slowly through the insulator.
+804 В датчике дыма воздух между двумя пластинами ионизируют слабым излучением, и через него всегда идёт постоянный малый ток. Когда попадают частицы дыма, ионы прилипают к ним и замедляются.|In a smoke detector the air between two plates is ionised by weak radiation, so a small steady current always flows. When smoke particles enter, ions stick to them and slow down.
+805 Как меняется сила тока, когда попадает дым?|How does the current change when smoke enters?
+806 Уменьшается: ионов до пластин доходит меньше и медленнее.|It falls: fewer ions reach the plates, and more slowly.
+807 Что должен «почувствовать» датчик, чтобы подать сигнал?|What must the detector “sense” to sound the alarm?
+808 Уменьшение тока.|The fall in current.
+809 Почему на кухне такой датчик может подать ложный сигнал? Где вы посоветуете его установить?|Why might this detector give a false alarm in a kitchen? Where would you advise fitting it?
+810 Пар и дым от жарки тоже захватывают ионы. Установить подальше от кухни, на потолке коридора или спальни.|Steam and frying smoke also catch ions. Fit it away from the kitchen, on the ceiling of a corridor or bedroom.
+811 Как изменится результат, если усилить ионизатор?|How does the result change if the ioniser gets stronger?
+812 Друг хочет выбросить ионизационный датчик дыма: «внутри радиация». Ваше мнение?|Your friend wants to throw away an ionisation smoke detector because “there is radiation inside”. What do you think?
+813 12,5 нА|12.5 nA
+814 различите ионизацию, рекомбинацию и диссоциацию|tell ionisation, recombination and dissociation apart
+815 сравните прохождение тока в четырёх средах|compare how current flows in four media
+816 объясните работу датчика дыма|explain how a smoke detector works
+817 Вещества в нём очень мало, и оно закрыто; при использовании опасность незаметна, а от пожара датчик спасает жизнь. Его нельзя вскрывать и выбрасывать в обычный мусор, его сдают по инструкции.|It holds a very small, sealed amount; the risk in use is negligible, while it saves lives in fires. It must not be opened or put in ordinary rubbish; hand it in as the instructions say.
+818 <b>Диссоциация:</b> соль в растворителе распадается на готовые ионы. <b>Ионизация:</b> из атома выбивают электрон, для этого нужна энергия.|<b>Dissociation:</b> a salt splits into ready-made ions in a solvent. <b>Ionisation:</b> an electron is knocked out of an atom, which needs energy.
+819 Объясняю ионизацию и рекомбинацию|I can explain ionisation and recombination
+820 Называю носители тока в газе|I can name the charge carriers in a gas
+821 Сравниваю ток в четырёх средах|I can compare current in four media
+822 искровой разряд|spark discharge
+823 Читаем график|Reading the graph
+824 На участке OA ток растёт, на AB насыщается, на BC резко увеличивается. На BC ускоренные электроны сами ионизируют атомы, и частицы множатся лавиной.|In part OA the current grows, in AB it saturates, in BC it rises sharply. In BC the accelerated electrons ionise atoms themselves and the particles multiply like an avalanche.
+825 Зависимость тока от напряжения в газовом разряде.|Current against voltage in a gas discharge.
+826 Два вида|Two kinds
+827 <b>Несамостоятельный разряд</b> прекращается без ионизатора. <b>Самостоятельный разряд</b> продолжается сам.|A <b>non-self-sustained discharge</b> stops without an ioniser. A <b>self-sustained discharge</b> goes on by itself.
+828 Искра и дуга|Spark and arc
+829 Искра возникает при высоком напряжении на короткое время: молния, свеча двигателя. Дуга горит долго при низком напряжении и большом токе: сварка.|A spark occurs briefly at a high voltage: lightning, a spark plug. An arc burns for a long time at a low voltage and large current: welding.
+830 Тлеющий и коронный|Glow and corona
+831 Тлеющий разряд в разреженном газе даёт спокойный свет: неоновая лампа. Коронный разряд слабо светится у острия.|A glow discharge in a thin gas gives steady light: a neon lamp. A corona discharge glows faintly near a sharp point.
+832 При ударе молнии заряд 20 Кл прошёл при напряжении 100 МВ. Найдите выделившуюся энергию и сравните её с квартирой, расходующей 3 кВт·ч в день.|In a lightning strike a charge of 20 C passed at 100 MV. Find the energy released and compare it with a home using 3 kW·h a day.
+833 {1} (для простоты считаем напряжение постоянным).|{1} (for simplicity the voltage is taken as constant).
+834 2 ГДж, то есть одной квартире хватит примерно на полгода. Но большая часть этой энергии уходит на нагрев воздуха, практического способа собрать её пока нет.|2 GJ, enough for one home for about half a year. But most of this energy goes into heating the air, and there is no practical way to collect it yet.
+835 Порог дан для сухого воздуха и почти однородного поля; у острия и во влажном воздухе он ниже.|The threshold is for dry air and a nearly uniform field; it is lower at a sharp point and in damp air.
+836 При скольких примерно киловольтах пробивается промежуток 5 мм в сухом воздухе?|At about how many kilovolts does a 5 mm gap break down in dry air?
+837 При снятии свитера проскочила искра 4 мм. Сколько примерно киловольт напряжение?|Taking off a sweater gave a 4 mm spark. About how many kilovolts was the voltage?
+838 {1}. Она не опасна, так как заряд очень мал.|{1}. It is not dangerous because the charge is very small.
+839 Дуга горит при 25 В и 160 А. Сколько киловатт её мощность?|An arc burns at 25 V and 160 A. How many kilowatts is its power?
+840 Напряжение пробоя зависит от влажности, давления и формы электродов. 3 кВ/мм – приближённое значение.|The breakdown voltage depends on humidity, pressure and the shape of the electrodes. 3 kV/mm is an approximate value.
+841 Во влажном воздухе порог снизился на 20%. Сколько киловольт для 5 мм?|In damp air the threshold fell by 20%. How many kilovolts for 5 mm?
+842 Молния – самый безопасный разряд, ведь она очень короткая.|Lightning is the safest discharge because it is very short.
+843 Хотя она коротка, ток достигает десятков тысяч ампер. Один удар опасен для жизни и вызывает пожар.|Short as it is, its current is tens of thousands of amperes. One strike is life-threatening and starts fires.
+844 В неоновой лампе горит газ|Gas burns in a neon lamp
+845 Горения нет. Атомы получают энергию и излучают свет.|There is no burning. Atoms gain energy and give out light.
+846 Любой разряд самостоятельный|Every discharge is self-sustained
+847 При малом напряжении разряд без ионизатора прекращается.|At a low voltage the discharge stops without an ioniser.
+848 Молнию притягивает телефон|A phone attracts lightning
+849 Молния чаще бьёт в высокие и острые предметы. Опасно стоять на возвышении на открытом месте.|Lightning strikes tall, pointed objects more often. It is dangerous to stand high up in the open.
+850 Почему на участке AB ток не растёт?|Why does the current not grow in part AB?
+851 газ закончился|the gas has run out
+852 все образовавшиеся частицы дошли до электрода|all the particles formed reach the electrode
+853 Это ток насыщения.|This is the saturation current.
+854 Какой разряд при сварке?|Which discharge is used in welding?
+855 коронный|corona
+856 Большой ток, высокая температура.|Large current, high temperature.
+857 Чтобы пробить 1 см сухого воздуха?|To break down 1 cm of dry air?
+858 примерно 30 кВ|about 30 kV
+859 Ночное свечение вокруг высоковольтных проводов?|The night glow around high-voltage wires?
+860 не рекомбинация, а отражение|not recombination but reflection
+861 коронный разряд|corona discharge
+862 У острых и тонких мест поле сильное.|The field is strong at sharp, thin places.
+863 Признак самостоятельного разряда?|The sign of a self-sustained discharge?
+864 бывает только в вакууме|it occurs only in a vacuum
+865 всегда холодный|it is always cold
+866 продолжается без ионизатора|it goes on without an ioniser
+867 ток равен нулю|the current is zero
+868 Электроны сами ионизируют атомы.|Electrons ionise the atoms themselves.
+869 Где безопаснее находиться в грозу?|Where is it safer to be in a thunderstorm?
+870 внутри машины или здания|inside a car or building
+871 в воде|in water
+872 на холме|on a hill
+873 под одиноким деревом|under a lone tree
+874 Металлический кузов проводит ток по поверхности.|The metal body carries the current over its surface.
+875 Почему неоновая и аргоновая лампы светятся разным цветом?|Why do neon and argon lamps have different colours?
+876 каждый газ излучает свой свет|each gas gives out its own light
+877 стекло окрашено|the glass is coloured
+878 напряжение разное|the voltage is different
+879 температура разная|the temperature is different
+880 Цвет определяется видом атомов.|The type of atom determines the colour.
+881 Молния {1}: 20 Кл, {2} В. Энергия?|Lightning {1}: 20 C, {2} V. The energy?
+882 Пример искры?|An example of a spark?
+883 Молния, свеча двигателя.|Lightning, a spark plug.
+884 Пример дуги?|An example of an arc?
+885 Сварка.|Welding.
+886 При каком напряжении пробивается 1 мм сухого воздуха?|At what voltage does 1 mm of dry air break down?
+887 Примерно при 3 кВ.|At about 3 kV.
+888 Как изменится ток насыщения на рис. 4.7, если ионизатор усилить вдвое?|How does the saturation current in Fig. 4.7 change if the ioniser is made twice as strong?
+889 Вырастет примерно в 2 раза, так как каждую секунду образуется вдвое больше частиц.|It grows about 2 times, because twice as many particles form every second.
+890 Какое напряжение нужно, чтобы «пробить» в сухом воздухе 300 м между облаком и деревом из расчёта 30 кВ/см? Напряжение настоящей молнии меньше. Почему?|What voltage would be needed to “break down” 300 m of dry air between a cloud and a tree at 30 kV/cm? The voltage of real lightning is lower. Why?
+891 900 МВ. На деле капли и частицы льда в облаке усиливают поле, а разряд продвигается ступенями, прокладывая ионизированный канал.|900 MV. In reality droplets and ice particles in the cloud strengthen the field, and the discharge advances in steps, opening an ionised channel.
+892 Почему сварщик надевает специальную маску, а не обычные солнечные очки?|Why does a welder wear a special mask and not ordinary sunglasses?
+893 Дуга очень яркая и излучает сильный ультрафиолет. Обычные очки его недостаточно задерживают и не защищают лицо от искр.|The arc is very bright and gives out strong ultraviolet. Ordinary glasses do not block enough of it and do not protect the face from sparks.
+894 Что вы сделаете, если гроза застанет вас в открытом поле? Запишите три правила.|What do you do if a thunderstorm catches you in an open field? Write three rules.
+895 Отойти от одинокого дерева и столбов; выйти из воды; присесть в низине, сомкнув ноги; по возможности укрыться в машине или здании.|Move away from lone trees and poles; get out of water; crouch in a low place with your feet together; if possible get into a car or building.
+896 Какой разряд происходит в лампе дневного света?|Which discharge occurs in a fluorescent lamp?
+897 искровой|spark
+898 Какой разряд происходит в неоновой рекламе?|Which discharge occurs in a neon sign?
+899 Запишите вид разряда: <i>искровой, дуговой, тлеющий, коронный</i>.|Write the type of discharge: <i>spark, arc, glow, corona</i>.
+900 неоновая реклама|neon sign
+901 слабое свечение вокруг провода высоковольтной линии|faint glow around the wire of a high-voltage line
+902 коронный.|corona.
+903 На рис. 4.5 дана зависимость силы тока от напряжения в ионизированном газе.|Fig. 4.5 shows current against voltage in an ionised gas.
+904 График газового разряда|Gas discharge graph
+905 Каков ток насыщения? …… В каком интервале напряжений он наблюдается?|What is the saturation current? …… Over what voltage range is it seen?
+906 Почему в этом интервале ток не растёт с ростом напряжения?|Why does the current not grow with voltage in this range?
+907 Все частицы, созданные ионизатором, уже долетают, лишних нет.|All the particles made by the ioniser already arrive; there are no extra ones.
+908 Сколько элементарных зарядов каждую секунду приходит на электрод при насыщении?|How many elementary charges reach the electrode every second at saturation?
+909 С какого напряжения разряд становится самостоятельным? Как вы это узнали?|From what voltage does the discharge become self-sustained? How can you tell?
+910 Примерно с 600 В: ток резко растёт, ускоренные электроны сами ионизируют атомы.|From about 600 V: the current rises sharply as accelerated electrons ionise atoms themselves.
+911 Чтобы пробить 1 см сухого воздуха, нужно примерно 30 кВ.|About 30 kV is needed to break down 1 cm of dry air.
+912 При снятии свитера проскочила искра 1,5 мм. Оцените напряжение.|Taking off a sweater gave a 1.5 mm spark. Estimate the voltage.
+913 Это напряжение гораздо больше, чем в розетке, но серьёзного вреда человеку не наносит. Почему?|This voltage is far higher than in a socket but does no serious harm. Why?
+914 Перенесённый заряд и энергия очень малы, разряд очень короткий. А розетка даёт ток непрерывно.|The charge and energy transferred are very small and the discharge is very short. A socket supplies current continuously.
+915 Ученик сварщика надел обычные солнечные очки и мокрые перчатки. Объясните с точки зрения физики опасность обеих ошибок.|A welding trainee wore ordinary sunglasses and wet gloves. Explain the danger of both mistakes using physics.
+916 Дуга излучает очень сильный свет и ультрафиолет, обычные очки задерживают его недостаточно, возможен ожог глаз: нужна специальная маска. В воде мокрых перчаток есть ионы, она проводит ток и уменьшает сопротивление: опасность удара током.|The arc gives out very strong light and ultraviolet; ordinary glasses do not block enough and the eyes get burned: a special mask is needed. The water in wet gloves contains ions, conducts and lowers the resistance: danger of electric shock.
+917 Проведите небольшое исследование: к какому виду относятся светильники в вашем районе или городе (накаливания, газоразрядные, светодиодные)? Понаблюдайте не менее чем в 5 местах.|Do a small study: what type are the lights in your neighbourhood or town (filament, gas-discharge, LED)? Observe at least 5 places.
+918 Наблюдение за светильниками|Observing lights
+919 Место|Place
+920 Вид светильника|Type of light
+921 Цвет света, другие признаки|Colour of light, other signs
+922 Какой вид встречался чаще? Какова возможная причина?|Which type was most common? What could be the reason?
+923 Критерий: заполнены пять мест; вывод опирается на наблюдение; в рекомендации учтены КПД (светодиод 30–50%, накаливания около 5%) и безопасность (в газоразрядных лампах может быть ртуть).|Criterion: five places filled in; the conclusion rests on observation; the recommendation considers efficiency (LED 30–50%, filament about 5%) and safety (gas-discharge lamps may contain mercury).
+924 Выберите одно место и напишите рекомендацию: заменить светильник или оставить. Учтите КПД и безопасность.|Choose one place and write a recommendation: replace the light or keep it. Consider efficiency and safety.
+925 Задание из учебника: викторина о средах|Textbook task: media quiz
+926 Разделитесь на четыре группы: Металл, Электролит, Вакуум, Газ. Каждая группа готовит пять карточек «Кто я?» о своей среде (например: «Моё сопротивление уменьшается при нагревании»). Группы обмениваются карточками, находят среду и приводят довод. Группа, нашедшая ошибочную карточку, получает дополнительный балл.|Split into four groups: Metal, Electrolyte, Vacuum, Gas. Each group makes five “Who am I?” cards about its medium (for example: “My resistance falls when I am heated”). Groups swap cards, name the medium and give a reason. A group that finds a wrong card gets an extra point.
+927 Как изменится результат, если увеличить промежуток d?|How does the result change if the gap d increases?
+928 Гроза застала вас на футбольном поле. Рядом одинокое дерево, вдали автобус. Ваше решение?|A thunderstorm catches you on a football pitch. A lone tree is nearby and a bus is further away. What do you decide?
+929 проанализируете график разряда|analyse a discharge graph
+930 определите виды разряда по признакам|identify types of discharge from their signs
+931 оцените напряжение искры|estimate the voltage of a spark
+932 Идти к автобусу: металлический кузов защищает. Под дерево не идти. Если не успеть, присесть подальше от дерева и столбов, сомкнув ноги; не ложиться.|Go to the bus: the metal body protects you. Do not go under the tree. If there is no time, crouch away from trees and poles with your feet together; do not lie down.
+933 Опирается ли ваша рекомендация на наблюдения или это только мнение? Вид какого светильника было трудно определить и как это можно проверить?|Does your recommendation rest on evidence you observed or is it only an opinion? Which light was hard to identify, and how could you check?
+934 Различаю самостоятельный и несамостоятельный разряды|I can tell self-sustained from non-self-sustained discharge
+935 Читаю график ток–напряжение по участкам|I can read a current–voltage graph part by part
+936 Узнаю виды разряда по признакам|I can recognise types of discharge by their signs
+937 Контрольная по главе 4|Chapter 4 test

@@ -1,0 +1,41 @@
+Jismlarning zaryadlanishi|Электризация тел|Charging of bodies
+Elektr zaryad|Электрический заряд|Electric charge
+Zaryadlarning o‘zaro ta’siri. Kulon qonuni|Взаимодействие зарядов. Закон Кулона|Interaction of charges. Coulomb’s law
+Elektr maydon|Электрическое поле|Electric field
+O‘tkazgichda zaryadlarning taqsimlanishi|Распределение зарядов на проводнике|Distribution of charge on a conductor
+Tabiatdagi elektr hodisalar|Электрические явления в природе|Electrical phenomena in nature
+Elektr toki|Электрический ток|Electric current
+Tok manbalari va elektr zanjir|Источники тока и электрическая цепь|Current sources and electric circuits
+Elektr kuchlanish|Электрическое напряжение|Voltage
+Tok kuchi|Сила тока|Current
+Elektr qarshilik|Электрическое сопротивление|Electrical resistance
+Rezistor, reostat va potensiometr|Резистор, реостат и потенциометр|Resistor, rheostat and potentiometer
+Zanjirning bir qismi uchun Om qonuni|Закон Ома для участка цепи|Ohm’s law for a part of a circuit
+Iste’molchilarni ketma-ket ulash|Последовательное соединение потребителей|Connecting loads in series
+Iste’molchilarni parallel ulash|Параллельное соединение потребителей|Connecting loads in parallel
+Aralash ulash|Смешанное соединение|Combined connection
+Elektr sig‘im. Kondensator|Электроёмкость. Конденсатор|Capacitance. The capacitor
+Kondensatorlarni parallel va ketma-ket ulash|Параллельное и последовательное соединение конденсаторов|Capacitors in parallel and in series
+Elektr tokining ishi|Работа электрического тока|Work done by electric current
+Elektr tokining quvvati|Мощность электрического тока|Power of electric current
+Joul–Lens qonuni va foydali ish koeffitsiyenti|Закон Джоуля–Ленца и КПД|Joule–Lenz law and efficiency
+Tok issiqlik ta’sirining qo‘llanilishi|Применение теплового действия тока|Uses of the heating effect of current
+Xonadondagi elektr zanjir|Электрическая цепь в доме|Household electric circuit
+Elektr xavfsizlik|Электробезопасность|Electrical safety
+Metallarda elektr toki|Электрический ток в металлах|Electric current in metals
+Suyuqliklarda elektr toki|Электрический ток в жидкостях|Electric current in liquids
+Elektroliz. Faradeyning birinchi qonuni|Электролиз. Первый закон Фарадея|Electrolysis. Faraday’s first law
+Faradeyning ikkinchi qonuni|Второй закон Фарадея|Faraday’s second law
+Elektrolizning qo‘llanilishi|Применение электролиза|Uses of electrolysis
+Vakuumda elektr toki|Электрический ток в вакууме|Electric current in a vacuum
+Gazlarda elektr toki|Электрический ток в газах|Electric current in gases
+Gaz razryadi va uning turlari|Газовый разряд и его виды|Gas discharge and its types
+Doimiy magnitlar|Постоянные магниты|Permanent magnets
+Magnit maydon va kuch chiziqlari|Магнитное поле и силовые линии|Magnetic field and field lines
+Yerning magnit maydoni|Магнитное поле Земли|Earth’s magnetic field
+Tokning magnit maydoni|Магнитное поле тока|Magnetic field of a current
+Amper kuchi|Сила Ампера|Ampère force
+Tokli ramka va o‘lchov asboblari|Рамка с током и измерительные приборы|Current-carrying coil and measuring instruments
+Lorens kuchi|Сила Лоренца|Lorentz force
+Elektromagnit va rele|Электромагнит и реле|Electromagnet and relay
+O‘zgarmas tok elektr dvigateli|Электродвигатель постоянного тока|DC electric motor

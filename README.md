@@ -1,36 +1,22 @@
-# Fizika 8 — interaktiv elektron darslik
+# Fizika 8. Kuzat, o‘lcha, tushuntir
 
-8-sinf o‘quvchilari uchun xalqaro talablar asosidagi fizika elektron darsligi: **elektr va magnit hodisalari**. Tuzilma amaldagi 8-sinf taqvim-mavzu rejasiga (68 soat, haftasiga 2 soat) to‘liq mos va Cambridge IGCSE Physics (0625, 4-bo‘lim), Cambridge Lower Secondary Science va NGSS (MS-PS2, MS-PS3) dasturlari bilan solishtirilgan. Dizayn va sahifa shablonlari [Umumiy fizika](https://github.com/Dadaxon82/Umumiy-fizika) darsligi asosida.
+8-sinf uchun elektron darslik va mashq daftari: 5 bob, 41 mavzu, 41 mashq sahifasi, 9 virtual laboratoriya, 3D sahnalar. Tillar: o‘zbekcha (eski va yangi alifbo), ruscha, inglizcha.
 
-## Tarkibi
+Sayt: https://dadaxon82.github.io/8-Fizika/
 
-| Chorak | Darslar | Mavzular | Lab./amaliy |
-|---|---|---|---|
-| I. Elektr zaryadlari va elektr toki | 1–18 | 12 | L1 |
-| II. O‘zgarmas tok zanjirlari va elektr sig‘imi | 19–32 | 6 | L2, L3, A1, A2 |
-| III. Tokning ishi, quvvati va turli muhitlarda elektr toki | 33–52 | 13 | L4 |
-| IV. Elektr razryadlari va magnit hodisalari | 53–68 | 10 | L5 |
+## Kompyuterda ochish
+Fayllarni to‘g‘ridan-to‘g‘ri bosib ochmang: brauzer til fayllarini bloklaydi. Shu papkada mahalliy server oching:
 
-| Sahifa | Fayl |
-|---|---|
-| Bosh sahifa | `index.html` |
-| Taqvim-mavzu reja (68 dars, har biri sahifa yoki interaktiv ilovaga havola) | `reja.html` |
-| Darslik haqida va xalqaro dasturlarga muvofiqlik | `annotatsiya.html` |
-| 41 ta mavzu: maqsad va natijalar, reja, nazariya (KaTeX formulalar), 2 ta ishlangan misol, interaktiv dars, model va PhET, tipik xatolar, 5 savolli test, savollar, adabiyotlar, 45 daqiqalik dars rejasi | `mavzu1.html` … `mavzu41.html` |
-| Laboratoriyaga kirish: asboblar, sxemalar, xatoliklar, grafik, xavfsizlik, hisobot | `laboratoriya.html` |
-| 5 ta laboratoriya ishi va 2 ta amaliy mashg‘ulot: maqsad, jihozlar, nazariya, tartib, namunaviy jadval, hisob va xulosa, interaktiv laboratoriya, savollar, xavfsizlik | `lab1–5.html`, `amaliy1–2.html` |
-| 73 ta interaktiv dars (har bir mavzu, masalalar darsi, kiruvchi test, nazorat ishi va o‘quv sayohati uchun) | `interaktiv/` |
+    python3 -m http.server 8000
 
-## Sahifalarni yig‘ish
+So‘ng http://localhost:8000/ manzilini oching. Hamma havola nisbiy. Asosiy darslik internetdan hech narsa yuklamaydi.
 
-HTML sahifalar qo‘lda tahrirlanmaydi — ular `gen/` dagi Python skriptlardan yig‘iladi (`interaktiv/` bundan mustasno):
+## Papkalar
+- ildizdagi `*.html`, `css/`, `js/`, `img/`, `vendor/`, `i18n/`: tayyor sayt
+- `interaktiv/`: 73 ta interaktiv dars, avvalgi nashrdan o‘zgarmagan holda. Ayrimlari internet talab qiladi. Ularga `reja.html` orqali kiriladi
+- `manba/`: saytni yig‘uvchi kod, lug‘atlar, jadvallar va sinovlar (`manba/README.md`)
 
-```bash
-python gen/build.py .          # barcha sahifalarni yaratish
-python tools/check_pages.py .  # ichki havolalarni tekshirish
-```
+`mavzu1.html`, `lab1.html` kabi eski manzillar yangi sahifalarga olib boradi. Avvalgi nashr git tarixida turadi.
 
-- `gen/dastur.py` — choraklar, taqvim-mavzu reja (68 dars), laboratoriya va amaliy ishlar
-- `gen/m1.py` … `gen/m4.py` — choraklar bo‘yicha mavzular mazmuni
-- `gen/build.py` — sahifa shablonlari; `gen/common.py` — sarlavha, navigatsiya, footer
-- `css/`, `js/`, `vendor/` — Umumiy fizika darsligidagi dizayn, interaktiv modellar (`js/sims.js`), KaTeX va shriftlar
+## Litsenziya
+Mazmun CC BY-NC-SA 4.0 (`LICENSE`), kod MIT (`LICENSE-CODE`). Elektron nashrni tuzuvchi: Meliqo‘ziyev D.J. Ikkalasini loyiha egasi 2026-12-22 da tasdiqlagan.

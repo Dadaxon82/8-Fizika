@@ -1,0 +1,234 @@
+#5.1
+Если разделить магнит пополам, получим ли кусок только с полюсом N?|If a magnet is cut in half, do we get a piece with only an N pole?
+описываю взаимодействие полюсов магнита|describe how magnetic poles interact
+объясняю намагничивание с помощью доменов|explain magnetisation using domains
+различаю вещества, притягивающиеся к магниту|identify materials attracted to a magnet
+Режем|Cutting
+Можно ли раздробить магнит и получить отдельный полюс N?|Can we break up a magnet to get a single N pole?
+Сколько полюсов у магнита, разрезанного 2 раза?|How many poles are there after a magnet is cut twice?
+Увеличьте число разрезов с 0 до 3.|Increase the number of cuts from 0 to 3.
+Запишите число кусков и полюсов.|Record the number of pieces and poles.
+На каждом разрезе появляются новые N и S, потому что домены остаются повёрнутыми в ту же сторону.|Each cut creates a new N and S because the domains still point the same way.
+После разреза один кусок — N, другой — S // У каждого куска есть оба полюса.|After a cut one piece is N and the other S // Every piece has both poles.
+Упорядочиваем домены|Aligning the domains
+Как превратить обычный гвоздь в магнит?|How can an ordinary nail be turned into a magnet?
+Если упорядоченность доменов растёт, магнит... // становится сильнее // слабеет // _|If domain alignment increases, the magnet... // gets stronger // gets weaker // _
+Увеличьте упорядоченность с 0 до 100%.|Increase the alignment from 0 to 100%.
+Запишите направление доменов и число скрепок.|Record the domain directions and the number of clips.
+Если натирать магнитом в одну сторону, домены выстраиваются. Когда выстроены все, магнит больше не усиливается.|Stroking one way with a magnet lines up the domains. Once all are aligned, it gets no stronger.
+При натирании из магнита в гвоздь переходит «магнитное вещество» // Ничего не переходит, поворачиваются домены самого гвоздя.|Stroking passes “magnetic stuff” into the nail // Nothing passes; the nail’s own domains turn.
+Портим магнит|Spoiling a magnet
+Что будет, если несколько раз уронить магнит?|What happens if a magnet is dropped several times?
+Магнит после сильных ударов... // становится сильнее // слабеет // _|After hard knocks a magnet... // gets stronger // gets weaker // _
+Уменьшите упорядоченность со 100 до 20%.|Reduce the alignment from 100 to 20%.
+Запишите, как изменилась сила притяжения.|Record how the pull changes.
+Сотрясение и нагрев нарушают порядок доменов. Железо выше 770 °C теряет магнитные свойства.|Shaking and heat disorder the domains. Above 770 °C iron loses its magnetism.
+У ослабевшего магнита исчезают полюса // Полюса есть, действие слабее.|A weakened magnet loses its poles // The poles are there; the effect is smaller.
+#5.2
+Магнит притягивает скрепку без касания. Что находится в промежутке?|A magnet attracts a clip without touching it. What is in between?
+изображаю магнитное поле силовыми линиями|draw magnetic fields with field lines
+нахожу направление поля с помощью компаса|find the field direction with a compass
+использую единицу магнитной индукции|use the unit of magnetic flux density
+Обводим компас вокруг магнита|Moving a compass around
+Куда смотрит стрелка компаса около магнита?|Which way does a compass needle point near a magnet?
+Если компас напротив полюса N, конец N стрелки... // смотрит на магнит // смотрит от магнита // вращается|If the compass faces the N pole, the needle’s N end... // points to the magnet // points away from the magnet // keeps spinning
+Оставьте 6 см, меняйте угол от 0 до 360°.|Keep 6 cm and change the angle from 0 to 360°.
+Начертите направление стрелки через каждые 90°.|Draw the needle direction every 90°.
+Стрелка всюду встаёт вдоль силовой линии: линии выходят из N и входят в S.|Everywhere the needle lies along the field line: lines leave N and enter S.
+Компас всегда смотрит на магнит // Он встаёт вдоль линии. Сбоку от магнита стрелка параллельна ему и направлена обратно.|A compass always points at the magnet // It lies along the field line. Beside the magnet the needle is parallel to it and points the opposite way.
+Отдаляемся|Moving away
+Почему магнитик холодильника не притягивается с 5 см?|Why does a fridge magnet not pull from 5 cm away?
+Если расстояние увеличить в 2 раза, поле маленького магнита...|If the distance doubles, the field of a small magnet...
+На оси магнита увеличьте расстояние с 4 до 8 см.|On the magnet’s axis increase the distance from 4 to 8 cm.
+Запишите индукцию и найдите отношение.|Record the flux density and find the ratio.
+У короткого магнита вдали действия N и S начинают уничтожаться, поэтому поле убывает обратно кубу расстояния.|For a short magnet the effects of N and S begin to cancel far away, so the field falls as the inverse cube of distance.
+На определённом расстоянии поле резко кончается // Оно убывает непрерывно, но быстро.|The field ends suddenly at some distance // It falls continuously, but quickly.
+Сравниваем с Землёй|Comparing with Earth
+На каком расстоянии компас «забывает» магнит?|At what distance does the compass “forget” the magnet?
+Что управляет стрелкой вдали? // магнит // поле Земли // ничего|What controls the needle far away? // the magnet // Earth’s field // nothing
+Увеличьте расстояние с 10 до 14 см и следите за B.|Increase the distance from 10 to 14 cm and watch B.
+Сравните B с 50 мкТл (поле Земли).|Compare B with 50 μT (Earth’s field).
+Когда поле магнита приближается к 50 мкТл, стрелка подчиняется в основном полю Земли.|When the magnet’s field approaches 50 μT, the needle mostly follows Earth’s field.
+Компас и рядом с магнитом верно показывает север // Если поле магнита сильнее земного, компас ошибается.|A compass shows north correctly even near a magnet // If the magnet’s field is stronger than Earth’s, it misleads.
+#5.3
+Конец N компаса смотрит на север. Какой же магнитный полюс на севере Земли?|A compass N end points north. So which magnetic pole is in Earth’s north?
+объясняю расположение магнитных полюсов Земли|explain where Earth’s magnetic poles are
+нахожу направление с учётом магнитного склонения|find direction allowing for magnetic declination
+рассказываю о защитной роли поля Земли|describe how Earth’s field protects us
+Идём со склонением|Walking with declination
+Насколько мы собьёмся, если верить только компасу?|How far off do we go if we trust only the compass?
+Если угол склонения больше, отклонение...|If the declination angle is larger, the deviation...
+Оставьте путь 10 км, увеличьте склонение с 0 до 10°.|Keep the route at 10 km and raise the declination from 0 to 10°.
+Запишите величину отклонения.|Record the deviation distance.
+Идущий по компасу отклоняется от истинного севера на $s·\sin D$.|A person following the compass strays from true north by $s·\sin D$.
+Компас показывает точный географический север // Он показывает магнитное направление, поправку берут с карты.|A compass shows exact geographic north // It shows the magnetic direction; the correction is taken from a map.
+Путь длиннее|A longer route
+К чему приводит малая ошибка угла на долгом пути?|What does a small angle error lead to on a long route?
+Если путь в 4 раза длиннее, отклонение...|If the route is 4 times longer, the deviation...
+Оставьте склонение 6°, увеличьте путь с 5 до 20 км.|Keep the declination at 6° and increase the route from 5 to 20 km.
+Запишите отклонение и его отношение к пути.|Record the deviation and its ratio to the route.
+При постоянном угле отклонение пропорционально пути.|For a constant angle the deviation is proportional to the route.
+Малое склонение никогда не важно // Корабли и самолёты проходят сотни километров, ошибка достигает десятков километров.|Small declination never matters // Ships and planes travel hundreds of kilometres, so the error reaches tens of kilometres.
+Вносим поправку|Making the correction
+Как идти точно на север по компасу?|How do we go exactly north with a compass?
+Стрелка отклонена от истинного севера на 6° к востоку. Куда повернуть от стрелки? // на 6° к востоку // на 6° к западу // не поворачивать|The needle is 6° east of true north. Which way do we turn from the needle? // 6° east // 6° west // do not turn
+Установите склонение 6°, посмотрите направление, затем верните 0°.|Set the declination to 6°, watch the direction, then return it to 0°.
+Начертите, в какую сторону нужна поправка.|Draw which way the correction is needed.
+Если стрелка отклонена к востоку, истинный север западнее её. После поправки отклонение равно нулю.|If the needle points east of true north, true north is west of it. After the correction the deviation drops to zero.
+Поправка везде одинакова // Склонение зависит от места и года, нужна свежая карта.|The correction is the same everywhere // Declination depends on place and year, so a recent map is needed.
+#5.4
+Компас рядом с проводом, подключённым к батарее, повернулся. Но ведь в проводе нет железа?|A compass near a wire joined to a battery turned. But there is no iron in the wire?
+объясняю, что вокруг тока есть магнитное поле|explain that a current is surrounded by a magnetic field
+нахожу направление по правилу правой руки|find the direction with the right-hand rule
+называю способы усилить поле катушки|state ways to strengthen a coil’s field
+Ток и поле|Current and field
+Почему компас у провода поворачивается только при включённом токе?|Why does the compass near the wire turn only when the current is on?
+Если ток увеличить в 2 раза, поле... // усилится в 2 раза // усилится в 4 раза // _|If the current doubles, the field... // is 2 times stronger // is 4 times stronger // _
+Прямой провод, r = 5 см. Увеличьте ток с 0 до 10 А.|Straight wire, r = 5 cm. Raise the current from 0 to 10 A.
+Запишите индукцию и направление компаса.|Record the flux density and the compass direction.
+Поле создают движущиеся заряды. Чем больше ток, тем сильнее поле, пропорционально ему.|Moving charges make the field. A larger current gives a proportionally stronger field.
+Намагничивается сам провод // С отключением тока поле исчезает, медь не намагничивается.|The wire itself becomes magnetised // When the current stops the field vanishes; copper is not magnetised.
+Расстояние|Distance
+На каком расстоянии провода в доме сбивают компас?|At what distance do house wires disturb a compass?
+Если расстояние увеличить в 2 раза, поле длинного прямого провода...|If the distance doubles, the field of a long straight wire...
+Оставьте ток 10 А, увеличьте расстояние с 2 до 10 см.|Keep the current at 10 A and increase the distance from 2 to 10 cm.
+Запишите B и произведение $B·r$.|Record B and the product $B·r$.
+$B·r$ не меняется: поле убывает обратно пропорционально расстоянию.|$B·r$ is constant: the field is inversely proportional to distance.
+Поле есть только внутри провода // Оно во всём пространстве вокруг провода, вдали слабее.|The field exists only inside the wire // It fills the space around the wire and weakens with distance.
+Сворачиваем в катушку|Winding a coil
+Можно ли от того же тока получить более сильное поле?|Can we get a stronger field from the same current?
+Если свернуть провод в катушку, поле внутри... // усилится // исчезнет // _|If the wire is wound into a coil, the field inside... // gets stronger // disappears // _
+Переключитесь на катушку, увеличьте ток с 1 до 4 А.|Switch to the coil and raise the current from 1 to 4 A.
+Запишите индукцию и полюса.|Record the flux density and the poles.
+Поля всех витков направлены одинаково и складываются. При смене направления тока меняются местами N и S.|The fields of all turns point the same way and add up. Reversing the current swaps N and S.
+Полюса катушки постоянны // Они зависят от направления тока.|The poles of a coil are fixed // They depend on the direction of the current.
+#5.5
+Провод с током между полюсами магнита сам приходит в движение. Кто его толкает?|A current-carrying wire between magnet poles starts to move. What pushes it?
+рассчитываю силу Ампера по $F = B·I·l$|calculate the Ampère force from $F = B·I·l$
+применяю правило левой руки|use the left-hand rule
+описываю взаимодействие параллельных токов|describe how parallel currents interact
+Ток больше|A larger current
+Что происходит с катушкой динамика, когда прибавляют громкость?|What happens to a loudspeaker coil when the volume is turned up?
+Если ток увеличить в 2 раза, сила...|If the current doubles, the force...
+B = 0,2 Тл, l = 25 см. Увеличьте ток с 0 до 8 А.|B = 0.2 T, l = 25 cm. Raise the current from 0 to 8 A.
+Запишите силу и отклонение провода.|Record the force and the deflection of the wire.
+Поле действует на каждый движущийся заряд; с ростом тока растёт и общая сила.|The field acts on every moving charge, so the total force grows with the current.
+Сила направлена к полюсу магнита // Она перпендикулярна и полю, и проводу.|The force points towards the magnet’s pole // It is perpendicular to both the field and the wire.
+Длина и поле|Length and field
+Какая часть провода участвует?|Which part of the wire is involved?
+Если длину в поле увеличить в 3 раза, сила...|If the length in the field triples, the force...
+Оставьте ток 5 А, увеличьте длину с 10 до 30 см.|Keep the current at 5 A and increase the length from 10 to 30 cm.
+Запишите F и $F/l$.|Record F and $F/l$.
+Сила действует только на часть провода в поле и пропорциональна её длине.|The force acts only on the part of the wire in the field and is proportional to its length.
+Берут всю длину провода // Только часть, находящуюся в поле.|Use the whole length of the wire // Only the part inside the field.
+Парящий провод|A floating wire
+Можно ли удержать провод в воздухе магнитом?|Can a magnet hold a wire in the air?
+Чтобы провод висел, сила должна быть по сравнению с силой тяжести... // больше // равна // меньше|For the wire to float, the force compared with its weight must be... // greater // equal // smaller
+B = 0,5 Тл, l = 20 см. Подберите ток, при котором сила 0,08 Н (вес груза 8 г).|B = 0.5 T, l = 20 cm. Find the current that gives 0.08 N (the weight of 8 g).
+Запишите найденный ток.|Record the current you found.
+$B·I·l = m·g$, отсюда $I = 0,08/(0,5·0,2) = 0,8 A$. Сила должна быть направлена вверх.|$B·I·l = m·g$, so $I = 0,08/(0,5·0,2) = 0,8 A$. The force must point upwards.
+При большом токе провод обязательно поднимется // Если сила направлена вниз, провод прижмёт ещё сильнее.|With a large current the wire always rises // If the force points down, the wire is pressed down even more.
+#5.6
+Что поворачивает стрелку в стрелочном амперметре?|What turns the pointer in a moving-coil ammeter?
+объясняю поворот рамки с током через силы|explain the turning of a current-carrying coil by forces
+рассчитываю силу на сторону рамки|calculate the force on a side of the coil
+различаю устройство амперметра и вольтметра|tell apart the construction of an ammeter and a voltmeter
+Ток и сила|Current and force
+Почему при большем токе стрелка отклоняется сильнее?|Why does the pointer deflect more for a larger current?
+Если ток увеличить в 2 раза, сила на сторону...|If the current doubles, the force on a side...
+N = 50, B = 0,1 Тл. Увеличьте ток с 0,1 до 0,4 А.|N = 50, B = 0.1 T. Raise the current from 0.1 to 0.4 A.
+Запишите силу и вращающий момент.|Record the force and the torque.
+Сила на каждый виток пропорциональна току, силы складываются. Поэтому шкала прибора равномерная.|The force on each turn is proportional to the current and they add up. That is why the scale is evenly divided.
+Стрелку поворачивает электрическое поле // Её поворачивает сила, действующая на ток в магнитном поле.|An electric field turns the pointer // It is turned by the force on a current in a magnetic field.
+Угол|Angle
+В каком положении рамка «упрямо» останавливается?|In which position does the coil stubbornly stop?
+Если плоскость рамки перпендикулярна линиям, вращающий момент... // наибольший // равен нулю // половинный|If the plane of the coil is perpendicular to the lines, the torque is... // greatest // zero // half
+Измените угол от 0 (параллельно) до 90° (перпендикулярно).|Change the angle from 0 (parallel) to 90° (perpendicular).
+Запишите силу и момент.|Record the force and the torque.
+Силы не меняются, но при 90° они лежат на одной прямой и только растягивают рамку.|The forces do not change, but at 90° they lie along one line and only stretch the coil.
+Если момент нулевой, сила тоже нулевая // Силы есть, они лишь уравновешены.|If the torque is zero, the force is zero // The forces exist; they just balance.
+Число витков|Number of turns
+Почему в чувствительном приборе провод тонкий и витков много?|Why does a sensitive meter have thin wire and many turns?
+Если витков в 5 раз больше, сила...|If there are 5 times more turns, the force...
+Оставьте ток 0,1 А, увеличьте число витков с 20 до 100.|Keep the current at 0.1 A and increase the turns from 20 to 100.
+Запишите силу.|Record the force.
+Много витков дают заметную силу и при малом токе — прибор чувствителен.|Many turns give a noticeable force even at a small current, so the meter is sensitive.
+Больше витков — больше ток // Ток определяет цепь. Витки увеличивают силу.|More turns mean more current // The circuit sets the current. The turns increase the force.
+#5.7
+Почему заряженные частицы от Солнца не падают прямо на Землю, а уходят к полюсам?|Why do charged particles from the Sun not fall straight to Earth but veer to the poles?
+рассчитываю силу Лоренца по $F = q·v·B$|calculate the Lorentz force from $F = q·v·B$
+нахожу направление силы для положительной и отрицательной частицы|find the force direction for positive and negative particles
+объясняю, почему частица движется по окружности|explain why a particle moves in a circle
+Скорость|Speed
+Движется ли быстрая частица по меньшей окружности?|Does a faster particle move in a smaller circle?
+Если скорость увеличить в 2 раза, сила...|If the speed doubles, the force...
+Протон, B = 50 мТл. Увеличьте скорость с 2 до 4 Мм/с.|Proton, B = 50 mT. Raise the speed from 2 to 4 Mm/s.
+Запишите силу и радиус окружности.|Record the force and the radius.
+Сила растёт, но быструю частицу труднее повернуть. В итоге радиус тоже растёт пропорционально скорости.|The force grows, but a fast particle is harder to turn. As a result the radius also grows in proportion to the speed.
+Сила больше, значит, окружность меньше // Радиус растёт вместе со скоростью.|The force is greater, so the circle is smaller // The radius grows with the speed.
+Поле|Field
+Что нужно, чтобы удержать частицу на окружности в ускорителе?|What keeps a particle on a circle in an accelerator?
+Если поле усилить в 2 раза, радиус... // уменьшится в 2 раза // увеличится в 2 раза // _|If the field is twice as strong, the radius... // halves // doubles // _
+Оставьте скорость 2 Мм/с, увеличьте B с 50 до 200 мТл.|Keep the speed at 2 Mm/s and raise B from 50 to 200 mT.
+Запишите силу и радиус.|Record the force and the radius.
+Чем больше сила, тем сильнее искривляется путь. Радиус обратно пропорционален полю.|The greater the force, the more the path bends. The radius is inversely proportional to the field.
+Сильное поле разгоняет частицу // Сила перпендикулярна скорости и работы не совершает. Для разгона нужно электрическое поле.|A strong field speeds the particle up // The force is perpendicular to the velocity and does no work. Speeding up needs an electric field.
+Знак|Sign
+Повернут ли протон и электрон в одну сторону при одинаковом полёте?|Do a proton and an electron flying alike turn the same way?
+Отрицательная частица по сравнению с положительной... // повернёт туда же // повернёт в обратную сторону // не повернёт|A negative particle, compared with a positive one,... // turns the same way // turns the opposite way // does not turn
+Замените протон электроном.|Change the particle from proton to electron.
+Сравните направление поворота и радиус.|Compare the direction of turning and the radius.
+Знак заряда меняет направление силы. Электрон очень лёгкий, поэтому его окружность намного меньше.|The sign of the charge reverses the force. The electron is very light, so its circle is much smaller.
+На электрон действует меньшая сила, чем на протон // Заряды равны по модулю, равны и силы. Радиус мал из-за малой массы.|The force on an electron is smaller than on a proton // The charges are equal in size, so the forces are too. The radius is small because the mass is small.
+#5.8
+Кран поднял тонну железа и мгновенно отпустил. Смог бы так постоянный магнит?|A crane lifted a tonne of iron and dropped it in an instant. Could a permanent magnet do that?
+называю три преимущества электромагнита|state three advantages of an electromagnet
+проверяю на опыте способы изменить его силу|test ways of changing its strength by experiment
+объясняю работу реле по шагам|explain step by step how a relay works
+Витки|Turns
+Поднимет ли гвоздь больше скрепок, если намотать больше провода?|Does a nail lift more clips if more wire is wound on it?
+Если витков в 2 раза больше (ток тот же), число скрепок...|If the turns double (same current), the number of clips...
+Оставьте ток 1 А, увеличьте число витков с 20 до 60.|Keep the current at 1 A and increase the turns from 20 to 60.
+Запишите число поднятых скрепок.|Record the number of clips lifted.
+Каждый виток добавляет вклад в поле. Когда витков очень много, железо насыщается и рост замедляется.|Every turn adds to the field. With very many turns the iron saturates and the growth slows.
+Если провод длиннее, ток не меняется // При той же батарее у длинного провода больше сопротивление и меньше ток. Поэтому лишний провод не отрезают.|A longer wire does not change the current // With the same battery a longer wire has more resistance and less current. That is why spare wire is not cut off.
+Ток|Current
+Как кран сбрасывает груз в нужном месте?|How does a crane drop its load exactly where needed?
+Если ток падает до нуля, электромагнит с сердечником из мягкого железа... // удерживает груз // отпускает груз // усиливается|If the current drops to zero, an electromagnet with a soft iron core... // keeps holding the load // releases the load // gets stronger
+Оставьте 40 витков, увеличьте ток с 0 до 2 А, затем верните 0.|Keep 40 turns, raise the current from 0 to 2 A, then return it to 0.
+Запишите число скрепок и состояние при отключённом токе.|Record the number of clips and what happens with the current off.
+Поле создаёт ток. Когда он исчезает, домены мягкого железа теряют порядок.|The current makes the field. When it stops, the domains in soft iron lose their order.
+Электромагнит работает и после отключения тока // Остаточная намагниченность заметна только у стального сердечника.|An electromagnet still works after the current is off // Residual magnetism is noticeable only in a steel core.
+Сердечник и реле|Core and relay
+А если убрать сердечник?|What if the core is removed?
+Если вставить железный сердечник, сила... // сильно увеличится // _ // _|If an iron core is inserted, the force... // increases greatly // _ // _
+Переключите сердечник с «нет» на «железо» и следите за реле.|Change the core from “none” to “iron” and watch the relay.
+Запишите, при каких условиях реле замыкается.|Record the conditions under which the relay closes.
+Домены железа выстраиваются и усиливают поле в сотни раз. При достаточной силе якорь притягивается и цепь двигателя замыкается.|The iron domains line up and strengthen the field hundreds of times. With enough force the armature is pulled in and the motor circuit closes.
+Две цепи реле соединены друг с другом // Они раздельны. Связывает их магнитная сила.|The two circuits of a relay are connected // They are separate. The magnetic force links them.
+#5.9
+Рамка с током останавливается через четверть оборота, а двигатель делает тысячи оборотов. В чём секрет?|A current-carrying coil stops after a quarter turn, but a motor makes thousands of turns. What is the secret?
+объясняю назначение коллектора|explain what the commutator does
+рассчитываю полезную работу и КПД двигателя|calculate a motor’s useful work and efficiency
+сравниваю электродвигатель и двигатель внутреннего сгорания|compare electric and internal combustion engines
+Без коллектора и с ним|Without and with a commutator
+Что будет с двигателем, если убрать коллектор?|What does a motor do if the commutator is removed?
+Рамка без коллектора... // вращается быстро // останавливается в равновесии // вращается обратно|A coil without a commutator... // spins fast // stops at equilibrium // spins backwards
+Посмотрите без коллектора, затем поставьте его.|Watch without the commutator, then fit it.
+Опишите движение рамки в двух состояниях.|Describe the coil’s motion in both states.
+Без коллектора силы возвращают рамку к равновесию. Коллектор каждые пол-оборота меняет направление тока и вращает её в одну сторону.|Without a commutator the forces return the coil to equilibrium. The commutator reverses the current every half turn and keeps it turning one way.
+Рамка продолжит вращаться по инерции // Инерция проведёт её через равновесие, но если ток не сменится, сила вернёт её назад.|The coil keeps turning by inertia // Inertia carries it past equilibrium, but unless the current reverses the force pulls it back.
+Мощность|Power
+Почему при большей нагрузке двигатель берёт больший ток?|Why does a motor draw more current under a heavier load?
+Если ток увеличить в 2 раза, потребляемая мощность...|If the current doubles, the input power...
+U = 12 В. Увеличьте ток с 1 до 3 А.|U = 12 V. Raise the current from 1 to 3 A.
+Запишите потребляемую и полезную мощность.|Record the input and useful power.
+$P = I·U$. В модели КПД принят 80%, полезная мощность составляет эту долю.|$P = I·U$. The model takes the efficiency as 80%, so the useful power is that share.
+Двигатель превращает в движение всю энергию // Часть превращается в тепло в обмотке и при трении.|A motor turns all its energy into motion // Part becomes heat in the winding and through friction.
+Частота вращения|Rotation speed
+Как меняют скорость вентилятора?|How is the speed of a fan changed?
+Если повысить напряжение, вращение... // ускорится // замедлится // остановится|If the voltage is raised, the rotation... // speeds up // slows down // stops
+Сохраните ток, увеличьте напряжение с 3 до 12 В.|Keep the current and raise the voltage from 3 to 12 V.
+Запишите частоту вращения и мощность.|Record the rotation speed and the power.
+При большем напряжении двигатель получает больше энергии за единицу времени.|At a higher voltage the motor receives more energy per unit time.
+Если батарею подключить наоборот, двигатель сломается // Коллекторный двигатель постоянного тока просто вращается в обратную сторону.|If the battery is reversed, the motor breaks // A DC motor with a commutator simply turns the other way.

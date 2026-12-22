@@ -1,0 +1,288 @@
+#2.1
+Стоит нажать выключатель, и лампа сразу загорается. Неужели электроны бегут так быстро?|Press a switch and the lamp lights at once. Do electrons really run that fast?
+называю два условия возникновения электрического тока|state the two conditions for an electric current
+различаю беспорядочное и упорядоченное движение|tell random motion from ordered motion
+показываю на примерах тепловое, химическое и магнитное действие тока|give examples of the heating, chemical and magnetic effects of current
+Поле есть и поля нет|Field on and field off
+Провод лежит на столе. Электроны движутся, но тока нет. Почему?|A wire lies on a table. Its electrons are moving, but there is no current. Why?
+Когда включают поле, электроны... // впервые начинают двигаться // к беспорядочному движению добавляется общий дрейф // останавливаются|When the field is switched on, the electrons... // start moving for the first time // add an overall drift to their random motion // stop
+Наблюдайте при выключенном поле, затем включите его.|Watch with the field off, then switch it on.
+Запишите, когда появляется дрейф в одну сторону.|Record when a drift in one direction appears.
+При беспорядочном движении через сечение в обе стороны проходит поровну частиц, поток равен нулю. Поле слегка сдвигает все в одну сторону, и возникает ток.|In random motion equal numbers cross the section both ways, so the flow is zero. The field nudges them all one way and a current appears.
+Если тока нет, электроны неподвижны // Они всегда движутся беспорядочно, нет лишь общего дрейфа.|With no current the electrons stand still // They always move at random; there is just no overall drift.
+Сила тока больше|A larger current
+Чем отличаются большой и малый ток: числом электронов или их скоростью?|Do large and small currents differ in the number of electrons or in their speed?
+Если в одном проводе ток увеличить в 2 раза, средняя скорость дрейфа электронов...|If the current in a wire doubles, the average drift speed of the electrons...
+Включите поле и увеличьте ток с 0,5 до 2 А.|Switch on the field and raise the current from 0.5 to 2 A.
+Запишите скорость дрейфа и число электронов, прошедших через сечение.|Record the drift speed and the number of electrons passing the section.
+Число свободных электронов зависит от вещества провода и не меняется. Чтобы проходил больший заряд, они должны дрейфовать быстрее.|The number of free electrons depends on the material and does not change. To carry more charge they must drift faster.
+Когда ток растёт, в проводе появляются новые электроны // Число электронов прежнее, быстрее становится дрейф.|When the current grows, new electrons appear in the wire // The number of electrons is the same; they drift faster.
+Направления|Directions
+На схеме ток идёт от «+» к «–». А электроны?|In a diagram current goes from “+” to “–”. Do electrons do the same?
+Дрейф электронов в металле по отношению к направлению тока... // совпадает // противоположен // перпендикулярен|In a metal the electron drift, relative to the current direction, is... // the same // opposite // perpendicular
+Включите поле и следите за жёлтой (ток) и синей (электроны) стрелками.|Switch on the field and watch the yellow (current) and blue (electron) arrows.
+Начертите направления обеих стрелок.|Draw the directions of both arrows.
+За направление тока принято движение положительных частиц. Электрон отрицателен, поэтому дрейфует в обратную сторону.|Current direction is defined by the motion of positive particles. The electron is negative, so it drifts the opposite way.
+Направление тока неверное, его надо исправить // Это соглашение, расчётам оно не мешает.|The current direction is wrong and should be corrected // It is a convention and does not affect calculations.
+#2.2
+В фонаре исправны и батарея, и лампочка. Почему он всё же может не гореть?|A torch has a good battery and a good lamp. Why might it still not light?
+объясняю превращения энергии в источнике тока|explain the energy changes in a current source
+читаю и черчу схемы электрических цепей|read and draw circuit diagrams
+нахожу обрыв и короткое замыкание в цепи|find a break and a short circuit
+Замкнутая и разомкнутая цепь|Closed and open circuit
+Ключ «открыт» — значит, ток идёт?|Does an “open” switch mean that current flows?
+Если ключ разомкнут, лампочка... // _ // _ // горит тускло|If the switch is open, the lamp... // _ // _ // is dim
+Без неисправности сначала оставьте ключ разомкнутым, затем замкните.|With no fault, first leave the switch open, then close it.
+Опишите поведение лампочки и частиц в двух состояниях.|Describe the lamp and the particles in both states.
+Разомкнутый ключ разрывает цепь. Току нужен непрерывный путь от одного полюса источника к другому.|An open switch breaks the circuit. Current needs an unbroken path from one terminal of the source to the other.
+Лампочку может зажечь и один провод // Нужен замкнутый путь: ток выходит из «+» и возвращается к «–».|One wire is enough to light the lamp // A closed path is needed: current leaves “+” and returns to “–”.
+Ищем неисправность|Finding the fault
+Ключ замкнут, лампа не горит. С чего начнёт мастер?|The switch is closed but the lamp is off. Where does the electrician start?
+Если провод оборван, ток в цепи... // уменьшится вдвое // равен нулю // _|If a wire is broken, the current in the circuit... // halves // is zero // _
+В списке «Неисправность» выберите обрыв провода, затем короткое замыкание.|In the “Fault” list choose a broken wire, then a short circuit.
+Запишите, что происходит с лампочкой и батареей в каждом случае.|Record what happens to the lamp and the battery in each case.
+При обрыве тока нет. При коротком замыкании ток идёт в обход лампочки и становится очень большим.|With a break there is no current. In a short circuit the current bypasses the lamp and becomes very large.
+Если лампочка не горит, тока точно нет // При коротком замыкании лампочка не горит, но через батарею идёт большой ток.|If the lamp is off, there is certainly no current // In a short circuit the lamp is off, but a large current flows from the battery.
+Число элементов|Number of cells
+Что изменится, если добавить в фонарь второй элемент?|What changes if a second cell is added to the torch?
+Если последовательных элементов больше, лампочка... // _ // горит тусклее // _|With more cells in series, the lamp... // _ // is dimmer // _
+Увеличьте число элементов с 1 до 3.|Increase the number of cells from 1 to 3.
+Запишите напряжение батареи и яркость лампочки.|Record the battery voltage and the lamp brightness.
+Напряжения последовательных элементов складываются: $U = n·1,5 V$. Ток тоже растёт.|The voltages of cells in series add up: $U = n·1,5 V$. The current rises too.
+Можно ставить сколько угодно элементов // При слишком большом токе лампочка перегорит.|You can add as many cells as you like // Too large a current burns out the lamp.
+#2.3
+Пальчиковая батарейка — 1,5 В, розетка — 220 В. Что эти числа говорят об одном кулоне?|An AA cell is 1.5 V, a socket 220 V. What do these numbers say about one coulomb?
+объясняю напряжение через работу и заряд|explain voltage using work and charge
+применяю формулу $U = A/q$ в трёх видах|use $U = A/q$ in its three forms
+правильно включаю вольтметр и снимаю показания|connect a voltmeter correctly and read it
+Добавляем элементы|Adding cells
+Зачем игрушке четыре батарейки?|Why does a toy need four batteries?
+Если число элементов увеличить в 2 раза, напряжение...|If the number of cells doubles, the voltage...
+Перевёрнутых элементов 0. Увеличьте число элементов с 1 до 6.|Keep reversed cells at 0. Increase the number of cells from 1 to 6.
+Запишите показания вольтметра в таблицу.|Record the voltmeter readings in a table.
+Каждый элемент добавляет каждому кулону 1,5 Дж. В итоге $U = 1,5·n$.|Each cell gives every coulomb another 1.5 J. The result is $U = 1,5·n$.
+Чем больше батарейка, тем больше её напряжение // Маленький и большой элементы одного типа дают 1,5 В. Большой отдаёт больший заряд.|The bigger the battery, the higher its voltage // Small and large cells of one type both give 1.5 V. The large one supplies more charge.
+Перевёрнутый элемент|A reversed cell
+Одну батарейку вставили наоборот. Игрушка совсем остановится?|One battery is put in backwards. Does the toy stop completely?
+Если из 5 элементов один перевёрнут, напряжение...|If one of 5 cells is reversed, the voltage is...
+При 5 элементах установите число перевёрнутых 0, 1, 2.|With 5 cells, set the number reversed to 0, 1 and 2.
+Каждый раз снимайте показание вольтметра.|Read the voltmeter each time.
+Перевёрнутый элемент не только не даёт свои 1,5 В, но и вычитает ещё 1,5 В: $4·1,5 – 1,5 = 4,5 V$.|A reversed cell not only fails to add its 1.5 V but cancels another 1.5 V: $4·1,5 – 1,5 = 4,5 V$.
+Перевёрнутый элемент просто не работает // Он действует против остальных, напряжение уменьшается на 3 В.|A reversed cell simply does nothing // It works against the others, so the voltage falls by 3 V.
+Напряжение и работа|Voltage and work
+Если через батарею 6 В пройдёт больший заряд, вырастет ли напряжение?|If more charge passes from a 6 V battery, does the voltage rise?
+Если прошедший заряд увеличить в 2 раза, работа...|If the charge passed doubles, the work...
+Сохраните число элементов, увеличьте заряд с 10 до 40 Кл.|Keep the number of cells and raise the charge from 10 to 40 C.
+Запишите работу и напряжение, найдите отношение $A/q$.|Record the work and voltage and find the ratio $A/q$.
+Работа растёт по $A = q·U$, а $A/q$ не меняется. Напряжение и есть это отношение.|The work grows as $A = q·U$, while $A/q$ stays constant. Voltage is exactly this ratio.
+Если напряжение большое, энергия тоже обязательно большая // Энергия зависит и от прошедшего заряда.|A high voltage always means a lot of energy // Energy also depends on the charge passed.
+#2.4
+Почему на аккумуляторе телефона пишут «мА·ч»? Это ток или заряд?|Why is “mA·h” written on a phone battery? Is it current or charge?
+рассчитываю силу тока по формуле $I = q/t$|calculate current from $I = q/t$
+перевожу мА·ч в кулоны|convert mA·h to coulombs
+обосновываю правильное включение амперметра|explain how to connect an ammeter correctly
+Ток больше|A larger current
+Одинаково ли воды проходит за минуту по узкому и широкому арыку? А заряда?|Does the same water pass per minute in a narrow and a wide ditch? What about charge?
+Если за то же время ток в 2 раза больше, прошедший заряд...|If the current doubles for the same time, the charge passed...
+Оставьте время 60 с, установите ток 0,5, 1 и 2 А.|Keep the time at 60 s and set the current to 0.5, 1 and 2 A.
+Запишите заряд и число электронов через сечение.|Record the charge and the number of electrons through the section.
+$q = I·t$: при постоянном времени заряд прямо пропорционален току.|$q = I·t$: for a fixed time, charge is directly proportional to current.
+Сила тока показывает весь заряд в проводе // Она показывает заряд, проходящий через сечение за одну секунду.|Current shows all the charge in the wire // It shows the charge passing the cross-section in one second.
+Время больше|A longer time
+Если лампа горит дольше, растёт ли сила тока?|If the lamp is on longer, does the current increase?
+Если время увеличить в 2 раза, сила тока...|If the time doubles, the current...
+Оставьте ток 1 А, увеличьте время с 30 до 120 с.|Keep the current at 1 A and increase the time from 30 to 120 s.
+Запишите заряд и отношение $q/t$.|Record the charge and the ratio $q/t$.
+Заряд растёт со временем, а отношение остаётся 1 А. График *q–t* — прямая, её наклон равен силе тока.|Charge grows with time while the ratio stays 1 A. The *q–t* graph is a straight line whose slope equals the current.
+Время можно подставлять и в минутах // Ампер определён через секунду: 1 минуту записывают как 60 с.|Time may be used in minutes // The ampere is defined with the second: write 1 minute as 60 s.
+Место амперметра|Position of the ammeter
+Различается ли ток до и после лампочки?|Does the current differ before and after the lamp?
+Амперметр после лампочки... // показывает меньше // показывает столько же // показывает больше|The ammeter after the lamp... // reads less // reads the same // reads more
+Следите за двумя амперметрами модели, меняя ток.|Watch the two ammeters in the model while changing the current.
+Запишите оба показания рядом.|Record both readings side by side.
+Заряд нигде не накапливается. Во всех местах неразветвлённой цепи ток одинаков.|Charge does not pile up anywhere. In an unbranched circuit the current is the same everywhere.
+Лампочка расходует часть тока // Расходуется энергия, поток заряда не уменьшается.|The lamp uses up part of the current // Energy is used; the flow of charge does not decrease.
+#2.5
+Почему длинный удлинитель греется, а толстый провод остаётся холодным?|Why does a long extension lead get warm while a thick wire stays cool?
+объясняю, как сопротивление зависит от длины, сечения и вещества|explain how resistance depends on length, cross-section and material
+рассчитываю по формуле $R = ρ·l/S$|calculate with $R = ρ·l/S$
+выбираю материал провода по таблице|choose a wire material from a table
+Длина|Length
+Как изменится сопротивление, если удлинитель взять вдвое длиннее?|How does the resistance change if the extension lead is twice as long?
+Если длину увеличить в 2 раза, R...|If the length doubles, R...
+Сохраните материал и сечение, установите длину 2, 4 и 8 м.|Keep the material and cross-section; set the length to 2, 4 and 8 m.
+Запишите значения R и найдите отношение $R/l$.|Record R and find the ratio $R/l$.
+В длинном проводе электроны встречают больше ионов. Отношение $R/l$ не меняется.|In a long wire the electrons meet more ions. The ratio $R/l$ does not change.
+Длина провода не важна, это же металл // Сопротивление медного провода 200 м в 100 раз больше, чем 2 м.|The length does not matter, it is metal anyway // A 200 m copper wire has 100 times the resistance of a 2 m one.
+Толщина|Thickness
+Почему провод утюга толще провода телефона?|Why is an iron’s cable thicker than a phone cable?
+Если площадь сечения увеличить в 3 раза, R...|If the cross-section is 3 times larger, R...
+Оставьте длину 5 м, увеличьте сечение с 0,2 до 0,6 мм².|Keep the length at 5 m and increase the cross-section from 0.2 to 0.6 mm².
+Запишите R и произведение $R·S$.|Record R and the product $R·S$.
+В толстом проводе путь для электронов шире. Сопротивление обратно пропорционально площади.|A thick wire gives electrons a wider path. Resistance is inversely proportional to the area.
+Если диаметр увеличить в 2 раза, R уменьшится в 2 раза // Площадь вырастет в $2^2 = 4$ раза, и R уменьшится в 4 раза.|If the diameter doubles, R halves // The area grows $2^2 = 4$ times, so R falls 4 times.
+Вещество|Material
+Можно ли сделать спираль нагревателя из меди?|Can a heater coil be made of copper?
+У какого провода при одинаковых размерах сопротивление наибольшее?|For the same size, which wire has the greatest resistance?
+Сохраните размеры, меняйте вещество от меди до нихрома.|Keep the size and change the material from copper to nichrome.
+Запишите R для каждого вещества и расположите по возрастанию.|Record R for each material and put them in increasing order.
+Удельное сопротивление нихрома примерно в 65 раз больше, чем у меди, поэтому он сильно нагревается.|Nichrome’s resistivity is about 65 times that of copper, so it heats strongly.
+Вещество с большим сопротивлением — плохое // Зависит от цели: для проводов нужна медь, для нагревателя — нихром.|A material with high resistance is a bad one // It depends on the purpose: copper for wires, nichrome for heaters.
+#2.6
+В кинотеатре свет гаснет плавно. Какой прибор это делает?|Cinema lights fade slowly. Which device does this?
+различаю резистор, реостат и потенциометр по назначению|tell a resistor, rheostat and potentiometer apart by purpose
+нахожу сопротивление включённой части реостата|find the resistance of the part of a rheostat in circuit
+читаю схемы регулирования тока и напряжения|read circuits that control current and voltage
+Ползунок и ток|Slider and current
+Почему при движении ползунка лампа светит ярче или тусклее?|Why does the lamp get brighter or dimmer when the slider moves?
+Если включённая часть короче, сила тока...|If the part in circuit is shorter, the current...
+В режиме реостата передвиньте ползунок со 100% до 0%.|In rheostat mode move the slider from 100% to 0%.
+Запишите включённое сопротивление, ток и яркость.|Record the resistance in circuit, the current and the brightness.
+Если включённый провод короче, сопротивление меньше, а ток больше.|A shorter wire in circuit means less resistance and more current.
+Если ползунок двигать вправо, сопротивление всегда растёт // Важна длина части, по которой идёт ток. Если подключить с другой стороны, всё будет наоборот.|Moving the slider right always increases the resistance // What matters is the length carrying current. Connect the other end and the result is reversed.
+Потенциометр|Potentiometer
+Можно ли взять только часть напряжения?|Can you take only part of the voltage?
+Если ползунок посередине, сколько снимают из 12 В?|With the slider in the middle, how much of 12 V is taken?
+Перейдите в режим потенциометра, поставьте ползунок на 25, 50 и 100%.|Switch to potentiometer mode and set the slider to 25, 50 and 100%.
+Снимите выходное напряжение по вольтметру.|Read the output voltage from the voltmeter.
+Напряжение равномерно распределено вдоль провода. Чем дальше ползунок от нижнего конца, тем большую часть снимают.|The voltage is spread evenly along the wire. The farther the slider is from the lower end, the larger the part taken.
+Потенциометр повышает напряжение // Он не может дать больше, чем источник, только часть.|A potentiometer raises the voltage // It cannot give more than the source, only a part of it.
+Какой режим нужен|Which mode to use
+Меняется ли назначение прибора, если включить его двумя способами?|Does a device’s job change if it is connected in two ways?
+Что удобнее, чтобы зажигать лампочку от нуля? // реостат // потенциометр // обычный резистор|Which is best for bringing a lamp up from zero? // rheostat // potentiometer // an ordinary resistor
+В обоих режимах переведите ползунок на 0% и 100%.|In both modes take the slider to 0% and 100%.
+Запишите, в каком режиме напряжение падает до нуля.|Record in which mode the voltage drops to zero.
+Реостат уменьшает ток, но не до нуля. Потенциометр даёт напряжение от 0 до полного.|A rheostat reduces the current but not to zero. A potentiometer gives any voltage from 0 to the full value.
+Плавно регулировать можно и резистором // Сопротивление резистора постоянно, для регулирования нужен реостат или потенциометр.|A resistor can also give smooth control // A resistor has a fixed resistance; control needs a rheostat or potentiometer.
+#2.7
+=22
+#2.8
+Почему в старой гирлянде гаснут все лампочки, если перегорела одна?|Why do all the lamps in an old string of lights go out when one burns out?
+нахожу ток, напряжение и сопротивление последовательной цепи|find the current, voltage and resistance of a series circuit
+объясняю, что на большем сопротивлении большее напряжение|explain that a greater resistance takes a greater voltage
+выбираю резистор для защиты потребителя|choose a resistor to protect a load
+Ток везде одинаков|The current is the same everywhere
+Уменьшается ли ток после первого резистора?|Does the current drop after the first resistor?
+Ток во втором резисторе по сравнению с первым... // меньше // такой же // больше|The current in the second resistor compared with the first is... // smaller // equal // larger
+Увеличьте $R_1$ с 4 до 16 Ом.|Increase $R_1$ from 4 to 16 Ω.
+Запишите ток и показания обоих вольтметров.|Record the current and both voltmeter readings.
+Заряд в цепи не накапливается, значит, ток одинаков. Если $R_1$ растёт, общее сопротивление увеличивается и ток уменьшается сразу везде.|Charge does not build up, so the current is the same. When $R_1$ grows, the total resistance rises and the current falls everywhere together.
+Часть тока остаётся в первом резисторе // Уменьшается энергия, а не ток.|Part of the current stays in the first resistor // What decreases is energy, not current.
+Как делится напряжение|How the voltage divides
+Делится ли 12 В поровну между двумя резисторами?|Is 12 V shared equally between two resistors?
+Если $R_2 = 2R_1$, то $U_2$... // равно $U_1$ // в 2 раза больше $U_1$ // в 2 раза меньше $U_1$|If $R_2 = 2R_1$, then $U_2$ is... // equal to $U_1$ // twice $U_1$ // half of $U_1$
+Оставьте $R_1 = 4 Ω$, установите $R_2$ 4, 8 и 20 Ом.|Keep $R_1 = 4 Ω$ and set $R_2$ to 4, 8 and 20 Ω.
+Запишите $U_1$, $U_2$ и их сумму.|Record $U_1$, $U_2$ and their sum.
+Ток одинаков, $U = I·R$. Поэтому напряжения делятся в отношении сопротивлений, сумма всегда 12 В.|The current is the same and $U = I·R$, so the voltages divide in the ratio of the resistances. The sum is always 12 V.
+Резистор ближе к источнику получает большее напряжение // Важно не место, а сопротивление.|The resistor nearer the source gets more voltage // Its resistance matters, not its position.
+Защитный резистор|A protective resistor
+Можно ли включить лампочку на 2,5 В в батарею 6 В?|Can a 2.5 V lamp be connected to a 6 V battery?
+Если последовательное сопротивление растёт, напряжение на лампочке...|If the series resistance grows, the lamp voltage...
+$R_1$ (лампочка) 10 Ом. Увеличивайте $R_2$, пока на лампочке не останется 2,5 В.|$R_1$ (the lamp) is 10 Ω. Increase $R_2$ until 2.5 V is left on the lamp.
+Запишите нужное значение $R_2$.|Record the value of $R_2$ needed.
+На лампочке 2,5 В и 0,25 А. Остальные 3,5 В — на резисторе: $R_2 = 3,5/0,25 = 14 Ω$.|The lamp has 2.5 V and 0.25 A. The other 3.5 V is across the resistor: $R_2 = 3,5/0,25 = 14 Ω$.
+Если резистор стоит после лампочки, он не защищает // Ток одинаков, поэтому до или после — неважно.|A resistor placed after the lamp does not protect it // The current is the same, so before or after makes no difference.
+#2.9
+На кухне чайник выключился, а холодильник работает. Как соединены приборы?|The kettle switches off but the fridge keeps running. How are the appliances connected?
+рассчитываю токи в параллельных ветвях|calculate the currents in parallel branches
+объясняю, что общее сопротивление меньше наименьшего|explain that the total resistance is less than the smallest one
+оцениваю опасность перегрузки|judge the danger of overload
+Ветви независимы|Branches are independent
+Если одна ветвь разомкнута, изменится ли лампа в другой?|If one branch is opened, does the lamp in the other change?
+При отключении $R_2$ ток в $R_1$...|When $R_2$ is disconnected, the current in $R_1$...
+Размыкайте и замыкайте ключ $R_2$.|Open and close the switch of $R_2$.
+Запишите показания трёх амперметров в двух состояниях.|Record all three ammeters in both states.
+Напряжение на $R_1$ прежнее, значит, и ток не меняется. Уменьшается только общий ток.|The voltage across $R_1$ is unchanged, so its current is too. Only the total current falls.
+Если одна ветвь разомкнута, её ток переходит в другую // Ток каждой ветви определяется отношением $U/R$.|If one branch opens, its current moves to the other // Each branch current is set by $U/R$.
+Общее сопротивление|Total resistance
+Мы добавили ещё одно сопротивление, а общее уменьшилось. Как так?|We added another resistor and the total resistance fell. How?
+Если 6 Ом и 12 Ом соединить параллельно, общее сопротивление... // 18 Ом // 9 Ом // меньше 6 Ом|If 6 Ω and 12 Ω are in parallel, the total resistance is... // 18 Ω // 9 Ω // less than 6 Ω
+Оставьте $R_1 = 6 Ω$, установите $R_2$ 6, 12 и 24 Ом.|Keep $R_1 = 6 Ω$ and set $R_2$ to 6, 12 and 24 Ω.
+Каждый раз сравнивайте общее сопротивление с $R_1$.|Compare the total resistance with $R_1$ each time.
+Каждая ветвь — дополнительный путь для тока. Общий ток больше, чем через один $R_1$, значит, сопротивление меньше.|Each branch is an extra path for current. The total current exceeds that through $R_1$ alone, so the resistance is smaller.
+Общее сопротивление равно среднему // Для 6 и 12 Ом получается 4 Ом, а не среднее 9 Ом.|The total resistance equals the average // For 6 and 12 Ω it is 4 Ω, not the average 9 Ω.
+Нагрузка растёт|Increasing the load
+Почему греется удлинитель, если включить в него много приборов?|Why does an extension lead heat up with many appliances?
+Если сопротивление ветвей уменьшается, общий ток...|If the branch resistances decrease, the total current...
+Сохраните напряжение, уменьшите $R_1$ и $R_2$ с 12 до 3 Ом.|Keep the voltage and reduce $R_1$ and $R_2$ from 12 to 3 Ω.
+Запишите общий ток и наибольший ток ветви.|Record the total current and the largest branch current.
+Каждый мощный прибор — это малое сопротивление. Токи складываются, и общий провод перегружается.|Every powerful appliance is a small resistance. The currents add up and overload the common wire.
+Чем больше приборов, тем меньше напряжение на каждом // При параллельном соединении напряжение почти не меняется, растёт общий ток.|With more appliances each gets less voltage // In parallel the voltage hardly changes; the total current rises.
+#2.10
+Автомат в доме включён последовательно со всеми приборами, а приборы — параллельно. Как рассчитать такую цепь?|The home breaker is in series with all appliances, which are in parallel. How do we calculate such a circuit?
+упрощаю смешанную цепь шаг за шагом|simplify a combined circuit step by step
+нахожу ток и напряжение каждого резистора|find the current and voltage of each resistor
+собираю нужное сопротивление из данных резисторов|build a required resistance from given resistors
+Заменяем группу|Replacing the group
+Можно ли сразу сложить три резистора?|Can we simply add up three resistors at once?
+Чему равна параллельная группа 20 Ом и 5 Ом?|What is a parallel group of 20 Ω and 5 Ω equal to?
+Оставьте $R_1 = 5 Ω$ и сначала рассмотрите $R_2 = 20$, $R_3 = 5 Ω$.|Keep $R_1 = 5 Ω$ and first look at $R_2 = 20$, $R_3 = 5 Ω$.
+Запишите сопротивление группы и общее сопротивление.|Record the group resistance and the total resistance.
+Группа $20·5/25 = 4 Ω$, последовательно с ней 5 Ом: всего 9 Ом.|The group is $20·5/25 = 4 Ω$, in series with 5 Ω: 9 Ω in total.
+Сначала складывают последовательные $R_1$ и $R_2$ // После $R_1$ ток разветвляется. Сначала заменяют параллельную группу.|First add $R_1$ and $R_2$ in series // The current splits after $R_1$. Replace the parallel group first.
+Разделение токов|How the currents split
+Если общий ток 2 А, какой он в ветвях?|If the total current is 2 A, what is it in the branches?
+Через ветвь с большим сопротивлением... // идёт больший ток // идёт меньший ток // идёт такой же ток|Through the branch with greater resistance... // a larger current flows // a smaller current flows // the same current flows
+Увеличьте напряжение с 9 до 18 В.|Raise the voltage from 9 to 18 V.
+Запишите общий ток, $I_2$ и $I_3$.|Record the total current, $I_2$ and $I_3$.
+Напряжение на группе одинаково: 8 В. В ветвях $8/20 = 0,4 A$ и $8/5 = 1,6 A$, всего 2 А.|The group has the same voltage, 8 V. The branches carry $8/20 = 0,4 A$ and $8/5 = 1,6 A$, 2 A in total.
+Ток делится между ветвями поровну // Только если сопротивления равны.|The current splits equally between branches // Only if the resistances are equal.
+Сколько вариантов из трёх резисторов|How many options from three resistors
+Сколько разных сопротивлений можно получить из трёх резисторов по 6 Ом?|How many different resistances can be made from three 6 Ω resistors?
+Если один последовательно, а два параллельно...|If one is in series and two are in parallel...
+Установите все три сопротивления 6 Ом и снимите результат.|Set all three resistances to 6 Ω and read the result.
+Запишите сопротивление этой схемы, остальные схемы рассчитайте на бумаге.|Record this circuit’s resistance and calculate the other circuits on paper.
+18, 2, 9 и 4 Ом, всего четыре варианта. Схема модели даёт 9 Ом.|18, 2, 9 and 4 Ω: four in total. The circuit in the model gives 9 Ω.
+Из трёх резисторов получается только два сопротивления // Смешанное соединение даёт ещё два варианта.|Three resistors give only two different values // Combined connections add two more options.
+#2.11
+Вспышка фотоаппарата на миг ярко загорается. Где ждала эта энергия?|A camera flash lights brightly for an instant. Where was the energy waiting?
+объясняю, как конденсатор накапливает заряд|explain how a capacitor stores charge
+рассчитываю ёмкость по формуле $C = q/U$|calculate capacitance from $C = q/U$
+называю способы изменить ёмкость плоского конденсатора|state ways to change the capacitance of a parallel-plate capacitor
+Напряжение больше|Higher voltage
+Становится ли конденсатор «больше», если повысить напряжение?|Does a capacitor get “bigger” if the voltage is raised?
+Если U увеличить в 2 раза, ёмкость...|If U doubles, the capacitance...
+Сохраните размеры, увеличьте U с 10 до 40 В.|Keep the dimensions and raise U from 10 to 40 V.
+Запишите q и $q/U$.|Record q and $q/U$.
+Заряд растёт пропорционально напряжению, а отношение не меняется. Ёмкость зависит только от устройства.|The charge grows in proportion to the voltage while the ratio is constant. Capacitance depends only on the construction.
+Ёмкость незаряженного конденсатора равна нулю // Ёмкость — как объём пустого ведра: она есть и без воды.|An uncharged capacitor has zero capacitance // Capacitance is like the volume of a bucket: it exists even without water.
+Зазор меньше|A smaller gap
+Как микросхема «узнаёт», что нажата клавиша?|How does a chip “know” that a key was pressed?
+Если зазор уменьшить в 4 раза, ёмкость...|If the gap is 4 times smaller, the capacitance...
+Сохраните площадь и среду, уменьшите зазор с 2 до 0,5 мм.|Keep the area and medium; reduce the gap from 2 to 0.5 mm.
+Запишите значения ёмкости.|Record the capacitance values.
+Когда обкладки сближаются, противоположные заряды сильнее удерживают друг друга. Ёмкость обратно пропорциональна зазору.|When the plates come closer, opposite charges hold each other more strongly. Capacitance is inversely proportional to the gap.
+При уменьшении зазора обкладки соединятся и ёмкость исчезнет // Их разделяет диэлектрик. Если они коснутся, это уже не конденсатор.|If the gap shrinks, the plates join and the capacitance is lost // A dielectric keeps them apart. If they touch, it is no longer a capacitor.
+Диэлектрик|Dielectric
+Что изменится, если между обкладками вставить стекло?|What changes if glass is put between the plates?
+Если вместо воздуха взять стекло (ε = 7), ёмкость...|If glass (ε = 7) replaces air, the capacitance...
+Замените воздух стеклом, затем увеличьте площадь в 2 раза.|Change the medium from air to glass, then double the area.
+Запишите ёмкость в трёх состояниях.|Record the capacitance in the three states.
+Диэлектрик ослабляет поле, и при том же напряжении помещается больший заряд.|The dielectric weakens the field, so more charge fits at the same voltage.
+Стекло не проводит ток, значит, не годится для конденсатора // Оно и нужно потому, что не проводит: заряды остаются разделёнными.|Glass does not conduct, so it is useless for a capacitor // It is needed precisely because it does not conduct: the charges stay apart.
+#2.12
+На складе только конденсаторы по 6 мкФ, а нам нужно 9 мкФ. Что делать?|The store has only 6 μF capacitors but we need 9 μF. What do we do?
+рассчитываю ёмкость при параллельном и последовательном соединении|calculate capacitance in parallel and in series
+нахожу заряд и напряжение каждого конденсатора|find the charge and voltage of each capacitor
+собираю батарею под заданное требование|build a bank to meet a requirement
+Параллельно|Parallel
+Два ведра рядом вмещают больше. А конденсаторы?|Two buckets side by side hold more. What about capacitors?
+Если соединить 4 мкФ и 8 мкФ параллельно...|If 4 μF and 8 μF are connected in parallel...
+В режиме параллельного соединения увеличьте $C_2$ с 2 до 8 мкФ.|In parallel mode increase $C_2$ from 2 to 8 μF.
+Запишите общую ёмкость и оба заряда.|Record the total capacitance and both charges.
+Напряжение одинаково, заряды складываются: $q = C_1·U + C_2·U$. Значит, складываются и ёмкости.|The voltage is the same and the charges add: $q = C_1·U + C_2·U$. So the capacitances add too.
+При параллельном соединении заряд делится поровну // Только если ёмкости равны. Иначе больший заряд у большей ёмкости.|In parallel the charge is shared equally // Only if the capacitances are equal. Otherwise the larger one takes more charge.
+Последовательно|Series
+Добавили конденсатор, а ёмкость уменьшилась. Почему?|We added a capacitor and the capacitance fell. Why?
+Если соединить 12 мкФ и 6 мкФ последовательно...|If 12 μF and 6 μF are connected in series...
+В режиме последовательного соединения установите $C_1 = 12$, $C_2 = 6 μF$.|In series mode set $C_1 = 12$, $C_2 = 6 μF$.
+Запишите общую ёмкость, заряд, $U_1$ и $U_2$.|Record the total capacitance, the charge, $U_1$ and $U_2$.
+Заряд одинаков: 48 мкКл. Напряжения $48/12 = 4 V$ и $48/6 = 8 V$, всего 12 В.|The charge is the same, 48 μC. The voltages are $48/12 = 4 V$ and $48/6 = 8 V$, 12 V in total.
+На большей ёмкости большее напряжение // Заряд одинаков, $U = q/C$: большее напряжение на меньшей ёмкости.|The larger capacitance has the larger voltage // The charge is the same and $U = q/C$, so the smaller capacitance has the larger voltage.
+Меняем соединение|Changing the connection
+Во сколько раз изменится заряд, если пересоединить два одинаковых конденсатора?|How many times does the charge change if two equal capacitors are reconnected?
+Ёмкость при параллельном соединении по сравнению с последовательным... // в 2 раза больше // в 4 раза больше // такая же|The capacitance in parallel, compared with series, is... // twice as great // 4 times greater // equal
+$C_1 = C_2 = 6 μF$. Переключайте режимы параллельно и последовательно.|$C_1 = C_2 = 6 μF$. Switch between parallel and series modes.
+Запишите общую ёмкость и заряд в двух режимах.|Record the total capacitance and charge in both modes.
+Параллельно $2C$, последовательно $C/2$. Отношение 4.|In parallel $2C$, in series $C/2$. The ratio is 4.
+Способ соединения не влияет на заряд // $q = C·U$: если меняется общая ёмкость, меняется и заряд от источника.|The connection does not affect the charge // $q = C·U$: if the total capacitance changes, so does the charge taken from the source.

@@ -1,0 +1,80 @@
+{#}-qadam|Шаг {#}|Step {#}
+3D model ochilmadi. Sahifani yangilang.|3D-модель не открылась. Обновите страницу.|The 3D model did not open. Reload the page.
+Avval hamma savolga javob bering. Javobsiz: {#} ta.|Сначала ответьте на все вопросы. Без ответа: {#}.|Answer every question first. Unanswered: {#}.
+Brauzer xotirasi yopiq: natijalar faqat shu sahifa ochiq turganda saqlanadi.|Память браузера недоступна: результаты сохраняются, только пока открыта эта страница.|Browser storage is blocked: results are kept only while this page is open.
+Grafik: {*}|График: {*}|Graph: {*}
+Grafik: |График: |Graph: 
+Holat|Состояние|State
+Jihozlar to‘g‘ri tanlandi. Endi jadval bo‘yicha o‘lchang.|Оборудование выбрано верно. Теперь измеряйте по таблице.|Equipment selected correctly. Now measure following the table.
+Natija: {#}/{#}. Birinchi urinish: {#}/{#}.|Результат: {#}/{#}. Первая попытка: {#}/{#}.|Result: {#}/{#}. First attempt: {#}/{#}.
+O‘lchash boshqa natija berdi:|Измерение дало другой результат:|The measurement gave a different result:
+O‘lchash uni tasdiqladi.|Измерение его подтвердило.|The measurement confirmed it.
+Sababingiz:|Ваше обоснование:|Your reason:
+Sizning taxminingiz:|Ваше предположение:|Your prediction:
+Taxmin saqlanmagan. O‘lchash natijasi:|Предположение не сохранено. Результат измерения:|No prediction saved. Measured result:
+To‘g‘ri, bu fikr noto‘g‘ri.|Верно, это утверждение ошибочно.|Correct, this statement is wrong.
+ha|да|yes
+yo‘q|нет|no
+O‘zim bajaraman|Выполняю сам|I do it myself
+Avval o‘z javobingizni yozing, keyin namuna bilan solishtiring.|Сначала запишите свой ответ, затем сравните с образцом.|Write your own answer first, then compare it with the sample.
+Son qiymati to‘g‘ri, ishorasi noto‘g‘ri. Ishora nimani bildirishini o‘ylang.|Числовое значение верное, знак — нет. Подумайте, что означает знак.|The value is right but the sign is wrong. Think about what the sign means.
+Sonni tanib bo‘lmadi. Masalan: <code>{#} A</code> yoki <code>{#}·{#}^{#} J</code>.|Число не распознано. Например: <code>{#} А</code> или <code>{#}·{#}^{#} Дж</code>.|The number was not recognised. For example: <code>{#} A</code> or <code>{#}·{#}^{#} J</code>.
+Birlikdagi harfni aniqlang: <b>{*}</b> yoki <b>{*}</b>? Kichik «m» milli (mingdan bir), katta «M» mega (million) degani.|Уточните букву в единице: <b>{*}</b> или <b>{*}</b>? Строчная «м» — милли (одна тысячная), заглавная «М» — мега (миллион).|Check the letter in the unit: <b>{*}</b> or <b>{*}</b>? Small “m” means milli (one thousandth), capital “M” means mega (a million).
+Son to‘g‘ri, birligi yozilmagan. Javobni birligi bilan yozing.|Число верное, но нет единицы. Запишите ответ с единицей.|The number is right but the unit is missing. Write the answer with its unit.
+Birlikni ham yozing (bu yerda {*} kerak).|Запишите и единицу (здесь нужна величина: {*}).|Write the unit too (this must be a {*}).
+«{*}» birligi tanilmadi. Kutilayotgan kattalik: {*}.|Единица «{*}» не распознана. Ожидаемая величина: {*}.|Unit “{*}” was not recognised. Expected quantity: {*}.
+«{*}» — {*} birligi. Bu yerda {*} kerak.|«{*}» — единица величины: {*}. Здесь нужна величина: {*}.|“{*}” is a unit of {*}. Here a {*} is needed.
+Javob keragidan katta: farq {#} ning darajasicha. Birliklarni o‘tkazishni (mA → A, cm → m, min → s) tekshiring.|Ответ завышен: ошибка в степень числа {#}. Проверьте перевод единиц (мА → А, см → м, мин → с).|The answer is too large by a power of {#}. Check your unit conversions (mA → A, cm → m, min → s).
+Javob keragidan kichik: farq {#} ning darajasicha. Birliklarni o‘tkazishni (mA → A, cm → m, min → s) tekshiring.|Ответ занижен: ошибка в степень числа {#}. Проверьте перевод единиц (мА → А, см → м, мин → с).|The answer is too small by a power of {#}. Check your unit conversions (mA → A, cm → m, min → s).
+Farq {#} marta: vaqtni minut va sekund orasida to‘g‘ri o‘tkazdingizmi?|Ошибка в {#} раз: верно ли вы перевели время между минутами и секундами?|You are out by a factor of {#}: did you convert minutes and seconds correctly?
+Juda yaqin, lekin aniqlik yetarli emas. Oraliq natijalarni erta yaxlitlamang.|Очень близко, но точности не хватает. Не округляйте промежуточные результаты слишком рано.|Very close, but not accurate enough. Do not round intermediate results too early.
+Hozircha noto‘g‘ri. Formulani va berilgan qiymatlarni qayta tekshiring yoki «Yordam» tugmasidan foydalaning.|Пока неверно. Проверьте формулу и данные ещё раз или нажмите «Помощь».|Not correct yet. Check the formula and given values again, or use the “Help” button.
+Bu so‘z mos kelmadi. Tayanch tushunchalarga qarang.|Это слово не подходит. Посмотрите опорные понятия.|That word does not fit. Look at the key ideas.
+Bu variant noto‘g‘ri. Qaysi qonun yoki ta’rif kerakligini o‘ylang.|Этот вариант неверный. Подумайте, какой закон или определение нужны.|That option is wrong. Think about which law or definition applies.
+Variant tanlanmagan.|Вариант не выбран.|No option selected.
+O‘z bahongiz: javob mos.|Ваша оценка: ответ соответствует.|Your assessment: the answer matches.
+O‘z bahongiz: qayta o‘ylab ko‘raman.|Ваша оценка: подумаю ещё.|Your assessment: I will think again.
+Tajribani qaytarib ko‘ring: boshqaruvni ikki xil holatga qo‘yib, ko‘rsatishni solishtiring. Keyin yana javob bering.|Повторите опыт: установите два разных положения и сравните показания. Затем ответьте снова.|Repeat the experiment: set the control to two different positions and compare the readings. Then answer again.
+Taxmin saqlandi. Endi 3D modelda tekshiring: natija «Tushuntir» qadamida solishtiriladi.|Предположение сохранено. Проверьте его на 3D-модели: сравнение будет на шаге «Объясни».|Prediction saved. Now test it with the 3D model; the result is compared in the “Explain” step.
+Jadval to‘g‘ri. Endi bog‘lanishni bir gapda yozing.|Таблица верна. Теперь запишите зависимость одним предложением.|The table is correct. Now describe the relationship in one sentence.
+To‘g‘ri qatorlar: {#}/{#}. Bo‘sh qatorlarni to‘ldiring.|Верных строк: {#}/{#}. Заполните пустые строки.|Correct rows: {#}/{#}. Fill in the empty rows.
+To‘g‘ri qatorlar: {#}/{#}. Xato qatorni modelda qayta o‘lchang.|Верных строк: {#}/{#}. Измерьте ошибочную строку на модели ещё раз.|Correct rows: {#}/{#}. Measure the wrong row again on the model.
+Yangi variant: qator shartlari o‘zgardi. Oldin saqlangan natijalar o‘chmaydi.|Новый вариант: условия строк изменились. Ранее сохранённые результаты не удаляются.|New variant: the row conditions have changed. Earlier saved results are kept.
+O‘z o‘lchashlaringiz bilan qayta hisoblang.|Пересчитайте по своим измерениям.|Recalculate from your own measurements.
+Avval o‘lchash ustunlarini to‘ldiring.|Сначала заполните столбцы измерений.|Fill in the measurement columns first.
+Ko‘rsatishni qayta o‘qing (ruxsat ±{#}).|Снимите показание ещё раз (допуск ±{#}).|Read the instrument again (tolerance ±{#}).
+Birlikka qarang: vergul o‘rni noto‘g‘ri.|Посмотрите на единицу: запятая стоит не там.|Check the unit: the decimal point is misplaced.
+✓ to‘g‘ri|✓ верно|✓ correct
+Bo‘sh.|Пусто.|Empty.
+bo‘sh|пусто|empty
+Son emas.|Не число.|Not a number.
+o‘qituvchi tekshiruvi kutilmoqda|ожидает проверки учителя|awaiting teacher’s check
+Mavzularni yangi oynada ochish|Открыть темы в новом окне|Open topics in a new window
+birliksiz son|число без единицы|number without a unit
+uzunlik (m, cm, km)|длина (м, см, км)|length (m, cm, km)
+yuza (m², cm²)|площадь (м², см²)|area (m², cm²)
+hajm (m³, cm³, ml)|объём (м³, см³, мл)|volume (m³, cm³, ml)
+vaqt (s, min, h)|время (с, мин, ч)|time (s, min, h)
+massa (kg, g)|масса (кг, г)|mass (kg, g)
+tezlik (m/s, km/h)|скорость (м/с, км/ч)|speed (m/s, km/h)
+tezlanish (m/s²)|ускорение (м/с²)|acceleration (m/s²)
+kuch (N, mN)|сила (Н, мН)|force (N, mN)
+zichlik (kg/m³, g/cm³)|плотность (кг/м³, г/см³)|density (kg/m³, g/cm³)
+energiya yoki ish (J, kJ, kW·h)|энергия или работа (Дж, кДж, кВт·ч)|energy or work (J, kJ, kW·h)
+quvvat (W, kW)|мощность (Вт, кВт)|power (W, kW)
+tok kuchi (A, mA)|сила тока (А, мА)|current (A, mA)
+elektr zaryad (C, μC, nC)|электрический заряд (Кл, мкКл, нКл)|electric charge (C, μC, nC)
+kuchlanish (V, kV)|напряжение (В, кВ)|voltage (V, kV)
+qarshilik (Ω, kΩ)|сопротивление (Ом, кОм)|resistance (Ω, kΩ)
+solishtirma qarshilik (Ω·m)|удельное сопротивление (Ом·м)|resistivity (Ω·m)
+elektr sig‘im (F, μF, pF)|электроёмкость (Ф, мкФ, пФ)|capacitance (F, μF, pF)
+maydon kuchlanganligi (N/C, V/m)|напряжённость поля (Н/Кл, В/м)|field strength (N/C, V/m)
+magnit induksiya (T, mT)|магнитная индукция (Тл, мТл)|magnetic flux density (T, mT)
+elektrokimyoviy ekvivalent (kg/C, mg/C)|электрохимический эквивалент (кг/Кл, мг/Кл)|electrochemical equivalent (kg/C, mg/C)
+molyar massa (g/mol)|молярная масса (г/моль)|molar mass (g/mol)
+pul (so‘m)|деньги (сум)|money (soum)
+foiz (%)|процент (%)|percentage (%)
+burchak (°)|угол (°)|angle (°)
+harorat (°C)|температура (°C)|temperature (°C)
+boshqa kattalik|другая величина|another quantity
+so‘m|сум|soum

@@ -1,0 +1,72 @@
+Fizika 8. Kuzat, o‘lcha, tushuntir|Физика 8. Наблюдай, измеряй, объясняй|Physics 8. Observe, measure, explain
+Fizika 8: 8-sinf uchun interaktiv 3D elektron darslik|Физика 8: интерактивный 3D-учебник для 8 класса|Physics 8: an interactive 3D electronic textbook for grade 8
+Kuzat, o‘lcha, tushuntir|Наблюдай, измеряй, объясняй|Observe, measure, explain
+Fizika 8. <span class="grad">Kuzat, o‘lcha, tushuntir</span>|Физика 8. <span class="grad">Наблюдай, измеряй, объясняй</span>|Physics 8. <span class="grad">Observe, measure, explain</span>
+Elektr va magnit hodisalarni 3D modelda kuzating, asbobdan o‘qing, hisoblang va xulosangizni dalil bilan ayting.|Наблюдайте электрические и магнитные явления на 3D-моделях, снимайте показания, рассчитывайте и обосновывайте выводы.|Observe electric and magnetic phenomena on 3D models, read instruments, calculate and support your conclusions with evidence.
+5 bob · 41 mavzu|5 глав · 41 тема|5 chapters · 41 topics
+123 ta reja bandi (3D)|123 пункта плана (3D)|123 plan items (3D)
+9 ta laboratoriya|9 лабораторных работ|9 labs
+Tartib darslik mundarijasi bo‘yicha. Har mavzuda nazariya, 3D model, reja bandlari, test va topshiriqlar bor; mashq sahifasi mashq daftaridagi asl raqamlarni saqlaydi.|Порядок соответствует содержанию учебника. В каждой теме есть теория, 3D-модель, пункты плана, тест и задания; страницы упражнений сохраняют нумерацию рабочей тетради.|The order follows the textbook contents. Each topic has theory, a 3D model, plan items, a test and tasks; exercise pages keep the workbook’s original numbering.
+Jismlar nima uchun elektrlanadi, zaryadlar qanday ta’sirlashadi va chaqmoqdan qanday saqlanish kerak.|Почему тела электризуются, как взаимодействуют заряды и как уберечься от молнии.|Why bodies become charged, how charges interact and how to stay safe from lightning.
+Tok, kuchlanish, qarshilik va Om qonuni; zanjirlarni yig‘ish, o‘lchash va hisoblash.|Ток, напряжение, сопротивление и закон Ома; сборка, измерение и расчёт цепей.|Current, voltage, resistance and Ohm’s law; building, measuring and calculating circuits.
+Tok bajargan ish, asbob quvvati, elektr to‘lovi va xonadondagi xavfsizlik.|Работа тока, мощность приборов, плата за электричество и безопасность дома.|Work done by current, appliance power, electricity bills and safety at home.
+Metall, eritma, vakuum va gazda tokni qaysi zarralar tashishi va buning qo‘llanilishi.|Какие частицы переносят ток в металле, растворе, вакууме и газе и как это применяют.|Which particles carry current in metals, solutions, a vacuum and gases, and how this is used.
+Magnitlar, tokning magnit maydoni, elektromagnit, rele va dvigatelning ishlashi.|Магниты, магнитное поле тока, работа электромагнита, реле и двигателя.|Magnets, the magnetic field of a current, electromagnets, relays and motors.
+Bobga kirish, xulosa va nazorat savollari →|Введение, выводы и контрольные вопросы главы →|Chapter introduction, summary and review questions →
+Qo‘shimcha ma’lumotlar|Дополнительные сведения|Additional information
+Umumiy test ({#} savol)|Итоговый тест ({#} вопросов)|Final test ({#} questions)
+Belgilashlar va birliklar|Обозначения и единицы|Symbols and units
+Glossariy|Глоссарий|Glossary
+Indeks|Указатель|Index
+Eski va yangi mavzular|Старые и новые темы|Old and new topics
+Taqvim-mavzu reja|Календарно-тематический план|Scheme of work
+Minnatdorlik|Благодарности|Acknowledgements
+Xavfsizlik qoidalari|Правила безопасности|Safety rules
+Sinab ko‘ring: Om qonuni|Попробуйте: закон Ома|Try it: Ohm’s law
+Kuchlanishni ikki marta oshiring. Ampermetr ko‘rsatishi qanday o‘zgaradi? Avval taxmin qiling.|Увеличьте напряжение вдвое. Как изменится показание амперметра? Сначала предположите.|Double the voltage. How does the ammeter reading change? Predict first.
+Mavzuni ochish: {#}. {*}|Открыть тему: {#}. {*}|Open the topic: {#}. {*}
+Manbalar|Источники|Sources
+«Fizika. 8-sinf» o‘quv qo‘llanmasi, yangi talqin: 5 bob, 41 mavzu, 67 bet.|«Физика. 8 класс», учебное пособие, новая редакция: 5 глав, 41 тема, 67 с.|“Physics. Grade 8”, study guide, new version: 5 chapters, 41 topics, 67 pages.
+«Fizika. 8-sinf. Mashq daftari»: 41 mashq, 96 bet.|«Физика. 8 класс. Рабочая тетрадь»: 41 упражнение, 96 с.|“Physics. Grade 8. Workbook”: 41 exercises, 96 pages.
+Muallif izohi va «Muallif mashqi» yorlig‘i kitoblarda bo‘lmagan qo‘shimchalarni bildiradi. Batafsil: <a href="annotatsiya.html">Darslik haqida</a>.|Пометки «Авторское пояснение» и «Авторское упражнение» обозначают дополнения, которых нет в книгах. Подробнее: <a href="annotatsiya.html">Об учебнике</a>.|The labels “Author’s note” and “Author’s exercise” mark additions that are not in the books. More: <a href="annotatsiya.html">About the textbook</a>.
+Mualliflar|Авторы|Authors
+Kitoblar|Книги|Books
+Asos: 8-sinf uchun «yangi talqin» o‘quv qo‘llanmasi va mashq daftari (loyiha nusxalari). Kitob muqovasida muallif ismi ko‘rsatilmagan.|Основа: учебное пособие «новая редакция» и рабочая тетрадь для 8 класса (проектные версии). Имя автора на обложке не указано.|Based on the “new version” study guide and workbook for grade 8 (draft copies). No author is named on the cover.
+Elektron nashr tuzuvchisi|Составитель электронного издания|Compiler of the electronic edition
+Meliqo‘ziyev D.J.|Meliqo‘ziyev D.J.|Meliqo‘ziyev D.J.
+«Fizika 7» va avvalgi «Fizika 8» elektron darsliklarining muallifi.|Автор электронных учебников «Физика 7» и прежней «Физики 8».|Author of the electronic textbooks “Physics 7” and the earlier “Physics 8”.
+Elektron nashr tuzuvchisi surati|Фото составителя электронного издания|Photo of the compiler of the electronic edition
+Asboblarni o‘zingiz boshqaring, ko‘rsatishni o‘qing va xulosani dalil bilan yozing.|Управляйте приборами сами, снимайте показания и обосновывайте вывод.|Operate the instruments yourself, take readings and write an evidence-based conclusion.
+Fizika 8: 3D laboratoriya ishlari va modellar|Физика 8: лабораторные работы и 3D-модели|Physics 8: 3D labs and models
+{#} ta ish|Работ: {#}|{#} labs
+{#} ta mavzu modeli|Моделей тем: {#}|{#} topic models
+Zichlik modeli: {#} sahna|Модель плотности: {#} сцен|Density model: {#} scenes
+Laboratoriya ishlari|Лабораторные работы|Laboratory work
+3D modellar katalogi|Каталог 3D-моделей|3D model catalogue
+Hisobot tuzilishi|Структура отчёта|Report structure
+Avvalgi simulyatorlar|Прежние симуляторы|Earlier simulators
+Har bir ish ikki rejimda bajariladi: «Avval kuzataman» — model qadamlab ko‘rsatadi; «O‘zim bajaraman» — jihoz tanlaysiz, asbobdan o‘qiysiz, jadvalni to‘ldirasiz.|Каждая работа выполняется в двух режимах: «Сначала смотрю» — модель показывает по шагам; «Выполняю сам» — вы выбираете оборудование, снимаете показания и заполняете таблицу.|Each lab has two modes: “Watch first” — the model demonstrates step by step; “I do it myself” — you select equipment, take readings and complete the table.
+{#}-sinfdan takrorlash|Повторение за {#} класс|Review of grade {#}
+{#} sahna, {#}-sinf mavzusi emas|{#} сцен, не тема {#} класса|{#} scenes, not a grade {#} topic
+Uyda 220 V li tarmoq, rozetka va ochilgan asboblar bilan tajriba o‘tkazilmaydi. Faqat batareya (9 V gacha) ishlatiladi.|Дома нельзя проводить опыты с сетью 220 В, розеткой и вскрытыми приборами. Используйте только батареи (до 9 В).|Never experiment at home with the 220 V mains, sockets or opened appliances. Use batteries only (up to 9 V).
+Zanjirni faqat manba o‘chirilgan (kalit ochiq) holda yig‘ing va o‘zgartiring; o‘qituvchi tekshirmaguncha tokni ulamang.|Собирайте и изменяйте цепь только при отключённом источнике (ключ разомкнут); не включайте ток до проверки учителем.|Build and change the circuit only with the source off (switch open); do not switch on until the teacher has checked it.
+Ampermetrni ketma-ket, voltmetrni parallel ulang; asbob o‘lchash chegarasidan oshirmang.|Амперметр включайте последовательно, вольтметр — параллельно; не превышайте предел измерения.|Connect the ammeter in series and the voltmeter in parallel; do not exceed the instrument’s range.
+Reostatni ish boshida maksimal qarshilikka qo‘ying.|В начале работы установите реостат на наибольшее сопротивление.|Start with the rheostat at maximum resistance.
+Izolyatsiyasi shikastlangan simlardan foydalanmang; ho‘l qo‘l bilan ishlamang; ish tugagach manbani o‘chiring.|Не используйте провода с повреждённой изоляцией, не работайте мокрыми руками, после работы отключите источник.|Do not use wires with damaged insulation or work with wet hands; switch off the source when finished.
+Asbob qizisa, hid yoki tutun chiqsa — darhol kalitni oching va o‘qituvchiga ayting.|Если прибор нагрелся, появился запах или дым — немедленно разомкните ключ и сообщите учителю.|If a device heats up, smells or smokes, open the switch at once and tell the teacher.
+Ish nomi va maqsadi|Название и цель работы|Title and aim
+Asbob va jihozlar|Приборы и оборудование|Instruments and equipment
+Sxema|Схема|Circuit diagram
+O‘lchash jadvali|Таблица измерений|Table of measurements
+Hisoblash va grafik|Расчёты и график|Calculations and graph
+Oldingi nashrdagi interaktiv sahifalar saqlangan: <a href="arxiv/index.html">arxivni ochish</a>. Ularning ayrimlari tashqi xizmatlardan foydalanadi va internetni talab qiladi.|Интерактивные страницы прежнего издания сохранены: <a href="arxiv/index.html">открыть архив</a>. Некоторые используют внешние сервисы и требуют интернета.|Interactive pages of the previous edition are kept: <a href="arxiv/index.html">open the archive</a>. Some use external services and need the internet.
+Fizika 8: o‘quvchi natijalari|Физика 8: результаты ученика|Physics 8: student results
+Natijalar faqat shu qurilmadagi brauzerda saqlanadi. Ism so‘ralmaydi, hech narsa yuborilmaydi.|Результаты хранятся только в браузере этого устройства. Имя не запрашивается, ничего не отправляется.|Results are stored only in this device’s browser. No name is asked for and nothing is sent.
+Hisobot|Отчёт|Report
+Hisobotni chop etish|Распечатать отчёт|Print the report
+Natijalarni tozalash|Очистить результаты|Clear results
+Barcha javob, taxmin va laboratoriya natijalari shu qurilmadan o‘chadi. Buni qaytarib bo‘lmaydi.|Все ответы, предположения и результаты лабораторных будут удалены с этого устройства. Это необратимо.|All answers, predictions and lab results will be erased from this device. This cannot be undone.
+Ha, o‘chirilsin|Да, удалить|Yes, erase
+Bekor qilish|Отмена|Cancel
+Yuklanmoqda…|Загрузка…|Loading…
+Tozalashni tasdiqlash|Подтверждение очистки|Confirm clearing

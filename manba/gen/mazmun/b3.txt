@@ -1,0 +1,307 @@
+@3.1 ish
+S Choynak suvni isitdi, ventilator havoni haydadi. Ikkalasida tok nima ish qildi?
+N tokning ishini $A = I·U·t$ formulasi bilan hisoblayman
+N joulni kilojoul va megajoulga o'tkazaman
+N shartga mos ish formulasini tanlayman
+H Tok ish bajaradi|Asboblarda elektr energiya issiqlik, harakat, yorug'lik yoki tovushga aylanadi. Aylangan energiya miqdori *tokning ishi* ga teng.
+F f3_1
+H Formula|$U = A/q$ va $q = I·t$ dan $A = I·U·t$ kelib chiqadi. Tok, kuchlanish yoki vaqtdan biri necha marta ortsa, ish ham shuncha marta ortadi.
+H Qaysi ko'rinish qulay?|Ketma-ket ulashda tok bir xil: $A = I^2·R·t$. Parallel ulashda kuchlanish bir xil: $A = U^2·t/R$. Faqat isitgichda bu uch ko'rinish har doim teng natija beradi.
+H O'lchash|Sarflangan energiyani **elektr hisoblagich** o'lchaydi. Energiyaning saqlanish qonuniga ko'ra $W = A$.
+R Vaqt ortsa @U=12,I=2,t=60 #t
+q Lampochka 1 minut o'rniga 3 minut yonsa, sarfi qanday o'zgaradi?
+t Vaqt 3 marta ortsa, ish... // 3 marta ortadi* // 9 marta ortadi // o'zgarmaydi
+b Kuchlanish va tokni saqlab, vaqtni 60 dan 180 s ga oshiring.
+k Ishni va $A/t$ nisbatni yozing.
+e Har sekundda bir xil ish bajariladi, demak, umumiy ish vaqtga proporsional. $A/t$ esa o'zgarmaydi.
+x Vaqtni minutda qo'ysa ham bo'ladi // Joul amper, volt va *sekund* ko'paytmasi. Minut 60 ga ko'paytiriladi.
+y 220 V, 4 A, 15 minut. Ish necha kilojoul? // 792 kJ // $4·220·900 = 792 000 J = 792 kJ$.
+R Kuchlanish ortsa @U=6,I=1,t=100 #U,I
+q 12 V li va 220 V li lampochkadan bir xil tok o'tsa, qaysi biri ko'p energiya sarflaydi?
+t Tok va vaqt bir xil, kuchlanish 2 marta katta. Ish... // 2 marta katta* // bir xil // 4 marta katta
+b Tokni 1 A da saqlab, kuchlanishni 6, 12 va 24 V qiling.
+k Ish qiymatlarini yozing.
+e Kuchlanish har bir kulonning ishini bildiradi. Bir xil zaryad o'tganda ish kuchlanishga proporsional.
+x Tok bir xil bo'lsa, ish ham bir xil // Ish kuchlanishga ham bog'liq.
+y 12 V, 0,5 A, 100 s. Ish qancha? // 600 J // $0,5·12·100 = 600 J$.
+R Noma'lumni topamiz @U=24,I=2,t=120 #t,I,U
+q Ish ma'lum bo'lsa, asbob qancha vaqt ishlaganini topa olamizmi?
+t Ish o'zgarmay, tok 2 marta ortsa, vaqt... // 2 marta uzayadi // 2 marta qisqaradi* // o'zgarmaydi
+b Tok va vaqtni o'zgartirib, 5760 J hosil bo'ladigan ikki xil juftlik toping.
+k Har bir juftlik uchun $I·t$ ni hisoblang.
+e $A = U·(I·t)$, kuchlanish o'zgarmasa, $I·t$ ham o'zgarmaydi. $t = A/(I·U)$.
+x Bir xil ish faqat bir xil vaqtda bajariladi // Tok katta bo'lsa, o'sha ish tezroq bajariladi.
+y 24 V va 2 A da 5760 J ish necha sekundda bajariladi? // 120 s // $5760/48 = 120 s$.
+U Uch o'lchash (I, U, t) xatolari ishning nisbiy xatosida qo'shiladi. // I xatosi 2%, U 1%, t 1%. Ishning eng katta nisbiy xatosi necha foiz? // 4 % // $2 + 1 + 1 = 4%$.
+I 2 A, 220 V, 5 minut: $A = 2·220·5 = 2200 J$. // Vaqt sekundga o'tkazilmagan: $2·220·300 = 132 000 J = 132 kJ$. 60 marta farq bor.
+X Asbob energiyani yo'q qiladi // Energiya boshqa turga aylanadi, umumiy miqdori saqlanadi.
+X Tokning ishi faqat issiqlikka aylanadi // Dvigatelda ko'p qismi harakatga, akkumulatorda kimyoviy energiyaga aylanadi.
+X 1 MJ = 1000 J // 1 kJ = 1000 J, 1 MJ = 1 000 000 J.
+T 3 A, 12 V, 10 s. Ish qancha? // 360 J // 36 J // 3,6 J // 25 J // $3·12·10 = 360$.
+T 1 J nimaga teng? // 1 A · 1 V · 1 s // 1 A · 1 Ω // 1 V / 1 s // 1 W / 1 s // $A = I·U·t$.
+T Tok ham, vaqt ham 2 marta orttirildi. Ish? // 4 marta ortdi // 2 marta ortdi // o'zgarmadi // 8 marta ortdi // $2·2 = 4$.
+T Parallel ulangan isitgichlarni solishtirishga qaysi formula qulay? // $A = U^2·t/R$ // $A = I^2·R·t$ // $A = I·R$ // $A = q/U$ // Ularda *U* bir xil.
+T 10 Ω li spiraldan 2 A tok 1 minut o'tdi. Ish? // 2400 J // 40 J // 1200 J // 20 J // $4·10·60 = 2400$.
+T Ventilatorda elektr energiyaning foydali qismi nimaga aylanadi? // harakatga // issiqlikka // yorug'likka // kimyoviy energiyaga // Qizish esa behuda qismi.
+T 0,45 MJ necha kilojoul? // 450 // 45 // 4500 // 0,00045 // $0,45·1000 = 450$.
+T Batareya 1,5 V. 90 J ish uchun qancha zaryad o'tishi kerak? // 60 C // 135 C // 0,017 C // 90 C // $90/1,5 = 60$.
+B Ish birligi? // Joul (J).
+B Energiya sarfini qaysi asbob o'lchaydi? // Elektr hisoblagich.
+B Vaqt qaysi birlikda qo'yiladi? // Sekundda.
+A Ukangiz 60 W li eski lampani "atigi bir soatga" yoqdi. Bu 1 kg yukni necha metrga ko'tarishga yetadigan energiya? // $60·3600 = 216 000 J$. $m·g·h$ dan $h = 21 600 m$, ya'ni 21,6 km! Demak, bir soatlik yorug'lik ham ko'p energiya, keraksiz chiroqni o'chirish ma'noli.
+@3.2 quvvat
+S 10 minut ishlagan choynak ko'p sarflaydimi yoki 10 soat yongan LED lampochkami?
+N quvvatni $P = I·U$ bilan hisoblayman
+N kW va kW·soat farqini tushuntiraman
+N oylik sarf va to'lovni hisoblayman
+H Quvvat|**Quvvat** ishning qanchalik tez bajarilishini ko'rsatadi: $P = A/t = I·U$. 1 W = 1 J/s.
+H Yozuvni o'qish|"220 V, 2000 W" yozuvi 220 V ga ulanganda quvvat 2000 W bo'lishini bildiradi. Undan tok ($I = P/U$) va qarshilik ($R = U^2/P$) topiladi.
+H Kilovatt-soat|Uydagi sarf kW·soatda o'lchanadi: $1 kW·soat = 3,6·10^6 J$. Bu *energiya* birligi, 1 kW li asbobning 1 soatlik sarfi.
+F w3_2
+H To'lov|Oy oxiridagi ko'rsatishdan oy boshidagisi ayriladi va 1 kW·soat narxiga ko'paytiriladi.
+R Quvvatli asbob @P=1000,t=2 #P
+q 2 kW li choynak va 1 kW li dazmol bir xil vaqt ishladi. Sarfi qanday farq qiladi?
+t Bir xil vaqtda quvvat 2 marta katta bo'lsa, energiya... // 2 marta katta* // bir xil // 4 marta katta
+b Vaqtni 2 soatda saqlab, quvvatni 500, 1000 va 2000 W qiling.
+k Energiyani kW·soat va MJ da yozing.
+e $W = P·t$. Vaqt bir xil bo'lsa, energiya quvvatga proporsional.
+x Quvvati katta asbob doim ko'p sarflaydi // Vaqt ham muhim: 2 kW li choynak 6 minutda 0,2 kW·soat, 10 W li lampochka 30 soatda 0,3 kW·soat sarflaydi.
+y 1,5 kW li dazmol 2 soat ishladi. Energiya necha kW·soat? // 3 kW·h // $1,5·2 = 3$ kW·soat.
+R Uzoq ishlasa @P=100,t=1 #t
+q Muzlatgich kichik quvvatli, ammo kun bo'yi ishlaydi. Bu qanchaga tushadi?
+t Vaqt 5 marta ortsa, quvvat... // 5 marta ortadi // o'zgarmaydi* // 5 marta kamayadi
+b Quvvatni 100 W da saqlab, vaqtni 1 dan 10 soatgacha oshiring.
+k Energiya va quvvatni yonma-yon yozing.
+e Quvvat asbobning xossasi, vaqtga bog'liq emas. Energiya esa vaqt bilan to'planadi.
+x Asbob uzoq ishlasa, quvvati ortadi // Ortadigan narsa sarflangan energiya.
+y 8 W li LED lampochka 10 soat yondi. Energiya necha kW·soat? // 0.08 kW·h // $0,008·10 = 0,08$.
+R Hisob-kitob @P=2000,t=0.5 #P,t
+q Bir oylik choy qancha turadi?
+t kW·soat hosil qilish uchun quvvat... // vattda, vaqt sekundda // kilovattda, vaqt soatda* // vattda, vaqt minutda
+b 0,5 kW·soat hosil bo'ladigan uch xil quvvat va vaqt juftligini toping.
+k Shartli 600 so'm/kW·soat narxda to'lovni yozing.
+e Energiya quvvat va vaqt ko'paytmasi, shuning uchun quvvatli va qisqa ish kichik quvvatli va uzoq ishga teng bo'lishi mumkin.
+x To'lov kilovatt uchun olinadi // Hisoblagich kilovatt-soatni, ya'ni energiyani sanaydi.
+y Hisoblagich 2315 dan 2467 ga yetdi. Narx 600 so'm/kW·soat bo'lsa, to'lov necha so'm? // 91200 so'm // $152·600 = 91 200$ so'm.
+U Quvvat ko'paytma orqali topiladi: tok va kuchlanishning nisbiy xatolari qo'shiladi. Tarmoq kuchlanishining o'zgarishi ham natijaga ta'sir qiladi. // I xatosi 2,5%, U xatosi 1,5%. Quvvat xatosi necha foiz? // 4 % // $2,5 + 1,5 = 4%$.
+I Choynak 2 kW/soat energiya sarflaydi. // To'g'risi: choynakning *quvvati* 2 kW, bir soatda 2 kW·soat energiya sarflaydi. "kW/soat" bu yerda ma'noga ega emas.
+X kW va kW·soat bir xil // kW quvvat, kW·soat energiya birligi.
+X Kuchlanish pasaysa ham quvvat yozuvdagidek qoladi // $P = U^2/R$: kuchlanish 2 marta kamaysa, isitgich quvvati taxminan 4 marta kamayadi.
+X Ketma-ket ulashda ham quvvati katta lampa yorqinroq // Ketma-ket ulashda qarshiligi katta, ya'ni yozuvdagi quvvati kichik lampa yorqinroq.
+T 220 V, 5 A. Quvvat? // 1100 W // 44 W // 225 W // 11 W // $5·220 = 1100$.
+T 1 kW·soat necha joul? // $3,6·10^6$ // 3600 // 1000 // $3,6·10^3$ // $1000·3600$.
+T "220 V, 100 W" lampaning qarshiligi? // 484 Ω // 2,2 Ω // 22 Ω // 22 000 Ω // $220^2/100 = 484$.
+T 50 W li televizor kuniga 4 soat ishlaydi. 30 kunda? // 6 kW·soat // 200 kW·soat // 0,2 kW·soat // 60 kW·soat // $0,05·4·30 = 6$.
+T Qaysi birlik quvvatniki emas? // kW·soat // W // MW // J/s // kW·soat energiya birligi.
+T 2,2 kW li choynakdan 220 V da qancha tok o'tadi? // 10 A // 0,1 A // 100 A // 4,8 A // $2200/220 = 10$.
+T Isitgichga kuchlanish 2 marta kam berildi (R o'zgarmas). Quvvat? // 4 marta kamayadi // 2 marta kamayadi // o'zgarmaydi // 2 marta ortadi // $P = U^2/R$.
+T Qaysi biri ko'p energiya sarflaydi? // 2 kW li choynak 10 minut // 8 W li lampochka 10 soat // ikkalasi teng // 20 W li zaryadlagich 5 soat // 0,33; 0,08 va 0,1 kW·soat.
+B Quvvat formulasi? // $P = I·U$.
+B Hisoblagich nimani o'lchaydi? // Energiyani, kW·soatda.
+B 1 kW·soat necha megajoul? // 3,6 MJ.
+A Oilada 5 ta 60 W li lampa kuniga 5 soat yonadi. Ularni 8 W li LED ga almashtirish qancha tejaydi? Lampochkasi shartli 20 000 so'mdan. // Kuniga $5·52·5 = 1300 Wh = 1,3$ kW·soat, 30 kunda 39 kW·soat, 600 so'mdan 23 400 so'm. 100 000 so'm xarajat taxminan 4,3 oyda qoplanadi.
+@3.3 joul
+S Spiral cho'g'lanib turibdi, unga ulangan sim esa sovuq. Tok bir xil-ku?
+N Joul–Lens qonunini qo'llayman
+N tok kvadratga kirishini grafikda ko'rsataman
+N foydali ish koeffitsiyentini hisoblayman
+H Nega qiziydi?|Elektronlar panjara ionlariga urilib, energiyasini beradi. Ionlar kuchliroq tebranadi va o'tkazgich qiziydi. Qarshilik katta joyda issiqlik ko'p ajraladi.
+H Joul–Lens qonuni|Ajralgan issiqlik tok kuchi kvadratiga, qarshilikka va vaqtga proporsional. Tok 3 marta ortsa, issiqlik 9 marta ortadi.
+H Uzatish liniyasi|Bir xil quvvatni yuqori kuchlanishda uzatsak, tok kichik bo'ladi va simlarda kam energiya yo'qoladi.
+F w3_3
+H FIK|Har bir asbobda energiyaning bir qismi behuda ketadi. **Foydali ish koeffitsiyenti** foydali ishning to'liq ishga nisbati, u hech qachon 100% dan oshmaydi.
+R Tok kvadratda @I=1,R=10,t=60 #I
+q Tok 2 marta oshirilsa, isitgich 2 marta ko'p isitadimi?
+t Tok 2 marta ortsa, issiqlik... // 2 marta ortadi // 4 marta ortadi* // 8 marta ortadi
+b R = 10 Ω, vaqt 60 s. Tokni 1, 2 va 3 A qiling.
+k Q qiymatlarini birinchisiga bo'ling.
+e Nisbatlar 1, 4, 9 chiqadi: issiqlik tok kvadratiga proporsional.
+x Issiqlik tokka to'g'ri proporsional // *Q–I* grafigi to'g'ri chiziq emas, parabola.
+y 2 A da 1 minutda 2,4 kJ ajraldi. 6 A da necha kilojoul ajraladi? // 21.6 kJ // Tok 3 marta, issiqlik 9 marta: $2,4·9 = 21,6 kJ$.
+R Sim va spiral @I=2,R=2,t=60 #R
+q Bir xil tokda qaysi biri ko'p qiziydi: mis simmi yoki nixrommi?
+t Ketma-ket ulangan ikki simdan qarshiligi 5 marta kattasida issiqlik... // 5 marta ko'p* // 5 marta kam // teng
+b Tokni 2 A da saqlab, qarshilikni 2 dan 10 Ω ga oshiring.
+k Issiqlik va spiral rangini kuzating.
+e Tok bir xil bo'lsa, $Q = I^2·R·t$ qarshilikka proporsional.
+x Qarshiligi katta asbob uyda ham doim ko'p qiziydi // Uyda kuchlanish bir xil: $Q = U^2·t/R$, qarshilik kichik bo'lsa, ko'p qiziydi.
+y 30 Ω, 6 A, 20 minut. Issiqlik necha megajoul? // 1.296 MJ // $36·30·1200 = 1 296 000 J$.
+R Foydali qismi @I=2,R=5,t=100 #t,I
+q Dvigatel nega ishlaganda isiydi?
+t Dvigateldagi $I^2·R·t$ energiya... // foydali // behuda* // yo'qolib ketadi
+b $I = 2 A$, $R = 5 Ω$ chulg'amda 100 s dagi issiqlikni o'qing.
+k Dvigatel jami 20 000 J olgan bo'lsa, issiqlik ulushini hisoblang.
+e Issiqlik 2000 J, ya'ni 10%. Boshqa yo'qotish bo'lmasa, FIK 90%.
+x FIK 100% dan oshishi mumkin // Foydali ish sarflangan energiyadan ko'p bo'la olmaydi.
+y Lift 44 000 J olib, 36 000 J foydali ish bajardi. FIK necha foiz? // 81.8 % // $36/44·100% ≈ 82%$.
+U Tok kvadratga kirgani uchun undagi 2% xato issiqlikda 4% xato beradi. // I xatosi 2%, R 3%, t 1%. Issiqlik xatosi necha foiz? // 8 % // $2·2 + 3 + 1 = 8%$.
+I Tok 5 marta oshirilsa, 1 minutda issiqlik ham 5 marta oshadi. // 25 marta oshadi, chunki tok kvadratda turibdi: $5^2 = 25$.
+X Issiqlik faqat isitgichda ajraladi // Qarshiligi bor har qanday o'tkazgich qiziydi, simlar ham.
+X Behuda energiya yo'qoladi // U atrofni isitadi, umumiy energiya saqlanadi.
+X $I^2·R·t$ da oldin ko'paytirib, keyin kvadratga ko'tariladi // Faqat *I* kvadratga ko'tariladi.
+T 3 A, 20 Ω, 10 s. Issiqlik? // 1800 J // 600 J // 36 000 J // 60 J // $9·20·10 = 1800$.
+T Tok 2 marta kamaydi, vaqt 4 marta uzaydi. Issiqlik? // o'zgarmaydi // 2 marta ortadi // 4 marta kamayadi // 8 marta ortadi // $(1/4)·4 = 1$.
+T Energiya nega yuqori kuchlanishda uzatiladi? // tok kichik bo'lib, simlar kam qiziydi // elektronlar tez yetib boradi // simlar arzonlashadi // qarshilik nol bo'ladi // $Q = I^2·R·t$.
+T LED FIK 40%, sarfi 10 W. Yorug'lik quvvati? // 4 W // 6 W // 25 W // 0,4 W // $10·0,4 = 4$.
+T Uyda (parallel) ikki isitgich: 40 Ω va 80 Ω. Qaysi biri ko'p isitadi? // 40 Ω // 80 Ω // teng // hech biri // $Q = U^2·t/R$.
+T Dvigatel 500 J dan 450 J foydali ish bajardi. FIK? // 90% // 111% // 10% // 50% // $450/500$.
+T Kontakti bo'sh rozetka nega qiziydi? // tegish joyining qarshiligi katta // kuchlanish yo'q // tok nol // u metall // Shu joyda $I^2·R$ katta.
+T *Q–t* grafigi (I, R o'zgarmas) qanday? // boshidan o'tgan to'g'ri chiziq // parabola // gorizontal chiziq // aylana // Issiqlik vaqtga proporsional.
+B Tok 10 marta kamaysa, simdagi issiqlik? // 100 marta kamayadi.
+B FIK ning eng katta qiymati? // 100% dan kichik, amalda unga yetib bo'lmaydi.
+B Qaysi sim ko'proq qiziydi (tok bir xil)? // Qarshiligi kattasi.
+A Uzaytirgich g'altagi o'ralgan holda isitgich ulandi va sim qiziy boshladi. Nima uchun xavfli, nima qilish kerak? // Simda $I^2·R$ issiqlik ajraladi, o'ralgan holda u atrofga chiqib ketolmaydi va izolatsiya eriydi. Avval isitgich o'chiriladi va uziladi, simni to'liq yoyib, me'yordagi yuklama bilan ishlatiladi.
+@3.4 choynak
+S Choynak suvni qizdiradi, dazmol matoni tekislaydi, payvandlagich po'latni eritadi. Ularni nima birlashtiradi?
+N qizdirish elementi va termorostlagich vazifasini tushuntiraman
+N suvni isitish vaqtini FIK bilan hisoblayman
+N qurilmalarni afzalligi va kamchiligi bo'yicha solishtiraman
+H Umumiy yuragi|Isitadigan asboblarda **qizdirish elementi** bor. U solishtirma qarshiligi katta, yuqori haroratga chidaydigan qotishmadan, ko'pincha nixromdan yasaladi.
+F f3_2
+H O'zi o'chadigan himoya|Choynakda bug' ta'sirida ishlaydigan kalit, dazmolda *bimetall termorostlagich* zanjirni uzadi. Bimetall ikki metalldan iborat, qiziganda egiladi.
+H Suvni isitish|Suvga kerakli issiqlik $Q = c·m·Δt$, suv uchun $c = 4200 J/(kg·°C)$. Asbob bergan energiyaning foydali qismi shunga teng: $η·P·t = c·m·Δt$.
+H Konditsioner|U issiqlikni hosil qilmaydi, ko'chiradi. Shuning uchun 1 J elektr energiya evaziga bir necha joul issiqlik yetkazadi. Bu FIK 100% dan oshdi degani emas.
+R Suv ko'paysa @P=2000,m=0.5,e=85 #m
+q Bir piyola choy uchun to'la choynak qaynatish kerakmi?
+t Suv 2 marta ko'paysa, qaynash vaqti... // 2 marta uzayadi* // o'zgarmaydi // 4 marta uzayadi
+b Quvvat va FIK ni saqlab, suv massasini 0,5 dan 1 kg ga oshiring.
+k Qaynash vaqti va sarflangan energiyani yozing.
+e Ko'p suvga ko'p issiqlik kerak: $Q = c·m·Δt$. Quvvat bir xil bo'lgani uchun vaqt ham shuncha uzayadi.
+x Ortiqcha suv energiyaga ta'sir qilmaydi, baribir qaynaydi // Har ortiqcha litr energiyani oshiradi.
+y 1 kg suvni 20 dan 100 °C gacha isitishga necha kilojoul kerak? // 336 kJ // $4200·1·80 = 336 000 J$.
+R Quvvat ortsa @P=1000,m=1,e=85 #P
+q Quvvatli choynak tejamsizmi?
+t Quvvat 2 marta ortsa, kerakli energiya... // 2 marta ortadi // deyarli o'zgarmaydi* // 2 marta kamayadi
+b Massa va FIK ni saqlab, quvvatni 1000 dan 2000 W ga oshiring.
+k Vaqt va energiyani yozing.
+e Suvga kerakli issiqlik o'sha-o'sha, faqat tezroq beriladi. Amalda tez qaynagan choynak atrofga kamroq issiqlik beradi.
+x 2 kW li choynak 1 kW lidan 2 marta ko'p sarflaydi // Vaqti 2 marta qisqa, energiyasi deyarli teng.
+y 1 kg suvga 336 kJ kerak, quvvat 2 kW, yo'qotish yo'q. Vaqt necha sekund? // 168 s // $336 000/2000 = 168 s$.
+R Quyqa bossa @P=2000,m=1,e=90 #e
+q Ichi quyqa bosgan choynak nega sekin qaynaydi?
+t FIK kamaysa, sarflanadigan energiya... // ortadi* // kamayadi // o'zgarmaydi
+b FIK ni 90% dan 60% ga tushiring.
+k Vaqt va energiya necha marta o'zgarganini yozing.
+e Foydali issiqlik o'zgarmaydi, lekin uning ulushi kamayadi. Shuning uchun jami ko'proq energiya va vaqt kerak.
+x Quyqa suvni issiq saqlagani uchun foydali // U elementdan suvga issiqlik o'tishini qiyinlashtiradi.
+y 336 kJ foydali issiqlik, FIK 80%. Jami energiya necha kilojoul? // 420 kJ // $336/0,8 = 420 kJ$.
+U Hisobda idishning isishi va bug'lanish hisobga olinmagan, shuning uchun haqiqiy vaqt uzoqroq. // Hisob 168 s berdi, amalda 210 s ketdi. FIK ni necha foiz deb baholaysiz? // 80 % // $168/210·100% = 80%$.
+I Konditsioner 1 J dan 3 J issiqlik beradi, demak, energiyaning saqlanish qonuni buziladi. // Buzilmaydi. 3 J ning 1 J i elektrdan, 2 J i tashqi havodan ko'chirilgan. U issiqlik yaratmaydi.
+X Isitgich elementi misdan bo'lsa, yaxshi isitadi // Misning qarshiligi juda kichik, erishi va oksidlanishi ham osonroq.
+X Termorostlagich haroratni oshiradi // U me'yorga yetganda zanjirni uzadi, soviganda ulaydi.
+X Dazmol lampochkasi o'chsa, dazmol sovigan bo'ladi // Lampochka isitish to'xtaganini ko'rsatadi, taglik hali issiq.
+T Qizdirish elementi uchun asosiy talab? // katta solishtirma qarshilik va issiqqa chidamlilik // kichik qarshilik // magnit xossasi // shaffoflik // Nixrom shunga mos.
+T Bimetall plastinka qiziganda nima qiladi? // egiladi // magnitlanadi // eriydi // qarshiligini yo'qotadi // Ikki metall har xil kengayadi.
+T 0,5 kg suvni 20 dan 100 °C ga isitish uchun? // 168 kJ // 336 kJ // 210 kJ // 16,8 kJ // $4200·0,5·80$.
+T 1,5 kW li qozon 80% FIK bilan 252 kJ foydali issiqlik beradi. Vaqt? // 210 s // 168 s // 134 s // 252 s // $252 000/(1500·0,8) = 210$.
+T Element nega tokni o'tkazmaydigan kukunga ko'miladi? // naycha kuchlanish ostida qolmasligi uchun // suv tez qaynashi uchun // og'ir bo'lishi uchun // tok ortishi uchun // Kukun issiqlikni o'tkazadi, tokni yo'q.
+T Payvandlovchi nega niqob kiyadi? // yoy nuri ko'z va terini kuydiradi // tovushdan saqlanish uchun // sovuqdan // magnit maydondan // Yoy ultrabinafsha nur ham chiqaradi.
+T Isitgich spirali uzilib, usta uni kaltaroq qilib uladi. 220 V da nima bo'ladi? // quvvat ortadi, tez kuyadi // quvvat kamayadi // o'zgarmaydi // ishlamaydi // $P = U^2/R$, R kamaydi.
+T Qishda qaysi biri tejamliroq isitadi? // konditsioner (issiqlik nasosi) // spiral isitgich // cho'g'lanma lampa // hammasi teng // U tashqi havodan issiqlikni ham ko'chiradi.
+B Choynakni nima avtomatik o'chiradi? // Bug' ta'sirida egiladigan bimetall kalit.
+B Quyqa nega tozalanadi? // Issiqlik o'tishini yaxshilash va energiya tejash uchun.
+B Suvni isitishga kerakli issiqlik formulasi? // $Q = c·m·Δt$.
+A Oila kuniga 6 marta to'la (1,5 litr) choynak qaynatadi, har safar 0,5 litr ishlatiladi. Maslahat bering. // Kerakli miqdorda qaynatilsa, energiya taxminan 3 marta kam ketadi. Yana quyqani tozalash va qaynagan suvni termosda saqlash foydali.
+@3.5 uy
+S Choynak, mikroto'lqinli pech va toster birga yoqilganda nega oshxonada chiroq o'chib qoladi?
+N xonadon zanjirining parallel sxemasini tushuntiraman
+N umumiy tokni hisoblab, saqlagich uzilishini oldindan aytaman
+N saqlagich, HUQ va yerga ulashni farqlayman
+H Parallel tarmoqlar|Uydagi har bir asbob **faza** va **neytral** sim orasiga parallel ulanadi va 220 V oladi. Umumiy quvvat ham, umumiy tok ham qo'shiladi.
+F f3_3
+H Saqlagich|Tok me'yordan oshsa, **saqlagich** zanjirni uzadi. Eruvchan saqlagichda sim eriydi, avtomat esa o'zi uziladi. Uning toki sim kesimiga mos tanlanadi.
+F f3_4
+H Yerga ulash va HUQ|Yerga ulash simi metall korpusni himoya qiladi. **HUQ** faza va neytral toklarini solishtirib, farq bo'lsa, zanjirni darhol uzadi.
+H Kalit joyi|Kalit va saqlagich faza simiga qo'yiladi. Shunda o'chirilgan asbob kuchlanish ostida qolmaydi.
+R Asboblar birga @n=1,F=16 #n
+q Oshxonada bir vaqtda nechta asbob yoqish mumkin?
+t Yangi asbob ulansa, umumiy tok... // ortadi* // kamayadi // o'zgarmaydi
+b Saqlagichni 16 A da qoldirib, asboblarni birma-bir qo'shing.
+k Umumiy quvvat, tok va avtomat holatini yozing.
+e Tarmoq toklari qo'shiladi. Yig'indi 16 A dan oshganda avtomat uziladi.
+x Avtomat asbob buzilgani uchun uziladi // Hamma asbob soz bo'lsa ham, umumiy tok oshsa uziladi.
+y 2000 W, 900 W va 1100 W, 220 V. Umumiy tok qancha? // 18.2 A // $4000/220 ≈ 18,2 A$.
+R Saqlagichni tanlash @n=2,F=10 #F,n
+q Tez-tez uzilayotgan 10 A li avtomatni 25 A ligiga almashtirsa bo'ladimi?
+t Simning kesimi o'zgarmay, avtomat kattalashtirilsa... // xavfsizroq bo'ladi // sim qizib ketishi mumkin* // tok kamayadi
+b Ikki asbobda F ni 10, 16 va 25 A qiling.
+k Qaysi holatda uzilishi va simdan qancha tok o'tishini yozing.
+e Saqlagich *simni* himoya qiladi. U sim ruxsat etgan tokdan katta bo'lsa, sim avtomatdan oldin qiziydi.
+x Kattaroq saqlagich yaxshiroq // Saqlagich simga moslanadi, asboblar soniga emas.
+y 16 A li guruhda 220 V da eng katta umumiy quvvat necha kilovatt? // 3.52 kW // $16·220 = 3520 W$.
+R Yukni taqsimlash @n=4,F=16 #n
+q Hammasi kerak bo'lsa-chi?
+t Asboblar navbat bilan yoqilsa, sarflangan energiya... // 2 marta kamayadi // deyarli o'zgarmaydi* // ortadi
+b Avtomat uziladigan holatdan boshlab, uzilmaydigan songacha asbobni kamaytiring.
+k Eng katta ruxsat etilgan to'plamni yozing.
+e Navbat bilan yoqishda har bir asbob o'z ishini bajaradi, faqat bir vaqtdagi tok kamayadi.
+x Navbat bilan yoqish energiyani tejaydi // U asosan tokni kamaytiradi, energiya esa vaqt va quvvatga bog'liq.
+y 10 A li uzaytirgichga 1500 W li isitgich ulangan. Yana necha vatt qo'shsa bo'ladi? // 700 W // $10·220 – 1500 = 700 W$.
+U Asbob yozuvidagi quvvat taxminiy, tarmoq kuchlanishi ham ±10% o'zgaradi. Hisob chegaraga yaqin chiqsa, zaxira qoldiriladi. // 220 V dan 10% past kuchlanish necha volt? // 198 V // $220·0,9 = 198 V$.
+I Saqlagich kuysa, vaqtincha o'rniga mix qo'yib tursa bo'ladi. // Mutlaqo mumkin emas. Mix juda katta tokda ham erimaydi, sim izolatsiyasi yonib, yong'in chiqadi. Sababi topilib, xuddi shunday saqlagich qo'yiladi.
+X Neytral simda hech qachon tok bo'lmaydi // Ishlayotgan asbobning toki neytral simdan ham o'tadi. Tekkizish mumkin emas.
+X Saqlagich odamni tok urishidan himoya qiladi // U simni ortiqcha tokdan himoya qiladi. Odam uchun HUQ va yerga ulash kerak.
+X Vilka sug'urib olinsa ham rozetkada kuchlanish qolmaydi // Rozetkada 220 V doim bor.
+T Uydagi asboblar qanday ulanadi? // parallel // ketma-ket // aralash holda ketma-ket // ulanmaydi // Har biriga 220 V kerak.
+T Kalit qaysi simga qo'yiladi? // fazaga // neytralga // yerga ulashga // farqi yo'q // O'chganda asbob kuchlanishdan ajraladi.
+T Sariq-yashil sim nimaga xizmat qiladi? // yerga ulashga // fazaga // neytralga // kalitga // U metall korpusni himoya qiladi.
+T HUQ nimani solishtiradi? // faza va neytral simlardagi toklarni // kuchlanish va quvvatni // harorat va vaqtni // ikki rozetkani // Farq tok "qochayotganini" bildiradi.
+T 1100 W li dazmolga qaysi saqlagich mos? // 6 A // 3 A // 4 A // 1 A // $1100/220 = 5 A$, sal kattasi olinadi.
+T Umumiy quvvat 5,5 kW. 220 V dagi tok? // 25 A // 2,5 A // 40 A // 12 A // $5500/220 = 25$.
+T Avtomat qayta-qayta uzilmoqda. Birinchi qadam? // ba'zi asboblarni o'chirib, sababni topish // kattaroq avtomat qo'yish // avtomatni ushlab turish // sim bilan tutashtirish // Bu ortiqcha yuklama yoki qisqa tutashuv belgisi.
+T Bir xonadagi rozetka ishlaydi, chiroq yonmaydi. Bu nimani ko'rsatadi? // ular alohida parallel tarmoqda // ular ketma-ket ulangan // stansiya o'chgan // hisoblagich buzilgan // Bitta tarmoq uzilsa, boshqasi ishlaydi.
+B Eruvchan saqlagich qanday ishlaydi? // Tok oshsa, ingichka sim eriydi va zanjir uziladi.
+B Uyga qaysi ikki asosiy sim kiradi? // Faza va neytral.
+B Kuygan saqlagich o'rniga nima qo'yiladi? // Faqat xuddi shunday tokka mo'ljallangan yangisi.
+A Qo'shningiz vannaxonadagi kir yuvish mashinasini yerga ulanmagan rozetkaga uzaytirgich orqali ulamoqchi. Fikringiz? // Ulamaslik kerak. Nam joyda korpusga tok chiqsa, u odam orqali yerga o'tadi. Yerga ulangan alohida rozetka va HUQ kerak, ishni elektrik bajaradi.
+@3.6 xavf
+S Qush yalang'och simda bemalol o'tiradi. Odam esa simga tegsa, nega halok bo'lishi mumkin?
+N tanadan o'tadigan tokni Om qonuni bilan baholayman
+N qisqa tutashuv sababini tushuntiraman
+N tok urganda to'g'ri harakat tartibini aytaman
+H Xavfni tok belgilaydi|1 mA sezila boshlaydi, 10–15 mA da qo'l simni qo'yib yubora olmaydi, 50–100 mA hayot uchun xavfli.
+H Nam teri|Quruq terining qarshiligi katta, ho'l terida u o'nlab marta kamayadi. Shuning uchun nam joyda past kuchlanish ham xavfli bo'lishi mumkin.
+H Qisqa tutashuv|Izolatsiyasi shikastlangan simlar bir-biriga tegsa, qarshilik keskin kamayadi, tok ortadi va simlar qizib yonadi.
+F f3_5
+H Yordam tartibi|1) Tokni uzing, 2) yalang qo'l bilan tegmang, 3) 103 ga qo'ng'iroq qiling, 4) nafas va hushni tekshiring, 5) shifokor kelguncha yonida bo'ling. Yuqori kuchlanishli liniyaga yaqinlashmang.
+R Kuchlanish va tok @U=12,Rt=20 #U
+q 12 V li batareya bilan 220 V ning farqi qanchalik katta?
+t Teri qarshiligi bir xil bo'lsa, 220 V da tok 12 V dagidan... // taxminan 18 marta katta* // bir xil // 2 marta katta
+b Quruq teri (20 kΩ) uchun kuchlanishni 12, 42 va 220 V qiling.
+k Tanadan o'tadigan tok va xavf darajasini yozing.
+e $I = U/R$: qarshilik bir xil bo'lsa, tok kuchlanishga proporsional.
+x Kuchlanish past bo'lsa, istalgan sharoitda xavfsiz // Teri nam bo'lsa, qarshilik kamayib, tok xavfli darajaga yetishi mumkin.
+y 220 V, 20 kΩ. Tok necha milliamper? // 11 mA // $220/20 000 = 0,011 A$.
+R Ho'l qo'l @U=220,Rt=20 #Rt
+q Ho'l qo'l bilan kalitni bosish nega taqiqlanadi?
+t Qarshilik 20 marta kamaysa, tok... // 20 marta ortadi* // 20 marta kamayadi // o'zgarmaydi
+b Kuchlanishni 220 V da saqlab, teri qarshiligini 20 dan 1 kΩ ga tushiring.
+k Tokni va xavf darajasini yozing.
+e Suv va undagi tuzlar tokni o'tkazadi, tana qarshiligi kamayadi va tok hayot uchun xavfli bo'ladi.
+x Toza suv tok o'tkazmaydi, demak, qo'lning ho'lligi xavfsiz // Teridagi tuz suvda erib, elektrolit hosil qiladi.
+y 220 V, 1 kΩ. Tok necha milliamper? // 220 mA // $220/1000 = 0,22 A$.
+R Xavfsiz kuchlanish @U=42,Rt=1 #U,Rt
+q Nam yerto'lada qanday chiroq ishlatiladi?
+t Tok 10 mA dan oshmasligi uchun 1 kΩ da kuchlanish ko'pi bilan... // 10 V* // 42 V // 100 V
+b Qarshilikni 1 kΩ qilib, tok 10 mA dan kichik bo'ladigan kuchlanishni toping.
+k Topilgan chegarani yozing.
+e $U = I·R = 0,01·1000 = 10 V$. Shuning uchun nam joyda 12 V va undan past yoritgichlar ishlatiladi.
+x 42 V hamma joyda xavfsiz // Bu quruq xona uchun taxminiy chegara, nam joyda undan pasti ham xavfli.
+y 42 V, 2 kΩ. Tok necha milliamper? // 21 mA // $42/2000 = 0,021 A$.
+U Tana qarshiligi odamga, teri namligiga, tegish yuzasiga bog'liq va bir necha marta farq qiladi. Bu hisob taxminiy, "xavfsiz qiymat" sifatida ishlatilmaydi. // Qarshilik 1 dan 5 kΩ gacha o'zgarsa, 220 V dagi eng kichik tok necha milliamper? // 44 mA // $220/5000 = 0,044 A$: eng yaxshi holatda ham xavfli.
+I Rezina shippak kiygan odam simga bemalol tegishi mumkin. // Noto'g'ri. Shippak nam yoki yupqa bo'lishi, tok ikkinchi qo'l yoki devor orqali o'tishi mumkin. Kuchlanish ostidagi simga hech qachon tegilmaydi.
+X Qush izolator oyoqlari borligi uchun omon qoladi // Uning ikki oyog'i bitta simda, oralaridagi kuchlanish juda kichik. Boshqa sim yoki ustunga tegsa, halok bo'ladi.
+X Tok urgan odamni darhol qo'l bilan tortish kerak // Avval tok uziladi, aks holda sizni ham tok uradi.
+X Yonayotgan elektr asbobga suv sepiladi // Suv tok o'tkazadi. Avval tarmoq uziladi, keyin kukunli yoki karbonat angidridli o't o'chirgich ishlatiladi.
+T Odam uchun xavfni bevosita nima belgilaydi? // tanadan o'tgan tok kuchi // simning rangi // simning uzunligi // elektr narxi // Kuchlanish va qarshilik shu tokni belgilaydi.
+T 110 V, 5 kΩ. Tok? // 22 mA // 2,2 mA // 220 mA // 45 mA // $110/5000$.
+T Tok urgan odamga yordamda birinchi ish? // tokni uzish // suv berish // qo'lidan tortish // tuproqqa ko'mish // Yordamchi o'zini ham himoya qiladi.
+T Uzilgan sim yerda yotibdi. Nima qilamiz? // yaqinlashmay, elektr xizmatini chaqiramiz // tayoq bilan surib qo'yamiz // ustidan sakrab o'tamiz // qo'lqop bilan olamiz // Atrofidagi yer ham kuchlanish ostida bo'lishi mumkin.
+T Tez yordam raqami? // 103 // 104 // 101 // 1050 // 101 yong'in xizmati, 104 gaz xizmati.
+T Qisqa tutashuvda nima keskin ortadi? // tok kuchi // qarshilik // simning uzunligi // zaryad ishorasi // Qarshilik juda kichik.
+T 15 mA dan oshmasligi uchun 3 kΩ da eng katta kuchlanish? // 45 V // 5 V // 200 V // 18 V // $0,015·3000$.
+T Vannaxonada fen ishlatish nega xavfli? // nam teri qarshiligi kichik va suv tok o'tkazadi // fen sovib qoladi // kuchlanish ortadi // tok nolga tushadi // Tanadan katta tok o'tishi mumkin.
+B Elektr asbob yondi. Birinchi qadam? // Tarmoqdan uzish, suv sepmaslik.
+B Qanday tok hayot uchun xavfli? // Taxminan 50 mA va undan katta.
+B Shikastlangan simli asbobni nima qilamiz? // Ishlatmaymiz, ustaga beramiz.
+A Uyda kichik bola bor. Elektr xavfsizligi uchun uchta chora tuzing va sababini ayting. // Rozetkaga himoya qopqog'i (metall buyum tiqilmaydi), HUQ (tok qochsa, darhol uzadi), simlar va zaryadlagichlarni bola yetmaydigan joyda saqlash. Shikastlangan simlar almashtiriladi.

@@ -1,0 +1,482 @@
+Asosiy mazmunga o‘tish|Перейти к основному содержанию|Skip to main content
+Kuzat, o‘lcha, tushuntir · interaktiv 3D darslik|Наблюдай, измеряй, объясняй · интерактивный 3D-учебник|Observe, measure, explain · interactive 3D textbook
+3D laboratoriya|3D-лаборатория|3D laboratory
+Masalalar|Задачи|Problems
+Natijalarim|Мои результаты|My results
+O‘qituvchi uchun|Для учителя|For the teacher
+Darslik haqida|Об учебнике|About the textbook
+Fizika 8 — 8-sinf o‘quvchilari uchun interaktiv elektron darslik · © 2026 · Elektron nashr tuzuvchisi: <a href="index.html#muallif">Meliqo‘ziyev D.J.</a> · Litsenziya: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>|Физика 8 — интерактивный электронный учебник для 8 класса · © 2026 · Составитель электронного издания: <a href="index.html#muallif">Meliqo‘ziyev D.J.</a> · Лицензия: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>|Physics 8 — an interactive electronic textbook for grade 8 · © 2026 · Electronic edition compiled by: <a href="index.html#muallif">Meliqo‘ziyev D.J.</a> · Licence: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a>
+Til / Язык / Language|Til / Язык / Language|Til / Язык / Language
+Yangi alifbo (ö, ş, ç, ğ)|Новый узбекский алфавит (ö, ş, ç, ğ)|New Uzbek alphabet (ö, ş, ç, ğ)
+Yangi alifbo: ö, ş, ç, ğ|Новый узбекский алфавит: ö, ş, ç, ğ|New Uzbek alphabet: ö, ş, ç, ğ
+Kun va tun rejimini almashtirish|Переключить дневной и ночной режим|Switch between light and dark mode
+Kun / tun rejimi|Дневной / ночной режим|Light / dark mode
+Menyuni ochish|Открыть меню|Open menu
+Asosiy navigatsiya|Основная навигация|Main navigation
+Bosh sahifa|Главная|Home
+Yo‘l|Путь|Breadcrumb
+Mundarija|Содержание|Contents
+Sahifa mundarijasi|Содержание страницы|On this page
+Sahifalar|Страницы|Pages
+3D model yuklanmoqda… (JavaScript kerak)|3D-модель загружается… (нужен JavaScript)|Loading 3D model… (JavaScript required)
+Amaliy|Практика|Practice
+Murakkab|Повышенная сложность|Challenge
+Eslash|Повторение|Recall
+Yordam ({#})|Помощь ({#})|Help ({#})
+Namuna javob bilan solishtirish|Сравнить с образцом|Compare with the sample answer
+Namuna javob|Образец ответа|Sample answer
+Mezon: asosiy fikr to‘g‘ri, sabab yoki dalil keltirilgan, atama va birliklar o‘rinli.|Критерий: основная мысль верна, приведена причина или доказательство, термины и единицы уместны.|Criterion: the main idea is right, a reason or evidence is given, and terms and units are used properly.
+Javobim mos|Мой ответ соответствует|My answer matches
+Qayta o‘ylab ko‘raman|Подумаю ещё|I will think again
+Javobingizni yozing; chizmani daftarga chizib, bu yerda tavsiflang|Запишите ответ; чертёж сделайте в тетради, здесь опишите его|Write your answer; draw any diagram in your notebook and describe it here
+Natija|Результат|Result
+Interaktiv model: zichlik (3D)|Интерактивная модель: плотность (3D)|Interactive model: density (3D)
+Asosiy bilim|Базовые знания|Core knowledge
+Javob va izoh|Ответ и пояснение|Answer and explanation
+To‘liq oynada ochish ↗|Открыть в полном окне ↗|Open full window ↗
+{#}-sinfdan takrorlash · {#} sahna|Повторение за {#} класс · {#} сцен|Review of grade {#} · {#} scenes
+Zichlik modelini yopish|Закрыть модель плотности|Close the density model
+— tanlang —|— выберите —|— select —
+Hisoblash|Вычисление|Calculation
+O‘zim yechaman|Решаю сам|Solve it myself
+Yechish usulini o‘rganaman|Изучаю способ решения|Learn the method
+Yechish usuli ({#} bosqich)|Способ решения ({#} этапов)|Method ({#} stages)
+<b>Noma’lumni ifodalash.</b> Formuladan izlanayotgan kattalikni chap tomonda yolg‘iz qoldiring.|<b>Выражение неизвестного.</b> Оставьте искомую величину одну в левой части формулы.|<b>Rearranging.</b> Leave the unknown alone on the left-hand side of the formula.
+Jadval|Таблица|Table
+Shartni qayta o‘qing va ma’lum kattaliklarni ustunga yozing.|Перечитайте условие и запишите известные величины столбиком.|Reread the problem and list the known quantities.
+Shartni qayta o‘qing va ma’lum kattaliklarni ustunga yozing. {*}|Перечитайте условие и запишите известные величины столбиком. {*}|Reread the problem and list the known quantities. {*}
+Topish kerak: {*}.|Найти: {*}.|Find: {*}.
+<b>Qiymatlarni qo‘yish.</b> Qiymatlarni birliklari bilan o‘rniga qo‘ying.|<b>Подстановка.</b> Подставьте значения вместе с единицами.|<b>Substitution.</b> Substitute the values with their units.
+<b>Qiymatlarni qo‘yish.</b> {*}|<b>Подстановка.</b> {*}|<b>Substitution.</b> {*}
+<b>Birliklar.</b> Hamma kattaliklar mos birliklarda, o‘tkazish shart emas.|<b>Единицы.</b> Все величины в согласованных единицах, перевод не нужен.|<b>Units.</b> All quantities are in consistent units; no conversion is needed.
+<b>Birliklar.</b> {*}|<b>Единицы.</b> {*}|<b>Units.</b> {*}
+<b>Berilganlar.</b> Shart, jadval yoki rasmdagi ma’lumotlar.|<b>Дано.</b> Данные из условия, таблицы или рисунка.|<b>Given.</b> Data from the text, table or figure.
+<b>Berilganlar.</b> {*}|<b>Дано.</b> {*}|<b>Given.</b> {*}
+<b>Topish kerak.</b> Javob birligi: {*}.|<b>Найти.</b> Единица ответа: {*}.|<b>Find.</b> Unit of the answer: {*}.
+<b>Topish kerak.</b> Javob birliksiz son.|<b>Найти.</b> Ответ — число без единицы.|<b>Find.</b> The answer is a number without a unit.
+<b>Topish kerak.</b> {*}. Javob birliksiz son.|<b>Найти.</b> {*}. Ответ — число без единицы.|<b>Find.</b> {*}. The answer is a number without a unit.
+<b>Topish kerak.</b> {*}. Javob birligi: {*}.|<b>Найти.</b> {*}. Единица ответа: {*}.|<b>Find.</b> {*}. Unit of the answer: {*}.
+<b>Topish kerak.</b> {*}|<b>Найти.</b> {*}|<b>Find.</b> {*}
+<b>Tekshirish.</b> Birlik {*} chiqdimi? {*}|<b>Проверка.</b> Получилась ли единица {*}? {*}|<b>Check.</b> Is the unit {*}? {*}
+<b>Tekshirish.</b> {*}|<b>Проверка.</b> {*}|<b>Check.</b> {*}
+Topilgan qiymatni formulaga qaytarib qo‘ying: shartdagi son chiqishi kerak. Natija kattaligi hayotiy tasavvurga mosligini baholang.|Подставьте найденное значение обратно в формулу: должно получиться число из условия. Оцените, правдоподобен ли результат.|Substitute your result back into the formula: you should recover the given number. Judge whether the size of the result is realistic.
+<b>Hisoblash va yaxlitlash.</b> {*}|<b>Вычисление и округление.</b> {*}|<b>Calculation and rounding.</b> {*}
+<b>Qonun yoki formula.</b> Mavzudagi asosiy tushuncha va qoidalardan foydalaning.|<b>Закон или формула.</b> Используйте основные понятия и правила темы.|<b>Law or formula.</b> Use the key ideas and rules of the topic.
+<b>Qonun yoki formula.</b> {*}|<b>Закон или формула.</b> {*}|<b>Law or formula.</b> {*}
+Birliklarni moslang: {*}. Keyin formulaga qo‘yib hisoblang.|Согласуйте единицы: {*}. Затем подставьте в формулу и вычислите.|Convert the units: {*}. Then substitute into the formula and calculate.
+Sonlarni o‘rniga qo‘ying: {*}. Hisoblashni o‘zingiz yakunlang.|Подставьте числа: {*}. Вычисление завершите сами.|Substitute the numbers: {*}. Finish the calculation yourself.
+Shartdan ma’lum kattaliklarni ajrating: {*}.|Выпишите известные величины из условия: {*}.|Pick out the known quantities: {*}.
+Kerakli bog‘lanish: {*}|Нужная зависимость: {*}|Relationship needed: {*}
+Kerakli tushuncha «{*}» mavzusida: <a href="{@}">qisqacha nazariyani oching</a>.|Нужное понятие — в теме «{*}»: <a href="{@}">откройте краткую теорию</a>.|The idea you need is in the topic “{*}”: <a href="{@}">open the short theory</a>.
+3D modelda shunga o‘xshash holatni qo‘yib, natijani solishtiring: <a href="{@}">modelni ochish</a>.|Установите похожее состояние на 3D-модели и сравните результат: <a href="{@}">открыть модель</a>.|Set up a similar case on the 3D model and compare: <a href="{@}">open the model</a>.
+Izoh va dalil|Пояснение и доказательство|Explanation and evidence
+Amal|Действие|Operation
+Tanlov|Выбор|Choice
+o‘zgarmaydi|не изменится|stays the same
+Siz:|Вы:|You:
+Qonun yoki formula.|Закон или формула.|Law or formula.
+Yakun|Итог|Wrap-up
+Belgisi|Обозначение|Symbol
+{#}-reja bandi|Пункт плана {#}|Plan item {#}
+Reja bandlari ({#} ta, {#}D)|Пункты плана ({#}, {#}D)|Plan items ({#}, {#}D)
+<a href="#{@}">{*}</a>|<a href="#{@}">{*}</a>|<a href="#{@}">{*}</a>
+<a href="{@}">{*}</a>|<a href="{@}">{*}</a>|<a href="{@}">{*}</a>
+<a class="{@}" href="{@}">{*}</a>|<a class="{@}" href="{@}">{*}</a>|<a class="{@}" href="{@}">{*}</a>
+<span class="num">{#}</span>{*}|<span class="num">{#}</span>{*}|<span class="num">{#}</span>{*}
+<span class="{@}">{*}</span>|<span class="{@}">{*}</span>|<span class="{@}">{*}</span>
+<b>{*}</b>|<b>{*}</b>|<b>{*}</b>
+«{*}»|«{*}»|“{*}”
+{#}. {*}|{#}. {*}|{#}. {*}
+A) {*}|A) {*}|A) {*}
+B) {*}|B) {*}|B) {*}
+D) {*}|D) {*}|D) {*}
+E) {*}|E) {*}|E) {*}
+<b>{#}.</b> {*}|<b>{#}.</b> {*}|<b>{#}.</b> {*}
+To‘g‘ri javob: <b>{*}</b>.|Правильный ответ: <b>{*}</b>.|Correct answer: <b>{*}</b>.
+To‘g‘ri javob: <b>{*}</b>. {*}|Правильный ответ: <b>{*}</b>. {*}|Correct answer: <b>{*}</b>. {*}
+To‘g‘ri javob: {*}|Правильный ответ: {*}|Correct answer: {*}
+Bugun nimani bilib olaman?|Что я сегодня узнаю?|What will I learn today?
+Qisqacha nazariya|Краткая теория|Short theory
+O‘lchash noaniqligi|Погрешность измерений|Measurement uncertainty
+Sun’iy intellekt bilan ishlash|Работа с искусственным интеллектом|Working with AI
+Tipik xatolar|Типичные ошибки|Common mistakes
+Bilimingizni tekshiring|Проверьте свои знания|Check your knowledge
+Blits-so‘rov|Блиц-опрос|Quick questions
+Topshiriqlar|Задания|Tasks
+Adabiyotlar|Литература|References
+Dars oxirida men:|К концу урока я:|By the end of the lesson I can:
+Tayanch tushunchalar|Опорные понятия|Key ideas
+Har bir band o‘z boshlang‘ich holati bilan ochiladi. Taxminingiz saqlanadi va «Tushuntir» qadamida o‘lchash bilan solishtiriladi.|Каждый пункт открывается в своём начальном состоянии. Ваше предположение сохранится и на шаге «Объясни» будет сравнено с измерением.|Each item opens in its own starting state. Your prediction is saved and compared with the measurement in the “Explain” step.
+Qiziqtir|Заинтересуй|Engage
+Taxmin qil|Предположи|Predict
+Bajar|Выполни|Do
+Kuzat|Наблюдай|Observe
+Tushuntir|Объясни|Explain
+Xatoni tekshir|Проверь ошибку|Check a mistake
+Yangi vaziyatda qo‘lla|Примени в новой ситуации|Apply in a new situation
+Taxminimni saqlash|Сохранить предположение|Save my prediction
+Bir vaqtda faqat bitta kattalikni o‘zgartiring, qolganlariga tegmang. Modelni barmoq, sichqoncha yoki strelkalar bilan aylantirish mumkin.|Меняйте за раз только одну величину, остальные не трогайте. Модель можно вращать пальцем, мышью или стрелками.|Change only one quantity at a time and leave the others alone. You can rotate the model with a finger, the mouse or the arrow keys.
+Qo‘shilaman|Согласен|Agree
+Qo‘shilmayman|Не согласен|Disagree
+↺ Tajribani qaytarish|↺ Повторить опыт|↺ Repeat the experiment
+Yechim|Решение|Solution
+← Oldingi qadam|← Предыдущий шаг|← Previous step
+Oldingi qadam|Предыдущий шаг|Previous step
+Keyingi qadam →|Следующий шаг →|Next step →
+Sun’iy intellekt yordamchisi shunday javob berdi. U tayyor misol: internet kerak emas.|Помощник с искусственным интеллектом ответил так. Это готовый пример: интернет не нужен.|An AI assistant gave this answer. It is a prepared example: no internet is needed.
+Bu javobga qanday baho berasiz? Manba, birlik, hisob yoki tajribaga tayaning.|Как вы оцените этот ответ? Опирайтесь на источник, единицы, расчёт или опыт.|How would you judge this answer? Rely on a source, units, a calculation or an experiment.
+Tahlilni ko‘rish|Посмотреть разбор|View the analysis
+Tekshirish ro‘yxati|Контрольный список|Checklist
+Formula darslikdagi formula bilan bir xilmi?|Совпадает ли формула с формулой учебника?|Is the formula the same as in the textbook?
+Birliklar mos keladimi va son hayotiy kattalikka o‘xshaydimi?|Согласованы ли единицы и правдоподобно ли число?|Do the units match, and is the number realistic?
+Xulosani 3D modelda yoki tajribada tekshirish mumkinmi?|Можно ли проверить вывод на 3D-модели или в опыте?|Can the conclusion be tested on the 3D model or by experiment?
+Sun’iy intellektga ism, maktab, manzil, telefon raqami va suratingizni yozmang. Xizmatlardan kattalar ruxsati bilan foydalaning.|Не сообщайте искусственному интеллекту имя, школу, адрес, номер телефона и не отправляйте фото. Пользуйтесь сервисами с разрешения взрослых.|Do not give an AI your name, school, address, phone number or photo. Use such services with an adult’s permission.
+Sababi va to‘g‘ri tushuncha|Причина и верное представление|Reason and correct idea
+{#} savol. Tekshirgandan keyin har bir javobning izohi ochiladi.|{#} вопросов. После проверки откроется пояснение к каждому ответу.|{#} questions. After checking, an explanation opens for each answer.
+Qayta urinish|Попробовать снова|Try again
+Avval javobni ovoz chiqarib ayting, keyin savolni bosib izohni oching.|Сначала ответьте вслух, затем нажмите на вопрос, чтобы открыть пояснение.|Say your answer aloud first, then select the question to open the explanation.
+Masalalar bankida ochish →|Открыть в банке задач →|Open in the problem bank →
+Qo‘shimcha mini-tajriba (Muallif mashqi)|Дополнительный мини-опыт (авторское упражнение)|Extra mini-experiment (author’s exercise)
+Muallif mashqi|Авторское упражнение|Author’s exercise
+Modelga qo‘yish|Установить на модели|Set on the model
+Jadvalni tekshirish|Проверить таблицу|Check the table
+Xulosangizni bir gapda daftarga yozing: qaysi kattalik o‘zgardi, natija qanday bog‘landi?|Запишите вывод в тетрадь одним предложением: какая величина менялась и как от неё зависит результат?|Write your conclusion in one sentence in your notebook: which quantity changed and how did the result depend on it?
+Rasmlar: shu ikki nashrdan; 3D modellar elektron nashr uchun yaratilgan.|Рисунки — из этих двух изданий; 3D-модели созданы для электронного издания.|Figures are from these two books; the 3D models were made for the electronic edition.
+BIPM. The International System of Units (SI Brochure), 9th ed., 2019.|BIPM. The International System of Units (SI Brochure), 9th ed., 2019.|BIPM. The International System of Units (SI Brochure), 9th ed., 2019.
+bipm.org|bipm.org|bipm.org
+OECD. PISA 2025 Science Framework.|OECD. PISA 2025 Science Framework.|OECD. PISA 2025 Science Framework.
+pisa-framework.oecd.org|pisa-framework.oecd.org|pisa-framework.oecd.org
+{#} daqiqalik reja|План на {#} минут|{#}-minute plan
+Daqiqa|Минуты|Minutes
+Bosqich|Этап|Stage
+Faoliyat|Деятельность|Activity
+Kirish|Введение|Introduction
+Juftlikda {#} qadam. Taxmin saqlangach model ochiladi, natija daftarga yoziladi.|{#} шагов в парах. После сохранения предположения открывается модель, результат записывается в тетрадь.|{#} steps in pairs. Once the prediction is saved, the model opens; results go in the notebook.
+Mustahkamlash|Закрепление|Consolidation
+«Bugun nimani bilib oldim?» — bir gap. Uy vazifasi e’lon qilinadi.|«Что я сегодня узнал?» — одно предложение. Объявляется домашнее задание.|“What did I learn today?” — one sentence. Homework is announced.
+Jihozlar|Оборудование|Equipment
+Xavfsizlik|Безопасность|Safety
+Muhokama savollari|Вопросы для обсуждения|Discussion questions
+Natija, faoliyat, baholash|Результат, деятельность, оценивание|Outcome, activity, assessment
+Ta’lim natijasi|Результат обучения|Learning outcome
+Baholash dalili|Подтверждение для оценивания|Assessment evidence
+Taxmin va o‘lchash yozuvi; «Yangi vaziyat» savoli|Запись предположения и измерения; вопрос «Новая ситуация»|Record of prediction and measurement; the “New situation” question
+Baholash mezoni|Критерии оценивания|Assessment criteria
+Ball|Балл|Marks
+Hisob, birlik va izoh to‘g‘ri, o‘lchashga tayangan|Расчёт, единица и пояснение верны и опираются на измерение|Calculation, unit and explanation are correct and based on measurement
+Fikr to‘g‘ri, lekin birlik yoki dalil yetishmaydi|Мысль верна, но не хватает единицы или доказательства|The idea is right, but the unit or evidence is missing
+Javob yo‘q yoki qonunga zid|Ответа нет или он противоречит закону|No answer, or it contradicts the law
+Tabaqalashtirish|Дифференциация|Differentiation
+Matn o‘qish qiyin bo‘lsa: «Tinglash» tugmasi, og‘zaki javob yoki rasm chizish.|Если трудно читать текст: кнопка «Слушать», устный ответ или рисунок.|If reading is difficult: the “Listen” button, an oral answer or a drawing.
+Uy vazifasi|Домашнее задание|Homework
+Dastlabki taxminim|Моё первоначальное предположение|My initial prediction
+Dastlabki taxminingizni yozing|Запишите первоначальное предположение|Write your initial prediction
+O‘rganish qadamlari|Шаги изучения|Learning steps
+Taxminimning sababi|Обоснование предположения|Reason for my prediction
+Nima uchun shunday deb o‘ylaysiz?|Почему вы так думаете?|Why do you think so?
+Kuzatuvim|Мои наблюдения|My observations
+Kamida ikki o‘lchash natijasini yozing|Запишите не менее двух результатов измерений|Write at least two measured results
+Bahoyim va dalilim|Моя оценка и доказательство|My judgement and evidence
+Qaysi joyi shubhali? Qanday tekshirish mumkin?|Что вызывает сомнение? Как это проверить?|Which part is doubtful? How can it be checked?
+Qarshi misol yoki dalil|Контрпример или доказательство|Counterexample or evidence
+Qarshi misol yoki dalil yozing|Запишите контрпример или доказательство|Write a counterexample or evidence
+{#}-savol|Вопрос {#}|Question {#}
+Mini-tajriba jadvali|Таблица мини-опыта|Mini-experiment table
+Ushbu mashqda|В этом упражнении|In this exercise
+Diqqatingizni jamlang!|Сосредоточьтесь!|Focus!
+Amaliy topshiriq|Практическое задание|Practice task
+Murakkab topshiriq|Задание повышенной сложности|Challenge task
+Interaktiv model: mashq rejimi (3D)|Интерактивная модель: режим упражнения (3D)|Interactive model: practice mode (3D)
+Hayotda qo‘llash|Применение в жизни|Real-life application
+Eslatma|Памятка|Reminder
+Davomi|Продолжение|Continue
+Qisqa tekshiruv|Быстрая проверка|Quick check
+Izohni ochish|Открыть пояснение|Open the explanation
+Topshiriqlar daftardagi asl raqami va bandlari bilan berilgan.|Задания даны с исходными номерами и пунктами рабочей тетради.|Tasks keep their original workbook numbers and parts.
+Model mashq rejimida: javob yashirilgan. Berilganlarni boshqaruvdan o‘qing, noma’lumni hisoblang va tekshiring. Bu <b>Muallif mashqi</b>, daftardagi topshiriqlar soniga kirmaydi.|Модель в режиме упражнения: ответ скрыт. Прочитайте данные на панели, рассчитайте неизвестное и проверьте. Это <b>авторское упражнение</b>, оно не входит в число заданий тетради.|The model is in practice mode: the answer is hidden. Read the given values from the controls, calculate the unknown and check it. This is an <b>author’s exercise</b> and is not counted among the workbook tasks.
+Mashqqa qaytish ↑|Вернуться к упражнению ↑|Back to the exercise ↑
+Namuna qaror|Образец решения|Sample decision
+Avval berilganlarni yozing, birliklarni SI ga keltiring, keyin formulani tanlang.|Сначала запишите данные, переведите единицы в СИ, затем выберите формулу.|First list the given values, convert units to SI, then choose the formula.
+Javobni shartdagi sonlar aniqligiga mos yaxlitlang va birligini yozing.|Округлите ответ согласно точности данных и запишите единицу.|Round the answer to match the precision of the data and write the unit.
+Natijani formulaga qaytarib qo‘yib tekshiring.|Проверьте результат обратной подстановкой в формулу.|Check the result by substituting it back into the formula.
+Ko‘p uchraydigan xatolar|Частые ошибки|Frequent mistakes
+Umumlashtirish|Обобщение|Generalise
+Mavzuga qaytish|Вернуться к теме|Back to the topic
+Bajarilgan bandlarni ko‘rish|Посмотреть выполненные пункты|View completed items
+Izohim|Моё пояснение|My explanation
+Bir gapda yozing|Запишите одним предложением|Write one sentence
+Qarorim va dalilim|Моё решение и доказательство|My decision and evidence
+Qaror: … Dalil: …|Решение: … Доказательство: …|Decision: … Evidence: …
+Keyingi mavzu|Следующая тема|Next topic
+Oldingi mavzu|Предыдущая тема|Previous topic
+O‘rganishni davom ettirish|Продолжить изучение|Continue learning
+Grafik va sxema|График и схема|Graph and diagram
+Test|Тест|Test
+Javob variantlari|Варианты ответа|Answer options
+son (ta)|число (шт.)|number (count)
+son (marta)|число (раз)|number (times)
+son va birlik, masalan: {*}|число и единица, например: {*}|number and unit, for example: {*}
+Yechimni ochish|Открыть решение|Open the solution
+kamayadi|уменьшится|decreases
+ortadi|увеличится|increases
+To‘ldirish uchun katak qog‘oz|Клетчатая бумага для заполнения|Grid paper to fill in
+{#} ta topshiriq|Заданий: {#}|{#} tasks
+{#} marta ortadi|увеличится в {#} раза|increases {#} times
+{#} marta kamayadi|уменьшится в {#} раза|decreases {#} times
+{#} marta katta|в {#} раза больше|{#} times greater
+{#} marta kichik|в {#} раза меньше|{#} times smaller
+Yordam kerak bo‘lsa: «Yechish usulini o‘rganaman» rejimi va mashqdagi {*}topshiriq.|Если нужна помощь: режим «Изучаю способ решения» и задания упражнения: {*}|If help is needed: “Learn the method” mode and exercise tasks {*}
+Tez bajarganlarga: mashqdagi {*}topshiriq va o‘z tajriba rejasini tuzish.|Для быстро справившихся: задания упражнения {*} и составление своего плана опыта.|For fast finishers: exercise tasks {*} and planning your own experiment.
+{#}-, {#}-|{#}, {#}|{#}, {#}
+{#}-, {#}-, {#}-|{#}, {#}, {#}|{#}, {#}, {#}
+{#}-|{#}|{#}
+Asosiy formulalar|Основные формулы|Main formulas
+Formula va birliklar|Формулы и единицы|Formulas and units
+[Jami]|[Всего]|[Total]
+<b>Bajarish usuli</b>|<b>Ход работы</b>|<b>Method</b>
+<b>Savollar</b>|<b>Вопросы</b>|<b>Questions</b>
+Umumiy test, {#}-bet|Итоговый тест, с. {#}|Final test, p. {#}
+Bob nazorati, {#}-bet|Контроль по главе, с. {#}|Chapter test, p. {#}
+Mashq daftari, {#}-bet|Рабочая тетрадь, с. {#}|Workbook, p. {#}
+Darslik, {#}-bet|Учебник, с. {#}|Textbook, p. {#}
+{#}-bob|Глава {#}|Chapter {#}
+{#}-BOB · {*}|ГЛАВА {#} · {*}|CHAPTER {#} · {*}
+{#}-bob. {*}|Глава {#}. {*}|Chapter {#}. {*}
+Elektr zaryad va elektr maydon|Электрический заряд и электрическое поле|Electric charge and electric field
+Elektr tokining ishi va quvvati|Работа и мощность электрического тока|Work and power of electric current
+Turli muhitlarda elektr toki|Электрический ток в различных средах|Electric current in different media
+Magnit maydon|Магнитное поле|Magnetic field
+Darslikdan {#} ta, mashq daftaridan {#} ta topshiriq. Natija bitta joyda saqlanadi: shu yerda, mashq sahifasida va masalalar bankida bir xil ko‘rinadi.|Из учебника — {#}, из рабочей тетради — {#} заданий. Результат хранится в одном месте и одинаково виден здесь, на странице упражнения и в банке задач.|{#} tasks from the textbook and {#} from the workbook. Results are stored in one place and look the same here, on the exercise page and in the problem bank.
+{#}-mashq. {*}|Упражнение {#}. {*}|Exercise {#}. {*}
+{#}-mashq|Упражнение {#}|Exercise {#}
+{#}-mavzu|Тема {#}|Topic {#}
+{#}-mavzu. {*}|Тема {#}. {*}|Topic {#}. {*}
+{#}-misol|Пример {#}|Example {#}
+{#}-topshiriq|Задание {#}|Task {#}
+{#}-rasm. {*}|Рис. {#}. {*}|Fig. {#}. {*}
+{#}-jadval. {*}|Таблица {#}. {*}|Table {#}. {*}
+{#}-laboratoriya ishi|Лабораторная работа {#}|Laboratory work {#}
+CSV yuklab olish|Скачать CSV|Download CSV
+Mezon|Критерий|Criterion
+Jihoz va xavfsizlik|Оборудование и безопасность|Equipment and safety
+O‘lchash|Измерение|Measurement
+Hisob va birliklar|Расчёт и единицы|Calculation and units
+Jadval tahlili|Анализ таблицы|Table analysis
+Dalilli xulosa|Обоснованный вывод|Evidence-based conclusion
+Jadvalni to‘ldiring.|Заполните таблицу.|Complete the table.
+Jadvalni to‘ldiring. Birinchi qator namuna.|Заполните таблицу. Первая строка — образец.|Complete the table. The first row is an example.
+Jadvalni to‘ldiring va grafik chizing.|Заполните таблицу и постройте график.|Complete the table and draw a graph.
+Grafik chizing.|Постройте график.|Draw a graph.
+Bo‘sh joylarni to‘ldiring.|Заполните пропуски.|Fill in the gaps.
+Birliklarni almashtiring.|Переведите единицы.|Convert the units.
+Fikr rost bo‘lsa R, yolg‘on bo‘lsa Y harfini yozing. Yolg‘on fikrni tuzating.|Если утверждение верно, напишите R, если ложно — Y. Исправьте ложное утверждение.|Write R if the statement is true and Y if it is false. Correct the false statement.
+Internetsiz ham ochiladigan shu sahifa, proyektor yoki o‘quvchi qurilmasi; imkon bo‘lsa: {*}.|Эта страница (открывается и без интернета), проектор или устройство ученика; по возможности: {*}.|This page (also works offline), a projector or student device; if possible: {*}.
+batareyalar, lampochka, kalit, simlar, ampermetr, voltmetr, rezistorlar|батареи, лампочка, ключ, провода, амперметр, вольтметр, резисторы|batteries, lamp, switch, wires, ammeter, voltmeter, resistors
+tasma magnitlar, kompas, qog‘oz qisqichlar, mis sim, temir mix, batareya|полосовые магниты, компас, скрепки, медный провод, железный гвоздь, батарея|bar magnets, compass, paper clips, copper wire, iron nail, battery
+ikki elektrod, 6 V li batareya, osh tuzi, distillangan suv, milliampermetr|два электрода, батарея 6 В, поваренная соль, дистиллированная вода, миллиамперметр|two electrodes, 6 V battery, table salt, distilled water, milliammeter
+elektroskop, shisha va ebonit tayoqcha, shoyi va jun mato, yengil sharchalar|электроскоп, стеклянная и эбонитовая палочки, шёлк и шерсть, лёгкие шарики|electroscope, glass and ebonite rods, silk and wool, light balls
+past kuchlanishli manba, lampochka, ampermetr, voltmetr, asbob yorliqlari rasmlari|источник низкого напряжения, лампочка, амперметр, вольтметр, фото табличек приборов|low-voltage source, lamp, ammeter, voltmeter, pictures of appliance labels
+Faqat {#}–{#} V li manbalar. Zanjir yig‘ib bo‘lingach ulanadi, qisqa tutashuvga yo‘l qo‘yilmaydi.|Только источники {#}–{#} В. Источник подключают после сборки цепи, короткое замыкание недопустимо.|Only {#}–{#} V sources. Connect the source after the circuit is built and avoid short circuits.
+Faqat 1,5–12 V li manbalar. Zanjir yig‘ib bo‘lingach ulanadi, qisqa tutashuvga yo‘l qo‘yilmaydi.|Только источники 1,5–12 В. Источник подключают после сборки цепи, короткое замыкание недопустимо.|Only 1.5–12 V sources. Connect the source after the circuit is built and avoid short circuits.
+Kuchli magnitlarni barmoq orasiga qisib olishdan, telefon va bank kartasiga yaqinlashtirishdan saqlaning. G‘altak tokini uzoq ulab turmang.|Не зажимайте пальцы между сильными магнитами, не подносите их к телефону и банковской карте. Не держите катушку долго под током.|Do not trap fingers between strong magnets or bring them near phones and bank cards. Do not leave the coil current on for long.
+Eritmalar 9 V dan oshmagan kuchlanishda, shamollatilgan xonada tekshiriladi. Vakuum, gaz va uchqun tajribalari faqat virtual.|Растворы проверяют при напряжении не выше 9 В в проветриваемом помещении. Опыты с вакуумом, газом и искрой — только виртуальные.|Solutions are tested at no more than 9 V in a ventilated room. Vacuum, gas and spark experiments are virtual only.
+Real tajribada faqat ishqalash bilan elektrlangan buyumlardan foydalaning. Momaqaldiroqda ochiq joyda kuzatuv o‘tkazilmaydi.|В реальном опыте используйте только тела, наэлектризованные трением. Не ведите наблюдений на открытом месте в грозу.|In real experiments use only objects charged by rubbing. Do not make observations outdoors in a thunderstorm.
+220 V li tarmoq bilan o‘quvchi tajriba o‘tkazmaydi. Qizigan asboblarga tegilmaydi.|Ученик не проводит опытов с сетью 220 В. Не касайтесь нагретых приборов.|Students do not experiment with the 220 V mains. Do not touch hot appliances.
+Maqsad va xavfsizlik|Цель и безопасность|Aim and safety
+Tajriba|Опыт|Experiment
+Kitobdagi tajriba|Опыт из учебника|Textbook experiment
+Muhokama|Обсуждение|Discussion
+Tajriba virtual: asbob ko‘rsatishi 3D modeldagi hisobdan olinadi, uni o‘zingiz o‘qiysiz. Real natijalar biroz farq qilishi tabiiy.|Опыт виртуальный: показания приборов рассчитываются в 3D-модели, снимаете их вы. Реальные результаты могут немного отличаться.|The experiment is virtual: instrument readings come from the 3D model’s calculation, and you read them yourself. Real results may differ slightly.
+Avval kuzataman|Сначала смотрю|Watch first
+Pauza|Пауза|Pause
+Qayta ko‘rish|Посмотреть снова|Watch again
+{#}-qadam. {*}|Шаг {#}. {*}|Step {#}. {*}
+Jihozlarni tanlang|Выберите оборудование|Select the equipment
+Tanlovni tekshirish|Проверить выбор|Check the selection
+O‘lchang va jadvalni to‘ldiring|Измерьте и заполните таблицу|Measure and complete the table
+«O‘rnatish» tugmasi modelni shu qator shartiga keltiradi. Ko‘rsatishni modeldagi asbobdan o‘qing, hisoblash ustunlarini o‘zingiz to‘ldiring.|Кнопка «Установить» приводит модель к условиям строки. Показания снимайте с приборов модели, расчётные столбцы заполняйте сами.|The “Set” button brings the model to that row’s conditions. Read the instruments in the model and fill in the calculated columns yourself.
+Namuna xulosa bilan solishtirish|Сравнить с образцом вывода|Compare with the sample conclusion
+Baholash ({#} ball)|Оценивание ({#} баллов)|Assessment ({#} marks)
+Dastlabki to‘rt mezon avtomatik tekshiriladi ({#} ball). Xulosani dastur baholamaydi: «o‘qituvchi tekshiruvi kutilmoqda» holatida qoladi.|Первые четыре критерия проверяются автоматически ({#} баллов). Вывод программа не оценивает: он остаётся в состоянии «ожидает проверки учителя».|The first four criteria are checked automatically ({#} marks). The program does not mark the conclusion: it stays “awaiting teacher’s check”.
+{#} ball belgisi|Признак {#} баллов|{#}-mark descriptor
+Ball ({#}–{#})|Балл ({#}–{#})|Marks ({#}–{#})
+Ball (0–2)|Балл (0–2)|Marks (0–2)
+Kerakli jihozlar tanlangan, ortiqchasi yo‘q|Выбрано нужное оборудование без лишнего|The right equipment is selected with nothing extra
+Asbob ko‘rsatishi to‘g‘ri o‘qilgan|Показания приборов сняты верно|Instruments are read correctly
+Hisoblash ustunlari to‘g‘ri|Расчётные столбцы верны|Calculated columns are correct
+Barcha qator to‘ldirilgan, shart o‘zgartirilgan|Все строки заполнены, условия менялись|All rows completed, conditions varied
+Xulosa o‘lchangan sonlarga tayangan|Вывод опирается на измеренные значения|The conclusion is based on measured values
+Natijani saqlash|Сохранить результат|Save the result
+Yana sinayman|Попробую ещё раз|Try again
+Chop etish|Печать|Print
+Rejim|Режим|Mode
+musbat|положительный|positive
+manfiy|отрицательный|negative
+O‘z bahom|Моя оценка|My assessment
+Qisqa javob yozing|Напишите краткий ответ|Write a short answer
+kichik|малая|small
+katta|большая|large
+teng|равна|equal
+bir xil|одинаково|the same
+shisha|стекло|glass
+mis|медь|copper
+temir|железо|iron
+metall|металл|metal
+rost|верно|true
+yolg‘on|неверно|false
+kimyoviy|химическое|chemical
+{#}-ustun|столбец {#}|column {#}
+Koordinatalar boshidan o‘tuvchi to‘g‘ri chiziq.|Прямая, проходящая через начало координат.|A straight line through the origin.
+Asbob|Прибор|Appliance
+dazmol|утюг|iron
+Qo‘shimcha|Дополнительно|Extra
+QO‘SHIMCHA BO‘LIMLAR|ДОПОЛНИТЕЛЬНЫЕ РАЗДЕЛЫ|ADDITIONAL SECTIONS
+tuzli suv|солёная вода|salt water
+yuqoriga|вверх|upwards
+pastga|вниз|downwards
+o‘ngga|вправо|to the right
+chapga|влево|to the left
+nolga teng|равна нулю|equal to zero
+zaryadsiz|незаряженный|uncharged
+tortiladi|притягивается|attracted
+Moddasi|Вещество|Material
+moddasi|вещество|material
+Xulosam va dalilim|Мой вывод и доказательство|My conclusion and evidence
+Xulosa va dalil|Вывод и доказательство|Conclusion and evidence
+yo‘nalishi|направление|direction
+Bob yakuni|Итог главы|Chapter review
+{#} ta nazorat savoli|Контрольных вопросов: {#}|{#} review questions
+issiqlik|тепловое|thermal
+yorug‘lik|световое|light
+mexanik|механическое|mechanical
+farqi yo‘q|нет разницы|no difference
+eng katta|наибольшая|greatest
+saqlagich|предохранитель|fuse
+yonadi|горит|lights
+yonmaydi|не горит|does not light
+yorqinroq yonadi|горит ярче|is brighter
+chaqmoq|молния|lightning
+magnit|магнит|magnet
+quvvat|мощность|power
+tok kuchi|сила тока|current
+qarshilik|сопротивление|resistance
+energiya|энергия|energy
+kuchayadi|усиливается|becomes stronger
+Qisqichlar soni|Число скрепок|Number of clips
+soat strelkasi bo‘yicha|по часовой стрелке|clockwise
+soat strelkasiga qarshi|против часовой стрелки|anticlockwise
+To‘g‘ri chiziq.|Прямая линия.|A straight line.
+parallel guruh|параллельная группа|parallel group
+Belgi|Обозначение|Symbol
+Bir-birini baholash|Взаимооценивание|Peer assessment
+O‘zini o‘zi baholash|Самооценивание|Self-assessment
+Ushbu bobda|В этой главе|In this chapter
+Mavzuga kirish|Введение в тему|Getting started
+Bob mavzulari|Темы главы|Chapter topics
+Nazorat savollari|Контрольные вопросы|Review questions
+Refleksiya|Рефлексия|Reflection
+Muhokama uchun savollar|Вопросы для обсуждения|Questions for discussion
+Buyruq so‘zlar nimani bildiradi?|Что означают слова-команды?|What do the command words mean?
+Har bir gapni o‘qing va o‘zingizga halol baho bering. Tanlov shu qurilmada saqlanadi.|Прочитайте каждое предложение и честно оцените себя. Выбор хранится на этом устройстве.|Read each statement and assess yourself honestly. Your choice is stored on this device.
+Men bajara olaman|Я умею|I can
+Bahoyim|Моя оценка|My rating
+Bahoyim: {#}-band|Моя оценка: пункт {#}|My rating: item {#}
+Bobgacha bo‘lgan fikrlarim|Мои мысли до изучения главы|My ideas before the chapter
+Hozircha nimalarni bilasiz? Fikringizni yozing, bob oxirida qaytib o‘qiysiz.|Что вы уже знаете? Запишите мысли и перечитайте их в конце главы.|What do you know already? Write your ideas and reread them at the end of the chapter.
+Ishonchim komil|Уверен|Confident
+Qisman|Частично|Partly
+Takrorlashim kerak|Нужно повторить|Need to review
+Fikringizni yozing|Запишите свои мысли|Write your thoughts
+Vaqt, s|Время, с|Time, s
+Vaqt, min|Время, мин|Time, min
+Harorat, °C|Температура, °C|Temperature, °C
+Tok kuchi, A|Сила тока, А|Current, A
+Tok kuchi I, A|Сила тока I, А|Current I, A
+Kuchlanish U, V|Напряжение U, В|Voltage U, V
+Loyiha|Проект|Project
+{*} · Fizika {#}|{*} · Физика {#}|{*} · Physics {#}
+Fizika {#}|Физика {#}|Physics {#}
+so‘z yoki belgi|слово или символ|word or symbol
+<i>I</i>, mA|<i>I</i>, мА|<i>I</i>, mA
+<i>r</i>, cm|<i>r</i>, см|<i>r</i>, cm
+{*} — Fizika {#}|{*} — Физика {#}|{*} — Physics {#}
+· {*}|· {*}|· {*}
+{#}-bet|с. {#}|p. {#}
+darslik, {#}–{#}-betlar|учебник, с. {#}–{#}|textbook, pp. {#}–{#}
+Darslik, {#}–{#}-betlar|Учебник, с. {#}–{#}|Textbook, pp. {#}–{#}
+Darslik, {#}-bet|Учебник, с. {#}|Textbook, p. {#}
+Mashq daftari, {#}–{#}-betlar|Рабочая тетрадь, с. {#}–{#}|Workbook, pp. {#}–{#}
+mashq daftari, {#}–{#}-betlar|рабочая тетрадь, с. {#}–{#}|workbook, pp. {#}–{#}
+{#}-BOB. {*}|ГЛАВА {#}. {*}|CHAPTER {#}. {*}
+{#} ta mavzu · {#} ta mashq · {#} ta topshiriq · {#} ta laboratoriya|Тем: {#} · упражнений: {#} · заданий: {#} · лабораторных: {#}|{#} topics · {#} exercises · {#} tasks · {#} labs
+<b>{#}</b> {*}|<b>{#}</b> {*}|<b>{#}</b> {*}
+{#}-mashq →|Упражнение {#} →|Exercise {#} →
+{#}-mashq sahifasi →|Страница упражнения {#} →|Exercise {#} page →
+← {#}-mavzu|← Тема {#}|← Topic {#}
+← {*}|← {*}|← {*}
+{*} →|{*} →|{*} →
+{#}-mashq, {#}-topshiriq|Упражнение {#}, задание {#}|Exercise {#}, task {#}
+{#}-bob, {#}-savol|Глава {#}, вопрос {#}|Chapter {#}, question {#}
+{#}-bob nazorati, {#}-savol|Контроль по главе {#}, вопрос {#}|Chapter {#} test, question {#}
+umumiy test, {#}-savol|итоговый тест, вопрос {#}|final test, question {#}
+Mashq daftari: {#}-mashq topshiriqlari ({#} ta)|Рабочая тетрадь: задания упражнения {#} ({#})|Workbook: exercise {#} tasks ({#})
+Mashq daftari, {#}-mashq: {*}|Рабочая тетрадь, упражнение {#}: {*}|Workbook, exercise {#}: {*}
+Manba: darslik, {#}–{#}-betlar; <a href="{@}">{#}-mashq</a> — mashq daftari, {#}–{#}-betlar.|Источник: учебник, с. {1}–{2}; <a href="{3}">упражнение {4}</a> — рабочая тетрадь, с. {5}–{6}.|Source: textbook, pp. {1}–{2}; <a href="{3}">exercise {4}</a> — workbook, pp. {5}–{6}.
+Manba: darslik, {#}-bet; <a href="{@}">{#}-mashq</a> — mashq daftari, {#}–{#}-betlar.|Источник: учебник, с. {1}; <a href="{2}">упражнение {3}</a> — рабочая тетрадь, с. {4}–{5}.|Source: textbook, p. {1}; <a href="{2}">exercise {3}</a> — workbook, pp. {4}–{5}.
+«Fizika. {#}-sinf» o‘quv qo‘llanmasi (yangi talqin), {#}-bob, {#}-mavzu, {#}–{#}-betlar.|«Физика. {#} класс», учебное пособие (новая редакция), глава {#}, тема {#}, с. {#}–{#}.|“Physics. Grade {#}”, study guide (new version), chapter {#}, topic {#}, pp. {#}–{#}.
+«Fizika. {#}-sinf» o‘quv qo‘llanmasi (yangi talqin), {#}-bob, {#}-mavzu, {#}-bet.|«Физика. {#} класс», учебное пособие (новая редакция), глава {#}, тема {#}, с. {#}.|“Physics. Grade {#}”, study guide (new version), chapter {#}, topic {#}, p. {#}.
+«Fizika. {#}-sinf. Mashq daftari», {#}-mashq, {#}–{#}-betlar.|«Физика. {#} класс. Рабочая тетрадь», упражнение {#}, с. {#}–{#}.|“Physics. Grade {#}. Workbook”, exercise {#}, pp. {#}–{#}.
+Interaktiv model: {*} (3D)|Интерактивная модель: {*} (3D)|Interactive model: {*} (3D)
+Avval taxmin qiling, keyin bitta kattalikni o‘zgartirib, asbob ko‘rsatishini va grafikni kuzating. Modeldagi qonun: <b>{*}</b>.|Сначала сделайте предположение, затем меняйте одну величину и наблюдайте за прибором и графиком. Закон модели: <b>{*}</b>.|Predict first, then change one quantity and watch the instrument and the graph. Law used in the model: <b>{*}</b>.
+<b>Modelning cheklovi:</b> {*}|<b>Ограничение модели:</b> {*}|<b>Model limitation:</b> {*}
+<b>Qonun:</b> {*} <b>Cheklov:</b> {*}|<b>Закон:</b> {*} <b>Ограничение:</b> {*}|<b>Law:</b> {*} <b>Limitation:</b> {*}
+<b>Fikr:</b> {*}|<b>Утверждение:</b> {*}|<b>Statement:</b> {*}
+<b>Diqqat</b>{*}|<b>Внимание</b>{*}|<b>Attention</b>{*}
+<b>Yechilgan misol.</b> {*}|<b>Решённый пример.</b> {*}|<b>Worked example.</b> {*}
+<b>{#}-qadam.</b> Ma’lum: {*}. Noma’lum: {*}.|<b>Шаг {#}.</b> Известно: {*}. Неизвестно: {*}.|<b>Step {#}.</b> Known: {*}. Unknown: {*}.
+<b>{#}-qadam.</b> {*}|<b>Шаг {#}.</b> {*}|<b>Step {#}.</b> {*}
+<b>Javob:</b> {*}|<b>Ответ:</b> {*}|<b>Answer:</b> {*}
+<b>Amaliy topshiriq.</b> {*}|<b>Практическое задание.</b> {*}|<b>Practice task.</b> {*}
+Qaysi atamaning ta’rifi berilgan: {*}?|Определение какого термина дано: {*}?|Which term is defined here: {*}?
+Bu — <b>{*}</b>. Boshqa atamalarning ta’rifi <a href="{@}">glossariyda</a>.|Это — <b>{*}</b>. Определения других терминов — <a href="{@}">в глоссарии</a>.|This is <b>{*}</b>. Other definitions are <a href="{@}">in the glossary</a>.
+{#}-qator: {*}|Строка {#}: {*}|Row {#}: {*}
+Mavzuni takrorlash kerak bo‘lsa: <a href="{@}">{#}. {*}</a>.|Если нужно повторить тему: <a href="{@}">{#}. {*}</a>.|To review the topic: <a href="{@}">{#}. {*}</a>.
+Mavzu: <a href="{@}">{#}. {*}</a>|Тема: <a href="{@}">{#}. {*}</a>|Topic: <a href="{@}">{#}. {*}</a>
+Bu fikr nima uchun noto‘g‘ri: {*}?|Почему это утверждение неверно: {*}?|Why is this statement wrong: {*}?
+«{*}» — {*}|«{*}» — {*}|“{*}” — {*}
+<b>Taxmin:</b> {*} Avval ayting, keyin jadvalni to‘ldiring. Har qatorda modelni sozlang, ko‘rsatishni <a href="#model3d">3D modeldan</a> o‘qing yoki hisoblang.|<b>Предположение:</b> {*} Сначала ответьте, затем заполните таблицу. В каждой строке настройте модель, снимите показание <a href="#model3d">с 3D-модели</a> или рассчитайте.|<b>Prediction:</b> {*} Answer first, then complete the table. For each row set up the model and read the value <a href="#model3d">from the 3D model</a> or calculate it.
+{*} savoli. O‘quvchilar taxmini doskaga yoziladi.|Вопрос {*} Предположения учеников записывают на доске.|The question {*} Students’ predictions are written on the board.
+{#}-band: {*}|Пункт {#}: {*}|Item {#}: {*}
+Testdan {#}–{#} savol va {#}-mashqning birinchi topshirig‘i.|{#}–{#} вопросов теста и первое задание упражнения {#}.|{#}–{#} test questions and the first task of exercise {#}.
+{#}-mashqdan ikki topshiriq va testdagi xato savollarni qayta ishlash. Uyda elektr tarmog‘i bilan tajriba topshirilmaydi.|Два задания упражнения {#} и разбор ошибок теста. Опыты с электросетью дома не задаются.|Two tasks from exercise {#} and a review of wrong test answers. No home experiments with the mains are set.
+Kitobdagi tajriba: {*} (darslik, {#}–{#}-betlar)|Опыт из учебника: {*} (с. {#}–{#})|Textbook experiment: {*} (pp. {#}–{#})
+{#}-laboratoriya|Лабораторная {#}|Lab {#}
+Maqsad: {*}|Цель: {*}|Aim: {*}
+Bu ishda {*}|В этой работе вы: {*}|In this lab you: {*}
+<b>Maqsad:</b> {*}|<b>Цель:</b> {*}|<b>Aim:</b> {*}
+<b>Sizga kerak bo‘ladi:</b> {*}|<b>Вам понадобится:</b> {*}|<b>You will need:</b> {*}
+<b>Xavfsizlik:</b> {*}|<b>Безопасность:</b> {*}|<b>Safety:</b> {*}
+<b>Xavfsizlik</b>{*}|<b>Безопасность</b>{*}|<b>Safety</b>{*}
+<b>Ishni boshlash.</b> {*}|<b>Перед началом.</b> {*}|<b>Before you start.</b> {*}
+<b>Eng muhimi</b>{*}|<b>Самое важное</b>{*}|<b>Most important</b>{*}
+Mavzu {#}|Тема {#}|Topic {#}
+Mavzu {#}. Darslik, {#}-bet.|Тема {#}. Учебник, с. {#}.|Topic {#}. Textbook, p. {#}.
+{#}-ish|Работа {#}|Lab {#}
+{#}-ish · {#}-bob|Работа {#} · глава {#}|Lab {#} · chapter {#}
+{#}-o‘tkazgich|проводник {#}|conductor {#}
+{#}-o‘tkazgich, {#}-o‘tkazgich|проводник {#}, проводник {#}|conductor {#}, conductor {#}
+{#}-ustun, {#}-ustun, {#}-ustun, {#}-ustun|столбцы {#}, {#}, {#}, {#}|columns {#}, {#}, {#}, {#}
+{#}-ustun, {#}-ustun, {#}-ustun|столбцы {#}, {#}, {#}|columns {#}, {#}, {#}
+{#}-ustun, {#}-ustun|столбцы {#}, {#}|columns {#}, {#}
+{*}. Topish kerak: {*}|{*}. Найти: {*}|{*}. Find: {*}
+noto‘g‘ri|неверно|wrong
+to‘g‘ri|верно|correct
+ortdi|увеличился|increased
+{#} marta|в {#} раза|{#} times
+{#} ta|{#}|{#}
+ta|шт.|count
+marta|раз|times
+<b>{*}</b> — {*} <span class="muted">(<a href="{@}">{#}</a>)</span>|<b>{*}</b> — {*} <span class="muted">(<a href="{@}">{#}</a>)</span>|<b>{*}</b> — {*} <span class="muted">(<a href="{@}">{#}</a>)</span>
+<b>{*}</b> — {*} <span class="muted">(<a href="{@}">{#}</a>, <a href="{@}">{#}</a>)</span>|<b>{*}</b> — {*} <span class="muted">(<a href="{@}">{#}</a>, <a href="{@}">{#}</a>)</span>|<b>{*}</b> — {*} <span class="muted">(<a href="{@}">{#}</a>, <a href="{@}">{#}</a>)</span>
+<b>{*}</b> — {*}|<b>{*}</b> — {*}|<b>{*}</b> — {*}
+<b>{@})</b> {*}|<b>{@})</b> {*}|<b>{@})</b> {*}

@@ -1,0 +1,145 @@
+Batareya 6 V, rezistor 12 Ω. O‘lchamasdan turib tok kuchini aytib bo‘ladimi?|Батарея 6 В, резистор 12 Ом. Можно ли назвать силу тока, не измеряя?|A 6 V battery and a 12 Ω resistor. Can you tell the current without measuring it?
+Om qonunini uch ko‘rinishda qo‘llayman|применяю закон Ома в трёх видах|use Ohm’s law in its three forms
+\(I(U)\) grafigidan qarshilikni topaman|нахожу сопротивление по графику \(I(U)\)|find resistance from an \(I(U)\) graph
+qarshilik kuchlanishga bog‘liq emasligini dalillayman|доказываю, что сопротивление не зависит от напряжения|show that resistance does not depend on voltage
+Qarshilik kuchlanishga bog‘liq emasligini dalillayman|Доказываю, что сопротивление не зависит от напряжения|I can show that resistance does not depend on voltage
+<b>Om qonuni</b> — o‘tkazgichdagi tok kuchi uning uchlaridagi kuchlanishga to‘g‘ri, qarshiligiga teskari proporsional.|<b>Закон Ома</b> — сила тока в проводнике прямо пропорциональна напряжению на его концах и обратно пропорциональна его сопротивлению.|<b>Ohm’s law</b> — the current in a conductor is directly proportional to the voltage across it and inversely proportional to its resistance.
+Rezistorning qarshiligini o‘zgartirmay, kuchlanishni oshiramiz. Kuchlanish 2 marta ortsa, tok ham 2 marta ortadi. Kuchlanishni saqlab, qarshilikni 2 marta oshirsak, tok 2 marta kamayadi.|Не меняя сопротивление резистора, увеличиваем напряжение. Если напряжение растёт в 2 раза, ток тоже растёт в 2 раза. Если при том же напряжении увеличить сопротивление в 2 раза, ток уменьшится в 2 раза.|Keep the resistance the same and raise the voltage. If the voltage doubles, the current doubles too. If we keep the voltage and double the resistance, the current halves.
+O‘tkazgichdagi tok kuchi uchlaridagi kuchlanishga to‘g‘ri, qarshilikka teskari proporsional. Qonun harorati o‘zgarmagan metall o‘tkazgich uchun aniq bajariladi.|Сила тока в проводнике прямо пропорциональна напряжению на его концах и обратно пропорциональна сопротивлению. Закон точно выполняется для металлического проводника при постоянной температуре.|The current in a conductor is directly proportional to the voltage across it and inversely proportional to its resistance. The law holds accurately for a metal conductor at constant temperature.
+Tok kuchining kuchlanishga bog‘liqligi. 2-o‘tkazgichning qarshiligi kattaroq, shuning uchun chizig‘i yotiqroq.|Зависимость силы тока от напряжения. Сопротивление проводника 2 больше, поэтому его линия более пологая.|Current against voltage. Conductor 2 has the greater resistance, so its line is less steep.
+Grafik|График|Graph
+Gorizontal o‘qda <i>U</i>, vertikal o‘qda <i>I</i> bo‘lsa, grafik koordinata boshidan o‘tuvchi to‘g‘ri chiziq. Qiyaligi \(1/R\): tik chiziqda qarshilik kichik.|Если по горизонтали отложить <i>U</i>, а по вертикали <i>I</i>, график — прямая через начало координат. Её наклон \(1/R\): у крутой линии сопротивление мало.|With <i>U</i> on the horizontal axis and <i>I</i> on the vertical axis, the graph is a straight line through the origin. Its slope is \(1/R\): a steep line means a small resistance.
+Qarshilikni topish|Нахождение сопротивления|Finding the resistance
+\(R = U/I\) qarshilikni <i>o‘lchash</i> usuli. Kuchlanish ortsa, tok ham shuncha ortadi, nisbat o‘zgarmaydi. Lampochkada tola qizigani uchun qarshilik ortadi va grafik egiladi.|\(R = U/I\) — это способ <i>измерить</i> сопротивление. Если растёт напряжение, во столько же раз растёт ток, отношение не меняется. В лампочке нить нагревается, сопротивление растёт, и график изгибается.|\(R = U/I\) is a way to <i>measure</i> resistance. When the voltage rises, the current rises in the same proportion, so the ratio stays the same. In a lamp the filament heats up, its resistance rises and the graph bends.
+Qarshiligi 44 Ω bo‘lgan choynak spirali 220 V kuchlanishga ulandi. Undan qanday tok o‘tadi? Kuchlanish 198 V ga tushib qolsa-chi?|Спираль чайника сопротивлением 44 Ом включили в сеть 220 В. Какой ток пойдёт через неё? А если напряжение упадёт до 198 В?|A kettle element of resistance 44 Ω is connected to 220 V. What current flows through it? What if the voltage drops to 198 V?
+<i>I</i>₁, <i>I</i>₂|<i>I</i>₁, <i>I</i>₂|<i>I</i>₁, <i>I</i>₂
+Om qonuni:|Закон Ома:|Ohm’s law:
+5 A va 4,5 A. Kuchlanish pasaysa, tok ham kamayadi va suv sekinroq qaynaydi.|5 А и 4,5 А. При снижении напряжения ток уменьшается, и вода закипает медленнее.|5 A and 4.5 A. When the voltage drops, the current falls and the water boils more slowly.
+Uzunligi 6 m, kesim yuzi 0,3 mm² bo‘lgan nikelin sim uchlariga 4 V kuchlanish berildi. Simdan qanday tok o‘tadi?|К никелиновому проводу длиной 6 м и сечением 0,3 мм² приложили напряжение 4 В. Какой ток пойдёт по проводу?|A voltage of 4 V is applied to a nickeline wire 6 m long with a cross-section of 0.3 mm². What current flows in the wire?
+Avval qarshilikni, keyin tokni topamiz:|Сначала найдём сопротивление, затем ток:|First find the resistance, then the current:
+\(R = U/I\) formulasidan “kuchlanish ortsa, qarshilik ham ortadi”, degan xulosa chiqmaydi. Kuchlanish ortsa, tok ham shuncha ortadi va nisbat o‘zgarmaydi. Qarshilik simning o‘ziga bog‘liq: uzunligi, kesimi va moddasiga.|Из формулы \(R = U/I\) не следует, что «при росте напряжения растёт и сопротивление». Ток растёт во столько же раз, и отношение не меняется. Сопротивление зависит от самого провода: длины, сечения и вещества.|The formula \(R = U/I\) does not mean that “when the voltage rises, the resistance rises”. The current rises in the same proportion and the ratio is unchanged. Resistance depends on the wire itself: its length, cross-section and material.
+Qarshilik haroratga bog‘liq emas, manba va asboblar ideal.|Сопротивление не зависит от температуры, источник и приборы идеальные.|Resistance does not depend on temperature; the source and meters are ideal.
+Kuchlanish 6 V dan 12 V ga oshirildi. Tok qanchaga yetadi?|Напряжение увеличили с 6 В до 12 В. Каким станет ток?|The voltage was raised from 6 V to 12 V. What will the current be?
+U 2 marta ortsa, I...|Если U увеличить в 2 раза, I...|If U doubles, I...
+Qarshilikni 12 Ω da saqlab, kuchlanishni 0 dan 12 V gacha oshiring.|Оставьте сопротивление 12 Ом и увеличивайте напряжение от 0 до 12 В.|Keep the resistance at 12 Ω and raise the voltage from 0 to 12 V.
+3, 6, 9 va 12 V dagi tokni o‘qib, grafik nuqtalarini belgilang.|Снимите ток при 3, 6, 9 и 12 В и отметьте точки графика.|Read the current at 3, 6, 9 and 12 V and mark the points on the graph.
+Nuqtalar bitta to‘g‘ri chiziqda yotadi: tok kuchlanishga to‘g‘ri proporsional. 6 V da 0,5 A, 12 V da 1 A.|Точки лежат на одной прямой: ток прямо пропорционален напряжению. При 6 В — 0,5 А, при 12 В — 1 А.|The points lie on one straight line: current is directly proportional to voltage. 0.5 A at 6 V and 1 A at 12 V.
+Kuchlanish ortsa, qarshilik ham ortadi|При росте напряжения растёт и сопротивление|When the voltage rises, the resistance rises too
+Qarshiligi 55 Ω o‘tkazgichdan 4 A o‘tishi uchun qancha kuchlanish kerak?|Какое напряжение нужно, чтобы через проводник 55 Ом шёл ток 4 А?|What voltage is needed for 4 A to flow through a 55 Ω conductor?
+Bir xil batareyaga kattaroq qarshilik ulansa, tok qanday o‘zgaradi?|Как изменится ток, если к той же батарее подключить большее сопротивление?|How does the current change if a larger resistance is connected to the same battery?
+R 3 marta ortsa, I...|Если R увеличить в 3 раза, I...|If R triples, I...
+Kuchlanishni 12 V da saqlab, R ni 6, 12 va 24 Ω qiling.|Оставьте напряжение 12 В и установите R равным 6, 12 и 24 Ом.|Keep the voltage at 12 V and set R to 6, 12 and 24 Ω.
+Tok qiymatlarini va \(I\cdot R\) ko‘paytmani yozing.|Запишите значения тока и произведение \(I\cdot R\).|Record the current values and the product \(I\cdot R\).
+\(I\cdot R\) har safar 12 V ga teng: tok qarshilikka teskari proporsional.|\(I\cdot R\) каждый раз равно 12 В: ток обратно пропорционален сопротивлению.|\(I\cdot R\) equals 12 V every time: current is inversely proportional to resistance.
+Qarshilik ortsa, manba kuchlanishi kamayadi|При росте сопротивления напряжение источника уменьшается|When the resistance rises, the source voltage falls
+24 V va 8 Ω. Tok kuchini toping.|24 В и 8 Ом. Найдите силу тока.|24 V and 8 Ω. Find the current.
+Ikki o‘tkazgich grafigi berilgan. Qaysi birining qarshiligi katta?|Даны графики двух проводников. У какого сопротивление больше?|Graphs of two conductors are given. Which has the greater resistance?
+<i>I(U)</i> grafigi yotiqroq bo‘lsa, qarshilik...|Если график <i>I(U)</i> более пологий, сопротивление...|If the <i>I(U)</i> graph is less steep, the resistance is...
+kichikroq|меньше|smaller
+kattaroq|больше|greater
+R ni 5 Ω, keyin 20 Ω qilib, U ni 10 V da saqlang.|Установите R 5 Ом, затем 20 Ом, оставив U равным 10 В.|Set R to 5 Ω, then 20 Ω, keeping U at 10 V.
+Ikkala chiziqning qiyaligini solishtiring.|Сравните наклон двух линий.|Compare the slopes of the two lines.
+Yotiq chiziqda bir xil kuchlanishga kichik tok mos keladi, demak, qarshilik katta. Qiyalik \(1/R\).|На пологой линии тому же напряжению соответствует меньший ток, значит, сопротивление больше. Наклон \(1/R\).|On the less steep line the same voltage gives a smaller current, so the resistance is greater. The slope is \(1/R\).
+Tik chiziq katta qarshilikni bildiradi|Крутая линия означает большое сопротивление|A steep line means a large resistance
+Grafikda 10 V ga 0,5 A mos keladi. Qarshilik qancha?|На графике 10 В соответствует 0,5 А. Каково сопротивление?|On the graph 10 V corresponds to 0.5 A. What is the resistance?
+Bitta o‘lchash o‘rniga bir necha nuqta olinib, ular yaqinidan to‘g‘ri chiziq o‘tkaziladi. Chetda qolgan nuqta qayta o‘lchanadi.|Вместо одного измерения берут несколько точек и проводят вблизи них прямую. Выпавшую точку измеряют заново.|Instead of one measurement, take several points and draw a straight line close to them. Any point far from the line is measured again.
+Uch o‘lchashdan 11,8; 12,1 va 12,1 Ω chiqdi. O‘rtacha qarshilikni toping.|Три измерения дали 11,8; 12,1 и 12,1 Ом. Найдите среднее сопротивление.|Three measurements gave 11.8, 12.1 and 12.1 Ω. Find the mean resistance.
+\(R = U/I\), demak, kuchlanish 2 marta oshsa, qarshilik ham 2 marta oshadi.|\(R = U/I\), значит, при увеличении напряжения в 2 раза сопротивление тоже увеличится в 2 раза.|\(R = U/I\), so if the voltage doubles, the resistance doubles too.
+Noto‘g‘ri. Kuchlanish oshganda tok ham 2 marta oshadi, nisbat o‘zgarmaydi. Tekshirish: 6 V da 0,5 A, 12 V da 1 A, ikkalasida ham 12 Ω.|Неверно. При росте напряжения ток тоже увеличивается в 2 раза, отношение не меняется. Проверка: при 6 В — 0,5 А, при 12 В — 1 А, в обоих случаях 12 Ом.|Wrong. When the voltage rises, the current also doubles and the ratio is unchanged. Check: 0.5 A at 6 V and 1 A at 12 V give 12 Ω in both cases.
+Tok qarshilikka to‘g‘ri proporsional|Ток прямо пропорционален сопротивлению|Current is directly proportional to resistance
+Teskari proporsional: qarshilik katta bo‘lsa, tok kichik.|Обратно пропорционален: чем больше сопротивление, тем меньше ток.|Inversely proportional: the greater the resistance, the smaller the current.
+kΩ ni omga o‘tkazish shart emas|Переводить кОм в омы не нужно|There is no need to convert kΩ to ohms
+1,5 kΩ = 1500 Ω. O‘tkazilmasa, tok 1000 marta katta chiqadi.|1,5 кОм = 1500 Ом. Без перевода ток получится в 1000 раз больше.|1.5 kΩ = 1500 Ω. Without converting, the current comes out 1000 times too large.
+Om qonuni lampochkada bajarilmaydi, demak, u noto‘g‘ri|Закон Ома не выполняется для лампочки, значит, он неверен|Ohm’s law does not hold for a lamp, so it is wrong
+Tola qizib, qarshiligi o‘zgaradi. Har bir harorat uchun \(I = U/R\) bajariladi.|Нить нагревается, и её сопротивление меняется. Для каждой температуры \(I = U/R\) выполняется.|The filament heats up and its resistance changes. At each temperature \(I = U/R\) holds.
+9 V va 45 Ω. Tok kuchi qancha?|9 В и 45 Ом. Какова сила тока?|9 V and 45 Ω. What is the current?
+3 V, 1,5 kΩ. Tok kuchi?|3 В, 1,5 кОм. Сила тока?|3 V, 1.5 kΩ. The current?
+<i>I(U)</i> grafigining qiyaligi nimaga teng?|Чему равен наклон графика <i>I(U)</i>?|What is the slope of the <i>I(U)</i> graph?
+Rezistorda 220 V va 0,5 A. Qarshiligi?|На резисторе 220 В и 0,5 А. Его сопротивление?|A resistor has 220 V and 0.5 A. Its resistance?
+Kuchlanish 3 marta oshirildi, tok ham 3 marta oshdi. Qarshilik?|Напряжение увеличили в 3 раза, ток тоже вырос в 3 раза. Сопротивление?|The voltage was tripled and the current tripled too. The resistance?
+o‘zgarmadi|не изменилось|did not change
+3 marta kamaydi|уменьшилось в 3 раза|decreased 3 times
+9 marta ortdi|увеличилось в 9 раз|increased 9 times
+3 marta ortdi|увеличилось в 3 раза|increased 3 times
+\(U/I\) nisbat saqlandi.|Отношение \(U/I\) сохранилось.|The ratio \(U/I\) stayed the same.
+Jadval: 2 V – 0,13 A; 4 V – 0,27 A; 8 V – 0,45 A. Qaysi natija shubhali?|Таблица: 2 В – 0,13 А; 4 В – 0,27 А; 8 В – 0,45 А. Какой результат сомнителен?|Table: 2 V – 0.13 A; 4 V – 0.27 A; 8 V – 0.45 A. Which result is doubtful?
+8 V dagisi|при 8 В|the one at 8 V
+2 V dagisi|при 2 В|the one at 2 V
+4 V dagisi|при 4 В|the one at 4 V
+hammasi to‘g‘ri|все верны|all are correct
+15 Ω bo‘yicha 8 V da 0,53 A bo‘lishi kerak.|При 15 Ом и 8 В должно быть 0,53 А.|For 15 Ω, 8 V should give 0.53 A.
+Uzunligi 100 m, kesimi 1,7 mm² mis simga 5 V berildi. Tok?|К медному проводу длиной 100 м и сечением 1,7 мм² приложили 5 В. Ток?|5 V is applied to a copper wire 100 m long with cross-section 1.7 mm². The current?
+Tokni 2 marta kamaytirishning qaysi yo‘li to‘g‘ri?|Какой способ уменьшить ток в 2 раза верен?|Which way of halving the current is correct?
+qarshilikni 2 marta oshirish|увеличить сопротивление в 2 раза|double the resistance
+kuchlanishni 2 marta oshirish|увеличить напряжение в 2 раза|double the voltage
+qarshilikni 2 marta kamaytirish|уменьшить сопротивление в 2 раза|halve the resistance
+ikkalasini 2 marta oshirish|увеличить оба в 2 раза|double both
+qayta zaryadlanadigan manba|перезаряжаемый источник|a rechargeable source
+Tok manbai|Источник тока|Current source
+Galvanik element|Гальванический элемент|Galvanic cell
+Akkumulator|Аккумулятор|Rechargeable battery
+murakkab zanjirning soddalashtirilgan, umumiy qarshiligi (yoki sig‘imi) o‘zgarmagan sxemasi|упрощённая схема сложной цепи с тем же общим сопротивлением (или ёмкостью)|a simplified diagram of a complex circuit with the same total resistance (or capacitance)
+Ekvivalent sxema|Эквивалентная схема|Equivalent circuit
+Om qonunini so‘z bilan ayting.|Сформулируйте закон Ома словами.|State Ohm’s law in words.
+Tok kuchi kuchlanishga to‘g‘ri, qarshilikka teskari proporsional.|Сила тока прямо пропорциональна напряжению и обратно пропорциональна сопротивлению.|Current is directly proportional to voltage and inversely proportional to resistance.
+6 V, 12 Ω: tok qancha?|6 В, 12 Ом: каков ток?|6 V, 12 Ω: what is the current?
+0,5 A yoki 500 mA.|0,5 А или 500 мА.|0.5 A or 500 mA.
+Qarshilik kuchlanishga bog‘liqmi?|Зависит ли сопротивление от напряжения?|Does resistance depend on voltage?
+Harorat o‘zgarmasa, yo‘q.|Если температура постоянна, нет.|Not if the temperature is constant.
+Qarshiligi 55 Ω bo‘lgan o‘tkazgichdan 4 A tok o‘tishi uchun unga qanday kuchlanish berish kerak?|Какое напряжение нужно приложить к проводнику сопротивлением 55 Ом, чтобы по нему шёл ток 4 А?|What voltage must be applied to a 55 Ω conductor for a current of 4 A to flow through it?
+Rezistorga 6 V berilganda undan 30 mA tok o‘tdi.|При напряжении 6 В через резистор прошёл ток 30 мА.|When 6 V was applied to a resistor, a current of 30 mA flowed.
+Qarshilikni toping.|Найдите сопротивление.|Find the resistance.
+Shu rezistorga 9 V berilsa, tok kuchi qancha bo‘ladi?|Каким будет ток, если к этому резистору приложить 9 В?|What will the current be if 9 V is applied to this resistor?
+{#}-rasmdagi grafikdan ikkala o‘tkazgichning qarshiligini aniqlang.|По графику на рис. {#} определите сопротивление обоих проводников.|Use the graph in Fig. {#} to find the resistance of both conductors.
+Uzunligi 100 m, kesim yuzi 1,7 mm² bo‘lgan mis sim uchlariga 5 V kuchlanish berildi. Tok kuchini toping.|К медному проводу длиной 100 м и сечением 1,7 мм² приложили напряжение 5 В. Найдите силу тока.|A voltage of 5 V is applied to a copper wire 100 m long with a cross-section of 1.7 mm². Find the current.
+Kesim yuzi 0,2 mm² bo‘lgan nixrom spiral 220 V da 4 A tok o‘tkazadi. Spiral simining uzunligini toping.|Нихромовая спираль сечением 0,2 мм² при 220 В пропускает ток 4 А. Найдите длину провода спирали.|A nichrome coil with a cross-section of 0.2 mm² carries 4 A at 220 V. Find the length of its wire.
+O‘tkazgich o‘zgarmas kuchlanishli manbaga ulangan va undan 60 mA tok o‘tmoqda. Uning uchdan bir qismi kesib tashlandi. Endi qanday tok o‘tadi?|Проводник подключён к источнику постоянного напряжения, по нему идёт ток 60 мА. Треть проводника отрезали. Какой ток пойдёт теперь?|A conductor is connected to a constant-voltage source and carries 60 mA. One third of it is cut off. What current flows now?
+90 mA: qarshilik 2/3 qismga tushdi.|90 мА: сопротивление уменьшилось до 2/3.|90 mA: the resistance dropped to 2/3.
+Sim cho‘zilib, 2 marta uzaytirildi. Hajmi o‘zgarmagan bo‘lsa, qarshiligi necha marta o‘zgaradi?|Провод растянули, увеличив длину в 2 раза. Во сколько раз изменится сопротивление, если объём не изменился?|A wire is stretched to twice its length. If its volume is unchanged, how many times does its resistance change?
+4 marta ortadi: uzunlik 2 marta ortdi, kesim yuzi 2 marta kamaydi.|Увеличится в 4 раза: длина выросла в 2 раза, сечение уменьшилось в 2 раза.|It increases 4 times: the length doubled and the cross-section halved.
+Dilnoza noma’lum simning tokini turli kuchlanishda o‘lchadi.|Дилноза измерила ток в неизвестном проводе при разных напряжениях.|Dilnoza measured the current in an unknown wire at different voltages.
+Grafik chizing va shubhali o‘lchashni toping.|Постройте график и найдите сомнительное измерение.|Draw a graph and find the doubtful measurement.
+shubhali nuqta kuchlanishi|напряжение сомнительной точки|voltage of the doubtful point
+4,5 V dagi 0,75 A shubhali, 0,90 A bo‘lishi kerak edi.|Сомнительно 0,75 А при 4,5 В, должно быть 0,90 А.|0.75 A at 4.5 V is doubtful; it should be 0.90 A.
+Simning qarshiligini aniqlang.|Определите сопротивление провода.|Find the resistance of the wire.
+Simning uzunligi 5 m, kesim yuzi 0,4 mm². Solishtirma qarshiligini hisoblab, 2.3-jadval bo‘yicha moddasini ayting.|Длина провода 5 м, сечение 0,4 мм². Рассчитайте удельное сопротивление и назовите вещество по таблице 2.3.|The wire is 5 m long with a cross-section of 0.4 mm². Calculate its resistivity and name the material using Table 2.3.
+\(4\cdot 10^{-7}\ \text{Ω·m}\), nikelin.|\(4\cdot 10^{-7}\ \text{Ом·м}\), никелин.|\(4\cdot 10^{-7}\ \text{Ω·m}\), nickeline.
+10 Ω li rezistorga 5 V berildi. Tok kuchi qancha?|К резистору 10 Ом приложили 5 В. Какова сила тока?|5 V is applied to a 10 Ω resistor. What is the current?
+\(I = \frac{U}{R}\) formulasidan <i>U</i> va <i>R</i> ni ifodalang.|Выразите <i>U</i> и <i>R</i> из формулы \(I = \frac{U}{R}\).|Express <i>U</i> and <i>R</i> from the formula \(I = \frac{U}{R}\).
+{#}-rasmda uch o‘tkazgich uchun tok kuchining kuchlanishga bog‘liqligi berilgan.|На рис. {#} дана зависимость силы тока от напряжения для трёх проводников.|Fig. {#} shows current against voltage for three conductors.
+Uch o‘tkazgich|Три проводника|Three conductors
+Hisoblamasdan ayting: qaysi o‘tkazgichning qarshiligi eng katta?|Скажите без расчёта: у какого проводника сопротивление наибольшее?|Without calculating, say which conductor has the greatest resistance.
+D (chizig‘i eng yotiq).|D (его линия самая пологая).|D (its line is the least steep).
+Har bir o‘tkazgichning qarshiligini grafikdan toping.|Найдите по графику сопротивление каждого проводника.|Find the resistance of each conductor from the graph.
+B o‘tkazgichga 25 V berilsa, tok kuchi qancha bo‘ladi?|Каков будет ток, если к проводнику B приложить 25 В?|What will the current be if 25 V is applied to conductor B?
+Rezistor bilan o‘tkazilgan tajriba natijalari:|Результаты опыта с резистором:|Results of an experiment with a resistor:
+O‘lchash natijalari|Результаты измерений|Measured results
+Nuqtalarni belgilab, grafik chizing.|Отметьте точки и постройте график.|Plot the points and draw the graph.
+Bitta o‘lchash xato bajarilgan. Uni toping va to‘g‘ri qiymatini grafikdan aniqlang.|Одно измерение ошибочно. Найдите его и определите верное значение по графику.|One measurement is wrong. Find it and read the correct value from the graph.
+xato nuqta|ошибочная точка|wrong point
+to‘g‘ri qiymati|верное значение|correct value
+xato nuqta, to‘g‘ri qiymati|ошибочная точка, верное значение|wrong point, correct value
+\(U = 8\ \text{V}\) dagi 0,45 A; to‘g‘risi taxminan 0,53 A.|0,45 А при \(U = 8\ \text{В}\); верное значение примерно 0,53 А.|0.45 A at \(U = 8\ \text{V}\); the correct value is about 0.53 A.
+Rezistorning qarshiligini hisoblang.|Рассчитайте сопротивление резистора.|Calculate the resistance of the resistor.
+O‘quvchi: “\(R = U/I\), demak, kuchlanish 2 marta oshsa, qarshilik ham 2 marta oshadi”, dedi. 2.7-jadvaldagi sonlardan foydalanib, fikrga baho bering.|Ученик сказал: «\(R = U/I\), значит, если напряжение увеличить в 2 раза, сопротивление тоже увеличится в 2 раза». Оцените это утверждение по данным таблицы 2.7.|A student said: “\(R = U/I\), so if the voltage doubles, the resistance doubles too.” Use the numbers in Table 2.7 to judge this idea.
+Noto‘g‘ri. 2 V da \(2/0{,}13 \approx 15\ \text{Ω}\), 4 V da \(4/0{,}27 \approx 15\ \text{Ω}\), 10 V da \(10/0{,}67 \approx 15\ \text{Ω}\). Kuchlanish oshganda tok ham shuncha oshadi, nisbat o‘zgarmaydi.|Неверно. При 2 В \(2/0{,}13 \approx 15\ \text{Ом}\), при 4 В \(4/0{,}27 \approx 15\ \text{Ом}\), при 10 В \(10/0{,}67 \approx 15\ \text{Ом}\). С ростом напряжения во столько же раз растёт ток, отношение не меняется.|Wrong. At 2 V \(2/0.13 \approx 15\ \text{Ω}\), at 4 V \(4/0.27 \approx 15\ \text{Ω}\), at 10 V \(10/0.67 \approx 15\ \text{Ω}\). As the voltage rises, the current rises in proportion and the ratio stays the same.
+Rezistor o‘rniga cho‘g‘lanma lampochka ulanib, tajriba takrorlandi.|Опыт повторили, заменив резистор лампой накаливания.|The experiment was repeated with a filament lamp instead of the resistor.
+Lampochka uchun natijalar|Результаты для лампочки|Results for the lamp
+Jadvalning oxirgi qatorini to‘ldiring.|Заполните последнюю строку таблицы.|Complete the last row of the table.
+Qarshilik qanday o‘zgardi? Tola bilan nima sodir bo‘layotganini o‘ylab, sababini taxmin qiling.|Как изменилось сопротивление? Подумайте, что происходит с нитью, и предположите причину.|How did the resistance change? Think about what happens to the filament and suggest a reason.
+Kuchlanish oshgan sari ortdi. Tola qiziydi, ionlar kuchliroq tebranadi va elektronlar harakatiga ko‘proq to‘sqinlik qiladi (4.1-mavzuda batafsil).|С ростом напряжения увеличивалось. Нить нагревается, ионы колеблются сильнее и больше мешают движению электронов (подробнее в теме 4.1).|It rose with the voltage. The filament heats up, the ions vibrate more strongly and hinder the electrons more (see topic 4.1).
+{*} Kuchlanish U ortsa, natija qanday o‘zgaradi?|{*} Как изменится результат, если U увеличить?|{*} How does the result change when U increases?
+Kuchlanish U ortsa, natija qanday o‘zgaradi?|Как изменится результат при увеличении напряжения U?|How does the result change when the voltage U increases?
+Kuchlanish ortsa|Напряжение растёт|The voltage rises
+Qarshilik ortsa|Сопротивление растёт|The resistance rises
+Grafikdan qarshilik|Сопротивление по графику|Resistance from a graph
+Telefon zaryadlagichi 5 V, 2 A deb yozilgan. Ukangiz shu simga 5 V li, qarshiligi 1 Ω bo‘lgan isitgich ulamoqchi. Ruxsat berasizmi?|На зарядном устройстве телефона написано 5 В, 2 А. Младший брат хочет подключить к нему нагреватель на 5 В сопротивлением 1 Ом. Вы разрешите?|A phone charger is marked 5 V, 2 A. Your younger brother wants to connect a 5 V heater of resistance 1 Ω to it. Would you allow it?
+\(U/I\) nisbat bir xil qoladi: \(6/0{,}5 = 12\) va \(12/1 = 12\ \text{Ω}\).|Отношение \(U/I\) остаётся прежним: \(6/0{,}5 = 12\) и \(12/1 = 12\ \text{Ом}\).|The ratio \(U/I\) stays the same: \(6/0.5 = 12\) and \(12/1 = 12\ \text{Ω}\).
+Kuchlanishni manba belgilaydi, bu modelda u o‘zgarmaydi.|Напряжение задаёт источник, в этой модели оно не меняется.|The voltage is set by the source; in this model it does not change.
+O‘qlar almashsa shunday bo‘lardi. Bu yerda vertikal o‘qda tok turibdi.|Так было бы, если поменять оси. Здесь по вертикали отложен ток.|That would be so if the axes were swapped. Here current is on the vertical axis.
+Om qonunini uch xil ko‘rinishda qo‘llaysiz|примените закон Ома в трёх видах|use Ohm’s law in its three forms
+<i>I–U</i> grafigini o‘qiysiz va chizasiz|прочитаете и построите график <i>I–U</i>|read and draw an <i>I–U</i> graph
+qarshilikning o‘zgarmasligi haqidagi fikrni tekshirasiz|проверите утверждение о постоянстве сопротивления|test the idea that resistance is constant
+Yo‘q. Tok \(5/1 = 5\ \text{A}\) bo‘ladi, bu 2 A dan 2,5 marta ko‘p. Zaryadlagich o‘chadi yoki qizib ketadi.|Нет. Ток будет \(5/1 = 5\ \text{А}\), это в 2,5 раза больше 2 А. Зарядное устройство отключится или перегреется.|No. The current would be \(5/1 = 5\ \text{A}\), 2.5 times more than 2 A. The charger would switch off or overheat.
+Grafik topshirig‘ida xato nuqtani qanday payqadingiz? Keyingi safar tajribada bunday nuqta chiqsa, nima qilasiz: tashlab yuborasizmi yoki o‘lchashni takrorlaysizmi? Nima uchun?|Как вы заметили ошибочную точку в задании с графиком? Что вы сделаете, если такая точка появится в опыте: отбросите её или повторите измерение? Почему?|How did you spot the wrong point in the graph task? If such a point appears in an experiment, will you discard it or repeat the measurement? Why?
+Qarshilik haroratga bog‘liq emas, manba va asboblar ideal|Сопротивление не зависит от температуры, источник и приборы идеальные|Resistance does not depend on temperature; the source and meters are ideal

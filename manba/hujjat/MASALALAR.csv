@@ -1,0 +1,690 @@
+﻿ID,Manba,Bet,Mashq yoki bo‘lim,Topshiriq,Kichik band,Tur,Daraja,Tekshiruv usuli,Birlik,Aniqlik,Mavzu ID,Havola
+F8-B01-M01-S01,Darslik,7,1-bob,1-savol,,Grafik va sxema,Asosiy bilim,tanlov + tanlov + tanlov + tanlov + tanlov + tanlov + tanlov,,,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S01
+F8-B01-M01-S02,Darslik,7,1-bob,2-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S02
+F8-B01-M01-S03,Darslik,7,1-bob,3-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S03
+F8-B01-M01-S04,Darslik,7,1-bob,4-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S04
+F8-B01-M02-S05-a,Darslik,8,1-bob,5-savol,a,Hisoblash,Amaliy,son,ta,±0 %,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S05
+F8-B01-M02-S05-b,Darslik,8,1-bob,5-savol,b,Hisoblash,Amaliy,son,C,±2 %,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S05
+F8-B01-M02-S06,Darslik,8,1-bob,6-savol,,Hisoblash,Amaliy,son,C,±2 %,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S06
+F8-B01-M02-S07,Darslik,8,1-bob,7-savol,,Hisoblash,Amaliy,son + son,ta; nC,±2 %; ±2 %,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S07
+F8-B01-M02-S08,Darslik,8,1-bob,8-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S08
+F8-B01-M03-S09-a,Darslik,9,1-bob,9-savol,a,Tanlov,Asosiy bilim,tanlov,,,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S09
+F8-B01-M03-S09-b,Darslik,9,1-bob,9-savol,b,Tanlov,Asosiy bilim,tanlov,,,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S09
+F8-B01-M03-S09-d,Darslik,9,1-bob,9-savol,d,Tanlov,Asosiy bilim,tanlov,,,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S09
+F8-B01-M03-S10,Darslik,9,1-bob,10-savol,,Hisoblash,Amaliy,son,N,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S10
+F8-B01-M03-S11,Darslik,9,1-bob,11-savol,,Hisoblash,Amaliy,son,m,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S11
+F8-B01-M03-S12,Darslik,9,1-bob,12-savol,,Hisoblash,Amaliy,son,ta,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S12
+F8-B01-M03-S13,Darslik,9,1-bob,13-savol,,Hisoblash,Amaliy,son,nC,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S13
+F8-B01-M04-S14,Darslik,11,1-bob,14-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S14
+F8-B01-M04-S15,Darslik,11,1-bob,15-savol,,Hisoblash,Amaliy,son,N/C,±2 %,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S15
+F8-B01-M04-S16,Darslik,11,1-bob,16-savol,,Hisoblash,Amaliy,son,N,±2 %,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S16
+F8-B01-M04-S17,Darslik,11,1-bob,17-savol,,Hisoblash,Amaliy,son,N/C,±2 %,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S17
+F8-B01-M04-S18,Darslik,11,1-bob,18-savol,,Hisoblash,Amaliy,son,ta,±2 %,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S18
+F8-B01-M05-S19,Darslik,12,1-bob,19-savol,,Hisoblash,Amaliy,son,N/C,±2 %,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-S19
+F8-B01-M05-S20,Darslik,12,1-bob,20-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-S20
+F8-B01-M05-S21,Darslik,12,1-bob,21-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-S21
+F8-B01-M06-S22,Darslik,13,1-bob,22-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S22
+F8-B01-M06-S23,Darslik,13,1-bob,23-savol,,Hisoblash,Amaliy,son + son + tanlov,m; m,±2 %; ±2 %,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S23
+F8-B01-M06-S24,Darslik,13,1-bob,24-savol,,Hisoblash,Amaliy,son,ta,±2 %,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S24
+F8-B01-M06-S25,Darslik,13,1-bob,25-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S25
+F8-B02-M01-S01,Darslik,17,2-bob,1-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-S01
+F8-B02-M01-S02,Darslik,17,2-bob,2-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-S02
+F8-B02-M01-S03,Darslik,17,2-bob,3-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-S03
+F8-B02-M02-S04,Darslik,18,2-bob,4-savol,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-S04
+F8-B02-M02-S05,Darslik,18,2-bob,5-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-S05
+F8-B02-M02-S06,Darslik,18,2-bob,6-savol,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-S06
+F8-B02-M03-S07,Darslik,19,2-bob,7-savol,,Hisoblash,Amaliy,son,J,±2 %,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S07
+F8-B02-M03-S08,Darslik,19,2-bob,8-savol,,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S08
+F8-B02-M03-S09,Darslik,19,2-bob,9-savol,,Hisoblash,Amaliy,son,C,±2 %,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S09
+F8-B02-M03-S10,Darslik,19,2-bob,10-savol,,Hisoblash,Amaliy,son + tanlov,ta,±0 %,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S10
+F8-B02-M04-S11,Darslik,21,2-bob,11-savol,,Hisoblash,Amaliy,son,A,±2 %,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S11
+F8-B02-M04-S12,Darslik,21,2-bob,12-savol,,Hisoblash,Amaliy,son,s,±2 %,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S12
+F8-B02-M04-S13,Darslik,21,2-bob,13-savol,,Hisoblash,Amaliy,son,C,±2 %,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S13
+F8-B02-M04-S14,Darslik,21,2-bob,14-savol,,Hisoblash,Amaliy,son + son,ta; kg,±2 %; ±2 %,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S14
+F8-B02-M04-S15,Darslik,21,2-bob,15-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S15
+F8-B02-M05-S16,Darslik,22,2-bob,16-savol,,Hisoblash,Amaliy,tanlov + son,marta,±2 %,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S16
+F8-B02-M05-S17,Darslik,22,2-bob,17-savol,,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S17
+F8-B02-M05-S18,Darslik,22,2-bob,18-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S18
+F8-B02-M05-S19,Darslik,22,2-bob,19-savol,,Hisoblash,Amaliy,son,m,±2 %,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S19
+F8-B02-M05-S20,Darslik,22,2-bob,20-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S20
+F8-B02-M06-S21,Darslik,23,2-bob,21-savol,,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-S21
+F8-B02-M06-S22,Darslik,23,2-bob,22-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-S22
+F8-B02-M07-S23,Darslik,24,2-bob,23-savol,,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S23
+F8-B02-M07-S24-a,Darslik,24,2-bob,24-savol,a,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S24
+F8-B02-M07-S24-b,Darslik,24,2-bob,24-savol,b,Hisoblash,Amaliy,son,mA,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S24
+F8-B02-M07-S25,Darslik,24,2-bob,25-savol,,Hisoblash,Amaliy,son + son,Ω; Ω,±2 %; ±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S25
+F8-B02-M07-S26,Darslik,24,2-bob,26-savol,,Hisoblash,Amaliy,son,A,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S26
+F8-B02-M07-S27,Darslik,24,2-bob,27-savol,,Hisoblash,Amaliy,son,m,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S27
+F8-B02-M07-S28,Darslik,24,2-bob,28-savol,,Hisoblash,Amaliy,son,mA,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S28
+F8-B02-M07-S29,Darslik,24,2-bob,29-savol,,Hisoblash,Amaliy,son,marta,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S29
+F8-B02-M08-S30,Darslik,25,2-bob,30-savol,,Hisoblash,Amaliy,son + son + son + son,A; V; V; V,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S30
+F8-B02-M08-S31,Darslik,25,2-bob,31-savol,,Hisoblash,Amaliy,son,ta,±0 %,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S31
+F8-B02-M08-S32,Darslik,25,2-bob,32-savol,,Hisoblash,Amaliy,son + son,V; V,±2 %; ±2 %,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S32
+F8-B02-M08-S33,Darslik,25,2-bob,33-savol,,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S33
+F8-B02-M09-S34,Darslik,26,2-bob,34-savol,,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S34
+F8-B02-M09-S35,Darslik,26,2-bob,35-savol,,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S35
+F8-B02-M09-S36,Darslik,26,2-bob,36-savol,,Hisoblash,Amaliy,son + son,A; Ω,±2 %; ±2 %,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S36
+F8-B02-M09-S37,Darslik,26,2-bob,37-savol,,Hisoblash,Amaliy,son,A,±2 %,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S37
+F8-B02-M09-S38,Darslik,26,2-bob,38-savol,,Hisoblash,Amaliy,son,ta,±0 %,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S38
+F8-B02-M10-S39,Darslik,27,2-bob,39-savol,,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-S39
+F8-B02-M10-S40,Darslik,27,2-bob,40-savol,,Hisoblash,Amaliy,son + son,V; A,±2 %; ±2 %,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-S40
+F8-B02-M10-S41,Darslik,27,2-bob,41-savol,,Hisoblash,Amaliy,son + son + son,ta; Ω; Ω,±0 %; ±2 %; ±2 %,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-S41
+F8-B02-M11-S42,Darslik,28,2-bob,42-savol,,Hisoblash,Amaliy,son,μF,±2 %,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S42
+F8-B02-M11-S43,Darslik,28,2-bob,43-savol,,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S43
+F8-B02-M11-S44,Darslik,28,2-bob,44-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S44
+F8-B02-M11-S45,Darslik,28,2-bob,45-savol,,Hisoblash,Amaliy,son + son,pF; pF,±3 %; ±3 %,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S45
+F8-B02-M11-S46,Darslik,28,2-bob,46-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S46
+F8-B02-M12-S47,Darslik,29,2-bob,47-savol,,Hisoblash,Amaliy,son + son + son + son,μF; μC; μC; μC,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S47
+F8-B02-M12-S48,Darslik,29,2-bob,48-savol,,Hisoblash,Amaliy,son,μF,±2 %,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S48
+F8-B02-M12-S49,Darslik,29,2-bob,49-savol,,Hisoblash,Amaliy,son,marta,±2 %,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S49
+F8-B02-M12-S50,Darslik,29,2-bob,50-savol,,Hisoblash,Amaliy,son,μF,±2 %,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S50
+F8-B03-M01-S01,Darslik,33,3-bob,1-savol,,Hisoblash,Amaliy,son,J,±2 %,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S01
+F8-B03-M01-S02,Darslik,33,3-bob,2-savol,,Hisoblash,Amaliy,son,J,±2 %,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S02
+F8-B03-M01-S03,Darslik,33,3-bob,3-savol,,Hisoblash,Amaliy,son,marta,±2 %,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S03
+F8-B03-M01-S04,Darslik,33,3-bob,4-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S04
+F8-B03-M02-S05,Darslik,34,3-bob,5-savol,,Hisoblash,Amaliy,son,W,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S05
+F8-B03-M02-S06,Darslik,34,3-bob,6-savol,,Hisoblash,Amaliy,son + son,A; Ω,±2 %; ±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S06
+F8-B03-M02-S07,Darslik,34,3-bob,7-savol,,Hisoblash,Amaliy,son,kW·h,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S07
+F8-B03-M02-S08,Darslik,34,3-bob,8-savol,,Hisoblash,Amaliy,son,kW·h,±0 %,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S08
+F8-B03-M02-S09,Darslik,34,3-bob,9-savol,,Hisoblash,Amaliy,son,W,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S09
+F8-B03-M02-S10,Darslik,34,3-bob,10-savol,,Hisoblash,Amaliy,son,W,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S10
+F8-B03-M03-S11,Darslik,36,3-bob,11-savol,,Hisoblash,Amaliy,son,kJ,±2 %,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S11
+F8-B03-M03-S12,Darslik,36,3-bob,12-savol,,Hisoblash,Amaliy,son,A,±2 %,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S12
+F8-B03-M03-S13,Darslik,36,3-bob,13-savol,,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S13
+F8-B03-M03-S14,Darslik,36,3-bob,14-savol,,Hisoblash,Amaliy,son,kJ,±2 %,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S14
+F8-B03-M03-S15,Darslik,36,3-bob,15-savol,,Hisoblash,Amaliy,son,%,±1 %,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S15
+F8-B03-M04-S16,Darslik,36,3-bob,16-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-S16
+F8-B03-M04-S17,Darslik,36,3-bob,17-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-S17
+F8-B03-M04-S18,Darslik,36,3-bob,18-savol,,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-S18
+F8-B03-M05-S19,Darslik,37,3-bob,19-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S19
+F8-B03-M05-S20,Darslik,37,3-bob,20-savol,,Hisoblash,Amaliy,son + tanlov,A,±2 %,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S20
+F8-B03-M05-S21,Darslik,38,3-bob,21-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S21
+F8-B03-M05-S22,Darslik,38,3-bob,22-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S22
+F8-B03-M06-S23,Darslik,39,3-bob,23-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S23
+F8-B03-M06-S24,Darslik,39,3-bob,24-savol,,Hisoblash,Amaliy,son + tanlov,A,±2 %,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S24
+F8-B03-M06-S25,Darslik,39,3-bob,25-savol,,Hisoblash,Amaliy,son,V,±2 %,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S25
+F8-B03-M06-S26,Darslik,39,3-bob,26-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S26
+F8-B04-M01-S01,Darslik,43,4-bob,1-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-S01
+F8-B04-M01-S02,Darslik,43,4-bob,2-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-S02
+F8-B04-M01-S03,Darslik,43,4-bob,3-savol,,Hisoblash,Amaliy,son,ta,±2 %,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-S03
+F8-B04-M02-S04,Darslik,44,4-bob,4-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-S04
+F8-B04-M02-S05,Darslik,44,4-bob,5-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-S05
+F8-B04-M02-S06,Darslik,44,4-bob,6-savol,,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-S06
+F8-B04-M03-S07,Darslik,45,4-bob,7-savol,,Hisoblash,Amaliy,son,g,±1 %,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S07
+F8-B04-M03-S08,Darslik,45,4-bob,8-savol,,Hisoblash,Amaliy,son,marta,±2 %,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S08
+F8-B04-M03-S09,Darslik,45,4-bob,9-savol,,Hisoblash,Amaliy,son,s,±2 %,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S09
+F8-B04-M03-S10,Darslik,45,4-bob,10-savol,,Hisoblash,Amaliy,son + tanlov,A,±2 %,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S10
+F8-B04-M04-S11,Darslik,46,4-bob,11-savol,,Hisoblash,Amaliy,son,mg/C,±1 %,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-S11
+F8-B04-M04-S12,Darslik,46,4-bob,12-savol,,Hisoblash,Amaliy,son + son,C; C,±1 %; ±1 %,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-S12
+F8-B04-M04-S13,Darslik,46,4-bob,13-savol,,Hisoblash,Amaliy,son + tanlov,g/mol,±1 %,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-S13
+F8-B04-M05-S14,Darslik,47,4-bob,14-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-S14
+F8-B04-M05-S15,Darslik,47,4-bob,15-savol,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-S15
+F8-B04-M05-S16,Darslik,47,4-bob,16-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-S16
+F8-B04-M06-S17,Darslik,47,4-bob,17-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-S17
+F8-B04-M06-S18,Darslik,47,4-bob,18-savol,,Hisoblash,Amaliy,son,ta,±2 %,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-S18
+F8-B04-M06-S19,Darslik,47,4-bob,19-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-S19
+F8-B04-M07-S20,Darslik,48,4-bob,20-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-S20
+F8-B04-M07-S21,Darslik,48,4-bob,21-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-S21
+F8-B04-M07-S22,Darslik,48,4-bob,22-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-S22
+F8-B04-M08-S23,Darslik,49,4-bob,23-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S23
+F8-B04-M08-S24,Darslik,49,4-bob,24-savol,,Hisoblash,Amaliy,son,MV,±2 %,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S24
+F8-B04-M08-S25,Darslik,49,4-bob,25-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S25
+F8-B04-M08-S26,Darslik,49,4-bob,26-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S26
+F8-B05-M01-S01,Darslik,53,5-bob,1-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-S01
+F8-B05-M01-S02,Darslik,53,5-bob,2-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-S02
+F8-B05-M01-S03,Darslik,53,5-bob,3-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-S03
+F8-B05-M02-S04,Darslik,54,5-bob,4-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S04
+F8-B05-M02-S05,Darslik,54,5-bob,5-savol,,Hisoblash,Amaliy,son,marta,±2 %,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S05
+F8-B05-M02-S06,Darslik,54,5-bob,6-savol,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S06
+F8-B05-M02-S07,Darslik,54,5-bob,7-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S07
+F8-B05-M03-S08,Darslik,54,5-bob,8-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-S08
+F8-B05-M03-S09,Darslik,54,5-bob,9-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-S09
+F8-B05-M03-S10,Darslik,54,5-bob,10-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-S10
+F8-B05-M04-S11,Darslik,55,5-bob,11-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-S11
+F8-B05-M04-S12,Darslik,55,5-bob,12-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-S12
+F8-B05-M04-S13,Darslik,55,5-bob,13-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-S13
+F8-B05-M05-S14,Darslik,56,5-bob,14-savol,,Hisoblash,Amaliy,son,A,±2 %,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S14
+F8-B05-M05-S15,Darslik,56,5-bob,15-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S15
+F8-B05-M05-S16,Darslik,56,5-bob,16-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S16
+F8-B05-M05-S17,Darslik,56,5-bob,17-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S17
+F8-B05-M06-S18,Darslik,57,5-bob,18-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-S18
+F8-B05-M06-S19,Darslik,57,5-bob,19-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-S19
+F8-B05-M06-S20,Darslik,57,5-bob,20-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-S20
+F8-B05-M07-S21,Darslik,57,5-bob,21-savol,,Hisoblash,Amaliy,son,N,±2 %,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S21
+F8-B05-M07-S22,Darslik,57,5-bob,22-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S22
+F8-B05-M07-S23,Darslik,57,5-bob,23-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S23
+F8-B05-M07-S24,Darslik,57,5-bob,24-savol,,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S24
+F8-B05-M08-S25,Darslik,58,5-bob,25-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-S25
+F8-B05-M08-S26,Darslik,58,5-bob,26-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-S26
+F8-B05-M08-S27,Darslik,58,5-bob,27-savol,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-S27
+F8-B05-M09-S28,Darslik,59,5-bob,28-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S28
+F8-B05-M09-S29,Darslik,59,5-bob,29-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S29
+F8-B05-M09-S30,Darslik,59,5-bob,30-savol,,Hisoblash,Amaliy,son,%,±2 %,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S30
+F8-B05-M09-S31,Darslik,59,5-bob,31-savol,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S31
+F8-B01-N01,Bob nazorati,14,1-bob nazorati,1-savol,,Test,Amaliy,tanlov,,,F8-B01-M02,mavzu-1-2.html#F8-B01-N01
+F8-B01-N02,Bob nazorati,14,1-bob nazorati,2-savol,,Test,Amaliy,tanlov,,,F8-B01-M03,mavzu-1-3.html#F8-B01-N02
+F8-B01-N03,Bob nazorati,14,1-bob nazorati,3-savol,,Test,Amaliy,tanlov,,,F8-B01-M02,mavzu-1-2.html#F8-B01-N03
+F8-B01-N04,Bob nazorati,14,1-bob nazorati,4-savol,,Test,Amaliy,tanlov,,,F8-B01-M05,mavzu-1-5.html#F8-B01-N04
+F8-B01-N05-a,Bob nazorati,14,1-bob nazorati,5-savol,a,Hisoblash,Murakkab,son,ta,±2 %,F8-B01-M02,mavzu-1-2.html#F8-B01-N05
+F8-B01-N05-b,Bob nazorati,14,1-bob nazorati,5-savol,b,Hisoblash,Murakkab,son,nC,±2 %,F8-B01-M02,mavzu-1-2.html#F8-B01-N05
+F8-B01-N05-d,Bob nazorati,14,1-bob nazorati,5-savol,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M02,mavzu-1-2.html#F8-B01-N05
+F8-B01-N06-a,Bob nazorati,14,1-bob nazorati,6-savol,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M03,mavzu-1-3.html#F8-B01-N06
+F8-B01-N06-b,Bob nazorati,14,1-bob nazorati,6-savol,b,Hisoblash,Murakkab,son,N,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-N06
+F8-B01-N06-d,Bob nazorati,14,1-bob nazorati,6-savol,d,Hisoblash,Murakkab,son,N/C,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-N06
+F8-B01-N06-e,Bob nazorati,14,1-bob nazorati,6-savol,e,Hisoblash,Murakkab,son,N,±2 %,F8-B01-M03,mavzu-1-3.html#F8-B01-N06
+F8-B01-N07-a,Bob nazorati,14,1-bob nazorati,7-savol,a,Hisoblash,Murakkab,son,m,±2 %,F8-B01-M06,mavzu-1-6.html#F8-B01-N07
+F8-B01-N07-b,Bob nazorati,14,1-bob nazorati,7-savol,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M06,mavzu-1-6.html#F8-B01-N07
+F8-B01-N07-d,Bob nazorati,14,1-bob nazorati,7-savol,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M06,mavzu-1-6.html#F8-B01-N07
+F8-B02-N01,Bob nazorati,30,2-bob nazorati,1-savol,,Test,Amaliy,tanlov,,,F8-B02-M04,mavzu-2-4.html#F8-B02-N01
+F8-B02-N02,Bob nazorati,30,2-bob nazorati,2-savol,,Test,Amaliy,tanlov,,,F8-B02-M04,mavzu-2-4.html#F8-B02-N02
+F8-B02-N03,Bob nazorati,30,2-bob nazorati,3-savol,,Test,Amaliy,tanlov,,,F8-B02-M09,mavzu-2-9.html#F8-B02-N03
+F8-B02-N04,Bob nazorati,30,2-bob nazorati,4-savol,,Test,Amaliy,tanlov,,,F8-B02-M11,mavzu-2-11.html#F8-B02-N04
+F8-B02-N05-a,Bob nazorati,30,2-bob nazorati,5-savol,a,Hisoblash,Murakkab,son,V,±0 %,F8-B02-M07,mavzu-2-7.html#F8-B02-N05
+F8-B02-N05-b,Bob nazorati,30,2-bob nazorati,5-savol,b,Hisoblash,Murakkab,son,Ω,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-N05
+F8-B02-N05-d,Bob nazorati,30,2-bob nazorati,5-savol,d,Hisoblash,Murakkab,son + tanlov,Ω·m,±2 %,F8-B02-M07,mavzu-2-7.html#F8-B02-N05
+F8-B02-N06-a,Bob nazorati,31,2-bob nazorati,6-savol,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M10,mavzu-2-10.html#F8-B02-N06
+F8-B02-N06-b,Bob nazorati,31,2-bob nazorati,6-savol,b,Hisoblash,Murakkab,son,Ω,±2 %,F8-B02-M10,mavzu-2-10.html#F8-B02-N06
+F8-B02-N06-d,Bob nazorati,31,2-bob nazorati,6-savol,d,Hisoblash,Murakkab,son,A,±2 %,F8-B02-M10,mavzu-2-10.html#F8-B02-N06
+F8-B02-N06-e,Bob nazorati,31,2-bob nazorati,6-savol,e,Hisoblash,Murakkab,son,A,±2 %,F8-B02-M10,mavzu-2-10.html#F8-B02-N06
+F8-B02-N07-a,Bob nazorati,31,2-bob nazorati,7-savol,a,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M09,mavzu-2-9.html#F8-B02-N07
+F8-B02-N07-b,Bob nazorati,31,2-bob nazorati,7-savol,b,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M09,mavzu-2-9.html#F8-B02-N07
+F8-B03-N01,Bob nazorati,39,3-bob nazorati,1-savol,,Test,Amaliy,tanlov,,,F8-B03-M01,mavzu-3-1.html#F8-B03-N01
+F8-B03-N02,Bob nazorati,39,3-bob nazorati,2-savol,,Test,Amaliy,tanlov,,,F8-B03-M03,mavzu-3-3.html#F8-B03-N02
+F8-B03-N03,Bob nazorati,40,3-bob nazorati,3-savol,,Test,Amaliy,tanlov,,,F8-B03-M03,mavzu-3-3.html#F8-B03-N03
+F8-B03-N04,Bob nazorati,40,3-bob nazorati,4-savol,,Test,Amaliy,tanlov,,,F8-B03-M05,mavzu-3-5.html#F8-B03-N04
+F8-B03-N05-a,Bob nazorati,40,3-bob nazorati,5-savol,a,Hisoblash,Murakkab,son,A,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-N05
+F8-B03-N05-b,Bob nazorati,40,3-bob nazorati,5-savol,b,Hisoblash,Murakkab,son,Ω,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-N05
+F8-B03-N05-d,Bob nazorati,40,3-bob nazorati,5-savol,d,Hisoblash,Murakkab,son,%,±1 %,F8-B03-M02,mavzu-3-2.html#F8-B03-N05
+F8-B03-N06-a,Bob nazorati,40,3-bob nazorati,6-savol,a,Hisoblash,Murakkab,son,kW·h,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-N06
+F8-B03-N06-b,Bob nazorati,40,3-bob nazorati,6-savol,b,Hisoblash,Murakkab,son,kW·h,±2 %,F8-B03-M02,mavzu-3-2.html#F8-B03-N06
+F8-B03-N06-d,Bob nazorati,40,3-bob nazorati,6-savol,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M02,mavzu-3-2.html#F8-B03-N06
+F8-B03-N07-a,Bob nazorati,40,3-bob nazorati,7-savol,a,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M06,mavzu-3-6.html#F8-B03-N07
+F8-B03-N07-b,Bob nazorati,40,3-bob nazorati,7-savol,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M06,mavzu-3-6.html#F8-B03-N07
+F8-B03-N07-d,Bob nazorati,40,3-bob nazorati,7-savol,d,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M06,mavzu-3-6.html#F8-B03-N07
+F8-B04-N01,Bob nazorati,50,4-bob nazorati,1-savol,,Test,Amaliy,tanlov,,,F8-B04-M02,mavzu-4-2.html#F8-B04-N01
+F8-B04-N02,Bob nazorati,50,4-bob nazorati,2-savol,,Test,Amaliy,tanlov,,,F8-B04-M06,mavzu-4-6.html#F8-B04-N02
+F8-B04-N03,Bob nazorati,50,4-bob nazorati,3-savol,,Test,Amaliy,tanlov,,,F8-B04-M08,mavzu-4-8.html#F8-B04-N03
+F8-B04-N04,Bob nazorati,50,4-bob nazorati,4-savol,,Test,Amaliy,tanlov,,,F8-B04-M01,mavzu-4-1.html#F8-B04-N04
+F8-B04-N05-a,Bob nazorati,50,4-bob nazorati,5-savol,a,Hisoblash,Murakkab,tanlov,,,F8-B04-M03,mavzu-4-3.html#F8-B04-N05
+F8-B04-N05-b,Bob nazorati,50,4-bob nazorati,5-savol,b,Hisoblash,Murakkab,son,C,±2 %,F8-B04-M03,mavzu-4-3.html#F8-B04-N05
+F8-B04-N05-d,Bob nazorati,50,4-bob nazorati,5-savol,d,Hisoblash,Murakkab,son,g,±2 %,F8-B04-M03,mavzu-4-3.html#F8-B04-N05
+F8-B04-N06-a,Bob nazorati,50,4-bob nazorati,6-savol,a,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M02,mavzu-4-2.html#F8-B04-N06
+F8-B04-N06-b,Bob nazorati,50,4-bob nazorati,6-savol,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M02,mavzu-4-2.html#F8-B04-N06
+F8-B04-N07-a,Bob nazorati,50,4-bob nazorati,7-savol,a,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M07,mavzu-4-7.html#F8-B04-N07
+F8-B04-N07-b,Bob nazorati,50,4-bob nazorati,7-savol,b,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M07,mavzu-4-7.html#F8-B04-N07
+F8-B04-N07-d,Bob nazorati,50,4-bob nazorati,7-savol,d,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M07,mavzu-4-7.html#F8-B04-N07
+F8-B05-N01,Bob nazorati,60,5-bob nazorati,1-savol,,Test,Amaliy,tanlov,,,F8-B05-M01,mavzu-5-1.html#F8-B05-N01
+F8-B05-N02,Bob nazorati,60,5-bob nazorati,2-savol,,Test,Amaliy,tanlov,,,F8-B05-M03,mavzu-5-3.html#F8-B05-N02
+F8-B05-N03,Bob nazorati,60,5-bob nazorati,3-savol,,Test,Amaliy,tanlov,,,F8-B05-M07,mavzu-5-7.html#F8-B05-N03
+F8-B05-N04,Bob nazorati,60,5-bob nazorati,4-savol,,Test,Amaliy,tanlov,,,F8-B05-M09,mavzu-5-9.html#F8-B05-N04
+F8-B05-N05-a,Bob nazorati,60,5-bob nazorati,5-savol,a,Hisoblash,Murakkab,son,N,±2 %,F8-B05-M05,mavzu-5-5.html#F8-B05-N05
+F8-B05-N05-b,Bob nazorati,60,5-bob nazorati,5-savol,b,Hisoblash,Murakkab,son,A,±2 %,F8-B05-M05,mavzu-5-5.html#F8-B05-N05
+F8-B05-N05-d,Bob nazorati,60,5-bob nazorati,5-savol,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M05,mavzu-5-5.html#F8-B05-N05
+F8-B05-N06-a,Bob nazorati,60,5-bob nazorati,6-savol,a,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M08,mavzu-5-8.html#F8-B05-N06
+F8-B05-N06-b,Bob nazorati,60,5-bob nazorati,6-savol,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M08,mavzu-5-8.html#F8-B05-N06
+F8-B05-N06-d,Bob nazorati,60,5-bob nazorati,6-savol,d,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M08,mavzu-5-8.html#F8-B05-N06
+F8-B05-N07-a,Bob nazorati,60,5-bob nazorati,7-savol,a,Hisoblash,Murakkab,tanlov,,,F8-B05-M07,mavzu-5-7.html#F8-B05-N07
+F8-B05-N07-b,Bob nazorati,60,5-bob nazorati,7-savol,b,Hisoblash,Murakkab,son,N,±2 %,F8-B05-M07,mavzu-5-7.html#F8-B05-N07
+F8-U-01,Umumiy test,62,umumiy test,1-savol,,Test,Amaliy,tanlov,,,F8-B01-M02,mavzu-1-2.html#F8-U-01
+F8-U-02,Umumiy test,62,umumiy test,2-savol,,Test,Amaliy,tanlov,,,F8-B01-M03,mavzu-1-3.html#F8-U-02
+F8-U-03,Umumiy test,62,umumiy test,3-savol,,Test,Amaliy,tanlov,,,F8-B01-M04,mavzu-1-4.html#F8-U-03
+F8-U-04,Umumiy test,62,umumiy test,4-savol,,Test,Amaliy,tanlov,,,F8-B02-M07,mavzu-2-7.html#F8-U-04
+F8-U-05,Umumiy test,62,umumiy test,5-savol,,Test,Amaliy,tanlov,,,F8-B02-M05,mavzu-2-5.html#F8-U-05
+F8-U-06,Umumiy test,62,umumiy test,6-savol,,Test,Amaliy,tanlov,,,F8-B02-M08,mavzu-2-8.html#F8-U-06
+F8-U-07,Umumiy test,62,umumiy test,7-savol,,Test,Amaliy,tanlov,,,F8-B02-M12,mavzu-2-12.html#F8-U-07
+F8-U-08,Umumiy test,62,umumiy test,8-savol,,Test,Amaliy,tanlov,,,F8-B03-M02,mavzu-3-2.html#F8-U-08
+F8-U-09,Umumiy test,62,umumiy test,9-savol,,Test,Amaliy,tanlov,,,F8-B03-M03,mavzu-3-3.html#F8-U-09
+F8-U-10,Umumiy test,62,umumiy test,10-savol,,Test,Amaliy,tanlov,,,F8-B04-M01,mavzu-4-1.html#F8-U-10
+F8-U-11,Umumiy test,62,umumiy test,11-savol,,Test,Amaliy,tanlov,,,F8-B04-M03,mavzu-4-3.html#F8-U-11
+F8-U-12,Umumiy test,62,umumiy test,12-savol,,Test,Amaliy,tanlov,,,F8-B04-M08,mavzu-4-8.html#F8-U-12
+F8-U-13,Umumiy test,62,umumiy test,13-savol,,Test,Amaliy,tanlov,,,F8-B05-M02,mavzu-5-2.html#F8-U-13
+F8-U-14,Umumiy test,62,umumiy test,14-savol,,Test,Amaliy,tanlov,,,F8-B05-M05,mavzu-5-5.html#F8-U-14
+F8-U-15,Umumiy test,62,umumiy test,15-savol,,Test,Amaliy,tanlov,,,F8-B05-M09,mavzu-5-9.html#F8-U-15
+F8-W01-01-T01-a,Mashq daftari,5,1.1-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T01
+F8-W01-01-T01-b,Mashq daftari,5,1.1-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T01
+F8-W01-01-T02,Mashq daftari,6,1.1-mashq,2-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov + tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T02
+F8-W01-01-T03-a,Mashq daftari,6,1.1-mashq,3-topshiriq,a,Izoh va dalil,Amaliy,tanlov + tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T03
+F8-W01-01-T03-b,Mashq daftari,6,1.1-mashq,3-topshiriq,b,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T03
+F8-W01-01-T03-d,Mashq daftari,6,1.1-mashq,3-topshiriq,d,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T03
+F8-W01-01-T04-a,Mashq daftari,6,1.1-mashq,4-topshiriq,a,Tanlov,Amaliy,tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T04
+F8-W01-01-T04-b,Mashq daftari,6,1.1-mashq,4-topshiriq,b,Tanlov,Amaliy,tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T04
+F8-W01-01-T04-d,Mashq daftari,6,1.1-mashq,4-topshiriq,d,Tanlov,Amaliy,tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T04
+F8-W01-01-T04-e,Mashq daftari,6,1.1-mashq,4-topshiriq,e,Tanlov,Amaliy,tanlov,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T04
+F8-W01-01-T05,Mashq daftari,7,1.1-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T05
+F8-W01-01-T06-a,Mashq daftari,7,1.1-mashq,6-topshiriq,a,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T06
+F8-W01-01-T06-b,Mashq daftari,7,1.1-mashq,6-topshiriq,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M01,mashq-1-1.html#F8-W01-01-T06
+F8-W01-02-T01,Mashq daftari,8,1.2-mashq,1-topshiriq,,Hisoblash,Asosiy bilim,son + son + son + son,,±0 %; ±0 %; ±0 %; ±0 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T01
+F8-W01-02-T02-a,Mashq daftari,8,1.2-mashq,2-topshiriq,a,Hisoblash,Asosiy bilim,son,C,±0 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T02
+F8-W01-02-T02-b,Mashq daftari,8,1.2-mashq,2-topshiriq,b,Hisoblash,Asosiy bilim,son,C,±0 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T02
+F8-W01-02-T02-d,Mashq daftari,8,1.2-mashq,2-topshiriq,d,Hisoblash,Asosiy bilim,son,C,±0 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T02
+F8-W01-02-T03-a,Mashq daftari,8,1.2-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M02,mashq-1-2.html#F8-W01-02-T03
+F8-W01-02-T03-b,Mashq daftari,8,1.2-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,ta,±2 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T03
+F8-W01-02-T03-d,Mashq daftari,8,1.2-mashq,3-topshiriq,d,Hisoblash,Amaliy,son,nC,±2 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T03
+F8-W01-02-T04-a,Mashq daftari,8,1.2-mashq,4-topshiriq,a,Hisoblash,Amaliy,son,ta,±2 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T04
+F8-W01-02-T04-b,Mashq daftari,8,1.2-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,nC,±2 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T04
+F8-W01-02-T05-a,Mashq daftari,9,1.2-mashq,5-topshiriq,a,Hisoblash,Murakkab,son + son + son + son + son,,±0 %; ±0 %; ±0 %; ±0 %; ±0 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T05
+F8-W01-02-T05-b,Mashq daftari,9,1.2-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M02,mashq-1-2.html#F8-W01-02-T05
+F8-W01-02-T05-d,Mashq daftari,9,1.2-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M02,mashq-1-2.html#F8-W01-02-T05
+F8-W01-02-T06-a,Mashq daftari,9,1.2-mashq,6-topshiriq,a,Hisoblash,Murakkab,son,C,±2 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T06
+F8-W01-02-T06-b,Mashq daftari,9,1.2-mashq,6-topshiriq,b,Hisoblash,Murakkab,son,,±2 %,F8-B01-M02,mashq-1-2.html#F8-W01-02-T06
+F8-W01-03-T01,Mashq daftari,10,1.3-mashq,1-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov + tanlov,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T01
+F8-W01-03-T02-a,Mashq daftari,10,1.3-mashq,2-topshiriq,a,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T02
+F8-W01-03-T02-b,Mashq daftari,10,1.3-mashq,2-topshiriq,b,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T02
+F8-W01-03-T03,Mashq daftari,11,1.3-mashq,3-topshiriq,,Hisoblash,Amaliy,son + tanlov,N,±2 %,F8-B01-M03,mashq-1-3.html#F8-W01-03-T03
+F8-W01-03-T04-a,Mashq daftari,11,1.3-mashq,4-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T04
+F8-W01-03-T04-b,Mashq daftari,11,1.3-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,μN,±25 %,F8-B01-M03,mashq-1-3.html#F8-W01-03-T04
+F8-W01-03-T04-d,Mashq daftari,11,1.3-mashq,4-topshiriq,d,Hisoblash,Amaliy,son,marta,±2 %,F8-B01-M03,mashq-1-3.html#F8-W01-03-T04
+F8-W01-03-T04-e,Mashq daftari,11,1.3-mashq,4-topshiriq,e,Hisoblash,Amaliy,son,nC,±2 %,F8-B01-M03,mashq-1-3.html#F8-W01-03-T04
+F8-W01-03-T05-a,Mashq daftari,11,1.3-mashq,5-topshiriq,a,Hisoblash,Murakkab,tanlov,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T05
+F8-W01-03-T05-b,Mashq daftari,11,1.3-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T05
+F8-W01-03-T05-d,Mashq daftari,11,1.3-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,m,±2 %,F8-B01-M03,mashq-1-3.html#F8-W01-03-T05
+F8-W01-03-T05-e,Mashq daftari,11,1.3-mashq,5-topshiriq,e,Hisoblash,Murakkab,tanlov,,,F8-B01-M03,mashq-1-3.html#F8-W01-03-T05
+F8-W01-04-T01-a,Mashq daftari,13,1.4-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T01
+F8-W01-04-T01-b,Mashq daftari,13,1.4-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T01
+F8-W01-04-T01-d,Mashq daftari,13,1.4-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T01
+F8-W01-04-T02,Mashq daftari,13,1.4-mashq,2-topshiriq,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T02
+F8-W01-04-T03-a,Mashq daftari,13,1.4-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T03
+F8-W01-04-T03-b,Mashq daftari,13,1.4-mashq,3-topshiriq,b,Hisoblash,Amaliy,son + son,μN; μN,±2 %; ±2 %,F8-B01-M04,mashq-1-4.html#F8-W01-04-T03
+F8-W01-04-T03-d,Mashq daftari,13,1.4-mashq,3-topshiriq,d,Hisoblash,Amaliy,tanlov,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T03
+F8-W01-04-T04-a,Mashq daftari,14,1.4-mashq,4-topshiriq,a,Hisoblash,Amaliy,son,N·m²/C²,±2 %,F8-B01-M04,mashq-1-4.html#F8-W01-04-T04
+F8-W01-04-T04-b,Mashq daftari,14,1.4-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,nC,±2 %,F8-B01-M04,mashq-1-4.html#F8-W01-04-T04
+F8-W01-04-T04-d,Mashq daftari,14,1.4-mashq,4-topshiriq,d,Hisoblash,Amaliy,son,N/C,±3 %,F8-B01-M04,mashq-1-4.html#F8-W01-04-T04
+F8-W01-04-T05-a,Mashq daftari,14,1.4-mashq,5-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M04,mashq-1-4.html#F8-W01-04-T05
+F8-W01-04-T05-b,Mashq daftari,14,1.4-mashq,5-topshiriq,b,Hisoblash,Murakkab,son + tanlov,N/C,±2 %,F8-B01-M04,mashq-1-4.html#F8-W01-04-T05
+F8-W01-04-T05-d,Mashq daftari,14,1.4-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,m/s²,±2 %,F8-B01-M04,mashq-1-4.html#F8-W01-04-T05
+F8-W01-05-T01-a,Mashq daftari,15,1.5-mashq,1-topshiriq,a,Izoh va dalil,Asosiy bilim,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T01
+F8-W01-05-T01-b,Mashq daftari,15,1.5-mashq,1-topshiriq,b,Izoh va dalil,Asosiy bilim,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T01
+F8-W01-05-T01-d,Mashq daftari,15,1.5-mashq,1-topshiriq,d,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T01
+F8-W01-05-T02-a,Mashq daftari,15,1.5-mashq,2-topshiriq,a,Tanlov,Amaliy,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T02
+F8-W01-05-T02-b,Mashq daftari,15,1.5-mashq,2-topshiriq,b,Tanlov,Amaliy,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T02
+F8-W01-05-T02-d,Mashq daftari,15,1.5-mashq,2-topshiriq,d,Tanlov,Amaliy,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T02
+F8-W01-05-T02-e,Mashq daftari,15,1.5-mashq,2-topshiriq,e,Tanlov,Amaliy,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T02
+F8-W01-05-T03-a,Mashq daftari,16,1.5-mashq,3-topshiriq,a,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T03
+F8-W01-05-T03-b,Mashq daftari,16,1.5-mashq,3-topshiriq,b,Izoh va dalil,Amaliy,tanlov,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T03
+F8-W01-05-T04-a,Mashq daftari,16,1.5-mashq,4-topshiriq,a,Jadval,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T04
+F8-W01-05-T04-b,Mashq daftari,16,1.5-mashq,4-topshiriq,b,Jadval,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T04
+F8-W01-05-T05,Mashq daftari,16,1.5-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M05,mashq-1-5.html#F8-W01-05-T05
+F8-W01-06-T01,Mashq daftari,17,1.6-mashq,1-topshiriq,,Hisoblash,Asosiy bilim,son + son + son + son + son,,±0 %; ±0 %; ±0 %; ±0 %; ±0 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T01
+F8-W01-06-T02,Mashq daftari,17,1.6-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son + son + son + son,m; m; m; s,±2 %; ±2 %; ±2 %; ±2 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T02
+F8-W01-06-T03-a,Mashq daftari,18,1.6-mashq,3-topshiriq,a,Izoh va dalil,Amaliy,tanlov,,,F8-B01-M06,mashq-1-6.html#F8-W01-06-T03
+F8-W01-06-T03-b,Mashq daftari,18,1.6-mashq,3-topshiriq,b,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B01-M06,mashq-1-6.html#F8-W01-06-T03
+F8-W01-06-T04-a,Mashq daftari,18,1.6-mashq,4-topshiriq,a,Hisoblash,Amaliy,son + son,m; m,±2 %; ±2 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T04
+F8-W01-06-T04-b,Mashq daftari,18,1.6-mashq,4-topshiriq,b,Hisoblash,Amaliy,son + son,m/s; km/h,±2 %; ±3 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T04
+F8-W01-06-T04-d,Mashq daftari,18,1.6-mashq,4-topshiriq,d,Hisoblash,Amaliy,son,s,±2 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T04
+F8-W01-06-T05-a,Mashq daftari,18,1.6-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,ta,±2 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T05
+F8-W01-06-T05-b,Mashq daftari,18,1.6-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,N,±2 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T05
+F8-W01-06-T05-d,Mashq daftari,18,1.6-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,marta,±2 %,F8-B01-M06,mashq-1-6.html#F8-W01-06-T05
+F8-W01-06-T06-a,Mashq daftari,18,1.6-mashq,6-topshiriq,a,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M06,mashq-1-6.html#F8-W01-06-T06
+F8-W01-06-T06-b,Mashq daftari,18,1.6-mashq,6-topshiriq,b,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B01-M06,mashq-1-6.html#F8-W01-06-T06
+F8-W02-01-T01-a,Mashq daftari,20,2.1-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,so‘z + so‘z,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T01
+F8-W02-01-T01-b,Mashq daftari,20,2.1-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,so‘z + so‘z,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T01
+F8-W02-01-T02,Mashq daftari,20,2.1-mashq,2-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T02
+F8-W02-01-T03-a,Mashq daftari,21,2.1-mashq,3-topshiriq,a,Tanlov,Amaliy,tanlov,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T03
+F8-W02-01-T03-b,Mashq daftari,21,2.1-mashq,3-topshiriq,b,Tanlov,Amaliy,tanlov,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T03
+F8-W02-01-T03-d,Mashq daftari,21,2.1-mashq,3-topshiriq,d,Tanlov,Amaliy,tanlov,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T03
+F8-W02-01-T03-e,Mashq daftari,21,2.1-mashq,3-topshiriq,e,Tanlov,Amaliy,tanlov,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T03
+F8-W02-01-T04,Mashq daftari,21,2.1-mashq,4-topshiriq,,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T04
+F8-W02-01-T05-a,Mashq daftari,21,2.1-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,h,±2 %,F8-B02-M01,mashq-2-1.html#F8-W02-01-T05
+F8-W02-01-T05-b,Mashq daftari,21,2.1-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T05
+F8-W02-01-T05-d,Mashq daftari,21,2.1-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M01,mashq-2-1.html#F8-W02-01-T05
+F8-W02-02-T01,Mashq daftari,22,2.2-mashq,1-topshiriq,,Grafik va sxema,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T01
+F8-W02-02-T02-a,Mashq daftari,22,2.2-mashq,2-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T02
+F8-W02-02-T02-b,Mashq daftari,22,2.2-mashq,2-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T02
+F8-W02-02-T02-d,Mashq daftari,22,2.2-mashq,2-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T02
+F8-W02-02-T03-a,Mashq daftari,22,2.2-mashq,3-topshiriq,a,Grafik va sxema,Amaliy,tanlov + tanlov + tanlov + tanlov,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T03
+F8-W02-02-T03-b,Mashq daftari,22,2.2-mashq,3-topshiriq,b,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T03
+F8-W02-02-T04,Mashq daftari,23,2.2-mashq,4-topshiriq,,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T04
+F8-W02-02-T05-a,Mashq daftari,23,2.2-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,oy,±2 %,F8-B02-M02,mashq-2-2.html#F8-W02-02-T05
+F8-W02-02-T05-b,Mashq daftari,23,2.2-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T05
+F8-W02-02-T06,Mashq daftari,23,2.2-mashq,6-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M02,mashq-2-2.html#F8-W02-02-T06
+F8-W02-03-T01-a,Mashq daftari,24,2.3-mashq,1-topshiriq,a,Hisoblash,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M03,mashq-2-3.html#F8-W02-03-T01
+F8-W02-03-T01-b,Mashq daftari,24,2.3-mashq,1-topshiriq,b,Hisoblash,Asosiy bilim,son + son + son,mV; V; V,±0 %; ±0 %; ±0 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T01
+F8-W02-03-T02,Mashq daftari,24,2.3-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son + son + son + son,V; C; J; V,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T02
+F8-W02-03-T03-a,Mashq daftari,24,2.3-mashq,3-topshiriq,a,Hisoblash,Amaliy,son + son,V; V,±0 %; ±0 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T03
+F8-W02-03-T03-b,Mashq daftari,24,2.3-mashq,3-topshiriq,b,Hisoblash,Amaliy,son + son,V; V,±3 %; ±4 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T03
+F8-W02-03-T03-d,Mashq daftari,24,2.3-mashq,3-topshiriq,d,Hisoblash,Amaliy,tanlov,,,F8-B02-M03,mashq-2-3.html#F8-W02-03-T03
+F8-W02-03-T04,Mashq daftari,25,2.3-mashq,4-topshiriq,,Hisoblash,Amaliy,son + son,C; ta,±2 %; ±2 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T04
+F8-W02-03-T05-a,Mashq daftari,25,2.3-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,V,±2 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T05
+F8-W02-03-T05-b,Mashq daftari,25,2.3-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,V,±2 %,F8-B02-M03,mashq-2-3.html#F8-W02-03-T05
+F8-W02-03-T05-d,Mashq daftari,25,2.3-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M03,mashq-2-3.html#F8-W02-03-T05
+F8-W02-03-T06,Mashq daftari,25,2.3-mashq,6-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M03,mashq-2-3.html#F8-W02-03-T06
+F8-W02-04-T01-a,Mashq daftari,26,2.4-mashq,1-topshiriq,a,Hisoblash,Asosiy bilim,son,mA,±0 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T01
+F8-W02-04-T01-b,Mashq daftari,26,2.4-mashq,1-topshiriq,b,Hisoblash,Asosiy bilim,son,A,±0 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T01
+F8-W02-04-T01-d,Mashq daftari,26,2.4-mashq,1-topshiriq,d,Hisoblash,Asosiy bilim,son,mA,±0 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T01
+F8-W02-04-T02-a,Mashq daftari,26,2.4-mashq,2-topshiriq,a,Hisoblash,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M04,mashq-2-4.html#F8-W02-04-T02
+F8-W02-04-T02-b,Mashq daftari,26,2.4-mashq,2-topshiriq,b,Hisoblash,Asosiy bilim,son,A,±2 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T02
+F8-W02-04-T03-a,Mashq daftari,26,2.4-mashq,3-topshiriq,a,Hisoblash,Amaliy,son + son,A; A,±2 %; ±2 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T03
+F8-W02-04-T03-b,Mashq daftari,26,2.4-mashq,3-topshiriq,b,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M04,mashq-2-4.html#F8-W02-04-T03
+F8-W02-04-T04-a,Mashq daftari,27,2.4-mashq,4-topshiriq,a,Hisoblash,Amaliy,son,C,±2 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T04
+F8-W02-04-T04-b,Mashq daftari,27,2.4-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,h,±2 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T04
+F8-W02-04-T04-d,Mashq daftari,27,2.4-mashq,4-topshiriq,d,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M04,mashq-2-4.html#F8-W02-04-T04
+F8-W02-04-T05-a,Mashq daftari,27,2.4-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,C,±2 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T05
+F8-W02-04-T05-b,Mashq daftari,27,2.4-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,C,±2 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T05
+F8-W02-04-T05-d,Mashq daftari,27,2.4-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,A,±3 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T05
+F8-W02-04-T06,Mashq daftari,27,2.4-mashq,6-topshiriq,,Hisoblash,Murakkab,son,yil,±3 %,F8-B02-M04,mashq-2-4.html#F8-W02-04-T06
+F8-W02-05-T01,Mashq daftari,28,2.5-mashq,1-topshiriq,,Hisoblash,Asosiy bilim,son + son + son + son,Ω; Ω; Ω; Ω,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T01
+F8-W02-05-T02,Mashq daftari,28,2.5-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son + son,m²; m²,±0 %; ±0 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T02
+F8-W02-05-T03,Mashq daftari,29,2.5-mashq,3-topshiriq,,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T03
+F8-W02-05-T04-a,Mashq daftari,29,2.5-mashq,4-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M05,mashq-2-5.html#F8-W02-05-T04
+F8-W02-05-T04-b,Mashq daftari,29,2.5-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,m,±0 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T04
+F8-W02-05-T04-d,Mashq daftari,29,2.5-mashq,4-topshiriq,d,Hisoblash,Amaliy,son + tanlov,Ω·m,±3 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T04
+F8-W02-05-T05-a,Mashq daftari,29,2.5-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,marta,±3 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T05
+F8-W02-05-T05-b,Mashq daftari,29,2.5-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,,±4 %,F8-B02-M05,mashq-2-5.html#F8-W02-05-T05
+F8-W02-05-T05-d,Mashq daftari,29,2.5-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M05,mashq-2-5.html#F8-W02-05-T05
+F8-W02-06-T01,Mashq daftari,30,2.6-mashq,1-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov,,,F8-B02-M06,mashq-2-6.html#F8-W02-06-T01
+F8-W02-06-T02-a,Mashq daftari,31,2.6-mashq,2-topshiriq,a,Hisoblash,Amaliy,son + son + son,Ω; Ω; Ω,±2 %; ±2 %; ±2 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T02
+F8-W02-06-T02-b,Mashq daftari,31,2.6-mashq,2-topshiriq,b,Hisoblash,Amaliy,tanlov,,,F8-B02-M06,mashq-2-6.html#F8-W02-06-T02
+F8-W02-06-T03-a,Mashq daftari,31,2.6-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T03
+F8-W02-06-T03-b,Mashq daftari,31,2.6-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T03
+F8-W02-06-T03-d,Mashq daftari,31,2.6-mashq,3-topshiriq,d,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T03
+F8-W02-06-T04-a,Mashq daftari,31,2.6-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,m,±2 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T04
+F8-W02-06-T04-b,Mashq daftari,31,2.6-mashq,4-topshiriq,b,Hisoblash,Murakkab,son,ta,±0 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T04
+F8-W02-06-T04-d,Mashq daftari,31,2.6-mashq,4-topshiriq,d,Hisoblash,Murakkab,son,m,±2 %,F8-B02-M06,mashq-2-6.html#F8-W02-06-T04
+F8-W02-06-T05,Mashq daftari,32,2.6-mashq,5-topshiriq,,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M06,mashq-2-6.html#F8-W02-06-T05
+F8-W02-07-T01-a,Mashq daftari,32,2.7-mashq,1-topshiriq,a,Hisoblash,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B02-M07,mashq-2-7.html#F8-W02-07-T01
+F8-W02-07-T01-b,Mashq daftari,32,2.7-mashq,1-topshiriq,b,Hisoblash,Asosiy bilim,son + son + son + son,A; V; Ω; mA,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M07,mashq-2-7.html#F8-W02-07-T01
+F8-W02-07-T02-a,Mashq daftari,33,2.7-mashq,2-topshiriq,a,Hisoblash,Amaliy,tanlov,,,F8-B02-M07,mashq-2-7.html#F8-W02-07-T02
+F8-W02-07-T02-b,Mashq daftari,33,2.7-mashq,2-topshiriq,b,Hisoblash,Amaliy,son + son + son,Ω; Ω; Ω,±2 %; ±2 %; ±2 %,F8-B02-M07,mashq-2-7.html#F8-W02-07-T02
+F8-W02-07-T02-d,Mashq daftari,33,2.7-mashq,2-topshiriq,d,Hisoblash,Amaliy,son,A,±2 %,F8-B02-M07,mashq-2-7.html#F8-W02-07-T02
+F8-W02-07-T03-a,Mashq daftari,34,2.7-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M07,mashq-2-7.html#F8-W02-07-T03
+F8-W02-07-T03-b,Mashq daftari,34,2.7-mashq,3-topshiriq,b,Hisoblash,Amaliy,son + son,V; A,±0 %; ±4 %,F8-B02-M07,mashq-2-7.html#F8-W02-07-T03
+F8-W02-07-T03-d,Mashq daftari,34,2.7-mashq,3-topshiriq,d,Hisoblash,Amaliy,son,Ω,±3 %,F8-B02-M07,mashq-2-7.html#F8-W02-07-T03
+F8-W02-07-T04,Mashq daftari,34,2.7-mashq,4-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M07,mashq-2-7.html#F8-W02-07-T04
+F8-W02-07-T05-a,Mashq daftari,34,2.7-mashq,5-topshiriq,a,Hisoblash,Murakkab,son + son + son + son,Ω; Ω; Ω; Ω,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M07,mashq-2-7.html#F8-W02-07-T05
+F8-W02-07-T05-b,Mashq daftari,34,2.7-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M07,mashq-2-7.html#F8-W02-07-T05
+F8-W02-08-T01-a,Mashq daftari,35,2.8-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M08,mashq-2-8.html#F8-W02-08-T01
+F8-W02-08-T01-b,Mashq daftari,35,2.8-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M08,mashq-2-8.html#F8-W02-08-T01
+F8-W02-08-T01-d,Mashq daftari,35,2.8-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M08,mashq-2-8.html#F8-W02-08-T01
+F8-W02-08-T02-a,Mashq daftari,36,2.8-mashq,2-topshiriq,a,Hisoblash,Amaliy,son,V,±2 %,F8-B02-M08,mashq-2-8.html#F8-W02-08-T02
+F8-W02-08-T02-b,Mashq daftari,36,2.8-mashq,2-topshiriq,b,Hisoblash,Amaliy,son + son,Ω; Ω,±2 %; ±2 %,F8-B02-M08,mashq-2-8.html#F8-W02-08-T02
+F8-W02-08-T02-d,Mashq daftari,36,2.8-mashq,2-topshiriq,d,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M08,mashq-2-8.html#F8-W02-08-T02
+F8-W02-08-T03,Mashq daftari,36,2.8-mashq,3-topshiriq,,Hisoblash,Amaliy,son + son + son + son,A; V; V; V,±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M08,mashq-2-8.html#F8-W02-08-T03
+F8-W02-08-T04-a,Mashq daftari,36,2.8-mashq,4-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M08,mashq-2-8.html#F8-W02-08-T04
+F8-W02-08-T04-b,Mashq daftari,36,2.8-mashq,4-topshiriq,b,Hisoblash,Murakkab,son,Ω,±2 %,F8-B02-M08,mashq-2-8.html#F8-W02-08-T04
+F8-W02-08-T04-d,Mashq daftari,36,2.8-mashq,4-topshiriq,d,Hisoblash,Murakkab,tanlov,,,F8-B02-M08,mashq-2-8.html#F8-W02-08-T04
+F8-W02-08-T05-a,Mashq daftari,37,2.8-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,ta,±0 %,F8-B02-M08,mashq-2-8.html#F8-W02-08-T05
+F8-W02-08-T05-b,Mashq daftari,37,2.8-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M08,mashq-2-8.html#F8-W02-08-T05
+F8-W02-09-T01-a,Mashq daftari,37,2.9-mashq,1-topshiriq,a,Hisoblash,Asosiy bilim,son,Ω,±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T01
+F8-W02-09-T01-b,Mashq daftari,37,2.9-mashq,1-topshiriq,b,Hisoblash,Asosiy bilim,son,Ω,±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T01
+F8-W02-09-T01-d,Mashq daftari,37,2.9-mashq,1-topshiriq,d,Hisoblash,Asosiy bilim,son,Ω,±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T01
+F8-W02-09-T02-a,Mashq daftari,38,2.9-mashq,2-topshiriq,a,Hisoblash,Amaliy,son + son + son,A; A; A,±2 %; ±2 %; ±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T02
+F8-W02-09-T02-b,Mashq daftari,38,2.9-mashq,2-topshiriq,b,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T02
+F8-W02-09-T02-d,Mashq daftari,38,2.9-mashq,2-topshiriq,d,Hisoblash,Amaliy,son + son,A; A,±2 %; ±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T02
+F8-W02-09-T03-a,Mashq daftari,38,2.9-mashq,3-topshiriq,a,Hisoblash,Amaliy,son + son + son + son + son,Ω; Ω; Ω; Ω; Ω,±2 %; ±2 %; ±2 %; ±2 %; ±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T03
+F8-W02-09-T03-b,Mashq daftari,38,2.9-mashq,3-topshiriq,b,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M09,mashq-2-9.html#F8-W02-09-T03
+F8-W02-09-T04-a,Mashq daftari,39,2.9-mashq,4-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M09,mashq-2-9.html#F8-W02-09-T04
+F8-W02-09-T04-b,Mashq daftari,39,2.9-mashq,4-topshiriq,b,Hisoblash,Murakkab,son,A,±2 %,F8-B02-M09,mashq-2-9.html#F8-W02-09-T04
+F8-W02-09-T05,Mashq daftari,39,2.9-mashq,5-topshiriq,,Grafik va sxema,Murakkab,tanlov,,,F8-B02-M09,mashq-2-9.html#F8-W02-09-T05
+F8-W02-10-T01,Mashq daftari,40,2.10-mashq,1-topshiriq,,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B02-M10,mashq-2-10.html#F8-W02-10-T01
+F8-W02-10-T02-a,Mashq daftari,40,2.10-mashq,2-topshiriq,a,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T02
+F8-W02-10-T02-b,Mashq daftari,40,2.10-mashq,2-topshiriq,b,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T02
+F8-W02-10-T02-d,Mashq daftari,40,2.10-mashq,2-topshiriq,d,Hisoblash,Amaliy,son,Ω,±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T02
+F8-W02-10-T03-a,Mashq daftari,40,2.10-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,A,±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T03
+F8-W02-10-T03-b,Mashq daftari,40,2.10-mashq,3-topshiriq,b,Hisoblash,Amaliy,son + son,V; V,±2 %; ±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T03
+F8-W02-10-T03-d,Mashq daftari,40,2.10-mashq,3-topshiriq,d,Hisoblash,Amaliy,son,A,±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T03
+F8-W02-10-T04-a,Mashq daftari,40,2.10-mashq,4-topshiriq,a,Hisoblash,Murakkab,son + son,Ω; Ω,±2 %; ±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T04
+F8-W02-10-T04-b,Mashq daftari,40,2.10-mashq,4-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M10,mashq-2-10.html#F8-W02-10-T04
+F8-W02-10-T05-a,Mashq daftari,41,2.10-mashq,5-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M10,mashq-2-10.html#F8-W02-10-T05
+F8-W02-10-T05-b,Mashq daftari,41,2.10-mashq,5-topshiriq,b,Hisoblash,Murakkab,son + son,Ω; Ω,±2 %; ±2 %,F8-B02-M10,mashq-2-10.html#F8-W02-10-T05
+F8-W02-11-T01,Mashq daftari,42,2.11-mashq,1-topshiriq,,Hisoblash,Asosiy bilim,son + son + son,μC; μF; V,±2 %; ±2 %; ±2 %,F8-B02-M11,mashq-2-11.html#F8-W02-11-T01
+F8-W02-11-T02-a,Mashq daftari,42,2.11-mashq,2-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T02
+F8-W02-11-T02-b,Mashq daftari,42,2.11-mashq,2-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T02
+F8-W02-11-T02-d,Mashq daftari,42,2.11-mashq,2-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T02
+F8-W02-11-T03-a,Mashq daftari,43,2.11-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T03
+F8-W02-11-T03-b,Mashq daftari,43,2.11-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,μF,±2 %,F8-B02-M11,mashq-2-11.html#F8-W02-11-T03
+F8-W02-11-T03-d,Mashq daftari,43,2.11-mashq,3-topshiriq,d,Hisoblash,Amaliy,tanlov,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T03
+F8-W02-11-T04,Mashq daftari,43,2.11-mashq,4-topshiriq,,Hisoblash,Amaliy,son,pF,±3 %,F8-B02-M11,mashq-2-11.html#F8-W02-11-T04
+F8-W02-11-T05-a,Mashq daftari,43,2.11-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,marta,±2 %,F8-B02-M11,mashq-2-11.html#F8-W02-11-T05
+F8-W02-11-T05-b,Mashq daftari,43,2.11-mashq,5-topshiriq,b,Hisoblash,Murakkab,son + son,pF; pF,±2 %; ±2 %,F8-B02-M11,mashq-2-11.html#F8-W02-11-T05
+F8-W02-11-T05-d,Mashq daftari,43,2.11-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T05
+F8-W02-11-T06-a,Mashq daftari,44,2.11-mashq,6-topshiriq,a,Hisoblash,Murakkab,tanlov + tanlov,,,F8-B02-M11,mashq-2-11.html#F8-W02-11-T06
+F8-W02-11-T06-b,Mashq daftari,44,2.11-mashq,6-topshiriq,b,Hisoblash,Murakkab,son,V,±2 %,F8-B02-M11,mashq-2-11.html#F8-W02-11-T06
+F8-W02-12-T01,Mashq daftari,44,2.12-mashq,1-topshiriq,,Grafik va sxema,Asosiy bilim,tanlov + tanlov + tanlov,,,F8-B02-M12,mashq-2-12.html#F8-W02-12-T01
+F8-W02-12-T02,Mashq daftari,44,2.12-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son + son,μF; μF,±2 %; ±2 %,F8-B02-M12,mashq-2-12.html#F8-W02-12-T02
+F8-W02-12-T03,Mashq daftari,45,2.12-mashq,3-topshiriq,,Hisoblash,Amaliy,son + son + son,μF; μF; μF,±2 %; ±2 %; ±2 %,F8-B02-M12,mashq-2-12.html#F8-W02-12-T03
+F8-W02-12-T04-a,Mashq daftari,45,2.12-mashq,4-topshiriq,a,Hisoblash,Amaliy,son,μC,±2 %,F8-B02-M12,mashq-2-12.html#F8-W02-12-T04
+F8-W02-12-T04-b,Mashq daftari,45,2.12-mashq,4-topshiriq,b,Hisoblash,Amaliy,son + son,V; V,±2 %; ±2 %,F8-B02-M12,mashq-2-12.html#F8-W02-12-T04
+F8-W02-12-T04-d,Mashq daftari,45,2.12-mashq,4-topshiriq,d,Hisoblash,Amaliy,son + son,μC; μC,±2 %; ±2 %,F8-B02-M12,mashq-2-12.html#F8-W02-12-T04
+F8-W02-12-T05-a,Mashq daftari,45,2.12-mashq,5-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B02-M12,mashq-2-12.html#F8-W02-12-T05
+F8-W02-12-T05-b,Mashq daftari,45,2.12-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,ta,±0 %,F8-B02-M12,mashq-2-12.html#F8-W02-12-T05
+F8-W03-01-T01,Mashq daftari,47,3.1-mashq,1-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov,,,F8-B03-M01,mashq-3-1.html#F8-W03-01-T01
+F8-W03-01-T02,Mashq daftari,48,3.1-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son,J,±2 %,F8-B03-M01,mashq-3-1.html#F8-W03-01-T02
+F8-W03-01-T03-a,Mashq daftari,48,3.1-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M01,mashq-3-1.html#F8-W03-01-T03
+F8-W03-01-T03-b,Mashq daftari,48,3.1-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,MJ,±1 %,F8-B03-M01,mashq-3-1.html#F8-W03-01-T03
+F8-W03-01-T04-a,Mashq daftari,48,3.1-mashq,4-topshiriq,a,Hisoblash,Amaliy,tanlov + son,marta,±2 %,F8-B03-M01,mashq-3-1.html#F8-W03-01-T04
+F8-W03-01-T04-b,Mashq daftari,48,3.1-mashq,4-topshiriq,b,Hisoblash,Amaliy,tanlov + son,marta,±2 %,F8-B03-M01,mashq-3-1.html#F8-W03-01-T04
+F8-W03-01-T05-a,Mashq daftari,48,3.1-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,MJ,±1 %,F8-B03-M01,mashq-3-1.html#F8-W03-01-T05
+F8-W03-01-T05-b,Mashq daftari,48,3.1-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,h,±2 %,F8-B03-M01,mashq-3-1.html#F8-W03-01-T05
+F8-W03-01-T05-d,Mashq daftari,48,3.1-mashq,5-topshiriq,d,Hisoblash,Murakkab,tanlov,,,F8-B03-M01,mashq-3-1.html#F8-W03-01-T05
+F8-W03-02-T01-a,Mashq daftari,49,3.2-mashq,1-topshiriq,a,Hisoblash,Asosiy bilim,son,W,±0 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T01
+F8-W03-02-T01-b,Mashq daftari,49,3.2-mashq,1-topshiriq,b,Hisoblash,Asosiy bilim,son,kW,±0 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T01
+F8-W03-02-T01-d,Mashq daftari,49,3.2-mashq,1-topshiriq,d,Hisoblash,Asosiy bilim,son,MJ,±0 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T01
+F8-W03-02-T01-e,Mashq daftari,49,3.2-mashq,1-topshiriq,e,Hisoblash,Asosiy bilim,son,kW·h,±0 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T01
+F8-W03-02-T02,Mashq daftari,49,3.2-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son + son + son + son + son + son,A; Ω; W; Ω; W; A,±2 %; ±2 %; ±2 %; ±2 %; ±2 %; ±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T02
+F8-W03-02-T03-a,Mashq daftari,50,3.2-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M02,mashq-3-2.html#F8-W03-02-T03
+F8-W03-02-T03-b,Mashq daftari,50,3.2-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,kW·h,±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T03
+F8-W03-02-T03-d,Mashq daftari,50,3.2-mashq,3-topshiriq,d,Hisoblash,Amaliy,son,so‘m,±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T03
+F8-W03-02-T04,Mashq daftari,50,3.2-mashq,4-topshiriq,,Hisoblash,Amaliy,son,W,±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T04
+F8-W03-02-T05-a,Mashq daftari,50,3.2-mashq,5-topshiriq,a,Hisoblash,Murakkab,son + son,kW·h; so‘m,±2 %; ±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T05
+F8-W03-02-T05-b,Mashq daftari,50,3.2-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,kun,±1 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T05
+F8-W03-02-T05-d,Mashq daftari,50,3.2-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M02,mashq-3-2.html#F8-W03-02-T05
+F8-W03-02-T06-a,Mashq daftari,51,3.2-mashq,6-topshiriq,a,Hisoblash,Murakkab,son,kW·h,±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T06
+F8-W03-02-T06-b,Mashq daftari,51,3.2-mashq,6-topshiriq,b,Hisoblash,Murakkab,son,h,±2 %,F8-B03-M02,mashq-3-2.html#F8-W03-02-T06
+F8-W03-03-T01-a,Mashq daftari,51,3.3-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M03,mashq-3-3.html#F8-W03-03-T01
+F8-W03-03-T01-b,Mashq daftari,51,3.3-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M03,mashq-3-3.html#F8-W03-03-T01
+F8-W03-03-T01-d,Mashq daftari,51,3.3-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M03,mashq-3-3.html#F8-W03-03-T01
+F8-W03-03-T02-a,Mashq daftari,52,3.3-mashq,2-topshiriq,a,Hisoblash,Asosiy bilim,son,J,±2 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T02
+F8-W03-03-T02-b,Mashq daftari,52,3.3-mashq,2-topshiriq,b,Hisoblash,Asosiy bilim,son,%,±2 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T02
+F8-W03-03-T03,Mashq daftari,52,3.3-mashq,3-topshiriq,,Hisoblash,Amaliy,son,kJ,±2 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T03
+F8-W03-03-T04-a,Mashq daftari,52,3.3-mashq,4-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M03,mashq-3-3.html#F8-W03-03-T04
+F8-W03-03-T04-b,Mashq daftari,52,3.3-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,J,±1 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T04
+F8-W03-03-T04-d,Mashq daftari,52,3.3-mashq,4-topshiriq,d,Hisoblash,Amaliy,son,%,±1 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T04
+F8-W03-03-T04-e,Mashq daftari,52,3.3-mashq,4-topshiriq,e,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M03,mashq-3-3.html#F8-W03-03-T04
+F8-W03-03-T05-a,Mashq daftari,53,3.3-mashq,5-topshiriq,a,Hisoblash,Murakkab,son + son + son + son + son + son,A; W; %; A; W; %,±2 %; ±2 %; ±2 %; ±2 %; ±2 %; ±2 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T05
+F8-W03-03-T05-b,Mashq daftari,53,3.3-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,marta,±2 %,F8-B03-M03,mashq-3-3.html#F8-W03-03-T05
+F8-W03-04-T01-a,Mashq daftari,54,3.4-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M04,mashq-3-4.html#F8-W03-04-T01
+F8-W03-04-T01-b,Mashq daftari,54,3.4-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M04,mashq-3-4.html#F8-W03-04-T01
+F8-W03-04-T02,Mashq daftari,54,3.4-mashq,2-topshiriq,,Jadval,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B03-M04,mashq-3-4.html#F8-W03-04-T02
+F8-W03-04-T03-a,Mashq daftari,54,3.4-mashq,3-topshiriq,a,Hisoblash,Amaliy,son + son,°C; °C,±0 %; ±0 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T03
+F8-W03-04-T03-b,Mashq daftari,54,3.4-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,min,±2 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T03
+F8-W03-04-T03-d,Mashq daftari,54,3.4-mashq,3-topshiriq,d,Hisoblash,Amaliy,son + son,kJ; kJ,±2 %; ±2 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T03
+F8-W03-04-T04,Mashq daftari,54,3.4-mashq,4-topshiriq,,Hisoblash,Amaliy,son,W,±2 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T04
+F8-W03-04-T05-a,Mashq daftari,55,3.4-mashq,5-topshiriq,a,Hisoblash,Murakkab,son + son,kW·h; kW·h,±2 %; ±2 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T05
+F8-W03-04-T05-b,Mashq daftari,55,3.4-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M04,mashq-3-4.html#F8-W03-04-T05
+F8-W03-04-T06-a,Mashq daftari,55,3.4-mashq,6-topshiriq,a,Hisoblash,Murakkab,son,W,±2 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T06
+F8-W03-04-T06-b,Mashq daftari,55,3.4-mashq,6-topshiriq,b,Hisoblash,Murakkab,son + son,A; Ω,±2 %; ±4 %,F8-B03-M04,mashq-3-4.html#F8-W03-04-T06
+F8-W03-04-T06-d,Mashq daftari,55,3.4-mashq,6-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M04,mashq-3-4.html#F8-W03-04-T06
+F8-W03-05-T01,Mashq daftari,56,3.5-mashq,1-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov + tanlov,,,F8-B03-M05,mashq-3-5.html#F8-W03-05-T01
+F8-W03-05-T02-a,Mashq daftari,56,3.5-mashq,2-topshiriq,a,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M05,mashq-3-5.html#F8-W03-05-T02
+F8-W03-05-T02-b,Mashq daftari,56,3.5-mashq,2-topshiriq,b,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M05,mashq-3-5.html#F8-W03-05-T02
+F8-W03-05-T03,Mashq daftari,56,3.5-mashq,3-topshiriq,,Hisoblash,Amaliy,son + tanlov + son + tanlov + son + tanlov,A; A; A,±2 %; ±2 %; ±2 %,F8-B03-M05,mashq-3-5.html#F8-W03-05-T03
+F8-W03-05-T04-a,Mashq daftari,57,3.5-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,W,±2 %,F8-B03-M05,mashq-3-5.html#F8-W03-05-T04
+F8-W03-05-T04-b,Mashq daftari,57,3.5-mashq,4-topshiriq,b,Hisoblash,Murakkab,son + son,A; ta,±2 %; ±0 %,F8-B03-M05,mashq-3-5.html#F8-W03-05-T04
+F8-W03-05-T04-d,Mashq daftari,57,3.5-mashq,4-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M05,mashq-3-5.html#F8-W03-05-T04
+F8-W03-05-T05-a,Mashq daftari,57,3.5-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,mA,±2 %,F8-B03-M05,mashq-3-5.html#F8-W03-05-T05
+F8-W03-05-T05-b,Mashq daftari,57,3.5-mashq,5-topshiriq,b,Hisoblash,Murakkab,tanlov,,,F8-B03-M05,mashq-3-5.html#F8-W03-05-T05
+F8-W03-06-T01-a,Mashq daftari,58,3.6-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T01
+F8-W03-06-T01-b,Mashq daftari,58,3.6-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T01
+F8-W03-06-T01-d,Mashq daftari,58,3.6-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T01
+F8-W03-06-T02-a,Mashq daftari,58,3.6-mashq,2-topshiriq,a,Hisoblash,Amaliy,tanlov + tanlov,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T02
+F8-W03-06-T02-b,Mashq daftari,58,3.6-mashq,2-topshiriq,b,Hisoblash,Amaliy,son + son,A; A,±2 %; ±2 %,F8-B03-M06,mashq-3-6.html#F8-W03-06-T02
+F8-W03-06-T02-d,Mashq daftari,58,3.6-mashq,2-topshiriq,d,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T02
+F8-W03-06-T03-a,Mashq daftari,58,3.6-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,W,±2 %,F8-B03-M06,mashq-3-6.html#F8-W03-06-T03
+F8-W03-06-T03-b,Mashq daftari,58,3.6-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,A,±2 %,F8-B03-M06,mashq-3-6.html#F8-W03-06-T03
+F8-W03-06-T04-a,Mashq daftari,59,3.6-mashq,4-topshiriq,a,Hisoblash,Murakkab,son + son + son + son + son + son,mA; mA; mA; mA; mA; mA,±2 %; ±2 %; ±2 %; ±2 %; ±2 %; ±2 %,F8-B03-M06,mashq-3-6.html#F8-W03-06-T04
+F8-W03-06-T04-b,Mashq daftari,59,3.6-mashq,4-topshiriq,b,Hisoblash,Murakkab,tanlov,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T04
+F8-W03-06-T04-d,Mashq daftari,59,3.6-mashq,4-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T04
+F8-W03-06-T05,Mashq daftari,59,3.6-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B03-M06,mashq-3-6.html#F8-W03-06-T05
+F8-W04-01-T01-a,Mashq daftari,60,4.1-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,so‘z + so‘z,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T01
+F8-W04-01-T01-b,Mashq daftari,60,4.1-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov + so‘z,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T01
+F8-W04-01-T02,Mashq daftari,60,4.1-mashq,2-topshiriq,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T02
+F8-W04-01-T03-a,Mashq daftari,61,4.1-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,ta,±2 %,F8-B04-M01,mashq-4-1.html#F8-W04-01-T03
+F8-W04-01-T03-b,Mashq daftari,61,4.1-mashq,3-topshiriq,b,Hisoblash,Amaliy,tanlov,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T03
+F8-W04-01-T04-a,Mashq daftari,61,4.1-mashq,4-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T04
+F8-W04-01-T04-b,Mashq daftari,61,4.1-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,Ω,±2 %,F8-B04-M01,mashq-4-1.html#F8-W04-01-T04
+F8-W04-01-T04-d,Mashq daftari,61,4.1-mashq,4-topshiriq,d,Hisoblash,Amaliy,son,°C,±2 %,F8-B04-M01,mashq-4-1.html#F8-W04-01-T04
+F8-W04-01-T05-a,Mashq daftari,61,4.1-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,Ω,±1 %,F8-B04-M01,mashq-4-1.html#F8-W04-01-T05
+F8-W04-01-T05-b,Mashq daftari,61,4.1-mashq,5-topshiriq,b,Hisoblash,Murakkab,son + son,A; A,±2 %; ±2 %,F8-B04-M01,mashq-4-1.html#F8-W04-01-T05
+F8-W04-01-T05-d,Mashq daftari,61,4.1-mashq,5-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T05
+F8-W04-01-T06,Mashq daftari,62,4.1-mashq,6-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M01,mashq-4-1.html#F8-W04-01-T06
+F8-W04-02-T01,Mashq daftari,62,4.2-mashq,1-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T01
+F8-W04-02-T02-a,Mashq daftari,63,4.2-mashq,2-topshiriq,a,Izoh va dalil,Amaliy,tanlov + tanlov,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T02
+F8-W04-02-T02-b,Mashq daftari,63,4.2-mashq,2-topshiriq,b,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T02
+F8-W04-02-T02-d,Mashq daftari,63,4.2-mashq,2-topshiriq,d,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T02
+F8-W04-02-T03-a,Mashq daftari,63,4.2-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T03
+F8-W04-02-T03-b,Mashq daftari,63,4.2-mashq,3-topshiriq,b,Hisoblash,Amaliy,son + son,Ω; Ω,±2 %; ±2 %,F8-B04-M02,mashq-4-2.html#F8-W04-02-T03
+F8-W04-02-T04-a,Mashq daftari,63,4.2-mashq,4-topshiriq,a,Grafik va sxema,Murakkab,tanlov + tanlov,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T04
+F8-W04-02-T04-b,Mashq daftari,63,4.2-mashq,4-topshiriq,b,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T04
+F8-W04-02-T05,Mashq daftari,64,4.2-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M02,mashq-4-2.html#F8-W04-02-T05
+F8-W04-03-T01,Mashq daftari,65,4.3-mashq,1-topshiriq,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B04-M03,mashq-4-3.html#F8-W04-03-T01
+F8-W04-03-T02,Mashq daftari,65,4.3-mashq,2-topshiriq,,Hisoblash,Asosiy bilim,son,mg,±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T02
+F8-W04-03-T03-a,Mashq daftari,65,4.3-mashq,3-topshiriq,a,Hisoblash,Amaliy,son + son + son + son,g; g; g; g,±2 %; ±2 %; ±2 %; ±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T03
+F8-W04-03-T03-b,Mashq daftari,65,4.3-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,g,±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T03
+F8-W04-03-T04,Mashq daftari,65,4.3-mashq,4-topshiriq,,Hisoblash,Amaliy,son,min,±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T04
+F8-W04-03-T05-a,Mashq daftari,65,4.3-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,C,±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T05
+F8-W04-03-T05-b,Mashq daftari,65,4.3-mashq,5-topshiriq,b,Hisoblash,Murakkab,son,g,±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T05
+F8-W04-03-T05-d,Mashq daftari,65,4.3-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,A,±2 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T05
+F8-W04-03-T06-a,Mashq daftari,66,4.3-mashq,6-topshiriq,a,Hisoblash,Murakkab,son + son,mg/C; %,±0 %; ±3 %,F8-B04-M03,mashq-4-3.html#F8-W04-03-T06
+F8-W04-03-T06-b,Mashq daftari,66,4.3-mashq,6-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M03,mashq-4-3.html#F8-W04-03-T06
+F8-W04-04-T01,Mashq daftari,67,4.4-mashq,1-topshiriq,,Hisoblash,Asosiy bilim,son + son + son,mg/C; mg/C; mg/C,±1 %; ±1 %; ±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T01
+F8-W04-04-T02-a,Mashq daftari,67,4.4-mashq,2-topshiriq,a,Hisoblash,Amaliy,son,C,±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T02
+F8-W04-04-T02-b,Mashq daftari,67,4.4-mashq,2-topshiriq,b,Hisoblash,Amaliy,son,C,±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T02
+F8-W04-04-T02-d,Mashq daftari,67,4.4-mashq,2-topshiriq,d,Hisoblash,Amaliy,son,C,±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T02
+F8-W04-04-T03-a,Mashq daftari,67,4.4-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,C,±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T03
+F8-W04-04-T03-b,Mashq daftari,67,4.4-mashq,3-topshiriq,b,Hisoblash,Amaliy,son + son,g; g,±1 %; ±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T03
+F8-W04-04-T04-a,Mashq daftari,67,4.4-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,g/mol,±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T04
+F8-W04-04-T04-b,Mashq daftari,67,4.4-mashq,4-topshiriq,b,Hisoblash,Murakkab,tanlov,,,F8-B04-M04,mashq-4-4.html#F8-W04-04-T04
+F8-W04-04-T05,Mashq daftari,67,4.4-mashq,5-topshiriq,,Hisoblash,Murakkab,son,C,±1 %,F8-B04-M04,mashq-4-4.html#F8-W04-04-T05
+F8-W04-05-T01-a,Mashq daftari,68,4.5-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M05,mashq-4-5.html#F8-W04-05-T01
+F8-W04-05-T01-b,Mashq daftari,68,4.5-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M05,mashq-4-5.html#F8-W04-05-T01
+F8-W04-05-T01-d,Mashq daftari,68,4.5-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M05,mashq-4-5.html#F8-W04-05-T01
+F8-W04-05-T02-a,Mashq daftari,68,4.5-mashq,2-topshiriq,a,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M05,mashq-4-5.html#F8-W04-05-T02
+F8-W04-05-T02-b,Mashq daftari,68,4.5-mashq,2-topshiriq,b,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M05,mashq-4-5.html#F8-W04-05-T02
+F8-W04-05-T03-a,Mashq daftari,69,4.5-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,g,±1 %,F8-B04-M05,mashq-4-5.html#F8-W04-05-T03
+F8-W04-05-T03-b,Mashq daftari,69,4.5-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,μm,±4 %,F8-B04-M05,mashq-4-5.html#F8-W04-05-T03
+F8-W04-05-T04-a,Mashq daftari,69,4.5-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,C,±1 %,F8-B04-M05,mashq-4-5.html#F8-W04-05-T04
+F8-W04-05-T04-b,Mashq daftari,69,4.5-mashq,4-topshiriq,b,Hisoblash,Murakkab,son,kW·h,±2 %,F8-B04-M05,mashq-4-5.html#F8-W04-05-T04
+F8-W04-05-T04-d,Mashq daftari,69,4.5-mashq,4-topshiriq,d,Hisoblash,Murakkab,son,h,±3 %,F8-B04-M05,mashq-4-5.html#F8-W04-05-T04
+F8-W04-05-T05,Mashq daftari,69,4.5-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M05,mashq-4-5.html#F8-W04-05-T05
+F8-W04-06-T01-a,Mashq daftari,70,4.6-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,so‘z,,,F8-B04-M06,mashq-4-6.html#F8-W04-06-T01
+F8-W04-06-T01-b,Mashq daftari,70,4.6-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,so‘z + tanlov,,,F8-B04-M06,mashq-4-6.html#F8-W04-06-T01
+F8-W04-06-T02,Mashq daftari,70,4.6-mashq,2-topshiriq,,Tanlov,Amaliy,tanlov + tanlov + tanlov,,,F8-B04-M06,mashq-4-6.html#F8-W04-06-T02
+F8-W04-06-T03,Mashq daftari,70,4.6-mashq,3-topshiriq,,Hisoblash,Amaliy,son + son,ta; C,±2 %; ±2 %,F8-B04-M06,mashq-4-6.html#F8-W04-06-T03
+F8-W04-06-T04-a,Mashq daftari,71,4.6-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,W,±2 %,F8-B04-M06,mashq-4-6.html#F8-W04-06-T04
+F8-W04-06-T04-b,Mashq daftari,71,4.6-mashq,4-topshiriq,b,Hisoblash,Murakkab,son,J,±2 %,F8-B04-M06,mashq-4-6.html#F8-W04-06-T04
+F8-W04-06-T04-d,Mashq daftari,71,4.6-mashq,4-topshiriq,d,Hisoblash,Murakkab,son,J,±1 %,F8-B04-M06,mashq-4-6.html#F8-W04-06-T04
+F8-W04-06-T05,Mashq daftari,71,4.6-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M06,mashq-4-6.html#F8-W04-06-T05
+F8-W04-07-T01-a,Mashq daftari,71,4.7-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T01
+F8-W04-07-T01-b,Mashq daftari,71,4.7-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T01
+F8-W04-07-T01-d,Mashq daftari,71,4.7-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T01
+F8-W04-07-T02,Mashq daftari,72,4.7-mashq,2-topshiriq,,Jadval,Amaliy,tanlov + tanlov + tanlov,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T02
+F8-W04-07-T03-a,Mashq daftari,72,4.7-mashq,3-topshiriq,a,Jadval,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T03
+F8-W04-07-T03-b,Mashq daftari,72,4.7-mashq,3-topshiriq,b,Jadval,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T03
+F8-W04-07-T04-a,Mashq daftari,72,4.7-mashq,4-topshiriq,a,Izoh va dalil,Murakkab,tanlov,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T04
+F8-W04-07-T04-b,Mashq daftari,72,4.7-mashq,4-topshiriq,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T04
+F8-W04-07-T04-d,Mashq daftari,72,4.7-mashq,4-topshiriq,d,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M07,mashq-4-7.html#F8-W04-07-T04
+F8-W04-08-T01-a,Mashq daftari,73,4.8-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T01
+F8-W04-08-T01-b,Mashq daftari,73,4.8-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T01
+F8-W04-08-T01-d,Mashq daftari,73,4.8-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T01
+F8-W04-08-T01-e,Mashq daftari,73,4.8-mashq,1-topshiriq,e,Tanlov,Asosiy bilim,tanlov,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T01
+F8-W04-08-T02-a,Mashq daftari,73,4.8-mashq,2-topshiriq,a,Hisoblash,Amaliy,son,μA,±3 %,F8-B04-M08,mashq-4-8.html#F8-W04-08-T02
+F8-W04-08-T02-b,Mashq daftari,73,4.8-mashq,2-topshiriq,b,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T02
+F8-W04-08-T02-d,Mashq daftari,73,4.8-mashq,2-topshiriq,d,Hisoblash,Amaliy,son,ta,±2 %,F8-B04-M08,mashq-4-8.html#F8-W04-08-T02
+F8-W04-08-T02-e,Mashq daftari,73,4.8-mashq,2-topshiriq,e,Hisoblash,Amaliy,son,V,±5 %,F8-B04-M08,mashq-4-8.html#F8-W04-08-T02
+F8-W04-08-T03-a,Mashq daftari,74,4.8-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,kV,±2 %,F8-B04-M08,mashq-4-8.html#F8-W04-08-T03
+F8-W04-08-T03-b,Mashq daftari,74,4.8-mashq,3-topshiriq,b,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T03
+F8-W04-08-T04,Mashq daftari,74,4.8-mashq,4-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T04
+F8-W04-08-T05-a,Mashq daftari,74,4.8-mashq,5-topshiriq,a,Jadval,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T05
+F8-W04-08-T05-b,Mashq daftari,74,4.8-mashq,5-topshiriq,b,Jadval,Murakkab,namuna javob va o‘zini baholash,,,F8-B04-M08,mashq-4-8.html#F8-W04-08-T05
+F8-W05-01-T01,Mashq daftari,75,5.1-mashq,1-topshiriq,,Grafik va sxema,Asosiy bilim,tanlov + tanlov + tanlov + tanlov + tanlov + tanlov + tanlov + tanlov,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T01
+F8-W05-01-T02,Mashq daftari,75,5.1-mashq,2-topshiriq,,Tanlov,Asosiy bilim,tanlov + tanlov,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T02
+F8-W05-01-T03,Mashq daftari,76,5.1-mashq,3-topshiriq,,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T03
+F8-W05-01-T04-a,Mashq daftari,76,5.1-mashq,4-topshiriq,a,Jadval,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T04
+F8-W05-01-T04-b,Mashq daftari,76,5.1-mashq,4-topshiriq,b,Jadval,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T04
+F8-W05-01-T05,Mashq daftari,76,5.1-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T05
+F8-W05-01-T06-a,Mashq daftari,76,5.1-mashq,6-topshiriq,a,Izoh va dalil,Murakkab,tanlov,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T06
+F8-W05-01-T06-b,Mashq daftari,76,5.1-mashq,6-topshiriq,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T06
+F8-W05-01-T06-d,Mashq daftari,76,5.1-mashq,6-topshiriq,d,Izoh va dalil,Murakkab,tanlov,,,F8-B05-M01,mashq-5-1.html#F8-W05-01-T06
+F8-W05-02-T01,Mashq daftari,77,5.2-mashq,1-topshiriq,,Hisoblash,Asosiy bilim,son + son + son,mT; mT; mT,±0 %; ±0 %; ±0 %,F8-B05-M02,mashq-5-2.html#F8-W05-02-T01
+F8-W05-02-T02,Mashq daftari,77,5.2-mashq,2-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov,,,F8-B05-M02,mashq-5-2.html#F8-W05-02-T02
+F8-W05-02-T03-a,Mashq daftari,78,5.2-mashq,3-topshiriq,a,Grafik va sxema,Amaliy,tanlov + tanlov + tanlov + tanlov,,,F8-B05-M02,mashq-5-2.html#F8-W05-02-T03
+F8-W05-02-T03-b,Mashq daftari,78,5.2-mashq,3-topshiriq,b,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M02,mashq-5-2.html#F8-W05-02-T03
+F8-W05-02-T04-a,Mashq daftari,78,5.2-mashq,4-topshiriq,a,Hisoblash,Amaliy,son,marta,±2 %,F8-B05-M02,mashq-5-2.html#F8-W05-02-T04
+F8-W05-02-T04-b,Mashq daftari,78,5.2-mashq,4-topshiriq,b,Hisoblash,Amaliy,son + son,mT; marta,±3 %; ±10 %,F8-B05-M02,mashq-5-2.html#F8-W05-02-T04
+F8-W05-02-T05-a,Mashq daftari,78,5.2-mashq,5-topshiriq,a,Hisoblash,Murakkab,son,cm,±2 %,F8-B05-M02,mashq-5-2.html#F8-W05-02-T05
+F8-W05-02-T05-b,Mashq daftari,78,5.2-mashq,5-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M02,mashq-5-2.html#F8-W05-02-T05
+F8-W05-02-T06,Mashq daftari,79,5.2-mashq,6-topshiriq,,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M02,mashq-5-2.html#F8-W05-02-T06
+F8-W05-03-T01-a,Mashq daftari,80,5.3-mashq,1-topshiriq,a,Izoh va dalil,Asosiy bilim,tanlov + tanlov,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T01
+F8-W05-03-T01-b,Mashq daftari,80,5.3-mashq,1-topshiriq,b,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T01
+F8-W05-03-T02-a,Mashq daftari,80,5.3-mashq,2-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T02
+F8-W05-03-T02-b,Mashq daftari,80,5.3-mashq,2-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T02
+F8-W05-03-T03-a,Mashq daftari,80,5.3-mashq,3-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T03
+F8-W05-03-T03-b,Mashq daftari,80,5.3-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,km,±15 %,F8-B05-M03,mashq-5-3.html#F8-W05-03-T03
+F8-W05-03-T03-d,Mashq daftari,80,5.3-mashq,3-topshiriq,d,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T03
+F8-W05-03-T04,Mashq daftari,81,5.3-mashq,4-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T04
+F8-W05-03-T05,Mashq daftari,81,5.3-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M03,mashq-5-3.html#F8-W05-03-T05
+F8-W05-04-T01-a,Mashq daftari,82,5.4-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,so‘z + so‘z,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T01
+F8-W05-04-T01-b,Mashq daftari,82,5.4-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,so‘z,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T01
+F8-W05-04-T02-a,Mashq daftari,82,5.4-mashq,2-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T02
+F8-W05-04-T02-b,Mashq daftari,82,5.4-mashq,2-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T02
+F8-W05-04-T02-d,Mashq daftari,82,5.4-mashq,2-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T02
+F8-W05-04-T03-a,Mashq daftari,82,5.4-mashq,3-topshiriq,a,Grafik va sxema,Amaliy,tanlov + tanlov,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T03
+F8-W05-04-T03-b,Mashq daftari,82,5.4-mashq,3-topshiriq,b,Grafik va sxema,Amaliy,tanlov,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T03
+F8-W05-04-T03-d,Mashq daftari,82,5.4-mashq,3-topshiriq,d,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T03
+F8-W05-04-T04,Mashq daftari,82,5.4-mashq,4-topshiriq,,Izoh va dalil,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T04
+F8-W05-04-T05-a,Mashq daftari,82,5.4-mashq,5-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T05
+F8-W05-04-T05-b,Mashq daftari,82,5.4-mashq,5-topshiriq,b,Hisoblash,Murakkab,tanlov,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T05
+F8-W05-04-T05-d,Mashq daftari,82,5.4-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,marta,±2 %,F8-B05-M04,mashq-5-4.html#F8-W05-04-T05
+F8-W05-04-T06,Mashq daftari,83,5.4-mashq,6-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M04,mashq-5-4.html#F8-W05-04-T06
+F8-W05-05-T01,Mashq daftari,83,5.5-mashq,1-topshiriq,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T01
+F8-W05-05-T02-a,Mashq daftari,83,5.5-mashq,2-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T02
+F8-W05-05-T02-b,Mashq daftari,83,5.5-mashq,2-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T02
+F8-W05-05-T02-d,Mashq daftari,83,5.5-mashq,2-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T02
+F8-W05-05-T03,Mashq daftari,84,5.5-mashq,3-topshiriq,,Grafik va sxema,Amaliy,tanlov + tanlov + tanlov + tanlov,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T03
+F8-W05-05-T04-a,Mashq daftari,84,5.5-mashq,4-topshiriq,a,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T04
+F8-W05-05-T04-b,Mashq daftari,84,5.5-mashq,4-topshiriq,b,Hisoblash,Amaliy,son,T,±3 %,F8-B05-M05,mashq-5-5.html#F8-W05-05-T04
+F8-W05-05-T05-a,Mashq daftari,84,5.5-mashq,5-topshiriq,a,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T05
+F8-W05-05-T05-b,Mashq daftari,84,5.5-mashq,5-topshiriq,b,Hisoblash,Murakkab,son + son,N; T,±2 %; ±2 %,F8-B05-M05,mashq-5-5.html#F8-W05-05-T05
+F8-W05-05-T05-d,Mashq daftari,84,5.5-mashq,5-topshiriq,d,Hisoblash,Murakkab,son,g,±0.05 %,F8-B05-M05,mashq-5-5.html#F8-W05-05-T05
+F8-W05-05-T06,Mashq daftari,85,5.5-mashq,6-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M05,mashq-5-5.html#F8-W05-05-T06
+F8-W05-06-T01-a,Mashq daftari,85,5.6-mashq,1-topshiriq,a,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M06,mashq-5-6.html#F8-W05-06-T01
+F8-W05-06-T01-b,Mashq daftari,85,5.6-mashq,1-topshiriq,b,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M06,mashq-5-6.html#F8-W05-06-T01
+F8-W05-06-T01-d,Mashq daftari,85,5.6-mashq,1-topshiriq,d,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M06,mashq-5-6.html#F8-W05-06-T01
+F8-W05-06-T02-a,Mashq daftari,86,5.6-mashq,2-topshiriq,a,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M06,mashq-5-6.html#F8-W05-06-T02
+F8-W05-06-T02-b,Mashq daftari,86,5.6-mashq,2-topshiriq,b,Grafik va sxema,Amaliy,tanlov + tanlov,,,F8-B05-M06,mashq-5-6.html#F8-W05-06-T02
+F8-W05-06-T03,Mashq daftari,86,5.6-mashq,3-topshiriq,,Hisoblash,Amaliy,son,N,±2 %,F8-B05-M06,mashq-5-6.html#F8-W05-06-T03
+F8-W05-06-T04-a,Mashq daftari,86,5.6-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,V,±2 %,F8-B05-M06,mashq-5-6.html#F8-W05-06-T04
+F8-W05-06-T04-b,Mashq daftari,86,5.6-mashq,4-topshiriq,b,Hisoblash,Murakkab,son,Ω,±1 %,F8-B05-M06,mashq-5-6.html#F8-W05-06-T04
+F8-W05-06-T04-d,Mashq daftari,86,5.6-mashq,4-topshiriq,d,Hisoblash,Murakkab,son,Ω,±0.5 %,F8-B05-M06,mashq-5-6.html#F8-W05-06-T04
+F8-W05-06-T05,Mashq daftari,86,5.6-mashq,5-topshiriq,,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M06,mashq-5-6.html#F8-W05-06-T05
+F8-W05-07-T01-a,Mashq daftari,87,5.7-mashq,1-topshiriq,a,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T01
+F8-W05-07-T01-b,Mashq daftari,87,5.7-mashq,1-topshiriq,b,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T01
+F8-W05-07-T01-d,Mashq daftari,87,5.7-mashq,1-topshiriq,d,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T01
+F8-W05-07-T01-e,Mashq daftari,87,5.7-mashq,1-topshiriq,e,Tanlov,Asosiy bilim,tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T01
+F8-W05-07-T02,Mashq daftari,87,5.7-mashq,2-topshiriq,,Hisoblash,Amaliy,son,N,±2 %,F8-B05-M07,mashq-5-7.html#F8-W05-07-T02
+F8-W05-07-T03-a,Mashq daftari,88,5.7-mashq,3-topshiriq,a,Tanlov,Amaliy,tanlov + tanlov + tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T03
+F8-W05-07-T03-b,Mashq daftari,88,5.7-mashq,3-topshiriq,b,Tanlov,Amaliy,tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T03
+F8-W05-07-T04-a,Mashq daftari,88,5.7-mashq,4-topshiriq,a,Hisoblash,Murakkab,son,m/s,±2 %,F8-B05-M07,mashq-5-7.html#F8-W05-07-T04
+F8-W05-07-T04-b,Mashq daftari,88,5.7-mashq,4-topshiriq,b,Hisoblash,Murakkab,tanlov,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T04
+F8-W05-07-T04-d,Mashq daftari,88,5.7-mashq,4-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M07,mashq-5-7.html#F8-W05-07-T04
+F8-W05-07-T05,Mashq daftari,88,5.7-mashq,5-topshiriq,,Hisoblash,Murakkab,son,N,±2 %,F8-B05-M07,mashq-5-7.html#F8-W05-07-T05
+F8-W05-08-T01,Mashq daftari,89,5.8-mashq,1-topshiriq,,Izoh va dalil,Asosiy bilim,namuna javob va o‘zini baholash,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T01
+F8-W05-08-T02-a,Mashq daftari,89,5.8-mashq,2-topshiriq,a,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T02
+F8-W05-08-T02-b,Mashq daftari,89,5.8-mashq,2-topshiriq,b,Grafik va sxema,Amaliy,tanlov,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T02
+F8-W05-08-T02-d,Mashq daftari,89,5.8-mashq,2-topshiriq,d,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T02
+F8-W05-08-T03,Mashq daftari,90,5.8-mashq,3-topshiriq,,Hisoblash,Amaliy,son + son + son + son + son,,±0 %; ±0 %; ±0 %; ±0 %; ±0 %,F8-B05-M08,mashq-5-8.html#F8-W05-08-T03
+F8-W05-08-T04-a,Mashq daftari,90,5.8-mashq,4-topshiriq,a,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T04
+F8-W05-08-T04-b,Mashq daftari,90,5.8-mashq,4-topshiriq,b,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T04
+F8-W05-08-T04-d,Mashq daftari,90,5.8-mashq,4-topshiriq,d,Grafik va sxema,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M08,mashq-5-8.html#F8-W05-08-T04
+F8-W05-09-T01,Mashq daftari,91,5.9-mashq,1-topshiriq,,Jadval,Asosiy bilim,tanlov + tanlov + tanlov + tanlov,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T01
+F8-W05-09-T02-a,Mashq daftari,92,5.9-mashq,2-topshiriq,a,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T02
+F8-W05-09-T02-b,Mashq daftari,92,5.9-mashq,2-topshiriq,b,Grafik va sxema,Amaliy,tanlov,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T02
+F8-W05-09-T02-d,Mashq daftari,92,5.9-mashq,2-topshiriq,d,Grafik va sxema,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T02
+F8-W05-09-T03-a,Mashq daftari,92,5.9-mashq,3-topshiriq,a,Hisoblash,Amaliy,son,J,±2 %,F8-B05-M09,mashq-5-9.html#F8-W05-09-T03
+F8-W05-09-T03-b,Mashq daftari,92,5.9-mashq,3-topshiriq,b,Hisoblash,Amaliy,son,%,±2 %,F8-B05-M09,mashq-5-9.html#F8-W05-09-T03
+F8-W05-09-T03-d,Mashq daftari,92,5.9-mashq,3-topshiriq,d,Hisoblash,Amaliy,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T03
+F8-W05-09-T04-a,Mashq daftari,92,5.9-mashq,4-topshiriq,a,Hisoblash,Murakkab,son + son,MJ; MJ,±2 %; ±2 %,F8-B05-M09,mashq-5-9.html#F8-W05-09-T04
+F8-W05-09-T04-b,Mashq daftari,92,5.9-mashq,4-topshiriq,b,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T04
+F8-W05-09-T04-d,Mashq daftari,92,5.9-mashq,4-topshiriq,d,Hisoblash,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T04
+F8-W05-09-T05-a,Mashq daftari,93,5.9-mashq,5-topshiriq,a,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T05
+F8-W05-09-T05-b,Mashq daftari,93,5.9-mashq,5-topshiriq,b,Izoh va dalil,Murakkab,namuna javob va o‘zini baholash,,,F8-B05-M09,mashq-5-9.html#F8-W05-09-T05

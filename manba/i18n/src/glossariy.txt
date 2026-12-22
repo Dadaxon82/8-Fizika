@@ -1,0 +1,150 @@
+Atamalar alifbo tartibida. Qavs ichida atama o‘tilgan mavzu.|Термины в алфавитном порядке (узбекском). В скобках — тема, где введён термин.|Terms in Uzbek alphabetical order. The topic that introduces the term is in brackets.
+Sh|Sh|Sh
+Ch|Ch|Ch
+Akkumulator|Аккумулятор|Rechargeable battery
+Ampermetr|Амперметр|Ammeter
+Anod|Анод|Anode
+Katod|Катод|Cathode
+Dielektrik|Диэлектрик|Insulator (dielectric)
+Dielektrik singdiruvchanlik|Диэлектрическая проницаемость|Relative permittivity
+Dissotsiatsiya|Диссоциация|Dissociation
+Doimiy magnit|Постоянный магнит|Permanent magnet
+Domen|Домен|Domain
+Elektrlanish|Электризация|Charging
+Elektrokimyoviy ekvivalent|Электрохимический эквивалент|Electrochemical equivalent
+Elektrolit|Электролит|Electrolyte
+Elektr dvigatel|Электродвигатель|Electric motor
+Elektr sig‘im|Электроёмкость|Capacitance
+Elektr zanjir|Электрическая цепь|Electric circuit
+Elektr shamol|Электрический ветер|Electric wind
+Elementar zaryad|Элементарный заряд|Elementary charge
+Erkin elektronlar|Свободные электроны|Free electrons
+Faradey doimiysi|Постоянная Фарадея|Faraday constant
+Faradey qafasi|Клетка Фарадея|Faraday cage
+Faza|Фаза|Live wire
+Foydali ish koeffitsiyenti|Коэффициент полезного действия|Efficiency
+Galvanoplastika|Гальванопластика|Electroforming
+galvanoplastika|гальванопластика|electroforming
+Galvanostegiya|Гальваностегия|Electroplating
+galvanostegiya|гальваностегия|electroplating
+Gaz razryadi|Газовый разряд|Gas discharge
+Ion|Ион|Ion
+Ionlashish|Ионизация|Ionisation
+Kilovatt-soat|Киловатт-час|Kilowatt-hour
+Magnit maydon|Магнитное поле|Magnetic field
+Magnit og‘ish|Магнитное склонение|Magnetic declination
+Magnit qutbi|Магнитный полюс|Magnetic pole
+Molyar massa|Молярная масса|Molar mass
+Momaqaldiroq|Гром|Thunder
+Mustaqil razryad|Самостоятельный разряд|Self-sustained discharge
+Neytral sim|Нейтральный провод|Neutral wire
+Nuqtaviy zaryad|Точечный заряд|Point charge
+Potensiometr|Потенциометр|Potentiometer
+Qisqa tutashuv|Короткое замыкание|Short circuit
+Qizdirish elementi|Нагревательный элемент|Heating element
+Qutb yog‘dusi|Полярное сияние|Aurora
+Quyosh shamoli|Солнечный ветер|Solar wind
+Ramkaning muvozanat holati|Положение равновесия рамки|Equilibrium position of the coil
+Rekombinatsiya|Рекомбинация|Recombination
+rekombinatsiya|рекомбинация|recombination
+Reostat|Реостат|Rheostat
+Rotor|Ротор|Rotor
+Saqlagich|Предохранитель|Fuse
+Solenoid|Соленоид|Solenoid
+Solishtirma qarshilik|Удельное сопротивление|Resistivity
+Stator|Статор|Stator
+Termoelektron emissiya|Термоэлектронная эмиссия|Thermionic emission
+Termorostlagich|Терморегулятор|Thermostat
+Tokning ishi|Работа тока|Work done by current
+Tokning quvvati|Мощность тока|Power of current
+Voltmetr|Вольтметр|Voltmeter
+Yashinqaytargich|Молниеотвод|Lightning conductor
+Yerga ulash simi|Заземляющий провод|Earth wire
+O‘tkazgich|Проводник|Conductor
+Shunt|Шунт|Shunt
+Chaqmoq|Молния|Lightning
+tok kuchini o‘lchaydigan, iste’molchiga ketma-ket ulanadigan asbob|прибор для измерения силы тока, включаемый последовательно с потребителем|an instrument that measures current, connected in series with the load
+magnit maydonning tokli o‘tkazgichga ta’sir kuchi|сила действия магнитного поля на проводник с током|the force of a magnetic field on a current-carrying conductor
+musbat elektrod|положительный электрод|the positive electrode
+manfiy elektrod|отрицательный электрод|the negative electrode
+elektr zaryadni o‘tkazmaydigan modda; undan yasalgan buyum <i>izolator</i> deyiladi|вещество, не проводящее электрический заряд; изделие из него называют <i>изолятором</i>|a substance that does not conduct charge; an object made of it is called an <i>insulator</i>
+muhit maydonni vakuumga nisbatan necha marta zaiflashtirishini ko‘rsatuvchi son|число, показывающее, во сколько раз среда ослабляет поле по сравнению с вакуумом|the number showing how many times a medium weakens the field compared with a vacuum
+moddaning erituvchi ta’sirida ionlarga ajralishi|распад вещества на ионы под действием растворителя|the splitting of a substance into ions by a solvent
+magnitlangan holatini uzoq saqlaydigan jism|тело, долго сохраняющее намагниченность|a body that stays magnetised for a long time
+temir ichidagi o‘zi magnitlangan mayda soha|маленькая самопроизвольно намагниченная область в железе|a small self-magnetised region in iron
+jismning elektr zaryad olishi|получение телом электрического заряда|a body gaining electric charge
+1 C zaryad o‘tganda elektrodda ajraladigan modda massasi|масса вещества, выделяющегося на электроде при прохождении заряда 1 Кл|the mass deposited at an electrode when a charge of 1 C passes
+eritmasi yoki suyuqlanmasi tok o‘tkazadigan modda|вещество, раствор или расплав которого проводит ток|a substance whose solution or melt conducts
+tok o‘tganda elektrodlarda modda ajralishi|выделение вещества на электродах при прохождении тока|the release of substances at electrodes when current passes
+temir o‘zakli tokli g‘altak|катушка с током и железным сердечником|a current-carrying coil with an iron core
+jism zaryadlanganini ko‘rsatadigan asbob|прибор, показывающий, что тело заряжено|an instrument that shows a body is charged
+elektr energiyani mexanik energiyaga aylantiradigan qurilma|устройство, превращающее электрическую энергию в механическую|a device that turns electrical energy into mechanical energy
+zaryad atrofida hosil bo‘lib, boshqa zaryadlarga kuch bilan ta’sir qiladigan maydon|поле, возникающее вокруг заряда и действующее с силой на другие заряды|the field around a charge that exerts a force on other charges
+o‘tkazgichning tok o‘tishiga to‘sqinlik qilish xossasini ifodalovchi kattalik, birligi om (Ω)|величина, выражающая свойство проводника препятствовать току, единица — ом (Ом)|a quantity describing how a conductor opposes current, unit ohm (Ω)
+kondensator zaryadining qoplamalar orasidagi kuchlanishga nisbati, birligi farad (F)|отношение заряда конденсатора к напряжению между обкладками, единица — фарад (Ф)|the ratio of a capacitor’s charge to the voltage between its plates, unit farad (F)
+zaryadli zarralarning tartibli harakati|упорядоченное движение заряженных частиц|the ordered motion of charged particles
+tok o‘tishi uchun ulangan manba, iste’molchi, kalit va simlar|соединённые для прохождения тока источник, потребитель, ключ и провода|a source, load, switch and wires connected so that current can flow
+jismning elektrlanganlik darajasini ifodalovchi kattalik, birligi kulon (C)|величина, выражающая степень наэлектризованности тела, единица — кулон (Кл)|a quantity describing how strongly a body is charged, unit coulomb (C)
+o‘tkir uch yaqinida ionlashgan havoning oqimi|поток ионизированного воздуха у острия|a stream of ionised air near a sharp point
+eng kichik zaryad, \(e = 1{,}6\cdot 10^{-19}\ \text{C}\)|наименьший заряд, \(e = 1{,}6\cdot 10^{-19}\ \text{Кл}\)|the smallest charge, \(e = 1.6\cdot 10^{-19}\ \text{C}\)
+atomdan ajralib, butun metall bo‘ylab harakatlana oladigan elektronlar|электроны, оторвавшиеся от атомов и способные двигаться по всему металлу|electrons that have left their atoms and can move throughout the metal
+1 mol elektronning zaryadi, \(F = 96\,500\ \text{C/mol}\)|заряд 1 моль электронов, \(F = 96\,500\ \text{Кл/моль}\)|the charge of 1 mol of electrons, \(F = 96\,500\ \text{C/mol}\)
+ichini tashqi elektr maydondan himoya qiladigan metall qobiq yoki to‘r|металлическая оболочка или сетка, защищающая от внешнего электрического поля|a metal shell or mesh that shields its inside from an external electric field
+yerga nisbatan 220 V kuchlanish ostidagi sim|провод под напряжением 220 В относительно земли|the wire at 220 V relative to earth
+foydali ishning to‘liq ishga nisbati|отношение полезной работы к полной|the ratio of useful work to total work
+kimyoviy energiyani elektr energiyaga aylantiruvchi manba|источник, превращающий химическую энергию в электрическую|a source that turns chemical energy into electrical energy
+elektroliz yordamida buyumning aniq metall nusxasini olish|получение точной металлической копии изделия электролизом|making an exact metal copy of an object by electrolysis
+elektroliz yordamida buyumni boshqa metallning yupqa qatlami bilan qoplash|покрытие изделия тонким слоем другого металла электролизом|coating an object with a thin layer of another metal by electrolysis
+gaz orqali tok o‘tishi|прохождение тока через газ|the passage of current through a gas
+elektron yo‘qotgan yoki ortiqcha elektron olgan atom|атом, потерявший или присоединивший лишний электрон|an atom that has lost or gained an electron
+atomdan elektron ajralib, ion hosil bo‘lishi|отрыв электрона от атома с образованием иона|the removal of an electron from an atom to form an ion
+tokli o‘tkazgichda ajralgan issiqlik \(Q = I^2\cdot R\cdot t\)|теплота, выделяемая в проводнике с током, \(Q = I^2\cdot R\cdot t\)|the heat released in a current-carrying conductor is \(Q = I^2\cdot R\cdot t\)
+iste’molchilar birin-ketin, bitta yo‘lga ulanishi; hammasidan bir xil tok o‘tadi|включение потребителей друг за другом в один путь; через все идёт одинаковый ток|loads connected one after another in a single path; the same current flows through all
+elektr energiyani hisoblashda ishlatiladigan birlik, 3,6 MJ ga teng|единица учёта электроэнергии, равная 3,6 МДж|a unit for electrical energy, equal to 3.6 MJ
+dvigatel ramkasidagi tok yo‘nalishini almashtirib turadigan yarim halqalar|полукольца, меняющие направление тока в рамке двигателя|half-rings that reverse the current in a motor’s coil
+zaryad to‘plash uchun ishlatiladigan, dielektrik bilan ajratilgan ikki o‘tkazgich|два проводника, разделённые диэлектриком, для накопления заряда|two conductors separated by a dielectric, used to store charge
+ikki nuqtaviy zaryadning ta’sir kuchi zaryadlar ko‘paytmasiga to‘g‘ri, masofa kvadratiga teskari proporsional|сила взаимодействия двух точечных зарядов прямо пропорциональна их произведению и обратно пропорциональна квадрату расстояния|the force between two point charges is directly proportional to their product and inversely proportional to the square of the distance
+zanjir qismidan 1 C zaryad o‘tganda bajariladigan ishga teng kattalik, birligi volt (V)|величина, равная работе при прохождении заряда 1 Кл по участку цепи, единица — вольт (В)|a quantity equal to the work done when 1 C passes through part of a circuit, unit volt (V)
+magnit maydonning harakatlanuvchi zaryadga ta’sir kuchi|сила действия магнитного поля на движущийся заряд|the force of a magnetic field on a moving charge
+magnit maydonning kuch xarakteristikasi, birligi tesla (T)|силовая характеристика магнитного поля, единица — тесла (Тл)|a measure of the strength of a magnetic field, unit tesla (T)
+magnit yoki tok atrofida hosil bo‘lib, magnitga va tokka ta’sir qiladigan maydon|поле вокруг магнита или тока, действующее на магниты и токи|the field around a magnet or current that acts on magnets and currents
+kompas ko‘rsatgan yo‘nalish bilan haqiqiy shimol orasidagi burchak|угол между направлением компаса и истинным севером|the angle between the compass direction and true north
+magnitning tortish kuchi eng katta bo‘lgan uchi: shimoliy (N) yoki janubiy (S)|конец магнита с наибольшей силой притяжения: северный (N) или южный (S)|the end of a magnet where its pull is greatest: north (N) or south (S)
+maydonning birlik musbat zaryadga ta’sir qiladigan kuchiga teng kattalik|величина, равная силе, с которой поле действует на единичный положительный заряд|a quantity equal to the force of the field on a unit positive charge
+1 mol moddaning massasi, birligi g/mol yoki kg/mol|масса 1 моль вещества, единица — г/моль или кг/моль|the mass of 1 mol of a substance, unit g/mol or kg/mol
+chaqmoq yo‘lidagi havoning keskin qizib kengayishidan hosil bo‘ladigan tovush|звук от резкого нагрева и расширения воздуха на пути молнии|the sound of air suddenly heated and expanding along the lightning’s path
+ionlashtirgich olib qo‘yilganda ham davom etadigan razryad|разряд, продолжающийся и после удаления ионизатора|a discharge that continues after the ioniser is removed
+stansiyada yerga ulangan sim|провод, заземлённый на станции|the wire earthed at the power station
+o‘lchamlari oradagi masofaga nisbatan juda kichik bo‘lgan zaryadlangan jism|заряженное тело, размеры которого очень малы по сравнению с расстоянием|a charged body very small compared with the distance between bodies
+o‘tkazgichdagi tok kuchi uning uchlaridagi kuchlanishga to‘g‘ri, qarshiligiga teskari proporsional|сила тока в проводнике прямо пропорциональна напряжению на его концах и обратно пропорциональна сопротивлению|the current in a conductor is directly proportional to the voltage across it and inversely proportional to its resistance
+iste’molchilar uchlarining ikkita umumiy tugunga ulanishi; hammasiga bir xil kuchlanish tushadi|присоединение концов потребителей к двум общим узлам; напряжение на всех одинаково|loads joined to two common junctions; all have the same voltage
+kuchlanishni rostlaydigan asbob|прибор для регулирования напряжения|a device for controlling voltage
+iste’molchini chetlab, juda kichik qarshilik orqali tok o‘tishi va tokning keskin ortishi|прохождение тока в обход потребителя через очень малое сопротивление и резкий рост тока|current bypassing the load through a very small resistance, with a sharp rise in current
+tok o‘tganda kuchli qiziydigan, solishtirma qarshiligi katta qotishmadan yasalgan qism|деталь из сплава с большим удельным сопротивлением, сильно нагреваемая током|a part made of a high-resistivity alloy that gets very hot when current flows
+zaryadli zarralar ta’sirida qutblar yaqinida atmosfera gazlarining nurlanishi|свечение газов атмосферы у полюсов под действием заряженных частиц|the glow of atmospheric gases near the poles caused by charged particles
+Quyoshdan keladigan zaryadli zarralar oqimi|поток заряженных частиц от Солнца|a stream of charged particles from the Sun
+ramka tekisligi kuch chiziqlariga tik bo‘lib, kuchlar uni burmaydigan holat|положение, при котором плоскость рамки перпендикулярна линиям поля и силы её не поворачивают|the position in which the coil’s plane is perpendicular to the field lines and the forces do not turn it
+elektron va ion birlashib, neytral atomga aylanishi|соединение электрона и иона в нейтральный атом|an electron and an ion joining to form a neutral atom
+kichik tok yordamida katta tokli zanjirni ulab-uzadigan qurilma|устройство, малым током замыкающее и размыкающее цепь с большим током|a device that uses a small current to switch a circuit with a large current
+qarshiligini o‘zgartirib, tokni rostlaydigan asbob|прибор, регулирующий ток изменением сопротивления|a device that controls current by changing its resistance
+ma’lum qarshilikli asbob|прибор с определённым сопротивлением|a component with a known resistance
+dvigatelning aylanuvchi qismi|вращающаяся часть двигателя|the rotating part of a motor
+dvigatelning qo‘zg‘almas qismi|неподвижная часть двигателя|the stationary part of a motor
+tok me’yordan oshganda zanjirni uzadigan qurilma|устройство, размыкающее цепь при превышении тока|a device that breaks the circuit when the current is too large
+maydoni sterjen magnitnikiga o‘xshash, ko‘p o‘ramli uzun g‘altak|длинная многовитковая катушка с полем, похожим на поле полосового магнита|a long coil of many turns with a field like that of a bar magnet
+uzunligi 1 m, kesimi 1 m² bo‘lgan o‘tkazgichning qarshiligi|сопротивление проводника длиной 1 м и сечением 1 м²|the resistance of a conductor 1 m long with a cross-section of 1 m²
+zanjirning shartli belgilar bilan chizilgan tasviri|изображение цепи условными знаками|a drawing of a circuit using symbols
+qizdirilgan metalldan elektronlar chiqishi|испускание электронов нагретым металлом|the emission of electrons from a heated metal
+belgilangan haroratda zanjirni uzib-ulab, haroratni saqlab turadigan qurilma|устройство, поддерживающее температуру, замыкая и размыкая цепь|a device that keeps a set temperature by switching the circuit on and off
+tok kuchi, kuchlanish va vaqt ko‘paytmasiga teng kattalik, birligi joul (J)|величина, равная произведению силы тока, напряжения и времени, единица — джоуль (Дж)|a quantity equal to current times voltage times time, unit joule (J)
+tokning vaqt birligida bajargan ishi, birligi vatt (W)|работа тока за единицу времени, единица — ватт (Вт)|the work done by a current per unit time, unit watt (W)
+o‘tkazgich kesimidan 1 s da o‘tgan zaryadga teng kattalik, birligi amper (A)|величина, равная заряду, проходящему через сечение проводника за 1 с, единица — ампер (А)|a quantity equal to the charge passing a conductor’s cross-section in 1 s, unit ampere (A)
+zanjirda elektr maydonni saqlab, tokni uzluksiz ta’minlaydigan qurilma|устройство, поддерживающее электрическое поле в цепи и непрерывный ток|a device that maintains the electric field in a circuit and a steady current
+ionlashtirgich hosil qilgan barcha zarralar elektrodlarga yetib borgandagi tok|ток, при котором все созданные ионизатором частицы доходят до электродов|the current when all the particles made by the ioniser reach the electrodes
+qizdiriladigan katod va anoddan iborat, tokni bir tomonga o‘tkazadigan havosiz naycha|трубка без воздуха с нагреваемым катодом и анодом, пропускающая ток в одну сторону|an evacuated tube with a heated cathode and an anode that conducts one way
+kuchlanishni o‘lchaydigan, iste’molchiga parallel ulanadigan asbob|прибор для измерения напряжения, включаемый параллельно потребителю|an instrument that measures voltage, connected in parallel with the load
+zaryadni bino chetlab yerga o‘tkazadigan qurilma|устройство, отводящее заряд в землю в обход здания|a device that carries charge to earth, bypassing the building
+asbobning metall korpusini yer bilan bog‘laydigan himoya simi|защитный провод, соединяющий металлический корпус прибора с землёй|a protective wire joining an appliance’s metal case to earth
+elektr zaryadni o‘zidan o‘tkazadigan modda|вещество, проводящее электрический заряд|a substance that conducts electric charge
+ampermetr g‘altagiga parallel ulanadigan kichik qarshilik|малое сопротивление, включаемое параллельно катушке амперметра|a small resistance connected in parallel with an ammeter’s coil
+turli ishorali zaryadlangan bulutlar yoki bulut bilan yer orasidagi kuchli elektr uchquni|мощная электрическая искра между разноимённо заряженными облаками или облаком и землёй|a powerful electric spark between oppositely charged clouds or a cloud and the ground

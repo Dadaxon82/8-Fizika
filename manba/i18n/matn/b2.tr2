@@ -1,0 +1,395 @@
+401 Заряд, который он может отдать.|The charge it can deliver.
+402 Через нагреватель за 2 минуты прошёл заряд 600 Кл. Какова сила тока в нём?|A charge of 600 C passed through a heater in 2 minutes. What is the current in it?
+403 Через лампочку фонаря идёт ток 0,3 А. За какое время через неё пройдёт заряд 90 Кл?|A current of 0.3 A flows through a torch bulb. How long does it take for 90 C to pass through it?
+404 На аккумуляторе телефона написано «4000 мА·ч». Какой заряд он может накопить? Дайте ответ в кулонах.|A phone battery is marked “4000 mA·h”. How much charge can it store? Give the answer in coulombs.
+405 По проводу идёт ток 1,6 А. Сколько электронов проходит через его сечение каждую секунду? Найдите общую массу электронов, прошедших за 5 минут ({1}).|A current of 1.6 A flows in a wire. How many electrons pass through its cross-section each second? Find the total mass of the electrons that pass in 5 minutes ({1}).
+406 за 1 с|in 1 s
+407 масса за 5 мин|mass in 5 min
+409 {1}; за 5 минут {2}.|{1}; in 5 minutes {2}.
+410 Ученик включил амперметр параллельно лампочке. Что произойдёт и почему это опасно?|A student connected an ammeter in parallel with a bulb. What happens and why is it dangerous?
+411 Сопротивление амперметра очень мало. Через него пойдёт большой ток, прибор сгорит, источник замкнётся накоротко, лампочка погаснет.|The resistance of an ammeter is very low. A large current flows through it, the meter burns out, the source is short-circuited and the bulb goes out.
+412 Сила тока в цепи 0,5 А. Какой заряд пройдёт за 4 минуты?|The current in a circuit is 0.5 A. How much charge passes in 4 minutes?
+413 Как включают приборы, чтобы измерить напряжение и силу тока в лампочке?|How are meters connected to measure the voltage and current of a bulb?
+414 оба последовательно|both in series
+415 оба параллельно|both in parallel
+416 вольтметр параллельно, амперметр последовательно|voltmeter in parallel, ammeter in series
+417 вольтметр последовательно, амперметр параллельно|voltmeter in series, ammeter in parallel
+418 Выразите <i>q</i> и <i>t</i> из формулы {1}.|Express <i>q</i> and <i>t</i> from the formula {1}.
+419 Через лампочку фонаря за 1 минуту прошёл заряд 18 Кл. Какова сила тока?|A charge of 18 C passed through a torch bulb in 1 minute. What is the current?
+420 В цепи на рис. 2.3 амперметр, включённый в место 1, показал 0,4 А.|In the circuit in Fig. 2.3 an ammeter at position 1 showed 0.4 A.
+421 Места для амперметра|Positions for the ammeter
+422 Что покажет амперметр, если переставить его в места 2 и 3? Почему?|What will the ammeter show if it is moved to positions 2 and 3? Why?
+423 место 2|position 2
+424 место 3|position 3
+426 В обоих местах 0,4 А: во всех частях неразветвлённой цепи ток одинаков.|0.4 A at both positions: the current is the same in all parts of an unbranched circuit.
+427 Зумрад хочет включить амперметр в место 4, то есть прямо к полюсам батареи. Что вы ей скажете?|Zumrad wants to connect the ammeter at position 4, that is, directly across the battery. What would you say to her?
+428 Нельзя: сопротивление амперметра очень мало, пойдёт большой ток и прибор сгорит.|Do not: the resistance of an ammeter is very low, so a large current would flow and burn it out.
+429 На аккумуляторе телефона написано «3000 мА·ч».|A phone battery is marked “3000 mA·h”.
+430 Выразите его заряд в кулонах.|Express its charge in coulombs.
+431 В режиме ожидания телефон потребляет 50 мА. На сколько часов хватит полного заряда?|In standby a phone draws 50 mA. How many hours does a full charge last?
+432 Почему на деле это время меньше?|Why is this time shorter in practice?
+433 Экран, связь и приложения потребляют больший ток; аккумулятор стареет, и его ёмкость уменьшается.|The screen, network and apps draw more current; the battery ages and its capacity falls.
+434 На рис. 2.4 показано, как меняется сила тока в проводе со временем.|Fig. 2.4 shows how the current in a wire changes with time.
+435 Изменение силы тока|Change of current
+436 Какой заряд прошёл за промежуток 0–10 с? Площади какой фигуры под графиком равно это значение?|How much charge passed in 0–10 s? Which shape under the graph has an area equal to this value?
+437 {1}, площадь прямоугольника.|{1}, the area of a rectangle.
+438 Какой заряд прошёл всего за 30 с?|How much charge passed in total in 30 s?
+439 Найдите среднюю силу тока. Равна ли она простому среднему трёх значений? Почему?|Find the average current. Is it equal to the simple mean of the three values? Why?
+440 {1}. Простое среднее {2}. Не равна, так как длительность промежутков разная.|{1}. The simple mean is {2}. They are not equal because the intervals have different lengths.
+441 При электросварке ток 120 А, в батарейке часов 2 мкА. За какое время через часы пройдёт заряд, проходящий при сварке за 1 с? Выразите ответ в годах.|In electric welding the current is 120 A; in a watch battery it is 2 μA. How long would it take the watch to pass the charge that welding passes in 1 s? Give the answer in years.
+442 лет|years
+443 {1}; {2} лет.|{1}; {2} years.
+444 В режиме ожидания телефон потребляет 50 мА, при просмотре видео – 500 мА. Как в поездке сберечь заряд для звонков? Покажите расчётом.|In standby a phone draws 50 mA, while playing video 500 mA. How would you save charge for calls on a trip? Show with a calculation.
+445 12,5 года|12.5 years
+446 вычислите силу тока, заряд и время|calculate current, charge and time
+447 правильно включите амперметр|connect an ammeter correctly
+448 найдёте прошедший заряд по графику силы тока|find the charge passed from a current graph
+449 3000 мА·ч хватит на 60 часов ожидания или на 6 часов видео. 2 часа видео забирают 1000 мА·ч, то есть треть. Эффективнее всего ограничить видео.|3000 mA·h lasts 60 hours in standby or 6 hours of video. 2 hours of video takes 1000 mA·h, that is a third. Limiting video is the most effective.
+450 Время всегда подставляйте в <i>секундах</i>. А мА·ч – единица заряда: 1 мА·ч = 0,001 А · 3600 с = 3,6 Кл.|Always put time in <i>seconds</i>. mA·h is a unit of charge: 1 mA·h = 0.001 A · 3600 s = 3.6 C.
+451 Вычисляю силу тока по формуле {1}|I can calculate current with the formula {1}
+452 Перевожу мА·ч в кулоны|I can convert mA·h to coulombs
+453 Обосновываю правильное включение амперметра|I can justify how to connect an ammeter correctly
+454 сопротивление провода|resistance of a wire
+455 Что такое сопротивление?|What is resistance?
+456 При смещении электронов им мешают ионы металла. Это свойство выражают <b>электрическим сопротивлением</b>, его единица – ом (Ом).|As electrons drift, the metal ions hinder them. This property is expressed by <b>electrical resistance</b>; its unit is the ohm (Ω).
+457 Зависимость от размеров|Dependence on dimensions
+458 Чем длиннее провод, тем больше сопротивление. Чем больше площадь сечения, тем оно меньше. Если диаметр увеличить в 2 раза, площадь возрастёт в 4 раза.|The longer the wire, the greater the resistance. The larger the cross-sectional area, the smaller it is. If the diameter is 2 times greater, the area is 4 times greater.
+459 Как длина и площадь сечения провода влияют на сопротивление.|How the length and cross-sectional area of a wire affect its resistance.
+460 Зависимость от вещества|Dependence on the material
+461 <b>Удельное сопротивление</b> ρ равно сопротивлению провода длиной 1 м и сечением 1 м². Для меди {1}, для алюминия {2}, для никелина {3}, для нихрома {4}.|<b>Resistivity</b> ρ equals the resistance of a wire 1 m long with a cross-section of 1 m². For copper {1}, for aluminium {2}, for nickeline {3}, for nichrome {4}.
+462 Единицы|Units
+463 Площадь сечения часто дают в мм²: {1}. Перед расчётом обязательно переведите в м².|Cross-sectional area is often given in mm²: {1}. Always convert to m² before calculating.
+464 константан|constantan
+465 вольфрам|tungsten
+466 <i>l</i> – длина (м), <i>S</i> – площадь сечения (м²), ρ – удельное сопротивление (Ом·м).|<i>l</i> – length (m), <i>S</i> – cross-sectional area (m²), ρ – resistivity (Ω·m).
+467 Для нагревателя взяли нихромовую проволоку длиной 5 м и сечением 0,2 мм². Найдите её сопротивление.|A nichrome wire 5 m long with a cross-section of 0.2 mm² is used for a heater. Find its resistance.
+468 27,5 Ом. Сопротивление такой же медной проволоки было бы всего 0,43 Ом.|27.5 Ω. The resistance of the same copper wire would be only 0.43 Ω.
+469 1 мм² = {1} м², а не {2} м²! Чаще всего ошибаются именно при переводе квадратных миллиметров в квадратные метры.|1 mm² = {1} m², not {2} m²! Most mistakes are made when converting square millimetres to square metres.
+470 Длина и толщина провода показаны в условном масштабе; температура 20 °C.|Wire length and thickness are shown on a schematic scale; temperature 20 °C.
+471 4 м провода имеют сопротивление 3,2 Ом. Каково сопротивление 10 м этого провода?|4 m of wire has a resistance of 3.2 Ω. What is the resistance of 10 m of this wire?
+472 Диаметр провода увеличили в 2 раза, прежде сопротивление было 12 Ом. Каким оно стало?|The diameter of a wire was made 2 times greater; its resistance was 12 Ω. What is the new resistance?
+473 Каково сопротивление медного провода длиной 200 м и сечением 4 мм²?|What is the resistance of a copper wire 200 m long with a cross-section of 4 mm²?
+474 Диаметр провода измеряют штангенциркулем. Площадь зависит от квадрата диаметра, поэтому погрешность диаметра в площади удваивается.|The diameter of a wire is measured with a caliper. The area depends on the square of the diameter, so an error in diameter is doubled in the area.
+475 Диаметр измерен с погрешностью 3%. Какова примерно погрешность площади сечения в процентах?|The diameter was measured with a 3% error. What is the approximate error in the cross-sectional area, in percent?
+476 Сопротивление медного провода длиной 100 м и сечением 1,7 мм² равно {1}.|The resistance of a copper wire 100 m long with a cross-section of 1.7 mm² is {1}.
+477 Сечение не переведено в м². Верно {1}. Миллионная доля ома для 100 м провода слишком мала – это тоже должно насторожить.|The cross-section was not converted to m². The correct value is {1}. A millionth of an ohm is far too small for 100 m of wire, which should also raise doubts.
+478 У толстого провода сопротивление больше|A thick wire has a greater resistance
+479 Чем больше площадь сечения, тем меньше сопротивление.|The larger the cross-sectional area, the smaller the resistance.
+480 {1}. Степень тоже возводится в квадрат.|{1}. The power of ten is squared too.
+481 Если провод разрезать, ρ тоже изменится|If a wire is cut, ρ changes too
+482 ρ – свойство вещества. При разрезании меняются только длина и R.|ρ is a property of the material. Cutting changes only the length and R.
+483 Длину провода увеличили в 3 раза и сечение тоже в 3 раза. Как изменится сопротивление?|The length of a wire was made 3 times greater and its cross-section also 3 times greater. How does the resistance change?
+484 Сколько м² в 2,5 мм²?|How many m² is 2.5 mm²?
+485 Нихромовая проволока: 2 м, 0,1 мм². Каково сопротивление?|Nichrome wire: 2 m, 0.1 mm². What is its resistance?
+486 Провод сложили вдвое (длина вдвое меньше, сечение вдвое больше). Сопротивление?|A wire was folded in two (half the length, double the cross-section). What is the resistance?
+487 Почему для линий передачи чаще берут алюминий?|Why is aluminium usually chosen for transmission lines?
+488 не плавится|it does not melt
+489 его сопротивление меньше, чем у меди|its resistance is lower than that of copper
+490 он лёгкий и дешёвый|it is light and cheap
+491 притягивается к магниту|it is attracted to a magnet
+492 Его плотность в 3 раза меньше, чем у меди.|Its density is 3 times smaller than that of copper.
+493 От чего зависит удельное сопротивление?|What does resistivity depend on?
+494 от площади сечения|cross-sectional area
+495 от силы тока|current
+496 от вещества|material
+497 от длины провода|length of the wire
+498 Оно характеризует вещество.|It describes the material.
+499 Каков график <i>R–l</i>?|What does the <i>R–l</i> graph look like?
+500 убывающая кривая|a falling curve
+501 окружность|a circle
+502 {1} прямо пропорционально длине.|{1} is directly proportional to length.
+503 Неизвестный провод: 4 м, 0,5 мм², 3,2 Ом. Какое это вещество?|Unknown wire: 4 m, 0.5 mm², 3.2 Ω. What material is it?
+504 Почему длинный удлинитель нагревается?|Why does a long extension lead heat up?
+505 Его сопротивление велико, и в нём больше энергии превращается в тепло.|Its resistance is high, so more energy is converted to heat in it.
+506 Какое вещество для нагревателя?|Which material for a heater?
+507 Нихром: удельное сопротивление велико, трудно плавится и окисляется.|Nichrome: high resistivity, and it does not easily melt or oxidise.
+508 Единица сопротивления?|The unit of resistance?
+509 Ом.|The ohm (Ω).
+510 Два медных провода одинаковой длины, диаметр первого в 2 раза больше, чем второго. У какого провода сопротивление меньше и во сколько раз?|Two copper wires have the same length; the diameter of the first is 2 times that of the second. Which has the smaller resistance, and by what factor?
+511 провод с меньшим сопротивлением|wire with the smaller resistance
+512 У толстого в 4 раза меньше: площадь сечения в 4 раза больше.|The thick one, 4 times smaller: its cross-sectional area is 4 times greater.
+513 Вычислите сопротивление медного провода длиной 200 м и сечением 4 мм².|Calculate the resistance of a copper wire 200 m long with a cross-section of 4 mm².
+514 Сопротивление провода длиной 4 м и сечением 0,5 мм² равно 3,2 Ом. По таблице 2.3 определите материал провода.|A wire 4 m long with a cross-section of 0.5 mm² has a resistance of 3.2 Ω. Use Table 2.3 to identify its material.
+515 Сколько нихромовой проволоки сечением 0,1 мм² нужно для спирали сопротивлением 22 Ом?|How much nichrome wire with a cross-section of 0.1 mm² is needed for a coil of resistance 22 Ω?
+516 В линиях электропередачи чаще используют не медь, а алюминий. Не глядя в таблицу, предположите причину, затем назовите, какое ещё свойство алюминия важно.|Power lines usually use aluminium rather than copper. Suggest the reason without looking at the table, then name another important property of aluminium.
+517 Алюминий в 3 раза легче меди и дешевле. Из-за малой плотности нагрузка на опоры меньше.|Aluminium is 3 times lighter than copper and cheaper. Its low density puts less load on the towers.
+518 Как изменится сопротивление провода, если его длину увеличить в 2 раза?|How does the resistance of a wire change if its length is made 2 times greater?
+519 Сопротивление медного провода 2 Ом. Найдите сопротивление других медных проводов.|A copper wire has a resistance of 2 Ω. Find the resistance of the other copper wires.
+520 Сравнение проводов|Comparing wires
+521 Длина|Length
+522 Площадь сечения|Cross-sectional area
+523 Запишите площади сечения в м² в виде {1}: 2,5 мм² = ……; 0,4 мм² = …….|Write the cross-sectional areas in m² in the form {1}: 2.5 mm² = ……; 0.4 mm² = …….
+524 Вычислите сопротивление алюминиевого провода длиной 500 м и сечением 7 мм².|Calculate the resistance of an aluminium wire 500 m long with a cross-section of 7 mm².
+525 От неизвестного провода сечением 0,5 мм² отрезали куски разной длины и измерили их сопротивление.|Pieces of different length were cut from an unknown wire with a cross-section of 0.5 mm² and their resistance was measured.
+526 Постройте график и проведите прямую вблизи точек.|Draw a graph and a straight line passing close to the points.
+527 Какая точка немного в стороне от прямой? В чём может быть причина?|Which point is slightly off the line? What could be the reason?
+528 точка (длина)|point (length)
+529 Точка для 3 м (2,5 Ом): ошибка измерения длины или сопротивления, сопротивление контактов.|The 3 m point (2.5 Ω): an error in measuring length or resistance, or contact resistance.
+530 По графику найдите удельное сопротивление провода и его материал.|Use the graph to find the resistivity of the wire and its material.
+531 На 1 м приходится 0,8 Ом: {1}, никелин.|0.8 Ω per 1 m: {1}, nickeline.
+532 Для линии электропередачи нужно выбрать медь или алюминий. Длина и сопротивление проводов пусть будут одинаковы. Плотности: меди 8900 кг/м³, алюминия 2700 кг/м³.|Copper or aluminium must be chosen for a power line. Let the two wires have the same length and resistance. Densities: copper 8900 kg/m³, aluminium 2700 kg/m³.
+533 Во сколько раз площадь сечения алюминиевого провода должна быть больше, чем медного?|How many times greater must the cross-sectional area of the aluminium wire be than that of the copper wire?
+534 Какую часть массы медного провода составляет масса алюминиевого?|What fraction of the mass of the copper wire is the mass of the aluminium wire?
+535 \(m = \text{плотность}\cdot S\cdot l\): {1}, то есть половина.|\(m = \text{density}\cdot S\cdot l\): {1}, that is half.
+536 Какой металл вы посоветуете для линии, подвешенной на опорах? Ответьте, опираясь на расчёт.|Which metal would you recommend for a line hung on towers? Base your answer on the calculation.
+537 Алюминий: в 2 раза легче, меньше нагрузка на опоры, обычно дешевле. Критерий: использован результат пункта b).|Aluminium: 2 times lighter, less load on the towers, usually cheaper. Criterion: the result of part b) is used.
+538 Как изменится результат, если увеличить длину l?|How does the result change if the length l increases?
+539 Для насоса во дворе нужен провод 50 м. В магазине есть медный провод сечением 0,75 и 2,5 мм². Какой вы возьмёте?|A yard pump needs 50 m of wire. The shop has copper wire with cross-sections of 0.75 and 2.5 mm². Which will you take?
+540 первый (толстый)|the first (thick)
+541 второй (тонкий)|the second (thin)
+542 определите, как сопротивление зависит от размеров проводника|find how resistance depends on the dimensions of a conductor
+543 найдёте материал провода по графику|identify a wire’s material from a graph
+544 обоснуете выбор провода|justify the choice of a wire
+545 Значения удельного сопротивления возьмите из таблицы 2.3 учебника.|Take resistivity values from Table 2.3 in the textbook.
+546 2,5 мм²: сопротивление в 3,3 раза меньше, меньше нагрев и потери напряжения. Дороже, но безопасно. Монтаж выполняет электрик.|2.5 mm²: the resistance is 3.3 times smaller, with less heating and voltage loss. It costs more but is safe. An electrician does the installation.
+547 1 мм² = {1} м². Если диаметр увеличить в 2 раза, площадь сечения возрастёт не в 2, а в <i>4 раза</i>.|1 mm² = {1} m². If the diameter is 2 times greater, the cross-sectional area is not 2 but <i>4 times</i> greater.
+548 Объясняю, как сопротивление зависит от длины, площади сечения и вещества|I can explain how resistance depends on length, cross-sectional area and material
+549 Выбираю материал провода по таблице|I can choose a wire material using a table
+550 реостат и потенциометр|rheostat and potentiometer
+551 <b>Резистор</b> – прибор с определённым сопротивлением. Он удерживает ток на нужном значении. Сопротивление указывают цветными кольцами или надписью.|A <b>resistor</b> is a component with a fixed resistance. It keeps the current at the required value. Its resistance is shown by coloured bands or a label.
+552 <b>Реостат</b> – проволочная катушка с ползунком. Ползунок меняет длину провода, по которому идёт ток, а значит, и сопротивление. Его включают в цепь последовательно.|A <b>rheostat</b> is a wire coil with a slider. The slider changes the length of wire carrying the current, and so the resistance. It is connected in series in the circuit.
+553 Реостат: если двигать ползунок вправо, провод с током удлиняется и сопротивление растёт.|Rheostat: when the slider moves right, the length of wire carrying current increases and so does the resistance.
+554 <b>Потенциометр</b> выделяет нужную часть напряжения источника. Его концы подключают к источнику, а ползунок – к потребителю. Пример – регулятор громкости.|A <b>potentiometer</b> gives the required part of the source voltage. Its two ends are connected to the source and its slider to the load. A volume control is an example.
+555 Безопасный запуск|A safe start
+556 Перед включением цепи поставьте ползунок на наибольшее сопротивление. Тогда в начале не пойдёт большой ток.|Before switching on, set the slider to the greatest resistance. Then no large current flows at the start.
+557 Rₓ = R·x; I = U/(Rₓ + R_л); U_вых = U·x|Rₓ = R·x; I = U/(Rₓ + R_l); U_out = U·x
+558 Сопротивление лампочки постоянно, 10 Ом; влияние нагрузки на потенциометр не учитывается.|The bulb resistance is a constant 10 Ω; the effect of the load on the potentiometer is ignored.
+559 Включена четверть реостата с полным сопротивлением 40 Ом. Каково сопротивление?|One quarter of a rheostat with a total resistance of 40 Ω is connected. What is the resistance?
+560 Ползунок на 1/3 длины, источник 12 В. Какое напряжение снимается?|The slider is at 1/3 of the length and the source is 12 V. What is the output voltage?
+561 Включено 5 см катушки длиной 20 см, полное сопротивление 40 Ом. Каково сопротивление включённой части?|5 cm of a 20 cm coil is connected; the total resistance is 40 Ω. What is the resistance of the connected part?
+562 Положение ползунка читают по линейке с точностью ±2 мм. Для катушки 20 см это 1%.|The slider position is read on a ruler to ±2 mm. For a 20 cm coil this is 1%.
+563 У реостата 40 Ом погрешность положения 1%. Сколько ом составляет погрешность сопротивления?|A 40 Ω rheostat has a 1% position error. How many ohms is the error in resistance?
+564 Перед включением реостата ползунок нужно поставить на наименьшее сопротивление, тогда лампа горит хорошо.|Before connecting a rheostat, set the slider to the smallest resistance so that the lamp lights well.
+565 Опасный совет. Вначале ставят наибольшее сопротивление, иначе большой ток может сжечь лампочку.|Dangerous advice. Start with the greatest resistance, otherwise a large current may burn out the bulb.
+566 Реостат включают параллельно потребителю|A rheostat is connected in parallel with the load
+567 Для регулировки тока его включают последовательно.|To control the current it is connected in series.
+568 Ползунок вырабатывает электроэнергию|The slider generates electrical energy
+569 Он лишь меняет длину включённого провода.|It only changes the length of wire in use.
+570 Резистор и реостат – одно и то же|A resistor and a rheostat are the same thing
+571 Сопротивление резистора постоянно, а реостата – меняется.|The resistance of a resistor is fixed; that of a rheostat varies.
+572 Примером какого прибора служит регулятор громкости?|Which device is a volume control an example of?
+573 амперметр|ammeter
+574 конденсатор|capacitor
+575 Он снимает часть напряжения сигнала.|It takes part of the signal voltage.
+576 Включены две трети реостата 60 Ом. Сопротивление?|Two thirds of a 60 Ω rheostat is connected. What is the resistance?
+577 Ползунок передвинули, включённый провод стал короче. Как будет гореть лампочка?|The slider was moved and the connected wire became shorter. How does the bulb glow?
+578 ярче|brighter
+579 без изменений|unchanged
+580 погаснет|goes out
+581 тусклее|dimmer
+582 Сопротивление уменьшилось, ток вырос.|The resistance fell and the current rose.
+583 Почему для провода реостата не берут медь?|Why is copper not used for rheostat wire?
+584 удельное сопротивление очень мало, провод был бы слишком длинным|its resistivity is very low, so the wire would be too long
+585 медь не проводит ток|copper does not conduct
+586 медь намагничивается|copper becomes magnetised
+587 медь очень лёгкая|copper is very light
+588 Для 40 Ом понадобились бы сотни метров меди.|40 Ω would need hundreds of metres of copper.
+589 Где должен стоять ползунок при включении цепи?|Where should the slider be when the circuit is switched on?
+590 на наименьшем сопротивлении|at the smallest resistance
+591 на наибольшем сопротивлении|at the greatest resistance
+592 Начальный ток будет малым.|The initial current will be small.
+593 Источник 9 В, ползунок потенциометра на 2/3 длины. Выходное напряжение?|The source is 9 V and the potentiometer slider is at 2/3. What is the output voltage?
+594 Что достаточно взять, чтобы удерживать ток на определённом значении?|Which is enough to keep the current at a certain value?
+595 вольтметр|voltmeter
+596 резистор|resistor
+597 ключ|switch
+598 Его сопротивление постоянно.|Its resistance is fixed.
+599 Ползунок сдвинули вправо, ток уменьшился. Что из этого следует?|The slider was moved right and the current fell. What does this tell us?
+600 реостат сломан|the rheostat is broken
+601 ток входит с правого конца|the current enters at the right end
+602 источник разряжен|the source is used up
+603 ток входит с левого конца катушки и выходит через ползунок|the current enters at the left end of the coil and leaves through the slider
+604 При движении вправо включённая часть удлинилась.|Moving right made the connected part longer.
+605 Как реостат включают в цепь?|How is a rheostat connected in a circuit?
+606 Что регулирует потенциометр?|What does a potentiometer control?
+607 Напряжение.|Voltage.
+608 Назначение резистора?|What is a resistor for?
+609 Ограничивать ток до определённого значения.|To limit the current to a certain value.
+610 Ползунок на рис. 2.7 сдвинули влево. Как изменятся сопротивление реостата, сила тока и яркость лампочки?|The slider in Fig. 2.7 was moved left. How do the rheostat resistance, the current and the bulb brightness change?
+611 Провод с током укорачивается, сопротивление уменьшается, ток растёт, лампочка горит ярче.|The wire carrying current gets shorter, the resistance falls, the current rises and the bulb glows brighter.
+612 В зале кинотеатра свет гаснет постепенно. Достаточно ли для этого резистора? Обоснуйте ответ.|In a cinema the lights go down gradually. Is a resistor enough for this? Justify your answer.
+613 Недостаточно, сопротивление резистора постоянно. Нужен реостат или электронный регулятор.|No, a resistor has a fixed resistance. A rheostat or an electronic dimmer is needed.
+614 Соотнесите прибор и его назначение: впишите букву в пустую клетку. A) Выделяет нужную часть напряжения. B) Имеет постоянное сопротивление, удерживает ток на определённом значении. D) Меняет своё сопротивление и регулирует ток.|Match each device to its job: write the letter in the empty box. A) Gives the required part of the voltage. B) Has a fixed resistance and keeps the current at a certain value. D) Changes its resistance and controls the current.
+615 резистор, реостат, потенциометр|resistor, rheostat, potentiometer
+616 резистор – B; реостат – D; потенциометр – A.|resistor – B; rheostat – D; potentiometer – A.
+617 Полное сопротивление провода реостата 40 Ом, длина намотанной части 20 см. Ток входит через левый зажим и выходит через ползунок.|The total resistance of the rheostat wire is 40 Ω and the wound part is 20 cm long. The current enters at the left terminal and leaves through the slider.
+618 Три положения ползунка|Three positions of the slider
+619 Найдите сопротивление включённой части для каждого положения.|Find the resistance of the connected part for each position.
+620 Сопротивление пропорционально длине, 2 Ом на 1 см: A: 5 см, 10 Ом; B: 10 см, 20 Ом; D: 16 см, 32 Ом.|Resistance is proportional to length, 2 Ω per 1 cm: A: 5 cm, 10 Ω; B: 10 cm, 20 Ω; D: 16 cm, 32 Ω.
+621 При каком положении лампочка в цепи горит ярче всего? Почему?|At which position does the bulb in the circuit glow brightest? Why?
+622 В положении A: сопротивление наименьшее, ток наибольший.|At position A: the resistance is smallest and the current greatest.
+623 К концам потенциометра приложено 12 В. Ползунок стоит на указанной ниже части длины, считая от нижнего конца. Запишите снимаемое напряжение.|12 V is applied to the ends of a potentiometer. The slider is at the fraction of the length given below, measured from the lower end. Write the output voltage.
+624 на 1/4 длины: …… В|at 1/4: …… V
+625 посередине: …… В|in the middle: …… V
+626 на верхнем конце: …… В|at the very top: …… V
+627 Нужно сделать реостат с полным сопротивлением 40 Ом. Есть никелиновая проволока сечением 0,4 мм² ({1}) и фарфоровый цилиндр с длиной окружности 10 см.|A rheostat with a total resistance of 40 Ω is to be made. There is nickeline wire with a cross-section of 0.4 mm² ({1}) and a porcelain cylinder with a circumference of 10 cm.
+628 Сколько метров проволоки нужно?|How many metres of wire are needed?
+629 Сколько витков поместится на цилиндре?|How many turns are wound on the cylinder?
+630 {1} витков.|{1} turns.
+631 Сколько метров понадобилось бы, если взять медную проволоку? Почему для реостата не берут медь?|How many metres would be needed if copper wire were used? Why is copper not used for rheostats?
+632 {1}: провод был бы слишком длинным и дорогим.|{1}: the wire would be too long and expensive.
+633 Начертите схему настольной лампы с плавно меняющейся яркостью (источник 6 В). Объясните, как включён реостат и где должен стоять ползунок вначале.|Draw the circuit of a table lamp whose brightness changes smoothly (6 V source). Explain how the rheostat is connected and where the slider should be at the start.
+634 Батарея, ключ, реостат и лампочка соединены последовательно. Вначале ползунок стоит на наибольшем сопротивлении, чтобы при замыкании ключа не пошёл большой ток.|The battery, switch, rheostat and bulb are in series. At the start the slider is at the greatest resistance so that no large current flows when the switch is closed.
+635 Как изменится результат, если увеличить включённую часть (положение ползунка)?|How does the result change if the connected part (slider position) increases?
+636 Чтобы уменьшить яркость лампы в спальне, нужно выбрать реостат или электронный регулятор. Что экономичнее?|To dim a bedroom lamp you must choose a rheostat or an electronic dimmer. Which is more economical?
+637 найдёте сопротивление включённой части реостата|find the resistance of the connected part of a rheostat
+638 различите назначение резистора, реостата и потенциометра|distinguish the jobs of a resistor, a rheostat and a potentiometer
+639 спроектируете реостат|design a rheostat
+640 Rₓ = R·x; I = U/(Rₓ + R_л); U_вых = U·x.|Rₓ = R·x; I = U/(Rₓ + R_l); U_out = U·x.
+641 Электронный регулятор. В реостате часть энергии бесполезно превращается в тепло, и он нагревается. Подключение к сети выполняет электрик.|The electronic dimmer. In a rheostat part of the energy is wasted as heat and it gets hot. An electrician makes the mains connection.
+642 Найдите, <i>по какой части</i> провода реостата идёт ток. Важно не то, влево или вправо движется ползунок, а длина этой части.|Find <i>which part</i> of the rheostat wire carries the current. What matters is not whether the slider moves left or right but the length of this part.
+643 Различаю резистор, реостат и потенциометр по назначению|I can tell a resistor, a rheostat and a potentiometer apart by their jobs
+644 Нахожу сопротивление включённой части реостата|I can find the resistance of the connected part of a rheostat
+645 Читаю схемы регулирования тока и напряжения|I can read circuits that control current and voltage
+646 последовательное соединение|series connection
+647 Один путь|One path
+648 При последовательном соединении потребители стоят друг за другом. Для тока есть только один путь, поэтому через все проходит одинаковый ток.|In series, loads are placed one after another. There is only one path, so the same current passes through all of them.
+649 Последовательное соединение двух резисторов.|Two resistors in series.
+650 Напряжение делится|The voltage is shared
+651 Напряжение источника равно сумме напряжений на потребителях. Так как ток одинаков, на потребитель с большим сопротивлением приходится большее напряжение.|The source voltage equals the sum of the voltages across the loads. Since the current is the same, the load with the greater resistance gets the greater voltage.
+652 Сопротивления складываются: {1}. Общее сопротивление больше каждого из них.|Resistances add up: {1}. The total resistance is greater than each one.
+653 Чтобы подключить лампочку или светодиод к источнику с большим напряжением, последовательно ставят резистор: лишнее напряжение приходится на него. Недостаток: если один элемент разорвётся, погаснут все.|To connect a bulb or an LED to a source of higher voltage, a resistor is placed in series: it takes the extra voltage. Drawback: if one breaks, all go out.
+654 Два резистора 4 Ом и 8 Ом последовательно подключены к источнику 6 В. Найдите общее сопротивление, силу тока и напряжение на каждом резисторе.|Two resistors, 4 Ω and 8 Ω, are connected in series to a 6 V source. Find the total resistance, the current and the voltage across each resistor.
+655 12 Ом; 0,5 А; 2 В и 4 В. Проверка: 2 В + 4 В = 6 В.|12 Ω; 0.5 A; 2 V and 4 V. Check: 2 V + 4 V = 6 V.
+656 R = R₁ + R₂; I = U/R; U₁ + U₂ = U|R = R₁ + R₂; I = U/R; U₁ + U₂ = U
+657 Источник идеальный, сопротивление проводов равно нулю.|The source is ideal; the wires have zero resistance.
+658 4 Ом и 8 Ом последовательно, 12 В. Какова сила тока?|4 Ω and 8 Ω in series, 12 V. What is the current?
+659 6 Ом и 12 Ом последовательно, 9 В. Каково напряжение на 12 Ом?|6 Ω and 12 Ω in series, 9 V. What is the voltage across the 12 Ω?
+660 К батарее 4,5 В подключают лампочку 2,5 В, 0,25 А. Сколько ом должен иметь защитный резистор?|A 2.5 V, 0.25 A bulb is connected to a 4.5 V battery. How many ohms should the protective resistor be?
+661 Проверка: {1} должно равняться напряжению источника. Небольшая разница – от погрешности измерений или сопротивления проводов.|Check: {1} should equal the source voltage. A small difference comes from measurement error or the resistance of the wires.
+662 Вольтметры показали 3,9 В и 7,9 В, источник 12,0 В. Сколько вольт составляет разница?|The voltmeters showed 3.9 V and 7.9 V, and the source 12.0 V. How many volts is the difference?
+663 На последовательно соединённые резисторы 4 Ом и 8 Ом приходится по 12 В, поэтому токи 3 А и 1,5 А.|Resistors of 4 Ω and 8 Ω in series each get 12 V, so the currents are 3 A and 1.5 A.
+664 12 В приходится на оба вместе. Общее сопротивление 12 Ом, ток 1 А, напряжения 4 В и 8 В. Проверка: {1}.|The 12 V is shared by both. The total resistance is 12 Ω, the current 1 A, the voltages 4 V and 8 V. Check: {1}.
+665 На каждый резистор приходится полное напряжение источника|Each resistor gets the full source voltage
+666 Напряжение делится, сумма равна напряжению источника.|The voltage is shared; the sum equals the source voltage.
+667 Если добавить резистор, общее сопротивление уменьшится|Adding a resistor reduces the total resistance
+668 При последовательном соединении оно всегда растёт.|In series it always increases.
+669 На меньшее сопротивление приходится большее напряжение|The smaller resistance gets the greater voltage
+670 Наоборот: {1}, ток одинаков.|The opposite: {1}, the current is the same.
+671 10, 20 и 30 Ом последовательно. Общее сопротивление?|10, 20 and 30 Ω in series. Total resistance?
+672 Сопротивления складываются.|Resistances add up.
+673 12 Ом и 24 Ом последовательно, ток 0,5 А. Напряжение источника?|12 Ω and 24 Ω in series, current 0.5 A. Source voltage?
+674 4 одинаковые лампочки последовательно подключили к 220 В. Сколько приходится на каждую?|4 identical bulbs are connected in series to 220 V. How much does each get?
+675 В гирлянде перегорела одна лампочка. Что произойдёт?|One bulb in a string of lights burnt out. What happens?
+676 погаснет только соседняя|only the one next to it goes out
+677 погаснут все|all go out
+678 остальные загорятся ярче|the rest get brighter
+679 Единственный путь разрывается.|The only path is broken.
+680 Сколько лампочек по 5 В нужно для 220 В?|How many 5 V bulbs are needed for 220 V?
+681 На {1} приходится 3 В. Каково напряжение на последовательном {2}?|There is 3 V across {1}. What is the voltage across {2} in series?
+682 Светодиод 2 В, 20 мА, источник 5 В. Сколько ом нужен резистор?|An LED is 2 V, 20 mA and the source is 5 V. How many ohms is the resistor?
+683 В последовательную цепь добавили ещё один резистор. Как изменится ток?|Another resistor was added to a series circuit. How does the current change?
+684 Общее сопротивление растёт.|The total resistance increases.
+685 Что одинаково при последовательном соединении?|What is the same in a series connection?
+686 Почему домашние приборы не соединяют последовательно?|Why are home appliances not connected in series?
+687 При выключении одного погасли бы все, и напряжение делилось бы.|If one were switched off, all would go off, and the voltage would be shared.
+688 Как находят общее сопротивление?|How is the total resistance found?
+689 Складывают все.|Add them all.
+690 Проводники 5 Ом, 7 Ом и 12 Ом последовательно подключены к источнику 48 В. Найдите силу тока и напряжение на каждом.|Conductors of 5 Ω, 7 Ω and 12 Ω are connected in series to a 48 V source. Find the current and the voltage across each.
+691 ток|current
+693 Сколько одинаковых лампочек, рассчитанных на 5 В, нужно соединить последовательно для сети 220 В?|How many identical 5 V bulbs must be connected in series for a 220 V supply?
+694 Из двух последовательно соединённых лампочек сопротивление первой в 4 раза больше, чем второй. Общее напряжение 220 В. Найдите напряжение на каждой.|Of two bulbs in series, the first has 4 times the resistance of the second. The total voltage is 220 V. Find the voltage across each.
+695 176 В и 44 В.|176 V and 44 V.
+696 При подключении двигателя 1,5 Ом к источнику 12 В ток не должен превышать 2 А. Какое сопротивление нужно включить с ним последовательно?|When a 1.5 Ω motor is connected to a 12 V source, the current must not exceed 2 A. What resistance must be connected in series with it?
+697 Какая величина одинакова у всех потребителей при последовательном соединении?|Which quantity is the same for all loads in series?
+698 напряжение|voltage
+699 Впишите подходящее слово: <i>больше, меньше, одинаковый</i>.|Fill in the right word: <i>greater, smaller, the same</i>.
+700 В последовательно соединённых потребителях ток …….|In loads connected in series the current is …….
+701 Общее сопротивление …… каждого из сопротивлений.|The total resistance is …… than each resistance.
+702 На потребитель с большим сопротивлением приходится …… напряжение.|The load with the greater resistance gets the …… voltage.
+703 В цепи на рис. 2.7 амперметр показывает 0,5 А, первый вольтметр – 3 В. Напряжение источника 9 В.|In the circuit in Fig. 2.7 the ammeter shows 0.5 A and the first voltmeter 3 V. The source voltage is 9 V.
+704 Последовательная цепь|Series circuit
+705 Что показывает второй вольтметр?|What does the second voltmeter show?
+706 Найдите <i>R</i>₁ и <i>R</i>₂.|Find <i>R</i>₁ and <i>R</i>₂.
+707 R₁|R₁
+708 R₂|R₂
+710 Вычислите общее сопротивление двумя способами и сравните ответы.|Calculate the total resistance in two ways and compare the answers.
+711 {1}; {2}, совпадает.|{1}; {2}, they agree.
+712 Резисторы 10 Ом, 20 Ом и 30 Ом последовательно подключены к источнику 12 В. Найдите силу тока и напряжение на каждом. Проверьте ответ.|Resistors of 10 Ω, 20 Ω and 30 Ω are connected in series to a 12 V source. Find the current and the voltage across each. Check your answer.
+714 {1}, {2}; 2 В, 4 В, 6 В. Проверка: {3}.|{1}, {2}; 2 V, 4 V, 6 V. Check: {3}.
+715 Есть лампочка, рассчитанная на 2,5 В и 0,25 А, а источник даёт 4,5 В.|There is a bulb rated 2.5 V and 0.25 A, but the source gives 4.5 V.
+716 Что произойдёт, если подключить лампочку прямо к источнику?|What happens if the bulb is connected directly to the source?
+717 Ток превысит норму, нить быстро перегорит.|The current exceeds the rated value and the filament soon burns out.
+718 Резистор какого сопротивления нужно включить с ней последовательно?|What resistor must be connected in series with it?
+719 На резистор должно приходиться {1}: {2}.|The resistor must take {1}: {2}.
+720 На складе есть только резисторы 5 Ом и 10 Ом. Какой выберете? Объясните последствия.|Only 5 Ω and 10 Ω resistors are in stock. Which will you choose? Explain the consequences.
+721 10 Ом: ток чуть меньше нормы, лампочка тусклее, но служит долго. При 5 Ом ток больше нормы, лампочка может перегореть.|10 Ω: the current is slightly below normal, the bulb is dimmer but lasts long. With 5 Ω the current is above normal and the bulb may burn out.
+722 В старой ёлочной гирлянде одинаковые лампочки по 12 В последовательно подключены к сети 220 В.|In an old Christmas string, identical 12 V bulbs are connected in series to the 220 V mains.
+723 Сколько лампочек нужно самое меньшее?|What is the smallest number of bulbs needed?
+724 {1}, значит, 19 штук.|{1}, so 19 bulbs.
+725 Мастер убрал одну перегоревшую лампочку и соединил провода на её месте. Гирлянда горит, но почему это плохое решение?|A repairer removed one burnt-out bulb and joined the wires in its place. The string lights, but why is this a bad solution?
+726 Лампочек стало меньше, на каждую приходится {1}, это больше нормы. Ток тоже растёт, остальные перегорают быстрее, и каждый раз нагрузка увеличивается.|There are fewer bulbs, so each gets {1}, more than its rating. The current also rises, the rest burn out sooner, and the load grows each time.
+727 Как изменится результат, если увеличить R₁?|How does the result change if R₁ increases?
+728 R₁, Ом|R₁, Ω
+729 U₂, В|U₂, V
+730 В старой гирлянде перегорела одна лампочка. Сосед хочет соединить провода на её месте. Что вы скажете?|One bulb burnt out in an old string of lights. Your neighbour wants to join the wires in its place. What do you say?
+731 U₂|U₂
+732 найдёте ток, напряжение и сопротивление в последовательной цепи|find current, voltage and resistance in a series circuit
+733 подберёте сопротивление, защищающее потребитель|choose a resistance that protects a load
+734 R = R₁ + R₂; I = U/R; U₁ + U₂ = U.|R = R₁ + R₂; I = U/R; U₁ + U₂ = U.
+735 Не советую: на остальные придётся большее напряжение, ток вырастет, они перегорят быстрее, провод может нагреться и вызвать пожар. Нужно поставить такую же лампочку, сначала отключив гирлянду от розетки.|Not recommended: the rest get more voltage, the current rises, they burn out sooner, and the wire may overheat and start a fire. Fit the same kind of bulb, first unplugging the string.
+736 Для одного потребителя подставляйте в закон Ома напряжение и сопротивление <i>именно этого</i> потребителя. Напряжение источника делите только на общее сопротивление.|For one load, use the voltage and resistance of <i>that</i> load in Ohm’s law. Divide the source voltage only by the total resistance.
+737 Нахожу ток, напряжение и сопротивление в последовательной цепи|I can find current, voltage and resistance in a series circuit
+738 Объясняю, почему на большее сопротивление приходится большее напряжение|I can explain why the greater resistance gets the greater voltage
+739 Подбираю резистор для защиты потребителя|I can choose a resistor to protect a load
+740 Два узла|Two nodes
+741 При параллельном соединении концы потребителей подключены к двум общим <b>узлам</b>. Поэтому на всех одинаковое напряжение.|In parallel, the ends of the loads are joined at two common <b>nodes</b>. So all have the same voltage.
+742 Параллельное соединение двух резисторов.|Two resistors in parallel.
+743 Токи складываются|The currents add up
+744 Общий ток равен сумме токов в ветвях. Через ветвь с меньшим сопротивлением идёт больший ток.|The total current equals the sum of the branch currents. The branch with the smaller resistance carries the greater current.
+745 Новая ветвь открывает току ещё один путь. Общее сопротивление уменьшается и становится меньше самого малого из сопротивлений. Для <i>n</i> одинаковых сопротивлений {1}.|A new branch opens one more path for the current. The total resistance falls and becomes smaller than the smallest resistance. For <i>n</i> equal resistances {1}.
+746 Дома|At home
+747 Домашние приборы соединены параллельно: каждый получает 220 В и работает независимо. Но чем больше приборов, тем больше общий ток и сильнее нагрев проводов.|Home appliances are in parallel: each gets 220 V and works independently. But the more appliances, the greater the total current and the hotter the wires.
+748 Сравнение двух соединений|Comparing the two connections
+749 одинаково для всех|the same for all
+750 складывается|adds up
+751 общее сопротивление|total resistance
+752 больше самого большого|greater than the largest
+753 меньше самого малого|smaller than the smallest
+754 если один разорвётся|if one breaks
+755 остальные работают|the rest work
+756 К сети 220 В параллельно подключены утюг 110 Ом и телевизор 440 Ом. Найдите ток в каждом, общий ток и общее сопротивление.|An iron of 110 Ω and a TV of 440 Ω are connected in parallel to 220 V. Find the current in each, the total current and the total resistance.
+757 2 А, 0,5 А, 2,5 А и 88 Ом. Проверим другой формулой: {1}.|2 A, 0.5 A, 2.5 A and 88 Ω. Check with another formula: {1}.
+758 При параллельном соединении, найдя {1}, не останавливайтесь: чтобы получить <i>R</i>, результат нужно «перевернуть». Если {2}, то {3}.|In parallel, do not stop after finding {1}: to get <i>R</i> you must turn the result upside down. If {2}, then {3}.
+759 I = I₁ + I₂; 1/R = 1/R₁ + 1/R₂|I = I₁ + I₂; 1/R = 1/R₁ + 1/R₂
+760 12 В, в ветвях 6 Ом и 12 Ом. Каков общий ток?|12 V, branches of 6 Ω and 12 Ω. What is the total current?
+761 20 Ом и 5 Ом параллельно. Каково общее сопротивление?|20 Ω and 5 Ω in parallel. What is the total resistance?
+762 В удлинителе на 10 А чайник потребляет 8 А. Какой ещё ток можно взять?|On a 10 A extension lead a kettle draws 8 A. How much more current can be drawn?
+763 Сумма токов ветвей должна равняться общему току. Если каждый амперметр ошибается на ±0,05 А, расхождение суммы до ±0,1 А естественно.|The sum of the branch currents should equal the total current. If each ammeter has an error of ±0.05 A, a difference of up to ±0.1 A in the sum is natural.
+764 В ветвях 2,05 А и 0,95 А. Найдите сумму.|The branches carry 2.05 A and 0.95 A. Find the sum.
+765 Если 6 Ом и 3 Ом соединить параллельно, {1}, значит, {2}.|If 6 Ω and 3 Ω are in parallel, {1}, so {2}.
+766 Забыт последний шаг: если {1}, то {2}. Проверка: ответ меньше 3 Ом и {3}.|The last step is missing: if {1}, then {2}. Check: the answer is less than 3 Ω and {3}.
+767 При параллельном соединении сопротивления складываются|In parallel the resistances add up
+768 Складываются обратные величины: {1}.|The reciprocals add up: {1}.
+769 Ток идёт по самому короткому проводу|Current takes the shortest wire
+770 Ток делится между всеми ветвями, через меньшее сопротивление идёт больше.|Current divides among all branches; more flows through the smaller resistance.
+771 Общее сопротивление равно самому большому|The total resistance equals the largest one
+772 Оно всегда меньше самого малого.|It is always smaller than the smallest.
+773 Три резистора по 12 Ом параллельно. Общее сопротивление?|Three 12 Ω resistors in parallel. Total resistance?
+774 Какая величина одинакова при параллельном соединении?|Which quantity is the same in parallel?
+775 Все подключены к двум общим узлам.|All are connected to two common nodes.
+776 Токи ветвей 0,5 А, 1,2 А и 0,3 А. Общий ток?|The branch currents are 0.5 A, 1.2 A and 0.3 A. Total current?
+777 Токи складываются.|Currents add up.
+778 30 Ом и 60 Ом параллельно, 60 В. Общий ток?|30 Ω and 60 Ω in parallel, 60 V. Total current?
+779 В люстре 6 одинаковых лампочек параллельно, общий ток 0,3 А. Какой ток в одной?|A chandelier has 6 identical bulbs in parallel with a total current of 0.3 A. How much in one?
+780 Дома включили ещё один обогреватель. Как изменилось общее сопротивление?|Another heater was switched on at home. How does the total resistance change?
+781 станет равно нулю|becomes zero
+782 Открылся ещё один параллельный путь.|One more parallel path has opened.
+783 Две одинаковые лампочки и одна батарея. При каком соединении они горят ярче?|Two identical bulbs and one battery. In which connection do they glow brighter?
+784 не горят ни в одном|they do not light in either
+785 На каждую приходится полное напряжение.|Each gets the full voltage.
+786 Какую группу можно подключить к удлинителю на 10 А?|Which group can be connected to a 10 A extension lead?
+787 чайник 8 А и телевизор 0,5 А|kettle 8 A and TV 0.5 A
+788 фен 5 А и утюг 8 А|hairdryer 5 A and iron 8 A
+789 два чайника|two kettles
+790 чайник 8 А и фен 5 А|kettle 8 A and hairdryer 5 A
+791 Что будет, если в параллельной цепи перегорит одна лампочка?|What if one bulb burns out in a parallel circuit?
+792 Остальные продолжат гореть.|The rest stay lit.
+793 10 Ом и 10 Ом параллельно: чему равно?|10 Ω and 10 Ω in parallel: what is it?
+794 Как соединены розетки?|How are wall sockets connected?
+795 Параллельно, на каждой 220 В.|In parallel, 220 V at each.
+796 Два резистора 6 Ом и 12 Ом соединены параллельно. Найдите общее сопротивление.|Two resistors, 6 Ω and 12 Ω, are in parallel. Find the total resistance.
+797 Три потребителя 20 Ом, 30 Ом и 60 Ом соединены параллельно. Каково общее сопротивление?|Three loads of 20 Ω, 30 Ω and 60 Ω are in parallel. What is the total resistance?
+798 В люстре параллельно соединены 6 одинаковых лампочек, общий ток 0,3 А. Найдите ток в каждой и сопротивление одной лампочки при 220 В.|A chandelier has 6 identical bulbs in parallel with a total current of 0.3 A. Find the current in each and the resistance of one bulb at 220 V.
+799 Через резистор 15 Ом, включённый параллельно, идёт ток 0,8 А. Сопротивление второго резистора 5 Ом. Какой ток идёт через него?|A current of 0.8 A flows through a 15 Ω resistor connected in parallel. The second resistor is 5 Ω. What current flows through it?
+800 Сколько таких же проводников нужно подключить параллельно проводнику 24 Ом, чтобы общее сопротивление стало 6 Ом?|How many identical conductors must be connected in parallel with a 24 Ω conductor for the total resistance to be 6 Ω?

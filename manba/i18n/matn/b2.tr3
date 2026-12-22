@@ -1,0 +1,358 @@
+801 Ещё 3 (всего 4).|3 more (4 in total).
+802 Четыре одинаковых резистора 8 Ом соединили параллельно. Каково общее сопротивление?|Four identical 8 Ω resistors are in parallel. What is the total resistance?
+803 Ваш друг хочет соединить все лампы в доме последовательно с одним выключателем.|Your friend wants to connect all the lamps at home in series with one switch.
+804 Объясните два недостатка.|Explain two disadvantages.
+805 Если перегорит одна, погаснут все; на каждую придётся не 220 В, а лишь часть, и она будет гореть тускло.|If one burns out, all go out; each gets not 220 V but only a part of it and glows dimly.
+806 Предложите и начертите схему получше.|Suggest and draw a better circuit.
+807 Параллельное соединение, в каждой ветви отдельный выключатель.|Parallel connection with a separate switch in each branch.
+808 Найдите общее сопротивление устно (потребители соединены параллельно).|Find the total resistance mentally (the loads are in parallel).
+809 10 Ом и 10 Ом:|10 Ω and 10 Ω:
+810 три резистора по 12 Ом:|three 12 Ω resistors:
+811 3 Ом и 6 Ом:|3 Ω and 6 Ω:
+812 В цепи на рис. 2.8 {1}, {2}, {3}.|In the circuit in Fig. 2.8 {1}, {2}, {3}.
+813 Параллельная цепь|Parallel circuit
+814 Что показывают три амперметра? A₁: …… A₂: …… A:|What do the three ammeters show? A₁: …… A₂: …… A:
+815 A₁|A₁
+816 A₂|A₂
+818 Найдите общее сопротивление.|Find the total resistance.
+819 Ключ <i>K</i> возле <i>R</i>₂ разомкнули. Как изменятся показания амперметров A₁ и A?|The switch <i>K</i> next to <i>R</i>₂ was opened. How do the readings of ammeters A₁ and A change?
+821 A₁ не изменится (2 А), так как напряжение прежнее; A уменьшится с 3 А до 2 А.|A₁ does not change (2 A) because the voltage is the same; A falls from 3 A to 2 A.
+822 Лампочки сопротивлением 60 Ом каждая одну за другой добавляли параллельно.|Bulbs of 60 Ω each were added in parallel one after another.
+823 Число лампочек и сопротивление|Number of bulbs and resistance
+824 Число лампочек|Number of bulbs
+825 Опишите график одним предложением. К чему стремится сопротивление, если число лампочек растёт бесконечно?|Describe the graph in one sentence. What does the resistance approach if the number of bulbs grows without limit?
+826 Сопротивление убывает, сначала быстро, затем медленно (обратно пропорционально); стремится к нулю.|The resistance falls, quickly at first and then slowly (inverse proportion); it approaches zero.
+827 На удлинителе написано «до 10 А». К нему параллельно подключают приборы: чайник 8 А, фен 5 А, телевизор 0,5 А, компьютер 1,5 А.|An extension lead is marked “up to 10 A”. These appliances are connected to it in parallel: kettle 8 A, hairdryer 5 A, TV 0.5 A, computer 1.5 A.
+828 Какие ещё приборы можно включить, когда работает чайник? Запишите все варианты.|Which other appliances can be on while the kettle is working? Write all the options.
+829 Телевизор (8,5 А), компьютер (9,5 А) или оба ({1}, на пределе). С феном нельзя (13 А).|The TV (8.5 A), the computer (9.5 A) or both ({1}, at the limit). Not with the hairdryer (13 A).
+830 Что произойдёт, если включить всё сразу? Вычислите силу тока и объясните.|What happens if everything is on at once? Calculate the current and explain.
+831 {1}: провод перегреется, изоляция может загореться.|{1}: the wire overheats and its insulation may catch fire.
+832 Есть две одинаковые лампочки и одна батарея. Чтобы лампочки горели ярче, их нужно соединить последовательно или параллельно? Начертите обе схемы и сравните напряжение и ток в каждой лампочке.|You have two identical bulbs and one battery. For the bulbs to glow brighter, should they be in series or in parallel? Draw both circuits and compare the voltage and current of each bulb.
+833 Параллельно. При параллельном соединении на каждой полное <i>U</i>, ток {1}; при последовательном на каждой {2}, ток {3}, поэтому горят тускло. Но при параллельном соединении батарея разряжается быстрее.|In parallel. In parallel each gets the full <i>U</i> and a current of {1}; in series each gets {2} and a current of {3}, so they are dim. But in parallel the battery runs down faster.
+834 Как изменится результат, если увеличить напряжение источника?|How does the result change if the source voltage increases?
+835 Зимой к одному удлинителю хотят подключить обогреватель (2 кВт), чайник (2 кВт) и телевизор. На удлинителе написано «16 А». Примите решение.|In winter someone wants to connect a heater (2 kW), a kettle (2 kW) and a TV to one extension lead marked “16 A”. Make a decision.
+836 найдёте токи в ветвях и общий ток|find the branch currents and the total current
+837 покажете на графике, как общее сопротивление зависит от числа потребителей|show on a graph how the total resistance depends on the number of loads
+838 рассчитаете опасность перегрузки|calculate the risk of overload
+839 I = I₁ + I₂; 1/R = 1/R₁ + 1/R₂.|I = I₁ + I₂; 1/R = 1/R₁ + 1/R₂.
+840 Обогреватель и чайник – 4000 Вт, то есть 18 А, это больше 16 А. Одновременно включать их нельзя. Обогреватель нужно включить в отдельную стенную розетку.|The heater and kettle take 4000 W, that is 18 A, more than 16 A. They must not be on together. Plug the heater into a separate wall socket.
+841 Быстрая проверка: общее сопротивление параллельной группы должно быть <i>меньше</i> самого малого сопротивления. Если получилось больше, вы забыли перевернуть {1}.|Quick check: the total resistance of a parallel group must be <i>smaller</i> than the smallest resistance. If it came out greater, you forgot to turn {1} upside down.
+842 Вычисляю токи в параллельных ветвях|I can calculate currents in parallel branches
+843 Объясняю, почему общее сопротивление меньше самого малого|I can explain why the total resistance is smaller than the smallest one
+844 Оцениваю опасность перегрузки|I can assess the risk of overload
+845 смешанное соединение|combined connection
+846 Если одна часть цепи соединена последовательно, а другая параллельно, соединение называют <b>смешанным</b>.|If one part of a circuit is in series and another in parallel, it is called a <b>combined connection</b>.
+847 Упрощение|Simplifying
+848 Сначала отмечают узлы. Самую внутреннюю группу заменяют одним равным ей сопротивлением и перечерчивают схему. Это <b>эквивалентная схема</b>. Так продолжают, пока не останется одно сопротивление.|First mark the nodes. Replace the innermost group with a single equal resistance and redraw the circuit. This is the <b>equivalent circuit</b>. Continue until one resistance is left.
+849 Вместо <i>R</i>₂ и <i>R</i>₃ поставили одно {1}, цепь свелась к простому последовательному соединению.|<i>R</i>₂ and <i>R</i>₃ were replaced by a single {1}; the circuit became a simple series one.
+850 Обратный путь|Working back
+851 Найдя общий ток, идут обратно: в последовательной части одинаков ток, в параллельной группе – напряжение.|Once the total current is found, work back: the current is the same in the series part, the voltage in the parallel group.
+852 Сумма напряжений должна равняться напряжению источника, сумма токов ветвей – общему току.|The voltages should add up to the source voltage, and the branch currents to the total current.
+853 На рис. 2.11 {1}, {2}, {3}, {4}. К точкам A и B приложено 16 В. Найдите общее сопротивление, общий ток и ток в <i>R</i>₂.|In Fig. 2.11 {1}, {2}, {3}, {4}. 16 V is applied to points A and B. Find the total resistance, the total current and the current in <i>R</i>₂.
+854 <i>R</i>₂ и <i>R</i>₃ параллельны:|<i>R</i>₂ and <i>R</i>₃ are in parallel:
+855 Теперь всё последовательно: {1}.|Now everything is in series: {1}.
+856 Напряжение на параллельной части: {1}. Отсюда|Voltage across the parallel part: {1}. Hence
+857 R = R₁ + R₂·R₃/(R₂ + R₃)|R = R₁ + R₂·R₃/(R₂ + R₃)
+858 4 Ом и 12 Ом параллельно, последовательно с ними 5 Ом. Общее сопротивление?|4 Ω and 12 Ω in parallel, with 5 Ω in series. Total resistance?
+859 Общий ток 3 А, в одной ветви 0,75 А. Сколько в другой?|The total current is 3 A and one branch carries 0.75 A. How much is in the other?
+860 2, 3 и 6 Ом соединили параллельно. Общее сопротивление?|2, 3 and 6 Ω are in parallel. Total resistance?
+861 В многошаговом расчёте не округляйте промежуточный результат раньше времени. Округляют только в конце, до 2–3 значащих цифр.|In a multi-step calculation do not round intermediate results too early. Round only at the end, to 2–3 significant figures.
+862 {1} и {2}. Найдите сумму.|{1} and {2}. Find the sum.
+863 Сопротивление смешанной цепи из 5 Ом, 20 Ом и 5 Ом равно 30 Ом, так как все три числа складываются.|The resistance of a combined circuit of 5 Ω, 20 Ω and 5 Ω is 30 Ω, because all three numbers add up.
+864 Это верно только для последовательного соединения. 20 и 5 Ом параллельно: 4 Ом, всего 9 Ом. Складывать числа, не глядя на схему, – ошибка.|That is true only in series. 20 and 5 Ω in parallel: 4 Ω, 9 Ω in total. Adding numbers without looking at the circuit is a mistake.
+865 Расчёт можно начинать с любого места|You can start the calculation anywhere
+866 Сначала находят чисто последовательную или чисто параллельную группу.|First find a purely series or purely parallel group.
+867 Напряжение на параллельной группе равно напряжению источника|The voltage across the parallel group equals the source voltage
+868 Из него вычитают напряжение последовательной части.|The voltage of the series part is subtracted from it.
+869 Если перечертить схему, сопротивление изменится|Redrawing the circuit changes the resistance
+870 В эквивалентной схеме общее сопротивление сохраняется.|The equivalent circuit keeps the total resistance.
+871 6 Ом и 3 Ом параллельно, 4 Ом последовательно. Общее сопротивление?|6 Ω and 3 Ω in parallel, 4 Ω in series. Total resistance?
+872 К этой цепи приложили 12 В. Общий ток?|12 V is applied to this circuit. Total current?
+873 Напряжение на параллельной группе этой цепи?|What is the voltage across the parallel group of this circuit?
+874 Как подключают предохранитель в квартире?|How is a fuse connected in a home?
+875 параллельно всем приборам|in parallel with all appliances
+876 вне источника|outside the source
+877 только к одному прибору|to one appliance only
+878 последовательно со всеми приборами|in series with all appliances
+879 Он контролирует общий ток.|It controls the total current.
+880 Как из трёх резисторов по 6 Ом получить 4 Ом?|How do you get 4 Ω from three 6 Ω resistors?
+881 два последовательно, третий параллельно им|two in series, the third in parallel with them
+882 все последовательно|all in series
+883 два параллельно, один последовательно|two in parallel, one in series
+884 все параллельно|all in parallel
+885 Что сохраняется в эквивалентной схеме?|What stays the same in the equivalent circuit?
+886 длина проводов|the length of the wires
+887 число резисторов|the number of resistors
+888 форма схемы|the shape of the diagram
+889 Поэтому не меняется и общий ток.|So the total current does not change either.
+890 {1} последовательно, {2}. {3} отключили. Как изменится общий ток?|{1} in series, {2}. {3} was disconnected. How does the total current change?
+891 Параллельный путь закрылся, общее сопротивление выросло.|The parallel path closed and the total resistance increased.
+892 В закрытой коробке два одинаковых резистора, общее сопротивление 6 Ом. Каким может быть каждый?|A closed box holds two identical resistors with a total resistance of 6 Ω. What could each be?
+893 3 или 12 Ом|3 or 12 Ω
+894 только 6 Ом|only 6 Ω
+895 2 или 3 Ом|2 or 3 Ω
+896 6 или 12 Ом|6 or 12 Ω
+897 При последовательном 3, при параллельном 12.|3 if in series, 12 if in parallel.
+898 С чего начинают в смешанной цепи?|Where do we start in a combined circuit?
+899 Отмечают узлы и берут самую внутреннюю группу.|Mark the nodes and take the innermost group.
+900 Что одинаково в параллельной группе?|What is the same in a parallel group?
+901 Как проверить ответ?|How do we check the answer?
+902 Сравнить суммы напряжений и токов.|Compare the sums of voltages and currents.
+903 К параллельно соединённым резисторам 4 Ом и 12 Ом последовательно подключён резистор 5 Ом. Найдите общее сопротивление.|A 5 Ω resistor is in series with 4 Ω and 12 Ω resistors connected in parallel. Find the total resistance.
+904 К этой цепи приложили 24 В. Найдите напряжение на резисторе 5 Ом и ток в резисторе 12 Ом.|24 V is applied to this circuit. Find the voltage across the 5 Ω resistor and the current in the 12 Ω resistor.
+905 напряжение на 5 Ом|voltage across 5 Ω
+906 ток в 12 Ом|current in 12 Ω
+908 {1}; напряжение на 5 Ом 15 В; ток в 12 Ом 0,75 А.|{1}; voltage across 5 Ω 15 V; current in 12 Ω 0.75 A.
+909 Сколько разных общих сопротивлений можно получить из трёх резисторов по 6 Ом? Должны быть использованы все три. Начертите схемы и найдите значения.|How many different total resistances can be made from three 6 Ω resistors? All three must be used. Draw the circuits and find the values.
+910 наименьшее|smallest
+911 наибольшее, наименьшее|largest, smallest
+912 4: 18 Ом (все последовательно), 2 Ом (все параллельно), 9 Ом (два параллельно, один последовательно), 4 Ом (два последовательно, один параллельно им).|4: 18 Ω (all in series), 2 Ω (all in parallel), 9 Ω (two in parallel, one in series), 4 Ω (two in series, one in parallel with them).
+913 Два резистора 6 Ом и 3 Ом соединены параллельно, последовательно с ними – резистор 4 Ом. Напряжение источника 12 В.|Two resistors, 6 Ω and 3 Ω, are in parallel, with a 4 Ω resistor in series. The source voltage is 12 V.
+914 Начертите схему цепи.|Draw the circuit diagram.
+915 6 Ом и 3 Ом параллельно, 4 Ом последовательно с ними.|6 Ω and 3 Ω in parallel, 4 Ω in series with them.
+916 Вычислите общее сопротивление.|Calculate the total resistance.
+917 Найдите общую силу тока.|Find the total current.
+918 Найдите ток через резистор 3 Ом.|Find the current through the 3 Ω resistor.
+919 На параллельной части 4 В, ток {1}.|The parallel part has 4 V, the current is {1}.
+920 Закончите предложение: домашние приборы соединены друг с другом ……, а предохранитель – со всеми ними …….|Complete the sentence: home appliances are connected …… with each other, and the fuse …… with all of them.
+921 приборы|appliances
+922 приборы, предохранитель|appliances, fuse
+923 Найдите общее сопротивление каждой цепи на рис. 2.9. Сопротивления даны в омах.|Find the total resistance of each circuit in Fig. 2.9. Resistances are in ohms.
+924 Резисторы в смешанном соединении|Resistors in combined connection
+925 цепь A:|circuit A:
+926 цепь B:|circuit B:
+927 цепь D:|circuit D:
+928 К цепи A приложено напряжение 18 В.|A voltage of 18 V is applied to circuit A.
+929 Найдите общий ток.|Find the total current.
+930 Найдите напряжение на последовательном резисторе 5 Ом и на параллельной группе.|Find the voltage across the series 5 Ω resistor and across the parallel group.
+931 резистор 5 Ом|5 Ω resistor
+932 резистор 5 Ом, параллельная группа|5 Ω resistor, parallel group
+933 Какой ток идёт через резистор 20 Ом?|What current flows through the 20 Ω resistor?
+934 У вас по одному резистору 2 Ом, 3 Ом и 6 Ом, нужно использовать все три.|You have one resistor each of 2 Ω, 3 Ω and 6 Ω, and all three must be used.
+935 При каком соединении получается наибольшее и наименьшее общее сопротивление? Найдите значения.|Which connections give the largest and smallest total resistance? Find the values.
+936 Наибольшее: последовательно, 11 Ом. Наименьшее: параллельно, {1}, {2}.|Largest: in series, 11 Ω. Smallest: in parallel, {1}, {2}.
+937 Найдите цепь с общим сопротивлением 4 Ом и начертите её схему.|Find a circuit with a total resistance of 4 Ω and draw it.
+938 3 Ом и 6 Ом параллельно (2 Ом), последовательно с ними 2 Ом: 4 Ом.|3 Ω and 6 Ω in parallel (2 Ω), with 2 Ω in series: 4 Ω.
+939 Из закрытой коробки выходят два провода. Известно, что внутри цепь без батареи, но открыть коробку нельзя. У вас есть батарея 6 В, амперметр и вольтметр.|Two wires come out of a closed box. It is known to contain a circuit without a battery, but it cannot be opened. You have a 6 V battery, an ammeter and a voltmeter.
+940 Как определить общее сопротивление коробки? Запишите порядок действий и начертите схему.|How would you find the total resistance of the box? Write the steps and draw the circuit.
+941 Батарею, амперметр и коробку соединяют последовательно, вольтметр – параллельно коробке; {1}, повторяют несколько раз и берут среднее.|The battery, ammeter and box are connected in series, the voltmeter in parallel with the box; {1}, repeated several times and averaged.
+942 Измерение дало 6 Ом. Если в коробке два одинаковых резистора, сколько ом может иметь каждый? Найдите два ответа.|The measurement gave 6 Ω. If the box holds two identical resistors, how many ohms could each be? Find two answers.
+943 если последовательно|if in series
+944 если параллельно|if in parallel
+946 Если последовательно – по 3 Ом, если параллельно – по 12 Ом.|3 Ω each if in series, 12 Ω each if in parallel.
+947 Как изменится результат, если увеличить R₂?|How does the result change if R₂ increases?
+948 R₂, Ом|R₂, Ω
+949 В обогревателе заднего стекла автомобиля параллельно соединены несколько тонких полосок. Если одна полоска оборвётся, будет ли обогреватель работать? Хорошее ли это решение?|In a car’s rear window heater several thin strips are connected in parallel. If one strip breaks, does the heater still work? Is this a good solution?
+950 Вместо R₂ и R₃ поставили одно R_{23}, цепь свелась к простому последовательному соединению.|R₂ and R₃ were replaced by a single R_{23}; the circuit became a simple series one.
+951 пошагово упростите смешанную цепь|simplify a combined circuit step by step
+952 найдёте ток и напряжение на каждом резисторе|find the current and voltage for each resistor
+953 соберёте нужное сопротивление|build a required resistance
+954 R = R₁ + R₂·R₃/(R₂ + R₃).|R = R₁ + R₂·R₃/(R₂ + R₃).
+955 Работает, не греется только одна полоска. При последовательном соединении перестало бы греться всё стекло. Поэтому параллельное решение надёжнее.|It works; only one strip stays cold. In series the whole window would stop heating. So the parallel solution is more reliable.
+956 <b>Шаг 1.</b> Отметьте точками узлы, где ток разветвляется.|<b>Step 1.</b> Mark with dots the nodes where the current branches.
+957 <b>Шаг 2.</b> Замените самую «внутреннюю» группу одним сопротивлением.|<b>Step 2.</b> Replace the “innermost” group with a single resistance.
+958 <b>Шаг 3.</b> Перечертите схему и упростите ещё раз.|<b>Step 3.</b> Redraw the circuit and simplify again.
+959 Пошагово упрощаю смешанную цепь|I can simplify a combined circuit step by step
+960 Нахожу ток и напряжение на каждом резисторе|I can find the current and voltage for each resistor
+961 Собираю нужное сопротивление из данных резисторов|I can build a required resistance from given resistors
+962 плоский конденсатор|parallel-plate capacitor
+963 Устройство|Structure
+964 <b>Конденсатор</b> состоит из двух проводящих обкладок, разделённых диэлектриком. При подключении к источнику на обкладках накапливаются равные и противоположные заряды.|A <b>capacitor</b> consists of two conducting plates separated by an insulator. When it is connected to a source, equal and opposite charges build up on the plates.
+965 Отношение заряда к напряжению называют <b>электрической ёмкостью</b>. Единица – фарад (Ф) – очень велика, на практике используют мкФ, нФ и пФ. <i>q</i> и <i>U</i> меняются вместе, а <i>C</i> не меняется.|The ratio of charge to voltage is called <b>capacitance</b>. Its unit, the farad (F), is very large; in practice μF, nF and pF are used. <i>q</i> and <i>U</i> change together, while <i>C</i> does not change.
+966 От чего зависит?|What does it depend on?
+967 Ёмкость плоского конденсатора велика, если велика площадь обкладок <i>S</i>, мал зазор <i>d</i> и велика ε.|A parallel-plate capacitor has a large capacitance if the plate area <i>S</i> is large, the gap <i>d</i> is small and ε is large.
+968 Фотовспышка, радиоприёмник, клавиатура и сенсорный экран. Есть и опасность: большой конденсатор сохраняет заряд и после отключения от источника.|Camera flash, radio receiver, keyboard and touch screen. There is a danger too: a large capacitor keeps its charge even after it is disconnected from the source.
+969 Между обкладками плоского конденсатора площадью 20 см² помещена слюда толщиной 0,1 мм ({1}). a) Найдите его ёмкость. b) Какой заряд он получит при подключении к 50 В?|A sheet of mica 0.1 mm thick ({1}) is placed between the plates, each of area 20 cm², of a parallel-plate capacitor. a) Find its capacitance. b) How much charge does it take at 50 V?
+970 Конденсатор сохраняет заряд и после отключения от источника. Не вскрывайте старый телевизор или микроволновку: конденсатор внутри может нанести опасный для жизни удар.|A capacitor keeps its charge even after it is disconnected. Do not open an old TV or microwave oven: the capacitor inside can give a life-threatening shock.
+971 C = ε·ε₀·S/d; q = C·U|C = ε·ε₀·S/d; q = C·U
+972 Краевые эффекты не учтены; зазор показан увеличенным.|Edge effects are ignored; the gap is drawn enlarged.
+973 При 20 В накопилось 60 мкКл. Какова ёмкость?|60 μC was stored at 20 V. What is the capacitance?
+974 Ёмкость была 100 пФ, зазор увеличили в 2 раза. Какой стала ёмкость?|The capacitance was 100 pF and the gap was made 2 times greater. What is the new capacitance?
+975 На конденсаторе 4 мкФ заряд 0,1 мКл. Каково напряжение?|A 4 μF capacitor holds 0.1 mC. What is the voltage?
+976 Конденсаторы обычно выпускают с точностью ±10% или ±20%. Ёмкость на корпусе приблизительна.|Capacitors are usually made to an accuracy of ±10% or ±20%. The capacitance on the case is approximate.
+977 Какова наименьшая ёмкость конденсатора 100 мкФ ±10%?|What is the smallest capacitance of a 100 μF ±10% capacitor?
+978 Заряд конденсатора увеличили в 3 раза, значит, и ёмкость выросла в 3 раза.|The charge on a capacitor was made 3 times greater, so its capacitance is also 3 times greater.
+979 Неверно. Напряжение тоже вырастет в 3 раза, {1} не изменится.|Wrong. The voltage also becomes 3 times greater, and {1} does not change.
+980 Конденсатор – источник тока, такой же, как батарея|A capacitor is a current source just like a battery
+981 Он только хранит заряд и быстро его отдаёт, но не вырабатывает.|It only stores charge and releases it quickly; it does not produce it.
+982 μ (микро) означает {1}.|μ (micro) means {1}.
+983 Отключённый от источника конденсатор безопасен|A disconnected capacitor is safe
+984 На нём остаётся заряд. Приборы с большими конденсаторами вскрывает только мастер.|Charge remains on it. Only a technician may open devices with large capacitors.
+985 К конденсатору 2 мкФ приложили 50 В. Каков заряд?|50 V is applied to a 2 μF capacitor. What is its charge?
+986 У плоского конденсатора и S, и d увеличили в 2 раза. Ёмкость?|Both S and d of a parallel-plate capacitor were made 2 times greater. What happens to the capacitance?
+987 {1} входит в {2}.|{1} goes into {2}.
+988 Чему равен наклон графика <i>q–U</i>?|What does the slope of the <i>q–U</i> graph equal?
+989 ёмкости|capacitance
+990 энергии|energy
+991 сопротивлению|resistance
+992 Воздушный конденсатор 30 пФ. Что будет, если залить керосин (ε = 2,1)?|An air capacitor is 30 pF. What if kerosene (ε = 2.1) is poured in?
+993 Конденсатор отключили от источника, зазор увеличили в 2 раза. Напряжение?|A capacitor was disconnected and the gap made 2 times greater. What happens to the voltage?
+994 q сохраняется, C уменьшается в 2 раза.|q is conserved, C becomes 2 times smaller.
+995 Заряд 0,6 мКл при 300 В. Ёмкость?|A charge of 0.6 mC at 300 V. What is the capacitance?
+996 Почему в цепи постоянного тока через конденсатор не идёт постоянный ток?|Why does no steady current flow through a capacitor in a DC circuit?
+997 он очень маленький|it is very small
+998 заряд не сохраняется|charge is not conserved
+999 между обкладками диэлектрик|there is an insulator between the plates
+1000 Кратковременный ток есть только при зарядке.|There is only a brief current while it charges.
+1001 Почему залитая водой клавиатура работает с ошибками?|Why does a keyboard with spilt water make errors?
+1002 вода утяжеляет клавиатуру|the water makes the keyboard heavier
+1003 меняется цвет клавиш|the keys change colour
+1004 вода холодная|the water is cold
+1005 у воды большая ε, ёмкость меняется|water has a large ε, so the capacitance changes
+1006 ε = 81, к тому же вода проводит ток.|ε = 81, and water also conducts.
+1007 Единица ёмкости?|The unit of capacitance?
+1008 Фарад (Ф).|The farad (F).
+1009 Три способа увеличить ёмкость?|Three ways to increase capacitance?
+1010 Увеличить площадь, уменьшить зазор, поместить диэлектрик с большой ε.|Increase the area, reduce the gap, insert an insulator with a large ε.
+1011 Зачем фотовспышке конденсатор?|Why does a camera flash need a capacitor?
+1012 Он постепенно накапливает энергию и отдаёт её мгновенно.|It stores energy gradually and releases it in an instant.
+1013 Конденсатор, подключённый к 20 В, получил заряд 60 мкКл. Найдите его ёмкость.|A capacitor connected to 20 V took a charge of 60 μC. Find its capacitance.
+1014 Заряд конденсатора ёмкостью 4 мкФ равен 0,1 мКл. Каково напряжение между обкладками?|A 4 μF capacitor has a charge of 0.1 mC. What is the voltage between its plates?
+1015 Как изменится ёмкость, если заряд конденсатора увеличить в 3 раза?|How does the capacitance change if the charge on the capacitor is made 3 times greater?
+1016 Не изменится: ёмкость зависит только от устройства, а напряжение вырастет в 3 раза.|It does not: capacitance depends only on the structure; the voltage becomes 3 times greater.
+1017 Вычислите ёмкость воздушного конденсатора площадью 50 см² с зазором 2 мм. А если заполнить зазор стеклом ({1})?|Calculate the capacitance of an air capacitor with plate area 50 cm² and a gap of 2 mm. What if the gap is filled with glass ({1})?
+1018 22 пФ; со стеклом примерно 155 пФ.|22 pF; with glass about 155 pF.
+1019 Через конденсатор, включённый в цепь постоянного тока, постоянный ток не идёт. Объясните это, исходя из его устройства.|No steady current flows through a capacitor in a DC circuit. Explain this from its structure.
+1020 Между обкладками диэлектрик, заряд через него не проходит. Кратковременный ток есть только при зарядке.|There is an insulator between the plates, and charge does not pass through it. There is only a brief current while it charges.
+1021 Напряжение на конденсаторе увеличили в 2 раза. Какой ответ верен?|The voltage across a capacitor was made 2 times greater. Which answer is correct?
+1022 ёмкость увеличится в 2 раза|the capacitance becomes 2 times greater
+1023 заряд увеличится в 2 раза|the charge becomes 2 times greater
+1024 заряд не изменится|the charge does not change
+1025 ёмкость уменьшится в 2 раза|the capacitance becomes 2 times smaller
+1026 Конденсаторы|Capacitors
+1027 В плоском конденсаторе сделали следующее изменение. Ёмкость <i>увеличится, уменьшится</i> или <i>не изменится</i>?|The following change was made to a parallel-plate capacitor. Does the capacitance <i>increase, decrease</i> or <i>stay the same</i>?
+1028 обкладки сблизили|the plates were moved closer
+1029 вместо воздуха поместили стекло|air was replaced by glass
+1030 напряжение увеличили|the voltage was increased
+1031 Конденсатор заряжали при разных напряжениях.|A capacitor was charged at different voltages.
+1032 Заряд и напряжение|Charge and voltage
+1033 Постройте график зависимости <i>q</i> от <i>U</i>.|Draw a graph of <i>q</i> against <i>U</i>.
+1034 Найдите ёмкость конденсатора.|Find the capacitance of the capacitor.
+1035 На той же сетке постройте график для конденсатора ёмкостью 2,5 мкФ. Он более пологий или более крутой?|On the same grid draw the graph for a 2.5 μF capacitor. Is it flatter or steeper?
+1036 Проходит через точку (10 В; 25 мкКл), более пологий.|It passes through the point (10 V; 25 μC) and is flatter.
+1037 Зазор воздушного конденсатора площадью 100 см² равен 0,5 мм. Вычислите его ёмкость.|An air capacitor has plate area 100 cm² and a gap of 0.5 mm. Calculate its capacitance.
+1038 Площадь обкладок плоского конденсатора под клавишей 1 см². Когда клавиша не нажата, зазор 2 мм, когда нажата – 0,5 мм (воздух).|The parallel-plate capacitor under a key has a plate area of 1 cm². The gap is 2 mm when the key is up and 0.5 mm when pressed (air).
+1039 Во сколько раз изменяется ёмкость при нажатии?|By what factor does the capacitance change when pressed?
+1040 Вычислите обе ёмкости в пикофарадах.|Calculate both capacitances in picofarads.
+1041 не нажата|not pressed
+1042 нажата|pressed
+1044 {1}; при нажатии 1,77 пФ.|{1}; when pressed, 1.77 pF.
+1045 Как микросхема «узнаёт», что клавиша нажата? Почему залитая водой клавиатура может ошибаться?|How does the chip “know” that a key is pressed? Why might a keyboard with spilt water make errors?
+1046 Она чувствует рост ёмкости и подаёт сигнал. У воды большая ε (81), и она проводит ток, поэтому ёмкость меняется и без нажатия.|It senses the increase in capacitance and sends a signal. Water has a large ε (81) and conducts, so the capacitance changes even without a key press.
+1047 Конденсатор зарядили до 20 В и отключили от источника. Затем расстояние между обкладками увеличили в 2 раза.|A capacitor was charged to 20 V and disconnected. Then the distance between its plates was made 2 times greater.
+1048 Изменится ли заряд? А ёмкость?|Does the charge change? And the capacitance?
+1049 заряд|charge
+1050 ёмкость|capacitance
+1052 Заряд не изменится (ему некуда уйти), ёмкость уменьшится в 2 раза.|The charge does not change (it has nowhere to go); the capacitance becomes 2 times smaller.
+1053 Найдите новое напряжение.|Find the new voltage.
+1054 {1}, возрастёт в 2 раза: 40 В.|{1}, 2 times greater: 40 V.
+1055 Как изменится результат, если увеличить площадь обкладок S?|How does the result change if the plate area S increases?
+1056 Сенсорный экран чувствует палец, но не чувствует сухую деревянную палочку. Объясните почему и предложите решение для перчаток.|A touch screen senses a finger but not a dry wooden stick. Explain why and suggest a solution for gloves.
+1057 более пологий|flatter
+1058 более крутой|steeper
+1059 изменится|changes
+1060 вычислите ёмкость, заряд и напряжение|calculate capacitance, charge and voltage
+1061 найдёте ёмкость по графику <i>q–U</i>|find capacitance from a <i>q–U</i> graph
+1062 примените способы изменения ёмкости плоского конденсатора|use ways of changing the capacitance of a parallel-plate capacitor
+1063 C = ε·ε₀·S/d; q = C·U.|C = ε·ε₀·S/d; q = C·U.
+1064 Палец – проводник, он меняет поле и ёмкость у экрана. Дерево – диэлектрик, его влияние очень мало. В кончик перчатки вшивают проводящую нить.|A finger is a conductor and changes the field and capacitance at the screen. Wood is an insulator and has very little effect. Conducting thread is sewn into the glove tip.
+1065 При зарядке конденсатора <i>q</i> и <i>U</i> меняются вместе, а <i>C</i> не меняется. Ёмкость зависит от площади обкладок, зазора и диэлектрика.|When a capacitor charges, <i>q</i> and <i>U</i> change together while <i>C</i> does not. Capacitance depends on the plate area, the gap and the insulator.
+1066 Объясняю, как конденсатор накапливает заряд|I can explain how a capacitor stores charge
+1067 Называю способы изменения ёмкости плоского конденсатора|I can state ways of changing the capacitance of a parallel-plate capacitor
+1068 соединение конденсаторов|connecting capacitors
+1069 Площади обкладок как бы складываются, поэтому складываются и ёмкости: {1}. Напряжение на всех одинаковое, заряды складываются.|The plate areas in effect add up, so the capacitances add up: {1}. The voltage is the same for all; the charges add up.
+1070 Заряд каждого конденсатора одинаков, напряжения складываются. Общая ёмкость меньше самой малой: {1}.|Each capacitor has the same charge; the voltages add up. The total capacitance is smaller than the smallest: {1}.
+1071 Сравнение с резисторами|Comparison with resistors
+1072 Правила обратные: сопротивления складываются при последовательном соединении, ёмкости – при параллельном.|The rules are reversed: resistances add in series, capacitances add in parallel.
+1073 Что выбрать?|Which one to use?
+1074 Для большой ёмкости соединяют параллельно, чтобы выдержать большое напряжение – последовательно, так как на каждый приходится лишь часть напряжения.|Use parallel for a large capacitance, and series to withstand a high voltage, because each then gets only part of the voltage.
+1075 Конденсаторы 3 мкФ и 6 мкФ подключили к источнику 12 В сначала параллельно, затем последовательно. Найдите общую ёмкость и общий заряд в обоих случаях.|Capacitors of 3 μF and 6 μF were connected to a 12 V source first in parallel, then in series. Find the total capacitance and total charge in both cases.
+1076 Дано: {1}, {2}, {3}.|Given: {1}, {2}, {3}.
+1077 Параллельно: {1}; {2}.|Parallel: {1}; {2}.
+1078 Последовательно:|Series:
+1079 при параллельном соединении 9 мкФ и 108 мкКл, при последовательном 2 мкФ и 24 мкКл. Если нужен большой заряд, лучше параллельное.|in parallel 9 μF and 108 μC, in series 2 μF and 24 μC. If a large charge is needed, parallel is better.
+1080 Не путайте с резисторами, правила обратные: просто складываются сопротивления при <i>последовательном</i> соединении, а ёмкости – при <i>параллельном</i>.|Do not confuse them with resistors; the rules are reversed: resistances simply add in <i>series</i>, capacitances in <i>parallel</i>.
+1081 Конденсаторы идеальные, без начального заряда.|The capacitors are ideal with no initial charge.
+1082 2, 3 и 5 мкФ параллельно. Общая ёмкость?|2, 3 and 5 μF in parallel. Total capacitance?
+1083 Два конденсатора по 6 мкФ последовательно. Общая ёмкость?|Two 6 μF capacitors in series. Total capacitance?
+1084 4 мкФ и 12 мкФ последовательно, параллельно им 5 мкФ. Общая ёмкость?|4 μF and 12 μF in series, with 5 μF in parallel. Total capacitance?
+1085 Если обе ёмкости заданы с точностью ±10%, погрешность суммы при параллельном соединении тоже около ±10%.|If both capacitances are accurate to ±10%, their parallel sum also has an uncertainty of about ±10%.
+1086 Два конденсатора 100 мкФ ±10% параллельно. Какова наибольшая общая ёмкость?|Two 100 μF ±10% capacitors in parallel. What is the greatest total capacitance?
+1087 При последовательном соединении ёмкости складываются, как у резисторов: 6 + 6 = 12 мкФ.|In series, capacitances add up like resistors: 6 + 6 = 12 μF.
+1088 Неверно. При последовательном соединении 3 мкФ, при параллельном 12 мкФ. Быстрая проверка: последовательный результат должен быть меньше самой малой ёмкости.|Wrong. In series it is 3 μF, in parallel 12 μF. Quick check: the series result must be smaller than the smallest capacitance.
+1089 Правило для резисторов подходит и конденсаторам|The resistor rule also fits capacitors
+1090 Правила обратные: ёмкости складываются при параллельном соединении.|The rules are reversed: capacitances add in parallel.
+1091 При последовательном соединении заряды складываются|In series the charges add up
+1092 Заряд у всех одинаков, складываются напряжения.|The charge is the same for all; the voltages add up.
+1093 В конце расчёта ответом будет {1}|At the end of the calculation the answer is {1}
+1094 В конце берут обратную величину: если {1}, то {2}.|At the end take the reciprocal: if {1}, then {2}.
+1095 10, 15 и 30 мкФ последовательно. Общая ёмкость?|10, 15 and 30 μF in series. Total capacitance?
+1096 Что одинаково при параллельном соединении конденсаторов?|What is the same when capacitors are in parallel?
+1097 Они подключены к двум общим узлам.|They are connected to two common nodes.
+1098 Последовательно 3 мкФ и 6 мкФ, общий заряд 12 мкКл. Напряжение на 3 мкФ?|3 μF and 6 μF in series, total charge 12 μC. Voltage across the 3 μF?
+1099 Как соединить конденсаторы на 10 В, чтобы они выдержали 20 В?|How should 10 V capacitors be connected to withstand 20 V?
+1100 соединить нельзя|it cannot be done
+1101 по два последовательно|two in series
+1102 по одному|one at a time
+1103 На каждый придётся 10 В.|Each gets 10 V.
+1104 Как получить 9 мкФ из конденсаторов по 6 мкФ?|How do we get 9 μF from 6 μF capacitors?
+1105 два последовательно, параллельно им один|two in series, one in parallel with them
+1106 все три параллельно|all three in parallel
+1107 все три последовательно|all three in series
+1108 два параллельно|two in parallel
+1109 Параллельно 2 мкФ и 8 мкФ, 10 В. Общий заряд?|2 μF and 8 μF in parallel, 10 V. Total charge?
+1110 Ёмкость <i>n</i> одинаковых конденсаторов, соединённых последовательно?|The capacitance of <i>n</i> identical capacitors in series?
+1111 Обратные величины складываются <i>n</i> раз.|The reciprocals are added <i>n</i> times.
+1112 Какой результат сразу видно, что ошибочен?|Which result is clearly wrong at a glance?
+1113 4 и 6 мкФ последовательно: 5 мкФ|4 and 6 μF in series: 5 μF
+1114 4 и 4 мкФ последовательно: 2 мкФ|4 and 4 μF in series: 2 μF
+1115 3 и 6 мкФ последовательно: 2 мкФ|3 and 6 μF in series: 2 μF
+1116 4 и 6 мкФ параллельно: 10 мкФ|4 and 6 μF in parallel: 10 μF
+1117 Последовательный результат должен быть меньше 4 мкФ.|The series result must be less than 4 μF.
+1118 Как соединить, чтобы увеличить ёмкость?|How do we connect them to increase capacitance?
+1119 В чём отличие от правила для резисторов?|How does it differ from the rule for resistors?
+1120 Правила сложения поменялись местами.|The addition rules are swapped.
+1121 Три конденсатора 2 мкФ, 3 мкФ и 5 мкФ параллельно подключены к 10 В. Найдите общую ёмкость и заряд каждого.|Three capacitors, 2 μF, 3 μF and 5 μF, are connected in parallel to 10 V. Find the total capacitance and the charge of each.
+1122 общая ёмкость|total capacitance
+1124 Какова общая ёмкость конденсаторов 10 мкФ, 15 мкФ и 30 мкФ, соединённых последовательно?|What is the total capacitance of 10 μF, 15 μF and 30 μF capacitors in series?
+1125 Во сколько раз ёмкость двух одинаковых конденсаторов при параллельном соединении больше, чем при последовательном?|How many times greater is the capacitance of two identical capacitors in parallel than in series?
+1126 В 4 раза ({1} и {2}).|4 times ({1} and {2}).
+1127 Конденсаторы 4 мкФ и 12 мкФ соединены последовательно, параллельно им – конденсатор 5 мкФ. Найдите общую ёмкость.|Capacitors of 4 μF and 12 μF are in series, with a 5 μF capacitor in parallel with them. Find the total capacitance.
+1128 Два конденсатора по 6 мкФ соединили параллельно. Какова общая ёмкость?|Two 6 μF capacitors are in parallel. What is the total capacitance?
+1129 Выберите верное слово и подчеркните его.|Choose the correct word and underline it.
+1130 При параллельном соединении общая ёмкость (<i>растёт / уменьшается</i>), так как увеличивается (<i>площадь / зазор</i>) обкладок.|In parallel the total capacitance (<i>increases / decreases</i>) because the (<i>area / gap</i>) of the plates becomes greater.
+1131 При последовательном соединении общая ёмкость (<i>больше / меньше</i>) самой малой ёмкости.|In series the total capacitance is (<i>greater / smaller</i>) than the smallest capacitance.
+1132 общая ёмкость при параллельном соединении|total capacitance in parallel
+1133 величина, которая растёт|quantity that increases
+1134 при последовательном относительно самой малой ёмкости|in series, compared with the smallest capacitance
+1136 растёт, площадь; меньше.|increases, area; smaller.
+1137 Есть два конденсатора по 6 мкФ. Запишите общую ёмкость: при параллельном соединении ……, при последовательном …….|There are two 6 μF capacitors. Write the total capacitance: in parallel ……, in series …….
+1138 Найдите общую ёмкость батарей на рис. 2.10. Ёмкости даны в микрофарадах.|Find the total capacitance of the banks in Fig. 2.10. Capacitances are in microfarads.
+1139 Батареи конденсаторов|Capacitor banks
+1140 К батарее D приложено напряжение 12 В.|A voltage of 12 V is applied to bank D.
+1141 Найдите общий заряд.|Find the total charge.
+1142 Найдите напряжение на конденсаторе 18 мкФ и на параллельной группе.|Find the voltage across the 18 μF capacitor and across the parallel group.
+1143 Найдите заряды конденсаторов 3 мкФ и 6 мкФ и проверьте их сумму.|Find the charges of the 3 μF and 6 μF capacitors and check their sum.
+1144 24 мкКл и 48 мкКл; сумма 72 мкКл.|24 μC and 48 μC; the sum is 72 μC.
+1145 На складе есть только конденсаторы 6 мкФ, 10 В («10 В» – наибольшее допустимое напряжение).|Only 6 μF, 10 V capacitors are in stock (“10 V” is the highest voltage they withstand).
+1146 Начертите схему батареи с общей ёмкостью 9 мкФ.|Draw a bank with a total capacitance of 9 μF.
+1147 Два последовательно (3 мкФ), параллельно им один: 9 мкФ.|Two in series (3 μF), one in parallel with them: 9 μF.
+1148 Устройству нужна ёмкость 6 мкФ, выдерживающая 20 В. Сколько конденсаторов нужно самое меньшее и как их соединить? Начертите схему и объясните.|A device needs 6 μF that withstands 20 V. What is the smallest number of capacitors and how are they connected? Draw the circuit and explain.
+1149 Четыре: две ветви по два последовательно (каждая 3 мкФ, выдерживает 20 В) соединяют параллельно: 6 мкФ.|Four: two branches of two in series (each 3 μF, withstands 20 V) are connected in parallel: 6 μF.
+1150 Задание из учебника: скрытая цепь|Textbook task: the hidden circuit
+1151 Играйте в паре. Первый ученик придумывает схему из 3 резисторов (каждый – целое число от 1 до 10 Ом) и, не показывая её, называет общее сопротивление. Второй, задав не более 6 вопросов с ответом «да» или «нет», угадывает схему. Затем поменяйтесь ролями. Расскажите классу, какой вопрос оказался самым полезным.|Play in pairs. The first student invents a circuit of 3 resistors (each a whole number from 1 to 10 Ω) and states its total resistance without showing it. The second finds the circuit by asking at most 6 yes-or-no questions. Then swap. Tell the class which question was the most useful.
+1152 Как изменится результат, если увеличить C₂?|How does the result change if C₂ increases?
+1153 C₂, мкФ|C₂, μF
+1154 В усилителе колонки сгорел конденсатор 100 мкФ, 16 В. В магазине есть только 200 мкФ, 10 В. Можно ли их использовать?|A 100 μF, 16 V capacitor in a speaker amplifier burnt out. The shop has only 200 μF, 10 V ones. Can they be used?
+1155 площадь|area
+1156 зазор|gap
+1157 вычислите ёмкость батареи конденсаторов|calculate the capacitance of a capacitor bank
+1158 найдёте заряд и напряжение на каждом конденсаторе|find the charge and voltage of each capacitor
+1159 соберёте батарею по заданному требованию|build a bank to a given requirement
+1160 Можно соединить два последовательно: ёмкость 100 мкФ, допустимое напряжение до 20 В. Один ставить нельзя, 16 В выведут его из строя. Замену выполняет мастер.|Two can be connected in series: the capacitance is 100 μF and they withstand up to 20 V. One alone will not do; 16 V would destroy it. A technician does the replacement.
+1161 Правила обратны правилам для резисторов: ёмкости складываются при <i>параллельном</i> соединении конденсаторов.|The rules are the reverse of those for resistors: capacitances add when capacitors are in <i>parallel</i>.
+1162 Проверьте схему соседа: верна ли общая ёмкость? Не приходится ли на какой-нибудь конденсатор больше 10 В? Если нашли ошибку, не говорите ответ, а задайте наводящий вопрос.|Check your partner’s circuit: is the total capacitance right? Does each capacitor get no more than 10 V? If you find a mistake, do not give the answer; ask a guiding question.
+1163 Вычисляю ёмкость при параллельном и последовательном соединении конденсаторов|I can calculate the capacitance of capacitors in parallel and in series
+1164 Нахожу заряд и напряжение на каждом конденсаторе|I can find the charge and voltage of each capacitor
+1165 Собираю батарею по требованию|I can build a bank to a requirement
+1166 Контрольная по главе 2|Chapter 2 test

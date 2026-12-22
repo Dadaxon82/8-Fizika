@@ -1,0 +1,470 @@
+1 температура и сопротивление металла|temperature and resistance of metals
+2 Внутри металла|Inside a metal
+3 Атомы металла образуют кристаллическую решётку. Каждый атом теряет внешний электрон и становится положительным ионом. Эти электроны свободно движутся по всему металлу.|Metal atoms form a crystal lattice. Each atom loses an outer electron and becomes a positive ion. These electrons move freely through the whole metal.
+4 В металле ионы колеблются, а электроны упорядоченно смещаются.|In a metal the ions vibrate and the electrons drift in an orderly way.
+5 Опыт Рикке|Riecke’s experiment
+6 В 1901 году через сложенные друг на друга медный и алюминиевый цилиндры почти год пропускали ток. Массы цилиндров не изменились. Значит, ток переносят не ионы, а <i>электроны</i>, одинаковые во всех металлах.|In 1901 a current was passed for almost a year through copper and aluminium cylinders stacked together. The masses of the cylinders did not change. So the current is carried not by ions but by <i>electrons</i>, which are the same in all metals.
+7 Температура и сопротивление|Temperature and resistance
+8 В нагретом металле ионы колеблются сильнее и электроны чаще сталкиваются с ними. Поэтому сопротивление металла растёт с температурой.|In a hot metal the ions vibrate more strongly and electrons hit them more often. So the resistance of a metal rises with temperature.
+9 Сверхпроводимость|Superconductivity
+10 При очень низкой температуре сопротивление некоторых металлов внезапно падает до нуля. Это используют в мощных катушках аппаратов МРТ.|At very low temperatures the resistance of some metals suddenly drops to zero. This is used in the powerful coils of MRI scanners.
+11 Через металлический провод за 1 с проходит {1} электронов. Какова сила тока? Заряд электрона {2}.|{1} electrons pass through a metal wire in 1 s. What is the current? The charge of an electron is {2}.
+12 Электроны движутся от отрицательного полюса источника к положительному. А направлением тока принято движение положительного заряда, то есть <i>от плюса к минусу</i>. Они противоположны! Это соглашение возникло до открытия электрона и действует до сих пор.|Electrons move from the negative terminal of the source to the positive one. The direction of current is taken as the motion of positive charge, that is <i>from plus to minus</i>. They are opposite! This convention arose before the electron was discovered and is still used.
+13 R = R₀·(1 + α·T); I = U/R|R = R₀·(1 + α·T); I = U/R
+14 Линейная зависимость в этом интервале температур приближённая; колебания ионов увеличены.|The linear relation is approximate over this temperature range; the ion vibrations are exaggerated.
+15 Сопротивление холодной нити 40 Ом, горящей 484 Ом. Во сколько раз оно выросло?|The cold resistance of a filament is 40 Ω and 484 Ω when lit. How many times did it rise?
+16 При 12 В сопротивление упало с 10 Ом до 8 Ом. Каким стал ток?|At 12 V the resistance fell from 10 Ω to 8 Ω. What did the current become?
+17 Через сечение за 1 с проходит {1} электронов. Какова сила тока?|{1} electrons pass through the cross-section in 1 s. What is the current?
+18 Во время измерения сам ток нагревает провод. Поэтому ключ замыкают ненадолго и берут малый ток.|During the measurement the current itself heats the wire. So the switch is closed briefly and a small current is used.
+19 Для холодного провода получили 5,0 Ом, а при долгом включении 5,2 Ом. Сколько процентов составляет разница?|A cold wire gave 5.0 Ω, and after being on for a long time 5.2 Ω. What is the difference in percent?
+20 При прохождении тока атомы меди перемещаются вдоль провода, поэтому провод истончается с одного конца.|When current flows, copper atoms move along the wire, so the wire gets thinner at one end.
+21 Опыт Рикке показал обратное: масса не меняется, ток переносят электроны.|Riecke’s experiment showed the opposite: the mass does not change; electrons carry the current.
+22 В металле ток переносят ионы|Ions carry the current in a metal
+23 Ионы колеблются на месте, ток переносят свободные электроны.|The ions vibrate in place; free electrons carry the current.
+24 Металл заряжен отрицательно, потому что в нём много электронов|A metal is negatively charged because it has many electrons
+25 Ионы положительны, и в целом металл нейтрален.|The ions are positive, so the metal as a whole is neutral.
+26 Сверхпроводник – это просто очень хорошая медь|A superconductor is just very good copper
+27 Это особое состояние: ниже критической температуры сопротивление падает точно до нуля.|This is a special state: below the critical temperature the resistance drops to exactly zero.
+28 Откуда в металле берутся свободные электроны?|Where do the free electrons in a metal come from?
+29 из внешних электронов атомов|the outer electrons of the atoms
+30 из батареи|the battery
+31 из воздуха|the air
+32 из распада ионов|the decay of ions
+33 Атомы превращаются в положительные ионы.|The atoms become positive ions.
+34 Какой вывод следовал бы, если бы в опыте Рикке масса изменилась?|What would follow if the mass had changed in Riecke’s experiment?
+35 ток не проходил|no current flowed
+36 цилиндры нейтральны|the cylinders are neutral
+37 ток переносят ионы|ions carry the current
+38 ток переносят электроны|electrons carry the current
+39 Ионы перешли бы из одного металла в другой.|Ions would have moved from one metal to the other.
+40 Какой график подходит металлу?|Which graph fits a metal?
+41 R не меняется|R does not change
+42 с ростом температуры R уменьшается|R falls as temperature rises
+43 с ростом температуры R увеличивается|R rises as temperature rises
+44 R всегда нуль|R is always zero
+45 Колебания ионов усиливаются.|The ions vibrate more strongly.
+46 Ток в цепи 0,32 А. Сколько электронов проходит за 1 с?|The current in a circuit is 0.32 A. How many electrons pass in 1 s?
+47 Как меняется ток лампочки сразу после включения?|How does a bulb’s current change just after switching on?
+48 сначала мал, затем растёт|small at first, then rises
+49 становится нулевым|becomes zero
+50 сначала велик, затем уменьшается|large at first, then falls
+51 Нить нагревается, её сопротивление растёт.|The filament heats up and its resistance rises.
+52 Куда смещаются электроны вне источника?|Which way do electrons drift outside the source?
+53 от «+» к «–»|from “+” to “–”
+54 от «–» к «+»|from “–” to “+”
+55 никуда|nowhere
+56 перпендикулярно проводу|perpendicular to the wire
+57 А направление тока – от «+» к «–».|The direction of current is from “+” to “–”.
+58 Почему ток в сверхпроводящем кольце сохраняется долго?|Why does a current in a superconducting ring last so long?
+59 батарея мощная|the battery is strong
+60 нет воздуха|there is no air
+61 провод толстый|the wire is thick
+62 сопротивление равно нулю, энергия не уходит в тепло|the resistance is zero, so no energy is lost as heat
+63 Если металлический провод растянуть и разрезать, в какой части не останется электронов?|If a metal wire is stretched and cut, which side has no electrons left?
+64 в длинном куске|the long piece
+65 так не бывает, оба куска нейтральны|this does not happen; both pieces are neutral
+66 в левой части|the left side
+67 в правой части|the right side
+68 Электроны и ионы распределены по всему объёму равномерно.|Electrons and ions are spread evenly through the whole volume.
+69 Носитель тока в металле?|Current carrier in a metal?
+70 Свободный электрон.|Free electron.
+71 Что с сопротивлением металла при росте температуры?|As temperature rises, the resistance of a metal…?
+72 Растёт.|Increases.
+73 Кто открыл сверхпроводимость?|Who discovered superconductivity?
+74 Хейке Камерлинг-Оннес, 1911 год.|Heike Kamerlingh Onnes, 1911.
+75 Какой вывод сделали бы, если бы в опыте Рикке металлы цилиндров проникли друг в друга?|What would have been concluded if the metals of the cylinders had passed into each other in Riecke’s experiment?
+76 Сделали бы вывод, что ток переносят ионы металла.|That the current is carried by metal ions.
+77 Почему лампочка чаще всего перегорает именно в момент включения? Указание: подумайте о сопротивлении холодной нити.|Why does a bulb usually burn out just when it is switched on? Hint: think about the resistance of the cold filament.
+78 Сопротивление холодной нити мало, при включении ток в несколько раз больше рабочего. Тонкое место нити резко нагревается и рвётся.|The cold filament has a low resistance, so at switch-on the current is several times the working value. The thin spot of the filament heats sharply and breaks.
+79 Сколько электронов проходит через сечение провода за 1 минуту при токе 2 А?|How many electrons pass through the wire’s cross-section in 1 minute at a current of 2 A?
+80 Почему сопротивление металлического провода растёт при нагревании?|Why does the resistance of a metal wire rise when heated?
+81 число электронов уменьшается|the number of electrons falls
+82 ионы колеблются сильнее|the ions vibrate more strongly
+83 провод укорачивается|the wire gets shorter
+84 ионы начинают перемещаться|the ions start to move along
+85 Какие частицы переносят ток в металле?|Which particles carry the current in a metal?
+86 свободные электроны|free electrons
+87 положительные ионы|positive ions
+88 отрицательные ионы|negative ions
+89 протоны|protons
+90 В кристаллической решётке металла расположены …… ионы, между ними движутся …… электроны.|The crystal lattice of a metal holds …… ions, and …… electrons move between them.
+91 ионы|ions
+92 электроны|electrons
+93 ионы, электроны|ions, electrons
+94 положительные, свободные|positive, free
+95 С ростом температуры сопротивление металла ……, потому что ионы сильнее …….|As temperature rises, the resistance of a metal ……, because the ions …… more strongly.
+96 сопротивление, ионы|resistance, ions
+97 растёт, колеблются.|rises, vibrate.
+98 На рис. 4.1 показан кусок металлического провода. Отдельными стрелками изобразите направление смещения электронов и направление тока и подпишите их.|Fig. 4.1 shows a piece of metal wire. Draw and label separate arrows for the drift of the electrons and the direction of the current.
+99 Провод, подключённый к источнику|Wire connected to a source
+100 Ток слева направо (от «+» к «–»), электроны справа налево.|Current from left to right (from “+” to “–”), electrons from right to left.
+101 По проводу идёт ток 0,32 А.|A current of 0.32 A flows in a wire.
+102 Сколько электронов проходит через его сечение за 1 с?|How many electrons pass through its cross-section in 1 s?
+103 Изменится ли масса провода через 2 часа? Ответьте, опираясь на опыт Рикке.|Does the mass of the wire change after 2 hours? Answer using Riecke’s experiment.
+104 Не изменится: ток переносят электроны, ионы не перемещаются; сколько электронов вошло в провод, столько и вышло.|It does not: electrons carry the current and ions do not move along; as many electrons leave the wire as enter it.
+105 Сопротивление металлического провода измерили при разных температурах.|The resistance of a metal wire was measured at different temperatures.
+106 Постройте график (вертикальная ось начинается с 40 Ом).|Draw a graph (the vertical axis starts at 40 Ω).
+107 На сколько растёт сопротивление при повышении температуры на 1 °C? …… Ом|By how much does the resistance rise for each 1 °C? …… Ω
+108 Когда провод поместили в печь, его сопротивление стало 72 Ом. Найдите температуру печи. Какое предположение вы сделали?|When the wire was put in an oven, its resistance became 72 Ω. Find the oven temperature. What assumption did you make?
+109 {1}. Предположение: зависимость остаётся линейной и выше 80 °C.|{1}. Assumption: the relation stays linear above 80 °C too.
+110 Сопротивление лампы «220 В, 60 Вт» в холодном состоянии 60 Ом.|The cold resistance of a “220 V, 60 W” lamp is 60 Ω.
+111 Найдите сопротивление горящей лампы.|Find the resistance of the lamp when lit.
+112 Вычислите силу тока в момент включения и при установившемся горении.|Calculate the current at the moment of switching on and in steady operation.
+113 в момент включения|at switch-on
+114 при установившемся горении|in steady operation
+115 в момент включения, при установившемся горении|at switch-on, in steady operation
+116 {1} и {2}.|{1} and {2}.
+117 Почему лампа чаще перегорает именно при включении? Используйте свой расчёт.|Why does a lamp often burn out just when switched on? Use your calculation.
+118 В первый момент ток более чем в 13 раз больше; тонкое место нити резко нагревается и рвётся.|At first the current is more than 13 times larger; the thin spot of the filament heats sharply and breaks.
+119 Сопротивление сверхпроводника равно нулю. Какую пользу дал бы кабель из такого провода при передаче энергии? Почему такие кабели ещё не распространены?|The resistance of a superconductor is zero. How would a cable made of it help in transmitting energy? Why are such cables not yet common?
+120 {1} равно нулю, энергия в проводах не теряется. Кабель нужно охлаждать до очень низкой температуры, это дорого и требует энергии.|{1} is zero, so no energy is lost in the wires. The cable must be cooled to a very low temperature, which is costly and takes energy.
+121 Как изменится результат при повышении температуры?|How does the result change as temperature rises?
+122 Жарким летом потери энергии в линии передачи больше, чем зимой. Объясните причину и предложите одну меру.|In hot summers a transmission line loses more energy than in winter. Explain why and suggest one measure.
+123 покажете частицы, переносящие ток в металле, и их направление|show the particles that carry current in a metal and their direction
+124 построите график зависимости сопротивления от температуры|draw a graph of resistance against temperature
+125 оцените ток в момент включения лампочки|estimate the current when a bulb is switched on
+126 R = R₀·(1 + α·T); I = U/R.|R = R₀·(1 + α·T); I = U/R.
+127 Провода нагреваются, их сопротивление растёт, растёт и {1}. Летом кондиционеры увеличивают и ток. Мера: передавать при более высоком напряжении или взять провод большего сечения.|The wires heat up and their resistance rises, so {1} rises too. In summer air conditioners also increase the current. Measure: transmit at a higher voltage or use wire with a larger cross-section.
+128 Направлением тока принято направление от «+» к «–». В металле электроны смещаются в <i>противоположную</i> сторону.|The direction of current is taken from “+” to “–”. In a metal electrons drift the <i>opposite</i> way.
+129 Объясняю, что ток в металле переносят свободные электроны|I can explain that free electrons carry the current in a metal
+130 Объясняю, почему сопротивление меняется с температурой|I can say how and why resistance changes with temperature
+131 ток в растворе|current in a solution
+132 Что происходит при растворении?|What happens on dissolving?
+133 Поваренная соль в воде распадается на ионы Na⁺ и Cl⁻. Это <b>диссоциация</b>. А молекулы сахара остаются целыми, ионы не образуются.|Table salt splits into Na⁺ and Cl⁻ ions in water. This is <b>dissociation</b>. Sugar molecules stay whole and no ions form.
+134 Движение ионов в растворе поваренной соли.|Movement of ions in a salt solution.
+135 Вещество, раствор или расплав которого проводит ток, называется <b>электролитом</b>: соли, кислоты, щёлочи.|A substance whose solution or melt conducts is called an <b>electrolyte</b>: salts, acids, alkalis.
+136 Анод и катод|Anode and cathode
+137 <b>Анод</b> – положительный, <b>катод</b> – отрицательный электрод. Положительные ионы идут к катоду, отрицательные к аноду. Вместе с током переносится и вещество.|The <b>anode</b> is the positive electrode, the <b>cathode</b> the negative one. Positive ions go to the cathode and negative ions to the anode. Matter moves along with the current.
+138 При нагревании электролита ионов становится больше, они движутся быстрее, сопротивление уменьшается. В металле наоборот.|When an electrolyte is heated, there are more ions and they move faster, so the resistance falls. In a metal it is the opposite.
+139 Формула сопротивления раствора подобрана для этой модели и не является результатом измерений.|The solution resistance formula was chosen for this model and is not a measured result.
+140 Через солевой раствор при 6 В прошёл ток 0,3 А. Каково сопротивление раствора?|At 6 V a current of 0.3 A passed through a salt solution. What is the resistance of the solution?
+141 Через раствор 2 минуты шёл ток 0,25 А. Какой заряд перенесён всего?|A current of 0.25 A flowed through a solution for 2 minutes. What total charge was carried?
+142 Сопротивление раствора 25 Ом. Сколько миллиампер ток при 5 В?|The resistance of a solution is 25 Ω. How many milliamperes is the current at 5 V?
+143 Если меняются расстояние между электродами и глубина погружения, меняется и сопротивление. Сравнивая растворы, сохраняйте их одинаковыми.|If the electrode spacing or depth changes, so does the resistance. Keep them the same when comparing solutions.
+144 Три измерения дали 0,29; 0,31 и 0,30 А. Найдите среднее.|Three measurements gave 0.29, 0.31 and 0.30 A. Find the mean.
+145 Сухие кристаллы поваренной соли тоже проводят ток, ведь в них есть ионы.|Dry salt crystals also conduct, because they contain ions.
+146 В сухом кристалле ионы прочно закреплены и не могут смещаться. Они освобождаются при растворении в воде или плавлении.|In a dry crystal the ions are held firmly and cannot move. They become free when the salt dissolves in water or melts.
+147 Анод отрицательный, катод положительный|The anode is negative and the cathode positive
+148 Наоборот: анод «+», катод «–».|The other way round: anode “+”, cathode “–”.
+149 В жидкости ток переносят электроны|Electrons carry the current in a liquid
+150 В электролите ток переносят ионы обоих знаков.|In an electrolyte ions of both signs carry the current.
+151 Диссоциация происходит только при включении тока|Dissociation happens only when the current is on
+152 Соль распадается уже при растворении в воде, ток лишь приводит ионы в движение.|Salt splits as it dissolves in water; the current only moves the ions.
+153 Что из этого не электролит?|Which is not an electrolyte?
+154 раствор серной кислоты|sulfuric acid solution
+155 раствор сахара|sugar solution
+156 раствор поваренной соли|table salt solution
+157 уксус|vinegar
+158 Сахар не распадается на ионы.|Sugar does not split into ions.
+159 В какую сторону движется ион Na⁺?|Which way does an Na⁺ ion move?
+160 стоит на месте|it stays in place
+161 к аноду|to the anode
+162 к катоду|to the cathode
+163 Катод отрицательный.|The cathode is negative.
+164 Электролит нагрели. Его сопротивление?|An electrolyte was heated. Its resistance?
+165 уменьшилось|decreased
+166 упало до нуля|fell to zero
+167 Ионов больше, и они движутся быстрее.|There are more ions and they move faster.
+168 Главное отличие металла и электролита?|The main difference between a metal and an electrolyte?
+169 в электролите нет заряда|an electrolyte has no charge
+170 в металле смещаются ионы|ions drift in a metal
+171 в электролите вместе с током переносится вещество|in an electrolyte matter moves with the current
+172 Ионы – это само вещество.|The ions are the substance itself.
+173 В растворе уменьшили расстояние между электродами. Ток?|The electrode spacing in a solution was reduced. The current?
+174 Путь тока короче, сопротивление меньше.|The current path is shorter, so the resistance is lower.
+175 Почему дистиллированная вода плохо проводит ток?|Why does distilled water conduct poorly?
+176 она прозрачная|it is transparent
+177 она холодная|it is cold
+178 в ней очень мало ионов|it has very few ions
+179 она тяжёлая|it is heavy
+180 Не хватает носителей тока.|There are too few charge carriers.
+181 Какой ион идёт к катоду в растворе CuSO₄?|Which ion goes to the cathode in CuSO₄ solution?
+182 Cl⁻|Cl⁻
+183 электрон|electron
+184 Cu²⁺|Cu²⁺
+185 SO₄²⁻|SO₄²⁻
+186 Положительный ион.|The positive ion.
+187 Влажная почва проводит ток лучше сухой. Причина?|Damp soil conducts better than dry soil. Why?
+188 растворённые в воде соли дают ионы|salts dissolved in water give ions
+189 вода – металл|water is a metal
+190 почва тёплая|the soil is warm
+191 много воздуха|there is a lot of air
+192 Поэтому заземление опускают до влажного слоя.|That is why an earth connection goes down to the damp layer.
+193 Три примера электролита?|Three examples of electrolytes?
+194 Раствор поваренной соли, уксус, аккумуляторная кислота.|Salt solution, vinegar, battery acid.
+195 Какие ионы идут к катоду?|Which ions go to the cathode?
+196 Положительные ионы (катионы).|Positive ions (cations).
+197 Почему раствор сахара не проводит ток?|Why does sugar solution not conduct?
+198 Молекулы не распадаются на ионы.|Its molecules do not split into ions.
+199 Почему дистиллированная вода почти не проводит ток, а водопроводная проводит?|Why does distilled water hardly conduct while tap water does?
+200 В дистиллированной воде почти нет ионов. В водопроводной ионы дают растворённые соли.|Distilled water has almost no ions. Dissolved salts in tap water provide ions.
+201 Почему особенно опасно касаться розетки мокрой рукой? Используйте в ответе слово «ион».|Why is it especially dangerous to touch a socket with a wet hand? Use the word “ion” in your answer.
+202 В поте и воде на коже есть ионы солей, они переносят ток. Сопротивление мокрой кожи уменьшается, через тело проходит большой ток.|Sweat and water on the skin contain salt ions, which carry current. The resistance of wet skin falls and a large current passes through the body.
+203 Какие ионы есть в растворе CuCl₂? К какому электроду они идут?|Which ions are in CuCl₂ solution? Which electrode does each go to?
+204 Cu²⁺, Cl⁻|Cu²⁺, Cl⁻
+205 Ионы Cu²⁺ идут к катоду, ионы Cl⁻ – к аноду.|Cu²⁺ ions go to the cathode, Cl⁻ ions to the anode.
+206 Какие частицы переносят ток в электролите?|Which particles carry the current in an electrolyte?
+207 только электроны|only electrons
+208 только положительные ионы|only positive ions
+209 положительные и отрицательные ионы|positive and negative ions
+210 нейтральные молекулы|neutral molecules
+211 В двух стаканах неизвестные растворы: в одном сахара, в другом поваренной соли.|Two beakers hold unknown solutions: one of sugar, one of table salt.
+212 Опишите опыт, который различит их без пробы на вкус.|Describe an experiment that tells them apart without tasting.
+213 Последовательно соединить батарею, светодиод и два электрода и по очереди опускать электроды в растворы, промывая их между опытами.|Connect a battery, an LED and two electrodes in series and dip the electrodes into each solution in turn, rinsing them in between.
+214 Объясните ожидаемый результат с помощью ионов.|Explain the expected result using ions.
+215 В солевом растворе светодиод загорится: есть ионы Na⁺ и Cl⁻. Сахар не распадается на ионы, светодиод не горит.|In the salt solution the LED lights: there are Na⁺ and Cl⁻ ions. Sugar does not split into ions, so the LED stays off.
+216 Ионы солей|Ions of salts
+217 Соль|Salt
+218 Ион, идущий к катоду|Ion going to the cathode
+219 Ион, идущий к аноду|Ion going to the anode
+220 NaCl|NaCl
+221 Na⁺|Na⁺
+222 CuSO₄|CuSO₄
+223 AgNO₃|AgNO₃
+224 CuCl₂|CuCl₂
+225 CuSO₄, к катоду|CuSO₄, to the cathode
+226 AgNO₃, к катоду|AgNO₃, to the cathode
+227 CuCl₂, к аноду|CuCl₂, to the anode
+228 CuSO₄, к катоду, AgNO₃, к катоду, CuCl₂, к аноду|CuSO₄, to the cathode, AgNO₃, to the cathode, CuCl₂, to the anode
+229 CuSO₄: Cu²⁺, SO₄²⁻. AgNO₃: Ag⁺, NO₃⁻. CuCl₂: Cu²⁺, Cl⁻.|CuSO₄: Cu²⁺, SO₄²⁻. AgNO₃: Ag⁺, NO₃⁻. CuCl₂: Cu²⁺, Cl⁻.
+230 На рис. 4.2 показан сосуд с электролитом.|Fig. 4.2 shows a vessel with an electrolyte.
+231 Ионы в растворе|Ions in a solution
+232 Подпишите на рисунке анод и катод.|Label the anode and the cathode in the figure.
+233 левый|the left one
+234 правый|the right one
+235 левый, правый|the left one, the right one
+236 Левый (подключённый к «+») – анод, правый – катод.|The left one (connected to “+”) is the anode, the right one the cathode.
+237 Стрелками покажите направление движения каждого иона.|Show the direction of motion of each ion with arrows.
+238 Положительные ионы вправо (к катоду), отрицательные влево (к аноду).|Positive ions to the right (to the cathode), negative ions to the left (to the anode).
+239 Что покажет амперметр, если вместо соли в раствор положить сахар? Почему?|What does the ammeter show if sugar is put in instead of salt? Why?
+240 Почти нуль: сахар не распадается на ионы, носителей тока нет.|Almost zero: sugar does not split into ions, so there are no charge carriers.
+241 В 200 г воды понемногу добавляли соль и измеряли силу тока (напряжение не менялось).|Salt was added little by little to 200 g of water and the current was measured (the voltage did not change).
+242 Количество соли и ток|Amount of salt and current
+243 Соль, г|Salt, g
+244 Опишите зависимость одним предложением и объясните причину с помощью ионов.|Describe the relation in one sentence and explain it using ions.
+245 Чем больше соли, тем больше ток, потому что растёт число ионов – носителей тока; каждый раз прирост немного меньше.|The more salt, the larger the current, because there are more ions to carry it; each increase is slightly smaller.
+246 Как изменилось сопротивление раствора при добавлении соли? Вычислите сопротивления для 2 г и 8 г при напряжении 6 В.|How did the resistance of the solution change as salt was added? Calculate the resistances for 2 g and 8 g at 6 V.
+247 Уменьшилось: {1}; {2}.|It decreased: {1}; {2}.
+248 Металлический провод и солевой раствор отдельно подключены к одинаковым источникам. Оба нагрели от 20 °C до 60 °C.|A metal wire and a salt solution are connected separately to identical sources. Both were heated from 20 °C to 60 °C.
+249 Как изменится сила тока в каждом? Сравните причины.|How does the current change in each? Compare the reasons.
+250 в металле|in the metal
+251 в растворе|in the solution
+252 в металле, в растворе|in the metal, in the solution
+253 В металле уменьшится: ионы колеблются сильнее, сопротивление растёт. В растворе увеличится: распадается больше молекул, ионы движутся быстрее, сопротивление падает.|In the metal it falls: the ions vibrate more and the resistance rises. In the solution it rises: more molecules split, the ions move faster and the resistance falls.
+254 На одной координатной плоскости изобразите примерные графики обеих зависимостей (ток и температура).|On one set of axes sketch both relations (current against temperature).
+255 Линия металла опускается, линия раствора поднимается.|The line for the metal falls, the line for the solution rises.
+256 Фермеру нужен простой прибор для быстрого определения засолённости почвы. Предложите принцип его действия, используя батарею, амперметр и два электрода. Что должно быть одинаковым, чтобы сравнение было честным?|A farmer needs a simple device to check soil salinity quickly. Suggest how it could work using a battery, an ammeter and two electrodes. What must be kept the same for a fair comparison?
+257 Электроды опускают в раствор почвы, размешанной в одинаковом количестве воды, и измеряют ток: чем больше соли, тем больше ток. Одинаковыми должны быть масса почвы и воды, расстояние между электродами и глубина, напряжение, температура. Критерий: не менее трёх условий.|The electrodes are dipped into soil mixed with the same amount of water and the current is measured: more salt means a larger current. Keep the same: mass of soil and water, electrode spacing and depth, voltage, temperature. Criterion: at least three conditions.
+258 Как изменится результат, если увеличить количество вещества?|How does the result change if the amount of substance increases?
+259 Путешественник уронил телефон в море и хочет сразу включить его для проверки. Что вы посоветуете?|A traveller dropped a phone into the sea and wants to switch it on at once to check it. What do you advise?
+260 Ag⁺|Ag⁺
+261 NO₃⁻|NO₃⁻
+262 определите ионы в растворе и их движение|identify the ions in a solution and their motion
+263 проанализируете, как концентрация раствора влияет на ток|analyse how the concentration of a solution affects the current
+264 Включать нельзя: солёная вода – электролит, она вызывает короткое замыкание и коррозию. Телефон выключают и отдают мастеру. Опасность больше, чем в чистой воде.|Do not switch it on: salt water is an electrolyte and causes short circuits and corrosion. Keep the phone off and take it to a repairer. The risk is greater than with clean water.
+265 Как запомнить: <b>к</b>атионы идут к <b>к</b>атоду, <b>ан</b>ионы – к <b>ан</b>оду.|To remember: <b>c</b>ations go to the <b>c</b>athode, <b>an</b>ions to the <b>an</b>ode.
+266 Объясняю понятия электролита и диссоциации|I can explain electrolyte and dissociation
+267 Называю, к какому электроду идут ионы|I can say which electrode ions go to
+268 Сравниваю электролит и металл|I can compare an electrolyte with a metal
+269 электролиз|electrolysis
+270 Две пластинки|Two plates
+271 Ионы Cu²⁺ в растворе медного купороса получают от катода два электрона, превращаются в атомы меди и оседают. А атомы меди на аноде становятся ионами и переходят в раствор.|Cu²⁺ ions in copper sulfate solution take two electrons from the cathode, become copper atoms and settle there. Copper atoms at the anode become ions and pass into the solution.
+272 Электролиз раствора медного купороса.|Electrolysis of copper sulfate solution.
+273 Первый закон Фарадея|Faraday’s first law
+274 Масса выделившегося вещества пропорциональна прошедшему заряду: {1}.|The mass released is proportional to the charge that passed: {1}.
+275 <i>k</i> – масса, выделяемая зарядом 1 Кл. Для меди 0,329 мг/Кл, для серебра 1,118 мг/Кл, для никеля 0,304 мг/Кл, для алюминия 0,093 мг/Кл.|<i>k</i> is the mass released by a charge of 1 C. For copper 0.329 mg/C, silver 1.118 mg/C, nickel 0.304 mg/C, aluminium 0.093 mg/C.
+276 График <i>m–q</i> – прямая через начало координат, её наклон равен <i>k</i>.|The <i>m–q</i> graph is a straight line through the origin with slope <i>k</i>.
+277 Электрохимические эквиваленты|Electrochemical equivalents
+278 хлор|chlorine
+279 водород|hydrogen
+280 <i>m</i> – масса, <i>k</i> – электрохимический эквивалент вещества, <i>q</i> – заряд.|<i>m</i> – mass, <i>k</i> – electrochemical equivalent of the substance, <i>q</i> – charge.
+281 Через раствор медного купороса 40 минут шёл ток 5 А. Сколько меди выделилось на катоде?|A current of 5 A flowed through copper sulfate solution for 40 minutes. How much copper was deposited on the cathode?
+282 примерно 3,9 г.|about 3.9 g.
+283 Считается, что весь ток идёт на выделение металла; алюминий на практике получают из расплава; слой нарисован толще.|All the current is taken to release metal; aluminium is in practice obtained from a melt; the layer is drawn thicker.
+284 Для меди {1}. Ток 5 А шёл 40 минут. Сколько граммов масса?|For copper {1}. A current of 5 A flowed for 40 minutes. How many grams is the mass?
+285 Серебро ({1}), 0,5 А. Сколько секунд нужно, чтобы осело 1118 мг?|Silver ({1}), 0.5 A. How many seconds are needed to deposit 1118 mg?
+286 При 1000 Кл выделилось 304 мг неизвестного металла. Сколько мг/Кл составляет <i>k</i>?|1000 C released 304 mg of an unknown metal. How many mg/C is <i>k</i>?
+287 {1}, это никель.|{1}, this is nickel.
+288 Перед взвешиванием катод промывают и сушат. При малой массе погрешность весов играет большую роль.|The cathode is rinsed and dried before weighing. For a small mass the balance error matters a lot.
+289 Весы ±0,01 г, осевшая медь 0,40 г. Сколько процентов относительная погрешность?|Balance ±0.01 g, deposited copper 0.40 g. What is the relative error in percent?
+290 Медь в растворе закончится, потому что она всё время оседает на катоде.|The copper in the solution runs out because it keeps settling on the cathode.
+291 Если и анод медный, он растворяется и пополняет раствор. Количество меди в растворе не меняется.|If the anode is also copper, it dissolves and tops up the solution. The amount of copper in the solution does not change.
+292 Масса пропорциональна напряжению|Mass is proportional to voltage
+293 Масса пропорциональна заряду. Напряжение влияет только через ток.|Mass is proportional to charge. Voltage matters only through the current.
+294 Катод становится легче|The cathode gets lighter
+295 Металл оседает на катоде, он тяжелеет. Легче становится медный анод.|Metal settles on the cathode, so it gets heavier. The copper anode gets lighter.
+296 Сколько меди ({1}) выделит заряд 200 Кл?|How much copper ({1}) does a charge of 200 C release?
+297 Ток уменьшился в 2 раза, время увеличилось в 2 раза. Масса?|The current is halved and the time doubled. The mass?
+298 Заряд тот же.|The charge is the same.
+299 Что такое наклон графика <i>m–q</i>?|What is the slope of the <i>m–q</i> graph?
+300 электрохимический эквивалент|the electrochemical equivalent
+301 валентность|valency
+302 2 А, 50 минут. Прошедший заряд?|2 A, 50 minutes. The charge that passed?
+303 Если анод графитовый (не медный), количество меди в растворе?|If the anode is graphite (not copper), the amount of copper in the solution?
+304 сразу упадёт до нуля|drops to zero at once
+305 постепенно уменьшается|gradually decreases
+306 Графит не растворяется, медь не пополняется.|Graphite does not dissolve, so the copper is not replaced.
+307 Единица <i>k</i> в СИ?|The SI unit of <i>k</i>?
+308 В опыте при 2000 Кл осело 0,66 г меди. <i>k</i>?|In an experiment 2000 C deposited 0.66 g of copper. <i>k</i>?
+309 Почему масса катода растёт настолько, насколько уменьшается масса анода?|Why does the cathode gain as much mass as the anode loses?
+310 катод нагревается|the cathode heats up
+311 случайность|coincidence
+312 раствор испаряется|the solution evaporates
+313 сколько ионов вышло, столько и осело|as many ions settle as leave
+314 Через оба процесса проходит одинаковый заряд.|The same charge passes in both processes.
+315 Что такое электролиз?|What is electrolysis?
+316 Выделение вещества на электродах при прохождении тока.|The release of a substance at the electrodes when current flows.
+317 Чему пропорциональна масса?|What is the mass proportional to?
+318 Прошедшему заряду.|The charge that passed.
+319 На каком электроде оседает металл?|On which electrode does metal collect?
+320 На катоде.|On the cathode.
+321 Через раствор нитрата серебра прошёл заряд 1000 Кл. Сколько серебра выделится на катоде?|A charge of 1000 C passed through silver nitrate solution. How much silver is deposited on the cathode?
+322 Если увеличить ток в 2 раза, а время в 3 раза, во сколько раз вырастет масса выделившегося вещества?|If the current is increased 2 times and the time 3 times, how many times does the released mass increase?
+323 Изделие нужно покрыть 6 г никеля. Сколько времени это займёт при токе 4 А?|An object needs a 6 g nickel coating. How long does it take at 4 A?
+324 Примерно 4930 с, то есть 82 минуты.|About 4930 s, that is 82 minutes.
+325 При электролизе за 20 минут выделилось 1,98 г меди. Амперметр показывает 5,2 А. Верно ли он работает?|Electrolysis released 1.98 g of copper in 20 minutes. The ammeter shows 5.2 A. Is it working correctly?
+326 вычисленный ток|calculated current
+327 вычисленный ток, амперметр|calculated current, ammeter
+328 По расчёту 5,0 А. Амперметр завышает примерно на 0,2 А.|The calculation gives 5.0 A. The ammeter reads about 0.2 A too high.
+329 Чтобы посеребрить ложку, 30 минут пропускали ток 2 А ({1}).|To silver-plate a spoon, a current of 2 A was passed for 30 minutes ({1}).
+330 К какому полюсу подключают ложку? Назовите причину.|To which terminal is the spoon connected? Give the reason.
+331 К отрицательному (катод), потому что к нему идут положительные ионы Ag⁺.|To the negative one (cathode), because positive Ag⁺ ions go to it.
+332 Вычислите прошедший заряд.|Calculate the charge that passed.
+333 Найдите массу выделившегося серебра.|Find the mass of silver deposited.
+334 примерно 4,0 г.|about 4.0 g.
+335 Где оседает металл при электролизе?|Where does metal collect during electrolysis?
+336 на аноде|on the anode
+337 на дне раствора|at the bottom of the solution
+338 на катоде|on the cathode
+339 на обоих электродах поровну|equally on both electrodes
+340 Выразите <i>I</i> и <i>t</i> из формулы {1}.|Rearrange {1} for <i>I</i> and <i>t</i>.
+341 Через раствор медного купороса прошёл заряд 2000 Кл. Сколько меди выделится на катоде?|A charge of 2000 C passed through copper sulfate solution. How much copper is deposited on the cathode?
+342 Через раствор медного купороса идёт ток 2 А.|A current of 2 A flows through copper sulfate solution.
+343 Масса выделившейся меди|Mass of copper deposited
+344 0,39; 0,79; 1,18; 1,58 г. Прямая, проходит через начало координат.|0.39; 0.79; 1.18; 1.58 g. A straight line through the origin.
+345 Как изменится график при токе 1 А? Начертите его штриховой линией на той же сетке.|How does the graph change if the current is 1 A? Draw it as a dashed line on the same grid.
+346 В 2 раза положе (за 40 минут 0,79 г).|2 times less steep (0.79 g in 40 minutes).
+347 Изделие нужно покрыть 2,2 г серебра. Сила тока 1,5 А. Сколько минут длится процесс?|An object needs a 2.2 g silver coating. The current is 1.5 A. How many minutes does it take?
+348 При никелировании ток сначала 20 минут был 3 А, затем 40 минут 1 А.|During nickel plating the current was 3 A for 20 minutes, then 1 A for 40 minutes.
+349 Какой заряд прошёл всего?|What total charge passed?
+350 Найдите массу выделившегося никеля.|Find the mass of nickel deposited.
+351 Каким должен быть постоянный ток, чтобы получить эту массу за 1 час?|What steady current would give this mass in 1 hour?
+352 В лаборатории три группы измерили электрохимический эквивалент меди: 0,325; 0,331; 0,412 мг/Кл.|In the laboratory three groups measured the electrochemical equivalent of copper: 0.325; 0.331; 0.412 mg/C.
+353 Какой результат сомнителен? Какова его погрешность в процентах (истинное значение 0,329 мг/Кл)?|Which result is doubtful? What is its error in percent (true value 0.329 mg/C)?
+354 сомнительный результат|doubtful result
+355 его погрешность|its error
+356 сомнительный результат, его погрешность|doubtful result, its error
+357 Напишите две причины, которые могли вызвать такую ошибку, и способ их устранения.|Write two causes that could lead to such an error and how to remove them.
+358 Катод взвесили не высушив (масса завышена): высушить; время или ток измерены с занижением: включать секундомер одновременно с ключом, постоянно следить за током.|The cathode was weighed wet (mass too large): dry it; time or current measured too low: start the stopwatch together with the switch and keep watching the current.
+359 Мастер хотел покрыть ржавый ключ никелем и для скорости увеличил ток в 10 раз. Покрытие вышло пористым. В чём ошибка?|A craftsperson wanted to nickel-plate a rusty key and raised the current 10 times to speed it up. The coating came out porous. What went wrong?
+360 завышает|reads too high
+361 занижает|reads too low
+362 примените первый закон Фарадея|apply Faraday’s first law
+363 построите график зависимости массы от времени|draw a graph of mass against time
+364 найдёте электрохимический эквивалент по результатам измерений|find the electrochemical equivalent from measurements
+365 Масса растёт пропорционально току, но слишком быстро осевший слой неровный и пористый. Нужно дольше держать при нормальном токе.|Mass grows in proportion to current, but a layer deposited too fast is uneven and porous. Use the normal current for longer.
+366 Если <i>k</i> взять в мг/Кл, масса получится в миллиграммах. Не забудьте перевести время в секунды. Значения <i>k</i> возьмите из таблицы 4.1 учебника.|If <i>k</i> is in mg/C, the mass comes out in milligrams. Remember to convert time to seconds. Take the values of <i>k</i> from Table 4.1 in the textbook.
+367 Объясняю процесс электролиза с помощью ионов|I can explain electrolysis using ions
+368 Верно пользуюсь единицами (мг/Кл, минута, грамм)|I can use the units correctly (mg/C, minute, gram)
+369 три ванны: один и тот же заряд|three baths: the same charge
+370 Две причины|Two reasons
+371 Если атом тяжелее, то же число атомов даёт большую массу. Если валентность иона больше, на один атом уходит больше электронов и атомов получается меньше.|If the atom is heavier, the same number of atoms gives more mass. If the valency of the ion is larger, each atom takes more electrons and fewer atoms form.
+372 Через три ванны проходит одинаковый заряд.|The same charge passes through all three baths.
+373 {1}: эквивалент прямо пропорционален молярной массе и обратно пропорционален валентности.|{1}: the equivalent is directly proportional to the molar mass and inversely proportional to the valency.
+374 Заряд 1 моля электронов {1}, он одинаков для всех веществ.|The charge of 1 mole of electrons is {1}, the same for all substances.
+375 Сравнение|Comparison
+376 Через последовательные ванны проходит одинаковый заряд: {1}.|The same charge passes through baths in series: {1}.
+377 <i>M</i> – молярная масса, <i>Z</i> – валентность, {1} – постоянная Фарадея.|<i>M</i> – molar mass, <i>Z</i> – valency, {1} – Faraday constant.
+378 Из расплавленной соли получают алюминий: {1}, {2}. Сила тока 100 кА. Сколько алюминия выделится за 1 час?|Aluminium is obtained from a molten salt: {1}, {2}. The current is 100 kA. How much aluminium is released in 1 hour?
+379 примерно 34 кг. На получение алюминия уходит очень много электроэнергии, поэтому сдавать старую посуду на переработку полезно.|about 34 kg. Making aluminium takes a great deal of electrical energy, so recycling old cookware is worthwhile.
+380 В двух последовательно соединённых ваннах одновременно выделяются медь ({1}, {2}) и серебро ({3}, {4}). Сколько серебра будет, когда осядет 6,35 г меди?|In two baths in series copper ({1}, {2}) and silver ({3}, {4}) are released at the same time. How much silver is there when 6.35 g of copper has been deposited?
+381 Заряд у обоих одинаков: {1}.|The charge is the same for both: {1}.
+382 Приравниваем и сокращаем <i>F</i>:|Set them equal and cancel <i>F</i>:
+383 21,6 г серебра.|21.6 g of silver.
+384 Весь ток идёт на выделение металла; слой нарисован толще.|All the current releases metal; the layer is drawn thicker.
+385 Сколько граммов серебра выделит заряд 96 500 Кл ({1}, {2})?|How many grams of silver does a charge of 96 500 C release ({1}, {2})?
+386 Ровно 1 моль.|Exactly 1 mole.
+387 Медь: {1}, {2}. Сколько мг/Кл эквивалент?|Copper: {1}, {2}. How many mg/C is the equivalent?
+388 Выделилось 6,35 г меди. Сколько граммов алюминия ({1}, {2}) выделится в последовательной ванне?|6.35 g of copper was released. How many grams of aluminium ({1}, {2}) are released in a bath in series?
+389 Постоянная Фарадея округлена: вместо 96 485 Кл/моль берут 96 500.|The Faraday constant is rounded: 96 500 is used instead of 96 485 C/mol.
+390 Сколько процентов составляет эта погрешность округления?|What is this rounding error in percent?
+391 {1}, в школьных расчётах незаметно.|{1}, not noticeable in school calculations.
+392 Серебро в 1,7 раза тяжелее меди, значит, и осядет его в 1,7 раза больше.|Silver is 1.7 times heavier than copper, so 1.7 times more of it is deposited.
+393 Забыта валентность. Ион меди берёт 2 электрона, серебра – 1, поэтому отношение {1}.|The valency was forgotten. A copper ion takes 2 electrons and a silver ion 1, so the ratio is {1}.
+394 Больше валентность – больше и масса|The larger the valency, the larger the mass
+395 Наоборот, на каждый атом уходит больше заряда.|The opposite: each atom takes more charge.
+396 F у каждого вещества своё|F is different for each substance
+397 Постоянная Фарадея одинакова для всех веществ.|The Faraday constant is the same for all substances.
+398 Можно оставить M в г/моль и записать ответ в килограммах|M can stay in g/mol and the answer be written in kilograms
+399 Если подставить г/моль, масса получится в граммах.|If g/mol is used, the mass comes out in grams.
+400 Что обозначает {1}?|What does {1} stand for?
+401 силу|a force
+402 массу 1 моля|the mass of 1 mole
+403 заряд 1 моля электронов|the charge of 1 mole of electrons
+404 Никель: {1}, {2}. <i>k</i>?|Nickel: {1}, {2}. <i>k</i>?
+405 Заряд одинаков: {1} в 2 раза больше, {2} тоже в 2 раза больше. Масса?|Same charge: {1} is 2 times larger and {2} is also 2 times larger. The mass?
+406 {1} не меняется.|{1} does not change.
+407 Какая величина одинакова в последовательных ваннах?|Which quantity is the same in baths in series?
+408 выделившаяся масса|the mass released
+409 прошедший заряд|the charge that passed
+410 Ток и время одинаковы.|The current and time are the same.
+411 Какой заряд нужен, чтобы превратить 1 моль Cu²⁺ в металл?|What charge is needed to turn 1 mole of Cu²⁺ into metal?
+412 Что даёт наименьшую массу при одинаковом заряде?|Which gives the smallest mass for the same charge?
+413 водород ({1}, {2})|hydrogen ({1}, {2})
+414 {1} наименьшее.|{1} is the smallest.
+415 Железо получают из FeCl₂ и FeCl₃. Что даёт больше железа при одинаковом заряде?|Iron is obtained from FeCl₂ and FeCl₃. Which gives more iron for the same charge?
+416 FeCl₂|FeCl₂
+417 FeCl₃|FeCl₃
+418 При {1} масса в 1,5 раза больше.|With {1} the mass is 1.5 times greater.
+419 Почему полезно перерабатывать алюминиевую посуду?|Why is it useful to recycle aluminium cookware?
+420 экономится энергия на электролиз|the energy for electrolysis is saved
+421 F уменьшается|F decreases
+422 валентность уменьшается|the valency decreases
+423 алюминий тяжелеет|the aluminium gets heavier
+424 Переплавка требует гораздо меньше энергии.|Remelting takes much less energy.
+425 Чему равна постоянная Фарадея?|What is the Faraday constant?
+426 Примерно 96 500 Кл/моль.|About 96 500 C/mol.
+427 Как масса зависит от валентности?|How does the mass depend on valency?
+428 Обратно пропорционально.|Inversely proportional.
+429 Чего больше всего: серебра, меди или алюминия?|Which is most: silver, copper or aluminium?
+430 Серебра.|Silver.
+431 Для никеля {1}, {2}. Вычислите его электрохимический эквивалент и сравните с таблицей 4.1.|For nickel {1}, {2}. Calculate its electrochemical equivalent and compare with Table 4.1.
+432 0,304 мг/Кл, совпадает с таблицей.|0.304 mg/C, it agrees with the table.
+433 Какой заряд нужен для выделения 1 моля серебра? А 1 моля меди?|What charge is needed to release 1 mole of silver? And 1 mole of copper?
+434 Для серебра 96 500 Кл, для меди 193 000 Кл ({1}).|For silver 96 500 C, for copper 193 000 C ({1}).
+435 Из раствора двухвалентного металла током 2 А за 965 с выделилось 0,65 г вещества. Найдите молярную массу. Какой это металл?|A current of 2 A released 0.65 g from a solution of a divalent metal in 965 s. Find the molar mass. Which metal is it?
+436 65 г/моль, цинк.|65 g/mol, zinc.
+437 Вычисление электрохимического эквивалента|Calculating the electrochemical equivalent
+438 Металл|Metal
+439 цинк|zinc
+440 хром|chromium
+441 цинк, золото, хром|zinc, gold, chromium
+442 Цинк: 0,339; золото: 0,680; хром: 0,180 мг/Кл.|Zinc: 0.339; gold: 0.680; chromium: 0.180 mg/C.
+443 Найдите заряд, нужный для выделения 1 моля вещества.|Find the charge needed to release 1 mole of the substance.
+444 серебро ({1}):|silver ({1}):
+445 медь ({1}):|copper ({1}):
+446 алюминий ({1}):|aluminium ({1}):
+447 Последовательно соединены три ванны: с нитратом серебра, медным купоросом и расплавом соли алюминия. В первой ванне выделилось 2,16 г серебра ({1}).|Three baths are in series: silver nitrate, copper sulfate and a molten aluminium salt. In the first bath 2.16 g of silver ({1}) was released.
+448 Какой заряд прошёл по цепи?|What charge passed through the circuit?
+449 Сколько меди ({1}) и алюминия ({2}) выделилось в остальных ваннах?|How much copper ({1}) and aluminium ({2}) was released in the other baths?
+450 Медь: {1}; алюминий: {2}.|Copper: {1}; aluminium: {2}.
+451 Через раствор соли неизвестного двухвалентного металла 32 минуты 10 с пропускали ток 1,5 А. Масса катода увеличилась на 0,98 г.|A current of 1.5 A was passed for 32 minutes 10 s through a solution of a salt of an unknown divalent metal. The cathode gained 0.98 g.
+452 Найдите молярную массу металла.|Find the molar mass of the metal.
+453 Определите металл по периодической таблице.|Identify the metal using the periodic table.
+454 Цинк (65,4 г/моль).|Zinc (65.4 g/mol).
+455 Постоянная Фарадея 96 500 Кл/моль, в 1 моле вещества {1} атомов. Найдите по этим двум числам элементарный заряд. Что этот расчёт «подсказал» учёным до открытия электрона?|The Faraday constant is 96 500 C/mol and 1 mole of a substance has {1} atoms. Find the elementary charge from these two numbers. What did this calculation “whisper” to scientists before the electron was discovered?
+456 {1}. Каждый одновалентный ион переносит одинаковый наименьший заряд, то есть заряд тоже состоит из «кусочков».|{1}. Every monovalent ion carries the same smallest charge, so charge too comes in “pieces”.
+457 Задание из учебника: измерьте электрохимический эквивалент|Textbook task: measure the electrochemical equivalent
+458 Под руководством учителя проведите электролиз раствора медного купороса. Взвесьте катодную пластинку на точных весах до и после, записывайте ток и время.|Under your teacher’s guidance carry out electrolysis of copper sulfate solution. Weigh the cathode plate on a precise balance before and after, and record the current and time.
+459 Вычислите {1}.|Calculate {1}.
+460 Сравните результат с 0,329 мг/Кл, найдите разницу в процентах.|Compare the result with 0.329 mg/C and find the difference in percent.
+461 Обсудите в группе: если плохо высушить пластинку, результат будет завышен или занижен?|Discuss in your group: if the plate is not dried well, is the result too large or too small?
+462 <i>Безопасность:</i> медный купорос ядовит, наденьте перчатки и очки, после работы вымойте руки.|<i>Safety:</i> copper sulfate is toxic; wear gloves and goggles and wash your hands afterwards.
+463 Как изменится результат, если увеличить прошедший заряд?|How does the result change if the charge that passes increases?
+464 Прошедший заряд, кКл|Charge passed, kC
+465 Медь (M = 63,5, Z = 2), г|Copper (M = 63.5, Z = 2), g
+466 Школа за месяц сдала 500 алюминиевых банок (по 15 г). Сколько заряда сэкономлено на получении нового алюминия?|A school recycled 500 aluminium cans (15 g each) in a month. How much charge was saved in making new aluminium?
+467 найдёте электрохимический эквивалент по молярной массе и валентности|find the electrochemical equivalent from the molar mass and valency
+468 сравните массы, выделившиеся в последовательных ваннах|compare the masses released in baths in series
+469 определите неизвестный металл|identify an unknown metal
+470 {1}, {2}. Это равно току 10 А, идущему непрерывно 3 месяца.|{1}, {2}. This equals a 10 A current flowing non-stop for 3 months.

@@ -1,0 +1,309 @@
+@1.1 elektroskop
+S Sochni taragan taroq nega qog'oz bo'laklarini tortadi, jo'mrakdagi suvni esa egadi?
+N ishqalanishda ikkala jism ham zaryadlanishini tushuntiraman
+N zaryadlar ishorasini itarilish va tortilishdan aniqlayman
+N elektroskop yordamida o'tkazgich va dielektrikni farqlayman
+H Elektrlanish|Ikki xil modda ishqalanganda ikkalasi ham boshqa jismlarni tortadigan bo'lib qoladi. Bunday jismlar **zaryadlangan** deyiladi. Shisha shoyiga ishqalansa, shisha musbat, shoyi esa xuddi shuncha manfiy zaryad oladi.
+F f1_1
+H Ikki xil zaryad|Zaryad *musbat* (+) yoki *manfiy* (–) bo'ladi. Bir xil ishoralilar itariladi, turli ishoralilar tortiladi. Faqat itarilish jism zaryadlanganini isbotlaydi: zaryadsiz jism ham zaryadlangan jismga tortilaveradi.
+H Elektroskop|Zaryadlangan tayoqcha sharchaga tekkizilsa, zaryad sterjen orqali ikkala yaproqchaga o'tadi. Ular bir xil ishorali bo'lgani uchun ochiladi. Zaryad ko'paysa, burchak kattalashadi.
+F f1_2
+H O'tkazgich va dielektrik|Metallar, tuz eritmasi, nam tuproq va odam tanasi zaryadni o'tkazadi. Shisha, plastmassa, rezina, chinni va quruq havo deyarli o'tkazmaydi. Elektroskopga barmoq tegsa, zaryad tana orqali yerga o'tadi va yaproqchalar yopiladi.
+R Zaryad ko'paysa, burchak ham ortadi @tur=1,n=2,teg=0 #n,tur
+q Dilnoza taroqni bir marta, Jasur o'n marta ishqaladi. Kimning elektroskopi kattaroq ochiladi?
+t Ishqalashlar soni ortsa, yaproqchalar burchagi qanday o'zgaradi? // kamayadi // ortadi* // o'zgarmaydi
+b Tayoqcha turini o'zgartirmang. Ishqalashlar sonini 2 dan 10 gacha oshiring.
+k Har safar burchakni shkaladan o'qib, uch juft qiymatni yozing.
+e Ishqalash ko'paysa, tayoqchaga ko'proq elektron o'tadi. Yaproqchalardagi bir xil ishorali zaryadlar ortib, kuchliroq itarishadi.
+x Yaproqchalar faqat musbat zaryaddan ochiladi // Ochilish ishoraga bog'liq emas: ikkala yaproqcha bir xil zaryad oladi va har doim itarishadi.
+y Modelda 1 nC zaryadga 6° burchak to'g'ri keladi. Yaproqchalar 30° ochilsa, zaryad qancha? // 5 nC // $30/6 = 5 nC$.
+R Ishorasi boshqa, natijasi bir xil @tur=0,n=5,teg=0 #tur,n
+q Musbat shisha va manfiy ebonit elektroskopga navbat bilan tekkizildi. Asbob ishorani farqlay oladimi?
+t Shisha o'rniga ebonit olinsa, yaproqchalar... // yopiladi // teskari tomonga buriladi // yana ochiladi*
+b Ishqalashlar sonini 5 da qoldirib, tayoqchani shishadan ebonitga almashtiring.
+k Yaproqchalardagi belgi va burchakni solishtiring.
+e Zaryad ishorasi almashdi, lekin ikkala yaproqchaniki birga almashdi. Itarilish kuchi va burchak avvalgidek qoldi.
+x Elektroskop zaryadning ishorasini darhol ko'rsatadi // Ishorani bilish uchun ishorasi ma'lum jism yaqinlashtirib solishtiriladi.
+y Manfiy zaryadli elektroskopga yana manfiy tayoqcha tekkizilsa, nima bo'ladi? // - // Yaproqchalar ko'proq ochiladi: manfiy zaryad yanada ortadi.
+R Barmoq tekkanda @tur=1,n=8,teg=1 #teg,n
+q Ochiq turgan yaproqchalar barmoq tegishi bilan yopildi. Zaryad qayerga ketdi?
+t Barmoq o'rniga quruq shisha tayoqcha tekkizilsa-chi? // yopiladi // o'zgarmaydi* // ko'proq ochiladi
+b "Sharchaga tegish" ro'yxatidan avval shishani, keyin barmoqni tanlang.
+k Qaysi holda burchak nolga tushganini yozing.
+e Odam tanasi o'tkazgich, zaryad u orqali yerga o'tadi. Quruq shisha dielektrik, zaryad joyida qoladi.
+x Barmoq zaryadni yo'q qiladi // Zaryad yo'qolmaydi, tana orqali yerga tarqaladi.
+y Elektrik nima uchun rezina qo'lqop kiyadi? // - // Rezina dielektrik: zaryad qo'l orqali tanaga o'ta olmaydi.
+U Elektroskop burchagini transportir bilan o'lchaymiz. Bo'lim qiymati 2° bo'lsa, o'qish xatosi taxminan yarim bo'lim, ya'ni ±1°. // Uch o'lchashda burchak 28°, 31° va 31° chiqdi. O'rtacha qiymatni toping. // 30 ° // $(28 + 31 + 31)/3 = 30°$.
+I Taroq qog'ozni tortdi, demak, qog'oz taroqqa qarama-qarshi ishorali zaryadga ega. // Noto'g'ri. Zaryadsiz qog'oz ham tortiladi: taroq undagi elektronlarni biroz suradi va yaqin tomonda qarama-qarshi zaryad ortadi. Qog'ozni zaryadsiz elektroskopga tekkizib tekshirish mumkin.
+X Ishqalanishda zaryad yo'qdan paydo bo'ladi // Elektronlar bir jismdan ikkinchisiga o'tadi, umumiy zaryad o'zgarmaydi: shisha +5 nC olsa, shoyi –5 nC oladi.
+X Zaryadsiz jismda zaryad yo'q // Unda musbat va manfiy zaryadlar teng. Shuning uchun ta'sirlari bir-birini yo'qqa chiqaradi.
+X Tortilgan ikki jismning ikkalasi ham zaryadlangan // Bittasi zaryadsiz bo'lishi mumkin. Ikkalasi zaryadlanganini faqat itarilish isbotlaydi.
+T Ikki yengil sharcha bir-biridan itarildi. Qaysi xulosa to'g'ri? // zaryadlari bir xil ishorali // zaryadlari har xil ishorali // bittasi zaryadsiz // ikkalasi ham zaryadsiz // Itarilish faqat bir xil ishorali zaryadlar orasida bo'ladi.
+T Shisha shoyiga ishqalandi va +4 nC zaryad oldi. Shoyining zaryadi qancha? // –4 nC // +4 nC // 0 // –8 nC // Elektronlar shishadan shoyiga o'tgan, umumiy zaryad nolligicha qolgan.
+T Qaysi qatorda faqat o'tkazgichlar berilgan? // mis, tuzli suv, grafit // mis, rezina, suv // shisha, chinni, havo // aluminiy, plastmassa, kumush // Metall, grafit va tuz eritmasida erkin zaryadli zarralar bor.
+T Zaryadlangan elektroskop sharchasiga quruq plastmassa tekkizildi. Nima bo'ladi? // burchak o'zgarmaydi // yaproqchalar yopiladi // yaproqchalar yanada ochiladi // yaproqchalar uzilib tushadi // Plastmassa dielektrik, zaryad undan o'tmaydi.
+T Ebonit mo'ynaga ishqalanganda nima sodir bo'ladi? // elektronlar mo'ynadan ebonitga o'tadi // protonlar ebonitdan mo'ynaga o'tadi // ebonitda elektronlar yaratiladi // mo'yna atomlari yo'qoladi // Ebonit elektronlarni kuchliroq ushlaydi va manfiy zaryadlanadi.
+T Yengil sharcha musbat tayoqchaga tortildi. Sharcha haqida nima deyish mumkin? // manfiy yoki zaryadsiz // albatta manfiy // albatta zaryadsiz // musbat // Ikkala holda ham tortilish kuzatiladi, buning uchun yana bitta tajriba kerak.
+T Benzin sisternasi quyishdan oldin nima uchun yerga ulanadi? // to'plangan zaryad uchqun bermasligi uchun // benzin isishi uchun // sisterna yengil bo'lishi uchun // benzin tezroq oqishi uchun // Ishqalanishdan yig'ilgan zaryad metall sim orqali yerga ketadi.
+T Modelda 1 nC ga 6° to'g'ri keladi. 9 nC zaryadda burchak qancha? // 54° // 15° // 1,5° // 45° // $9·6 = 54$.
+B Nima uchun qishda sviter yechganda chirsillagan tovush chiqadi? // Ishqalanib zaryadlangan matolar orasida mayda uchqunlar chaqnaydi.
+B Elektr sim qobig'i nega plastmassadan? // Plastmassa dielektrik, zaryad odamga va boshqa simga o'tmaydi.
+B Ikkita bir xil ebonit tayoqcha qanday ta'sirlashadi? // Bir xil ishorali bo'lgani uchun itarishadi.
+A Kompyuter ustasi mikrosxemani ushlashdan oldin bilagiga yerga ulangan tasma taqadi. Tasmasiz ishlasa bo'ladimi? Qaroringizni dalillang. // Tasma kerak. Kiyim ishqalanishidan tanada zaryad yig'iladi, uchqun nozik mikrosxemani kuydirishi mumkin. Tasma zaryadni yerga o'tkazadi.
+@1.2 atom
+S Shisha musbat zaryadlandi. Unga proton qo'shildimi yoki undan nimadir ketdimi?
+N atom va ion tuzilishini farqlayman
+N zaryadning saqlanish qonunini qo'llayman
+N $q = N·e$ formulasi bilan elektronlar sonini topaman
+H Atomning tuzilishi|Atom markazida musbat yadro bor. Yadro musbat **protonlar** va zaryadsiz **neytronlardan** iborat, atrofida manfiy **elektronlar** harakatlanadi. Neytral atomda protonlar va elektronlar soni teng.
+F f1_3
+H Ion|Atom elektron yo'qotsa, musbat ionga, ortiqcha elektron olsa, manfiy ionga aylanadi. Oddiy sharoitda protonlar yadrodan chiqmaydi, shuning uchun jismlar faqat elektronlar ko'chishi bilan zaryadlanadi.
+H Zaryad miqdori|Zaryad kulonda (C) o'lchanadi. Eng kichik erkin zaryad **elementar zaryad**: $e = 1,6·10^{-19} C$. Jism zaryadi doim uning butun soniga karrali. Amalda μC ($10^{-6}$ C) va nC ($10^{-9}$ C) qulay.
+H Saqlanish qonuni|Zaryad yo'qdan paydo bo'lmaydi va yo'qolmaydi. Berk tizimda zaryadlar yig'indisi o'zgarmaydi. Bir xil ikki metall sharcha tekkizilsa, umumiy zaryad teng bo'linadi.
+R Elektron ketsa, ion musbat @Z=3,N=3 #N,Z
+q Litiy atomidan bitta elektron ketdi. Zarraning zaryadi qanday bo'ladi?
+t Elektronlar soni protonlardan bittaga kam bo'lsa, zaryad... // –e // 0 // +e*
+b Protonlar sonini 3 da qoldiring. Elektronlar sonini 3 dan 2 ga, keyin 4 ga o'zgartiring.
+k Har bir holatda zaryadning ishorasi va qiymatini yozing.
+e Zaryad protonlar va elektronlar ayirmasi bilan belgilanadi: $q = (Z – N)·e$. Elektron ketsa, musbat zaryad ustun qoladi.
+x Musbat ionga ortiqcha proton qo'shilgan // Yadro o'zgarmaydi. Musbat ionda elektron yetishmaydi.
+y Atomdan 2 ta elektron ketdi. Ion zaryadini toping. // 3.2e-19 C // $2·1,6·10^{-19} = 3,2·10^{-19} C$.
+R Neytral atomni topamiz @Z=8,N=10 #N,Z
+q Kislorod yadrosida 8 ta proton bor. Nechta elektron bo'lsa, u neytral bo'ladi?
+t Neytral kislorod atomida nechta elektron bor? // 8 ta* // 10 ta // 16 ta
+b Protonlar soni 8. Elektronlar sonini zaryad nolga tushguncha kamaytiring.
+k Zaryad nol bo'lgan paytdagi ikkala sonni yozing.
+e Neytral atomda $Z = N$. Bunda musbat va manfiy zaryadlar yig'indisi nolga teng.
+x Neytral atomda elektron yo'q // Elektronlar bor, faqat ularning zaryadi protonlarnikiga teng.
+y Alyuminiy ionida 13 ta proton va 10 ta elektron bor. Zaryadi necha e ga teng? // 3 // $13 – 10 = +3$, ya'ni +3e.
+R Zaryad butun sonlarda o'zgaradi @Z=6,N=4 #N
+q Zaryadi $2,4·10^{-19} C$ bo'lgan jism bo'lishi mumkinmi?
+t Elektron bittaga ko'paysa, zaryad qanchaga o'zgaradi? // istalgan qiymatga // aynan $1,6·10^{-19} C$ ga* // yarim elementar zaryadga
+b Elektronlar sonini bittadan o'zgartiring.
+k Ketma-ket uchta zaryad qiymatini yozib, ayirmasini toping.
+e Elektronning yarmi ko'chmaydi. Shu sababli zaryad $1,6·10^{-19} C$ li "zinapoya" bo'ylab o'zgaradi.
+x Zaryadi 1,5e bo'lgan jism bor // Jism zaryadi elementar zaryadning butun soniga karrali bo'ladi.
+y Jism –3,2 nC zaryad oldi. Unga nechta elektron o'tgan? // 2e10 ta // $N = 3,2·10^{-9}/1,6·10^{-19} = 2·10^{10}$.
+U Juda kichik zaryad ko'p marta o'lchanib, eng kichik umumiy bo'luvchi izlanadi. Har bir natijaning xatosi e dan ancha kichik bo'lishi kerak. // Uch o'lchashda elementar zaryad $1,58$; $1,61$ va $1,61$ ($10^{-19} C$) chiqdi. O'rtachasini $10^{-19} C$ hisobida toping. // 1.6 // $(1,58 + 1,61 + 1,61)/3 = 1,60$.
+I Jism +8 nC zaryad olgan bo'lsa, unga $5·10^{10}$ ta proton qo'shilgan. // Son to'g'ri, zarra noto'g'ri. Jismdan $5·10^{10}$ ta elektron ketgan. Hisob: $8·10^{-9}/1,6·10^{-19} = 5·10^{10}$.
+X Ishqalanganda protonlar ko'chadi // Protonlar yadroda mahkam o'rnashgan, faqat elektronlar ko'chadi.
+X Elektron ko'paysa, zaryad ortib, musbat bo'ladi // Elektron manfiy. Elektron ko'paysa, jism manfiy zaryadlanadi.
+X 1 C kichkina zaryad // 1 C da $6,25·10^{18}$ ta elementar zaryad bor. Taroqdagi zaryad nanokulonlarda o'lchanadi.
+T Magniy ionida 12 ta proton va 10 ta elektron bor. Uning zaryadi qancha? // +2e // –2e // +22e // 0 // $12 – 10 = +2$.
+T Jismdan $10^{10}$ ta elektron ketdi. Zaryadi qancha bo'ldi? // +1,6 nC // –1,6 nC // +16 nC // +1,6 μC // $10^{10}·1,6·10^{-19} = 1,6·10^{-9} C$, ishorasi musbat.
+T Qaysi zaryad tabiatda bo'lishi mumkin emas? // $2,4·10^{-19} C$ // $3,2·10^{-19} C$ // $4,8·10^{-19} C$ // $8·10^{-19} C$ // U elementar zaryadga karrali emas: 1,5 marta chiqadi.
+T Zaryadlari +6 nC va –2 nC bo'lgan bir xil sharchalar tekkizildi. Har birida qancha zaryad qoladi? // +2 nC // +4 nC // –2 nC // +8 nC // $(6 – 2)/2 = 2 nC$.
+T 45 nC necha kulon? // $4,5·10^{-8} C$ // $4,5·10^{-9} C$ // $4,5·10^{-7} C$ // $45·10^{-6} C$ // $45·10^{-9} = 4,5·10^{-8}$.
+T Neytral atom bitta elektron oldi. U nimaga aylandi? // manfiy ionga // musbat ionga // neytronga // boshqa elementga // Elektronlar soni protonlardan ko'p bo'ldi.
+T Zaryadning saqlanish qonuni nimani bildiradi? // berk tizimda zaryadlar yig'indisi o'zgarmaydi // har bir jismning zaryadi o'zgarmaydi // zaryad vaqt o'tishi bilan kamayadi // faqat musbat zaryad saqlanadi // Zaryad jismlar orasida qayta taqsimlanadi, yig'indisi saqlanadi.
+T Chizg'ich junga ishqalanib manfiy zaryadlandi. Chizg'ichning massasi qanday o'zgardi? // juda oz ortdi // juda oz kamaydi // ikki marta ortdi // mutlaqo o'zgarmadi // Unga elektronlar qo'shildi, lekin elektron massasi nihoyatda kichik.
+B Atomni elementga xos qiladigan zarra qaysi? // Proton: elementni protonlar soni belgilaydi.
+B Zaryadning eng kichik ulushi qancha? // $1,6·10^{-19} C$, elementar zaryad.
+B Tanga zaryadlanganda massasi o'zgarganini nega sezmaymiz? // Ko'chgan elektronlarning umumiy massasi tarozi sezadigan qiymatdan juda kichik.
+A Kimyo darsida "Na⁺" yozuvini ko'rdingiz. Sinfdoshingiz: "Natriy protonni qo'shib olgan", dedi. Uni qanday ishontirasiz? // Natriy yadrosida har doim 11 ta proton bor. Ionda 10 ta elektron qolgan, ayirma +1. Proton qo'shilsa, u natriy emas, magniy bo'lar edi.
+@1.3 kulon
+S Ikki zaryadlangan sharni ikki marta yaqinlashtirsak, itarilish kuchi ham ikki marta ortadimi?
+N kuch zaryad va masofaga qanday bog'liqligini tushuntiraman
+N Kulon qonuni bo'yicha kuchni hisoblayman
+N kuchlar yo'nalishini vektor bilan ko'rsataman
+H Kuch nimaga bog'liq?|Zaryadlar ko'paytmasi qancha katta bo'lsa, kuch shuncha katta. Masofa ortsa, kuch tez kamayadi: masofa 2 marta ortsa, kuch 4 marta, 3 marta ortsa, 9 marta kamayadi.
+F f1_6
+H Kulon qonuni|1785-yilda Sharl Kulon buralma tarozi yordamida nuqtaviy zaryadlar kuchini o'lchadi. Kuch zaryadlar modullari ko'paytmasiga to'g'ri, masofa kvadratiga teskari proporsional. Bu yerda $k = 9·10^9 N·m²/C²$.
+F f1_4
+H Yo'nalish|Kuchlar zaryadlarni tutashtiruvchi chiziq bo'ylab yo'naladi. Nyutonning uchinchi qonuniga ko'ra, ikkala zaryadga teng kuch ta'sir qiladi, hatto zaryadlar har xil bo'lsa ham.
+H Qo'llash sharti|Formula o'lchami oradagi masofadan ancha kichik jismlar, ya'ni **nuqtaviy zaryadlar** uchun to'g'ri. Hisobdan oldin nC ni C ga, cm ni m ga o'tkazing.
+R Masofa ikki marta ortsa @q1=5,q2=5,r=4 #r
+q Sharchalar 4 cm dan 8 cm ga uzoqlashtirildi. Kuch yarmiga tushadimi?
+t Masofa 2 marta ortsa, kuch... // 2 marta kamayadi // 4 marta kamayadi* // o'zgarmaydi
+b Zaryadlarni o'zgartirmang. Masofani 4, 8 va 16 cm qilib qo'ying.
+k Uchta kuch qiymatini yozib, qo'shni qiymatlar nisbatini toping.
+e Masofa formulaning maxrajida kvadratda turadi: $2^2 = 4$. Shuning uchun grafik tik tushib, keyin yotiqlashadi.
+x Masofa 3 marta kamaysa, kuch 3 marta ortadi // Kuch $3^2 = 9$ marta ortadi.
+y Kuch 36 μN edi. Masofa 3 marta orttirildi. Yangi kuch qancha? // 4 μN // $36/9 = 4 μN$.
+R Zaryad ikki marta ortsa @q1=2,q2=5,r=6 #q1,q2
+q Faqat bitta sharchaning zaryadini orttirsak, qaysi sharchaga ta'sir qiladigan kuch ortadi?
+t $q_1$ ikki marta ortsa, kuchlar... // faqat birinchisida ortadi // ikkalasida 2 marta ortadi* // ikkalasida 4 marta ortadi
+b Masofani 6 cm da qoldiring. $q_1$ ni 2 dan 4 nC ga oshiring.
+k Ikkala strelka uzunligini va kuch qiymatini solishtiring.
+e Kuch $q_1·q_2$ ko'paytmaga bog'liq. U ikkala jismga bir xil ta'sir qiladi, shuning uchun ikkala strelka birga uzayadi.
+x Katta zaryadga kattaroq kuch ta'sir qiladi // Ta'sir va aks ta'sir teng: ikkala zaryadga bir xil kuch ta'sir qiladi.
+y Kuch 10 μN edi. Ikkala zaryad 3 martadan orttirildi. Yangi kuch qancha? // 90 μN // $10·3·3 = 90 μN$.
+R Tortishadimi yoki itarishadimi @q1=6,q2=-4,r=6 #q2,q1
+q Bitta zaryadning ishorasi almashsa, kuch kattaligi o'zgaradimi?
+t $q_2 = +4 nC$ o'rniga –4 nC olinsa... // kuch kattaligi o'zgarmaydi, yo'nalishi almashadi* // kuch yo'qoladi // kuch 2 marta ortadi
+b $q_2$ ni –4 nC dan +4 nC ga o'tkazing, boshqa qiymatlarga tegmang.
+k Kuch qiymati va strelkalar yo'nalishini yozing.
+e Kattalik modullar bilan hisoblanadi, ishoralar faqat yo'nalishni belgilaydi: har xil bo'lsa tortishadi, bir xil bo'lsa itarishadi.
+x Kuch manfiy chiqsa, u nolga teng // Hisobda modullar olinadi. Ishoradan faqat tortishish yoki itarishish bilinadi.
+y +8 nC va –5 nC zaryadlar 6 cm masofada. Kuchni toping. // 1e-4 N // $9·10^9·8·10^{-9}·5·10^{-9}/0,06^2 = 10^{-4} N$.
+U Kuch masofa kvadratiga bog'liq, shuning uchun masofadagi kichik xato kuchda ikki baravar ko'rinadi. Masofa 2% xato bo'lsa, kuch taxminan 4% xato chiqadi. // Masofa 5% xato bilan o'lchandi. Kuchdagi xato taxminan necha foiz? // 10 % // $2·5 = 10%$.
+I $q_1 = 10 nC$, $q_2 = 10 nC$, $r = 10 cm$ bo'lsa, $F = 9·10^9·10·10/10^2 = 9·10^9 N$. // Birliklar o'tkazilmagan. $F = 9·10^9·10^{-8}·10^{-8}/0,1^2 = 9·10^{-5} N$. Milliard nyuton kuch maktab sharchasida bo'lishi mumkin emas.
+X Masofani kvadratga ko'tarish shart emas // Masofa 2 marta kamaysa, kuch 4 marta ortadi. Kvadrat unutilsa, natija butunlay buziladi.
+X nC ni to'g'ridan-to'g'ri qo'ysa bo'ladi // $k$ kulon va metrda berilgan. Avval $1 nC = 10^{-9} C$ qilib o'tkaziladi.
+X Zaryadlardan faqat biri ta'sir qiladi // Kuchlar juft bo'ladi, kattaligi teng, yo'nalishi qarama-qarshi.
+T Ikki zaryad orasidagi masofa 4 marta kamaydi. Kuch qanday o'zgaradi? // 16 marta ortadi // 4 marta ortadi // 16 marta kamayadi // 8 marta ortadi // $4^2 = 16$.
+T Ikkala zaryad 2 martadan, masofa ham 2 marta orttirildi. Kuch qanday o'zgaradi? // o'zgarmaydi // 4 marta ortadi // 2 marta ortadi // 4 marta kamayadi // $2·2/2^2 = 1$.
+T Zaryadlari 1 nC dan, oralig'i 3 cm. Kuch qancha? // 10 μN // 1 μN // 30 μN // 0,3 μN // $9·10^9·10^{-18}/9·10^{-4} = 10^{-5} N$.
+T +2q va –q zaryadlar ta'sirlashmoqda. Kuchlar haqida qaysi fikr to'g'ri? // kattaligi teng, bir-biriga qaragan // +2q ga 2 marta katta kuch // –q ga 2 marta katta kuch // kattaligi teng, tashqariga qaragan // Turli ishoralilar tortishadi, Nyutonning uchinchi qonuni bajariladi.
+T Kuchning masofaga bog'liqlik grafigi qanday? // egri, avval tik tushib, keyin yotiqlashadi // koordinata boshidan o'tuvchi to'g'ri chiziq // gorizontal chiziq // yuqoriga ko'tariluvchi egri chiziq // Kuch $1/r^2$ ga proporsional.
+T Kulon qonuni qaysi jismlar uchun aniq bajariladi? // oralig'iga nisbatan juda kichik jismlar uchun // istalgan shakldagi jismlar uchun // faqat metallar uchun // faqat musbat zaryadlar uchun // Bu shart nuqtaviy zaryad modelidir.
+T Kuch 80 μN edi. Bitta zaryad 2 marta kamaytirildi. Yangi kuch qancha? // 40 μN // 20 μN // 160 μN // 80 μN // Kuch zaryadga to'g'ri proporsional.
+T Grafikdagi bir nuqta silliq egri chiziqdan ancha yuqorida. Avvalo nima qilish kerak? // o'lchashni takrorlab, masofani tekshirish // nuqtani yashirib qo'yish // chiziqni shu nuqtadan o'tkazish // qonun noto'g'ri deb xulosa qilish // Ajralib turgan natija avval qayta o'lchash bilan tekshiriladi.
+B Kuch 9 marta kamayishi uchun masofani necha marta orttirish kerak? // 3 marta, chunki $3^2 = 9$.
+B Nega ikkala sharchaga ta'sir qiluvchi kuch teng? // Nyutonning uchinchi qonuniga ko'ra ta'sir va aks ta'sir teng.
+B Zaryadlardan biri nolga teng bo'lsa, Kulon kuchi qancha? // Nol, chunki ko'paytma nolga teng.
+A Lazerli printer kukuni silindrga elektr kuch bilan tortiladi. Muhandis silindr va kukun oralig'ini 2 marta qisqartirmoqchi. Bu nima beradi va qanday xavfi bor? // Kuch taxminan 4 marta ortadi, kukun aniqroq yopishadi. Ammo oraliq juda kichik bo'lsa, uchqun chiqishi yoki kukun keraksiz joyga ham yopishishi mumkin.
+@1.4 maydon
+S Shar sochga tegmasdan uni qanday "sezadi"?
+N elektr maydonni kuch chiziqlari bilan tasvirlayman
+N maydon kuchlanganligi va kuchni hisoblayman
+N muhit maydonni necha marta zaiflashtirishini topaman
+H Elektr maydon|Zaryad atrofidagi fazoda **elektr maydon** hosil bo'ladi. Boshqa zaryadga shu maydon ta'sir qiladi. Shuning uchun ta'sir vakuumda ham, tegmasdan ham seziladi.
+H Kuch chiziqlari|Chiziqlar musbat zaryaddan boshlanib, manfiy zaryadda yoki cheksizlikda tugaydi. Ular kesishmaydi. Zich joyda maydon kuchli. Ikki parallel plastinka orasidagi maydon **bir jinsli**.
+F f1_7
+H Maydon kuchlanganligi|Nuqtaga qo'yilgan zaryad o'zgarsa, kuch ham o'zgaradi, ammo $F/q$ nisbat o'zgarmaydi. Shu nisbat *E* maydonning o'zini tavsiflaydi, birligi N/C. Yo'nalishi musbat zaryadga ta'sir qiladigan kuch bilan bir xil.
+F f1_7b
+H Muhitning ta'siri|Dielektrik maydonni ε marta zaiflashtiradi. Kerosinda ε = 2,1, suvda 81. Shu bilan birga Kulon kuchi ham ε marta kamayadi.
+R Masofa ortsa, maydon susayadi @q=1,r=10,m=0 #r
+q Zaryaddan 10 cm va 20 cm uzoqlikda maydon necha marta farq qiladi?
+t Masofa 2 marta ortsa, E... // 2 marta kamayadi // 4 marta kamayadi* // o'zgarmaydi
+b Zaryad va muhitni o'zgartirmang. Masofani 10, 20 va 30 cm qiling.
+k E qiymatlarini yozib, $E·r^2$ ko'paytmani solishtiring.
+e $E·r^2$ ko'paytma bir xil chiqadi, demak, E masofa kvadratiga teskari proporsional.
+x Kuch chiziqlari tugagan joyda maydon ham tugaydi // Chiziqlar shartli tasvir. Maydon uzoqda ham bor, faqat juda kuchsiz.
+y 10 cm da E = 900 N/C. 30 cm da qancha? // 100 N/C // $900/9 = 100 N/C$.
+R Kuchlanganlik zaryadning belgisi @q=2,r=12,m=0 #q
+q Maydonni hosil qilgan zaryad 3 marta ortsa, kuch chiziqlari qanday o'zgaradi?
+t q 3 marta ortsa, shu nuqtadagi E... // 9 marta ortadi // 3 marta ortadi* // o'zgarmaydi
+b Masofani 12 cm da qoldirib, zaryadni 2 dan 6 nC ga oshiring, keyin ishorasini almashtiring.
+k E qiymatini va strelkalar yo'nalishini yozing.
+e E zaryadga to'g'ri proporsional. Musbat zaryadda strelkalar tashqariga, manfiyda ichkariga qaraydi.
+x Nuqtaga katta sinov zaryadi qo'yilsa, E ortadi // Kuch ortadi, ammo $F/q$ nisbati, ya'ni E o'zgarmaydi.
+y E = 3000 N/C nuqtaga 5 nC zaryad qo'yildi. Kuchni toping. // 1.5e-5 N // $5·10^{-9}·3000 = 1,5·10^{-5} N$.
+R Muhit maydonni to'sadi @q=4,r=10,m=0 #m,q
+q Zaryad kerosinga, keyin suvga botirilsa, maydon bilan nima bo'ladi?
+t Kerosinda (ε = 2,1) maydon vakuumdagiga nisbatan... // 2,1 marta kuchli // 2,1 marta kuchsiz* // bir xil
+b Zaryad va masofani saqlang. Muhitni vakuumdan kerosinga, keyin suvga almashtiring.
+k Uch muhitdagi E ni yozing va vakuumdagi qiymatga nisbatini toping.
+e Dielektrik molekulalari zaryad atrofida tartiblanib, uning ta'sirini qisman to'sadi: $E = E_0/ε$.
+x Suv maydonni kuchaytiradi, chunki tok o'tkazadi // Suvda ε = 81, nuqtaviy zaryad maydoni 81 marta kuchsizlanadi.
+y Vakuumda E = 8100 N/C. Suvda (ε = 81) qancha bo'ladi? // 100 N/C // $8100/81 = 100 N/C$.
+U Kuchlanganlik $E = F/q$ orqali topilganda kuch va zaryad xatolari qo'shiladi. Sinov zaryadi kichik bo'lishi kerak, aks holda u maydonni o'zgartirib yuboradi. // Kuch 3%, zaryad 2% xato bilan o'lchandi. E ning eng katta nisbiy xatosi necha foiz? // 5 % // $3 + 2 = 5%$.
+I Nuqtadagi zaryadni 2 marta orttirsak, shu nuqtaning maydon kuchlanganligi ham 2 marta ortadi. // Noto'g'ri. Kuch 2 marta ortadi, $E = F/q$ nisbat o'zgarmaydi. Tekshirish: 2 nC ga 8 μN, 4 nC ga 16 μN bo'lsa, ikkalasida ham 4000 N/C chiqadi.
+X Kuch chiziqlari kesishishi mumkin // Kesishgan nuqtada kuch ikki yo'nalishli bo'lib qolardi, bu mumkin emas.
+X Manfiy zaryadga kuch strelka bo'ylab ta'sir qiladi // Strelka musbat zaryad uchun chizilgan. Manfiyga kuch teskari yo'naladi.
+X Maydon faqat havoda bo'ladi // Maydon vakuumda ham bor, hatto u yerda eng kuchli.
+T Maydon kuchlanganligining birligi qaysi? // N/C // C/N // N·C // N·m // $E = F/q$, ya'ni nyuton taqsim kulon.
+T 4 nC zaryadga 20 μN kuch ta'sir qilmoqda. E qancha? // 5000 N/C // 80 N/C // 5 N/C // 0,2 N/C // $2·10^{-5}/4·10^{-9} = 5000$.
+T Kuch chiziqlari qayerda boshlanadi? // musbat zaryadda // manfiy zaryadda // istalgan nuqtada // neytral jismda // Ular musbatdan boshlanib, manfiyda yoki cheksizlikda tugaydi.
+T Bir jinsli maydonda zaryad musbat plastinkaga yaqinlashtirildi. Kuch qanday o'zgaradi? // o'zgarmaydi // ortadi // kamayadi // nolga tushadi // Bir jinsli maydonda E hamma nuqtada bir xil.
+T Vakuumda E = 420 N/C. Kerosinda (ε = 2,1) qancha? // 200 N/C // 882 N/C // 420 N/C // 95 N/C // $420/2,1 = 200$.
+T Zaryadli tomchi vertikal maydonda muallaq turibdi. Qaysi tenglik to'g'ri? // $q·E = m·g$ // $q = m·g$ // $E = m·g$ // $q·m = E·g$ // Elektr kuchi og'irlik kuchini muvozanatlaydi.
+T Zaryaddan 5 cm da E = 3600 N/C. 15 cm da qancha? // 400 N/C // 1200 N/C // 10 800 N/C // 900 N/C // Masofa 3 marta ortdi, E 9 marta kamaydi.
+T O'quvchi jadvalda $E·r^2$ ni hisobladi: 9,0; 9,1; 8,9; 12,4. Eng asosli xulosa qaysi? // oxirgi o'lchashni takrorlash kerak // E masofaga bog'liq emas // qonun bajarilmaydi // birinchi uchtasi xato // Uchtasi o'zaro mos, to'rtinchisi ajralib turibdi.
+B Kuch chiziqlari zich joy nimani bildiradi? // U yerda maydon kuchli.
+B Elektron maydonda qaysi tomonga harakatlanadi? // Kuch chiziqlariga qarshi, chunki zaryadi manfiy.
+B Vakuumda ε nechaga teng? // 1 ga.
+A Zavod mo'risiga elektr filtr o'rnatilmoqda: tutun zarralari zaryadlanib, plastinkaga tortiladi. Qaysi ikki o'zgarish tozalashni yaxshilaydi? // Maydon kuchlanganligini oshirish yoki zarralarga ko'proq zaryad berish: $F = q·E$ ortadi. Plastinkalarni vaqtida tozalab turish ham kerak. Kuchlanganlik haddan oshsa, uchqun chiqadi.
+@1.5 sfera
+S Yashin avtomobilga ursa ham, nega ichidagi odam zarar ko'rmaydi?
+N zaryad o'tkazgichning tashqi sirtida joylashishini tushuntiraman
+N Faradey qafasi qanday himoya qilishini izohlayman
+N o'tkir uch xossasini hayotiy misolda ko'rsataman
+H Zaryad sirtda|Metallda zaryadlar erkin ko'chadi. Bir xil ishorali zaryadlar bir-biridan itarilib, eng uzoq joyga, ya'ni tashqi sirtga chiqadi. O'tkazgich ichida ortiqcha zaryad ham, elektrostatik maydon ham bo'lmaydi.
+F f1_8
+H Faradey qafasi|Metall qobiq yoki zich to'r ichkarini tashqi maydondan himoya qiladi. Avtomobil kuzovi, mikroto'lqinli pech eshigidagi to'r va asboblarning metall qutisi shunga asoslangan.
+H O'tkir uchlar|Sharda zaryad tekis taqsimlanadi. Notekis jismda esa o'tkir uchlarga zich to'planadi. U yerdagi kuchli maydon havoni ionlashtiradi va *elektr shamol* hosil qiladi. Yuqori kuchlanishli qurilmalar qismlari shuning uchun yumaloq yasaladi.
+H Tashqarida-chi?|Zaryadlangan shar tashqarisida maydon bor. U xuddi zaryad markazda turgandek hisoblanadi: $E = k·q/r^2$, bu yerda *r* markazdan masofa va shar radiusidan katta.
+R Ichkarida maydon bormi @sh=0,q=5,x=5 #x
+q Zond metall shar markazidan tashqariga siljiydi. Asbob qayerda birinchi marta og'adi?
+t Shar ichida ($r < R$) maydon kuchlanganligi... // nolga teng* // sirtdagiga teng // markazda eng katta
+b Zaryadni o'zgartirmang. Zond masofasini 0 dan 20 cm gacha oshiring. Shar radiusi 10 cm.
+k 5, 9, 11 va 20 cm dagi E ni yozing.
+e Ichkarida barcha zaryadlarning maydonlari bir-birini yo'qqa chiqaradi. Tashqarida ular qo'shiladi va masofa bilan susayadi.
+x Kovak shar ichida zaryad yashiringan bo'ladi // Ortiqcha zaryad tashqi sirtda. Ichki devorga tekkan sharcha zaryad olmaydi.
+y Shar ichidagi nuqtada E necha N/C? // 0 N/C // O'tkazgich ichida muvozanatda maydon nolga teng.
+R O'tkir uch @sh=1,q=5,x=15 #sh,q
+q Bir xil zaryad shar va uchli jismga berildi. Qayerda uchqun oson chiqadi?
+t Uchli jismda zaryad... // tekis taqsimlanadi // uchida zichroq* // o'rtasida zichroq
+b Shaklni shardan uchli jismga almashtiring. Zaryadni o'zgartirmang.
+k Belgilar zichligini va eng katta sirt maydonini solishtiring.
+e Uchda egrilik katta, zaryadlar u yerga siqilib keladi. Maydon kuchayib, havoni ionlashtiradi.
+x O'tkir uch zaryadni yaratadi // Zaryad miqdori o'sha-o'sha, faqat taqsimlanishi o'zgaradi.
+y Yashinqaytargich sterjenining uchi nega o'tkir? // - // Uchda maydon kuchli, havo ionlashadi va yashin aynan sterjenga yo'naladi.
+R Tashqaridagi maydon @sh=0,q=2,x=15 #x,q
+q Shardan uzoqlashganda qutqaruvchi xavfsiz masofani qanday biladi?
+t Markazdan masofa 15 cm dan 30 cm ga ortsa, E... // 2 marta kamayadi // 4 marta kamayadi* // nolga tushadi
+b Zaryadni 2 nC qilib, zondni 15 va 30 cm ga qo'ying.
+k Ikkala qiymat nisbatini hisoblang.
+e Tashqarida shar nuqtaviy zaryaddek ta'sir qiladi: $E$ masofa kvadratiga teskari.
+x Faradey qafasi tashqaridagi odamni ham himoya qiladi // Himoya faqat qobiq ichida. Tashqarida maydon bor.
+y Zaryadi 1 nC shar markazidan 30 cm uzoqda E qancha? // 100 N/C // $9·10^9·10^{-9}/0,3^2 = 100 N/C$.
+U Model ideal muvozanatni ko'rsatadi. Haqiqiy qafasda teshiklar bor, shuning uchun ichkaridagi maydon aynan nol emas, juda kichik bo'ladi. // Tashqarida 2000 N/C, qafas ichida 10 N/C qoldi. Maydonning necha foizi o'tgan? // 0.5 % // $10/2000·100% = 0,5%$.
+I Avtomobilda odamni rezina g'ildiraklar himoya qiladi, chunki rezina tokni o'tkazmaydi. // Asosiy himoya metall kuzov: zaryad uning tashqi sirtidan o'tadi. Kilometrlab havoni teshgan yashin uchun bir necha santimetr rezina to'siq emas.
+X Zaryad metallning butun hajmiga teng tarqaladi // Zaryadlar itarilib, sirtga chiqadi. Ichki devorga tekkan sharcha zaryadlanmaydi.
+X Qafas yaxlit metalldan bo'lishi shart // Zich metall to'r ham himoya qiladi, teshiklari kichik bo'lsa yetarli.
+X Mato tomli mashina ham xavfsiz // Mato dielektrik, yo'lovchi atrofida metall qobiq uziladi.
+T Zaryadlangan metall shar ichida E qancha? // 0 // sirtdagiga teng // $k·q/R^2$ // cheksiz katta // Muvozanatda o'tkazgich ichida maydon bo'lmaydi.
+T Zaryad notekis jismning qayerida eng zich? // o'tkir uchida // botiq joyida // markazida // hamma joyda bir xil // O'tkir uchda zaryadlar to'planadi.
+T Qaysi qurilma Faradey qafasiga misol? // mikroto'lqinli pech eshigidagi metall to'r // plastmassa quti // rezina qo'lqop // shisha banka // Metall to'r nurlanishni ichkarida ushlaydi.
+T Zond kovak sharning ichki devoriga tekkizilib, elektroskopga olib borildi. Nima kuzatiladi? // yaproqchalar ochilmaydi // yaproqchalar keng ochiladi // uchqun chiqadi // elektroskop musbat zaryadlanadi // Ichki devorda ortiqcha zaryad yo'q.
+T Shar radiusi 10 cm, zaryadi 4 nC. Markazdan 20 cm da E qancha? // 900 N/C // 3600 N/C // 1800 N/C // 0 // $9·10^9·4·10^{-9}/0,04 = 900$.
+T Yuqori kuchlanishli qurilma uchun qaysi shakl ma'qul? // silliq shar // o'tkir qirrali quti // igna // arra tishli disk // Silliq sirtda maydon kuchsizroq, havo ionlashmaydi.
+T Telefon metall qozonga solindi, lekin qo'ng'iroq o'tdi. Eng ehtimolli sabab qaysi? // qopqoq zich yopilmagan // metall signalni kuchaytiradi // telefon zaryadsiz // qozon juda og'ir // Tirqishdan signal o'tadi, qobiq yaxlit emas.
+T Samolyot qanotidagi ingichka simchalar nima uchun kerak? // to'plangan zaryadni havoga chiqarish uchun // qanotni isitish uchun // tezlikni o'lchash uchun // antennani almashtirish uchun // O'tkir uchlardan zaryad havoga oson ketadi.
+B Zaryad metall sharning qayerida? // Tashqi sirtida.
+B Elektr shamol nima? // O'tkir uch yaqinida ionlashgan havoning oqimi.
+B Lift ichida telefon aloqasi nega yomonlashadi? // Metall kabina Faradey qafasi kabi signalni to'sadi.
+A Maktabga nozik o'lchov asbobi olindi, lekin yonidagi elektrofor mashina ko'rsatishni buzmoqda. Qanday himoya taklif qilasiz? // Asbobni yerga ulangan metall quti yoki to'r ichiga joylash. Tashqi maydon ichkariga o'tmaydi. Plastmassa quti yordam bermaydi.
+@1.6 chaqmoq
+S Chaqmoqni ko'rdingiz, gumburlash esa keyin eshitildi. Bu vaqtdan masofani topsa bo'ladimi?
+N chaqmoq qanday hosil bo'lishini bosqichlab tushuntiraman
+N chaqnash va gumburlash orasidagi vaqtdan masofani hisoblayman
+N yashindan saqlanish qoidalarini asoslayman
+H Bulutdagi zaryad|Bulutda muz zarralari va tomchilar to'qnashib zaryadlanadi. Yengil musbat zarralar tepaga chiqadi, og'irroq manfiylari pastda qoladi. Bulut ostidagi yer sirti musbat zaryadlanadi.
+F f1_9
+H Chaqmoq va momaqaldiroq|Maydon juda kuchayganda havo ionlashib, o'tkazgichga aylanadi va ulkan uchqun chaqnaydi. Yo'lidagi havo keskin qizib kengayadi, shu tovush **momaqaldiroqdir**.
+H Masofani topish|Yorug'lik deyarli darhol yetib keladi, tovush esa sekundiga 340 m yo'l bosadi. Shuning uchun $s = v·t$: har 3 soniya taxminan 1 km ga to'g'ri keladi.
+H Himoya|Yashin ko'pincha baland narsalarga uradi. **Yashinqaytargich** zaryadni bino chetlab yerga o'tkazadi. Ochiq dalada yakka daraxt ostida turmang, suvdan chiqing, bino yoki yopiq avtomobilga kiring.
+R Vaqt masofani aytadi @s=1.36,v=340 #s
+q Chaqnashdan keyin sanashni boshladingiz. Sanash uzunroq bo'lsa, xavf yaqinmi yoki uzoqmi?
+t Masofa 2 marta ortsa, kutish vaqti... // 2 marta ortadi* // 4 marta ortadi // o'zgarmaydi
+b Masofani 0,68 km qilib "Boshlash"ni bosing, keyin 1,36 km bilan takrorlang.
+k Tovush kuzatuvchiga yetgan paytdagi vaqtni yozing.
+e Tovush tezligi o'zgarmas, demak, $t = s/v$: masofa va vaqt to'g'ri proporsional.
+x Momaqaldiroq chaqmoqdan keyin hosil bo'ladi // Ikkalasi deyarli bir paytda hosil bo'ladi, tovush sekinroq yetib keladi.
+y Gumburlash 5 s dan keyin eshitildi. Masofani toping. // 1700 m // $340·5 = 1700 m$.
+R Bulut yaqinlashyaptimi @s=3.4,v=340 #s
+q Birinchi marta 10 s, keyingisida 6 s sanadingiz. Bulut qayoqqa ketyapti?
+t Vaqt kamaysa, bulut... // yaqinlashyapti* // uzoqlashyapti // joyida turibdi
+b Avval 3,4 km, keyin 2,04 km masofani qo'yib, ikkala vaqtni o'lchang.
+k Vaqtlar va masofalar ayirmasini yozing.
+e Vaqt qisqargani tovush yo'li qisqarganini bildiradi. Bulut 1360 m yaqinlashdi.
+x Kuchli tovush har doim yaqin masofani bildiradi // Tovush balandligi chaqmoq kuchiga ham bog'liq. Masofani vaqt ko'rsatadi.
+y Vaqt 9 s dan 6 s ga kamaydi. Bulut necha metr yaqinlashdi? // 1020 m // $340·3 = 1020 m$.
+R Havo harorati va tovush @s=1.7,v=330 #v,s
+q Issiq kunda tovush tezroq tarqaladi. Bu bahoni o'zgartiradimi?
+t Tovush tezligi ortsa, shu masofa uchun vaqt... // ortadi // kamayadi* // o'zgarmaydi
+b Masofani 1,7 km da saqlab, tezlikni 330 dan 350 m/s ga oshiring.
+k Ikki vaqt orasidagi farqni foizda toping.
+e Farq atigi 6% atrofida. Shuning uchun 340 m/s bilan tez baho berish yetarli.
+x Yorug'likning yetib kelish vaqtini ham hisobga olish shart // Yorug'lik 1 km ni sekundning yuz mingdan bir ulushida o'tadi, bu sezilmaydi.
+y Tezlik 340 m/s, masofa 2,04 km. Vaqtni toping. // 6 s // $2040/340 = 6 s$.
+U Qo'l bilan sekundomer bosishda reaksiya vaqti taxminan 0,2–0,3 s. Bu masofada $340·0,3 ≈ 100 m$ xato beradi. // Reaksiya xatosi 0,2 s bo'lsa, masofadagi xato qancha? // 68 m // $340·0,2 = 68 m$.
+I Gumburlash 3 soniyadan keyin eshitildi, demak, chaqmoq 3 km uzoqlikda. // Noto'g'ri: $340·3 = 1020 m$, ya'ni taxminan 1 km. Har 3 soniya 1 km ga to'g'ri keladi.
+X Yakka daraxt ostida yashindan saqlansa bo'ladi // Baland daraxtga yashin ko'p uradi. Undan uzoqlashish kerak.
+X Yashinqaytargich yashinni qaytaradi // U yashinni o'ziga qabul qilib, zaryadni sim orqali yerga o'tkazadi.
+X Rezina etik yashindan himoya qiladi // Kilometrlab havoni teshgan uchqun uchun yupqa rezina to'siq bo'lmaydi.
+T Chaqnash va gumburlash orasida 4 s o'tdi. Masofa qancha? // 1360 m // 85 m // 4 km // 340 m // $340·4 = 1360$.
+T Momaqaldiroq ovozi nimadan paydo bo'ladi? // qizigan havoning keskin kengayishidan // bulutlarning urilishidan // yomg'ir tomchilaridan // yer silkinishidan // Uchqun yo'lidagi havo portlashsimon kengayadi.
+T Momaqaldiroqda eng xavfsiz joy qaysi? // yopiq metall kuzovli avtomobil // yakka daraxt osti // ko'l bo'yi // tepalik // Kuzov Faradey qafasi vazifasini bajaradi.
+T Yashin bilan yerga 16 C o'tdi. Bu nechta elektron? // $10^{20}$ // $10^{19}$ // $2,56·10^{-18}$ // $1,6·10^{20}$ // $16/1,6·10^{-19} = 10^{20}$.
+T Yashinqaytargichning qaysi qismi bo'lmasa, u xavfli bo'lib qoladi? // yerga ulanuvchi sim // sterjenning bo'yog'i // tom rangi // sterjen yonidagi antenna // Zaryad yerga o'ta olmasa, bino orqali o'tadi.
+T 10 minutda bulut 3 km yaqinlashdi. Tezligi qancha? // 5 m/s // 0,3 m/s // 30 m/s // 50 m/s // $3000/600 = 5$.
+T Bulutning pastki qismi manfiy bo'lsa, ostidagi yer sirti qanday zaryadlanadi? // musbat // manfiy // zaryadlanmaydi // navbat bilan o'zgaradi // Yerdagi elektronlar itarilib, sirtda musbat zaryad qoladi.
+T Qaysi dalil bulut uzoqlashayotganini ko'rsatadi? // kechikish vaqti uzaymoqda // yomg'ir kuchaydi // chaqnash yorug'roq // harorat pasaydi // Kechikish masofaga proporsional.
+B 12 soniya kechikish necha kilometr? // Taxminan 4 km: $340·12 = 4080 m$.
+B Uyda momaqaldiroq paytida nima qilinadi? // Simli asboblar rozetkadan uziladi, derazadan uzoqroq turiladi.
+B Nega suvda qolish xavfli? // Suv tokni o'tkazadi va ochiq joyda odam baland nuqta bo'lib qoladi.
+A Sinf sayohatida ochiq dalada momaqaldiroq boshlandi. Kechikish 9 s, 5 daqiqadan keyin 5 s. 1 km narida bino, 100 m narida yakka terak bor. Qanday qaror qilasiz? // Bulut yaqinlashmoqda: 3060 m dan 1700 m ga keldi. Darhol binoga yo'l olish kerak. Ulgurilmasa, terakdan uzoqda pastqam joyda oyoqlarni juftlab cho'nqayiladi.

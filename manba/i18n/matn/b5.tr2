@@ -1,0 +1,548 @@
+483 Магнитное поле действует на провод с током. Чем больше поле, ток и длина провода в поле, тем больше сила.|A magnetic field acts on a wire carrying current. The larger the field, the current and the length of wire in the field, the larger the force.
+484 Сила, действующая на проводник с током.|Force on a conductor carrying current.
+485 Условие|Condition
+486 {1} верно, когда провод <i>перпендикулярен</i> силовым линиям. Если он параллелен, сила равна нулю. 1 Тл = 1 Н/(А·м).|{1} holds when the wire is <i>perpendicular</i> to the field lines. If it is parallel, the force is zero. 1 T = 1 N/(A·m).
+487 Правило левой руки|Left-hand rule
+488 Силовые линии входят в ладонь, четыре пальца по току, отставленный большой палец показывает силу.|Let the field lines enter your palm and four fingers point along the current; the outstretched thumb shows the force.
+489 Параллельные токи|Parallel currents
+490 Токи одного направления притягиваются, противоположные отталкиваются.|Currents in the same direction attract, opposite currents repel.
+491 Взаимодействие параллельных токов.|Interaction of parallel currents.
+492 <i>B</i> – магнитная индукция (Тл), <i>I</i> – сила тока (А), <i>l</i> – длина проводника в поле (м). Верно, когда проводник <i>перпендикулярен</i> силовым линиям.|<i>B</i> – magnetic induction (T), <i>I</i> – current (A), <i>l</i> – length of conductor in the field (m). Holds when the conductor is <i>perpendicular</i> to the field lines.
+493 Провод длиной 25 см расположен перпендикулярно полю с индукцией 0,2 Тл. По нему идёт ток 4 А. Найдите силу Ампера.|A 25 cm wire lies perpendicular to a field of 0.2 T. It carries a current of 4 A. Find the Ampère force.
+494 0,2 Н. Это равно весу груза 20 г.|0.2 N. This equals the weight of a 20 g load.
+495 Горизонтальный провод массой 8 г и длиной 20 см висит в поле 0,5 Тл без опоры. Какой ток идёт по нему? {1}.|A horizontal wire of mass 8 g and length 20 cm floats in a 0.5 T field. What current flows in it? {1}.
+496 В равновесии сила Ампера равна силе тяжести: {1}.|In equilibrium the Ampère force equals the force of gravity: {1}.
+497 0,8 А. Сила Ампера обязательно должна быть направлена вверх.|0.8 A. The Ampère force must point upwards.
+498 У зарядов одинаковые знаки отталкиваются, а у токов одинаковые направления <i>притягиваются</i>. Не путайте!|For charges, like signs repel; for currents, like directions <i>attract</i>. Do not mix them up!
+499 Провод перпендикулярен полю, поле между полюсами однородное.|The wire is perpendicular to the field, and the field between the poles is uniform.
+500 0,2 Тл, 4 А, 25 см. Какова сила?|0.2 T, 4 A, 25 cm. What is the force?
+501 {1}, {2}, {3}. Сколько тесла индукция?|{1}, {2}, {3}. How many teslas is the induction?
+502 Какой ток нужен, чтобы провод 5 г, 10 см висел в поле 0,5 Тл ({1})?|What current makes a 5 g, 10 cm wire float in 0.5 T ({1})?
+503 Погрешности B, I и l складываются в относительной погрешности силы. Особенно у края поля B бывает меньше.|The errors of B, I and l add up in the relative error of the force. Near the edge of the field B is smaller.
+504 Погрешность B 3%, I 1%, l 1%. Сколько процентов погрешность силы?|The error of B is 3%, of I 1%, of l 1%. What is the error of the force in percent?
+505 Токи одного направления отталкиваются, ведь одинаковые заряды тоже отталкиваются.|Currents in the same direction repel, because like charges repel too.
+506 С токами наоборот: одинаково направленные <i>притягиваются</i>. Провода нейтральны, между ними действует магнитная сила.|For currents it is the opposite: like directions <i>attract</i>. The wires are neutral; a magnetic force acts between them.
+507 Для нахождения силы используют правую руку|The right hand is used to find the force
+508 Для поля правая, для силы левая рука.|Right hand for the field, left hand for the force.
+509 Длину можно подставлять в сантиметрах|The length can be put in centimetres
+510 В метрах: 25 см = 0,25 м.|In metres: 25 cm = 0.25 m.
+511 Если провод параллелен полю, сила та же|If the wire is parallel to the field, the force is the same
+512 В параллельном положении сила равна нулю.|In the parallel position the force is zero.
+513 0,5 Тл, 2 А, 0,3 м. Сила?|0.5 T, 2 A, 0.3 m. The force?
+514 Провод параллелен силовым линиям. Сила?|The wire is parallel to the field lines. The force?
+515 равна току|equal to the current
+516 Вклад даёт только перпендикулярная составляющая.|Only the perpendicular component contributes.
+517 Поменяли и ток, и полюсы магнита. Направление силы?|Both the current and the magnet’s poles were reversed. The direction of the force?
+518 станет обратным|reverses
+519 повернётся на 90°|turns by 90°
+520 Две замены отменяют друг друга.|The two changes cancel each other.
+521 Сила известна, как найти {1}?|The force is known. How do we find {1}?
+522 Из {1}.|From {1}.
+523 В соседних проводах линии передачи токи противоположны. Они?|Neighbouring wires of a transmission line carry opposite currents. They…?
+524 вращаются|rotate
+525 Правило параллельных токов.|The rule of parallel currents.
+526 Весу скольких граммов груза равна сила 0,1 Н ({1})?|A force of 0.1 N equals the weight of how many grams ({1})?
+527 Что увеличивает громкость динамика?|What makes a loudspeaker louder?
+528 уменьшение длины провода|a shorter wire
+529 цвет магнита|the colour of the magnet
+530 сила тока в катушке|the current in the coil
+531 влажность воздуха|the humidity of the air
+532 Чтобы сила выросла в 4 раза?|To make the force 4 times larger?
+533 увеличить ток и длину в 2 раза каждый|increase the current and length 2 times each
+534 уменьшить длину в 4 раза|decrease the length 4 times
+535 уменьшить B в 2 раза|decrease B 2 times
+536 увеличить в 2 раза только ток|increase only the current 2 times
+537 Какой рукой находят направление силы?|Which hand gives the direction of the force?
+538 Левой рукой.|The left hand.
+539 Чему равна 1 Тл?|What does 1 T equal?
+540 Токи одного направления?|Currents in the same direction?
+541 Притягиваются.|They attract.
+542 На провод 50 см в поле 0,4 Тл действует сила 1,6 Н. Какова сила тока?|A force of 1.6 N acts on a 50 cm wire in a 0.4 T field. What is the current?
+543 Длину провода увеличили в 2 раза, а ток уменьшили в 4 раза. Как изменится сила Ампера?|The wire was made 2 times longer and the current 4 times smaller. How does the Ampère force change?
+544 Куда будет направлена сила на рис. 5.6, если поменять и полюсы магнита, и направление тока?|In Fig. 5.6, which way does the force point if both the magnet’s poles and the current are reversed?
+545 Не изменится, две замены гасят друг друга: сила, как и раньше, направлена вправо.|It does not change; the two changes cancel: the force still points right.
+546 Если по мягкому проводу в виде пружины пропустить большой ток, он сожмётся или растянется? Почему?|If a large current passes through a soft wire shaped like a spring, does it shrink or stretch? Why?
+547 Сожмётся: в соседних витках токи направлены одинаково, они притягиваются.|It shrinks: the currents in neighbouring turns run the same way, so they attract.
+548 Провод длиной 40 см и массой 10 г расположен горизонтально и перпендикулярно силовым линиям в поле 0,25 Тл.|A wire 40 cm long with a mass of 10 g is horizontal and perpendicular to the field lines in a 0.25 T field.
+549 Вычислите силу Ампера при токе 3 А.|Calculate the Ampère force at a current of 3 A.
+550 Какой ток нужен, чтобы провод висел без опоры? {1}.|What current is needed for the wire to float? {1}.
+551 Что делать, если сила направлена не вверх? Назовите два способа.|What should be done if the force does not point up? Give two ways.
+552 Изменить направление тока или направление магнитного поля.|Reverse the current or the magnetic field.
+553 Какая сила действует на провод 0,3 м с током 2 А в поле 0,5 Тл в перпендикулярном положении?|What force acts on a 0.3 m wire carrying 2 A perpendicular to a 0.5 T field?
+554 Выразите <i>B</i>, <i>I</i> и <i>l</i> из формулы {1}.|Rearrange {1} for <i>B</i>, <i>I</i> and <i>l</i>.
+555 Во сколько раз изменится сила Ампера?|How many times does the Ampère force change?
+556 <i>B</i> увеличилась в 3 раза:|<i>B</i> increased 3 times:
+557 <i>I</i> увеличилась в 2 раза, <i>l</i> уменьшилась в 2 раза:|<i>I</i> increased 2 times, <i>l</i> decreased 2 times:
+558 провод повернули параллельно силовым линиям:|the wire was turned parallel to the field lines:
+559 сила станет равна нулю.|the force becomes zero.
+560 Для каждого случая на рис. 5.5 изобразите направление силы Ампера или напишите «нуль».|For each case in Fig. 5.5 draw the direction of the Ampère force or write “zero”.
+561 Провода с током в магнитном поле|Wires with current in a magnetic field
+562 A: вправо; B: вниз; D: влево; E: нуль (ток параллелен силовым линиям).|A: right; B: down; D: left; E: zero (the current is parallel to the field lines).
+563 Провод длиной 10 см расположили перпендикулярно магнитному полю и измерили силу при разных токах.|A 10 cm wire was placed perpendicular to a magnetic field and the force was measured at different currents.
+564 Зависимость силы Ампера от тока|Ampère force against current
+565 Найдите магнитную индукцию.|Find the magnetic induction.
+566 Магнит поставили на электронные весы, они показали 250,0 г. Между полюсами магнита провели закреплённый горизонтальный провод. При токе 3 А весы показали 251,5 г. Длина провода в поле 5 см.|A magnet was put on an electronic balance, which read 250.0 g. A fixed horizontal wire was passed between the magnet’s poles. At a current of 3 A the balance read 251.5 g. The length of wire in the field is 5 cm.
+567 Почему изменились показания весов? Используйте третий закон Ньютона.|Why did the reading change? Use Newton’s third law.
+568 Поле толкает провод вверх, а провод с такой же силой толкает магнит вниз.|The field pushes the wire up, and the wire pushes the magnet down with an equal force.
+569 Найдите силу Ампера и магнитную индукцию.|Find the Ampère force and the magnetic induction.
+570 Что покажут весы, если изменить направление тока?|What does the balance show if the current is reversed?
+571 По двум параллельным кабелям при коротком замыкании прошёл огромный ток в противоположных направлениях, и кабели вырвало из креплений. Объясните причину. Что вы посоветуете при проектировании кабелей?|In a short circuit a huge current passed in opposite directions through two parallel cables, and they were torn from their clamps. Explain why. What do you advise when designing cables?
+572 Противоположно направленные токи отталкиваются. Каждый провод находится в поле другого; с ростом тока растут и поле, и сила, поэтому сила очень велика. Совет: прочные и часто поставленные крепления, больше расстояние между проводами, быстродействующий предохранитель.|Opposite currents repel. Each wire is in the other’s field; as the current rises, both the field and the force on it rise, so the force is very large. Advice: strong, closely spaced clamps, more distance between the wires, a fast-acting fuse.
+573 Как изменится результат, если увеличить силу тока I (знак – направление)?|How does the result change if the current I (its sign shows direction) increases?
+574 Для школьной выставки вы хотите сделать «парящий провод». Что лучше: увеличить ток или взять более сильный магнит?|You want to make a “floating wire” for a school exhibition. Is it better to raise the current or to use a stronger magnet?
+575 сожмётся|shrinks
+576 растянется|stretches
+577 нуль|zero
+578 найдёте силу Ампера и её направление|find the Ampère force and its direction
+579 определите магнитную индукцию по графику <i>F–I</i>|find the magnetic induction from an <i>F–I</i> graph
+580 объясните, как измерить силу Ампера с помощью весов|explain how to measure the Ampère force with a balance
+581 Лучше более сильный магнит: нужный ток уменьшится, и провод меньше нагреется ({1}). Батарею подключают ненадолго, с неодимовым магнитом обращаются осторожно.|A stronger magnet is better: less current is needed and the wire heats less ({1}). Connect the battery briefly and be careful with the neodymium magnet.
+582 <b>Правило левой руки:</b> силовые линии входят в ладонь, четыре пальца по току, отставленный на 90° большой палец показывает силу. Правой рукой находите поле, <i>левой</i> – силу.|<b>Left-hand rule:</b> field lines enter the palm, four fingers point along the current, and the thumb held at 90° shows the force. Find the field with the right hand and the force with the <i>left</i>.
+583 Применяю правило левой руки|I can use the left-hand rule
+584 Называю взаимодействие параллельных токов|I can say how parallel currents act on each other
+585 рамка в магнитном поле|loop in a magnetic field
+586 Почему она поворачивается?|Why does it turn?
+587 На двух сторонах рамки ток направлен противоположно. Поэтому и силы Ампера противоположны и поворачивают рамку.|On the two sides of the loop the current runs in opposite directions. So the Ampère forces are opposite too and turn the loop.
+588 Рамка с током в магнитном поле.|Loop carrying current in a magnetic field.
+589 Равновесие|Equilibrium
+590 Если плоскость рамки перпендикулярна силовым линиям, силы только растягивают её. Вращающее действие наибольшее, когда плоскость параллельна линиям.|If the plane of the loop is perpendicular to the field lines, the forces only stretch it. The turning effect is greatest when the plane is parallel to the lines.
+591 На сторону рамки из <i>N</i> витков действует сила {1}.|A force {1} acts on the side of a loop with <i>N</i> turns.
+592 Стрелочный прибор|Pointer instrument
+593 Повороту катушки сопротивляется пружина. В амперметре параллельно катушке включают малое сопротивление, в вольтметре последовательно – большое.|A spring resists the turning of the coil. An ammeter has a small resistance in parallel with the coil, a voltmeter a large one in series.
+594 Квадратная рамка со стороной 10 см имеет 50 витков. По ней идёт ток 0,2 А, {1}. Какая сила действует на одну её сторону, перпендикулярную силовым линиям?|A square loop with 10 cm sides has 50 turns. It carries 0.2 A, {1}. What force acts on one side perpendicular to the field lines?
+595 На один виток {1}, на <i>N</i> витков {2}.|On one turn {1}, on <i>N</i> turns {2}.
+596 0,1 Н. На один виток сила была бы лишь 0,002 Н, поэтому витков делают много.|0.1 N. For one turn the force would be only 0.002 N, so many turns are used.
+597 Поле однородное.|The field is uniform.
+598 Сторона 10 см, 50 витков, 0,2 А, 0,1 Тл. Какова сила?|Side 10 cm, 50 turns, 0.2 A, 0.1 T. What is the force?
+599 При 0° момент 0,01 Н·м. Сколько Н·м при 60° ({1})?|The torque is 0.01 N·m at 0°. How many N·m at 60° ({1})?
+600 На 1 виток 0,002 Н. Сколько ньютонов на 200 витков?|0.002 N for 1 turn. How many newtons for 200 turns?
+601 Если смотреть на стрелку сбоку, показание прочтут неверно. Смотрите перпендикулярно шкале.|If the pointer is viewed at an angle, the reading is wrong. Look straight at the scale.
+602 Шкала 0–2 А, 40 делений. Сколько ампер цена деления?|The scale is 0–2 A with 40 divisions. How many amperes is one division?
+603 К амперметру последовательно подключают большое сопротивление, к вольтметру параллельно малое.|An ammeter has a large resistance in series, a voltmeter a small one in parallel.
+604 Наоборот. В амперметре параллельный малый шунт, в вольтметре последовательное большое сопротивление.|The other way round. An ammeter has a small shunt in parallel, a voltmeter a large resistance in series.
+605 Рамка вращается безостановочно|The loop turns without stopping
+606 Она останавливается в положении равновесия. Для непрерывного вращения нужен коллектор.|It stops in equilibrium. A commutator is needed for continuous rotation.
+607 Вольтметр «чувствует» напряжение непосредственно|A voltmeter “senses” voltage directly
+608 Он чувствует малый ток, идущий через него, а шкала размечена в вольтах.|It senses the small current through it; the scale is marked in volts.
+609 Стрелку поворачивает пружина|The spring turns the pointer
+610 Пружина возвращает её к нулю, а поворачивает сила Ампера.|The spring returns it to zero; the Ampère force turns it.
+611 Когда рамка не поворачивается?|When does the loop not turn?
+612 когда ток большой|when the current is large
+613 когда витков много|when there are many turns
+614 когда её плоскость перпендикулярна линиям|when its plane is perpendicular to the lines
+615 когда она параллельна|when it is parallel
+616 Положение равновесия.|The equilibrium position.
+617 {1}, {2}, {3}, {4}. Сила?|{1}, {2}, {3}, {4}. The force?
+618 Зачем в стрелочном приборе пружина?|Why does a pointer instrument have a spring?
+619 для намагничивания|to magnetise it
+620 чтобы отклонение было пропорционально току и стрелка возвращалась|so that the deflection is proportional to current and the pointer returns
+621 для подачи тока|to supply current
+622 Пружина оказывает сопротивление.|The spring provides resistance to turning.
+623 Каков шунт амперметра?|What is an ammeter’s shunt like?
+624 большое сопротивление, последовательно|a large resistance in series
+625 батарея|a battery
+626 Большая часть тока идёт через него.|Most of the current goes through it.
+627 Если ток пустить в обратную сторону, стрелка?|If the current is reversed, the pointer…?
+628 отклонится в обратную сторону|deflects the other way
+629 Направление сил меняется.|The forces reverse.
+630 Что общего у динамика и стрелочного прибора?|What do a loudspeaker and a pointer instrument have in common?
+631 катушка с током в магните|a coil with current in a magnet
+632 В обоих действует сила Ампера.|The Ampère force acts in both.
+633 Шкала 0–5 В, 50 делений, стрелка на 32-м делении. Напряжение?|The scale is 0–5 V with 50 divisions; the pointer is at division 32. The voltage?
+634 Как повысить чувствительность?|How is the sensitivity increased?
+635 более жёсткая пружина|a stiffer spring
+636 мало витков|few turns
+637 тяжёлая стрелка|a heavy pointer
+638 более сильный магнит|a stronger magnet
+639 С ростом B растёт и поворот.|As B increases, so does the turn.
+640 Что поворачивает рамку?|What turns the loop?
+641 Противоположные силы Ампера на двух её сторонах.|Opposite Ampère forces on its two sides.
+642 Сила на сторону рамки из N витков?|The force on the side of a loop with N turns?
+643 Что во что превращает динамик?|What does a loudspeaker turn into what?
+644 Электрическую энергию в звуковые колебания.|Electrical energy into sound vibrations.
+645 Что будет, если пропустить через стрелочный прибор ток обратного направления?|What happens if the current through a pointer instrument is reversed?
+646 Стрелка отклонится в обратную сторону (влево от нуля), может упереться в ограничитель и повредиться.|The pointer deflects the other way (left of zero) and may hit the stop and be damaged.
+647 Как поведёт себя стрелка, если убрать пружину из прибора?|How does the pointer behave if the spring is removed from the instrument?
+648 Даже при малом токе повернётся до положения равновесия, показание не будет соответствовать силе тока.|Even a small current turns it all the way to equilibrium; the reading does not match the current.
+649 Действует ли сила Ампера на рамку в положении равновесия? Объясните.|Does the Ampère force act on a loop in equilibrium? Explain.
+650 Действует, но силы только растягивают рамку, вращающее действие равно нулю.|Yes, but the forces only stretch the loop; their turning effect is zero.
+651 Какую роль играет каждая часть стрелочного прибора?|What does each part of a pointer instrument do?
+652 постоянный магнит:|permanent magnet:
+653 создаёт магнитное поле|creates a magnetic field
+654 катушка:|coil:
+655 при прохождении тока поворачивается под действием сил Ампера|turns under the Ampère forces when current flows
+656 спиральная пружина:|spiral spring:
+657 сопротивляется повороту и возвращает стрелку к нулю, когда ток исчезает.|resists the turning and returns the pointer to zero when the current stops.
+658 На рис. 5.6 сверху показаны два положения рамки между полюсами магнита. Кружки – сечения боковых сторон рамки.|Fig. 5.6 shows from above two positions of a loop between a magnet’s poles. The small circles are cross-sections of the loop’s sides.
+659 Изобразите силу, действующую на каждую сторону.|Draw the force on each side.
+660 В обоих положениях на ⊙ вверх, на ⊗ вниз (в плоскости рисунка).|In both positions up on ⊙ and down on ⊗ (in the plane of the figure).
+661 В каком положении рамка поворачивается, а в каком находится в равновесии? Обоснуйте.|In which position does the loop turn, and in which is it in equilibrium? Justify.
+662 в равновесии|in equilibrium
+663 поворачивается, в равновесии|turns, in equilibrium
+664 В положении A поворачивается: силы противоположны и действуют вдоль разных прямых. В положении B равновесие: силы на одной прямой и только растягивают рамку.|In position A it turns: the forces are opposite and act along different lines. In position B there is equilibrium: the forces lie on one line and only stretch the loop.
+665 По квадратной рамке со стороной 8 см из 100 витков идёт ток 0,05 А, {1}. Какая сила действует на сторону, перпендикулярную силовым линиям?|A square loop with 8 cm sides and 100 turns carries 0.05 A, {1}. What force acts on a side perpendicular to the field lines?
+666 Сопротивление катушки стрелочного прибора 100 Ом, стрелка полностью отклоняется при 1 мА.|The coil of a pointer instrument has a resistance of 100 Ω, and the pointer deflects fully at 1 mA.
+667 Каково напряжение на катушке при полном отклонении?|What is the voltage across the coil at full deflection?
+668 Какой шунт нужен, чтобы сделать из него амперметр до 1 А? (Указание: остальная часть тока идёт через шунт.)|What shunt is needed to make an ammeter reading up to 1 A? (Hint: the rest of the current goes through the shunt.)
+669 Через шунт идёт {1}: {2}.|Through the shunt goes {1}: {2}.
+670 Какое сопротивление включают последовательно, чтобы сделать вольтметр до 10 В?|What series resistance is needed to make a voltmeter reading up to 10 V?
+671 Общее сопротивление {1}, значит, {2}.|The total resistance is {1}, so {2}.
+672 Динамик тоже состоит из катушки с током и магнита. Если подключить к нему батарею, слышен один щелчок, а если подать музыкальный сигнал, звук непрерывный. Объясните разницу.|A loudspeaker also has a coil with current and a magnet. Connect a battery and you hear one “click”; feed it a music signal and the sound is continuous. Explain the difference.
+673 Ток батареи постоянный: катушка сдвигается один раз и остаётся на месте, воздух получает только один толчок. В музыкальном сигнале величина и направление тока всё время меняются, катушка и диффузор колеблются и создают звук в воздухе.|A battery’s current is steady: the coil moves once and stays, so the air is pushed only once. In a music signal the size and direction of the current keep changing, so the coil and cone vibrate and make sound in the air.
+674 Цифровые мультиметры подешевели. Почему стрелочный прибор всё ещё может быть нужен?|Digital multimeters have become cheap. Why might a pointer instrument still be needed?
+675 В положении A|In position A
+676 В положении B|In position B
+677 определите силы, действующие на рамку|identify the forces on a loop
+678 объясните назначение частей стрелочного прибора|explain what the parts of a pointer instrument do
+679 рассчитаете шунт и добавочное сопротивление|calculate a shunt and a series resistance
+680 По стрелке удобно быстро видеть изменения, некоторые приборы работают без батареи. Если нужна точность, лучше цифровой. Выбор зависит от задачи.|A pointer makes changes easy to see at a glance, and some work without a battery. For accuracy a digital one is better. The choice depends on the task.
+681 Объясняю поворот рамки с током с помощью сил|I can explain the turning of a loop using forces
+682 Вычисляю силу, действующую на сторону рамки|I can calculate the force on the side of a loop
+683 Различаю устройство амперметра и вольтметра|I can tell the construction of an ammeter and a voltmeter apart
+684 Магнитное поле действует на каждый <i>движущийся</i> заряд. Если частица летит перпендикулярно линиям, {1}.|A magnetic field acts on every <i>moving</i> charge. If a particle flies perpendicular to the lines, {1}.
+685 Движение положительной частицы в магнитном поле.|Motion of a positive particle in a magnetic field.
+686 Когда нуль?|When is it zero?
+687 Если частица покоится или летит вдоль силовых линий, сила равна нулю.|If the particle is at rest or flies along the field lines, the force is zero.
+688 Окружность|A circle
+689 Сила всегда перпендикулярна скорости. Она не увеличивает скорость, а только поворачивает её. В однородном поле частица описывает окружность.|The force is always perpendicular to the velocity. It does not raise the speed, only turns its direction. In a uniform field the particle moves in a circle.
+690 Левая рука: линии в ладонь, пальцы по скорости положительной частицы, большой палец – сила. Для отрицательной частицы наоборот.|Left hand: lines into the palm, fingers along the velocity of a positive particle, thumb shows the force. For a negative particle it is reversed.
+691 <i>q</i> – заряд (Кл), <i>v</i> – скорость (м/с), <i>B</i> – магнитная индукция (Тл). Верно, когда частица движется <i>перпендикулярно</i> силовым линиям.|<i>q</i> – charge (C), <i>v</i> – speed (m/s), <i>B</i> – magnetic induction (T). Holds when the particle moves <i>perpendicular</i> to the field lines.
+692 Протон движется в поле 0,05 Тл перпендикулярно силовым линиям со скоростью {1}. Какая сила на него действует? {2}.|A proton moves in a 0.05 T field perpendicular to the field lines at {1}. What force acts on it? {2}.
+693 {1}. Кажется очень малой, но и масса протона очень мала: эта сила в сотни миллиардов раз больше его силы тяжести.|{1}. It looks tiny, but a proton’s mass is tiny too: this force is hundreds of billions of times larger than its weight.
+694 Вакуум, однородное поле; скорость меньше световой; радиус показан в условном масштабе.|Vacuum, uniform field; speed below that of light; the radius is not to scale.
+695 Протон, {1}, {2}. Сколько ньютонов сила?|Proton, {1}, {2}. How many newtons is the force?
+696 Радиус был 0,8 м, поле усилилось в 4 раза. Сколько метров новый радиус?|The radius was 0.8 m and the field became 4 times stronger. How many metres is the new radius?
+697 Скорость электрона {1}, {2}. Сколько ньютонов сила?|The speed of an electron is {1}, {2}. How many newtons is the force?
+698 В модели поле однородное, а частица в вакууме. В воздухе столкновения искажают путь.|In the model the field is uniform and the particle is in a vacuum. In air collisions disturb the path.
+699 Погрешность v 2%, B 3%. Сколько процентов погрешность силы?|The error of v is 2%, of B 3%. What is the error of the force in percent?
+700 Сила Лоренца действует на частицу, значит, её скорость всё время растёт.|The Lorentz force acts on a particle, so its speed keeps growing.
+701 Сила перпендикулярна скорости, поэтому меняется только направление. Величина скорости и кинетическая энергия не меняются.|The force is perpendicular to the velocity, so only the direction changes. The speed and kinetic energy stay the same.
+702 Магнитное поле толкает и неподвижный заряд|A magnetic field pushes a charge at rest too
+703 Если {1}, то {2}.|If {1}, then {2}.
+704 Сила направлена вдоль линий поля|The force points along the field lines
+705 Она перпендикулярна и полю, и скорости.|It is perpendicular to both the field and the velocity.
+706 {1} очень мала, её можно не учитывать|{1} is very small and can be ignored
+707 Масса протона тоже очень мала, эта сила в сотни миллиардов раз больше его веса.|A proton’s mass is very small too; this force is hundreds of billions of times larger than its weight.
+708 Частица летит вдоль силовых линий. Сила?|A particle flies along the field lines. The force?
+709 Её путь остаётся прямым.|Its path stays straight.
+710 Заряд в 2 раза, скорость в 3 раза больше. Сила?|The charge is 2 times and the speed 3 times larger. The force?
+711 Нейтрон влетел в магнитное поле. Его путь?|A neutron entered a magnetic field. Its path?
+712 вернётся назад|it turns back
+713 спираль|a spiral
+714 Его заряд равен нулю.|Its charge is zero.
+715 Что делает сила Лоренца с кинетической энергией?|What does the Lorentz force do to kinetic energy?
+716 увеличивает|increases it
+717 сводит к нулю|makes it zero
+718 уменьшает|decreases it
+719 не меняет|does not change it
+720 Она не совершает работы.|It does no work.
+721 {1}, {2}, {3}. Скорость?|{1}, {2}, {3}. The speed?
+722 Как летит в масс-спектрометре более тяжёлый ион (заряд и скорость те же)?|How does a heavier ion fly in a mass spectrometer (same charge and speed)?
+723 по большей окружности|in a larger circle
+724 по меньшей окружности|in a smaller circle
+725 Его труднее повернуть.|It is harder to turn.
+726 Роль силы Лоренца в полярном сиянии?|The role of the Lorentz force in the aurora?
+727 направляет частицы к полюсам|it guides particles to the poles
+728 отражает свет|it reflects light
+729 никакой роли|no role
+730 охлаждает газ|it cools the gas
+731 Частицы движутся по спирали вдоль линий.|The particles spiral along the lines.
+732 Для положительной частицы сила вверх. Для отрицательной?|For a positive particle the force is up. For a negative one?
+733 Меняется знак.|The sign changes.
+734 Форма пути частицы (при перпендикулярном влёте)?|The shape of the particle’s path (entering at a right angle)?
+735 Формула силы Лоренца?|The formula for the Lorentz force?
+736 Три применения?|Three applications?
+737 Ускоритель, масс-спектрометр, защитный щит Земли.|Accelerator, mass spectrometer, the Earth’s protective shield.
+738 Электрон влетел перпендикулярно в поле 0,02 Тл со скоростью {1}. Найдите силу Лоренца.|An electron entered a 0.02 T field at a right angle at {1}. Find the Lorentz force.
+739 В какую сторону отклонится электрон, если на рис. 5.9 он окажется вместо положительной частицы?|Which way does it bend if in Fig. 5.9 the positive particle is replaced by an electron?
+740 Вниз, то есть в сторону, противоположную протону.|Down, that is opposite to a proton.
+741 Почему сила Лоренца не совершает работы?|Why does the Lorentz force do no work?
+742 Сила всегда перпендикулярна скорости (перемещению), поэтому работа равна нулю, величина скорости не меняется.|The force is always perpendicular to the velocity (displacement), so the work is zero and the speed does not change.
+743 Каков путь нейтрона, влетевшего в магнитное поле?|What is the path of a neutron that enters a magnetic field?
+744 Остаётся прямым, у нейтрона нет заряда.|It stays straight; a neutron has no charge.
+745 На какую частицу магнитное поле не действует?|On which particle does a magnetic field not act?
+746 движущийся электрон|a moving electron
+747 движущийся протон|a moving proton
+748 неподвижный электрон|an electron at rest
+749 движущийся положительный ион|a moving positive ion
+750 Электрон влетел перпендикулярно в однородное магнитное поле.|An electron entered a uniform magnetic field at a right angle.
+751 Какой формы будет его путь? Назовите причину.|What is the shape of its path? Give the reason.
+752 Окружность: сила Лоренца всегда перпендикулярна скорости, поворачивает её направление, но не меняет величину.|A circle: the Lorentz force is always perpendicular to the velocity; it turns the direction but does not change the speed.
+753 Вычислите силу Лоренца, если скорость {1}, {2}.|Calculate the Lorentz force if the speed is {1}, {2}.
+754 Равна ли нулю сила Лоренца? Напишите «да» или «нет».|Is the Lorentz force zero? Write “yes” or “no”.
+755 протон покоится|a proton is at rest
+756 электрон летит перпендикулярно силовым линиям|an electron flies perpendicular to the field lines
+757 протон летит вдоль силовой линии|a proton flies along a field line
+758 нейтрон летит перпендикулярно силовым линиям|a neutron flies perpendicular to the field lines
+759 да.|yes.
+760 Электрон влетел в поле 0,03 Тл перпендикулярно силовым линиям со скоростью {1}. Найдите силу Лоренца.|An electron entered a 0.03 T field perpendicular to the field lines at {1}. Find the Lorentz force.
+761 На рис. 5.7 показаны следы трёх частиц в магнитном поле. Поле направлено от нас (⊗).|Fig. 5.7 shows the tracks of three particles in a magnetic field. The field points away from us (⊗).
+762 Следы частиц|Particle tracks
+763 Определите знак заряда каждой частицы. 1: …… 2: …… 3:|Find the sign of the charge of each particle. 1: …… 2: …… 3:
+764 1: положительный; 2: без заряда; 3: отрицательный.|1: positive; 2: no charge; 3: negative.
+765 Меняется ли <i>величина</i> скорости частиц в магнитном поле? Почему?|Does the <i>magnitude</i> of the particles’ velocity change in a magnetic field? Why?
+766 Не меняется: сила Лоренца всегда перпендикулярна скорости, не совершает работы, только поворачивает направление.|No: the Lorentz force is always perpendicular to the velocity, does no work and only turns the direction.
+767 Напряжённость электрического поля 4000 Н/Кл, магнитная индукция 0,02 Тл. Поля направлены так, что электрическая и магнитная силы действуют на частицу противоположно.|The electric field strength is 4000 N/C and the magnetic induction 0.02 T. The fields are directed so that the electric and magnetic forces on a particle are opposite.
+768 При какой скорости частица пролетит прямо? (Указание: {1}.)|At what speed does a particle fly straight through? (Hint: {1}.)
+769 Зависит ли эта скорость от заряда частицы?|Does this speed depend on the particle’s charge?
+770 Нет, <i>q</i> сокращается.|No, <i>q</i> cancels.
+771 В сторону какой силы отклонится более быстрая частица? Для чего может пригодиться такое устройство?|Towards which force does a faster particle bend? What could such a device be used for?
+772 В сторону магнитной силы, потому что она зависит от скорости. Чтобы отбирать частицы с одинаковой скоростью.|Towards the magnetic force, because it depends on speed. To select particles of the same speed.
+773 Протон солнечного ветра влетел в поле Земли ({2}) перпендикулярно со скоростью {1}. Найдите силу Лоренца. Сравните её с силой тяжести протона ({3}). Что говорит результат о «щите» Земли?|A solar wind proton entered the Earth’s field ({2}) at a right angle at {1}. Find the Lorentz force. Compare it with the proton’s weight ({3}). What does the result say about the Earth’s “shield”?
+774 {1}; {2}. Магнитная сила примерно в 200 миллионов раз больше, поэтому даже слабое на вид поле Земли может отклонять частицы.|{1}; {2}. The magnetic force is about 200 million times larger, so even the seemingly weak field of the Earth can deflect particles.
+775 Как изменится результат, если увеличить скорость частицы v?|How does the result change if the particle’s speed v increases?
+776 В проекте космического корабля предложили защищать экипаж от заряженных частиц магнитным полем. Назовите одно преимущество и одну проблему.|A spacecraft design proposes protecting the crew from charged particles with a magnetic field. Name one advantage and one problem.
+777 прямая линия|straight line
+778 вычислите силу Лоренца|calculate the Lorentz force
+779 определите знак заряда частицы по следу|find the sign of a particle’s charge from its track
+780 сравните электрическую и магнитную силы|compare electric and magnetic forces
+781 Преимущество: поле отклоняет частицы, не нужна тяжёлая металлическая стена. Проблема: для сильного поля нужны большая катушка и энергия, нейтральные частицы и лучи не отклоняются.|Advantage: the field deflects particles, so no heavy metal wall is needed. Problem: a strong field needs a large coil and energy, and neutral particles and rays are not deflected.
+782 Четыре пальца левой руки направляют по скорости <i>положительной</i> частицы. Для электрона найденное направление замените на противоположное.|Point the four fingers of the left hand along the velocity of a <i>positive</i> particle. For an electron reverse the direction you find.
+783 Нахожу направление силы для положительной и отрицательной частицы|I can find the force direction for positive and negative particles
+784 Объясняю, почему частица описывает окружность|I can explain why a particle moves in a circle
+785 электромагнит и реле|electromagnet and relay
+786 Катушка с током и железным сердечником называется <b>электромагнитом</b>. Его можно включать и выключать, менять силу и полюсы.|A coil with current and an iron core is called an <b>electromagnet</b>. It can be switched on and off, and its strength and poles can be changed.
+787 Сердечник делают из <i>мягкого железа</i>: при выключении тока он быстро размагничивается. А сталь остаётся намагниченной.|The core is made of <i>soft iron</i>: it loses its magnetism quickly when the current stops. Steel stays magnetised.
+788 Его сила|Its strength
+789 С ростом числа витков и тока электромагнит усиливается. Когда железо насыщается, рост замедляется.|An electromagnet gets stronger with more turns and current. When the iron saturates, the growth slows down.
+790 <b>Реле</b> малым током включает цепь с большим током: электромагнит притягивает якорь, контакты замыкаются. Если ток выключить, пружина возвращает якорь.|A <b>relay</b> uses a small current to switch on a circuit with a large current: the electromagnet attracts the armature and the contacts close. When the current stops, a spring returns the armature.
+791 Реле: 1 – электромагнит, 2 – якорь, 3 – контакты, 4 – пружина, 5 – двигатель.|Relay: 1 – electromagnet, 2 – armature, 3 – contacts, 4 – spring, 5 – motor.
+792 Число скрепок и порог реле (6 скрепок) подобраны для этой модели.|The number of clips and the relay threshold (6 clips) were chosen for this model.
+793 При 20 витках 4, при 40 витках 8 скрепок. Сколько при 60 витках, если зависимость пропорциональна?|20 turns hold 4 clips and 40 turns 8. If proportional, how many for 60 turns?
+794 Реле срабатывает при 40 мА, сопротивление катушки 300 Ом. Наименьшее напряжение?|A relay works at 40 mA; its coil has 300 Ω. The smallest voltage?
+795 Реле током 0,05 А управляет цепью на 10 А. Во сколько раз различаются токи?|A relay controls a 10 A circuit with 0.05 A. How many times do the currents differ?
+796 Число скрепок немного меняется от попытки к попытке. Повторяют три раза и берут среднее.|The number of clips varies a little each time. Repeat three times and take the mean.
+797 При 40 витках 7, 9 и 8 скрепок. Каково среднее?|40 turns gave 7, 9 and 8 clips. What is the mean?
+798 Сердечник крана лучше делать из стали, она долго сохраняет намагниченность.|The core of a crane is best made of steel, which stays magnetised for a long time.
+799 Не подходит: груз не отпадёт и после выключения тока. Нужно мягкое железо.|It is unsuitable: the load would not drop even when the current is off. Soft iron is needed.
+800 У электромагнита есть только полюс N|An electromagnet has only an N pole
+801 У него есть и N, и S; при смене направления тока они тоже меняются.|It has both N and S; when the current is reversed, they swap too.
+802 Реле усиливает ток|A relay amplifies current
+803 Оно включает другую цепь. Большой ток даёт второй источник.|It switches on another circuit. A second source supplies the large current.
+804 Провод катушки должен быть голым|The wire of the coil must be bare
+805 Без изоляции витки замкнутся и ток не пойдёт по катушке.|Without insulation the turns touch and the current does not go round the coil.
+806 Что не увеличивает силу электромагнита?|What does not increase an electromagnet’s strength?
+807 уменьшить ток|decreasing the current
+808 увеличить число витков|adding turns
+809 Сила уменьшается вместе с током.|The strength falls with the current.
+810 Какая часть реле движется?|Which part of a relay moves?
+811 якорь|the armature
+812 Он замыкает контакты.|It closes the contacts.
+813 Зачем реле пружина?|What does a relay need a spring for?
+814 чтобы вернуть якорь при выключении тока|to return the armature when the current stops
+815 чтобы увеличить ток|to increase the current
+816 для нагрева|for heating
+817 Контакты размыкаются.|The contacts open.
+818 Зачем реле в стартере?|Why does a car starter use a relay?
+819 чтобы через ключ не шёл большой ток|so that no large current flows through the key switch
+820 чтобы издавать звук|to make a sound
+821 для света|for light
+822 чтобы заряжать батарею|to charge the battery
+823 Ток управления мал.|The control current is small.
+824 Как поменять полюсы электромагнита?|How do we swap an electromagnet’s poles?
+825 вынув сердечник|by removing the core
+826 изменив цвет провода|by changing the colour of the wire
+827 добавив витки|by adding turns
+828 изменив направление тока|by reversing the current
+829 Правило правой руки.|The right-hand rule.
+830 Если отключится ток, дверь с электромагнитным замком домофона?|If the current fails, a door with an electromagnetic intercom lock…?
+831 запрётся|locks
+832 нагреется|heats up
+833 Поэтому при пожаре такая дверь открывается.|So such a door opens in a fire.
+834 Реле работает при 24 В, катушка 480 Ом. Ток?|A relay works at 24 V; its coil has 480 Ω. The current?
+835 Какой предмет электромагнит не отделит от металлолома?|Which object can an electromagnet not pick out of scrap metal?
+836 железный гвоздь|iron nail
+837 алюминиевая банка|aluminium can
+838 кусок чугуна|piece of cast iron
+839 стальная крышка|steel lid
+840 Алюминий не притягивается к магниту.|Aluminium is not attracted to a magnet.
+841 Основные части электромагнита?|The main parts of an electromagnet?
+842 Катушка и сердечник из мягкого железа.|A coil and a soft iron core.
+843 Назначение реле?|What is a relay for?
+844 Управлять большим током с помощью малого.|Controlling a large current with a small one.
+845 Почему сердечник не из стали?|Why is the core not steel?
+846 Сталь остаётся намагниченной.|Steel stays magnetised.
+847 Почему сердечник электромагнита делают из мягкого железа, а не из меди или стали?|Why is an electromagnet’s core made of soft iron and not of copper or steel?
+848 Медь не намагничивается и не усиливает поле. Сталь остаётся магнитом и после выключения тока, груз не отделяется.|Copper is not magnetised and does not strengthen the field. Steel remains a magnet when the current is off, so the load does not come off.
+849 Что будет с грузом, если у крана пропадёт электропитание? Какую защиту должен предусмотреть инженер?|What happens to the load if the crane loses its power supply? What protection should the engineer provide?
+850 Груз упадёт. Нужны запасной аккумулятор, механический захват, правило не стоять под грузом.|The load falls. A backup battery, a mechanical grip and a rule not to stand under the load are needed.
+851 Предложите схему с реле для устройства, которое включает уличный фонарь с наступлением темноты.|Suggest a relay circuit for a device that switches on a street light when it gets dark.
+852 В управляющей цепи датчик света и электромагнит реле, в рабочей – фонарь. Днём якорь притянут и контакт разомкнут, в темноте ток уменьшается и пружина замыкает контакт.|The control circuit has a light sensor and the relay’s electromagnet; the working circuit has the lamp. By day the armature is attracted and the contact is open; in the dark the current falls and the spring closes the contact.
+853 Электромагнит крана поднимает железный груз.|A crane’s electromagnet is lifting an iron load.
+854 Почему его сердечник из мягкого железа?|Why is its core made of soft iron?
+855 При выключении тока быстро размагничивается, и груз отделяется.|It loses its magnetism quickly when the current stops, and the load comes off.
+856 Назовите два способа увеличить подъёмную силу.|Give two ways to increase the lifting force.
+857 Увеличить силу тока, увеличить число витков.|Increase the current, increase the number of turns.
+858 Краном управляют через реле. Объясните пользу реле.|The crane is controlled through a relay. Explain the benefit of the relay.
+859 Малым безопасным током управляет большим током на расстоянии.|It controls a large current from a distance with a small, safe one.
+860 Напишите три преимущества электромагнита перед постоянным магнитом.|Write three advantages of an electromagnet over a permanent magnet.
+861 Можно включать и выключать; можно регулировать силу; можно менять полюсы.|It can be switched on and off; its strength can be adjusted; its poles can be swapped.
+862 Измерили, сколько скрепок поднимает электромагнит при одинаковом токе.|The number of clips lifted by an electromagnet was measured at the same current.
+863 Число витков и скрепки|Number of turns and clips
+864 Сначала прямая, затем изгибается и становится пологой.|A straight line at first, then it bends and flattens.
+865 На каком участке зависимость прямо пропорциональна?|In which range is the relation directly proportional?
+866 До 60 витков.|Up to 60 turns.
+867 Почему потом сила растёт медленно, хотя число витков увеличивается? Вспомните домены.|Why does the force later grow slowly although the number of turns rises? Remember domains.
+868 Почти все домены железного сердечника уже выстроились, сердечник больше не усиливается.|Almost all the domains of the iron core are already lined up, so the core gets no stronger.
+869 На рис. 5.8 дана схема электрического звонка. Пронумеруйте по порядку события после нажатия кнопки (1–5).|Fig. 5.8 shows the circuit of an electric bell. Number the events after the button is pressed in order (1–5).
+870 Электрический звонок|Electric bell
+871 …… Молоточек ударяет по чашке, контакт размыкается.|…… The hammer hits the gong and the contact opens.
+872 …… Цепь замыкается, электромагнит работает.|…… The circuit closes and the electromagnet works.
+873 …… Электромагнит притягивает железный якорь.|…… The electromagnet attracts the iron armature.
+874 …… Пружина возвращает якорь, контакт снова замыкается.|…… The spring returns the armature and the contact closes again.
+875 …… Ток исчезает, электромагнит выключается.|…… The current stops and the electromagnet switches off.
+876 молоточек ударяет, контакт размыкается|the hammer hits and the contact opens
+877 цепь замыкается|the circuit closes
+878 якорь притягивается|the armature is attracted
+879 пружина возвращает якорь|the spring returns the armature
+880 ток исчезает|the current stops
+881 молоточек ударяет, контакт размыкается, цепь замыкается, якорь притягивается, пружина возвращает якорь, ток исчезает|the hammer hits and the contact opens, the circuit closes, the armature is attracted, the spring returns the armature, the current stops
+882 Сверху вниз: 3, 1, 2, 5, 4. Затем процесс повторяется.|From top to bottom: 3, 1, 2, 5, 4. Then the process repeats.
+883 В теплице вентилятор (220 В) должен сам включаться, когда температура выше 30 °C. У вас есть датчик температуры (замыкает контакт при 30 °C), батарея 6 В и реле.|In a greenhouse a fan (220 V) must switch on by itself when the temperature exceeds 30 °C. You have a temperature sensor (closes a contact at 30 °C), a 6 V battery and a relay.
+884 Начертите схемы обеих цепей (управляющей и вентилятора) только на бумаге.|Draw both circuits (control and fan) on paper only.
+885 Цепь 1: батарея, датчик, электромагнит реле. Цепь 2: сеть, контакты реле, вентилятор. Цепи не соединены друг с другом.|Circuit 1: battery, sensor, relay electromagnet. Circuit 2: mains, relay contacts, fan. The circuits are not connected to each other.
+886 Напишите две причины, почему датчик не включают прямо в цепь вентилятора.|Write two reasons why the sensor is not put directly in the fan circuit.
+887 Датчик не рассчитан на большой ток и 220 В и сгорит; человек, коснувшийся датчика, окажется в опасности.|The sensor is not made for a large current and 220 V and would burn out; anyone touching it would be in danger.
+888 Что произойдёт при понижении температуры, если сердечник сделан из стали?|If the core were steel, what would happen when the temperature falls?
+889 Сталь останется намагниченной, якорь не отпустится, вентилятор не выключится.|Steel stays magnetised, the armature is not released and the fan does not switch off.
+890 Как изменится результат, если увеличить число витков?|How does the result change if the number of turns increases?
+891 Сигнализация для школьного склада: при открытии двери должен звенеть звонок, причём и без тока в сети. Предложите идею схемы.|An alarm for the school store: a bell must ring when the door opens, even in a power cut. Give the idea of the circuit.
+892 0–60 витков|0–60 turns
+893 60–100 витков|60–100 turns
+894 проанализируете, от чего зависит сила электромагнита|analyse what an electromagnet’s strength depends on
+895 объясните работу электрического звонка|explain how an electric bell works
+896 спроектируете автоматическое устройство с реле|design an automatic device with a relay
+897 Контакт на двери удерживает катушку реле включённой. Если дверь откроют или отключится сеть, катушка выключится и пружина соединит контакт с отдельной цепью звонка на батарее.|A door contact keeps the relay coil energised. If the door opens or the mains fails, the coil switches off and the spring connects the contact to the bell’s separate battery circuit.
+898 Проведите пальцем по обеим цепям на схеме соседа. Обе ли замкнуты? Не касается ли цепь 220 В цепи с батареей? Назовите одно удачное решение.|Trace both circuits in your partner’s diagram with a finger. Are both closed? Does the 220 V circuit touch the battery circuit anywhere? Name one good solution.
+899 Называю три преимущества электромагнита|I can name three advantages of an electromagnet
+900 Проверяю на опыте способы изменить его силу|I can test ways to change its strength
+901 Объясняю работу реле по шагам|I can explain how a relay works step by step
+902 двигатель постоянного тока|DC motor
+903 Когда рамка проходит положение равновесия, направление тока должно измениться. Это делает <b>коллектор</b> – два полукольца. К нему прижаты графитовые <i>щётки</i>.|When the loop passes equilibrium, the current must reverse. The <b>commutator</b>, two half-rings, does this. Graphite <i>brushes</i> press against it.
+904 Схема двигателя постоянного тока.|Diagram of a DC motor.
+905 Основные части|Main parts
+906 Неподвижная часть – <i>статор</i>, вращающаяся – <i>ротор</i>. На деле в роторе много рамок, поэтому вращение плавное.|The fixed part is the <i>stator</i>, the rotating part the <i>rotor</i>. A real rotor has many loops, so it turns smoothly.
+907 Энергия|Energy
+908 Двигатель превращает электрическую энергию в механическую работу: {1}. КПД 70–95%.|A motor turns electrical energy into mechanical work: {1}. Its efficiency is 70–95%.
+909 КПД двигателя внутреннего сгорания 25–40%. Электродвигатель не дымит и работает тихо. В современных вместо щёток стоит электронная схема.|An internal combustion engine has an efficiency of 25–40%. An electric motor makes no smoke and runs quietly. Modern ones have an electronic circuit in place of brushes.
+910 Двигатель электровелосипеда при напряжении 36 В потребляет 7 А, КПД 80%. Какую механическую работу он совершает за 5 минут?|An electric bicycle motor draws 7 A at 36 V with an efficiency of 80%. How much mechanical work does it do in 5 minutes?
+911 примерно 60 кДж. Этой работы хватит, чтобы поднять велосипедиста массой 80 кг на высоту 75 м.|about 60 kJ. This would be enough to lift an 80 kg cyclist to a height of 75 m.
+912 КПД постоянный; частота вращения считается пропорциональной напряжению; на экране замедлено.|The efficiency is constant; the rotation speed is taken as proportional to voltage; it is slowed down on the screen.
+913 Двигатель делает 25 оборотов за 1 с. Сколько раз в секунду ток меняет направление?|A motor makes 25 turns in 1 s. How many times a second does the current reverse?
+914 2 раза за оборот.|2 times per turn.
+915 36 В, 7 А, КПД 80%, 5 минут. Сколько килоджоулей полезная работа?|36 V, 7 A, efficiency 80%, 5 minutes. How many kilojoules is the useful work?
+916 Двигатель берёт 12 В, 2 А и даёт полезную мощность 18 Вт. Сколько процентов КПД?|A motor takes 12 V, 2 A and gives 18 W of useful power. What is its efficiency in percent?
+917 Полезную работу измеряют подъёмом груза: масса, высота и время. Самая большая погрешность обычно в измерении времени.|Useful work is measured by lifting a load: mass, height and time. The largest error is usually in measuring time.
+918 Груз 200 г подняли на 1,5 м, {1}. Сколько джоулей полезная работа?|A 200 g load was lifted 1.5 m, {1}. How many joules is the useful work?
+919 Чтобы двигатель вращался, коллектор меняет полюсы батареи.|To keep the motor turning, the commutator swaps the battery’s terminals.
+920 Полюсы батареи не меняются. Коллектор меняет направление тока <i>в рамке</i>.|The battery’s terminals do not change. The commutator reverses the current <i>in the loop</i>.
+921 Двигатель вырабатывает электрическую энергию|A motor generates electrical energy
+922 Он превращает электрическую энергию в механическую, обратное делает генератор.|It turns electrical energy into mechanical energy; a generator does the reverse.
+923 Электромобиль не даёт никаких выбросов|An electric car produces no emissions at all
+924 При езде не даёт, но если электроэнергию получают из угля, выбросы даёт станция.|Not while driving, but if the electricity comes from coal, the power station does.
+925 Щётка чистит, как веник|A brush cleans like a broom
+926 Это кусочек графита, передающий ток вращающемуся коллектору.|It is a piece of graphite that passes current to the rotating commutator.
+927 Из чего состоит коллектор?|What does a commutator consist of?
+928 из магнита|a magnet
+929 из конденсатора|a capacitor
+930 из пружины|a spring
+931 из двух полуколец|two half-rings
+932 Они соединены с концами рамки.|They are joined to the ends of the loop.
+933 Как изменить направление вращения двигателя?|How do we reverse a motor?
+934 увеличив нагрузку|by increasing the load
+935 увеличив напряжение|by raising the voltage
+936 убрав щётку|by removing a brush
+937 Или поменяв полюсы магнита, но не то и другое вместе.|Or by swapping the magnet’s poles, but not both together.
+938 24 В, 5 А, КПД 90%. Полезная мощность?|24 V, 5 A, efficiency 90%. The useful power?
+939 Почему в роторе много рамок?|Why does a rotor have many loops?
+940 для красоты|to look nice
+941 чтобы вращение было плавным|to turn smoothly
+942 чтобы был холодным|to stay cold
+943 Всегда какая-то рамка находится в выгодном положении.|One of the loops is always in a good position.
+944 Преимущество бесщёточного двигателя?|The advantage of a brushless motor?
+945 меньше изнашиваемых частей и искр|fewer wearing parts and sparks
+946 не нужен ток|it needs no current
+947 не нужен магнит|it needs no magnet
+948 Ток переключает электронная схема.|An electronic circuit switches the current.
+949 Двигатель заклинило, а ток включён. Что будет?|A motor is jammed but the current is on. What happens?
+950 обмотка сильно нагреется|the winding heats up strongly
+951 будет вырабатывать электричество|it generates electricity
+952 Энергия превращается в тепло, нужно сразу выключить.|The energy turns into heat; switch it off at once.
+953 КПД электродвигателя 85%, двигателя внутреннего сгорания 30%. Отношение энергий для одной и той же полезной работы?|An electric motor has 85% efficiency, a combustion engine 30%. The energy ratio for the same useful work?
+954 примерно в 2,8 раза меньше|about 2.8 times less
+955 в 2,8 раза больше|2.8 times more
+956 в 55 раз меньше|55 times less
+957 В каком приборе нет электродвигателя?|Which appliance has no electric motor?
+958 стиральная машина|washing machine
+959 дрон|drone
+960 В утюге только нагревательный элемент.|An iron has only a heating element.
+961 Как называется вращающаяся часть?|What is the rotating part called?
+962 Ротор (якорь).|The rotor (armature).
+963 Что делает коллектор?|What does the commutator do?
+964 Меняет направление тока в рамке каждые пол-оборота.|It reverses the current in the loop every half turn.
+965 КПД электродвигателя?|The efficiency of an electric motor?
+966 Как будет двигаться рамка, если вместо коллектора поставить два целых кольца?|How does the loop move if two whole rings replace the commutator?
+967 Будет колебаться около положения равновесия и остановится.|It swings about the equilibrium position and stops.
+968 Назовите два способа изменить направление вращения двигателя. А если применить оба сразу?|Give two ways to reverse a motor. What if both are used at once?
+969 Изменить направление тока или поменять полюсы магнита. Если применить оба сразу, направление не изменится.|Reverse the current or swap the magnet’s poles. If both are done at once, the direction does not change.
+970 Двигатель на 12 В потребляет 2 А и за 10 с поднимает груз 3 кг на 6 м. Найдите КПД. {1}.|A 12 V motor draws 2 A and lifts a 3 kg load 6 m in 10 s. Find its efficiency. {1}.
+971 Перечислите приборы с электродвигателем у вас дома. Сколько получилось?|List the appliances with an electric motor in your home. How many are there?
+972 Открытый вопрос. Пример: вентилятор, холодильник, стиральная машина, фен, пылесос, миксер, вибромотор в телефоне.|Open question. Example: fan, refrigerator, washing machine, hairdryer, vacuum cleaner, mixer, the vibrator in a phone.
+973 Каково назначение коллектора?|What is a commutator for?
+974 усиливать магнит|to strengthen the magnet
+975 уменьшать трение|to reduce friction
+976 менять направление тока в рамке|to reverse the current in the loop
+977 Какая часть электродвигателя меняет направление тока в рамке?|Which part of an electric motor reverses the current in the loop?
+978 статор|stator
+979 пружина|spring
+980 Соотнесите часть двигателя с её назначением: впишите букву в пустую клетку. A) Создаёт магнитное поле. B) Передаёт ток вращающемуся коллектору. D) Меняет направление тока каждые пол-оборота. E) Вращается под действием силы Ампера.|Match each motor part with its job: write the letter in the empty box. A) Creates a magnetic field. B) Passes current to the rotating commutator. D) Reverses the current every half turn. E) Turns under the Ampère force.
+981 рамка (ротор)|loop (rotor)
+982 щётки|brushes
+983 рамка (ротор), коллектор, щётки, статор|loop (rotor), commutator, brushes, stator
+984 рамка – E; коллектор – D; щётки – B; статор – A.|loop – E; commutator – D; brushes – B; stator – A.
+985 На рис. 5.9 сбоку показаны три положения рамки. Силовые линии направлены от N к S, то есть вправо.|Fig. 5.9 shows three positions of the loop from the side. The field lines point from N to S, that is to the right.
+986 Три положения рамки|Three positions of the loop
+987 В каждом положении изобразите силы, действующие на стороны ⊙ и ⊗.|In each position draw the forces on sides ⊙ and ⊗.
+988 На ⊙ вверх, на ⊗ вниз.|Up on ⊙, down on ⊗.
+989 В положении A рамка поворачивается по часовой стрелке или против?|In position A does the loop turn clockwise or anticlockwise?
+990 По часовой стрелке (левая сторона вверх, правая вниз).|Clockwise (left side up, right side down).
+991 В какую сторону стремится повернуться рамка в положении D, если направление тока не изменилось? Что здесь меняет коллектор?|In position D, which way does the loop tend to turn if the current has not reversed? What does the commutator change here?
+992 Против часовой стрелки, то есть вернётся к положению равновесия и остановится. Коллектор меняет направление тока, силы тоже меняются на противоположные, и рамка продолжает вращаться по часовой стрелке.|Anticlockwise, that is back to equilibrium, where it stops. The commutator reverses the current, the forces reverse too, and the loop goes on turning clockwise.
+993 Двигатель на 24 В потребляет 5 А и за 10 с поднимает груз 25 кг на 4 м.|A 24 V motor draws 5 A and lifts a 25 kg load 4 m in 10 s.
+994 Найдите полезную работу.|Find the useful work.
+995 Вычислите КПД.|Calculate the efficiency.
+996 Куда ушла потерянная энергия? Напишите два ответа.|Where did the lost energy go? Write two answers.
+997 Нагрев проводов, трение (подшипник, щётка), звук.|Heating of the wires, friction (bearing, brush), sound.
+998 Электромобиль на 100 км расходует 15 кВт·ч, бензиновый – 7 литров бензина. При сгорании 1 литра бензина выделяется примерно 32 МДж энергии.|An electric car uses 15 kW·h per 100 km, a petrol car 7 litres of petrol. Burning 1 litre of petrol releases about 32 MJ of energy.
+999 Выразите оба расхода в мегаджоулях и сравните.|Express both in megajoules and compare.
+1000 электромобиль|electric car
+1001 бензиновый автомобиль|petrol car
+1002 электромобиль, бензиновый автомобиль|electric car, petrol car
+1003 {1}; {2}, примерно в 4 раза больше.|{1}; {2}, about 4 times more.
+1004 Объясните разницу через КПД двигателей.|Explain the difference using the efficiency of the motors.
+1005 КПД электродвигателя 70–95%, двигателя внутреннего сгорания 25–40%.|An electric motor has an efficiency of 70–95%, a combustion engine 25–40%.
+1006 Выскажите своё отношение к мнению «электромобиль совсем не загрязняет воздух». Подумайте и о том, откуда берётся электроэнергия.|Respond to the claim that “an electric car does not pollute the air at all”. Think also about where the electricity comes from.
+1007 При езде он не дымит, но если электроэнергию получают на тепловой станции, выбросы есть там; производство батареи тоже влияет на природу. С ростом доли солнечных и гидростанций польза растёт. Критерий: рассмотрены обе стороны.|It makes no smoke while driving, but if the electricity comes from a thermal power station there are emissions there; making the battery also affects nature. The benefit grows with the share of solar and hydro power. Criterion: both sides are considered.
+1008 Игрушечный двигатель при включении сам не начал вращаться, но завращался, когда его подтолкнули рукой.|A toy motor did not start by itself when switched on, but it turned after a push by hand.
+1009 Что могло быть причиной в двигателе с одной рамкой?|In a motor with a single loop, what could be the cause?
+1010 Рамка остановилась в положении равновесия (или щётка между полукольцами): силы не поворачивают её или тока нет.|The loop stopped in equilibrium (or the brush is between the half-rings): the forces do not turn it, or there is no current.
+1011 Предложите два изменения конструкции, решающие проблему.|Suggest two design changes that solve the problem.
+1012 Поставить несколько рамок под разными углами и коллектор из многих частей; более сильный магнит; уменьшить трение. Критерий: первое предложение устраняет причину.|Use several loops at different angles and a commutator with many segments; a stronger magnet; less friction. Criterion: the first suggestion removes the cause.
+1013 Задание из учебника: двигатель за одну минуту|Textbook task: a motor in one minute
+1014 Работайте в паре. Нужны: батарейка 1,5 В, неодимовый дисковый магнит, 15 см голого медного провода.|Work in pairs. You need: a 1.5 V battery, a neodymium disc magnet, 15 cm of bare copper wire.
+1015 Прикрепите магнит к отрицательному концу батарейки.|Stick the magnet to the negative end of the battery.
+1016 Согните провод в форме сердечка: середина касается положительного конца батарейки, нижние концы – края магнита.|Bend the wire into a heart shape: its middle touches the positive end of the battery and its lower ends touch the edge of the magnet.
+1017 Провод начнёт вращаться. Не держите включённым дольше 10 секунд: провод и батарейка нагреваются.|The wire starts to turn. Do not run it for more than 10 seconds: the wire and battery heat up.
+1018 Переверните магнит. Изменилось ли направление вращения? Объясните по правилу левой руки.|Turn the magnet over. Did the direction of rotation change? Explain with the left-hand rule.
+1019 Дедушка хочет сменить мотоцикл на электроскутер. Какие четыре показателя вы сравните, чтобы решить?|Your grandfather wants to swap a motorcycle for an electric scooter. Which four facts will you compare to decide?
+1020 объясните назначение коллектора по положениям рамки|explain the job of the commutator from the loop’s positions
+1021 вычислите КПД двигателя|calculate the efficiency of a motor
+1022 сравните электромобиль и бензиновый автомобиль по энергии|compare an electric car and a petrol car by energy
+1023 Дневной пробег и запас хода на одной зарядке; цена бензина и электричества на 100 км; цена и срок службы аккумулятора; место зарядки. После этого решение принимают по расчёту.|Daily distance and range on one charge; the cost of petrol and electricity per 100 km; the price and life of the battery; where to charge. Then decide by calculation.
+1024 Просмотрите всю тетрадь. В какой главе ваши ответы самые полные? К какому упражнению вы хотите вернуться и улучшить ответ? Напишите один конкретный план и назначьте дату.|Look through the whole workbook. In which chapter are your answers most complete? Which exercise would you like to return to and improve? Write one specific plan and set a date.
+1025 Объясняю назначение коллектора|I can explain what the commutator does
+1026 Вычисляю полезную работу и КПД двигателя|I can calculate a motor’s useful work and efficiency
+1027 Сравниваю электрический двигатель и двигатель внутреннего сгорания|I can compare an electric motor and a combustion engine
+1028 Итоговый тест|Final test
+1029 15 вопросов по всей книге|15 questions on the whole book
+1030 Контрольная по главе 5|Chapter 5 test
