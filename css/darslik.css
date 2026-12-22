@@ -103,8 +103,8 @@ body { top:0!important; position:static!important; }
 .tour-cap:empty { display:none; }
 .sim-box.touring input[type=range] { accent-color:#a78bfa; }
 /* ===== Kun (light) rejimi ===== */
-[data-theme="light"] { color-scheme:light; --bg:#f4f7fb; --panel:#ffffff; --panel-2:#f1f5f9; --line:#d5deea; --muted:#526075; --text:#0f172a; --cyan:#0e7490; --blue:#2563eb; --green:#047857; }
-[data-theme="light"] body { background:radial-gradient(circle at 50% -10%,#dbeafe 0,#f4f7fb 38rem); color:var(--text); }
+[data-theme="light"] { color-scheme:light; --bg:#f4f8fb; --panel:#ffffff; --panel-2:#f1f5f9; --line:#d5deea; --muted:#526075; --text:#0f172a; --cyan:#0e7490; --blue:#2563eb; --green:#047857; }
+[data-theme="light"] body { background:radial-gradient(circle at 50% -10%,#dbeafe 0,#f4f8fb 38rem); color:var(--text); }
 [data-theme="light"] body::before { opacity:.5; background-image:linear-gradient(rgba(15,23,42,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(15,23,42,.05) 1px,transparent 1px); }
 [data-theme="light"] .card, [data-theme="light"] .doc-sec, [data-theme="light"] .toc { background:linear-gradient(145deg,#ffffff,#f8fafc); border-color:#d5deea; box-shadow:0 10px 30px #0f172a0d; }
 [data-theme="light"] .lead, [data-theme="light"] .doc-sec p, [data-theme="light"] .doc-sec li, [data-theme="light"] .control, [data-theme="light"] table.t td, [data-theme="light"] .quiz label, [data-theme="light"] .author-role { color:#1e293b; }
@@ -244,7 +244,7 @@ body.has-player .footer { padding-bottom:6rem; }
   .lang-switch button { font-size:.9rem; }
 }
 @media(max-width:640px){ .site-header .container { width:calc(100% - 1rem); } .brand { gap:.6rem; } .brand-txt { padding-left:.6rem; } .brand-txt b { font-size:1.05rem; } .brand-txt small, .hdr-sep { display:none; } .lang-switch { gap:.1rem; } .lang-switch button { padding:.35rem .45rem; font-size:.8rem; } }
-@media(max-width:400px){ .brand-mark { width:34px; height:34px; } .brand-txt { padding-left:0; border-left:0; } .brand-txt b { font-size:.92rem; } .lang-switch button { padding:.3rem .32rem; } .menu-toggle { padding:.45rem .55rem; } }
+@media(max-width:400px){ .brand-mark { width:34px; height:34px; } .brand-txt { padding-left:0; border-left:0; } .brand-txt b { font-size:.92rem; white-space:normal; line-height:1.15; } .lang-switch button { padding:.3rem .32rem; } .menu-toggle { padding:.45rem .55rem; } }
 
 /* Bosh sahifa: laboratoriya surati tushirilgan banner, kirish matni va 4 ta kartochka */
 [data-theme="light"] body.home { background:#fff; }
@@ -317,3 +317,30 @@ body.has-player .footer { padding-bottom:6rem; }
 @media (max-width:700px) { .sim3d-solo .sim3d-stage { aspect-ratio:3/4; } }
 @media print { .sim3d-stage, .sim3d-scenes, .sim3d-actions { display:none!important; } }
 
+/* ---- Uch tilli qatlam va pleyer (js/f8.js) ---- */
+.f8-notice { margin:1rem auto; max-width:1100px; padding:.6rem .9rem; border-radius:10px; border:1px solid #f59e0b88; background:#f59e0b14; font-size:.88rem; }
+.quiz .lvl, .atag { display:inline-block; margin-left:.35rem; padding:.05rem .45rem; border-radius:999px; border:1px solid #64748b88; font-size:.7rem; font-weight:600; vertical-align:middle; color:inherit; opacity:.85; }
+.atag { margin:0 .35rem 0 0; }
+.atag.aniq { border-color:#22d3ee99; }
+.quiz .fb p { margin:.2rem 0; }
+.quiz .fb .ow { opacity:.9; }
+.f8-player .rate { display:flex; align-items:center; }
+.f8-player .rate .sr, .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.f8-player select { height:36px; border-radius:999px; border:1px solid #334155; background:#0f1d36; color:#e2e8f0; padding:0 .4rem; font:600 .8rem Inter,sans-serif; }
+[data-theme="light"] .f8-player select { background:#f1f5f9; color:#0f172a; border-color:#cbd5e1; }
+.f8-player .tm { color:#94a3b8; font:600 .72rem 'JetBrains Mono',monospace; }
+.f8-player button:focus-visible, .f8-player select:focus-visible, .lang-switch button:focus-visible, .yaf-here:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
+@media (max-width:560px){ .f8-player { gap:.2rem; padding:.35rem .4rem; max-width:calc(100vw - 16px); } .f8-player button { width:40px; height:40px; } .f8-player button.main { width:46px; height:46px; } }
+@media (prefers-reduced-motion: reduce){ .voice-btn.on { animation:none; } .reading { transition:none; } }
+h1, h2, h3, .doc p, .doc li, .t td, .t th { overflow-wrap:break-word; hyphens:auto; }
+/* 1.1 nazariyasi: o‘zimiz chizgan rasmlar va 3D havolalari */
+.fig { margin:1rem 0; padding:.7rem .7rem .55rem; border:1px solid var(--line); border-radius:14px; background:#0a1427; }
+.fig svg { display:block; width:100%; height:auto; max-height:320px; }
+.fig svg text { fill:#dbe7f8; font:500 13px Inter,Arial,sans-serif; } .fig svg text.b { font-weight:700; font-size:14px; } .fig svg text.sm { font-size:12px; }
+.fig svg text.rn { fill:#1c1c22; font-size:11px; font-weight:600; }
+.fig figcaption { margin-top:.45rem; color:var(--muted); font-size:.84rem; }
+.m3d-go { margin:.4rem 0 1rem; } .m3d-go a.btn { font-size:.85rem; padding:.45rem .8rem; }
+table.birlik { max-width:560px; }
+@media(max-width:400px){ table.t th, table.t td { padding:.4rem .35rem; overflow-wrap:anywhere; } }
+[data-theme="light"] .fig { background:#f8fafc; } [data-theme="light"] .fig svg text { fill:#0f172a; } [data-theme="light"] .fig svg text.rn { fill:#1c1c22; }
+.toc ol.raqam li { counter-increment:t; } .toc ol.raqam li a::before { content:counter(t) ". "; color:var(--cyan); font-weight:700; }

@@ -1,0 +1,791 @@
+﻿Manba,PDF beti,Bosma bet,Tur,Bob,Asl raqam,Nomi,ID,Bog‘langan ID,Sayt manzili,Holat
+Darslik,1,1,muqova,,,Muqova,,,index.html#manba,sayt muqovasi bilan almashtirilgan
+Darslik,2,2,mundarija,,,Mundarija,,,index.html#mavzular,tayyor
+Darslik,3,3,mundarija,,,Mundarija (davomi),,,index.html#mavzular,tayyor
+Darslik,4,4,yo‘riqnoma,,,Bu kitobdan qanday foydalaniladi,,,annotatsiya.html#kitob,tayyor
+Darslik,62,62,umumiy test,,,Umumiy test,,,masalalar.html?manba=U,tayyor
+Darslik,63,63,ma’lumotnoma,,,Belgilashlar va birliklar,,,qoshimcha.html,tayyor
+Darslik,64,64,ma’lumotnoma,,,Asosiy formulalar,,,formulalar.html,tayyor
+Darslik,65,65,ma’lumotnoma,,,Glossariy,,,glossariy.html,tayyor
+Darslik,66,66,ma’lumotnoma,,,Glossariy (davomi),,,glossariy.html,tayyor
+Darslik,67,67,ma’lumotnoma,,,Eski va yangi mavzular,,,moslik.html,tayyor
+Darslik,5,5,bob kirishi,1,1-bob,Elektr zaryad va elektr maydon,F8-B01,,bob-1.html,tayyor
+Darslik,13,13,"bob yakuni (loyiha, xulosa, nazorat, baholash)",1,,Elektr zaryad va elektr maydon,F8-B01,,bob-1.html#loyiha,tayyor
+Darslik,14,14,"bob yakuni (loyiha, xulosa, nazorat, baholash)",1,,Elektr zaryad va elektr maydon,F8-B01,F8-B01-N01; F8-B01-N02; F8-B01-N03; F8-B01-N04; F8-B01-N05; F8-B01-N06; F8-B01-N07,bob-1.html#loyiha,tayyor
+Darslik,15,15,"bob yakuni (loyiha, xulosa, nazorat, baholash)",1,,Elektr zaryad va elektr maydon,F8-B01,,bob-1.html#loyiha,tayyor
+Darslik,16,16,bob kirishi,2,2-bob,Elektr toki,F8-B02,,bob-2.html,tayyor
+Darslik,29,29,"bob yakuni (loyiha, xulosa, nazorat, baholash)",2,,Elektr toki,F8-B02,,bob-2.html#loyiha,tayyor
+Darslik,30,30,"bob yakuni (loyiha, xulosa, nazorat, baholash)",2,,Elektr toki,F8-B02,F8-B02-N01; F8-B02-N02; F8-B02-N03; F8-B02-N04; F8-B02-N05,bob-2.html#loyiha,tayyor
+Darslik,31,31,"bob yakuni (loyiha, xulosa, nazorat, baholash)",2,,Elektr toki,F8-B02,F8-B02-N06; F8-B02-N07,bob-2.html#loyiha,tayyor
+Darslik,32,32,bob kirishi,3,3-bob,Elektr tokining ishi va quvvati,F8-B03,,bob-3.html,tayyor
+Darslik,39,39,"bob yakuni (loyiha, xulosa, nazorat, baholash)",3,,Elektr tokining ishi va quvvati,F8-B03,F8-B03-N01; F8-B03-N02,bob-3.html#loyiha,tayyor
+Darslik,40,40,"bob yakuni (loyiha, xulosa, nazorat, baholash)",3,,Elektr tokining ishi va quvvati,F8-B03,F8-B03-N03; F8-B03-N04; F8-B03-N05; F8-B03-N06; F8-B03-N07,bob-3.html#loyiha,tayyor
+Darslik,41,41,"bob yakuni (loyiha, xulosa, nazorat, baholash)",3,,Elektr tokining ishi va quvvati,F8-B03,,bob-3.html#loyiha,tayyor
+Darslik,42,42,bob kirishi,4,4-bob,Turli muhitlarda elektr toki,F8-B04,,bob-4.html,tayyor
+Darslik,49,49,"bob yakuni (loyiha, xulosa, nazorat, baholash)",4,,Turli muhitlarda elektr toki,F8-B04,,bob-4.html#loyiha,tayyor
+Darslik,50,50,"bob yakuni (loyiha, xulosa, nazorat, baholash)",4,,Turli muhitlarda elektr toki,F8-B04,F8-B04-N01; F8-B04-N02; F8-B04-N03; F8-B04-N04; F8-B04-N05; F8-B04-N06; F8-B04-N07,bob-4.html#loyiha,tayyor
+Darslik,51,51,"bob yakuni (loyiha, xulosa, nazorat, baholash)",4,,Turli muhitlarda elektr toki,F8-B04,,bob-4.html#loyiha,tayyor
+Darslik,52,52,bob kirishi,5,5-bob,Magnit maydon,F8-B05,,bob-5.html,tayyor
+Darslik,59,59,"bob yakuni (loyiha, xulosa, nazorat, baholash)",5,,Magnit maydon,F8-B05,,bob-5.html#loyiha,tayyor
+Darslik,60,60,"bob yakuni (loyiha, xulosa, nazorat, baholash)",5,,Magnit maydon,F8-B05,F8-B05-N01; F8-B05-N02; F8-B05-N03; F8-B05-N04; F8-B05-N05; F8-B05-N06; F8-B05-N07,bob-5.html#loyiha,tayyor
+Darslik,61,61,"bob yakuni (loyiha, xulosa, nazorat, baholash)",5,,Magnit maydon,F8-B05,,bob-5.html#loyiha,tayyor
+Darslik,6,6,mavzu,1,1.1,Jismlarning zaryadlanishi,F8-B01-M01,F8-W01-01,mavzu-1-1.html,tayyor
+Darslik,7,7,mavzu,1,1.1,Jismlarning zaryadlanishi,F8-B01-M01,F8-W01-01,mavzu-1-1.html,tayyor
+Elektron nashr,,,reja bandi,1,,"Zaryad ko‘paysa, burchak ham ortadi",F8-B01-M01-R01,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-R01,tayyor
+Elektron nashr,,,reja bandi,1,,"Ishorasi boshqa, natijasi bir xil",F8-B01-M01-R02,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-R02,tayyor
+Elektron nashr,,,reja bandi,1,,Barmoq tekkanda,F8-B01-M01-R03,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-R03,tayyor
+Darslik,6,6,faollashtiruvchi topshiriq,1,1.1,O'zingiz elektroskop yasang,,F8-B01-M01,mavzu-1-1.html#lab,tayyor
+Mashq daftari,5,5,mashq,1,1.1-mashq,Jismlarning zaryadlanishi,F8-W01-01,F8-B01-M01,mashq-1-1.html,tayyor
+Mashq daftari,6,6,mashq,1,1.1-mashq,Jismlarning zaryadlanishi,F8-W01-01,F8-B01-M01,mashq-1-1.html,tayyor
+Mashq daftari,7,7,mashq,1,1.1-mashq,Jismlarning zaryadlanishi,F8-W01-01,F8-B01-M01,mashq-1-1.html,tayyor
+Darslik,7,7,mavzu,1,1.2,Elektr zaryad,F8-B01-M02,F8-W01-02,mavzu-1-2.html,tayyor
+Darslik,8,8,mavzu,1,1.2,Elektr zaryad,F8-B01-M02,F8-W01-02,mavzu-1-2.html,tayyor
+Elektron nashr,,,reja bandi,1,,"Elektron ketsa, ion musbat",F8-B01-M02-R01,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-R01,tayyor
+Elektron nashr,,,reja bandi,1,,Neytral atomni topamiz,F8-B01-M02-R02,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-R02,tayyor
+Elektron nashr,,,reja bandi,1,,Zaryad butun sonlarda o‘zgaradi,F8-B01-M02-R03,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-R03,tayyor
+Mashq daftari,7,7,mashq,1,1.2-mashq,Elektr zaryad,F8-W01-02,F8-B01-M02,mashq-1-2.html,tayyor
+Mashq daftari,8,8,mashq,1,1.2-mashq,Elektr zaryad,F8-W01-02,F8-B01-M02,mashq-1-2.html,tayyor
+Mashq daftari,9,9,mashq,1,1.2-mashq,Elektr zaryad,F8-W01-02,F8-B01-M02,mashq-1-2.html,tayyor
+Darslik,8,8,mavzu,1,1.3,Zaryadlarning o‘zaro ta’siri. Kulon qonuni,F8-B01-M03,F8-W01-03,mavzu-1-3.html,tayyor
+Darslik,9,9,mavzu,1,1.3,Zaryadlarning o‘zaro ta’siri. Kulon qonuni,F8-B01-M03,F8-W01-03,mavzu-1-3.html,tayyor
+Elektron nashr,,,reja bandi,1,,Masofa ikki marta ortsa,F8-B01-M03-R01,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-R01,tayyor
+Elektron nashr,,,reja bandi,1,,Zaryad ikki marta ortsa,F8-B01-M03-R02,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-R02,tayyor
+Elektron nashr,,,reja bandi,1,,Tortishadimi yoki itarishadimi,F8-B01-M03-R03,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-R03,tayyor
+Mashq daftari,9,9,mashq,1,1.3-mashq,Zaryadlarning o‘zaro ta’siri. Kulon qonuni,F8-W01-03,F8-B01-M03,mashq-1-3.html,tayyor
+Mashq daftari,10,10,mashq,1,1.3-mashq,Zaryadlarning o‘zaro ta’siri. Kulon qonuni,F8-W01-03,F8-B01-M03,mashq-1-3.html,tayyor
+Mashq daftari,11,11,mashq,1,1.3-mashq,Zaryadlarning o‘zaro ta’siri. Kulon qonuni,F8-W01-03,F8-B01-M03,mashq-1-3.html,tayyor
+Darslik,10,10,mavzu,1,1.4,Elektr maydon,F8-B01-M04,F8-W01-04,mavzu-1-4.html,tayyor
+Darslik,11,11,mavzu,1,1.4,Elektr maydon,F8-B01-M04,F8-W01-04,mavzu-1-4.html,tayyor
+Elektron nashr,,,reja bandi,1,,"Masofa ortsa, maydon susayadi",F8-B01-M04-R01,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-R01,tayyor
+Elektron nashr,,,reja bandi,1,,Kuchlanganlik zaryadning belgisi,F8-B01-M04-R02,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-R02,tayyor
+Elektron nashr,,,reja bandi,1,,Muhit maydonni to‘sadi,F8-B01-M04-R03,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-R03,tayyor
+Mashq daftari,12,12,mashq,1,1.4-mashq,Elektr maydon,F8-W01-04,F8-B01-M04,mashq-1-4.html,tayyor
+Mashq daftari,13,13,mashq,1,1.4-mashq,Elektr maydon,F8-W01-04,F8-B01-M04,mashq-1-4.html,tayyor
+Mashq daftari,14,14,mashq,1,1.4-mashq,Elektr maydon,F8-W01-04,F8-B01-M04,mashq-1-4.html,tayyor
+Darslik,11,11,mavzu,1,1.5,O‘tkazgichda zaryadlarning taqsimlanishi,F8-B01-M05,F8-W01-05,mavzu-1-5.html,tayyor
+Darslik,12,12,mavzu,1,1.5,O‘tkazgichda zaryadlarning taqsimlanishi,F8-B01-M05,F8-W01-05,mavzu-1-5.html,tayyor
+Elektron nashr,,,reja bandi,1,,Ichkarida maydon bormi,F8-B01-M05-R01,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-R01,tayyor
+Elektron nashr,,,reja bandi,1,,O‘tkir uch,F8-B01-M05-R02,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-R02,tayyor
+Elektron nashr,,,reja bandi,1,,Tashqaridagi maydon,F8-B01-M05-R03,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-R03,tayyor
+Darslik,11,11,tajriba,1,1.5,Elektr shamolni kuzatish (o'qituvchi ko'rsatadi),F8-L01,F8-B01-M05,lab-1-5.html,tayyor
+Mashq daftari,15,15,mashq,1,1.5-mashq,O‘tkazgichda zaryadlarning taqsimlanishi,F8-W01-05,F8-B01-M05,mashq-1-5.html,tayyor
+Mashq daftari,16,16,mashq,1,1.5-mashq,O‘tkazgichda zaryadlarning taqsimlanishi,F8-W01-05,F8-B01-M05,mashq-1-5.html,tayyor
+Darslik,12,12,mavzu,1,1.6,Tabiatdagi elektr hodisalar,F8-B01-M06,F8-W01-06,mavzu-1-6.html,tayyor
+Darslik,13,13,mavzu,1,1.6,Tabiatdagi elektr hodisalar,F8-B01-M06,F8-W01-06,mavzu-1-6.html,tayyor
+Elektron nashr,,,reja bandi,1,,Vaqt masofani aytadi,F8-B01-M06-R01,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-R01,tayyor
+Elektron nashr,,,reja bandi,1,,Bulut yaqinlashyaptimi,F8-B01-M06-R02,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-R02,tayyor
+Elektron nashr,,,reja bandi,1,,Havo harorati va tovush,F8-B01-M06-R03,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-R03,tayyor
+Darslik,12,12,faollashtiruvchi topshiriq,1,1.6,Yashin xavfsizligi eslatmasi,,F8-B01-M06,mavzu-1-6.html#lab,tayyor
+Mashq daftari,16,16,mashq,1,1.6-mashq,Tabiatdagi elektr hodisalar,F8-W01-06,F8-B01-M06,mashq-1-6.html,tayyor
+Mashq daftari,17,17,mashq,1,1.6-mashq,Tabiatdagi elektr hodisalar,F8-W01-06,F8-B01-M06,mashq-1-6.html,tayyor
+Mashq daftari,18,18,mashq,1,1.6-mashq,Tabiatdagi elektr hodisalar,F8-W01-06,F8-B01-M06,mashq-1-6.html,tayyor
+Darslik,17,17,mavzu,2,2.1,Elektr toki,F8-B02-M01,F8-W02-01,mavzu-2-1.html,tayyor
+Elektron nashr,,,reja bandi,2,,Maydon bor va yo‘q,F8-B02-M01-R01,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Tok kuchi ortsa,F8-B02-M01-R02,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Yo‘nalishlar,F8-B02-M01-R03,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-R03,tayyor
+Mashq daftari,20,20,mashq,2,2.1-mashq,Elektr toki,F8-W02-01,F8-B02-M01,mashq-2-1.html,tayyor
+Mashq daftari,21,21,mashq,2,2.1-mashq,Elektr toki,F8-W02-01,F8-B02-M01,mashq-2-1.html,tayyor
+Darslik,17,17,mavzu,2,2.2,Tok manbalari va elektr zanjir,F8-B02-M02,F8-W02-02,mavzu-2-2.html,tayyor
+Darslik,18,18,mavzu,2,2.2,Tok manbalari va elektr zanjir,F8-B02-M02,F8-W02-02,mavzu-2-2.html,tayyor
+Elektron nashr,,,reja bandi,2,,Berk va ochiq zanjir,F8-B02-M02-R01,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Nosozlikni topamiz,F8-B02-M02-R02,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Elementlar soni,F8-B02-M02-R03,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-R03,tayyor
+Darslik,17,17,faollashtiruvchi topshiriq,2,2.2,Limondan batareya,,F8-B02-M02,mavzu-2-2.html#lab,tayyor
+Mashq daftari,21,21,mashq,2,2.2-mashq,Tok manbalari va elektr zanjir,F8-W02-02,F8-B02-M02,mashq-2-2.html,tayyor
+Mashq daftari,22,22,mashq,2,2.2-mashq,Tok manbalari va elektr zanjir,F8-W02-02,F8-B02-M02,mashq-2-2.html,tayyor
+Mashq daftari,23,23,mashq,2,2.2-mashq,Tok manbalari va elektr zanjir,F8-W02-02,F8-B02-M02,mashq-2-2.html,tayyor
+Darslik,19,19,mavzu,2,2.3,Elektr kuchlanish,F8-B02-M03,F8-W02-03,mavzu-2-3.html,tayyor
+Elektron nashr,,,reja bandi,2,,Elementlar qo‘shilganda,F8-B02-M03-R01,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Teskari element,F8-B02-M03-R02,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Kuchlanish va ish,F8-B02-M03-R03,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-R03,tayyor
+Darslik,19,19,tajriba,2,2.3,Tok manbalarini ketma-ket ulash,F8-L02,F8-B02-M03,lab-2-3.html,tayyor
+Mashq daftari,23,23,mashq,2,2.3-mashq,Elektr kuchlanish,F8-W02-03,F8-B02-M03,mashq-2-3.html,tayyor
+Mashq daftari,24,24,mashq,2,2.3-mashq,Elektr kuchlanish,F8-W02-03,F8-B02-M03,mashq-2-3.html,tayyor
+Mashq daftari,25,25,mashq,2,2.3-mashq,Elektr kuchlanish,F8-W02-03,F8-B02-M03,mashq-2-3.html,tayyor
+Darslik,20,20,mavzu,2,2.4,Tok kuchi,F8-B02-M04,F8-W02-04,mavzu-2-4.html,tayyor
+Darslik,21,21,mavzu,2,2.4,Tok kuchi,F8-B02-M04,F8-W02-04,mavzu-2-4.html,tayyor
+Elektron nashr,,,reja bandi,2,,Tok ortsa,F8-B02-M04-R01,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Vaqt uzaysa,F8-B02-M04-R02,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Ampermetr joyi,F8-B02-M04-R03,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-R03,tayyor
+Darslik,20,20,tajriba,2,2.4,Zanjirning turli qismlarida tok kuchi va kuchlanishni o'lchash,F8-L03,F8-B02-M04,lab-2-4.html,tayyor
+Mashq daftari,25,25,mashq,2,2.4-mashq,Tok kuchi,F8-W02-04,F8-B02-M04,mashq-2-4.html,tayyor
+Mashq daftari,26,26,mashq,2,2.4-mashq,Tok kuchi,F8-W02-04,F8-B02-M04,mashq-2-4.html,tayyor
+Mashq daftari,27,27,mashq,2,2.4-mashq,Tok kuchi,F8-W02-04,F8-B02-M04,mashq-2-4.html,tayyor
+Darslik,21,21,mavzu,2,2.5,Elektr qarshilik,F8-B02-M05,F8-W02-05,mavzu-2-5.html,tayyor
+Darslik,22,22,mavzu,2,2.5,Elektr qarshilik,F8-B02-M05,F8-W02-05,mavzu-2-5.html,tayyor
+Elektron nashr,,,reja bandi,2,,Uzunlik,F8-B02-M05-R01,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Yo‘g‘onlik,F8-B02-M05-R02,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Modda,F8-B02-M05-R03,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-R03,tayyor
+Mashq daftari,28,28,mashq,2,2.5-mashq,Elektr qarshilik,F8-W02-05,F8-B02-M05,mashq-2-5.html,tayyor
+Mashq daftari,29,29,mashq,2,2.5-mashq,Elektr qarshilik,F8-W02-05,F8-B02-M05,mashq-2-5.html,tayyor
+Darslik,22,22,mavzu,2,2.6,"Rezistor, reostat va potensiometr",F8-B02-M06,F8-W02-06,mavzu-2-6.html,tayyor
+Darslik,23,23,mavzu,2,2.6,"Rezistor, reostat va potensiometr",F8-B02-M06,F8-W02-06,mavzu-2-6.html,tayyor
+Elektron nashr,,,reja bandi,2,,Surgich va tok,F8-B02-M06-R01,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Potensiometr,F8-B02-M06-R02,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Qaysi rejim kerak,F8-B02-M06-R03,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-R03,tayyor
+Darslik,22,22,tajriba,2,2.6,Reostat bilan tok kuchini rostlash,F8-L04,F8-B02-M06,lab-2-6.html,tayyor
+Mashq daftari,30,30,mashq,2,2.6-mashq,"Rezistor, reostat va potensiometr",F8-W02-06,F8-B02-M06,mashq-2-6.html,tayyor
+Mashq daftari,31,31,mashq,2,2.6-mashq,"Rezistor, reostat va potensiometr",F8-W02-06,F8-B02-M06,mashq-2-6.html,tayyor
+Mashq daftari,32,32,mashq,2,2.6-mashq,"Rezistor, reostat va potensiometr",F8-W02-06,F8-B02-M06,mashq-2-6.html,tayyor
+Darslik,23,23,mavzu,2,2.7,Zanjirning bir qismi uchun Om qonuni,F8-B02-M07,F8-W02-07,mavzu-2-7.html,tayyor
+Darslik,24,24,mavzu,2,2.7,Zanjirning bir qismi uchun Om qonuni,F8-B02-M07,F8-W02-07,mavzu-2-7.html,tayyor
+Elektron nashr,,,reja bandi,2,,Kuchlanish ortsa,F8-B02-M07-R01,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Qarshilik ortsa,F8-B02-M07-R02,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Grafikdan qarshilik,F8-B02-M07-R03,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-R03,tayyor
+Darslik,23,23,tajriba,2,2.7,Om qonunini tekshirish,F8-L05,F8-B02-M07,lab-2-7.html,tayyor
+Mashq daftari,32,32,mashq,2,2.7-mashq,Zanjirning bir qismi uchun Om qonuni,F8-W02-07,F8-B02-M07,mashq-2-7.html,tayyor
+Mashq daftari,33,33,mashq,2,2.7-mashq,Zanjirning bir qismi uchun Om qonuni,F8-W02-07,F8-B02-M07,mashq-2-7.html,tayyor
+Mashq daftari,34,34,mashq,2,2.7-mashq,Zanjirning bir qismi uchun Om qonuni,F8-W02-07,F8-B02-M07,mashq-2-7.html,tayyor
+Darslik,25,25,mavzu,2,2.8,Iste’molchilarni ketma-ket ulash,F8-B02-M08,F8-W02-08,mavzu-2-8.html,tayyor
+Elektron nashr,,,reja bandi,2,,Tok hamma joyda bir xil,F8-B02-M08-R01,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Kuchlanish qanday bo‘linadi,F8-B02-M08-R02,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Himoya rezistori,F8-B02-M08-R03,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-R03,tayyor
+Mashq daftari,35,35,mashq,2,2.8-mashq,Iste’molchilarni ketma-ket ulash,F8-W02-08,F8-B02-M08,mashq-2-8.html,tayyor
+Mashq daftari,36,36,mashq,2,2.8-mashq,Iste’molchilarni ketma-ket ulash,F8-W02-08,F8-B02-M08,mashq-2-8.html,tayyor
+Mashq daftari,37,37,mashq,2,2.8-mashq,Iste’molchilarni ketma-ket ulash,F8-W02-08,F8-B02-M08,mashq-2-8.html,tayyor
+Darslik,25,25,mavzu,2,2.9,Iste’molchilarni parallel ulash,F8-B02-M09,F8-W02-09,mavzu-2-9.html,tayyor
+Darslik,26,26,mavzu,2,2.9,Iste’molchilarni parallel ulash,F8-B02-M09,F8-W02-09,mavzu-2-9.html,tayyor
+Elektron nashr,,,reja bandi,2,,Tarmoqlar mustaqil,F8-B02-M09-R01,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Umumiy qarshilik,F8-B02-M09-R02,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Yuklama ortsa,F8-B02-M09-R03,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-R03,tayyor
+Darslik,25,25,tajriba,2,2.9,O'tkazgichlarni ketma-ket va parallel ulash,F8-L06,F8-B02-M09,lab-2-9.html,tayyor
+Mashq daftari,37,37,mashq,2,2.9-mashq,Iste’molchilarni parallel ulash,F8-W02-09,F8-B02-M09,mashq-2-9.html,tayyor
+Mashq daftari,38,38,mashq,2,2.9-mashq,Iste’molchilarni parallel ulash,F8-W02-09,F8-B02-M09,mashq-2-9.html,tayyor
+Mashq daftari,39,39,mashq,2,2.9-mashq,Iste’molchilarni parallel ulash,F8-W02-09,F8-B02-M09,mashq-2-9.html,tayyor
+Darslik,26,26,mavzu,2,2.10,Aralash ulash,F8-B02-M10,F8-W02-10,mavzu-2-10.html,tayyor
+Darslik,27,27,mavzu,2,2.10,Aralash ulash,F8-B02-M10,F8-W02-10,mavzu-2-10.html,tayyor
+Elektron nashr,,,reja bandi,2,,Guruhni almashtiramiz,F8-B02-M10-R01,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Toklar bo‘linishi,F8-B02-M10-R02,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Uch rezistordan nechta variant,F8-B02-M10-R03,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-R03,tayyor
+Mashq daftari,39,39,mashq,2,2.10-mashq,Aralash ulash,F8-W02-10,F8-B02-M10,mashq-2-10.html,tayyor
+Mashq daftari,40,40,mashq,2,2.10-mashq,Aralash ulash,F8-W02-10,F8-B02-M10,mashq-2-10.html,tayyor
+Mashq daftari,41,41,mashq,2,2.10-mashq,Aralash ulash,F8-W02-10,F8-B02-M10,mashq-2-10.html,tayyor
+Darslik,27,27,mavzu,2,2.11,Elektr sig‘im. Kondensator,F8-B02-M11,F8-W02-11,mavzu-2-11.html,tayyor
+Darslik,28,28,mavzu,2,2.11,Elektr sig‘im. Kondensator,F8-B02-M11,F8-W02-11,mavzu-2-11.html,tayyor
+Elektron nashr,,,reja bandi,2,,Kuchlanish ortsa,F8-B02-M11-R01,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Oraliq kamaysa,F8-B02-M11-R02,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Dielektrik,F8-B02-M11-R03,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-R03,tayyor
+Mashq daftari,41,41,mashq,2,2.11-mashq,Elektr sig‘im. Kondensator,F8-W02-11,F8-B02-M11,mashq-2-11.html,tayyor
+Mashq daftari,42,42,mashq,2,2.11-mashq,Elektr sig‘im. Kondensator,F8-W02-11,F8-B02-M11,mashq-2-11.html,tayyor
+Mashq daftari,43,43,mashq,2,2.11-mashq,Elektr sig‘im. Kondensator,F8-W02-11,F8-B02-M11,mashq-2-11.html,tayyor
+Mashq daftari,44,44,mashq,2,2.11-mashq,Elektr sig‘im. Kondensator,F8-W02-11,F8-B02-M11,mashq-2-11.html,tayyor
+Darslik,28,28,mavzu,2,2.12,Kondensatorlarni parallel va ketma-ket ulash,F8-B02-M12,F8-W02-12,mavzu-2-12.html,tayyor
+Darslik,29,29,mavzu,2,2.12,Kondensatorlarni parallel va ketma-ket ulash,F8-B02-M12,F8-W02-12,mavzu-2-12.html,tayyor
+Elektron nashr,,,reja bandi,2,,Parallel,F8-B02-M12-R01,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-R01,tayyor
+Elektron nashr,,,reja bandi,2,,Ketma-ket,F8-B02-M12-R02,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-R02,tayyor
+Elektron nashr,,,reja bandi,2,,Ulashni almashtiramiz,F8-B02-M12-R03,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-R03,tayyor
+Darslik,28,28,faollashtiruvchi topshiriq,2,2.12,Yashirin zanjir,,F8-B02-M12,mavzu-2-12.html#lab,tayyor
+Mashq daftari,44,44,mashq,2,2.12-mashq,Kondensatorlarni parallel va ketma-ket ulash,F8-W02-12,F8-B02-M12,mashq-2-12.html,tayyor
+Mashq daftari,45,45,mashq,2,2.12-mashq,Kondensatorlarni parallel va ketma-ket ulash,F8-W02-12,F8-B02-M12,mashq-2-12.html,tayyor
+Darslik,33,33,mavzu,3,3.1,Elektr tokining ishi,F8-B03-M01,F8-W03-01,mavzu-3-1.html,tayyor
+Elektron nashr,,,reja bandi,3,,Vaqt ortsa,F8-B03-M01-R01,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-R01,tayyor
+Elektron nashr,,,reja bandi,3,,Kuchlanish ortsa,F8-B03-M01-R02,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-R02,tayyor
+Elektron nashr,,,reja bandi,3,,Noma’lumni topamiz,F8-B03-M01-R03,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-R03,tayyor
+Mashq daftari,47,47,mashq,3,3.1-mashq,Elektr tokining ishi,F8-W03-01,F8-B03-M01,mashq-3-1.html,tayyor
+Mashq daftari,48,48,mashq,3,3.1-mashq,Elektr tokining ishi,F8-W03-01,F8-B03-M01,mashq-3-1.html,tayyor
+Darslik,33,33,mavzu,3,3.2,Elektr tokining quvvati,F8-B03-M02,F8-W03-02,mavzu-3-2.html,tayyor
+Darslik,34,34,mavzu,3,3.2,Elektr tokining quvvati,F8-B03-M02,F8-W03-02,mavzu-3-2.html,tayyor
+Elektron nashr,,,reja bandi,3,,Quvvatli asbob,F8-B03-M02-R01,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-R01,tayyor
+Elektron nashr,,,reja bandi,3,,Uzoq ishlasa,F8-B03-M02-R02,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-R02,tayyor
+Elektron nashr,,,reja bandi,3,,Hisob-kitob,F8-B03-M02-R03,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-R03,tayyor
+Darslik,33,33,tajriba,3,3.2,Lampochkaning quvvatini aniqlash,F8-L07,F8-B03-M02,lab-3-2.html,tayyor
+Mashq daftari,48,48,mashq,3,3.2-mashq,Elektr tokining quvvati,F8-W03-02,F8-B03-M02,mashq-3-2.html,tayyor
+Mashq daftari,49,49,mashq,3,3.2-mashq,Elektr tokining quvvati,F8-W03-02,F8-B03-M02,mashq-3-2.html,tayyor
+Mashq daftari,50,50,mashq,3,3.2-mashq,Elektr tokining quvvati,F8-W03-02,F8-B03-M02,mashq-3-2.html,tayyor
+Mashq daftari,51,51,mashq,3,3.2-mashq,Elektr tokining quvvati,F8-W03-02,F8-B03-M02,mashq-3-2.html,tayyor
+Darslik,35,35,mavzu,3,3.3,Joul–Lens qonuni va foydali ish koeffitsiyenti,F8-B03-M03,F8-W03-03,mavzu-3-3.html,tayyor
+Darslik,36,36,mavzu,3,3.3,Joul–Lens qonuni va foydali ish koeffitsiyenti,F8-B03-M03,F8-W03-03,mavzu-3-3.html,tayyor
+Elektron nashr,,,reja bandi,3,,Tok kvadratda,F8-B03-M03-R01,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-R01,tayyor
+Elektron nashr,,,reja bandi,3,,Sim va spiral,F8-B03-M03-R02,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-R02,tayyor
+Elektron nashr,,,reja bandi,3,,Foydali qismi,F8-B03-M03-R03,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-R03,tayyor
+Mashq daftari,51,51,mashq,3,3.3-mashq,Joul–Lens qonuni va foydali ish koeffitsiyenti,F8-W03-03,F8-B03-M03,mashq-3-3.html,tayyor
+Mashq daftari,52,52,mashq,3,3.3-mashq,Joul–Lens qonuni va foydali ish koeffitsiyenti,F8-W03-03,F8-B03-M03,mashq-3-3.html,tayyor
+Mashq daftari,53,53,mashq,3,3.3-mashq,Joul–Lens qonuni va foydali ish koeffitsiyenti,F8-W03-03,F8-B03-M03,mashq-3-3.html,tayyor
+Darslik,36,36,mavzu,3,3.4,Tok issiqlik ta’sirining qo‘llanilishi,F8-B03-M04,F8-W03-04,mavzu-3-4.html,tayyor
+Elektron nashr,,,reja bandi,3,,Suv ko‘paysa,F8-B03-M04-R01,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-R01,tayyor
+Elektron nashr,,,reja bandi,3,,Quvvat ortsa,F8-B03-M04-R02,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-R02,tayyor
+Elektron nashr,,,reja bandi,3,,Quyqa bossa,F8-B03-M04-R03,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-R03,tayyor
+Darslik,36,36,faollashtiruvchi topshiriq,3,3.4,Uyimiz energiya xaritasi,,F8-B03-M04,mavzu-3-4.html#lab,tayyor
+Mashq daftari,53,53,mashq,3,3.4-mashq,Tok issiqlik ta’sirining qo‘llanilishi,F8-W03-04,F8-B03-M04,mashq-3-4.html,tayyor
+Mashq daftari,54,54,mashq,3,3.4-mashq,Tok issiqlik ta’sirining qo‘llanilishi,F8-W03-04,F8-B03-M04,mashq-3-4.html,tayyor
+Mashq daftari,55,55,mashq,3,3.4-mashq,Tok issiqlik ta’sirining qo‘llanilishi,F8-W03-04,F8-B03-M04,mashq-3-4.html,tayyor
+Darslik,37,37,mavzu,3,3.5,Xonadondagi elektr zanjir,F8-B03-M05,F8-W03-05,mavzu-3-5.html,tayyor
+Darslik,38,38,mavzu,3,3.5,Xonadondagi elektr zanjir,F8-B03-M05,F8-W03-05,mavzu-3-5.html,tayyor
+Elektron nashr,,,reja bandi,3,,Asboblar birga,F8-B03-M05-R01,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-R01,tayyor
+Elektron nashr,,,reja bandi,3,,Saqlagichni tanlash,F8-B03-M05-R02,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-R02,tayyor
+Elektron nashr,,,reja bandi,3,,Yukni taqsimlash,F8-B03-M05-R03,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-R03,tayyor
+Mashq daftari,55,55,mashq,3,3.5-mashq,Xonadondagi elektr zanjir,F8-W03-05,F8-B03-M05,mashq-3-5.html,tayyor
+Mashq daftari,56,56,mashq,3,3.5-mashq,Xonadondagi elektr zanjir,F8-W03-05,F8-B03-M05,mashq-3-5.html,tayyor
+Mashq daftari,57,57,mashq,3,3.5-mashq,Xonadondagi elektr zanjir,F8-W03-05,F8-B03-M05,mashq-3-5.html,tayyor
+Darslik,38,38,mavzu,3,3.6,Elektr xavfsizlik,F8-B03-M06,F8-W03-06,mavzu-3-6.html,tayyor
+Darslik,39,39,mavzu,3,3.6,Elektr xavfsizlik,F8-B03-M06,F8-W03-06,mavzu-3-6.html,tayyor
+Elektron nashr,,,reja bandi,3,,Kuchlanish va tok,F8-B03-M06-R01,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-R01,tayyor
+Elektron nashr,,,reja bandi,3,,Ho‘l qo‘l,F8-B03-M06-R02,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-R02,tayyor
+Elektron nashr,,,reja bandi,3,,Xavfsiz kuchlanish,F8-B03-M06-R03,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-R03,tayyor
+Darslik,38,38,faollashtiruvchi topshiriq,3,3.6,Xavfni toping,,F8-B03-M06,mavzu-3-6.html#lab,tayyor
+Mashq daftari,57,57,mashq,3,3.6-mashq,Elektr xavfsizlik,F8-W03-06,F8-B03-M06,mashq-3-6.html,tayyor
+Mashq daftari,58,58,mashq,3,3.6-mashq,Elektr xavfsizlik,F8-W03-06,F8-B03-M06,mashq-3-6.html,tayyor
+Mashq daftari,59,59,mashq,3,3.6-mashq,Elektr xavfsizlik,F8-W03-06,F8-B03-M06,mashq-3-6.html,tayyor
+Darslik,43,43,mavzu,4,4.1,Metallarda elektr toki,F8-B04-M01,F8-W04-01,mavzu-4-1.html,tayyor
+Elektron nashr,,,reja bandi,4,,Qizitamiz,F8-B04-M01-R01,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Sovitamiz,F8-B04-M01-R02,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Nechta elektron,F8-B04-M01-R03,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-R03,tayyor
+Mashq daftari,60,60,mashq,4,4.1-mashq,Metallarda elektr toki,F8-W04-01,F8-B04-M01,mashq-4-1.html,tayyor
+Mashq daftari,61,61,mashq,4,4.1-mashq,Metallarda elektr toki,F8-W04-01,F8-B04-M01,mashq-4-1.html,tayyor
+Mashq daftari,62,62,mashq,4,4.1-mashq,Metallarda elektr toki,F8-W04-01,F8-B04-M01,mashq-4-1.html,tayyor
+Darslik,43,43,mavzu,4,4.2,Suyuqliklarda elektr toki,F8-B04-M02,F8-W04-02,mavzu-4-2.html,tayyor
+Darslik,44,44,mavzu,4,4.2,Suyuqliklarda elektr toki,F8-B04-M02,F8-W04-02,mavzu-4-2.html,tayyor
+Elektron nashr,,,reja bandi,4,,Tuz va shakar,F8-B04-M02-R01,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Tuz ko‘paysa,F8-B04-M02-R02,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Kuchlanish va ionlar,F8-B04-M02-R03,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-R03,tayyor
+Darslik,43,43,tajriba,4,4.2,Oshxonadagi elektrolitlar,F8-L08,F8-B04-M02,lab-4-2.html,tayyor
+Mashq daftari,62,62,mashq,4,4.2-mashq,Suyuqliklarda elektr toki,F8-W04-02,F8-B04-M02,mashq-4-2.html,tayyor
+Mashq daftari,63,63,mashq,4,4.2-mashq,Suyuqliklarda elektr toki,F8-W04-02,F8-B04-M02,mashq-4-2.html,tayyor
+Mashq daftari,64,64,mashq,4,4.2-mashq,Suyuqliklarda elektr toki,F8-W04-02,F8-B04-M02,mashq-4-2.html,tayyor
+Darslik,44,44,mavzu,4,4.3,Elektroliz. Faradeyning birinchi qonuni,F8-B04-M03,F8-W04-03,mavzu-4-3.html,tayyor
+Darslik,45,45,mavzu,4,4.3,Elektroliz. Faradeyning birinchi qonuni,F8-B04-M03,F8-W04-03,mavzu-4-3.html,tayyor
+Elektron nashr,,,reja bandi,4,,Tok ortsa,F8-B04-M03-R01,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Vaqt uzaysa,F8-B04-M03-R02,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Modda almashsa,F8-B04-M03-R03,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-R03,tayyor
+Mashq daftari,64,64,mashq,4,4.3-mashq,Elektroliz. Faradeyning birinchi qonuni,F8-W04-03,F8-B04-M03,mashq-4-3.html,tayyor
+Mashq daftari,65,65,mashq,4,4.3-mashq,Elektroliz. Faradeyning birinchi qonuni,F8-W04-03,F8-B04-M03,mashq-4-3.html,tayyor
+Mashq daftari,66,66,mashq,4,4.3-mashq,Elektroliz. Faradeyning birinchi qonuni,F8-W04-03,F8-B04-M03,mashq-4-3.html,tayyor
+Darslik,45,45,mavzu,4,4.4,Faradeyning ikkinchi qonuni,F8-B04-M04,F8-W04-04,mavzu-4-4.html,tayyor
+Darslik,46,46,mavzu,4,4.4,Faradeyning ikkinchi qonuni,F8-B04-M04,F8-W04-04,mavzu-4-4.html,tayyor
+Elektron nashr,,,reja bandi,4,,Bir xil zaryad,F8-B04-M04-R01,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Valentlik ta’siri,F8-B04-M04-R02,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Teskari hisob,F8-B04-M04-R03,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-R03,tayyor
+Darslik,45,45,faollashtiruvchi topshiriq,4,4.4,Elektrokimyoviy ekvivalentni o'lchang,,F8-B04-M04,mavzu-4-4.html#lab,tayyor
+Mashq daftari,66,66,mashq,4,4.4-mashq,Faradeyning ikkinchi qonuni,F8-W04-04,F8-B04-M04,mashq-4-4.html,tayyor
+Mashq daftari,67,67,mashq,4,4.4-mashq,Faradeyning ikkinchi qonuni,F8-W04-04,F8-B04-M04,mashq-4-4.html,tayyor
+Darslik,46,46,mavzu,4,4.5,Elektrolizning qo‘llanilishi,F8-B04-M05,F8-W04-05,mavzu-4-5.html,tayyor
+Darslik,47,47,mavzu,4,4.5,Elektrolizning qo‘llanilishi,F8-B04-M05,F8-W04-05,mavzu-4-5.html,tayyor
+Elektron nashr,,,reja bandi,4,,Vaqt va qalinlik,F8-B04-M05-R01,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Yuza katta bo‘lsa,F8-B04-M05-R02,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Tokni tanlash,F8-B04-M05-R03,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-R03,tayyor
+Mashq daftari,68,68,mashq,4,4.5-mashq,Elektrolizning qo‘llanilishi,F8-W04-05,F8-B04-M05,mashq-4-5.html,tayyor
+Mashq daftari,69,69,mashq,4,4.5-mashq,Elektrolizning qo‘llanilishi,F8-W04-05,F8-B04-M05,mashq-4-5.html,tayyor
+Darslik,47,47,mavzu,4,4.6,Vakuumda elektr toki,F8-B04-M06,F8-W04-06,mavzu-4-6.html,tayyor
+Elektron nashr,,,reja bandi,4,,Anod ishorasi,F8-B04-M06-R01,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Katod harorati,F8-B04-M06-R02,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-R02,tayyor
+Elektron nashr,,,reja bandi,4,,To‘yinish,F8-B04-M06-R03,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-R03,tayyor
+Mashq daftari,70,70,mashq,4,4.6-mashq,Vakuumda elektr toki,F8-W04-06,F8-B04-M06,mashq-4-6.html,tayyor
+Mashq daftari,71,71,mashq,4,4.6-mashq,Vakuumda elektr toki,F8-W04-06,F8-B04-M06,mashq-4-6.html,tayyor
+Darslik,47,47,mavzu,4,4.7,Gazlarda elektr toki,F8-B04-M07,F8-W04-07,mavzu-4-7.html,tayyor
+Darslik,48,48,mavzu,4,4.7,Gazlarda elektr toki,F8-B04-M07,F8-W04-07,mavzu-4-7.html,tayyor
+Elektron nashr,,,reja bandi,4,,Ionlashtirgich,F8-B04-M07-R01,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Kuchlanish,F8-B04-M07-R02,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Ionlashtirgich o‘chsa,F8-B04-M07-R03,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-R03,tayyor
+Mashq daftari,71,71,mashq,4,4.7-mashq,Gazlarda elektr toki,F8-W04-07,F8-B04-M07,mashq-4-7.html,tayyor
+Mashq daftari,72,72,mashq,4,4.7-mashq,Gazlarda elektr toki,F8-W04-07,F8-B04-M07,mashq-4-7.html,tayyor
+Darslik,48,48,mavzu,4,4.8,Gaz razryadi va uning turlari,F8-B04-M08,F8-W04-08,mavzu-4-8.html,tayyor
+Darslik,49,49,mavzu,4,4.8,Gaz razryadi va uning turlari,F8-B04-M08,F8-W04-08,mavzu-4-8.html,tayyor
+Elektron nashr,,,reja bandi,4,,Kuchlanishni oshiramiz,F8-B04-M08-R01,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-R01,tayyor
+Elektron nashr,,,reja bandi,4,,Oraliqni o‘zgartiramiz,F8-B04-M08-R02,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-R02,tayyor
+Elektron nashr,,,reja bandi,4,,Qaysi razryad,F8-B04-M08-R03,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-R03,tayyor
+Darslik,48,48,faollashtiruvchi topshiriq,4,4.8,Muhitlar viktorinasi,,F8-B04-M08,mavzu-4-8.html#lab,tayyor
+Mashq daftari,73,73,mashq,4,4.8-mashq,Gaz razryadi va uning turlari,F8-W04-08,F8-B04-M08,mashq-4-8.html,tayyor
+Mashq daftari,74,74,mashq,4,4.8-mashq,Gaz razryadi va uning turlari,F8-W04-08,F8-B04-M08,mashq-4-8.html,tayyor
+Darslik,53,53,mavzu,5,5.1,Doimiy magnitlar,F8-B05-M01,F8-W05-01,mavzu-5-1.html,tayyor
+Elektron nashr,,,reja bandi,5,,Kesamiz,F8-B05-M01-R01,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Domenlarni tizamiz,F8-B05-M01-R02,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-R02,tayyor
+Elektron nashr,,,reja bandi,5,,Magnitni buzamiz,F8-B05-M01-R03,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-R03,tayyor
+Darslik,53,53,faollashtiruvchi topshiriq,5,5.1,Mixdan magnit,,F8-B05-M01,mavzu-5-1.html#lab,tayyor
+Mashq daftari,75,75,mashq,5,5.1-mashq,Doimiy magnitlar,F8-W05-01,F8-B05-M01,mashq-5-1.html,tayyor
+Mashq daftari,76,76,mashq,5,5.1-mashq,Doimiy magnitlar,F8-W05-01,F8-B05-M01,mashq-5-1.html,tayyor
+Darslik,53,53,mavzu,5,5.2,Magnit maydon va kuch chiziqlari,F8-B05-M02,F8-W05-02,mavzu-5-2.html,tayyor
+Darslik,54,54,mavzu,5,5.2,Magnit maydon va kuch chiziqlari,F8-B05-M02,F8-W05-02,mavzu-5-2.html,tayyor
+Elektron nashr,,,reja bandi,5,,Kompasni aylantiramiz,F8-B05-M02-R01,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Uzoqlashamiz,F8-B05-M02-R02,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-R02,tayyor
+Elektron nashr,,,reja bandi,5,,Yer bilan solishtiramiz,F8-B05-M02-R03,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-R03,tayyor
+Mashq daftari,77,77,mashq,5,5.2-mashq,Magnit maydon va kuch chiziqlari,F8-W05-02,F8-B05-M02,mashq-5-2.html,tayyor
+Mashq daftari,78,78,mashq,5,5.2-mashq,Magnit maydon va kuch chiziqlari,F8-W05-02,F8-B05-M02,mashq-5-2.html,tayyor
+Mashq daftari,79,79,mashq,5,5.2-mashq,Magnit maydon va kuch chiziqlari,F8-W05-02,F8-B05-M02,mashq-5-2.html,tayyor
+Darslik,54,54,mavzu,5,5.3,Yerning magnit maydoni,F8-B05-M03,F8-W05-03,mavzu-5-3.html,tayyor
+Elektron nashr,,,reja bandi,5,,Og‘ish bilan yuramiz,F8-B05-M03-R01,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Yo‘l uzaysa,F8-B05-M03-R02,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-R02,tayyor
+Elektron nashr,,,reja bandi,5,,Tuzatma kiritamiz,F8-B05-M03-R03,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-R03,tayyor
+Mashq daftari,79,79,mashq,5,5.3-mashq,Yerning magnit maydoni,F8-W05-03,F8-B05-M03,mashq-5-3.html,tayyor
+Mashq daftari,80,80,mashq,5,5.3-mashq,Yerning magnit maydoni,F8-W05-03,F8-B05-M03,mashq-5-3.html,tayyor
+Mashq daftari,81,81,mashq,5,5.3-mashq,Yerning magnit maydoni,F8-W05-03,F8-B05-M03,mashq-5-3.html,tayyor
+Darslik,55,55,mavzu,5,5.4,Tokning magnit maydoni,F8-B05-M04,F8-W05-04,mavzu-5-4.html,tayyor
+Elektron nashr,,,reja bandi,5,,Tok va maydon,F8-B05-M04-R01,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Masofa,F8-B05-M04-R02,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-R02,tayyor
+Elektron nashr,,,reja bandi,5,,G‘altakka o‘raymiz,F8-B05-M04-R03,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-R03,tayyor
+Mashq daftari,81,81,mashq,5,5.4-mashq,Tokning magnit maydoni,F8-W05-04,F8-B05-M04,mashq-5-4.html,tayyor
+Mashq daftari,82,82,mashq,5,5.4-mashq,Tokning magnit maydoni,F8-W05-04,F8-B05-M04,mashq-5-4.html,tayyor
+Mashq daftari,83,83,mashq,5,5.4-mashq,Tokning magnit maydoni,F8-W05-04,F8-B05-M04,mashq-5-4.html,tayyor
+Darslik,55,55,mavzu,5,5.5,Amper kuchi,F8-B05-M05,F8-W05-05,mavzu-5-5.html,tayyor
+Darslik,56,56,mavzu,5,5.5,Amper kuchi,F8-B05-M05,F8-W05-05,mavzu-5-5.html,tayyor
+Elektron nashr,,,reja bandi,5,,Tok ortsa,F8-B05-M05-R01,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Uzunlik va maydon,F8-B05-M05-R02,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-R02,tayyor
+Elektron nashr,,,reja bandi,5,,Muallaq sim,F8-B05-M05-R03,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-R03,tayyor
+Mashq daftari,83,83,mashq,5,5.5-mashq,Amper kuchi,F8-W05-05,F8-B05-M05,mashq-5-5.html,tayyor
+Mashq daftari,84,84,mashq,5,5.5-mashq,Amper kuchi,F8-W05-05,F8-B05-M05,mashq-5-5.html,tayyor
+Mashq daftari,85,85,mashq,5,5.5-mashq,Amper kuchi,F8-W05-05,F8-B05-M05,mashq-5-5.html,tayyor
+Darslik,56,56,mavzu,5,5.6,Tokli ramka va o‘lchov asboblari,F8-B05-M06,F8-W05-06,mavzu-5-6.html,tayyor
+Darslik,57,57,mavzu,5,5.6,Tokli ramka va o‘lchov asboblari,F8-B05-M06,F8-W05-06,mavzu-5-6.html,tayyor
+Elektron nashr,,,reja bandi,5,,Tok va kuch,F8-B05-M06-R01,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Burchak,F8-B05-M06-R02,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-R02,tayyor
+Elektron nashr,,,reja bandi,5,,O‘ramlar soni,F8-B05-M06-R03,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-R03,tayyor
+Mashq daftari,85,85,mashq,5,5.6-mashq,Tokli ramka va o‘lchov asboblari,F8-W05-06,F8-B05-M06,mashq-5-6.html,tayyor
+Mashq daftari,86,86,mashq,5,5.6-mashq,Tokli ramka va o‘lchov asboblari,F8-W05-06,F8-B05-M06,mashq-5-6.html,tayyor
+Darslik,57,57,mavzu,5,5.7,Lorens kuchi,F8-B05-M07,F8-W05-07,mavzu-5-7.html,tayyor
+Elektron nashr,,,reja bandi,5,,Tezlik,F8-B05-M07-R01,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Maydon,F8-B05-M07-R02,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-R02,tayyor
+Elektron nashr,,,reja bandi,5,,Ishora,F8-B05-M07-R03,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-R03,tayyor
+Mashq daftari,87,87,mashq,5,5.7-mashq,Lorens kuchi,F8-W05-07,F8-B05-M07,mashq-5-7.html,tayyor
+Mashq daftari,88,88,mashq,5,5.7-mashq,Lorens kuchi,F8-W05-07,F8-B05-M07,mashq-5-7.html,tayyor
+Darslik,57,57,mavzu,5,5.8,Elektromagnit va rele,F8-B05-M08,F8-W05-08,mavzu-5-8.html,tayyor
+Darslik,58,58,mavzu,5,5.8,Elektromagnit va rele,F8-B05-M08,F8-W05-08,mavzu-5-8.html,tayyor
+Elektron nashr,,,reja bandi,5,,O‘ramlar,F8-B05-M08-R01,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Tok,F8-B05-M08-R02,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-R02,tayyor
+Elektron nashr,,,reja bandi,5,,O‘zak va rele,F8-B05-M08-R03,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-R03,tayyor
+Darslik,57,57,tajriba,5,5.8,Elektromagnit yig'ish,F8-L09,F8-B05-M08,lab-5-8.html,tayyor
+Mashq daftari,88,88,mashq,5,5.8-mashq,Elektromagnit va rele,F8-W05-08,F8-B05-M08,mashq-5-8.html,tayyor
+Mashq daftari,89,89,mashq,5,5.8-mashq,Elektromagnit va rele,F8-W05-08,F8-B05-M08,mashq-5-8.html,tayyor
+Mashq daftari,90,90,mashq,5,5.8-mashq,Elektromagnit va rele,F8-W05-08,F8-B05-M08,mashq-5-8.html,tayyor
+Darslik,58,58,mavzu,5,5.9,O‘zgarmas tok elektr dvigateli,F8-B05-M09,F8-W05-09,mavzu-5-9.html,tayyor
+Darslik,59,59,mavzu,5,5.9,O‘zgarmas tok elektr dvigateli,F8-B05-M09,F8-W05-09,mavzu-5-9.html,tayyor
+Elektron nashr,,,reja bandi,5,,Kollektorsiz va kollektorli,F8-B05-M09-R01,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-R01,tayyor
+Elektron nashr,,,reja bandi,5,,Quvvat,F8-B05-M09-R02,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-R02,tayyor
+Elektron nashr,,,reja bandi,5,,Aylanish tezligi,F8-B05-M09-R03,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-R03,tayyor
+Darslik,58,58,faollashtiruvchi topshiriq,5,5.9,Bir minutda dvigatel,,F8-B05-M09,mavzu-5-9.html#lab,tayyor
+Mashq daftari,91,91,mashq,5,5.9-mashq,O‘zgarmas tok elektr dvigateli,F8-W05-09,F8-B05-M09,mashq-5-9.html,tayyor
+Mashq daftari,92,92,mashq,5,5.9-mashq,O‘zgarmas tok elektr dvigateli,F8-W05-09,F8-B05-M09,mashq-5-9.html,tayyor
+Mashq daftari,93,93,mashq,5,5.9-mashq,O‘zgarmas tok elektr dvigateli,F8-W05-09,F8-B05-M09,mashq-5-9.html,tayyor
+Darslik,7,7,topshiriq,1,"1-bob, 1-savol",Grafik va sxema,F8-B01-M01-S01,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S01,tayyor
+Darslik,7,7,topshiriq,1,"1-bob, 2-savol",Izoh va dalil,F8-B01-M01-S02,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S02,tayyor
+Darslik,7,7,topshiriq,1,"1-bob, 3-savol",Izoh va dalil,F8-B01-M01-S03,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S03,tayyor
+Darslik,7,7,topshiriq,1,"1-bob, 4-savol",Izoh va dalil,F8-B01-M01-S04,F8-B01-M01,mavzu-1-1.html#F8-B01-M01-S04,tayyor
+Darslik,8,8,topshiriq,1,"1-bob, 5-savol",Hisoblash,F8-B01-M02-S05,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S05,tayyor
+Darslik,8,8,topshiriq,1,"1-bob, 6-savol",Hisoblash,F8-B01-M02-S06,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S06,tayyor
+Darslik,8,8,topshiriq,1,"1-bob, 7-savol",Hisoblash,F8-B01-M02-S07,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S07,tayyor
+Darslik,8,8,topshiriq,1,"1-bob, 8-savol",Izoh va dalil,F8-B01-M02-S08,F8-B01-M02,mavzu-1-2.html#F8-B01-M02-S08,tayyor
+Darslik,9,9,topshiriq,1,"1-bob, 9-savol",Tanlov,F8-B01-M03-S09,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S09,tayyor
+Darslik,9,9,topshiriq,1,"1-bob, 10-savol",Hisoblash,F8-B01-M03-S10,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S10,tayyor
+Darslik,9,9,topshiriq,1,"1-bob, 11-savol",Hisoblash,F8-B01-M03-S11,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S11,tayyor
+Darslik,9,9,topshiriq,1,"1-bob, 12-savol",Hisoblash,F8-B01-M03-S12,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S12,tayyor
+Darslik,9,9,topshiriq,1,"1-bob, 13-savol",Hisoblash,F8-B01-M03-S13,F8-B01-M03,mavzu-1-3.html#F8-B01-M03-S13,tayyor
+Darslik,11,11,topshiriq,1,"1-bob, 14-savol",Izoh va dalil,F8-B01-M04-S14,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S14,tayyor
+Darslik,11,11,topshiriq,1,"1-bob, 15-savol",Hisoblash,F8-B01-M04-S15,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S15,tayyor
+Darslik,11,11,topshiriq,1,"1-bob, 16-savol",Hisoblash,F8-B01-M04-S16,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S16,tayyor
+Darslik,11,11,topshiriq,1,"1-bob, 17-savol",Hisoblash,F8-B01-M04-S17,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S17,tayyor
+Darslik,11,11,topshiriq,1,"1-bob, 18-savol",Hisoblash,F8-B01-M04-S18,F8-B01-M04,mavzu-1-4.html#F8-B01-M04-S18,tayyor
+Darslik,12,12,topshiriq,1,"1-bob, 19-savol",Hisoblash,F8-B01-M05-S19,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-S19,tayyor
+Darslik,12,12,topshiriq,1,"1-bob, 20-savol",Izoh va dalil,F8-B01-M05-S20,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-S20,tayyor
+Darslik,12,12,topshiriq,1,"1-bob, 21-savol",Izoh va dalil,F8-B01-M05-S21,F8-B01-M05,mavzu-1-5.html#F8-B01-M05-S21,tayyor
+Darslik,13,13,topshiriq,1,"1-bob, 22-savol",Izoh va dalil,F8-B01-M06-S22,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S22,tayyor
+Darslik,13,13,topshiriq,1,"1-bob, 23-savol",Hisoblash,F8-B01-M06-S23,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S23,tayyor
+Darslik,13,13,topshiriq,1,"1-bob, 24-savol",Hisoblash,F8-B01-M06-S24,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S24,tayyor
+Darslik,13,13,topshiriq,1,"1-bob, 25-savol",Izoh va dalil,F8-B01-M06-S25,F8-B01-M06,mavzu-1-6.html#F8-B01-M06-S25,tayyor
+Darslik,17,17,topshiriq,2,"2-bob, 1-savol",Izoh va dalil,F8-B02-M01-S01,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-S01,tayyor
+Darslik,17,17,topshiriq,2,"2-bob, 2-savol",Izoh va dalil,F8-B02-M01-S02,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-S02,tayyor
+Darslik,17,17,topshiriq,2,"2-bob, 3-savol",Izoh va dalil,F8-B02-M01-S03,F8-B02-M01,mavzu-2-1.html#F8-B02-M01-S03,tayyor
+Darslik,18,18,topshiriq,2,"2-bob, 4-savol",Grafik va sxema,F8-B02-M02-S04,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-S04,tayyor
+Darslik,18,18,topshiriq,2,"2-bob, 5-savol",Izoh va dalil,F8-B02-M02-S05,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-S05,tayyor
+Darslik,18,18,topshiriq,2,"2-bob, 6-savol",Grafik va sxema,F8-B02-M02-S06,F8-B02-M02,mavzu-2-2.html#F8-B02-M02-S06,tayyor
+Darslik,19,19,topshiriq,2,"2-bob, 7-savol",Hisoblash,F8-B02-M03-S07,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S07,tayyor
+Darslik,19,19,topshiriq,2,"2-bob, 8-savol",Hisoblash,F8-B02-M03-S08,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S08,tayyor
+Darslik,19,19,topshiriq,2,"2-bob, 9-savol",Hisoblash,F8-B02-M03-S09,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S09,tayyor
+Darslik,19,19,topshiriq,2,"2-bob, 10-savol",Hisoblash,F8-B02-M03-S10,F8-B02-M03,mavzu-2-3.html#F8-B02-M03-S10,tayyor
+Darslik,21,21,topshiriq,2,"2-bob, 11-savol",Hisoblash,F8-B02-M04-S11,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S11,tayyor
+Darslik,21,21,topshiriq,2,"2-bob, 12-savol",Hisoblash,F8-B02-M04-S12,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S12,tayyor
+Darslik,21,21,topshiriq,2,"2-bob, 13-savol",Hisoblash,F8-B02-M04-S13,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S13,tayyor
+Darslik,21,21,topshiriq,2,"2-bob, 14-savol",Hisoblash,F8-B02-M04-S14,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S14,tayyor
+Darslik,21,21,topshiriq,2,"2-bob, 15-savol",Izoh va dalil,F8-B02-M04-S15,F8-B02-M04,mavzu-2-4.html#F8-B02-M04-S15,tayyor
+Darslik,22,22,topshiriq,2,"2-bob, 16-savol",Hisoblash,F8-B02-M05-S16,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S16,tayyor
+Darslik,22,22,topshiriq,2,"2-bob, 17-savol",Hisoblash,F8-B02-M05-S17,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S17,tayyor
+Darslik,22,22,topshiriq,2,"2-bob, 18-savol",Tanlov,F8-B02-M05-S18,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S18,tayyor
+Darslik,22,22,topshiriq,2,"2-bob, 19-savol",Hisoblash,F8-B02-M05-S19,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S19,tayyor
+Darslik,22,22,topshiriq,2,"2-bob, 20-savol",Izoh va dalil,F8-B02-M05-S20,F8-B02-M05,mavzu-2-5.html#F8-B02-M05-S20,tayyor
+Darslik,23,23,topshiriq,2,"2-bob, 21-savol",Tanlov,F8-B02-M06-S21,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-S21,tayyor
+Darslik,23,23,topshiriq,2,"2-bob, 22-savol",Izoh va dalil,F8-B02-M06-S22,F8-B02-M06,mavzu-2-6.html#F8-B02-M06-S22,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 23-savol",Hisoblash,F8-B02-M07-S23,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S23,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 24-savol",Hisoblash,F8-B02-M07-S24,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S24,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 25-savol",Hisoblash,F8-B02-M07-S25,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S25,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 26-savol",Hisoblash,F8-B02-M07-S26,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S26,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 27-savol",Hisoblash,F8-B02-M07-S27,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S27,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 28-savol",Hisoblash,F8-B02-M07-S28,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S28,tayyor
+Darslik,24,24,topshiriq,2,"2-bob, 29-savol",Hisoblash,F8-B02-M07-S29,F8-B02-M07,mavzu-2-7.html#F8-B02-M07-S29,tayyor
+Darslik,25,25,topshiriq,2,"2-bob, 30-savol",Hisoblash,F8-B02-M08-S30,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S30,tayyor
+Darslik,25,25,topshiriq,2,"2-bob, 31-savol",Hisoblash,F8-B02-M08-S31,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S31,tayyor
+Darslik,25,25,topshiriq,2,"2-bob, 32-savol",Hisoblash,F8-B02-M08-S32,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S32,tayyor
+Darslik,25,25,topshiriq,2,"2-bob, 33-savol",Hisoblash,F8-B02-M08-S33,F8-B02-M08,mavzu-2-8.html#F8-B02-M08-S33,tayyor
+Darslik,26,26,topshiriq,2,"2-bob, 34-savol",Hisoblash,F8-B02-M09-S34,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S34,tayyor
+Darslik,26,26,topshiriq,2,"2-bob, 35-savol",Hisoblash,F8-B02-M09-S35,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S35,tayyor
+Darslik,26,26,topshiriq,2,"2-bob, 36-savol",Hisoblash,F8-B02-M09-S36,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S36,tayyor
+Darslik,26,26,topshiriq,2,"2-bob, 37-savol",Hisoblash,F8-B02-M09-S37,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S37,tayyor
+Darslik,26,26,topshiriq,2,"2-bob, 38-savol",Hisoblash,F8-B02-M09-S38,F8-B02-M09,mavzu-2-9.html#F8-B02-M09-S38,tayyor
+Darslik,27,27,topshiriq,2,"2-bob, 39-savol",Hisoblash,F8-B02-M10-S39,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-S39,tayyor
+Darslik,27,27,topshiriq,2,"2-bob, 40-savol",Hisoblash,F8-B02-M10-S40,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-S40,tayyor
+Darslik,27,27,topshiriq,2,"2-bob, 41-savol",Hisoblash,F8-B02-M10-S41,F8-B02-M10,mavzu-2-10.html#F8-B02-M10-S41,tayyor
+Darslik,28,28,topshiriq,2,"2-bob, 42-savol",Hisoblash,F8-B02-M11-S42,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S42,tayyor
+Darslik,28,28,topshiriq,2,"2-bob, 43-savol",Hisoblash,F8-B02-M11-S43,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S43,tayyor
+Darslik,28,28,topshiriq,2,"2-bob, 44-savol",Tanlov,F8-B02-M11-S44,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S44,tayyor
+Darslik,28,28,topshiriq,2,"2-bob, 45-savol",Hisoblash,F8-B02-M11-S45,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S45,tayyor
+Darslik,28,28,topshiriq,2,"2-bob, 46-savol",Izoh va dalil,F8-B02-M11-S46,F8-B02-M11,mavzu-2-11.html#F8-B02-M11-S46,tayyor
+Darslik,29,29,topshiriq,2,"2-bob, 47-savol",Hisoblash,F8-B02-M12-S47,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S47,tayyor
+Darslik,29,29,topshiriq,2,"2-bob, 48-savol",Hisoblash,F8-B02-M12-S48,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S48,tayyor
+Darslik,29,29,topshiriq,2,"2-bob, 49-savol",Hisoblash,F8-B02-M12-S49,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S49,tayyor
+Darslik,29,29,topshiriq,2,"2-bob, 50-savol",Hisoblash,F8-B02-M12-S50,F8-B02-M12,mavzu-2-12.html#F8-B02-M12-S50,tayyor
+Darslik,33,33,topshiriq,3,"3-bob, 1-savol",Hisoblash,F8-B03-M01-S01,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S01,tayyor
+Darslik,33,33,topshiriq,3,"3-bob, 2-savol",Hisoblash,F8-B03-M01-S02,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S02,tayyor
+Darslik,33,33,topshiriq,3,"3-bob, 3-savol",Hisoblash,F8-B03-M01-S03,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S03,tayyor
+Darslik,33,33,topshiriq,3,"3-bob, 4-savol",Izoh va dalil,F8-B03-M01-S04,F8-B03-M01,mavzu-3-1.html#F8-B03-M01-S04,tayyor
+Darslik,34,34,topshiriq,3,"3-bob, 5-savol",Hisoblash,F8-B03-M02-S05,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S05,tayyor
+Darslik,34,34,topshiriq,3,"3-bob, 6-savol",Hisoblash,F8-B03-M02-S06,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S06,tayyor
+Darslik,34,34,topshiriq,3,"3-bob, 7-savol",Hisoblash,F8-B03-M02-S07,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S07,tayyor
+Darslik,34,34,topshiriq,3,"3-bob, 8-savol",Hisoblash,F8-B03-M02-S08,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S08,tayyor
+Darslik,34,34,topshiriq,3,"3-bob, 9-savol",Hisoblash,F8-B03-M02-S09,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S09,tayyor
+Darslik,34,34,topshiriq,3,"3-bob, 10-savol",Hisoblash,F8-B03-M02-S10,F8-B03-M02,mavzu-3-2.html#F8-B03-M02-S10,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 11-savol",Hisoblash,F8-B03-M03-S11,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S11,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 12-savol",Hisoblash,F8-B03-M03-S12,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S12,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 13-savol",Tanlov,F8-B03-M03-S13,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S13,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 14-savol",Hisoblash,F8-B03-M03-S14,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S14,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 15-savol",Hisoblash,F8-B03-M03-S15,F8-B03-M03,mavzu-3-3.html#F8-B03-M03-S15,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 16-savol",Izoh va dalil,F8-B03-M04-S16,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-S16,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 17-savol",Izoh va dalil,F8-B03-M04-S17,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-S17,tayyor
+Darslik,36,36,topshiriq,3,"3-bob, 18-savol",Tanlov,F8-B03-M04-S18,F8-B03-M04,mavzu-3-4.html#F8-B03-M04-S18,tayyor
+Darslik,37,37,topshiriq,3,"3-bob, 19-savol",Izoh va dalil,F8-B03-M05-S19,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S19,tayyor
+Darslik,37,37,topshiriq,3,"3-bob, 20-savol",Hisoblash,F8-B03-M05-S20,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S20,tayyor
+Darslik,38,38,topshiriq,3,"3-bob, 21-savol",Izoh va dalil,F8-B03-M05-S21,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S21,tayyor
+Darslik,38,38,topshiriq,3,"3-bob, 22-savol",Izoh va dalil,F8-B03-M05-S22,F8-B03-M05,mavzu-3-5.html#F8-B03-M05-S22,tayyor
+Darslik,39,39,topshiriq,3,"3-bob, 23-savol",Izoh va dalil,F8-B03-M06-S23,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S23,tayyor
+Darslik,39,39,topshiriq,3,"3-bob, 24-savol",Hisoblash,F8-B03-M06-S24,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S24,tayyor
+Darslik,39,39,topshiriq,3,"3-bob, 25-savol",Hisoblash,F8-B03-M06-S25,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S25,tayyor
+Darslik,39,39,topshiriq,3,"3-bob, 26-savol",Izoh va dalil,F8-B03-M06-S26,F8-B03-M06,mavzu-3-6.html#F8-B03-M06-S26,tayyor
+Darslik,43,43,topshiriq,4,"4-bob, 1-savol",Izoh va dalil,F8-B04-M01-S01,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-S01,tayyor
+Darslik,43,43,topshiriq,4,"4-bob, 2-savol",Izoh va dalil,F8-B04-M01-S02,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-S02,tayyor
+Darslik,43,43,topshiriq,4,"4-bob, 3-savol",Hisoblash,F8-B04-M01-S03,F8-B04-M01,mavzu-4-1.html#F8-B04-M01-S03,tayyor
+Darslik,44,44,topshiriq,4,"4-bob, 4-savol",Izoh va dalil,F8-B04-M02-S04,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-S04,tayyor
+Darslik,44,44,topshiriq,4,"4-bob, 5-savol",Izoh va dalil,F8-B04-M02-S05,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-S05,tayyor
+Darslik,44,44,topshiriq,4,"4-bob, 6-savol",Tanlov,F8-B04-M02-S06,F8-B04-M02,mavzu-4-2.html#F8-B04-M02-S06,tayyor
+Darslik,45,45,topshiriq,4,"4-bob, 7-savol",Hisoblash,F8-B04-M03-S07,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S07,tayyor
+Darslik,45,45,topshiriq,4,"4-bob, 8-savol",Hisoblash,F8-B04-M03-S08,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S08,tayyor
+Darslik,45,45,topshiriq,4,"4-bob, 9-savol",Hisoblash,F8-B04-M03-S09,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S09,tayyor
+Darslik,45,45,topshiriq,4,"4-bob, 10-savol",Hisoblash,F8-B04-M03-S10,F8-B04-M03,mavzu-4-3.html#F8-B04-M03-S10,tayyor
+Darslik,46,46,topshiriq,4,"4-bob, 11-savol",Hisoblash,F8-B04-M04-S11,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-S11,tayyor
+Darslik,46,46,topshiriq,4,"4-bob, 12-savol",Hisoblash,F8-B04-M04-S12,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-S12,tayyor
+Darslik,46,46,topshiriq,4,"4-bob, 13-savol",Hisoblash,F8-B04-M04-S13,F8-B04-M04,mavzu-4-4.html#F8-B04-M04-S13,tayyor
+Darslik,47,47,topshiriq,4,"4-bob, 14-savol",Tanlov,F8-B04-M05-S14,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-S14,tayyor
+Darslik,47,47,topshiriq,4,"4-bob, 15-savol",Grafik va sxema,F8-B04-M05-S15,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-S15,tayyor
+Darslik,47,47,topshiriq,4,"4-bob, 16-savol",Izoh va dalil,F8-B04-M05-S16,F8-B04-M05,mavzu-4-5.html#F8-B04-M05-S16,tayyor
+Darslik,47,47,topshiriq,4,"4-bob, 17-savol",Tanlov,F8-B04-M06-S17,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-S17,tayyor
+Darslik,47,47,topshiriq,4,"4-bob, 18-savol",Hisoblash,F8-B04-M06-S18,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-S18,tayyor
+Darslik,47,47,topshiriq,4,"4-bob, 19-savol",Izoh va dalil,F8-B04-M06-S19,F8-B04-M06,mavzu-4-6.html#F8-B04-M06-S19,tayyor
+Darslik,48,48,topshiriq,4,"4-bob, 20-savol",Izoh va dalil,F8-B04-M07-S20,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-S20,tayyor
+Darslik,48,48,topshiriq,4,"4-bob, 21-savol",Izoh va dalil,F8-B04-M07-S21,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-S21,tayyor
+Darslik,48,48,topshiriq,4,"4-bob, 22-savol",Izoh va dalil,F8-B04-M07-S22,F8-B04-M07,mavzu-4-7.html#F8-B04-M07-S22,tayyor
+Darslik,49,49,topshiriq,4,"4-bob, 23-savol",Tanlov,F8-B04-M08-S23,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S23,tayyor
+Darslik,49,49,topshiriq,4,"4-bob, 24-savol",Hisoblash,F8-B04-M08-S24,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S24,tayyor
+Darslik,49,49,topshiriq,4,"4-bob, 25-savol",Izoh va dalil,F8-B04-M08-S25,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S25,tayyor
+Darslik,49,49,topshiriq,4,"4-bob, 26-savol",Izoh va dalil,F8-B04-M08-S26,F8-B04-M08,mavzu-4-8.html#F8-B04-M08-S26,tayyor
+Darslik,53,53,topshiriq,5,"5-bob, 1-savol",Izoh va dalil,F8-B05-M01-S01,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-S01,tayyor
+Darslik,53,53,topshiriq,5,"5-bob, 2-savol",Izoh va dalil,F8-B05-M01-S02,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-S02,tayyor
+Darslik,53,53,topshiriq,5,"5-bob, 3-savol",Izoh va dalil,F8-B05-M01-S03,F8-B05-M01,mavzu-5-1.html#F8-B05-M01-S03,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 4-savol",Izoh va dalil,F8-B05-M02-S04,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S04,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 5-savol",Hisoblash,F8-B05-M02-S05,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S05,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 6-savol",Grafik va sxema,F8-B05-M02-S06,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S06,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 7-savol",Izoh va dalil,F8-B05-M02-S07,F8-B05-M02,mavzu-5-2.html#F8-B05-M02-S07,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 8-savol",Izoh va dalil,F8-B05-M03-S08,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-S08,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 9-savol",Izoh va dalil,F8-B05-M03-S09,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-S09,tayyor
+Darslik,54,54,topshiriq,5,"5-bob, 10-savol",Izoh va dalil,F8-B05-M03-S10,F8-B05-M03,mavzu-5-3.html#F8-B05-M03-S10,tayyor
+Darslik,55,55,topshiriq,5,"5-bob, 11-savol",Tanlov,F8-B05-M04-S11,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-S11,tayyor
+Darslik,55,55,topshiriq,5,"5-bob, 12-savol",Izoh va dalil,F8-B05-M04-S12,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-S12,tayyor
+Darslik,55,55,topshiriq,5,"5-bob, 13-savol",Tanlov,F8-B05-M04-S13,F8-B05-M04,mavzu-5-4.html#F8-B05-M04-S13,tayyor
+Darslik,56,56,topshiriq,5,"5-bob, 14-savol",Hisoblash,F8-B05-M05-S14,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S14,tayyor
+Darslik,56,56,topshiriq,5,"5-bob, 15-savol",Tanlov,F8-B05-M05-S15,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S15,tayyor
+Darslik,56,56,topshiriq,5,"5-bob, 16-savol",Tanlov,F8-B05-M05-S16,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S16,tayyor
+Darslik,56,56,topshiriq,5,"5-bob, 17-savol",Tanlov,F8-B05-M05-S17,F8-B05-M05,mavzu-5-5.html#F8-B05-M05-S17,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 18-savol",Izoh va dalil,F8-B05-M06-S18,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-S18,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 19-savol",Izoh va dalil,F8-B05-M06-S19,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-S19,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 20-savol",Izoh va dalil,F8-B05-M06-S20,F8-B05-M06,mavzu-5-6.html#F8-B05-M06-S20,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 21-savol",Hisoblash,F8-B05-M07-S21,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S21,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 22-savol",Tanlov,F8-B05-M07-S22,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S22,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 23-savol",Izoh va dalil,F8-B05-M07-S23,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S23,tayyor
+Darslik,57,57,topshiriq,5,"5-bob, 24-savol",Tanlov,F8-B05-M07-S24,F8-B05-M07,mavzu-5-7.html#F8-B05-M07-S24,tayyor
+Darslik,58,58,topshiriq,5,"5-bob, 25-savol",Izoh va dalil,F8-B05-M08-S25,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-S25,tayyor
+Darslik,58,58,topshiriq,5,"5-bob, 26-savol",Izoh va dalil,F8-B05-M08-S26,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-S26,tayyor
+Darslik,58,58,topshiriq,5,"5-bob, 27-savol",Grafik va sxema,F8-B05-M08-S27,F8-B05-M08,mavzu-5-8.html#F8-B05-M08-S27,tayyor
+Darslik,59,59,topshiriq,5,"5-bob, 28-savol",Izoh va dalil,F8-B05-M09-S28,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S28,tayyor
+Darslik,59,59,topshiriq,5,"5-bob, 29-savol",Izoh va dalil,F8-B05-M09-S29,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S29,tayyor
+Darslik,59,59,topshiriq,5,"5-bob, 30-savol",Hisoblash,F8-B05-M09-S30,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S30,tayyor
+Darslik,59,59,topshiriq,5,"5-bob, 31-savol",Izoh va dalil,F8-B05-M09-S31,F8-B05-M09,mavzu-5-9.html#F8-B05-M09-S31,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 1-savol",Test,F8-B01-N01,F8-B01-M02,mavzu-1-2.html#F8-B01-N01,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 2-savol",Test,F8-B01-N02,F8-B01-M03,mavzu-1-3.html#F8-B01-N02,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 3-savol",Test,F8-B01-N03,F8-B01-M02,mavzu-1-2.html#F8-B01-N03,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 4-savol",Test,F8-B01-N04,F8-B01-M05,mavzu-1-5.html#F8-B01-N04,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 5-savol",Hisoblash,F8-B01-N05,F8-B01-M02,mavzu-1-2.html#F8-B01-N05,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 6-savol",Hisoblash,F8-B01-N06,F8-B01-M03,mavzu-1-3.html#F8-B01-N06,tayyor
+Darslik,14,14,topshiriq,1,"1-bob nazorati, 7-savol",Hisoblash,F8-B01-N07,F8-B01-M06,mavzu-1-6.html#F8-B01-N07,tayyor
+Darslik,30,30,topshiriq,2,"2-bob nazorati, 1-savol",Test,F8-B02-N01,F8-B02-M04,mavzu-2-4.html#F8-B02-N01,tayyor
+Darslik,30,30,topshiriq,2,"2-bob nazorati, 2-savol",Test,F8-B02-N02,F8-B02-M04,mavzu-2-4.html#F8-B02-N02,tayyor
+Darslik,30,30,topshiriq,2,"2-bob nazorati, 3-savol",Test,F8-B02-N03,F8-B02-M09,mavzu-2-9.html#F8-B02-N03,tayyor
+Darslik,30,30,topshiriq,2,"2-bob nazorati, 4-savol",Test,F8-B02-N04,F8-B02-M11,mavzu-2-11.html#F8-B02-N04,tayyor
+Darslik,30,30,topshiriq,2,"2-bob nazorati, 5-savol",Hisoblash,F8-B02-N05,F8-B02-M07,mavzu-2-7.html#F8-B02-N05,tayyor
+Darslik,31,31,topshiriq,2,"2-bob nazorati, 6-savol",Hisoblash,F8-B02-N06,F8-B02-M10,mavzu-2-10.html#F8-B02-N06,tayyor
+Darslik,31,31,topshiriq,2,"2-bob nazorati, 7-savol",Grafik va sxema,F8-B02-N07,F8-B02-M09,mavzu-2-9.html#F8-B02-N07,tayyor
+Darslik,39,39,topshiriq,3,"3-bob nazorati, 1-savol",Test,F8-B03-N01,F8-B03-M01,mavzu-3-1.html#F8-B03-N01,tayyor
+Darslik,39,39,topshiriq,3,"3-bob nazorati, 2-savol",Test,F8-B03-N02,F8-B03-M03,mavzu-3-3.html#F8-B03-N02,tayyor
+Darslik,40,40,topshiriq,3,"3-bob nazorati, 3-savol",Test,F8-B03-N03,F8-B03-M03,mavzu-3-3.html#F8-B03-N03,tayyor
+Darslik,40,40,topshiriq,3,"3-bob nazorati, 4-savol",Test,F8-B03-N04,F8-B03-M05,mavzu-3-5.html#F8-B03-N04,tayyor
+Darslik,40,40,topshiriq,3,"3-bob nazorati, 5-savol",Hisoblash,F8-B03-N05,F8-B03-M02,mavzu-3-2.html#F8-B03-N05,tayyor
+Darslik,40,40,topshiriq,3,"3-bob nazorati, 6-savol",Hisoblash,F8-B03-N06,F8-B03-M02,mavzu-3-2.html#F8-B03-N06,tayyor
+Darslik,40,40,topshiriq,3,"3-bob nazorati, 7-savol",Izoh va dalil,F8-B03-N07,F8-B03-M06,mavzu-3-6.html#F8-B03-N07,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 1-savol",Test,F8-B04-N01,F8-B04-M02,mavzu-4-2.html#F8-B04-N01,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 2-savol",Test,F8-B04-N02,F8-B04-M06,mavzu-4-6.html#F8-B04-N02,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 3-savol",Test,F8-B04-N03,F8-B04-M08,mavzu-4-8.html#F8-B04-N03,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 4-savol",Test,F8-B04-N04,F8-B04-M01,mavzu-4-1.html#F8-B04-N04,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 5-savol",Hisoblash,F8-B04-N05,F8-B04-M03,mavzu-4-3.html#F8-B04-N05,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 6-savol",Izoh va dalil,F8-B04-N06,F8-B04-M02,mavzu-4-2.html#F8-B04-N06,tayyor
+Darslik,50,50,topshiriq,4,"4-bob nazorati, 7-savol",Grafik va sxema,F8-B04-N07,F8-B04-M07,mavzu-4-7.html#F8-B04-N07,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 1-savol",Test,F8-B05-N01,F8-B05-M01,mavzu-5-1.html#F8-B05-N01,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 2-savol",Test,F8-B05-N02,F8-B05-M03,mavzu-5-3.html#F8-B05-N02,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 3-savol",Test,F8-B05-N03,F8-B05-M07,mavzu-5-7.html#F8-B05-N03,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 4-savol",Test,F8-B05-N04,F8-B05-M09,mavzu-5-9.html#F8-B05-N04,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 5-savol",Hisoblash,F8-B05-N05,F8-B05-M05,mavzu-5-5.html#F8-B05-N05,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 6-savol",Izoh va dalil,F8-B05-N06,F8-B05-M08,mavzu-5-8.html#F8-B05-N06,tayyor
+Darslik,60,60,topshiriq,5,"5-bob nazorati, 7-savol",Hisoblash,F8-B05-N07,F8-B05-M07,mavzu-5-7.html#F8-B05-N07,tayyor
+Darslik,62,62,topshiriq,1,"umumiy test, 1-savol",Test,F8-U-01,F8-B01-M02,mavzu-1-2.html#F8-U-01,tayyor
+Darslik,62,62,topshiriq,1,"umumiy test, 2-savol",Test,F8-U-02,F8-B01-M03,mavzu-1-3.html#F8-U-02,tayyor
+Darslik,62,62,topshiriq,1,"umumiy test, 3-savol",Test,F8-U-03,F8-B01-M04,mavzu-1-4.html#F8-U-03,tayyor
+Darslik,62,62,topshiriq,2,"umumiy test, 4-savol",Test,F8-U-04,F8-B02-M07,mavzu-2-7.html#F8-U-04,tayyor
+Darslik,62,62,topshiriq,2,"umumiy test, 5-savol",Test,F8-U-05,F8-B02-M05,mavzu-2-5.html#F8-U-05,tayyor
+Darslik,62,62,topshiriq,2,"umumiy test, 6-savol",Test,F8-U-06,F8-B02-M08,mavzu-2-8.html#F8-U-06,tayyor
+Darslik,62,62,topshiriq,2,"umumiy test, 7-savol",Test,F8-U-07,F8-B02-M12,mavzu-2-12.html#F8-U-07,tayyor
+Darslik,62,62,topshiriq,3,"umumiy test, 8-savol",Test,F8-U-08,F8-B03-M02,mavzu-3-2.html#F8-U-08,tayyor
+Darslik,62,62,topshiriq,3,"umumiy test, 9-savol",Test,F8-U-09,F8-B03-M03,mavzu-3-3.html#F8-U-09,tayyor
+Darslik,62,62,topshiriq,4,"umumiy test, 10-savol",Test,F8-U-10,F8-B04-M01,mavzu-4-1.html#F8-U-10,tayyor
+Darslik,62,62,topshiriq,4,"umumiy test, 11-savol",Test,F8-U-11,F8-B04-M03,mavzu-4-3.html#F8-U-11,tayyor
+Darslik,62,62,topshiriq,4,"umumiy test, 12-savol",Test,F8-U-12,F8-B04-M08,mavzu-4-8.html#F8-U-12,tayyor
+Darslik,62,62,topshiriq,5,"umumiy test, 13-savol",Test,F8-U-13,F8-B05-M02,mavzu-5-2.html#F8-U-13,tayyor
+Darslik,62,62,topshiriq,5,"umumiy test, 14-savol",Test,F8-U-14,F8-B05-M05,mavzu-5-5.html#F8-U-14,tayyor
+Darslik,62,62,topshiriq,5,"umumiy test, 15-savol",Test,F8-U-15,F8-B05-M09,mavzu-5-9.html#F8-U-15,tayyor
+Mashq daftari,5,5,topshiriq,1,"1.1-mashq, 1-topshiriq",Tanlov,F8-W01-01-T01,F8-W01-01,mashq-1-1.html#F8-W01-01-T01,tayyor
+Mashq daftari,6,6,topshiriq,1,"1.1-mashq, 2-topshiriq",Jadval,F8-W01-01-T02,F8-W01-01,mashq-1-1.html#F8-W01-01-T02,tayyor
+Mashq daftari,6,6,topshiriq,1,"1.1-mashq, 3-topshiriq",Izoh va dalil,F8-W01-01-T03,F8-W01-01,mashq-1-1.html#F8-W01-01-T03,tayyor
+Mashq daftari,6,6,topshiriq,1,"1.1-mashq, 4-topshiriq",Tanlov,F8-W01-01-T04,F8-W01-01,mashq-1-1.html#F8-W01-01-T04,tayyor
+Mashq daftari,7,7,topshiriq,1,"1.1-mashq, 5-topshiriq",Izoh va dalil,F8-W01-01-T05,F8-W01-01,mashq-1-1.html#F8-W01-01-T05,tayyor
+Mashq daftari,7,7,topshiriq,1,"1.1-mashq, 6-topshiriq",Izoh va dalil,F8-W01-01-T06,F8-W01-01,mashq-1-1.html#F8-W01-01-T06,tayyor
+Mashq daftari,8,8,topshiriq,1,"1.2-mashq, 1-topshiriq",Hisoblash,F8-W01-02-T01,F8-W01-02,mashq-1-2.html#F8-W01-02-T01,tayyor
+Mashq daftari,8,8,topshiriq,1,"1.2-mashq, 2-topshiriq",Hisoblash,F8-W01-02-T02,F8-W01-02,mashq-1-2.html#F8-W01-02-T02,tayyor
+Mashq daftari,8,8,topshiriq,1,"1.2-mashq, 3-topshiriq",Hisoblash,F8-W01-02-T03,F8-W01-02,mashq-1-2.html#F8-W01-02-T03,tayyor
+Mashq daftari,8,8,topshiriq,1,"1.2-mashq, 4-topshiriq",Hisoblash,F8-W01-02-T04,F8-W01-02,mashq-1-2.html#F8-W01-02-T04,tayyor
+Mashq daftari,9,9,topshiriq,1,"1.2-mashq, 5-topshiriq",Hisoblash,F8-W01-02-T05,F8-W01-02,mashq-1-2.html#F8-W01-02-T05,tayyor
+Mashq daftari,9,9,topshiriq,1,"1.2-mashq, 6-topshiriq",Hisoblash,F8-W01-02-T06,F8-W01-02,mashq-1-2.html#F8-W01-02-T06,tayyor
+Mashq daftari,10,10,topshiriq,1,"1.3-mashq, 1-topshiriq",Jadval,F8-W01-03-T01,F8-W01-03,mashq-1-3.html#F8-W01-03-T01,tayyor
+Mashq daftari,10,10,topshiriq,1,"1.3-mashq, 2-topshiriq",Grafik va sxema,F8-W01-03-T02,F8-W01-03,mashq-1-3.html#F8-W01-03-T02,tayyor
+Mashq daftari,11,11,topshiriq,1,"1.3-mashq, 3-topshiriq",Hisoblash,F8-W01-03-T03,F8-W01-03,mashq-1-3.html#F8-W01-03-T03,tayyor
+Mashq daftari,11,11,topshiriq,1,"1.3-mashq, 4-topshiriq",Hisoblash,F8-W01-03-T04,F8-W01-03,mashq-1-3.html#F8-W01-03-T04,tayyor
+Mashq daftari,11,11,topshiriq,1,"1.3-mashq, 5-topshiriq",Hisoblash,F8-W01-03-T05,F8-W01-03,mashq-1-3.html#F8-W01-03-T05,tayyor
+Mashq daftari,13,13,topshiriq,1,"1.4-mashq, 1-topshiriq",Tanlov,F8-W01-04-T01,F8-W01-04,mashq-1-4.html#F8-W01-04-T01,tayyor
+Mashq daftari,13,13,topshiriq,1,"1.4-mashq, 2-topshiriq",Grafik va sxema,F8-W01-04-T02,F8-W01-04,mashq-1-4.html#F8-W01-04-T02,tayyor
+Mashq daftari,13,13,topshiriq,1,"1.4-mashq, 3-topshiriq",Hisoblash,F8-W01-04-T03,F8-W01-04,mashq-1-4.html#F8-W01-04-T03,tayyor
+Mashq daftari,14,14,topshiriq,1,"1.4-mashq, 4-topshiriq",Hisoblash,F8-W01-04-T04,F8-W01-04,mashq-1-4.html#F8-W01-04-T04,tayyor
+Mashq daftari,14,14,topshiriq,1,"1.4-mashq, 5-topshiriq",Hisoblash,F8-W01-04-T05,F8-W01-04,mashq-1-4.html#F8-W01-04-T05,tayyor
+Mashq daftari,15,15,topshiriq,1,"1.5-mashq, 1-topshiriq",Izoh va dalil,F8-W01-05-T01,F8-W01-05,mashq-1-5.html#F8-W01-05-T01,tayyor
+Mashq daftari,15,15,topshiriq,1,"1.5-mashq, 2-topshiriq",Tanlov,F8-W01-05-T02,F8-W01-05,mashq-1-5.html#F8-W01-05-T02,tayyor
+Mashq daftari,16,16,topshiriq,1,"1.5-mashq, 3-topshiriq",Izoh va dalil,F8-W01-05-T03,F8-W01-05,mashq-1-5.html#F8-W01-05-T03,tayyor
+Mashq daftari,16,16,topshiriq,1,"1.5-mashq, 4-topshiriq",Jadval,F8-W01-05-T04,F8-W01-05,mashq-1-5.html#F8-W01-05-T04,tayyor
+Mashq daftari,16,16,topshiriq,1,"1.5-mashq, 5-topshiriq",Izoh va dalil,F8-W01-05-T05,F8-W01-05,mashq-1-5.html#F8-W01-05-T05,tayyor
+Mashq daftari,17,17,topshiriq,1,"1.6-mashq, 1-topshiriq",Hisoblash,F8-W01-06-T01,F8-W01-06,mashq-1-6.html#F8-W01-06-T01,tayyor
+Mashq daftari,17,17,topshiriq,1,"1.6-mashq, 2-topshiriq",Hisoblash,F8-W01-06-T02,F8-W01-06,mashq-1-6.html#F8-W01-06-T02,tayyor
+Mashq daftari,18,18,topshiriq,1,"1.6-mashq, 3-topshiriq",Izoh va dalil,F8-W01-06-T03,F8-W01-06,mashq-1-6.html#F8-W01-06-T03,tayyor
+Mashq daftari,18,18,topshiriq,1,"1.6-mashq, 4-topshiriq",Hisoblash,F8-W01-06-T04,F8-W01-06,mashq-1-6.html#F8-W01-06-T04,tayyor
+Mashq daftari,18,18,topshiriq,1,"1.6-mashq, 5-topshiriq",Hisoblash,F8-W01-06-T05,F8-W01-06,mashq-1-6.html#F8-W01-06-T05,tayyor
+Mashq daftari,18,18,topshiriq,1,"1.6-mashq, 6-topshiriq",Grafik va sxema,F8-W01-06-T06,F8-W01-06,mashq-1-6.html#F8-W01-06-T06,tayyor
+Mashq daftari,20,20,topshiriq,2,"2.1-mashq, 1-topshiriq",Tanlov,F8-W02-01-T01,F8-W02-01,mashq-2-1.html#F8-W02-01-T01,tayyor
+Mashq daftari,20,20,topshiriq,2,"2.1-mashq, 2-topshiriq",Jadval,F8-W02-01-T02,F8-W02-01,mashq-2-1.html#F8-W02-01-T02,tayyor
+Mashq daftari,21,21,topshiriq,2,"2.1-mashq, 3-topshiriq",Tanlov,F8-W02-01-T03,F8-W02-01,mashq-2-1.html#F8-W02-01-T03,tayyor
+Mashq daftari,21,21,topshiriq,2,"2.1-mashq, 4-topshiriq",Izoh va dalil,F8-W02-01-T04,F8-W02-01,mashq-2-1.html#F8-W02-01-T04,tayyor
+Mashq daftari,21,21,topshiriq,2,"2.1-mashq, 5-topshiriq",Hisoblash,F8-W02-01-T05,F8-W02-01,mashq-2-1.html#F8-W02-01-T05,tayyor
+Mashq daftari,22,22,topshiriq,2,"2.2-mashq, 1-topshiriq",Grafik va sxema,F8-W02-02-T01,F8-W02-02,mashq-2-2.html#F8-W02-02-T01,tayyor
+Mashq daftari,22,22,topshiriq,2,"2.2-mashq, 2-topshiriq",Tanlov,F8-W02-02-T02,F8-W02-02,mashq-2-2.html#F8-W02-02-T02,tayyor
+Mashq daftari,22,22,topshiriq,2,"2.2-mashq, 3-topshiriq",Grafik va sxema,F8-W02-02-T03,F8-W02-02,mashq-2-2.html#F8-W02-02-T03,tayyor
+Mashq daftari,23,23,topshiriq,2,"2.2-mashq, 4-topshiriq",Grafik va sxema,F8-W02-02-T04,F8-W02-02,mashq-2-2.html#F8-W02-02-T04,tayyor
+Mashq daftari,23,23,topshiriq,2,"2.2-mashq, 5-topshiriq",Hisoblash,F8-W02-02-T05,F8-W02-02,mashq-2-2.html#F8-W02-02-T05,tayyor
+Mashq daftari,23,23,topshiriq,2,"2.2-mashq, 6-topshiriq",Izoh va dalil,F8-W02-02-T06,F8-W02-02,mashq-2-2.html#F8-W02-02-T06,tayyor
+Mashq daftari,24,24,topshiriq,2,"2.3-mashq, 1-topshiriq",Hisoblash,F8-W02-03-T01,F8-W02-03,mashq-2-3.html#F8-W02-03-T01,tayyor
+Mashq daftari,24,24,topshiriq,2,"2.3-mashq, 2-topshiriq",Hisoblash,F8-W02-03-T02,F8-W02-03,mashq-2-3.html#F8-W02-03-T02,tayyor
+Mashq daftari,24,24,topshiriq,2,"2.3-mashq, 3-topshiriq",Hisoblash,F8-W02-03-T03,F8-W02-03,mashq-2-3.html#F8-W02-03-T03,tayyor
+Mashq daftari,25,25,topshiriq,2,"2.3-mashq, 4-topshiriq",Hisoblash,F8-W02-03-T04,F8-W02-03,mashq-2-3.html#F8-W02-03-T04,tayyor
+Mashq daftari,25,25,topshiriq,2,"2.3-mashq, 5-topshiriq",Hisoblash,F8-W02-03-T05,F8-W02-03,mashq-2-3.html#F8-W02-03-T05,tayyor
+Mashq daftari,25,25,topshiriq,2,"2.3-mashq, 6-topshiriq",Izoh va dalil,F8-W02-03-T06,F8-W02-03,mashq-2-3.html#F8-W02-03-T06,tayyor
+Mashq daftari,26,26,topshiriq,2,"2.4-mashq, 1-topshiriq",Hisoblash,F8-W02-04-T01,F8-W02-04,mashq-2-4.html#F8-W02-04-T01,tayyor
+Mashq daftari,26,26,topshiriq,2,"2.4-mashq, 2-topshiriq",Hisoblash,F8-W02-04-T02,F8-W02-04,mashq-2-4.html#F8-W02-04-T02,tayyor
+Mashq daftari,26,26,topshiriq,2,"2.4-mashq, 3-topshiriq",Hisoblash,F8-W02-04-T03,F8-W02-04,mashq-2-4.html#F8-W02-04-T03,tayyor
+Mashq daftari,27,27,topshiriq,2,"2.4-mashq, 4-topshiriq",Hisoblash,F8-W02-04-T04,F8-W02-04,mashq-2-4.html#F8-W02-04-T04,tayyor
+Mashq daftari,27,27,topshiriq,2,"2.4-mashq, 5-topshiriq",Hisoblash,F8-W02-04-T05,F8-W02-04,mashq-2-4.html#F8-W02-04-T05,tayyor
+Mashq daftari,27,27,topshiriq,2,"2.4-mashq, 6-topshiriq",Hisoblash,F8-W02-04-T06,F8-W02-04,mashq-2-4.html#F8-W02-04-T06,tayyor
+Mashq daftari,28,28,topshiriq,2,"2.5-mashq, 1-topshiriq",Hisoblash,F8-W02-05-T01,F8-W02-05,mashq-2-5.html#F8-W02-05-T01,tayyor
+Mashq daftari,28,28,topshiriq,2,"2.5-mashq, 2-topshiriq",Hisoblash,F8-W02-05-T02,F8-W02-05,mashq-2-5.html#F8-W02-05-T02,tayyor
+Mashq daftari,29,29,topshiriq,2,"2.5-mashq, 3-topshiriq",Hisoblash,F8-W02-05-T03,F8-W02-05,mashq-2-5.html#F8-W02-05-T03,tayyor
+Mashq daftari,29,29,topshiriq,2,"2.5-mashq, 4-topshiriq",Hisoblash,F8-W02-05-T04,F8-W02-05,mashq-2-5.html#F8-W02-05-T04,tayyor
+Mashq daftari,29,29,topshiriq,2,"2.5-mashq, 5-topshiriq",Hisoblash,F8-W02-05-T05,F8-W02-05,mashq-2-5.html#F8-W02-05-T05,tayyor
+Mashq daftari,30,30,topshiriq,2,"2.6-mashq, 1-topshiriq",Jadval,F8-W02-06-T01,F8-W02-06,mashq-2-6.html#F8-W02-06-T01,tayyor
+Mashq daftari,31,31,topshiriq,2,"2.6-mashq, 2-topshiriq",Hisoblash,F8-W02-06-T02,F8-W02-06,mashq-2-6.html#F8-W02-06-T02,tayyor
+Mashq daftari,31,31,topshiriq,2,"2.6-mashq, 3-topshiriq",Hisoblash,F8-W02-06-T03,F8-W02-06,mashq-2-6.html#F8-W02-06-T03,tayyor
+Mashq daftari,31,31,topshiriq,2,"2.6-mashq, 4-topshiriq",Hisoblash,F8-W02-06-T04,F8-W02-06,mashq-2-6.html#F8-W02-06-T04,tayyor
+Mashq daftari,32,32,topshiriq,2,"2.6-mashq, 5-topshiriq",Grafik va sxema,F8-W02-06-T05,F8-W02-06,mashq-2-6.html#F8-W02-06-T05,tayyor
+Mashq daftari,32,32,topshiriq,2,"2.7-mashq, 1-topshiriq",Hisoblash,F8-W02-07-T01,F8-W02-07,mashq-2-7.html#F8-W02-07-T01,tayyor
+Mashq daftari,33,33,topshiriq,2,"2.7-mashq, 2-topshiriq",Hisoblash,F8-W02-07-T02,F8-W02-07,mashq-2-7.html#F8-W02-07-T02,tayyor
+Mashq daftari,34,34,topshiriq,2,"2.7-mashq, 3-topshiriq",Hisoblash,F8-W02-07-T03,F8-W02-07,mashq-2-7.html#F8-W02-07-T03,tayyor
+Mashq daftari,34,34,topshiriq,2,"2.7-mashq, 4-topshiriq",Izoh va dalil,F8-W02-07-T04,F8-W02-07,mashq-2-7.html#F8-W02-07-T04,tayyor
+Mashq daftari,34,34,topshiriq,2,"2.7-mashq, 5-topshiriq",Hisoblash,F8-W02-07-T05,F8-W02-07,mashq-2-7.html#F8-W02-07-T05,tayyor
+Mashq daftari,35,35,topshiriq,2,"2.8-mashq, 1-topshiriq",Tanlov,F8-W02-08-T01,F8-W02-08,mashq-2-8.html#F8-W02-08-T01,tayyor
+Mashq daftari,36,36,topshiriq,2,"2.8-mashq, 2-topshiriq",Hisoblash,F8-W02-08-T02,F8-W02-08,mashq-2-8.html#F8-W02-08-T02,tayyor
+Mashq daftari,36,36,topshiriq,2,"2.8-mashq, 3-topshiriq",Hisoblash,F8-W02-08-T03,F8-W02-08,mashq-2-8.html#F8-W02-08-T03,tayyor
+Mashq daftari,36,36,topshiriq,2,"2.8-mashq, 4-topshiriq",Hisoblash,F8-W02-08-T04,F8-W02-08,mashq-2-8.html#F8-W02-08-T04,tayyor
+Mashq daftari,37,37,topshiriq,2,"2.8-mashq, 5-topshiriq",Hisoblash,F8-W02-08-T05,F8-W02-08,mashq-2-8.html#F8-W02-08-T05,tayyor
+Mashq daftari,37,37,topshiriq,2,"2.9-mashq, 1-topshiriq",Hisoblash,F8-W02-09-T01,F8-W02-09,mashq-2-9.html#F8-W02-09-T01,tayyor
+Mashq daftari,38,38,topshiriq,2,"2.9-mashq, 2-topshiriq",Hisoblash,F8-W02-09-T02,F8-W02-09,mashq-2-9.html#F8-W02-09-T02,tayyor
+Mashq daftari,38,38,topshiriq,2,"2.9-mashq, 3-topshiriq",Hisoblash,F8-W02-09-T03,F8-W02-09,mashq-2-9.html#F8-W02-09-T03,tayyor
+Mashq daftari,39,39,topshiriq,2,"2.9-mashq, 4-topshiriq",Hisoblash,F8-W02-09-T04,F8-W02-09,mashq-2-9.html#F8-W02-09-T04,tayyor
+Mashq daftari,39,39,topshiriq,2,"2.9-mashq, 5-topshiriq",Grafik va sxema,F8-W02-09-T05,F8-W02-09,mashq-2-9.html#F8-W02-09-T05,tayyor
+Mashq daftari,40,40,topshiriq,2,"2.10-mashq, 1-topshiriq",Tanlov,F8-W02-10-T01,F8-W02-10,mashq-2-10.html#F8-W02-10-T01,tayyor
+Mashq daftari,40,40,topshiriq,2,"2.10-mashq, 2-topshiriq",Hisoblash,F8-W02-10-T02,F8-W02-10,mashq-2-10.html#F8-W02-10-T02,tayyor
+Mashq daftari,40,40,topshiriq,2,"2.10-mashq, 3-topshiriq",Hisoblash,F8-W02-10-T03,F8-W02-10,mashq-2-10.html#F8-W02-10-T03,tayyor
+Mashq daftari,40,40,topshiriq,2,"2.10-mashq, 4-topshiriq",Hisoblash,F8-W02-10-T04,F8-W02-10,mashq-2-10.html#F8-W02-10-T04,tayyor
+Mashq daftari,41,41,topshiriq,2,"2.10-mashq, 5-topshiriq",Hisoblash,F8-W02-10-T05,F8-W02-10,mashq-2-10.html#F8-W02-10-T05,tayyor
+Mashq daftari,42,42,topshiriq,2,"2.11-mashq, 1-topshiriq",Hisoblash,F8-W02-11-T01,F8-W02-11,mashq-2-11.html#F8-W02-11-T01,tayyor
+Mashq daftari,42,42,topshiriq,2,"2.11-mashq, 2-topshiriq",Tanlov,F8-W02-11-T02,F8-W02-11,mashq-2-11.html#F8-W02-11-T02,tayyor
+Mashq daftari,43,43,topshiriq,2,"2.11-mashq, 3-topshiriq",Hisoblash,F8-W02-11-T03,F8-W02-11,mashq-2-11.html#F8-W02-11-T03,tayyor
+Mashq daftari,43,43,topshiriq,2,"2.11-mashq, 4-topshiriq",Hisoblash,F8-W02-11-T04,F8-W02-11,mashq-2-11.html#F8-W02-11-T04,tayyor
+Mashq daftari,43,43,topshiriq,2,"2.11-mashq, 5-topshiriq",Hisoblash,F8-W02-11-T05,F8-W02-11,mashq-2-11.html#F8-W02-11-T05,tayyor
+Mashq daftari,44,44,topshiriq,2,"2.11-mashq, 6-topshiriq",Hisoblash,F8-W02-11-T06,F8-W02-11,mashq-2-11.html#F8-W02-11-T06,tayyor
+Mashq daftari,44,44,topshiriq,2,"2.12-mashq, 1-topshiriq",Grafik va sxema,F8-W02-12-T01,F8-W02-12,mashq-2-12.html#F8-W02-12-T01,tayyor
+Mashq daftari,44,44,topshiriq,2,"2.12-mashq, 2-topshiriq",Hisoblash,F8-W02-12-T02,F8-W02-12,mashq-2-12.html#F8-W02-12-T02,tayyor
+Mashq daftari,45,45,topshiriq,2,"2.12-mashq, 3-topshiriq",Hisoblash,F8-W02-12-T03,F8-W02-12,mashq-2-12.html#F8-W02-12-T03,tayyor
+Mashq daftari,45,45,topshiriq,2,"2.12-mashq, 4-topshiriq",Hisoblash,F8-W02-12-T04,F8-W02-12,mashq-2-12.html#F8-W02-12-T04,tayyor
+Mashq daftari,45,45,topshiriq,2,"2.12-mashq, 5-topshiriq",Hisoblash,F8-W02-12-T05,F8-W02-12,mashq-2-12.html#F8-W02-12-T05,tayyor
+Mashq daftari,47,47,topshiriq,3,"3.1-mashq, 1-topshiriq",Jadval,F8-W03-01-T01,F8-W03-01,mashq-3-1.html#F8-W03-01-T01,tayyor
+Mashq daftari,48,48,topshiriq,3,"3.1-mashq, 2-topshiriq",Hisoblash,F8-W03-01-T02,F8-W03-01,mashq-3-1.html#F8-W03-01-T02,tayyor
+Mashq daftari,48,48,topshiriq,3,"3.1-mashq, 3-topshiriq",Hisoblash,F8-W03-01-T03,F8-W03-01,mashq-3-1.html#F8-W03-01-T03,tayyor
+Mashq daftari,48,48,topshiriq,3,"3.1-mashq, 4-topshiriq",Hisoblash,F8-W03-01-T04,F8-W03-01,mashq-3-1.html#F8-W03-01-T04,tayyor
+Mashq daftari,48,48,topshiriq,3,"3.1-mashq, 5-topshiriq",Hisoblash,F8-W03-01-T05,F8-W03-01,mashq-3-1.html#F8-W03-01-T05,tayyor
+Mashq daftari,49,49,topshiriq,3,"3.2-mashq, 1-topshiriq",Hisoblash,F8-W03-02-T01,F8-W03-02,mashq-3-2.html#F8-W03-02-T01,tayyor
+Mashq daftari,49,49,topshiriq,3,"3.2-mashq, 2-topshiriq",Hisoblash,F8-W03-02-T02,F8-W03-02,mashq-3-2.html#F8-W03-02-T02,tayyor
+Mashq daftari,50,50,topshiriq,3,"3.2-mashq, 3-topshiriq",Hisoblash,F8-W03-02-T03,F8-W03-02,mashq-3-2.html#F8-W03-02-T03,tayyor
+Mashq daftari,50,50,topshiriq,3,"3.2-mashq, 4-topshiriq",Hisoblash,F8-W03-02-T04,F8-W03-02,mashq-3-2.html#F8-W03-02-T04,tayyor
+Mashq daftari,50,50,topshiriq,3,"3.2-mashq, 5-topshiriq",Hisoblash,F8-W03-02-T05,F8-W03-02,mashq-3-2.html#F8-W03-02-T05,tayyor
+Mashq daftari,51,51,topshiriq,3,"3.2-mashq, 6-topshiriq",Hisoblash,F8-W03-02-T06,F8-W03-02,mashq-3-2.html#F8-W03-02-T06,tayyor
+Mashq daftari,51,51,topshiriq,3,"3.3-mashq, 1-topshiriq",Tanlov,F8-W03-03-T01,F8-W03-03,mashq-3-3.html#F8-W03-03-T01,tayyor
+Mashq daftari,52,52,topshiriq,3,"3.3-mashq, 2-topshiriq",Hisoblash,F8-W03-03-T02,F8-W03-03,mashq-3-3.html#F8-W03-03-T02,tayyor
+Mashq daftari,52,52,topshiriq,3,"3.3-mashq, 3-topshiriq",Hisoblash,F8-W03-03-T03,F8-W03-03,mashq-3-3.html#F8-W03-03-T03,tayyor
+Mashq daftari,52,52,topshiriq,3,"3.3-mashq, 4-topshiriq",Hisoblash,F8-W03-03-T04,F8-W03-03,mashq-3-3.html#F8-W03-03-T04,tayyor
+Mashq daftari,53,53,topshiriq,3,"3.3-mashq, 5-topshiriq",Hisoblash,F8-W03-03-T05,F8-W03-03,mashq-3-3.html#F8-W03-03-T05,tayyor
+Mashq daftari,54,54,topshiriq,3,"3.4-mashq, 1-topshiriq",Tanlov,F8-W03-04-T01,F8-W03-04,mashq-3-4.html#F8-W03-04-T01,tayyor
+Mashq daftari,54,54,topshiriq,3,"3.4-mashq, 2-topshiriq",Jadval,F8-W03-04-T02,F8-W03-04,mashq-3-4.html#F8-W03-04-T02,tayyor
+Mashq daftari,54,54,topshiriq,3,"3.4-mashq, 3-topshiriq",Hisoblash,F8-W03-04-T03,F8-W03-04,mashq-3-4.html#F8-W03-04-T03,tayyor
+Mashq daftari,54,54,topshiriq,3,"3.4-mashq, 4-topshiriq",Hisoblash,F8-W03-04-T04,F8-W03-04,mashq-3-4.html#F8-W03-04-T04,tayyor
+Mashq daftari,55,55,topshiriq,3,"3.4-mashq, 5-topshiriq",Hisoblash,F8-W03-04-T05,F8-W03-04,mashq-3-4.html#F8-W03-04-T05,tayyor
+Mashq daftari,55,55,topshiriq,3,"3.4-mashq, 6-topshiriq",Hisoblash,F8-W03-04-T06,F8-W03-04,mashq-3-4.html#F8-W03-04-T06,tayyor
+Mashq daftari,56,56,topshiriq,3,"3.5-mashq, 1-topshiriq",Jadval,F8-W03-05-T01,F8-W03-05,mashq-3-5.html#F8-W03-05-T01,tayyor
+Mashq daftari,56,56,topshiriq,3,"3.5-mashq, 2-topshiriq",Grafik va sxema,F8-W03-05-T02,F8-W03-05,mashq-3-5.html#F8-W03-05-T02,tayyor
+Mashq daftari,56,56,topshiriq,3,"3.5-mashq, 3-topshiriq",Hisoblash,F8-W03-05-T03,F8-W03-05,mashq-3-5.html#F8-W03-05-T03,tayyor
+Mashq daftari,57,57,topshiriq,3,"3.5-mashq, 4-topshiriq",Hisoblash,F8-W03-05-T04,F8-W03-05,mashq-3-5.html#F8-W03-05-T04,tayyor
+Mashq daftari,57,57,topshiriq,3,"3.5-mashq, 5-topshiriq",Hisoblash,F8-W03-05-T05,F8-W03-05,mashq-3-5.html#F8-W03-05-T05,tayyor
+Mashq daftari,58,58,topshiriq,3,"3.6-mashq, 1-topshiriq",Tanlov,F8-W03-06-T01,F8-W03-06,mashq-3-6.html#F8-W03-06-T01,tayyor
+Mashq daftari,58,58,topshiriq,3,"3.6-mashq, 2-topshiriq",Hisoblash,F8-W03-06-T02,F8-W03-06,mashq-3-6.html#F8-W03-06-T02,tayyor
+Mashq daftari,58,58,topshiriq,3,"3.6-mashq, 3-topshiriq",Hisoblash,F8-W03-06-T03,F8-W03-06,mashq-3-6.html#F8-W03-06-T03,tayyor
+Mashq daftari,59,59,topshiriq,3,"3.6-mashq, 4-topshiriq",Hisoblash,F8-W03-06-T04,F8-W03-06,mashq-3-6.html#F8-W03-06-T04,tayyor
+Mashq daftari,59,59,topshiriq,3,"3.6-mashq, 5-topshiriq",Izoh va dalil,F8-W03-06-T05,F8-W03-06,mashq-3-6.html#F8-W03-06-T05,tayyor
+Mashq daftari,60,60,topshiriq,4,"4.1-mashq, 1-topshiriq",Tanlov,F8-W04-01-T01,F8-W04-01,mashq-4-1.html#F8-W04-01-T01,tayyor
+Mashq daftari,60,60,topshiriq,4,"4.1-mashq, 2-topshiriq",Izoh va dalil,F8-W04-01-T02,F8-W04-01,mashq-4-1.html#F8-W04-01-T02,tayyor
+Mashq daftari,61,61,topshiriq,4,"4.1-mashq, 3-topshiriq",Hisoblash,F8-W04-01-T03,F8-W04-01,mashq-4-1.html#F8-W04-01-T03,tayyor
+Mashq daftari,61,61,topshiriq,4,"4.1-mashq, 4-topshiriq",Hisoblash,F8-W04-01-T04,F8-W04-01,mashq-4-1.html#F8-W04-01-T04,tayyor
+Mashq daftari,61,61,topshiriq,4,"4.1-mashq, 5-topshiriq",Hisoblash,F8-W04-01-T05,F8-W04-01,mashq-4-1.html#F8-W04-01-T05,tayyor
+Mashq daftari,62,62,topshiriq,4,"4.1-mashq, 6-topshiriq",Izoh va dalil,F8-W04-01-T06,F8-W04-01,mashq-4-1.html#F8-W04-01-T06,tayyor
+Mashq daftari,62,62,topshiriq,4,"4.2-mashq, 1-topshiriq",Jadval,F8-W04-02-T01,F8-W04-02,mashq-4-2.html#F8-W04-02-T01,tayyor
+Mashq daftari,63,63,topshiriq,4,"4.2-mashq, 2-topshiriq",Izoh va dalil,F8-W04-02-T02,F8-W04-02,mashq-4-2.html#F8-W04-02-T02,tayyor
+Mashq daftari,63,63,topshiriq,4,"4.2-mashq, 3-topshiriq",Hisoblash,F8-W04-02-T03,F8-W04-02,mashq-4-2.html#F8-W04-02-T03,tayyor
+Mashq daftari,63,63,topshiriq,4,"4.2-mashq, 4-topshiriq",Grafik va sxema,F8-W04-02-T04,F8-W04-02,mashq-4-2.html#F8-W04-02-T04,tayyor
+Mashq daftari,64,64,topshiriq,4,"4.2-mashq, 5-topshiriq",Izoh va dalil,F8-W04-02-T05,F8-W04-02,mashq-4-2.html#F8-W04-02-T05,tayyor
+Mashq daftari,65,65,topshiriq,4,"4.3-mashq, 1-topshiriq",Izoh va dalil,F8-W04-03-T01,F8-W04-03,mashq-4-3.html#F8-W04-03-T01,tayyor
+Mashq daftari,65,65,topshiriq,4,"4.3-mashq, 2-topshiriq",Hisoblash,F8-W04-03-T02,F8-W04-03,mashq-4-3.html#F8-W04-03-T02,tayyor
+Mashq daftari,65,65,topshiriq,4,"4.3-mashq, 3-topshiriq",Hisoblash,F8-W04-03-T03,F8-W04-03,mashq-4-3.html#F8-W04-03-T03,tayyor
+Mashq daftari,65,65,topshiriq,4,"4.3-mashq, 4-topshiriq",Hisoblash,F8-W04-03-T04,F8-W04-03,mashq-4-3.html#F8-W04-03-T04,tayyor
+Mashq daftari,65,65,topshiriq,4,"4.3-mashq, 5-topshiriq",Hisoblash,F8-W04-03-T05,F8-W04-03,mashq-4-3.html#F8-W04-03-T05,tayyor
+Mashq daftari,66,66,topshiriq,4,"4.3-mashq, 6-topshiriq",Hisoblash,F8-W04-03-T06,F8-W04-03,mashq-4-3.html#F8-W04-03-T06,tayyor
+Mashq daftari,67,67,topshiriq,4,"4.4-mashq, 1-topshiriq",Hisoblash,F8-W04-04-T01,F8-W04-04,mashq-4-4.html#F8-W04-04-T01,tayyor
+Mashq daftari,67,67,topshiriq,4,"4.4-mashq, 2-topshiriq",Hisoblash,F8-W04-04-T02,F8-W04-04,mashq-4-4.html#F8-W04-04-T02,tayyor
+Mashq daftari,67,67,topshiriq,4,"4.4-mashq, 3-topshiriq",Hisoblash,F8-W04-04-T03,F8-W04-04,mashq-4-4.html#F8-W04-04-T03,tayyor
+Mashq daftari,67,67,topshiriq,4,"4.4-mashq, 4-topshiriq",Hisoblash,F8-W04-04-T04,F8-W04-04,mashq-4-4.html#F8-W04-04-T04,tayyor
+Mashq daftari,67,67,topshiriq,4,"4.4-mashq, 5-topshiriq",Hisoblash,F8-W04-04-T05,F8-W04-04,mashq-4-4.html#F8-W04-04-T05,tayyor
+Mashq daftari,68,68,topshiriq,4,"4.5-mashq, 1-topshiriq",Tanlov,F8-W04-05-T01,F8-W04-05,mashq-4-5.html#F8-W04-05-T01,tayyor
+Mashq daftari,68,68,topshiriq,4,"4.5-mashq, 2-topshiriq",Izoh va dalil,F8-W04-05-T02,F8-W04-05,mashq-4-5.html#F8-W04-05-T02,tayyor
+Mashq daftari,69,69,topshiriq,4,"4.5-mashq, 3-topshiriq",Hisoblash,F8-W04-05-T03,F8-W04-05,mashq-4-5.html#F8-W04-05-T03,tayyor
+Mashq daftari,69,69,topshiriq,4,"4.5-mashq, 4-topshiriq",Hisoblash,F8-W04-05-T04,F8-W04-05,mashq-4-5.html#F8-W04-05-T04,tayyor
+Mashq daftari,69,69,topshiriq,4,"4.5-mashq, 5-topshiriq",Izoh va dalil,F8-W04-05-T05,F8-W04-05,mashq-4-5.html#F8-W04-05-T05,tayyor
+Mashq daftari,70,70,topshiriq,4,"4.6-mashq, 1-topshiriq",Tanlov,F8-W04-06-T01,F8-W04-06,mashq-4-6.html#F8-W04-06-T01,tayyor
+Mashq daftari,70,70,topshiriq,4,"4.6-mashq, 2-topshiriq",Tanlov,F8-W04-06-T02,F8-W04-06,mashq-4-6.html#F8-W04-06-T02,tayyor
+Mashq daftari,70,70,topshiriq,4,"4.6-mashq, 3-topshiriq",Hisoblash,F8-W04-06-T03,F8-W04-06,mashq-4-6.html#F8-W04-06-T03,tayyor
+Mashq daftari,71,71,topshiriq,4,"4.6-mashq, 4-topshiriq",Hisoblash,F8-W04-06-T04,F8-W04-06,mashq-4-6.html#F8-W04-06-T04,tayyor
+Mashq daftari,71,71,topshiriq,4,"4.6-mashq, 5-topshiriq",Izoh va dalil,F8-W04-06-T05,F8-W04-06,mashq-4-6.html#F8-W04-06-T05,tayyor
+Mashq daftari,71,71,topshiriq,4,"4.7-mashq, 1-topshiriq",Tanlov,F8-W04-07-T01,F8-W04-07,mashq-4-7.html#F8-W04-07-T01,tayyor
+Mashq daftari,72,72,topshiriq,4,"4.7-mashq, 2-topshiriq",Jadval,F8-W04-07-T02,F8-W04-07,mashq-4-7.html#F8-W04-07-T02,tayyor
+Mashq daftari,72,72,topshiriq,4,"4.7-mashq, 3-topshiriq",Jadval,F8-W04-07-T03,F8-W04-07,mashq-4-7.html#F8-W04-07-T03,tayyor
+Mashq daftari,72,72,topshiriq,4,"4.7-mashq, 4-topshiriq",Izoh va dalil,F8-W04-07-T04,F8-W04-07,mashq-4-7.html#F8-W04-07-T04,tayyor
+Mashq daftari,73,73,topshiriq,4,"4.8-mashq, 1-topshiriq",Tanlov,F8-W04-08-T01,F8-W04-08,mashq-4-8.html#F8-W04-08-T01,tayyor
+Mashq daftari,73,73,topshiriq,4,"4.8-mashq, 2-topshiriq",Hisoblash,F8-W04-08-T02,F8-W04-08,mashq-4-8.html#F8-W04-08-T02,tayyor
+Mashq daftari,74,74,topshiriq,4,"4.8-mashq, 3-topshiriq",Hisoblash,F8-W04-08-T03,F8-W04-08,mashq-4-8.html#F8-W04-08-T03,tayyor
+Mashq daftari,74,74,topshiriq,4,"4.8-mashq, 4-topshiriq",Izoh va dalil,F8-W04-08-T04,F8-W04-08,mashq-4-8.html#F8-W04-08-T04,tayyor
+Mashq daftari,74,74,topshiriq,4,"4.8-mashq, 5-topshiriq",Jadval,F8-W04-08-T05,F8-W04-08,mashq-4-8.html#F8-W04-08-T05,tayyor
+Mashq daftari,75,75,topshiriq,5,"5.1-mashq, 1-topshiriq",Grafik va sxema,F8-W05-01-T01,F8-W05-01,mashq-5-1.html#F8-W05-01-T01,tayyor
+Mashq daftari,75,75,topshiriq,5,"5.1-mashq, 2-topshiriq",Tanlov,F8-W05-01-T02,F8-W05-01,mashq-5-1.html#F8-W05-01-T02,tayyor
+Mashq daftari,76,76,topshiriq,5,"5.1-mashq, 3-topshiriq",Grafik va sxema,F8-W05-01-T03,F8-W05-01,mashq-5-1.html#F8-W05-01-T03,tayyor
+Mashq daftari,76,76,topshiriq,5,"5.1-mashq, 4-topshiriq",Jadval,F8-W05-01-T04,F8-W05-01,mashq-5-1.html#F8-W05-01-T04,tayyor
+Mashq daftari,76,76,topshiriq,5,"5.1-mashq, 5-topshiriq",Izoh va dalil,F8-W05-01-T05,F8-W05-01,mashq-5-1.html#F8-W05-01-T05,tayyor
+Mashq daftari,76,76,topshiriq,5,"5.1-mashq, 6-topshiriq",Izoh va dalil,F8-W05-01-T06,F8-W05-01,mashq-5-1.html#F8-W05-01-T06,tayyor
+Mashq daftari,77,77,topshiriq,5,"5.2-mashq, 1-topshiriq",Hisoblash,F8-W05-02-T01,F8-W05-02,mashq-5-2.html#F8-W05-02-T01,tayyor
+Mashq daftari,77,77,topshiriq,5,"5.2-mashq, 2-topshiriq",Jadval,F8-W05-02-T02,F8-W05-02,mashq-5-2.html#F8-W05-02-T02,tayyor
+Mashq daftari,78,78,topshiriq,5,"5.2-mashq, 3-topshiriq",Grafik va sxema,F8-W05-02-T03,F8-W05-02,mashq-5-2.html#F8-W05-02-T03,tayyor
+Mashq daftari,78,78,topshiriq,5,"5.2-mashq, 4-topshiriq",Hisoblash,F8-W05-02-T04,F8-W05-02,mashq-5-2.html#F8-W05-02-T04,tayyor
+Mashq daftari,78,78,topshiriq,5,"5.2-mashq, 5-topshiriq",Hisoblash,F8-W05-02-T05,F8-W05-02,mashq-5-2.html#F8-W05-02-T05,tayyor
+Mashq daftari,79,79,topshiriq,5,"5.2-mashq, 6-topshiriq",Grafik va sxema,F8-W05-02-T06,F8-W05-02,mashq-5-2.html#F8-W05-02-T06,tayyor
+Mashq daftari,80,80,topshiriq,5,"5.3-mashq, 1-topshiriq",Izoh va dalil,F8-W05-03-T01,F8-W05-03,mashq-5-3.html#F8-W05-03-T01,tayyor
+Mashq daftari,80,80,topshiriq,5,"5.3-mashq, 2-topshiriq",Tanlov,F8-W05-03-T02,F8-W05-03,mashq-5-3.html#F8-W05-03-T02,tayyor
+Mashq daftari,80,80,topshiriq,5,"5.3-mashq, 3-topshiriq",Hisoblash,F8-W05-03-T03,F8-W05-03,mashq-5-3.html#F8-W05-03-T03,tayyor
+Mashq daftari,81,81,topshiriq,5,"5.3-mashq, 4-topshiriq",Izoh va dalil,F8-W05-03-T04,F8-W05-03,mashq-5-3.html#F8-W05-03-T04,tayyor
+Mashq daftari,81,81,topshiriq,5,"5.3-mashq, 5-topshiriq",Izoh va dalil,F8-W05-03-T05,F8-W05-03,mashq-5-3.html#F8-W05-03-T05,tayyor
+Mashq daftari,82,82,topshiriq,5,"5.4-mashq, 1-topshiriq",Tanlov,F8-W05-04-T01,F8-W05-04,mashq-5-4.html#F8-W05-04-T01,tayyor
+Mashq daftari,82,82,topshiriq,5,"5.4-mashq, 2-topshiriq",Tanlov,F8-W05-04-T02,F8-W05-04,mashq-5-4.html#F8-W05-04-T02,tayyor
+Mashq daftari,82,82,topshiriq,5,"5.4-mashq, 3-topshiriq",Grafik va sxema,F8-W05-04-T03,F8-W05-04,mashq-5-4.html#F8-W05-04-T03,tayyor
+Mashq daftari,82,82,topshiriq,5,"5.4-mashq, 4-topshiriq",Izoh va dalil,F8-W05-04-T04,F8-W05-04,mashq-5-4.html#F8-W05-04-T04,tayyor
+Mashq daftari,82,82,topshiriq,5,"5.4-mashq, 5-topshiriq",Hisoblash,F8-W05-04-T05,F8-W05-04,mashq-5-4.html#F8-W05-04-T05,tayyor
+Mashq daftari,83,83,topshiriq,5,"5.4-mashq, 6-topshiriq",Izoh va dalil,F8-W05-04-T06,F8-W05-04,mashq-5-4.html#F8-W05-04-T06,tayyor
+Mashq daftari,83,83,topshiriq,5,"5.5-mashq, 1-topshiriq",Izoh va dalil,F8-W05-05-T01,F8-W05-05,mashq-5-5.html#F8-W05-05-T01,tayyor
+Mashq daftari,83,83,topshiriq,5,"5.5-mashq, 2-topshiriq",Tanlov,F8-W05-05-T02,F8-W05-05,mashq-5-5.html#F8-W05-05-T02,tayyor
+Mashq daftari,84,84,topshiriq,5,"5.5-mashq, 3-topshiriq",Grafik va sxema,F8-W05-05-T03,F8-W05-05,mashq-5-5.html#F8-W05-05-T03,tayyor
+Mashq daftari,84,84,topshiriq,5,"5.5-mashq, 4-topshiriq",Hisoblash,F8-W05-05-T04,F8-W05-05,mashq-5-5.html#F8-W05-05-T04,tayyor
+Mashq daftari,84,84,topshiriq,5,"5.5-mashq, 5-topshiriq",Hisoblash,F8-W05-05-T05,F8-W05-05,mashq-5-5.html#F8-W05-05-T05,tayyor
+Mashq daftari,85,85,topshiriq,5,"5.5-mashq, 6-topshiriq",Izoh va dalil,F8-W05-05-T06,F8-W05-05,mashq-5-5.html#F8-W05-05-T06,tayyor
+Mashq daftari,85,85,topshiriq,5,"5.6-mashq, 1-topshiriq",Izoh va dalil,F8-W05-06-T01,F8-W05-06,mashq-5-6.html#F8-W05-06-T01,tayyor
+Mashq daftari,86,86,topshiriq,5,"5.6-mashq, 2-topshiriq",Grafik va sxema,F8-W05-06-T02,F8-W05-06,mashq-5-6.html#F8-W05-06-T02,tayyor
+Mashq daftari,86,86,topshiriq,5,"5.6-mashq, 3-topshiriq",Hisoblash,F8-W05-06-T03,F8-W05-06,mashq-5-6.html#F8-W05-06-T03,tayyor
+Mashq daftari,86,86,topshiriq,5,"5.6-mashq, 4-topshiriq",Hisoblash,F8-W05-06-T04,F8-W05-06,mashq-5-6.html#F8-W05-06-T04,tayyor
+Mashq daftari,86,86,topshiriq,5,"5.6-mashq, 5-topshiriq",Izoh va dalil,F8-W05-06-T05,F8-W05-06,mashq-5-6.html#F8-W05-06-T05,tayyor
+Mashq daftari,87,87,topshiriq,5,"5.7-mashq, 1-topshiriq",Tanlov,F8-W05-07-T01,F8-W05-07,mashq-5-7.html#F8-W05-07-T01,tayyor
+Mashq daftari,87,87,topshiriq,5,"5.7-mashq, 2-topshiriq",Hisoblash,F8-W05-07-T02,F8-W05-07,mashq-5-7.html#F8-W05-07-T02,tayyor
+Mashq daftari,88,88,topshiriq,5,"5.7-mashq, 3-topshiriq",Tanlov,F8-W05-07-T03,F8-W05-07,mashq-5-7.html#F8-W05-07-T03,tayyor
+Mashq daftari,88,88,topshiriq,5,"5.7-mashq, 4-topshiriq",Hisoblash,F8-W05-07-T04,F8-W05-07,mashq-5-7.html#F8-W05-07-T04,tayyor
+Mashq daftari,88,88,topshiriq,5,"5.7-mashq, 5-topshiriq",Hisoblash,F8-W05-07-T05,F8-W05-07,mashq-5-7.html#F8-W05-07-T05,tayyor
+Mashq daftari,89,89,topshiriq,5,"5.8-mashq, 1-topshiriq",Izoh va dalil,F8-W05-08-T01,F8-W05-08,mashq-5-8.html#F8-W05-08-T01,tayyor
+Mashq daftari,89,89,topshiriq,5,"5.8-mashq, 2-topshiriq",Grafik va sxema,F8-W05-08-T02,F8-W05-08,mashq-5-8.html#F8-W05-08-T02,tayyor
+Mashq daftari,90,90,topshiriq,5,"5.8-mashq, 3-topshiriq",Hisoblash,F8-W05-08-T03,F8-W05-08,mashq-5-8.html#F8-W05-08-T03,tayyor
+Mashq daftari,90,90,topshiriq,5,"5.8-mashq, 4-topshiriq",Grafik va sxema,F8-W05-08-T04,F8-W05-08,mashq-5-8.html#F8-W05-08-T04,tayyor
+Mashq daftari,91,91,topshiriq,5,"5.9-mashq, 1-topshiriq",Jadval,F8-W05-09-T01,F8-W05-09,mashq-5-9.html#F8-W05-09-T01,tayyor
+Mashq daftari,92,92,topshiriq,5,"5.9-mashq, 2-topshiriq",Grafik va sxema,F8-W05-09-T02,F8-W05-09,mashq-5-9.html#F8-W05-09-T02,tayyor
+Mashq daftari,92,92,topshiriq,5,"5.9-mashq, 3-topshiriq",Hisoblash,F8-W05-09-T03,F8-W05-09,mashq-5-9.html#F8-W05-09-T03,tayyor
+Mashq daftari,92,92,topshiriq,5,"5.9-mashq, 4-topshiriq",Hisoblash,F8-W05-09-T04,F8-W05-09,mashq-5-9.html#F8-W05-09-T04,tayyor
+Mashq daftari,93,93,topshiriq,5,"5.9-mashq, 5-topshiriq",Izoh va dalil,F8-W05-09-T05,F8-W05-09,mashq-5-9.html#F8-W05-09-T05,tayyor
+Mashq daftari,1,1,muqova,,,Muqova,,,index.html#manba,tayyor
+Mashq daftari,2,2,mundarija,,,Mundarija,,,index.html#mavzular,tayyor
+Mashq daftari,3,3,yo‘riqnoma,,,Majmuadan foydalanish,,,annotatsiya.html#daftar,tayyor
+Mashq daftari,4,4,yo‘riqnoma,,,Kirish va xavfsizlik,,,annotatsiya.html#daftar2,tayyor
+Mashq daftari,94,94,glossariy,,,Glossariy,,,glossariy.html,tayyor
+Mashq daftari,95,95,glossariy,,,Glossariy (davomi),,,glossariy.html,tayyor
+Mashq daftari,96,96,glossariy,,,Glossariy (davomi),,,glossariy.html,tayyor
+Mashq daftari,19,19,mashq davomi,1,1.6,Tabiatdagi elektr hodisalar,F8-W01-06,,mashq-1-6.html,tayyor
+Mashq daftari,46,46,mashq davomi,2,2.12,Kondensatorlarni parallel va ketma-ket ulash,F8-W02-12,,mashq-2-12.html,tayyor

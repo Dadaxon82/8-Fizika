@@ -1,0 +1,46 @@
+Fizika 7 — 7-sinf uchun interaktiv elektron darslik
+© 2026 Meliqo‘ziyev D.J.
+
+1. Darslik mazmuni — CC BY-NC-SA 4.0
+
+   2- va 3-bandlarda sanalmagan barcha fayllar: mavzu va laboratoriya
+   matnlari (jumladan gen/mavzular.py), barcha HTML sahifalar,
+   img/hero-lab.webp va img/favicon.svg Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+   International (CC BY-NC-SA 4.0) litsenziyasi asosida tarqatiladi:
+
+     https://creativecommons.org/licenses/by-nc-sa/4.0/
+     Rasmiy matni: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+   Shartlari: muallifni ko‘rsatish (BY), faqat notijorat maqsadda foydalanish
+   (NC), o‘zgartirilgan nusxani shu litsenziyada tarqatish (SA).
+
+2. Dastur kodi — MIT
+
+   gen/build.py, gen/common.py, gen/alifbo.py hamda js/ va css/
+   papkalaridagi kod MIT litsenziyasi asosida tarqatiladi.
+   To‘liq matni: LICENSE-CODE.
+
+3. Uchinchi tomon fayllari — o‘z litsenziyalarida qoladi
+
+   - vendor/katex/   KaTeX, MIT (vendor/katex/LICENSE)
+   - vendor/fonts/   Inter, Figtree, JetBrains Mono va STIX Two Text
+                     shriftlari, SIL Open Font License 1.1
+                     (vendor/fonts/LICENSE-*.txt)
+
+4. Istisno
+
+   Muallif surati (img/muallif.webp) litsenziyaga kirmaydi — barcha huquqlar
+   himoyalangan.
+
+----------------------------------------------------------------------------
+English summary
+
+Fizika 7 (Physics, Grade 7), an interactive e-textbook.
+© 2026 Meliqo‘ziyev D.J.
+
+- Textbook content (texts, all HTML pages, img/hero-lab.webp,
+  img/favicon.svg and every file not listed below): CC BY-NC-SA 4.0,
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Code (gen/build.py, gen/common.py, gen/alifbo.py, js/, css/, ...): MIT License, see LICENSE-CODE.
+- Third-party files (vendor/) keep their own licenses.
+- The author's photo (img/muallif.webp) is not licensed; all rights reserved.

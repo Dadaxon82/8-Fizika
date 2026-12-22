@@ -1,0 +1,60 @@
+/* Interaktiv 3D model sahifasi (iframe ichida): «Umumiy fizika» saqlanish-modellari uslubida */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#050a18;color:#e8ecf4;font:14px/1.45 Inter,system-ui,Arial,sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0}
+#stage canvas{display:block;width:100%;height:100%;outline:none;cursor:grab;touch-action:none}
+#stage canvas:active{cursor:grabbing}
+.top{position:fixed;left:14px;top:12px;display:flex;gap:8px;align-items:flex-start;z-index:5;max-width:calc(100% - 400px)}
+.ibtn{min-width:40px;height:40px;border-radius:10px;border:1px solid #2b3a5c;background:#0d162bcc;color:#e8ecf4;font:600 16px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.ibtn:hover,.ibtn.on{border-color:#f5c45e;color:#f5c45e}
+#scenes{display:flex;flex-wrap:wrap;gap:6px;padding:6px;border-radius:12px;background:#0b1326cc;border:1px solid #22304d;backdrop-filter:blur(6px)}
+.btn{min-height:34px;padding:0 11px;border-radius:9px;border:1px solid #2b3a5c;background:#111c34;color:#dfe6f3;font:600 12.5px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:#5b6e96}
+.btn.on{border-color:#f5c45e;color:#f5c45e;background:#2a2412;box-shadow:0 0 0 1px #f5c45e55 inset}
+.btn:focus-visible,.ibtn:focus-visible,.go:focus-visible{outline:3px solid #5fe8ff;outline-offset:2px}
+#side{position:fixed;right:12px;top:12px;bottom:12px;width:350px;overflow:auto;padding:16px 16px 20px;border-radius:16px;background:#0a1326e6;border:1px solid #22304d;z-index:6;backdrop-filter:blur(8px);scrollbar-width:thin}
+#side h2{font:700 21px/1.2 'STIX Two Text',Georgia,serif;margin:2px 0 8px;color:#fff}
+.kicker{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#5fe8ff}
+#side p{margin:.4em 0;color:#c7d0e2;font-size:13.2px}
+.fml{margin:8px 0;padding:8px 10px;border-radius:10px;background:#111c34;border:1px solid #22304d;font:600 14px 'JetBrains Mono',monospace;color:#f5c45e;text-align:center}
+.card{margin-top:12px;padding:12px;border-radius:12px;background:#0d1730;border:1px solid #22304d}
+.card h4{margin:0 0 8px;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.seg .btn{flex:1 1 auto}
+.lbl{display:flex;justify-content:space-between;font-size:12.5px;color:#aeb9d0;margin-top:8px}
+.lbl b{font:700 12.5px 'JetBrains Mono',monospace;color:#fff}
+input[type=range]{width:100%;accent-color:#f5c45e;min-height:28px}
+.go{width:100%;min-height:42px;margin-top:10px;border-radius:10px;border:1px solid #f5c45e;background:linear-gradient(#3a3014,#241d0b);color:#f8d98a;font:700 14px Inter,sans-serif;cursor:pointer}
+.go:hover{filter:brightness(1.15)}
+.go.sec{border-color:#2b3a5c;background:#111c34;color:#dfe6f3;font-weight:600}
+.row2{display:flex;gap:8px}.row2>*{flex:1}
+.ans{display:flex;gap:6px;margin-top:6px}
+.ans input{flex:1;min-width:0;min-height:40px;border-radius:9px;border:1px solid #2b3a5c;background:#050a18;color:#fff;font:600 14px 'JetBrains Mono',monospace;padding:0 10px}
+.ans .btn{min-height:40px}
+.fb{margin-top:8px;font-size:13px;padding:8px 10px;border-radius:9px;display:none}
+.fb.ok{display:block;background:#0f2e22;border:1px solid #2f8f63;color:#a7f3cf}
+.fb.no{display:block;background:#2e1414;border:1px solid #9f3a3a;color:#fecaca}
+.fb.hint{display:block;background:#1b2440;border:1px solid #3b4d7a;color:#cfd9f2}
+.note{font-size:12px!important;color:#93a1bd!important}
+table.u{width:100%;border-collapse:collapse;font-size:12.5px}
+table.u td{padding:3px 4px;border-bottom:1px solid #1d2944}
+table.u td:last-child{text-align:right;font-family:'JetBrains Mono',monospace;color:#fff}
+details summary{cursor:pointer;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}
+#hud{position:absolute;left:14px;bottom:14px;z-index:5;padding:10px 14px;border-radius:12px;background:#0a1326e0;border:1px solid #22304d;font:500 13px Inter,sans-serif;max-width:min(440px,calc(100% - 400px));backdrop-filter:blur(6px)}
+#hud .k{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e;margin-bottom:3px}
+#hud b{font-family:'JetBrains Mono',monospace;color:#5fe8ff}
+#lupa{position:absolute;left:14px;bottom:100px;width:270px;height:180px;border-radius:12px;border:2px solid #f5c45e;z-index:4;pointer-events:none;box-shadow:0 8px 30px #0008}
+#lupa span{position:absolute;left:8px;top:6px;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#f5c45e;background:#050a18cc;padding:2px 6px;border-radius:6px}
+#labels{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.lb{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font:700 12px 'JetBrains Mono',monospace;padding:2px 7px;border-radius:7px;background:#050a18cc;border:1px solid #2b3a5c}
+#cap{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:7;max-width:min(640px,calc(100% - 420px));padding:10px 16px;border-radius:12px;background:#111c34f2;border:1px solid #f5c45e;color:#fff;font-size:14px;display:none}
+#loader{position:fixed;inset:0;display:grid;place-items:center;z-index:9;background:#050a18;color:#93a1bd;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.16em;transition:opacity .8s}
+@media (max-width:760px){
+  html,body{height:auto;overflow:auto}
+  #stage{position:relative;height:60vh;min-height:330px}
+  .top{position:absolute;max-width:calc(100% - 20px)}
+  #side{position:relative;inset:auto;width:auto;margin:10px;max-height:none;overflow:visible}
+  #hud{max-width:calc(100% - 180px);font-size:11.5px;padding:7px 10px}
+  #lupa{width:150px;height:104px;left:auto;right:10px;top:auto;bottom:12px}
+  #cap{max-width:calc(100% - 20px)}
+}

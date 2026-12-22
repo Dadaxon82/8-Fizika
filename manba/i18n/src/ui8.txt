@@ -1,0 +1,571 @@
+Qurilmangizning sintetik ovozi. Istalgan xatboshini bosing, o‘sha joydan o‘qiladi.|Синтезированный голос вашего устройства. Нажмите на любой абзац, чтение начнётся с него.|Your device’s synthetic voice. Select any paragraph to start reading from there.
+Elektroskop|Электроскоп|Electroscope
+Grafik: burchak – zaryad|График: угол – заряд|Graph: angle – charge
+Tayoqcha|Палочка|Rod
+shisha (+)|стекло (+)|glass (+)
+ebonit (–)|эбонит (–)|ebonite (–)
+Ishqalashlar soni|Число натираний|Number of rubs
+Sharchaga tegish|Касание шарика|Touching the ball
+hech narsa|ничего|nothing
+quruq shisha|сухое стекло|dry glass
+barmoq|палец|finger
+Elektroskop zaryadi|Заряд электроскопа|Electroscope charge
+Yaproqchalar burchagi|Угол между лепестками|Leaf angle
+burchak, °|угол, °|angle, °
+Topish kerak:|Найти:|Find:
+Bu modelda {#} nC zaryadga {#}° burchak mos keladi, bitta ishqalash {#} nC beradi. Yaproqchalar burchagini toping.|В этой модели заряду {#} нКл соответствует угол {#}°, одно натирание даёт {#} нКл. Найдите угол между лепестками.|In this model a charge of {#} nC gives an angle of {#}°, and one rub gives {#} nC. Find the leaf angle.
+Javobingiz|Ваш ответ|Your answer
+son va birlik|число и единица|number and unit
+Yordam|Помощь|Help
+Yangi variant|Новый вариант|New variant
+Ko‘rsatish|Показать|Show
+Yechilgan variantlar: {#} / {#}|Решено вариантов: {#} / {#}|Variants solved: {#} / {#}
+Berilgan:|Дано:|Given:
+Qonun:|Закон:|Law:
+Javob model yonidagi jadvalda ochildi. Yangi variantni o‘zingiz yechib ko‘ring.|Ответ открыт в таблице рядом с моделью. Решите новый вариант самостоятельно.|The answer is now shown in the table next to the model. Try solving a new variant yourself.
+O‘tkazgichda zaryad|Заряд на проводнике|Charge on a conductor
+Grafik: E – markazdan masofa|График: E – расстояние от центра|Graph: E – distance from centre
+Jism shakli|Форма тела|Body shape
+shar|шар|sphere
+uchli jism|тело с остриём|pointed body
+Zaryad q|Заряд q|Charge q
+Markazdan zondgacha|От центра до зонда|Centre to probe
+shar radiusi {#} cm|радиус шара {#} см|sphere radius {#} cm
+Maydon kuchlanganligi|Напряжённость поля|Field strength
+Zond joyi|Положение зонда|Probe position
+jism tashqarisida|вне тела|outside the body
+Radiusi {#} cm bo‘lgan sharning zond turgan nuqtadagi maydon kuchlanganligini toping. Ichkaridami yoki tashqaridami, e’tibor bering. k = {#}·{#}⁹ N·m²/C².|Найдите напряжённость поля шара радиусом {#} см в точке, где стоит зонд. Обратите внимание, внутри он или снаружи. k = {#}·{#}⁹ Н·м²/Кл².|Find the field strength of a sphere of radius {#} cm at the probe. Note whether the probe is inside or outside. k = {#}·{#}⁹ N·m²/C².
+uchli jism: sifatiy model|тело с остриём: качественная модель|pointed body: qualitative model
+Yassi kondensator|Плоский конденсатор|Parallel-plate capacitor
+Grafik: zaryad – kuchlanish, qiyalik C|График: заряд – напряжение, наклон C|Graph: charge – voltage, slope C
+Qoplama yuzi S|Площадь обкладки S|Plate area S
+Oraliq d|Зазор d|Gap d
+Dielektrik|Диэлектрик|Dielectric
+havo (ε = {#})|воздух (ε = {#})|air (ε = {#})
+shisha (ε = {#})|стекло (ε = {#})|glass (ε = {#})
+kerosin (ε = {#})|керосин (ε = {#})|kerosene (ε = {#})
+Kuchlanish U|Напряжение U|Voltage U
+havo, ε = {#}|воздух, ε = {#}|air, ε = {#}
+Sig‘im|Ёмкость|Capacitance
+Zaryad|Заряд|Charge
+Kondensatorning sig‘imini hisoblang: C = ε·ε₀·S/d, ε₀ = {#}·{#}⁻¹² F/m.|Рассчитайте ёмкость конденсатора: C = ε·ε₀·S/d, ε₀ = {#}·{#}⁻¹² Ф/м.|Calculate the capacitance: C = ε·ε₀·S/d, ε₀ = {#}·{#}⁻¹² F/m.
+shisha, ε = {#}|стекло, ε = {#}|glass, ε = {#}
+kerosin, ε = {#}|керосин, ε = {#}|kerosene, ε = {#}
+Tok kuchi va zaryad|Сила тока и заряд|Current and charge
+Grafik: zaryad – vaqt|График: заряд – время|Graph: charge – time
+Tok kuchi|Сила тока|Current
+Vaqt|Время|Time
+O‘tgan zaryad|Прошедший заряд|Charge passed
+Elektronlar soni|Число электронов|Number of electrons
+q/t nisbat|Отношение q/t|Ratio q/t
+ikki ampermetr ketma-ket|два амперметра последовательно|two ammeters in series
+Shu vaqt ichida lampochkadan qancha zaryad o‘tadi?|Какой заряд пройдёт через лампочку за это время?|How much charge passes through the lamp in this time?
+Ketma-ket ulash|Последовательное соединение|Series connection
+Grafik: kuchlanishning bo‘linishi|График: распределение напряжения|Graph: voltage division
+Manba kuchlanishi|Напряжение источника|Source voltage
+Umumiy qarshilik|Общее сопротивление|Total resistance
+Tok (hamma joyda)|Ток (везде одинаков)|Current (same everywhere)
+Ikkinchi rezistordagi kuchlanishni (U₂) toping.|Найдите напряжение на втором резисторе (U₂).|Find the voltage across the second resistor (U₂).
+Joul–Lens qonuni|Закон Джоуля–Ленца|Joule–Lenz law
+Grafik: issiqlik – tok (parabola)|График: теплота – ток (парабола)|Graph: heat – current (parabola)
+Tok kuchi I|Сила тока I|Current I
+Spiral qarshiligi R|Сопротивление спирали R|Coil resistance R
+Vaqt t|Время t|Time t
+ulovchi mis sim deyarli isimaydi|соединительный медный провод почти не нагревается|the copper connecting wire hardly heats up
+Ajralgan issiqlik|Выделившаяся теплота|Heat released
+Har sekundda|За каждую секунду|Per second
+Spiralda shu vaqtda qancha issiqlik ajraladi? Javobni J yoki kJ da yozing.|Сколько теплоты выделится в спирали за это время? Запишите ответ в Дж или кДж.|How much heat is released in the coil in this time? Give your answer in J or kJ.
+Metallda harorat va qarshilik|Температура и сопротивление металла|Temperature and resistance of a metal
+Grafik: qarshilik – harorat|График: сопротивление – температура|Graph: resistance – temperature
+Harorat|Температура|Temperature
+{#} °C dagi qarshilik R₀|Сопротивление R₀ при {#} °C|Resistance R₀ at {#} °C
+Kuchlanish|Напряжение|Voltage
+Qarshilik|Сопротивление|Resistance
+{#} s da o‘tgan elektronlar|Электронов за {#} с|Electrons passing in {#} s
+Tok kuchini toping. Avval qarshilikni hisoblang: R = R₀·({#} + α·T), α = {#} {#}/°C.|Найдите силу тока. Сначала рассчитайте сопротивление: R = R₀·({#} + α·T), α = {#} {#}/°C.|Find the current. First calculate the resistance: R = R₀·({#} + α·T), α = {#} {#}/°C.
+Kumush qoplash|Серебрение|Silver plating
+Grafik: qalinlik – vaqt|График: толщина – время|Graph: thickness – time
+Buyum yuzi S|Площадь изделия S|Object area S
+Kumush massasi|Масса серебра|Mass of silver
+O‘rtacha qalinlik|Средняя толщина|Average thickness
+t, min|t, мин|t, min
+Buyumga necha gramm kumush o‘tiradi? k = {#} mg/C.|Сколько граммов серебра осядет на изделии? k = {#} мг/Кл.|How many grams of silver are deposited? k = {#} mg/C.
+Magnit va domenlar|Магнит и домены|Magnet and domains
+Kesishlar soni|Число разрезов|Number of cuts
+Domenlar tartibi|Упорядоченность доменов|Domain alignment
+Magnitlar soni|Число магнитов|Number of magnets
+Qutblar soni|Число полюсов|Number of poles
+Tutib turgan qisqichlar|Удерживаемые скрепки|Paper clips held
+N — ko‘k, S — qizil|N — синий, S — красный|N — blue, S — red
+Shuncha marta kesilgandan keyin jami nechta qutb bo‘ladi?|Сколько всего полюсов будет после стольких разрезов?|How many poles are there in total after this many cuts?
+faqat son|только число|number only
+n marta kesishda n + {#} magnit, {#}(n + {#}) qutb|после n разрезов: n + {#} магнитов, {#}(n + {#}) полюсов|after n cuts: n + {#} magnets, {#}(n + {#}) poles
+Amper kuchi|Сила Ампера|Ampère force
+Grafik: kuch – tok|График: сила – ток|Graph: force – current
+Magnit induksiya B|Магнитная индукция B|Magnetic flux density B
+Tok kuchi I (ishorasi — yo‘nalishi)|Сила тока I (знак — направление)|Current I (sign = direction)
+Maydondagi uzunlik l|Длина в поле l|Length in the field l
+Shuncha yuk og‘irligiga teng|Равна весу груза|Equals the weight of
+sim kuch chiziqlariga tik|провод перпендикулярен линиям поля|wire perpendicular to the field lines
+Simga ta’sir qiluvchi Amper kuchining qiymatini toping.|Найдите модуль силы Ампера, действующей на провод.|Find the magnitude of the Ampère force on the wire.
+O‘zgarmas tok dvigateli|Двигатель постоянного тока|DC motor
+Grafik: quvvat – tok|График: мощность – ток|Graph: power – current
+Kollektor|Коллектор|Commutator
+bor|есть|yes
+kollektor|коллектор|commutator
+Olingan quvvat|Потребляемая мощность|Input power
+Foydali quvvat|Полезная мощность|Useful power
+Aylanish tezligi|Частота вращения|Rotation speed
+ayl/min|об/мин|rpm
+{#} minutdagi foydali ish|Полезная работа за {#} мин|Useful work in {#} min
+olingan, W|потребляемая, Вт|input, W
+foydali, W|полезная, Вт|useful, W
+FIK {#}%|КПД {#}%|efficiency {#}%
+aylanish sekinlashtirilgan|вращение замедлено|rotation slowed down
+Dvigatelning FIK {#}%. Uning foydali quvvatini toping.|КПД двигателя {#}%. Найдите его полезную мощность.|The motor efficiency is {#}%. Find its useful power.
+kollektorsiz: muvozanatda to‘xtaydi|без коллектора: останавливается в равновесии|without a commutator: stops at equilibrium
+Reostat bilan tok kuchini rostlash|Регулирование силы тока реостатом|Controlling current with a rheostat
+Grafik: kuchlanish – surgich|График: напряжение – ползунок|Graph: voltage – slider
+Surgich holati (ulangan qism)|Положение ползунка (включённая часть)|Slider position (part in circuit)
+Ulangan qism qarshiligi|Сопротивление включённой части|Resistance of the part in circuit
+Lampochkadagi tok|Ток лампочки|Lamp current
+Lampochkadagi kuchlanish|Напряжение на лампочке|Lamp voltage
+surgich, %|ползунок, %|slider, %
+manba {#} V|источник {#} В|source {#} V
+to‘liq qarshilik {#} Ω|полное сопротивление {#} Ом|full resistance {#} Ω
+lampochka {#} Ω|лампочка {#} Ом|lamp {#} Ω
+Lampochkadagi kuchlanish U|Напряжение на лампочке U|Lamp voltage U
+O‘rnatish|Установить|Set
+xulosa yozilmagan|вывод не записан|no conclusion written
+{#} / {#} (yana {#} ball — o‘qituvchi)|{#} / {#} (ещё {#} балла — учитель)|{#} / {#} (a further {#} marks — teacher)
+{#}-qadam.|Шаг {#}.|Step {#}.
+Surgich oxirida: {#} Ω to‘liq ulangan, lampochka xira yonadi.|Ползунок в конце: включены все {#} Ом, лампочка горит тускло.|Slider at the end: all {#} Ω in circuit, the lamp is dim.
+Reostat {#} Ω|Реостат {#} Ом|Rheostat {#} Ω
+tokni rostlaydi|регулирует ток|controls the current
+Ampermetr|Амперметр|Ammeter
+tokni o‘lchaydi|измеряет ток|measures current
+Voltmetr|Вольтметр|Voltmeter
+lampochkadagi kuchlanishni o‘lchaydi|измеряет напряжение на лампочке|measures the lamp voltage
+Lampochka va {#} V li manba|Лампочка и источник {#} В|Lamp and {#} V source
+zanjir uchun kerak|нужны для цепи|needed for the circuit
+Tanlovni qayta ko‘ring:|Проверьте выбор ещё раз:|Check your selection again:
+modeldagi asbobdan o‘qing.|снимите показание с прибора в модели.|read it from the instrument in the model.
+o‘z o‘lchashlaringizdan hisoblang.|рассчитайте по своим измерениям.|calculate it from your own measurements.
+Saqlandi. Avtomatik ball: {#}/{#}. Xulosa: o‘qituvchi tekshiruvi kutilmoqda.|Сохранено. Автоматический балл: {#}/{#}. Вывод ожидает проверки учителя.|Saved. Automatic mark: {#}/{#}. The conclusion is awaiting the teacher’s check.
+Oshxonadagi elektrolitlar|Электролиты на кухне|Electrolytes in the kitchen
+Grafik: tok – tuz miqdori|График: ток – количество соли|Graph: current – amount of salt
+Suvga solingan modda|Вещество в воде|Substance in the water
+osh tuzi|поваренная соль|table salt
+shakar|сахар|sugar
+hech narsa (toza suv)|ничего (чистая вода)|nothing (pure water)
+Modda miqdori|Количество вещества|Amount of substance
+katod|катод|cathode
+anod|анод|anode
+Eritma qarshiligi|Сопротивление раствора|Solution resistance
+Tok tashuvchilar|Носители тока|Charge carriers
+Na⁺ va Cl⁻ ionlari|ионы Na⁺ и Cl⁻|Na⁺ and Cl⁻ ions
+miqdor, g/l|количество, г/л|amount, g/l
+Qarshilik U / I|Сопротивление U / I|Resistance U / I
+deyarli yo‘q|почти нет|almost none
+Toza suv: ionlar deyarli yo‘q, lampochka yonmaydi.|Чистая вода: ионов почти нет, лампочка не горит.|Pure water: almost no ions, the lamp does not light.
+Ikki elektrod|Два электрода|Two electrodes
+eritmaga tok kiritadi|подводят ток к раствору|carry current into the solution
+Batareya {#} V|Батарея {#} В|{#} V battery
+xavfsiz manba|безопасный источник|safe source
+Milliampermetr|Миллиамперметр|Milliammeter
+Osh tuzi, shakar, distillangan suv|Соль, сахар, дистиллированная вода|Salt, sugar, distilled water
+solishtiriladigan moddalar|сравниваемые вещества|substances to compare
+Om qonuni|Закон Ома|Ohm’s law
+Grafik: tok – kuchlanish, qiyalik {#}/R|График: ток – напряжение, наклон {#}/R|Graph: current – voltage, slope {#}/R
+Qarshilik R|Сопротивление R|Resistance R
+I·R ko‘paytma|Произведение I·R|Product I·R
+qarshilik o‘zgarmas|сопротивление постоянно|constant resistance
+Atom va ion|Атом и ион|Atom and ion
+Protonlar soni|Число протонов|Number of protons
+Zaryad (e hisobida)|Заряд (в единицах e)|Charge (in units of e)
+Holati|Состояние|State
+neytral atom|нейтральный атом|neutral atom
+shartli masshtab|условный масштаб|not to scale
+manfiy ion|отрицательный ион|negative ion
+Zarra zaryadi necha elementar zaryadga (e) teng? Ishorasi bilan yozing.|Скольким элементарным зарядам (e) равен заряд частицы? Запишите со знаком.|How many elementary charges (e) does the particle carry? Include the sign.
+musbat ion|положительный ион|positive ion
+Chaqmoqqacha masofa|Расстояние до молнии|Distance to lightning
+Grafik: yo‘l – vaqt|График: путь – время|Graph: distance – time
+Tovush tezligi|Скорость звука|Speed of sound
+Tovush bosgan yo‘l|Путь звука|Distance travelled by sound
+Kutish vaqti|Время ожидания|Waiting time
+yorug‘lik vaqti hisobga olinmagan|время света не учитывается|light travel time ignored
+Chaqmoq chaqnagandan necha sekund keyin gumburlash eshitiladi?|Через сколько секунд после вспышки слышен гром?|How many seconds after the flash is the thunder heard?
+Kondensatorlarni ulash|Соединение конденсаторов|Connecting capacitors
+Grafik: umumiy sig‘im – C₂|График: общая ёмкость – C₂|Graph: total capacitance – C₂
+Ulash usuli|Способ соединения|Connection type
+parallel|параллельно|parallel
+ketma-ket|последовательно|series
+Umumiy sig‘im|Общая ёмкость|Total capacitance
+Umumiy zaryad|Общий заряд|Total charge
+Batareyaning umumiy sig‘imini toping. Ulash usuliga e’tibor bering.|Найдите общую ёмкость батареи. Обратите внимание на способ соединения.|Find the total capacitance. Note the type of connection.
+parallel: C = C₁ + C₂; ketma-ket: {#}/C = {#}/C₁ + {#}/C₂|параллельно: C = C₁ + C₂; последовательно: {#}/C = {#}/C₁ + {#}/C₂|parallel: C = C₁ + C₂; series: {#}/C = {#}/C₁ + {#}/C₂
+Simning qarshiligi|Сопротивление провода|Resistance of a wire
+Grafik: qarshilik – uzunlik|График: сопротивление – длина|Graph: resistance – length
+Sim moddasi|Материал провода|Wire material
+aluminiy|алюминий|aluminium
+nixrom|нихром|nichrome
+nikelin|никелин|nickeline
+Uzunligi l|Длина l|Length l
+Kesim yuzi S|Площадь сечения S|Cross-section S
+Simning qarshiligini hisoblang. Solishtirma qarshilik model ustida yozilgan.|Рассчитайте сопротивление провода. Удельное сопротивление указано над моделью.|Calculate the resistance of the wire. The resistivity is written above the model.
+Parallel ulash|Параллельное соединение|Parallel connection
+Grafik: umumiy qarshilik – R₂|График: общее сопротивление – R₂|Graph: total resistance – R₂
+R₂ tarmog‘i kaliti|Ключ ветви R₂|Switch of branch R₂
+uzilgan|разомкнут|open
+ulangan|замкнут|closed
+Umumiy tok|Общий ток|Total current
+Umumiy (tarmoqlanmagan qismdagi) tokni toping.|Найдите общий ток (в неразветвлённой части).|Find the total current (in the unbranched part).
+Elektr choynak|Электрочайник|Electric kettle
+Grafik: qaynash vaqti – suv massasi|График: время закипания – масса воды|Graph: boiling time – mass of water
+Quvvat P|Мощность P|Power P
+Suv massasi|Масса воды|Mass of water
+FIK|КПД|Efficiency
+Suvga kerakli issiqlik|Теплота для нагрева воды|Heat needed by the water
+Qaynash vaqti|Время закипания|Time to boil
+Sarflangan energiya|Затраченная энергия|Energy used
+suv {#} °C dan {#} °C gacha|вода от {#} °C до {#} °C|water from {#} °C to {#} °C
+Suv necha sekundda qaynaydi? c = {#} J/(kg·°C), harorat {#} dan {#} °C gacha ortadi.|Через сколько секунд закипит вода? c = {#} Дж/(кг·°C), температура растёт от {#} до {#} °C.|How many seconds does the water take to boil? c = {#} J/(kg·°C), temperature rises from {#} to {#} °C.
+Eritmada tok|Ток в растворе|Current in a solution
+Tuz eritmasining qarshiligi R = {#}·({#} + n/{#})/n (Ω, n — g/l) deb olingan. Tok kuchini toping.|Сопротивление раствора соли принято R = {#}·({#} + n/{#})/n (Ом, n — г/л). Найдите силу тока.|The salt solution resistance is taken as R = {#}·({#} + n/{#})/n (Ω, n in g/l). Find the current.
+I = U/R; tashuvchilar — ionlar|I = U/R; носители — ионы|I = U/R; the carriers are ions
+Vakuumli diod|Вакуумный диод|Vacuum diode
+Grafik: tok – anod kuchlanishi|График: ток – анодное напряжение|Graph: current – anode voltage
+Anod kuchlanishi|Анодное напряжение|Anode voltage
+Katod harorati|Температура катода|Cathode temperature
+Anod toki|Анодный ток|Anode current
+To‘yinish toki|Ток насыщения|Saturation current
+{#} s da yetgan elektronlar|Электронов достигло за {#} с|Electrons arriving in {#} s
+Shu holatda tok kuchi qancha? Grafikdan foydalaning (anod ishorasiga e’tibor bering).|Какова сила тока в этом состоянии? Используйте график (обратите внимание на знак анода).|What is the current in this state? Use the graph (note the sign of the anode).
+U ≤ {#}: I = {#}; keyin tok ortadi va to‘yinadi|U ≤ {#}: I = {#}; затем ток растёт и насыщается|U ≤ {#}: I = {#}; then the current rises and saturates
+Magnit maydon va kompas|Магнитное поле и компас|Magnetic field and compass
+Grafik: induksiya – masofa|График: индукция – расстояние|Graph: flux density – distance
+Kompasgacha masofa|Расстояние до компаса|Distance to compass
+Kompas joyi (burchak)|Положение компаса (угол)|Compass position (angle)
+Magnit induksiya|Магнитная индукция|Magnetic flux density
+Strelka yo‘nalishi|Направление стрелки|Needle direction
+qisqa magnit|короткий магнит|short magnet
+Magnit o‘qida ({#}° da) {#} cm masofada B = {#} μT. Maydon masofa kubiga teskari kamaysa, shu masofada necha μT bo‘ladi?|На оси магнита (при {#}°) на расстоянии {#} см B = {#} мкТл. Если поле убывает обратно кубу расстояния, сколько мкТл будет на данном расстоянии?|On the magnet’s axis (at {#}°) at {#} cm, B = {#} μT. If the field falls as the inverse cube of distance, how many μT is it at this distance?
+o‘qda B ∝ {#}/r³; kompas kuch chizig‘i bo‘ylab|на оси B ∝ {#}/r³; компас — вдоль линии поля|on the axis B ∝ {#}/r³; compass points along the field line
+Magnit maydondagi ramka|Рамка в магнитном поле|Coil in a magnetic field
+Grafik: moment – burchak|График: момент – угол|Graph: torque – angle
+O‘ramlar soni N|Число витков N|Number of turns N
+Burilish burchagi ({#}° — chiziqlarga parallel)|Угол поворота ({#}° — параллельно линиям)|Turn angle ({#}° — parallel to the lines)
+Bir tomoniga ta’sir kuchi|Сила на одну сторону|Force on one side
+Burovchi moment|Вращающий момент|Torque
+kvadrat ramka, tomoni {#} cm|квадратная рамка, сторона {#} см|square coil, side {#} cm
+Ramkaning kuch chiziqlariga tik tomoniga ({#} cm) qanday kuch ta’sir qiladi?|Какая сила действует на сторону рамки ({#} см), перпендикулярную линиям поля?|What force acts on the side of the coil ({#} cm) perpendicular to the field lines?
+muvozanat: moment nolga teng|равновесие: момент равен нулю|equilibrium: torque is zero
+F = N·B·I·l; M = F·a·cos φ|F = N·B·I·l; M = F·a·cos φ|F = N·B·I·l; M = F·a·cos φ
+Elektr shamolni kuzatish|Наблюдение электрического ветра|Observing electric wind
+Kuchlanganlik E|Напряжённость E|Field strength E
+jism ichida|внутри тела|inside the body
+Zond shar ichida: {#} cm li sharning ichida maydon yo‘q, kuchlanganlik nolga teng.|Зонд внутри шара: внутри шара радиусом {#} см поля нет, напряжённость равна нулю.|Probe inside: there is no field inside the {#} cm sphere, the field strength is zero.
+Izolator taglikdagi metall shar|Металлический шар на изоляторе|Metal sphere on an insulating stand
+zaryad yerga o‘tib ketmasligi kerak|заряд не должен уйти в землю|the charge must not leak to earth
+Elektr maydon zondi|Зонд электрического поля|Electric field probe
+kuchlanganlikni o‘lchaydi|измеряет напряжённость|measures field strength
+Chizg‘ich|Линейка|Ruler
+masofani o‘lchaydi|измеряет расстояние|measures distance
+Om qonunini tekshirish|Проверка закона Ома|Testing Ohm’s law
+Kuchlanish nol: tok yo‘q, nuqta koordinatalar boshida.|Напряжение равно нулю: тока нет, точка в начале координат.|Zero voltage: no current, the point is at the origin.
+Rostlanadigan manba|Регулируемый источник|Variable source
+kuchlanishni o‘zgartiradi|изменяет напряжение|changes the voltage
+Rezistor|Резистор|Resistor
+qarshiligi aniqlanadi|определяется его сопротивление|its resistance is determined
+ketma-ket ulanadi|включается последовательно|connected in series
+parallel ulanadi|включается параллельно|connected in parallel
+Elektromagnit yig‘ish|Сборка электромагнита|Building an electromagnet
+Grafik: qisqichlar – o‘ramlar|График: скрепки – витки|Graph: clips – turns
+O‘ramlar soni|Число витков|Number of turns
+Boshqaruv toki|Управляющий ток|Control current
+O‘zak|Сердечник|Core
+yumshoq temir|мягкое железо|soft iron
+{#} ta qisqich|{#} скрепок|{#} clips
+rele uzilgan|реле разомкнуто|relay open
+N·I ko‘paytma|Произведение N·I|Product N·I
+A·o‘ram|А·виток|A·turn
+Ko‘tarilgan qisqichlar|Поднятые скрепки|Clips lifted
+Rele|Реле|Relay
+o‘ramlar soni|число витков|number of turns
+qisqichlar|скрепки|clips
+Tok yo‘q: elektromagnit hech narsani tortmaydi.|Тока нет: электромагнит ничего не притягивает.|No current: the electromagnet attracts nothing.
+rele ulandi, dvigatel ishlaydi|реле замкнулось, двигатель работает|relay closed, the motor runs
+Izolyatsiyali mis sim|Изолированный медный провод|Insulated copper wire
+g‘altak o‘raladi|наматывается катушка|used to wind the coil
+Yumshoq temir mix|Гвоздь из мягкого железа|Soft iron nail
+o‘zak|сердечник|core
+Batareya va kalit|Батарея и ключ|Battery and switch
+tok beradi va uzadi|включают и выключают ток|switch the current on and off
+Qog‘oz qisqichlar|Скрепки|Paper clips
+ko‘tarish kuchini solishtirish uchun|для сравнения подъёмной силы|to compare lifting force
+<div class="k">Tosh · siqib chiqarish usuli</div>Tarozi: <b>{#} g</b> · keyingi qadam — menzurka|<div class="k">Камень · метод вытеснения</div>Весы: <b>{#} г</b> · следующий шаг — мензурка|<div class="k">Stone · displacement method</div>Balance: <b>{#} g</b> · next step — measuring cylinder
+<div class="k">Suyuqlik · tarozi va menzurka</div>Tarozi: <b>{#} g</b> (menzurka bilan birga!) · bo‘sh menzurka {#} g|<div class="k">Жидкость · весы и мензурка</div>Весы: <b>{#} г</b> (вместе с мензуркой!) · пустая мензурка {#} г|<div class="k">Liquid · balance and cylinder</div>Balance: <b>{#} g</b> (including the cylinder!) · empty cylinder {#} g
+<div class="k">F(Arximed) = {#} N · mg = {#} N</div><div class="k">Suzish · ρ(jism) = {#} g/cm³, ρ(suyuqlik) = {#} g/cm³</div>Jism suyuqlik ustida osilgan.|<div class="k">F(Архимеда) = {#} Н · mg = {#} Н</div><div class="k">Плавание · ρ(тела) = {#} г/см³, ρ(жидкости) = {#} г/см³</div>Тело подвешено над жидкостью.|<div class="k">F(buoyancy) = {#} N · mg = {#} N</div><div class="k">Floating · ρ(body) = {#} g/cm³, ρ(liquid) = {#} g/cm³</div>The body hangs above the liquid.
+Kulon qonuni|Закон Кулона|Coulomb’s law
+Grafik: kuch – masofa|График: сила – расстояние|Graph: force – distance
+{#}-zaryad q₁|Заряд {#}, q₁|Charge {#}, q₁
+{#}-zaryad q₂|Заряд {#}, q₂|Charge {#}, q₂
+Masofa r|Расстояние r|Distance r
+O‘zaro ta’sir kuchi|Сила взаимодействия|Interaction force
+Yo‘nalishi|Направление|Direction
+itarishadi|отталкиваются|repel
+vakuum|вакуум|vacuum
+nuqtaviy zaryadlar|точечные заряды|point charges
+tortishadi|притягиваются|attract
+Zaryadlar orasidagi kuchni hisoblang. k = {#}·{#}⁹ N·m²/C².|Рассчитайте силу между зарядами. k = {#}·{#}⁹ Н·м²/Кл².|Calculate the force between the charges. k = {#}·{#}⁹ N·m²/C².
+ta’sir yo‘q|нет взаимодействия|no interaction
+Metalldagi elektronlar|Электроны в металле|Electrons in a metal
+Grafik: siljish tezligi – tok|График: скорость дрейфа – ток|Graph: drift speed – current
+Elektr maydon|Электрическое поле|Electric field
+tok yo‘nalishi →|направление тока →|current direction →
+← elektronlar|← электроны|← electrons
+Siljish tezligi ({#} mm² mis)|Скорость дрейфа ({#} мм², медь)|Drift speed ({#} mm² copper)
+harakat tezlashtirilgan|движение ускорено|motion speeded up
+Kesimdan {#} s da nechta elektron o‘tadi? Javobni {#}¹⁸ hisobida yozing (masalan, {#} · {#}¹⁸ uchun {#}). e = {#}·{#}⁻¹⁹ C.|Сколько электронов проходит через сечение за {#} с? Запишите ответ в единицах {#}¹⁸ (например, для {#} · {#}¹⁸ пишите {#}). e = {#}·{#}⁻¹⁹ Кл.|How many electrons pass the cross-section in {#} s? Answer in units of {#}¹⁸ (for example, for {#} · {#}¹⁸ write {#}). e = {#}·{#}⁻¹⁹ C.
+maydon yo‘q: umumiy siljish nol|поля нет: общий дрейф равен нулю|no field: net drift is zero
+Elektr zanjir|Электрическая цепь|Electric circuit
+Kalit|Ключ|Switch
+ochiq (uzilgan)|разомкнут|open
+Nosozlik|Неисправность|Fault
+sim uzilgan|обрыв провода|broken wire
+qisqa tutashuv|короткое замыкание|short circuit
+Elementlar soni|Число элементов|Number of cells
+– batareya +|– батарея +|– battery +
+Batareya kuchlanishi (yuksiz)|Напряжение батареи (без нагрузки)|Battery voltage (no load)
+Batareyadagi tok|Ток батареи|Battery current
+Zanjir ochiq: tok yo‘q.|Цепь разомкнута: тока нет.|Circuit open: no current.
+bitta element {#} V|один элемент {#} В|one cell {#} V
+Zanjir berk: tok oqmoqda.|Цепь замкнута: ток идёт.|Circuit closed: current flows.
+Elementlar ketma-ket ulangan, har biri {#} V. Batareyaning kuchlanishini toping.|Элементы соединены последовательно, каждый {#} В. Найдите напряжение батареи.|The cells are in series, {#} V each. Find the battery voltage.
+uzilgan joy|место обрыва|break
+Sim uzilgan: zanjir ochiq, tok yo‘q.|Обрыв провода: цепь разомкнута, тока нет.|Broken wire: the circuit is open, no current.
+<b>Qisqa tutashuv:</b> tok lampochkani chetlab o‘tmoqda, batareya qiziydi. Haqiqiy tajribada zanjirni darhol uzing.|<b>Короткое замыкание:</b> ток идёт в обход лампочки, батарея греется. В реальном опыте немедленно разомкните цепь.|<b>Short circuit:</b> the current bypasses the lamp and the battery heats up. In a real experiment open the circuit at once.
+berk zanjir sharti; U = n·{#} V|условие замкнутой цепи; U = n·{#} В|closed-circuit condition; U = n·{#} V
+Reostat va potensiometr|Реостат и потенциометр|Rheostat and potentiometer
+Ulanish usuli|Способ включения|Connection
+reostat|реостат|rheostat
+potensiometr|потенциометр|potentiometer
+To‘liq qarshilik {#} Ω. Surgich shu holatda bo‘lsa, ulangan qismning qarshiligi qancha?|Полное сопротивление {#} Ом. Каково сопротивление включённой части при этом положении ползунка?|Full resistance {#} Ω. What is the resistance of the part in circuit at this slider position?
+Tokning ishi|Работа тока|Work done by current
+Grafik: ish – vaqt|График: работа – время|Graph: work – time
+Har sekunddagi ish|Работа за секунду|Work per second
+Shu vaqt ichida tok bajargan ishni hisoblang.|Рассчитайте работу тока за это время.|Calculate the work done by the current in this time.
+Xonadon zanjiri|Домашняя цепь|Household circuit
+Yoqilgan asboblar soni|Число включённых приборов|Appliances switched on
+Avtomat saqlagich toki|Ток автомата|Circuit breaker rating
+avtomat {#} A|автомат {#} А|breaker {#} A
+Umumiy quvvat|Общая мощность|Total power
+Avtomat|Автомат|Breaker
+Yoqilgan: choynak.|Включён: чайник.|On: kettle.
+parallel ulash|параллельное соединение|parallel connection
+Yoqilgan asboblarning umumiy tokini toping (U = {#} V). Quvvatlar model ustida yozilgan.|Найдите общий ток включённых приборов (U = {#} В). Мощности указаны над моделью.|Find the total current of the appliances (U = {#} V). Powers are written above the model.
+AVTOMAT UZILDI|АВТОМАТ ОТКЛЮЧИЛСЯ|BREAKER TRIPPED
+uzildi|отключился|tripped
+Elektroliz|Электролиз|Electrolysis
+Grafik: massa – zaryad, qiyalik k|График: масса – заряд, наклон k|Graph: mass – charge, slope k
+Ajraladigan metall|Выделяемый металл|Metal deposited
+kumush|серебро|silver
+nikel|никель|nickel
+Ajralgan massa|Выделившаяся масса|Mass deposited
+Katodda necha gramm metall yig‘iladi? k qiymati model ustida.|Сколько граммов металла выделится на катоде? Значение k — над моделью.|How many grams of metal collect on the cathode? The value of k is above the model.
+Gazning ionlashishi|Ионизация газа|Ionisation of a gas
+Grafik: tok – kuchlanish|График: ток – напряжение|Graph: current – voltage
+Ionlashtirgich kuchi|Мощность ионизатора|Ioniser strength
+Har sekunddagi juftliklar|Пар в секунду|Ion pairs per second
+Modelda ionlashtirgich har {#}% kuchida {#} μA to‘yinish toki beradi. Shu holat uchun to‘yinish tokini toping.|В модели на каждые {#}% мощности ионизатор даёт ток насыщения {#} мкА. Найдите ток насыщения для данного состояния.|In the model, each {#}% of ioniser strength gives {#} μA of saturation current. Find the saturation current here.
+Yer magnit maydoni va og‘ish|Магнитное поле Земли и склонение|Earth’s magnetic field and declination
+Xarita: kompas bo‘yicha yurganda chetga chiqish|Карта: отклонение при движении по компасу|Map: deviation when following a compass
+Magnit og‘ish (sharqqa +)|Магнитное склонение (к востоку +)|Magnetic declination (east +)
+Bosib o‘tilgan yo‘l|Пройденный путь|Distance travelled
+geografik shimol|географический север|geographic north
+Chetga chiqish|Отклонение|Deviation
+haqiqiy shimol|истинный север|true north
+kompas bo‘yicha yo‘l|путь по компасу|compass route
+Yerning shimolida magnit S qutb|на севере Земли — магнитный полюс S|magnetic S pole is in Earth’s north
+Tuzatmasiz kompas bo‘yicha yurgan sayyoh haqiqiy shimoldan necha kilometr chetga chiqadi? sin {#}° ≈ {#} (kichik burchaklarda sin D ≈ {#}·D).|На сколько километров отклонится от истинного севера турист, идущий по компасу без поправки? sin {#}° ≈ {#} (для малых углов sin D ≈ {#}·D).|How many kilometres off true north does a hiker end up following an uncorrected compass? sin {#}° ≈ {#} (for small angles sin D ≈ {#}·D).
+Lorens kuchi|Сила Лоренца|Lorentz force
+Grafik: kuch – tezlik|График: сила – скорость|Graph: force – speed
+Zarra tezligi v|Скорость частицы v|Particle speed v
+Zarra|Частица|Particle
+elektron (–e)|электрон (–e)|electron (–e)
+proton (+e)|протон (+e)|proton (+e)
+Aylana radiusi|Радиус окружности|Radius of the circle
+maydon chizma tekisligidan bizga qaragan|поле направлено из плоскости чертежа к нам|field points out of the page towards us
+Zarraga ta’sir qiluvchi Lorens kuchini toping. Javobni {#}⁻¹⁵ N hisobida son bilan yozing. e = {#}·{#}⁻¹⁹ C, {#} Mm/s = {#}⁶ m/s.|Найдите силу Лоренца, действующую на частицу. Запишите ответ числом в единицах {#}⁻¹⁵ Н. e = {#}·{#}⁻¹⁹ Кл, {#} Мм/с = {#}⁶ м/с.|Find the Lorentz force on the particle. Answer as a number in units of {#}⁻¹⁵ N. e = {#}·{#}⁻¹⁹ C, {#} Mm/s = {#}⁶ m/s.
+Tok manbalarini ketma-ket ulash|Последовательное соединение источников|Connecting sources in series
+Grafik: ish – zaryad|График: работа – заряд|Graph: work – charge
+Teskari qo‘yilganlari|Перевёрнутые элементы|Reversed cells
+Voltmetr ko‘rsatishi|Показание вольтметра|Voltmeter reading
+Shu zaryad bajargan ish|Работа этого заряда|Work done by this charge
+Bitta element: voltmetr {#} V ko‘rsatadi.|Один элемент: вольтметр показывает {#} В.|One cell: the voltmeter reads {#} V.
+teskari: {#}|перевёрнуто: {#}|reversed: {#}
+{#} V li elementlar|Элементы по {#} В|{#} V cells
+tok manbai|источник тока|current source
+kuchlanishni o‘lchaydi|измеряет напряжение|measures voltage
+Ulash simlari|Соединительные провода|Connecting wires
+zanjir yig‘ish uchun|для сборки цепи|to build the circuit
+O‘tkazgichlarni ketma-ket va parallel ulash|Последовательное и параллельное соединение проводников|Series and parallel connection of conductors
+Umumiy tok I|Общий ток I|Total current I
+R₂ kaliti uzilgan: tok faqat R₁ orqali o‘tadi.|Ключ R₂ разомкнут: ток идёт только через R₁.|Switch R₂ open: current flows only through R₁.
+Ikkita rezistor|Два резистора|Two resistors
+parallel tarmoqlar|параллельные ветви|parallel branches
+Uchta ampermetr|Три амперметра|Three ammeters
+uchta tokni o‘lchaydi|измеряют три тока|measure the three currents
+Manba {#} V|Источник {#} В|{#} V source
+zanjirni ta’minlaydi|питает цепь|powers the circuit
+tarmoqni uzadi|размыкает ветвь|opens the branch
+Nomi|Название|Name
+Ko‘rsatkich|Показатель|Measure
+Qiymat|Значение|Value
+Mavzular|Темы|Topics
+Mavzu|Тема|Topic
+Qadamlar|Шаги|Steps
+Taxminlar|Предположения|Predictions
+Test (eng yaxshi)|Тест (лучший)|Test (best)
+Tekshirilgan|Проверено|Checked
+Mustaqil|Самостоятельно|Unaided
+Yordam bilan|С помощью|With help
+O‘zim baholadim|Самооценка|Self-assessed
+qadamlar|шаги|steps
+taxminlar|предположения|predictions
+test, eng yaxshi|тест, лучший|test, best
+test, birinchi urinish|тест, первая попытка|test, first attempt
+tekshirilgan bandlar|проверенные пункты|items checked
+mustaqil yechilgan|решено самостоятельно|solved unaided
+yordam bilan yechilgan|решено с помощью|solved with help
+o‘zi baholagan|самооценка|self-assessed
+{#}D laboratoriya|{#}D-лаборатория|{#}D laboratory
+Ish|Работа|Lab
+Kuzatildi|Просмотрено|Watched
+Urinishlar|Попытки|Attempts
+Avtomatik ball|Автоматический балл|Automatic mark
+Xulosa|Вывод|Conclusion
+Oxirgi sana|Последняя дата|Last date
+avtomatik ball|автоматический балл|automatic mark
+urinishlar|попытки|attempts
+xulosa|вывод|conclusion
+yozilmagan|не записан|not written
+Zanjirning turli qismlarida tok kuchi va kuchlanishni o‘lchash|Измерение силы тока и напряжения на участках цепи|Measuring current and voltage in different parts of a circuit
+Lampochkaning quvvatini aniqlash|Определение мощности лампочки|Determining the power of a lamp
+avtomatik tekshirilgan band|автоматически проверенных пунктов|items checked automatically
+to‘g‘ri yechilgan|решено верно|solved correctly
+birinchi urinishda|с первой попытки|at first attempt
+yordamsiz to‘g‘ri|верно без помощи|correct without help
+mustaqil|самостоятельно|unaided
+yordamsiz yechilgan|решено без помощи|solved without help
+yordam bilan|с помощью|with help
+maslahat yoki yechim ochilgan|открыта подсказка или решение|a hint or solution was opened
+o‘zim baholagan|самооценка|self-assessed
+dastur tekshirmagan ochiq javoblar|открытые ответы, не проверенные программой|open answers not checked by the program
+reja qadami|шагов плана|plan steps
+ochib chiqilgan|открыто|opened
+Jami|Всего|Total
+birinchi urinishda to‘g‘ri|верно с первой попытки|correct at first attempt
+Avval kubning hajmini toping. Qirrasini lupadagi chizg‘ichdan o‘qing.|Сначала найдите объём куба. Ребро прочитайте по линейке в лупе.|First find the volume of the cube. Read the edge from the ruler in the magnifier.
+Nuqtaviy zaryad maydoni|Поле точечного заряда|Field of a point charge
+Grafik: E – masofa|График: E – расстояние|Graph: E – distance
+Zond masofasi r|Расстояние до зонда r|Probe distance r
+Muhit|Среда|Medium
+vakuum (ε = {#})|вакуум (ε = {#})|vacuum (ε = {#})
+suv (ε = {#})|вода (ε = {#})|water (ε = {#})
+vakuum, ε = {#}|вакуум, ε = {#}|vacuum, ε = {#}
+zaryaddan tashqariga|от заряда|away from the charge
+zaryadga tomon|к заряду|towards the charge
+Zond turgan nuqtadagi maydon kuchlanganligini hisoblang. k = {#}·{#}⁹ N·m²/C².|Рассчитайте напряжённость поля в точке зонда. k = {#}·{#}⁹ Н·м²/Кл².|Calculate the field strength at the probe. k = {#}·{#}⁹ N·m²/C².
+suv, ε = {#}|вода, ε = {#}|water, ε = {#}
+maydon yo‘q|поля нет|no field
+Aralash ulash|Смешанное соединение|Combined connection
+Parallel guruh R₂₃|Параллельная группа R₂₃|Parallel group R₂₃
+Guruhdagi kuchlanish|Напряжение на группе|Voltage across the group
+R₁ ketma-ket, R₂ va R₃ parallel|R₁ последовательно, R₂ и R₃ параллельно|R₁ in series, R₂ and R₃ in parallel
+Zanjirning umumiy qarshiligini toping: avval parallel guruhni almashtiring.|Найдите общее сопротивление цепи: сначала замените параллельную группу.|Find the total resistance: replace the parallel group first.
+Batareya va voltmetr|Батарея и вольтметр|Battery and voltmeter
+Voltmetr necha volt ko‘rsatadi? Har bir element {#} V, teskari qo‘yilgani qarshi ishlaydi.|Сколько вольт показывает вольтметр? Каждый элемент {#} В, перевёрнутый действует навстречу.|What does the voltmeter read? Each cell is {#} V; a reversed cell acts in opposition.
+Ampermetr qancha tok ko‘rsatadi? Javobni A yoki mA da yozing.|Какой ток показывает амперметр? Запишите ответ в А или мА.|What current does the ammeter read? Give your answer in A or mA.
+Quvvat va elektr hisoblagich|Мощность и электросчётчик|Power and electricity meter
+Grafik: energiya – vaqt, qiyalik P|График: энергия – время, наклон P|Graph: energy – time, slope P
+Asbob quvvati|Мощность прибора|Appliance power
+Ishlash vaqti|Время работы|Operating time
+soat|ч|h
+kW·soat|кВт·ч|kW·h
+To‘lov (shartli tarif)|Оплата (условный тариф)|Cost (assumed tariff)
+{#} V da tok kuchi|Сила тока при {#} В|Current at {#} V
+t, soat|t, ч|t, h
+W, kW·soat|W, кВт·ч|W, kW·h
+shartli tarif {#} so‘m/kW·soat|условный тариф {#} сум/кВт·ч|assumed tariff {#} soum/kW·h
+Asbob shu vaqtda necha kilovatt-soat energiya sarflaydi?|Сколько киловатт-часов энергии израсходует прибор за это время?|How many kilowatt-hours does the appliance use in this time?
+Tokning odamga ta’siri|Действие тока на человека|Effect of current on the human body
+Tana qarshiligi (teri holati)|Сопротивление тела (состояние кожи)|Body resistance (skin condition)
+sezilmaydi|не ощущается|not felt
+Tanadan o‘tadigan tok|Ток через тело|Current through the body
+Taxminiy ta’siri|Примерное действие|Approximate effect
+<b>Faqat hisob modeli.</b> Haqiqiy simga tegish, hatto past kuchlanishda ham, tajriba emas.|<b>Только расчётная модель.</b> Прикасаться к реальному проводу даже при низком напряжении — не опыт.|<b>Calculation model only.</b> Touching a real wire, even at low voltage, is not an experiment.
+hisob taxminiy|расчёт приблизительный|approximate calculation
+qo‘l simni qo‘yib yubora olmaydi|рука не может отпустить провод|the hand cannot let go of the wire
+Tanadan necha milliamper tok o‘tadi?|Сколько миллиампер пройдёт через тело?|How many milliamperes pass through the body?
+Uch vanna: bir xil zaryad|Три ванны: одинаковый заряд|Three cells: the same charge
+Grafik: massa – zaryad|График: масса – заряд|Graph: mass – charge
+Kumush (M = {#}, Z = {#})|Серебро (M = {#}, Z = {#})|Silver (M = {#}, Z = {#})
+Mis (M = {#}, Z = {#})|Медь (M = {#}, Z = {#})|Copper (M = {#}, Z = {#})
+Aluminiy (M = {#}, Z = {#})|Алюминий (M = {#}, Z = {#})|Aluminium (M = {#}, Z = {#})
+Kumush miqdori|Количество серебра|Amount of silver
+mol|моль|mol
+Mis miqdori|Количество меди|Amount of copper
+Aluminiy miqdori|Количество алюминия|Amount of aluminium
+ketma-ket ulangan|соединены последовательно|connected in series
+Mis vannasida necha gramm mis ajraladi? M = {#} g/mol, Z = {#}, F = {#} C/mol.|Сколько граммов меди выделится в ванне с медью? M = {#} г/моль, Z = {#}, F = {#} Кл/моль.|How many grams of copper are deposited in the copper cell? M = {#} g/mol, Z = {#}, F = {#} C/mol.
+Uchqunli razryad|Искровой разряд|Spark discharge
+Grafik: teshilish kuchlanishi – oraliq|График: напряжение пробоя – зазор|Graph: breakdown voltage – gap
+Teshilish kuchlanishi|Напряжение пробоя|Breakdown voltage
+uchqun yo‘q|искры нет|no spark
+quruq havo: {#} kV/mm|сухой воздух: {#} кВ/мм|dry air: {#} kV/mm
+Shu oraliqni teshish uchun taxminan necha kilovolt kerak? Quruq havo uchun {#} kV/mm.|Сколько примерно киловольт нужно для пробоя этого зазора? Для сухого воздуха {#} кВ/мм.|About how many kilovolts are needed to break down this gap? For dry air, {#} kV/mm.
+E = U/d; uchqun sharti E ≥ {#} kV/mm|E = U/d; условие искры E ≥ {#} кВ/мм|E = U/d; spark condition E ≥ {#} kV/mm
+Tokning magnit maydoni|Магнитное поле тока|Magnetic field of a current
+Grafik: induksiya – tok|График: индукция – ток|Graph: flux density – current
+O‘tkazgich shakli|Форма проводника|Conductor shape
+to‘g‘ri sim|прямой провод|straight wire
+g‘altak|катушка|coil
+Tok kuchi (ishorasi — yo‘nalishi)|Сила тока (знак — направление)|Current (sign = direction)
+Simgacha masofa|Расстояние до провода|Distance to the wire
+uzun to‘g‘ri sim|длинный прямой провод|long straight wire
+Kompas turgan joydagi induksiya|Индукция в месте компаса|Flux density at the compass
+Uzun to‘g‘ri simdan {#} cm uzoqda {#} A tok {#} μT maydon hosil qiladi. Maydon tokka to‘g‘ri, masofaga teskari proporsional. Shu holatda necha μT bo‘ladi?|На расстоянии {#} см от длинного прямого провода ток {#} А создаёт поле {#} мкТл. Поле прямо пропорционально току и обратно пропорционально расстоянию. Сколько мкТл в данном случае?|At {#} cm from a long straight wire a current of {#} A produces a field of {#} μT. The field is proportional to the current and inversely proportional to distance. How many μT is it here?
+g‘altak: {#} cm da {#} o‘ram|катушка: {#} витков на {#} см|coil: {#} turns over {#} cm
+to‘g‘ri sim: B ∝ I/r; g‘altak: B ∝ n·I|прямой провод: B ∝ I/r; катушка: B ∝ n·I|straight wire: B ∝ I/r; coil: B ∝ n·I
+G‘altak ichidagi induksiya|Индукция внутри катушки|Flux density inside the coil
+Elektromagnit va rele|Электромагнит и реле|Electromagnet and relay
+Elektromagnit kuchi N·I ko‘paytmaga bog‘liq. Shu holat uchun N·I ni hisoblang (faqat son).|Сила электромагнита зависит от произведения N·I. Рассчитайте N·I для данного состояния (только число).|An electromagnet’s strength depends on N·I. Calculate N·I for this state (number only).
+Kuch N·I ortishi bilan o‘sadi va asta to‘yinadi|Сила растёт с N·I и постепенно насыщается|The force grows with N·I and gradually saturates
+O‘tgan zaryad q|Прошедший заряд q|Charge passed q
+Ikki ampermetr zanjirning ikki joyida. Ikkalasi ham {#} A ko‘rsatadi.|Два амперметра стоят в двух местах цепи. Оба показывают {#} А.|Two ammeters are at two places in the circuit. Both read {#} A.
+Batareya|Батарея|Battery
+Ikkita ampermetr|Два амперметра|Two ammeters
+tokni ikki joyda o‘lchaydi|измеряют ток в двух местах|measure the current at two places
+Lampochka|Лампочка|Lamp
+iste’molchi|потребитель|load
+vaqtni o‘lchaydi|измеряет время|measures time
+Quvvat P = I·U|Мощность P = I·U|Power P = I·U
+Iste’molchi {#} Ω li rezistor bilan almashtirilgan. {#} V da tok {#} A, quvvat {#} W.|Потребитель заменён резистором {#} Ом. При {#} В ток {#} А, мощность {#} Вт.|The load is replaced by a {#} Ω resistor. At {#} V the current is {#} A and the power {#} W.
+Past kuchlanishli manba|Источник низкого напряжения|Low-voltage source
+xavfsiz ta’minlash|безопасное питание|safe supply
+iste’molchiga parallel ulanadi|включается параллельно потребителю|connected in parallel with the load
+Lampochka yoki rezistor|Лампочка или резистор|Lamp or resistor
+quvvati aniqlanadi|определяется его мощность|its power is determined
+Topildi: {#} ta topshiriq (jami {#})|Найдено заданий: {#} (всего {#})|Found: {#} tasks (total {#})
+Yoqilgan: choynak, mikroto‘lqinli pech, toster, dazmol, televizor.|Включены: чайник, микроволновка, тостер, утюг, телевизор.|On: kettle, microwave, toaster, iron, television.
+Yoqilgan: choynak, mikroto‘lqinli pech, toster.|Включены: чайник, микроволновка, тостер.|On: kettle, microwave, toaster.
+Yoqilgan: choynak, mikroto‘lqinli pech.|Включены: чайник, микроволновка.|On: kettle, microwave.
+Yoqilgan: choynak, mikroto‘lqinli pech, toster, dazmol.|Включены: чайник, микроволновка, тостер, утюг.|On: kettle, microwave, toaster, iron.
+q ∝ n; burchak ∝ |q|¦q ∝ n; угол ∝ |q|¦q ∝ n; angle ∝ |q|
+Dielektrik|Диэлектрик|Insulator
+Ampermetr|Амперметр|Ammeter
+Voltmetr|Вольтметр|Voltmeter
+Tokning ishi|Работа тока|Work done by the current
+x = s·sin D|x = s·sin D|x = s·sin D

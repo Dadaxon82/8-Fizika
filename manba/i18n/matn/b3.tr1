@@ -1,0 +1,388 @@
+1 работа тока|work of current
+2 Ток совершает работу|Current does work
+3 В приборах электрическая энергия превращается в тепло, движение, свет или звук. Количество превращённой энергии равно <i>работе тока</i>.|In appliances electrical energy turns into heat, motion, light or sound. The amount of energy converted equals the <i>work done by the current</i>.
+4 Превращения электрической энергии в потребителях.|Energy conversions in electrical loads.
+5 Формула|Formula
+6 Из {1} и {2} получается {3}. Во сколько раз увеличится ток, напряжение или время, во столько же раз увеличится и работа.|From {1} and {2} we get {3}. If the current, voltage or time becomes several times greater, the work becomes the same number of times greater.
+7 Какой вид удобнее?|Which form is convenient?
+8 При последовательном соединении одинаков ток: {1}. При параллельном одинаково напряжение: {2}. Только для нагревателя эти три вида всегда дают одинаковый результат.|In series the current is the same: {1}. In parallel the voltage is the same: {2}. Only for a heater do these three forms always give the same result.
+9 Израсходованную энергию измеряет <b>электросчётчик</b>. По закону сохранения энергии {1}.|The energy used is measured by an <b>electricity meter</b>. By the law of conservation of energy {1}.
+10 Через нагреватель, включённый в сеть 220 В, идёт ток 4 А. Сколько электроэнергии он израсходует за 15 минут?|A heater connected to 220 V draws a current of 4 A. How much electrical energy does it use in 15 minutes?
+11 792 кДж. Этой энергии хватит, чтобы нагреть примерно 2,3 литра воды от 20 °C до кипения.|792 kJ. This energy is enough to heat about 2.3 litres of water from 20 °C to boiling.
+12 Какую формулу выбрать? У последовательно соединённых потребителей одинаков <i>I</i>, поэтому удобна {1}. При параллельном соединении одинаково <i>U</i>, поэтому удобна {2}.|Which formula should we choose? Loads in series have the same <i>I</i>, so {1} is convenient. In parallel <i>U</i> is the same, so {2} is convenient.
+13 Ток и напряжение постоянны; столбик энергии в корневом масштабе.|Current and voltage are constant; the energy bar uses a square-root scale.
+14 220 В, 4 А, 15 минут. Сколько килоджоулей составляет работа?|220 V, 4 A, 15 minutes. How many kilojoules is the work?
+15 12 В, 0,5 А, 100 с. Какова работа?|12 V, 0.5 A, 100 s. What is the work?
+16 За сколько секунд при 24 В и 2 А совершается работа 5760 Дж?|How many seconds does it take to do 5760 J of work at 24 V and 2 A?
+17 Погрешности трёх измерений (I, U, t) складываются в относительной погрешности работы.|The errors of the three measurements (I, U, t) add up in the relative error of the work.
+18 Погрешность I 2%, U 1%, t 1%. Какова наибольшая относительная погрешность работы в процентах?|The error in I is 2%, in U 1%, in t 1%. What is the largest relative error in the work, in percent?
+19 Время не переведено в секунды: {1}. Ошибка в 60 раз.|The time was not converted to seconds: {1}. The error is a factor of 60.
+20 Прибор уничтожает энергию|An appliance destroys energy
+21 Энергия переходит в другой вид, её общее количество сохраняется.|Energy changes form; the total amount is conserved.
+22 Работа тока превращается только в тепло|The work of current turns only into heat
+23 В двигателе большая часть превращается в движение, в аккумуляторе – в химическую энергию.|In a motor most becomes motion; in a rechargeable battery it becomes chemical energy.
+24 3 А, 12 В, 10 с. Какова работа?|3 A, 12 V, 10 s. What is the work?
+25 Чему равен 1 Дж?|What is 1 J equal to?
+26 И ток, и время увеличили в 2 раза. Работа?|Both the current and the time were made 2 times greater. The work?
+27 увеличилась в 8 раз|8 times greater
+28 По какой формуле удобно сравнивать параллельно включённые нагреватели?|Which formula is convenient for comparing heaters in parallel?
+29 У них одинаково <i>U</i>.|They have the same <i>U</i>.
+30 Через спираль 10 Ом 1 минуту шёл ток 2 А. Работа?|A current of 2 A flowed through a 10 Ω coil for 1 minute. The work?
+31 Во что превращается полезная часть электроэнергии в вентиляторе?|What does the useful part of the electrical energy become in a fan?
+32 в тепло|heat
+33 в движение|motion
+34 в химическую энергию|chemical energy
+35 в свет|light
+36 А нагрев – бесполезная часть.|Heating is the wasted part.
+37 Сколько килоджоулей в 0,45 МДж?|How many kilojoules is 0.45 MJ?
+38 Батарейка 1,5 В. Какой заряд должен пройти для работы 90 Дж?|A cell is 1.5 V. How much charge must pass for 90 J of work?
+39 Единица работы?|The unit of work?
+40 Джоуль (Дж).|The joule (J).
+41 Какой прибор измеряет расход энергии?|Which device measures energy use?
+42 Электросчётчик.|An electricity meter.
+43 В каких единицах подставляют время?|In what unit is time substituted?
+44 В секундах.|In seconds.
+45 Через лампочку, подключённую к аккумулятору 12 В, идёт ток 0,5 А. Какую работу совершит ток за 10 минут?|A bulb connected to a 12 V battery draws 0.5 A. How much work does the current do in 10 minutes?
+46 На резистор 100 Ом подали 20 В. Сколько энергии израсходуется за 5 минут?|20 V is applied to a 100 Ω resistor. How much energy is used in 5 minutes?
+47 Во сколько раз возрастёт работа за то же время, если при неизменном сопротивлении сила тока увеличится в 2 раза?|How many times greater is the work in the same time if the current is 2 times greater at constant resistance?
+48 В какой вид в основном превращается электроэнергия в этих приборах и какой вид уходит «впустую»: <i>телевизор, фен, холодильник, стиральная машина</i>?|What does electrical energy mainly become in these appliances, and which form is “wasted”: <i>TV, hairdryer, refrigerator, washing machine</i>?
+49 Телевизор: свет и звук, впустую – тепло. Фен: тепло и механическая, впустую – звук. Холодильник: механическая энергия компрессора, впустую – тепло двигателя. Стиральная машина: механическая и нагрев воды, впустую – звук и тепло двигателя.|TV: light and sound, wasted heat. Hairdryer: heat and mechanical, wasted sound. Refrigerator: mechanical energy of the compressor, wasted motor heat. Washing machine: mechanical and water heating, wasted sound and motor heat.
+50 Единицей какой величины является киловатт-час?|The kilowatt-hour is a unit of which quantity?
+51 Запишите превращения энергии.|Write down the energy conversions.
+52 Превращения энергии|Energy conversions
+53 Устройство|Device
+54 Получаемая энергия|Energy received
+55 Полезная энергия|Useful energy
+56 Энергия «впустую»|“Wasted” energy
+57 вентилятор|fan
+58 электрическая|electrical
+59 тепло, звук|heat, sound
+60 светодиодная лампа|LED lamp
+61 электрочайник|electric kettle
+62 телефон во время зарядки|phone while charging
+63 светодиод: полезная энергия|LED: useful energy
+64 чайник: полезная энергия|kettle: useful energy
+65 телефон при зарядке: полезная энергия|phone charging: useful energy
+67 Светодиод: электрическая, свет, тепло. Чайник: электрическая, тепло, переданное воде, тепло, ушедшее в воздух и посуду. Телефон: электрическая, химическая, тепло.|LED: electrical, light, heat. Kettle: electrical, heat given to the water, heat lost to the air and the kettle. Phone: electrical, chemical, heat.
+68 Через игрушку, подключённую к батарее 6 В, идёт ток 0,4 А. Какую работу совершит ток за 5 минут?|A toy connected to a 6 V battery draws 0.4 A. How much work does the current do in 5 minutes?
+69 Водонагреватель сопротивлением 55 Ом работал в сети 220 В 10 минут.|A water heater of resistance 55 Ω worked on 220 V for 10 minutes.
+70 Какую формулу вы выберете? Почему?|Which formula will you choose? Why?
+71 {1}: известны <i>U</i>, <i>R</i> и <i>t</i>.|{1}: <i>U</i>, <i>R</i> and <i>t</i> are known.
+72 Найдите израсходованную энергию в мегаджоулях.|Find the energy used in megajoules.
+73 Есть два нагревателя: 20 Ом и 40 Ом. Какой израсходует больше энергии за одинаковое время и во сколько раз?|There are two heaters, 20 Ω and 40 Ω. Which uses more energy in the same time, and how many times more?
+74 При последовательном соединении:|In series:
+75 <i>I</i> одинаков: 40 Ом, в 2 раза больше.|<i>I</i> is the same: the 40 Ω one, 2 times more.
+76 При параллельном включении в одну сеть:|In parallel on the same supply:
+77 <i>U</i> одинаково: 20 Ом, в 2 раза больше.|<i>U</i> is the same: the 20 Ω one, 2 times more.
+78 На автомобильном аккумуляторе написано «12 В, 60 А·ч».|A car battery is marked “12 V, 60 A·h”.
+79 Сколько в нём энергии? Дайте ответ в мегаджоулях.|How much energy does it hold? Give the answer in megajoules.
+80 Водитель забыл выключить фары, потребляющие 5 А. За сколько часов разрядится полностью заряженный аккумулятор?|The driver forgot to turn off lights that draw 5 A. In how many hours will a fully charged battery run down?
+81 Пусть для запуска двигателя в аккумуляторе должна остаться хотя бы половина заряда. Водитель вернулся через 8 часов. Заведётся ли машина?|Suppose at least half the charge must remain to start the engine. The driver returned after 8 hours. Will the car start?
+82 За 8 часов израсходовано 40 А·ч, осталось 20 А·ч. Это меньше половины (30), не заведётся.|In 8 hours 40 A·h was used and 20 A·h is left. This is less than half (30), so it will not start.
+83 Как изменится результат, если увеличить время t?|How does the result change if the time t increases?
+84 Брат включил старую лампу 60 Вт «всего на час». На какую высоту эта энергия подняла бы груз 1 кг?|Your brother turned on an old 60 W lamp “for just an hour”. How high could this energy lift a 1 kg load?
+85 20 Ом|the 20 Ω one
+86 40 Ом|the 40 Ω one
+87 заведётся|it will start
+88 не заведётся|it will not start
+89 изобразите превращения энергии на диаграмме|show energy conversions in a diagram
+90 вычислите работу тока по трём формулам|calculate the work of a current with three formulas
+91 оцените запас энергии аккумулятора|estimate the energy stored in a battery
+92 {1}. Из {2} получаем {3}, то есть 21,6 км! Значит, и час света – это много энергии, и выключать ненужную лампу имеет смысл.|{1}. From {2} we get {3}, that is 21.6 km! So even one hour of light is a lot of energy, and switching off an unneeded lamp makes sense.
+93 Последовательно соединённые потребители удобно сравнивать по {1}, параллельные – по {2}: в формуле стоит величина, которая одинакова.|For loads in series {1} is convenient, for loads in parallel {2}: the formula contains the quantity that is the same.
+94 Вычисляю работу тока по формуле {1}|I can calculate the work of a current with {1}
+95 Перевожу джоули в килоджоули и мегаджоули|I can convert joules to kilojoules and megajoules
+96 Выбираю подходящую к условию формулу работы|I can choose the work formula that fits the problem
+97 мощность и электросчётчик|power and the electricity meter
+98 <b>Мощность</b> показывает, как быстро совершается работа: {1}. 1 Вт = 1 Дж/с.|<b>Power</b> shows how fast work is done: {1}. 1 W = 1 J/s.
+99 Читаем маркировку|Reading the label
+100 Надпись «220 В, 2000 Вт» означает, что при подключении к 220 В мощность равна 2000 Вт. По ней находят ток ({1}) и сопротивление ({2}).|The label “220 V, 2000 W” means that on 220 V the power is 2000 W. From it we find the current ({1}) and the resistance ({2}).
+101 Домашний расход измеряют в кВт·ч: {1}. Это единица <i>энергии</i>: расход прибора мощностью 1 кВт за 1 час.|Home use is measured in kW·h: {1}. This is a unit of <i>energy</i>: what a 1 kW appliance uses in 1 hour.
+102 Оплата|The bill
+103 Из показания на конец месяца вычитают показание на начало и умножают на цену 1 кВт·ч.|Subtract the reading at the start of the month from the reading at the end and multiply by the price of 1 kW·h.
+104 Мощность некоторых приборов (приближённо)|Power of some appliances (approximate)
+105 стиральная маш.|washing machine
+106 зарядное устройство телефона|phone charger
+107 телевизор|TV
+108 кондиционер|air conditioner
+109 холодильник|refrigerator
+110 чайник|kettle
+111 Вернёмся к вопросу в начале главы. Чайник 2 кВт работал 10 минут, светодиодная лампа 8 Вт – 10 часов. Что израсходовало больше энергии?|Back to the question at the start of the chapter. A 2 kW kettle worked for 10 minutes and an 8 W LED lamp for 10 hours. Which used more energy?
+112 Дано: {1}, {2} ч; {3}, {4} ч.|Given: {1}, {2} h; {3}, {4} h.
+113 чайник израсходовал примерно в 4 раза больше. Даже короткая работа мощного прибора – заметный расход.|the kettle used about 4 times more. Even a short run of a powerful appliance is a noticeable use of energy.
+114 Две лампы накаливания с надписями «220 В, 40 Вт» и «220 В, 100 Вт» <i>последовательно</i> включили в сеть 220 В. Какая горит ярче? Сопротивление ламп считайте постоянным.|Two filament lamps marked “220 V, 40 W” and “220 V, 100 W” are connected in <i>series</i> to 220 V. Which glows brighter? Take the lamp resistances as constant.
+115 По надписям находим сопротивления: {1}.|From the labels we find the resistances: {1}.
+116 При последовательном соединении ток одинаков:|In series the current is the same:
+117 ярче горит лампа 40 Вт! При последовательном соединении на лампу с большим сопротивлением приходится большее напряжение. При параллельном ярче была бы лампа 100 Вт.|the 40 W lamp is brighter! In series the lamp with the greater resistance gets more voltage. In parallel the 100 W lamp would be brighter.
+118 Киловатт и киловатт-час – не одно и то же! Киловатт – единица <i>мощности</i>, показывает, как быстро прибор расходует энергию. Киловатт-час – единица <i>энергии</i>, показывает, сколько израсходовано всего.|A kilowatt and a kilowatt-hour are not the same! The kilowatt is a unit of <i>power</i>: how fast an appliance uses energy. The kilowatt-hour is a unit of <i>energy</i>: how much is used in total.
+119 Мощность постоянна; тариф условный.|Power is constant; the tariff is notional.
+120 Утюг 1,5 кВт работал 2 часа. Сколько кВт·ч энергии?|A 1.5 kW iron worked for 2 hours. How many kW·h of energy?
+121 Светодиодная лампа 8 Вт горела 10 часов. Сколько кВт·ч энергии?|An 8 W LED lamp was on for 10 hours. How many kW·h of energy?
+122 Показание счётчика выросло с 2315 до 2467. При цене 600 сум/кВт·ч сколько сумов составит оплата?|The meter went from 2315 to 2467. At 600 soums/kW·h, how many soums is the bill?
+123 {1} сумов.|{1} soums.
+124 Мощность находят умножением: относительные погрешности тока и напряжения складываются. На результат влияет и колебание напряжения сети.|Power is found by multiplication: the relative errors of current and voltage add up. Changes in the mains voltage also affect the result.
+125 Погрешность I 2,5%, U 1,5%. Какова погрешность мощности в процентах?|The error in I is 2.5% and in U 1.5%. What is the error in power, in percent?
+126 Чайник расходует 2 кВт/ч энергии.|A kettle uses 2 kW/h of energy.
+127 Правильно: <i>мощность</i> чайника 2 кВт, за час он расходует 2 кВт·ч энергии. «кВт/ч» здесь не имеет смысла.|Correct: the <i>power</i> of the kettle is 2 kW, and in one hour it uses 2 kW·h of energy. “kW/h” has no meaning here.
+128 кВт и кВт·ч – одно и то же|kW and kW·h are the same
+129 кВт – единица мощности, кВт·ч – энергии.|kW is a unit of power, kW·h of energy.
+130 Даже при падении напряжения мощность остаётся такой, как на надписи|Even if the voltage drops, the power stays as on the label
+131 {1}: если напряжение уменьшится в 2 раза, мощность нагревателя уменьшится примерно в 4 раза.|{1}: if the voltage is 2 times smaller, the heater power is about 4 times smaller.
+132 И при последовательном соединении ярче лампа большей мощности|In series too, the lamp of higher power is brighter
+133 При последовательном соединении ярче лампа с большим сопротивлением, то есть с меньшей указанной мощностью.|In series the lamp with the greater resistance, that is the lower rated power, is brighter.
+134 220 В, 5 А. Мощность?|220 V, 5 A. Power?
+135 Сколько джоулей в 1 кВт·ч?|How many joules is 1 kW·h?
+136 Сопротивление лампы «220 В, 100 Вт»?|The resistance of a “220 V, 100 W” lamp?
+137 Телевизор 50 Вт работает 4 часа в день. Сколько за 30 дней?|A 50 W TV works 4 hours a day. How much in 30 days?
+138 Какая единица не является единицей мощности?|Which is not a unit of power?
+139 кВт·ч – единица энергии.|kW·h is a unit of energy.
+140 Какой ток идёт через чайник 2,2 кВт при 220 В?|What current does a 2.2 kW kettle draw at 220 V?
+141 На нагреватель подали в 2 раза меньшее напряжение (R не меняется). Мощность?|A heater was given 2 times less voltage (R is constant). The power?
+142 Что расходует больше энергии?|Which uses more energy?
+143 чайник 2 кВт, 10 минут|2 kW kettle, 10 minutes
+144 оба одинаково|both the same
+145 лампочка 8 Вт, 10 часов|8 W lamp, 10 hours
+146 зарядное устройство 20 Вт, 5 часов|20 W charger, 5 hours
+147 0,33; 0,08 и 0,1 кВт·ч.|0.33; 0.08 and 0.1 kW·h.
+148 Формула мощности?|The formula for power?
+149 Что измеряет счётчик?|What does the meter measure?
+150 Энергию, в кВт·ч.|Energy, in kW·h.
+151 Сколько мегаджоулей в 1 кВт·ч?|How many megajoules is 1 kW·h?
+152 Через фен, включённый в сеть 220 В, идёт ток 5 А. Найдите его мощность.|A hairdryer connected to 220 V draws 5 A. Find its power.
+153 Вычислите силу тока и сопротивление утюга с надписью «220 В, 1100 Вт».|Calculate the current and resistance of an iron marked “220 V, 1100 W”.
+154 Телевизор мощностью 150 Вт работает по 4 часа в день. Сколько кВт·ч он израсходует за 30 дней?|A 150 W TV works 4 hours a day. How many kW·h does it use in 30 days?
+155 Счётчик в начале месяца показывал 5120, в конце – 5305. Найдите месячный расход. Узнайте действующую у вас цену и вычислите оплату.|A meter showed 5120 at the start of the month and 5305 at the end. Find the monthly use. Find out the current price in your home and calculate the bill.
+156 185 кВт·ч. Оплата = 185 × действующая цена (если тариф ступенчатый, учитывают порог).|185 kW·h. Bill = 185 × current price (if the tariff has steps, take the threshold into account).
+157 Потребители 60 Ом и 90 Ом соединены параллельно. Мощность первого 45 Вт. А второго?|Loads of 60 Ω and 90 Ω are in parallel. The power of the first is 45 W. What about the second?
+158 30 Вт: при параллельном соединении мощность обратно пропорциональна сопротивлению.|30 W: in parallel, power is inversely proportional to resistance.
+159 Потребители 60 Ом и 90 Ом соединены последовательно. Мощность первого 40 Вт. А второго?|Loads of 60 Ω and 90 Ω are in series. The power of the first is 40 W. What about the second?
+160 60 Вт: при последовательном соединении прямо пропорциональна.|60 W: in series it is directly proportional.
+161 На электрочайнике написано «220 В, 1760 Вт».|An electric kettle is marked “220 V, 1760 W”.
+162 Вычислите силу тока в нём.|Calculate the current in it.
+163 Найдите сопротивление его спирали.|Find the resistance of its coil.
+164 Если он нагревает 1 литр воды от 20 °C до 100 °C за 4 минуты, каков КПД? Удельная теплоёмкость воды 4200 Дж/(кг·°C).|If it heats 1 litre of water from 20 °C to 100 °C in 4 minutes, what is its efficiency? The specific heat capacity of water is 4200 J/(kg·°C).
+165 Семья Зафара заменила шесть ламп накаливания по 60 Вт на светодиодные по 8 Вт. Лампы горят 5 часов в день.|Zafar’s family replaced six 60 W filament lamps with 8 W LED ones. The lamps are on 5 hours a day.
+166 Сколько энергии экономится за день? Дайте ответ в кВт·ч.|How much energy is saved in a day? Give the answer in kW·h.
+167 Найдите экономию за 30 дней.|Find the saving in 30 days.
+168 Объясните через КПД, почему светодиод экономичнее.|Explain in terms of efficiency why an LED is more economical.
+169 Светодиод превращает в свет большую часть энергии (30–50%, лампа накаливания – около 5%), поэтому для той же яркости нужна меньшая мощность.|An LED turns a larger share of energy into light (30–50%, against about 5% for a filament lamp), so less power is needed for the same brightness.
+170 Утюг 1000 Вт работал 30 минут. Сколько энергии израсходовано?|A 1000 W iron worked for 30 minutes. How much energy was used?
+171 Заполните таблицу по данным на этикетках приборов.|Complete the table using the data on the appliance labels.
+172 Приборы на 220 В|220 V appliances
+173 кофеварка|coffee maker
+174 холодильник, P|refrigerator, P
+175 холодильник, R|refrigerator, R
+176 кофеварка, P|coffee maker, P
+177 кофеварка, I|coffee maker, I
+178 утюг, I, утюг, R, холодильник, P, холодильник, R, кофеварка, P, кофеварка, I|iron, I, iron, R, refrigerator, P, refrigerator, R, coffee maker, P, coffee maker, I
+179 Утюг: 10 А, 22 Ом. Холодильник: 110 Вт, 440 Ом. Кофеварка: 4 А, 880 Вт.|Iron: 10 A, 22 Ω. Refrigerator: 110 W, 440 Ω. Coffee maker: 4 A, 880 W.
+180 На рис. 3.1 показана мощность, потребляемая квартирой в течение дня.|Fig. 3.1 shows the power used by a home during a day.
+181 Изменение мощности в квартире|Change of power in a home
+182 В какое время мощность наибольшая? Какие приборы могли работать в это время?|When is the power greatest? Which appliances might have been working then?
+183 В 6:00–8:00, 2 кВт: нагревательные приборы – чайник, утюг, фен.|At 6:00–8:00, 2 kW: heating appliances such as a kettle, iron and hairdryer.
+184 Найдите суточный расход энергии в кВт·ч. (Подсказка: вычислите {1} для каждого промежутка.)|Find the daily energy use in kW·h. (Hint: calculate {1} for each interval.)
+185 Пусть тариф 600 сумов за 1 кВт·ч (условное значение). Какова оплата за 30 дней?|Let the tariff be 600 soums per 1 kW·h (a notional value). What is the bill for 30 days?
+186 1 кВт·ч; 600 сумов|1 kW·h; 600 soums
+187 {1} сумов. Ученик может пересчитать по действующему тарифу.|{1} soums. Students may recalculate with the current tariff.
+188 В селе вечером напряжение упало с 220 В до 176 В. Какой станет мощность нагревателя 1000 Вт, если его сопротивление не меняется?|In a village the voltage fell from 220 V to 176 V in the evening. What does the power of a 1000 W heater become if its resistance does not change?
+189 {1} пропорциональна квадрату напряжения: {2}; 640 Вт.|{1} is proportional to the square of the voltage: {2}; 640 W.
+190 Выгодно ли заменить лампу накаливания 60 Вт на светодиодную 8 Вт? Лампа горит 5 часов в день, цена светодиодной 20 000 сумов, тариф 600 сумов (условные значения).|Is it worth replacing a 60 W filament lamp with an 8 W LED? The lamp is on 5 hours a day, the LED costs 20 000 soums, the tariff is 600 soums (notional values).
+191 Сколько энергии и денег экономится за день?|How much energy and money is saved in a day?
+192 60 Вт; 8 Вт; 5 часов; 20 000 сумов; 600 сумов|60 W; 8 W; 5 hours; 20 000 soums; 600 soums
+193 {1} кВт·ч, 156 сумов.|{1} kW·h, 156 soums.
+194 Через сколько дней светодиодная лампа окупится?|In how many days does the LED pay for itself?
+195 дней|days
+196 {1} дней.|{1} days.
+197 Что здесь не учтено? Запишите два фактора.|What was not taken into account here? Write two factors.
+198 Цена самой лампы накаливания и её быстрое перегорание, изменение тарифа, польза тепла лампы зимой и другие факторы.|The price of the filament lamp itself and its short life, tariff changes, the benefit of lamp heat in winter and similar factors.
+199 На этикетке холодильника 150 Вт, но по счётчику за сутки он израсходовал всего 1,2 кВт·ч.|A refrigerator label says 150 W, but the meter shows it used only 1.2 kW·h in a day.
+200 Сколько он израсходовал бы при непрерывной работе?|How much would it use if it ran non-stop?
+201 Какую часть суток холодильник работал? Почему он работает не всё время?|For what part of the day did it run? Why does it not run all the time?
+202 {1}, то есть 8 часов. Когда внутри достаточно холодно, терморегулятор выключает двигатель, при потеплении включает.|{1}, that is 8 hours. When it is cold enough inside, the thermostat turns the motor off; when it warms up, it turns it on.
+203 Как изменится результат, если увеличить мощность прибора?|How does the result change if the appliance power increases?
+204 В семье 5 ламп по 60 Вт горят 5 часов в день. Сколько сэкономит замена на светодиодные 8 Вт? Лампочка условно стоит 20 000 сумов.|A family has 5 lamps of 60 W on for 5 hours a day. How much is saved by changing to 8 W LEDs? Each lamp costs a notional 20 000 soums.
+205 12,5 сума|12.5 soums
+206 12,5 сума|12.5 soums
+207 12,5 дня|12.5 days
+208 найдёте силу тока и сопротивление по надписи на приборе|find current and resistance from an appliance label
+209 вычислите суточный расход по графику мощности|calculate daily use from a power graph
+210 составите расчёт экономии энергии|work out energy savings
+211 За день \(5\cdot 52\cdot 5 = 1300\ \text{Вт·ч} = 1{,}3\) кВт·ч, за 30 дней 39 кВт·ч, по 600 сумов – 23 400 сумов. Расход 100 000 сумов окупится примерно за 4,3 месяца.|Per day \(5\cdot 52\cdot 5 = 1300\ \text{W·h} = 1{.}3\) kW·h, in 30 days 39 kW·h, at 600 soums 23 400 soums. The cost of 100 000 soums is recovered in about 4.3 months.
+212 Чтобы найти энергию в кВт·ч, подставляйте мощность в <i>киловаттах</i>, а время в <i>часах</i>. 15 минут = 0,25 часа.|To find energy in kW·h, put power in <i>kilowatts</i> and time in <i>hours</i>. 15 minutes = 0.25 hour.
+213 Вычисляю мощность по {1}|I can calculate power with {1}
+214 Объясняю разницу между кВт и кВт·ч|I can explain the difference between kW and kW·h
+215 Вычисляю месячный расход и оплату|I can calculate monthly use and the bill
+216 Почему нагревается?|Why does it heat up?
+217 Электроны сталкиваются с ионами решётки и отдают энергию. Ионы колеблются сильнее, и проводник нагревается. Где сопротивление больше, выделяется больше тепла.|Electrons hit the lattice ions and give up energy. The ions vibrate more strongly and the conductor heats up. More heat is released where the resistance is greater.
+218 Выделившееся тепло пропорционально квадрату силы тока, сопротивлению и времени. При увеличении тока в 3 раза тепло возрастает в 9 раз.|The heat released is proportional to the square of the current, to the resistance and to the time. If the current is 3 times greater, the heat is 9 times greater.
+219 Линия передачи|Transmission line
+220 Если передавать ту же мощность при высоком напряжении, ток будет мал и в проводах теряется мало энергии.|If the same power is sent at high voltage, the current is small and little energy is lost in the wires.
+221 В каждом приборе часть энергии уходит впустую. <b>Коэффициент полезного действия</b> – отношение полезной работы к полной; он никогда не превышает 100%.|In every appliance some energy is wasted. <b>Efficiency</b> is the ratio of useful work to total work; it never exceeds 100%.
+222 Примерный КПД|Approximate efficiency
+223 Потребитель|Load
+224 лампа накаливания (свет)|filament lamp (light)
+225 светодиодная лампа (свет)|LED lamp (light)
+226 электродвигатель|electric motor
+227 <i>Q</i> – количество теплоты (Дж), <i>I</i> – сила тока (А), <i>R</i> – сопротивление (Ом), <i>t</i> – время (с).|<i>Q</i> – heat (J), <i>I</i> – current (A), <i>R</i> – resistance (Ω), <i>t</i> – time (s).
+228 {1} – полезная работа, {2} – полная работа тока.|{1} – useful work, {2} – total work of the current.
+229 Через спираль сопротивлением 30 Ом идёт ток 6 А. Сколько тепла выделится за 20 минут?|A current of 6 A flows through a 30 Ω coil. How much heat is released in 20 minutes?
+230 примерно 1,3 МДж.|about 1.3 MJ.
+231 Двигатель лифта при 220 В потребляет ток 10 А и поднимает кабину 400 кг на 9 м за 20 с. Найдите КПД. {1}.|A lift motor draws 10 A at 220 V and raises a 400 kg cabin 9 m in 20 s. Find the efficiency. {1}.
+232 82%. Остальные 18% энергии уходят в основном на трение и нагрев проводов.|82%. The remaining 18% of the energy goes mainly to friction and heating of the wires.
+233 Q = I²·R·t|Q = I²·R·t
+234 Считается, что сопротивление спирали не зависит от температуры; цвет показан качественно.|The coil resistance is taken as independent of temperature; the colour is only qualitative.
+235 При 2 А за 1 минуту выделилось 2,4 кДж. Сколько килоджоулей выделится при 6 А?|At 2 A, 2.4 kJ was released in 1 minute. How many kilojoules are released at 6 A?
+236 Ток в 3 раза больше, тепло в 9 раз: {1}.|The current is 3 times greater, the heat 9 times: {1}.
+237 30 Ом, 6 А, 20 минут. Сколько мегаджоулей тепла?|30 Ω, 6 A, 20 minutes. How many megajoules of heat?
+238 Лифт получил 44 000 Дж и совершил полезную работу 36 000 Дж. Каков КПД в процентах?|A lift took 44 000 J and did 36 000 J of useful work. What is the efficiency in percent?
+239 Ток входит в квадрате, поэтому погрешность тока 2% даёт погрешность тепла 4%.|The current is squared, so a 2% error in it gives a 4% error in the heat.
+240 Погрешность I 2%, R 3%, t 1%. Какова погрешность тепла в процентах?|The error in I is 2%, R 3%, t 1%. What is the error in heat, in percent?
+241 Если увеличить ток в 5 раз, за 1 минуту выделится в 5 раз больше тепла.|If the current is 5 times greater, 5 times more heat is released in 1 minute.
+242 В 25 раз больше, так как ток стоит в квадрате: {1}.|25 times more, because the current is squared: {1}.
+243 Тепло выделяется только в нагревателе|Heat is released only in a heater
+244 Нагревается любой проводник, имеющий сопротивление, и провода тоже.|Any conductor with resistance heats up, including the wires.
+245 Бесполезная энергия исчезает|Wasted energy disappears
+246 Она нагревает окружающую среду, общая энергия сохраняется.|It warms the surroundings; the total energy is conserved.
+247 В {1} сначала умножают, потом возводят в квадрат|In {1} we multiply first, then square
+248 В квадрат возводится только <i>I</i>.|Only <i>I</i> is squared.
+249 3 А, 20 Ом, 10 с. Количество теплоты?|3 A, 20 Ω, 10 s. Heat?
+250 Ток уменьшился в 2 раза, время увеличилось в 4 раза. Количество теплоты?|The current is 2 times smaller and the time 4 times longer. The heat?
+251 Почему энергию передают при высоком напряжении?|Why is energy transmitted at high voltage?
+252 провода дешевле|the wires are cheaper
+253 сопротивление становится нулевым|the resistance becomes zero
+254 ток мал, и провода меньше нагреваются|the current is small and the wires heat up less
+255 электроны доходят быстрее|the electrons arrive faster
+256 КПД светодиода 40%, потребление 10 Вт. Мощность света?|An LED is 40% efficient and uses 10 W. What is the light power?
+257 Дома (параллельно) два нагревателя: 40 Ом и 80 Ом. Какой греет сильнее?|Two heaters at home (in parallel): 40 Ω and 80 Ω. Which heats more?
+258 ни один|neither
+259 Двигатель из 500 Дж совершил 450 Дж полезной работы. КПД?|A motor did 450 J of useful work from 500 J. Efficiency?
+260 Почему нагревается розетка с плохим контактом?|Why does a socket with a loose contact heat up?
+261 нет напряжения|there is no voltage
+262 сопротивление в месте контакта велико|the resistance at the contact is high
+263 она металлическая|it is metal
+264 ток равен нулю|the current is zero
+265 В этом месте {1} велико.|{1} is large at this place.
+266 Каков график <i>Q–t</i> (I, R постоянны)?|What does the <i>Q–t</i> graph look like (I, R constant)?
+267 парабола|a parabola
+268 прямая, проходящая через начало|a straight line through the origin
+269 Тепло пропорционально времени.|Heat is proportional to time.
+270 Если ток уменьшить в 10 раз, как изменится тепло в проводе?|If the current is 10 times smaller, what happens to the heat in the wire?
+271 Наибольшее значение КПД?|The largest value of efficiency?
+272 Меньше 100%, на деле этого предела не достичь.|Less than 100%; in practice this limit cannot be reached.
+273 Какой провод нагревается сильнее (ток одинаков)?|Which wire heats up more (same current)?
+274 С большим сопротивлением.|The one with the greater resistance.
+275 Через нагреватель сопротивлением 25 Ом идёт ток 8 А. Сколько тепла выделится за 5 минут?|A current of 8 A flows through a 25 Ω heater. How much heat is released in 5 minutes?
+276 Какой ток должен идти через спираль 10 Ом, чтобы за 1 минуту выделилось 15 кДж тепла?|What current must flow through a 10 Ω coil to release 15 kJ of heat in 1 minute?
+277 Медный и железный провода одинаковой длины и сечения соединили последовательно. Какой нагреется сильнее? А при параллельном соединении?|Copper and iron wires of the same length and cross-section are in series. Which heats up more? And in parallel?
+278 При последовательном – железный (сопротивление больше, ток одинаков). При параллельном – медный (напряжение одинаково, сопротивление меньше).|In series the iron one (greater resistance, same current). In parallel the copper one (same voltage, smaller resistance).
+279 КПД двигателя мощностью 300 Вт равен 80%. Какую полезную работу он совершит за 1 минуту?|A 300 W motor is 80% efficient. How much useful work does it do in 1 minute?
+280 Чайник 2 кВт нагрел 1,5 литра воды от 20 °C до 100 °C за 5 минут. Удельная теплоёмкость воды 4200 Дж/(кг·°C). Найдите КПД чайника.|A 2 kW kettle heated 1.5 litres of water from 20 °C to 100 °C in 5 minutes. The specific heat capacity of water is 4200 J/(kg·°C). Find the efficiency of the kettle.
+281 Сила тока в резисторе уменьшилась в 2 раза. Как изменится тепло, выделяемое за одинаковое время?|The current in a resistor became 2 times smaller. How does the heat released in the same time change?
+282 Два нагревателя 20 Ом и 40 Ом включены в сеть параллельно. Какой даёт больше тепла?|Two heaters, 20 Ω and 40 Ω, are connected in parallel to the mains. Which gives more heat?
+283 20 Ом, в 2 раза больше|the 20 Ω one, 2 times more
+284 40 Ом, в 2 раза больше|the 40 Ω one, 2 times more
+285 20 Ом, в 4 раза больше|the 20 Ω one, 4 times more
+286 Сила тока увеличилась в 3 раза. Как изменится тепло, выделяемое в резисторе за одинаковое время?|The current became 3 times greater. How does the heat released in a resistor in the same time change?
+287 Во сколько раз изменится выделяемое тепло?|By what factor does the released heat change?
+288 сила тока увеличилась в 4 раза:|the current is 4 times greater:
+289 сопротивление уменьшилось в 2 раза (ток не изменился):|the resistance is 2 times smaller (same current):
+290 ток увеличился в 2 раза, время уменьшилось в 2 раза:|the current is 2 times greater, the time 2 times shorter:
+291 На рис. 3.2 показан поток энергии в электродвигателе.|Fig. 3.2 shows the energy flow in an electric motor.
+292 Поток энергии|Energy flow
+293 Найдите недостающее число на рисунке: …… Дж|Find the missing number in the figure: …… J
+294 Каков КПД двигателя?|What is the efficiency of the motor?
+295 Через спираль сопротивлением 20 Ом 10 минут шёл ток 3 А. Найдите выделившееся тепло.|A current of 3 A flowed through a 20 Ω coil for 10 minutes. Find the heat released.
+296 Кипятильник 500 Вт нагревал 1 кг воды. Температуру измеряли каждые 2 минуты.|A 500 W immersion heater heated 1 kg of water. The temperature was measured every 2 minutes.
+297 Нагревание воды|Heating of water
+298 Почти прямая линия.|Almost a straight line.
+299 Вычислите тепло, полученное водой за 8 минут.|Calculate the heat gained by the water in 8 minutes.
+300 Найдите КПД кипятильника.|Find the efficiency of the heater.
+301 Как изменится график, если накрыть посуду крышкой? Почему?|How does the graph change if a lid is put on? Why?
+302 Станет круче: в воздух уходит меньше тепла, вода нагревается быстрее.|It becomes steeper: less heat escapes to the air and the water heats faster.
+303 Небольшая электростанция передаёт в село мощность 10 кВт. Сопротивление проводов линии 2 Ом.|A small power station sends 10 kW to a village. The resistance of the line wires is 2 Ω.
+304 Сравнение двух вариантов|Comparing two options
+305 Величина|Quantity
+306 потеря мощности в проводах, Вт|power lost in the wires, W
+307 потери, %|loss, %
+308 250 В: ток|250 V: current
+309 250 В: потери|250 V: loss
+310 250 В: доля|250 V: share
+311 1000 В: ток|1000 V: current
+312 1000 В: потери|1000 V: loss
+313 1000 В: доля|1000 V: share
+315 Во сколько раз уменьшились потери при увеличении напряжения в 4 раза? Объясните с помощью формулы.|How many times smaller did the loss become when the voltage was 4 times greater? Explain with a formula.
+316 В 16 раз. При той же мощности ток уменьшается в 4 раза, а потери {1} зависят от квадрата тока.|16 times. At the same power the current is 4 times smaller, and the loss {1} depends on the square of the current.
+317 Как изменится результат, если увеличить силу тока I?|How does the result change if the current I increases?
+318 К удлинителю, смотанному на катушку, подключили обогреватель, и провод стал нагреваться. Чем это опасно и что делать?|A heater was plugged into an extension lead still wound on its reel and the wire began to heat up. Why is this dangerous and what should be done?
+319 проверите, как выделяемое тепло зависит от тока, сопротивления и времени|test how the heat released depends on current, resistance and time
+320 найдёте КПД чайника по результатам опыта|find the efficiency of a kettle from an experiment
+321 обоснуете способ уменьшить потери энергии в линии|justify a way of reducing energy loss in a line
+322 Q = I²·R·t.|Q = I²·R·t.
+323 В проводе выделяется тепло {1}; в смотанном виде оно не уходит наружу, и изоляция плавится. Сначала выключают и отключают обогреватель, затем полностью разматывают провод и пользуются им с допустимой нагрузкой.|Heat {1} is released in the wire; when it is wound up the heat cannot escape and the insulation melts. First switch off and unplug the heater, then unwind the lead fully and use it within its rated load.
+324 КПД никогда не превышает 100%. Если получилось больше, вы перепутали полезную и полную работу.|Efficiency never exceeds 100%. If it does, you have swapped useful and total work.
+325 Показываю на графике, что ток входит в квадрате|I can show on a graph that the current is squared
+326 Вычисляю коэффициент полезного действия|I can calculate efficiency
+327 Общая основа|The common core
+328 В нагревательных приборах есть <b>нагревательный элемент</b>. Его делают из жаростойкого сплава с большим удельным сопротивлением, чаще всего из нихрома.|Heating appliances contain a <b>heating element</b>. It is made of a heat-resistant alloy with high resistivity, usually nichrome.
+329 Устройство электрочайника.|Structure of an electric kettle.
+330 Самоотключающаяся защита|Automatic cut-off
+331 В чайнике цепь размыкает выключатель, срабатывающий от пара, в утюге – <i>биметаллический терморегулятор</i>. Биметалл состоит из двух металлов и при нагревании изгибается.|In a kettle a steam-operated switch opens the circuit; in an iron, a <i>bimetallic thermostat</i>. A bimetal consists of two metals and bends when heated.
+332 Нагрев воды|Heating water
+333 Воде нужно тепло {1}, для воды {2}. Ему равна полезная часть энергии прибора: {3}.|The water needs heat {1}; for water {2}. The useful part of the appliance’s energy equals it: {3}.
+334 Кондиционер|Air conditioner
+335 Он не создаёт тепло, а переносит его. Поэтому на 1 Дж электроэнергии он доставляет несколько джоулей тепла. Это не значит, что КПД превысил 100%.|It does not create heat but moves it. So for 1 J of electrical energy it delivers several joules of heat. This does not mean that the efficiency exceeds 100%.
+336 Сравнение|Comparison
+337 Защита|Protection
+338 выключается при кипении|switches off on boiling
+339 терморегулятор|thermostat
+340 паяльник|soldering iron
+341 подставка, теплостойкая ручка|stand, heat-resistant handle
+342 сварочная дуга|welding arc
+343 несколько тысяч|several thousand
+344 маска, перчатки|mask, gloves
+345 η·P·t = c·m·Δt|η·P·t = c·m·Δt
+346 Нагрев посуды и испарение учтены в КПД.|Heating of the vessel and evaporation are included in the efficiency.
+347 Сколько килоджоулей нужно, чтобы нагреть 1 кг воды от 20 до 100 °C?|How many kilojoules are needed to heat 1 kg of water from 20 to 100 °C?
+348 Для 1 кг воды нужно 336 кДж, мощность 2 кВт, потерь нет. Сколько секунд?|1 kg of water needs 336 kJ, the power is 2 kW, no losses. How many seconds?
+349 Полезное тепло 336 кДж, КПД 80%. Сколько килоджоулей всего израсходовано?|Useful heat 336 kJ, efficiency 80%. How many kilojoules in total?
+350 В расчёте не учтены нагрев посуды и испарение, поэтому реальное время больше.|The calculation ignores heating of the vessel and evaporation, so the real time is longer.
+351 Расчёт дал 168 с, на деле ушло 210 с. Как вы оцените КПД в процентах?|The calculation gave 168 s, but it took 210 s. What do you estimate the efficiency to be, in percent?
+352 Кондиционер из 1 Дж даёт 3 Дж тепла, значит, закон сохранения энергии нарушается.|An air conditioner gives 3 J of heat from 1 J, so the law of conservation of energy is broken.
+353 Не нарушается. Из 3 Дж 1 Дж взят из сети, 2 Дж перенесены из наружного воздуха. Он не создаёт тепло.|It is not. Of the 3 J, 1 J comes from electricity and 2 J is moved from the outside air. It does not create heat.
+354 Нагревательный элемент из меди грел бы хорошо|A copper heating element would heat well
+355 Сопротивление меди очень мало, к тому же она легче плавится и окисляется.|Copper has very low resistance, and it melts and oxidises more easily.
+356 Терморегулятор повышает температуру|A thermostat raises the temperature
+357 Он размыкает цепь, когда температура достигла нормы, и замыкает при остывании.|It opens the circuit when the set temperature is reached and closes it on cooling.
+358 Если лампочка утюга погасла, утюг остыл|If the light on the iron goes out, the iron is cool
+359 Лампочка показывает, что нагрев прекратился, подошва ещё горячая.|The light shows that heating has stopped; the plate is still hot.
+360 Главное требование к нагревательному элементу?|The main requirement for a heating element?
+361 малое сопротивление|low resistance
+362 магнитные свойства|magnetic properties
+363 прозрачность|transparency
+364 большое удельное сопротивление и жаростойкость|high resistivity and heat resistance
+365 Для этого подходит нихром.|Nichrome is suitable for this.
+366 Что делает биметаллическая пластинка при нагревании?|What does a bimetallic strip do when heated?
+367 намагничивается|becomes magnetised
+368 теряет сопротивление|loses its resistance
+369 изгибается|bends
+370 плавится|melts
+371 Два металла расширяются по-разному.|The two metals expand differently.
+372 Сколько нужно, чтобы нагреть 0,5 кг воды от 20 до 100 °C?|How much is needed to heat 0.5 kg of water from 20 to 100 °C?
+373 Котёл 1,5 кВт с КПД 80% отдаёт 252 кДж полезного тепла. Время?|A 1.5 kW boiler with 80% efficiency gives 252 kJ of useful heat. The time?
+374 Почему элемент засыпают порошком, не проводящим ток?|Why is the element packed in non-conducting powder?
+375 чтобы трубка не оказалась под напряжением|so that the tube is not live
+376 чтобы был тяжелее|to make it heavier
+377 чтобы вода быстрее закипела|to make the water boil faster
+378 чтобы увеличить ток|to increase the current
+379 Порошок проводит тепло, но не ток.|The powder conducts heat but not current.
+380 Зачем сварщик надевает маску?|Why does a welder wear a mask?
+381 излучение дуги обжигает глаза и кожу|the light of the arc burns the eyes and skin
+382 от холода|against the cold
+383 от магнитного поля|against the magnetic field
+384 для защиты от звука|for protection from sound
+385 Дуга излучает и ультрафиолет.|The arc also emits ultraviolet light.
+386 Спираль нагревателя порвалась, мастер соединил её, сделав короче. Что будет при 220 В?|A heater coil broke and the repairer joined it, making it shorter. What happens at 220 V?
+387 мощность вырастет, быстро перегорит|the power rises and it burns out soon
+388 мощность уменьшится|the power falls
+389 не будет работать|it will not work
+390 {1}, R уменьшилось.|{1}, R became smaller.

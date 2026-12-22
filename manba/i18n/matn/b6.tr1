@@ -1,0 +1,310 @@
+1 Банк задач|Problem bank
+2 Физика 8: задания учебника и рабочей тетради|Physics 8: textbook and workbook tasks
+3 Все задания учебника и рабочей тетради в одном месте. Пишите ответ с единицей: принимаются и запятая, и точка, и равносильные единицы.|All the textbook and workbook tasks in one place. Write answers with a unit: a comma, a point and equivalent units are all accepted.
+4 689 пунктов|689 items
+5 479 пунктов проверяются автоматически|479 items are checked automatically
+6 Список заданий|List of tasks
+7 слово или ID: реостат, 2.7-mashq|word or ID: rheostat, 2.7-mashq
+8 Все|All
+9 Учебник|Textbook
+10 Контрольная по главе|Chapter test
+11 Рабочая тетрадь|Workbook
+12 Не начато|Not started
+13 Начато|Started
+14 Выполнено|Completed
+15 например, 23|for example, 23
+16 например, глава 2, вопрос 16|for example, Chapter 2, question 16
+17 Физика 8: структура, источники и ограничения|Physics 8: structure, sources and limits
+18 Структура, источники, использование и ограничения.|Structure, sources, use and limits.
+19 Структура сайта|Site structure
+20 Как пользоваться учебником|Using the textbook
+21 Как пользоваться рабочей тетрадью|Using the workbook
+22 Выполнение упражнений и безопасность|Doing the exercises and safety
+23 О 3D-моделях|About the 3D models
+24 Источники и лицензия|Sources and licence
+25 Ограничения|Limits
+26 Страница темы|Topic page
+27 13 разделов: от введения до плана учителя.|13 sections: from the introduction to the teacher’s plan.
+28 Страница упражнения|Exercise page
+29 9 разделов, задания с номерами из тетради.|9 sections; tasks keep their workbook numbers.
+30 Страница главы|Chapter page
+31 вводные вопросы, научно-популярный текст, проект, итоги и контрольные вопросы.|opening questions, a popular science text, a project, a summary and test questions.
+32 Лаборатория|Laboratory
+33 режимы наблюдения и самостоятельного выполнения.|observation and independent modes.
+34 поиск, проверка ответа, 3 ступени помощи, метод из 8 шагов.|search, answer checking, 3 levels of help, an 8-step method.
+35 хранятся только на устройстве, есть печать и CSV.|stored only on the device; printing and CSV are available.
+36 Дорогой ученик! Все главы построены в одном порядке. Это поможет вам быстро найти нужное место.|Dear student! All the chapters follow the same order. This helps you find what you need quickly.
+37 Рубрика|Section
+38 Для чего нужна?|What is it for?
+39 показывает, что вы сможете делать после главы|shows what you will be able to do after the chapter
+40 напоминает о том, что вы уже знали, побуждает предполагать|reminds you of what you already know and invites you to predict
+41 Научно-популярный текст|Popular science text
+42 связывает тему с историей, технологией и жизнью, есть вопросы для обсуждения|links the topic with history, technology and life; has discussion questions
+43 Опорные слова|Key words
+44 краткие определения новых терминов|short definitions of new terms
+45 Основная формула|Main formula
+46 формула, которую нужно запомнить, её обозначения и единицы|a formula to remember, with its symbols and units
+47 Пример решения задачи|Worked example
+48 путь решения задачи в три шага|a way to solve a problem in three steps
+49 Внимание!|Take care!
+50 частая ошибка или опасность|a common mistake or danger
+51 Вопросы и задания|Questions and tasks
+52 для самопроверки, от простого к сложному; нумерация продолжается по главе|for self-checking, from easy to hard; numbering runs through the chapter
+53 Активное задание|Active task
+54 работа в паре и группе|work in pairs and groups
+55 цель, оборудование, безопасность, ход работы и вопросы для вывода|aim, equipment, safety, procedure and concluding questions
+56 размышление о прочитанном|thinking about what you have read
+57 групповая работа в конце главы|group work at the end of the chapter
+58 Итоги, контрольные вопросы, самооценка|Summary, test questions, self-assessment
+59 повторение главы и проверка знаний|revising the chapter and testing knowledge
+60 Синий текст с этим знаком – дополнительные сведения. Он для интересующихся и на контрольной не спрашивается.|Blue text that starts with this sign is extra information. It is for those who are interested and is not tested.
+61 Прочитайте условие. Запишите известные и неизвестные величины, переведите единицы в СИ.|Read the problem. Write down the known and unknown quantities and convert units to SI.
+62 Выберите нужную формулу, выразите неизвестное.|Choose the formula you need and rearrange it for the unknown.
+63 Подставьте значения с единицами и вычислите. Запишите ответ полным предложением и проверьте, реалистичен ли он.|Put in the values with units and calculate. Write the answer as a full sentence and check that it is realistic.
+64 Эта рабочая тетрадь используется вместе с учебным пособием для 8 класса «Физика. Новая трактовка». У каждой книги своя задача:|This workbook is used together with the Grade 8 study guide “Physics. A New Interpretation”. Each book has its own job:
+65 <b>Учебное пособие</b> объясняет тему, даёт примеры решения задач и опыты.|<b>The study guide</b> explains the topic and gives worked examples and experiments.
+66 <b>Рабочая тетрадь</b> помогает применить изученное: вы пишете, считаете, чертите и обосновываете.|<b>The workbook</b> helps you apply what you have learned: you write, calculate, draw and justify.
+67 <b>Ответы</b> даны в отдельном файле для учителя.|<b>The answers</b> are in a separate file for the teacher.
+68 Порядок тем в обеих книгах одинаков. Например, прочитав тему 2.7 в пособии, вы выполняете упражнение 2.7 в этой тетради.|The topics are in the same order in both books. For example, after reading topic 2.7 in the guide, you do exercise 2.7 in this workbook.
+69 Как пользоваться рабочей тетрадью?|How do you use the workbook?
+70 Каждая тема состоит из следующих рубрик.|Each topic has the following sections.
+71 Термины, нужные в упражнении, и их краткие определения. Все определения есть и в глоссарии в конце тетради.|Terms needed in the exercise with short definitions. All the definitions are also in the glossary at the end of the workbook.
+72 Формула, которая нужна в упражнении: сначала словами, затем обозначениями.|The formula used in the exercise: first in words, then in symbols.
+73 Частая ошибка, полезный приём или пояснение обозначения. Прочитайте, прежде чем приступить к заданиям.|A common mistake, a useful method or a note on a symbol. Read it before starting the tasks.
+74 Чему вы научитесь, выполнив упражнение.|What you will learn by doing the exercise.
+75 Три ступени|Three levels
+76 Сложность каждого упражнения растёт в три ступени:|Each exercise gets harder in three levels:
+77 <b>Сосредоточьтесь!</b> Вспоминаете то, что знаете: определение, единицу, формулу, расчёт в одно действие.|<b>Focus!</b> You recall what you know: a definition, a unit, a formula, a one-step calculation.
+78 Применяете знания: решаете задачи, строите графики, объясняете результат.|You apply knowledge: solve problems, draw graphs, explain the result.
+79 <b>Сложное задание.</b> Думаете в новой ситуации: оцениваете, проектируете, исследуете.|<b>Challenge task.</b> You think in a new situation: assess, design, investigate.
+80 После некоторых упражнений есть рамка <b>самооценки</b> или <b>взаимооценки</b>. Она нужна не для отметки, а чтобы улучшить ответ.|After some exercises there is a <b>self-assessment</b> or <b>peer assessment</b> box. It is not for marks but for improving your answer.
+81 Задание со знаком ➤ считается <i>дополнительным</i>: оно немного глубже основной программы.|A task marked ➤ is <i>extra</i>: it goes a little beyond the main programme.
+82 Физику нельзя выучить только чтением. 41 упражнение этой тетради развивает следующие умения:|Physics cannot be learned just by reading. The 41 exercises in this workbook develop these skills:
+83 выбирать и преобразовывать формулу, верно работать с единицами;|choosing and rearranging formulas and working correctly with units;
+84 извлекать данные из таблицы и графика, строить график;|taking information from tables and graphs and drawing graphs;
+85 читать и чертить схемы электрических цепей;|reading and drawing circuit diagrams;
+86 объяснять причину явления, оценивать чужое мнение;|explaining the cause of an effect and assessing another person’s view;
+87 планировать опыт и обрабатывать его результат.|planning an experiment and processing its results.
+88 Как работать?|How should you work?
+89 Пишите ответ карандашом. Если ошибётесь, будет легко стереть и исправить.|Write answers in pencil. Mistakes are then easy to rub out and correct.
+90 В расчётах записывайте три шага: формула, подстановка значений с единицами, ответ.|In calculations write three steps: formula, values with units, answer.
+91 На графике подпишите оси и единицы, точки отмечайте маленьким «×». Проведите одну плавную линию вблизи точек.|On a graph label the axes with units and mark points with a small “×”. Draw one smooth line close to the points.
+92 Подумайте, реалистичен ли ответ. По домашнему проводу не идёт ток 5000 А!|Ask whether the answer is realistic. A wire at home does not carry 5000 A!
+93 В масштабах и числах используйте десятичную запятую: 0,5 А.|In scales and numbers the printed workbook uses a decimal comma: 0,5 A. In this English version a point is used: 0.5 A.
+94 Если не сказано иначе, принимайте {1}, {2}, {3}.|Unless stated otherwise, take {1}, {2}, {3}.
+95 Меры безопасности|Safety measures
+96 В тетради есть небольшие наблюдения для дома. Выполняя их, соблюдайте следующее:|The workbook has small observations to do at home. When doing them, follow these rules:
+97 В опытах используйте только батарейки (до 9 В). <b>Никогда не проводите опытов с розеткой 220 В, домашней проводкой и вскрытыми приборами.</b>|Use only batteries (up to 9 V) in experiments. <b>Never experiment with a 220 V socket, house wiring or opened appliances.</b>
+98 Не соединяйте полюсы батарейки проводом напрямую: провод и батарейка нагреваются и могут обжечь.|Do not join the terminals of a battery directly with a wire: the wire and battery heat up and can burn you.
+99 Прежде чем читать этикетку прибора, выключите его и выньте вилку из розетки.|Before reading an appliance’s label, switch it off and unplug it.
+100 Храните сильные неодимовые магниты вдали от маленьких детей.|Keep strong neodymium magnets away from small children.
+101 Наблюдайте за грозой только из помещения.|Watch thunderstorms only from inside a building.
+102 Если не уверены, спросите учителя или родителей.|If you are not sure, ask your teacher or parents.
+103 В каждой сцене один расчёт управляет изображением, числами, таблицей, графиком и проверкой. Условность изображения, изменённый масштаб и ограничения указаны под моделью. Если WebGL не работает, числа модели, таблица и вопрос остаются в виде текста.|In every scene one calculation drives the picture, numbers, table, graph and check. Simplifications, changed scale and limits are stated below the model. If WebGL does not work, the model’s numbers, table and question remain as text.
+104 Тексты тем и задания взяты из учебного пособия «новая трактовка» и рабочей тетради; планы уроков, тесты и задания «Авторское упражнение» написаны для электронного издания. Содержание электронного издания – по лицензии CC BY-NC-SA 4.0, код – MIT. PDF-файлы книг на сайте не размещены.|The topic texts and tasks come from the “new interpretation” study guide and the workbook; the lesson plans, quizzes and “Author’s exercise” tasks were written for the electronic edition. The content of the electronic edition is under CC BY-NC-SA 4.0 and the code under MIT. The PDF files of the books are not on the site.
+105 Виртуальное измерение не заменяет настоящий опыт.|A virtual measurement does not replace a real experiment.
+106 Ответы, требующие объяснения или чертежа, автоматически не оцениваются: ученик сравнивает их с образцом.|Answers that need an explanation or a drawing are not marked automatically: the student compares them with a sample.
+107 Цены и тарифы условные.|Prices and tariffs are illustrative.
+108 Результаты не переносятся на другое устройство.|Results are not transferred to another device.
+109 Голос берётся из системы устройства; если узбекского голоса нет, кнопка сообщает об этом.|The voice comes from the device’s system; if there is no Uzbek voice, the button says so.
+110 Физика 8: руководство для учителя|Physics 8: teacher’s guide
+111 ДЛЯ УЧИТЕЛЯ|FOR THE TEACHER
+112 Карта тем, планы уроков и оценивание.|Topic map, lesson plans and assessment.
+113 Карта тем|Topic map
+114 Использование на уроке|Using it in class
+115 Критерии для лабораторных работ|Laboratory criteria
+116 Сбор результатов|Collecting results
+117 Ответы|Answers
+118 Стр. учебника|Textbook page
+119 Стр. тетради|Workbook page
+120 Пункт плана|Plan item
+121 Задание|Task
+122 мини-опыт|mini-experiment
+123 В разделе 13 каждой темы есть план на 45 минут, оборудование, безопасность, вопросы и критерий оценивания.|Section 13 of each topic has a 45-minute plan, equipment, safety, questions and an assessment criterion.
+124 Выполняйте пункты плана вместе на проекторе: сначала соберите предположения класса, затем запустите модель.|Work through the plan together on a projector: first collect the class’s predictions, then run the model.
+125 Для домашнего задания отправьте ссылку с фильтром: <code>masalalar.html?mavzu=2.7</code>, <code>masalalar.html?bob=3&amp;daraja=yuqori</code>.|For homework send a filtered link: <code>masalalar.html?mavzu=2.7</code>, <code>masalalar.html?bob=3&amp;daraja=yuqori</code>.
+126 Распределение на год: {1}календарно-тематический план</a>.|Distribution over the year: {1}calendar and topic plan</a>.
+127 Основное оборудование не выбрано|Main equipment not chosen
+128 1–2 ошибки|1–2 mistakes
+129 Полностью верно|Fully correct
+130 Верно меньше половины|Less than half correct
+131 Верно не меньше половины|At least half correct
+132 Всё верно|All correct
+133 Всё верно, единицы подходят|All correct, units match
+134 Не заполнено|Not filled in
+135 Заполнено частично|Partly filled in
+136 Заполнено полностью|Fully filled in
+137 Вывода нет|No conclusion
+138 Мысль есть, довода нет|An idea but no evidence
+139 Опирается на измеренное число (оценивает учитель)|Based on a measured number (the teacher assesses)
+140 Ученик печатает отчёт со страницы «Мои результаты» или скачивает CSV. Имени ученика в CSV нет, его отмечает сам учитель. Отдельно показаны первая попытка и пункты, где была помощь.|The student prints a report from the “My results” page or downloads a CSV. The CSV has no student name; the teacher adds it. First attempts and items done with help are shown separately.
+141 Для автоматической проверки и самостоятельной работы ответы есть в коде страницы, поэтому сайт предназначен для тренировки, а не для контрольной. На контрольной измените числа.|For automatic checking and independent work the answers are in the page code, so the site is for practice, not for tests. Change the numbers in a test.
+142 3D-модель|3D model
+143 Физика 8: модель темы во весь экран|Physics 8: topic model full screen
+144 тема|topic
+145 <span>Лупа</span>|<span>Magnifier</span>
+146 3D-МОДЕЛЬ ГОТОВИТСЯ…|PREPARING THE 3D MODEL…
+147 Во весь экран|Full screen
+148 Во весь экран (F)|Full screen (F)
+149 Сцены|Scenes
+150 Панель управления|Control panel
+151 6 тем и упражнений|6 topics and exercises
+152 Научно-популярный текст: от янтаря до копировальной машины|Popular science text: from amber to the photocopier
+153 Проект: невидимый заряд на службе|Project: invisible charge at work
+154 с помощью перехода электронов объясните, почему тела электризуются при трении|explain why bodies are charged by rubbing, using the movement of electrons
+155 различите проводники и диэлектрики, научитесь работать с электроскопом|tell conductors from dielectrics and learn to use an electroscope
+156 вычислите заряд и число электронов, перешедших с тела на тело|calculate charge and the number of electrons passed from body to body
+157 применяя закон Кулона, найдёте силу взаимодействия зарядов|use Coulomb’s law to find the force between charges
+158 опишете электрическое поле с помощью силовых линий и напряжённости|describe an electric field with field lines and field strength
+159 объясните, как заряды располагаются на поверхности проводника и как защищает клетка Фарадея|explain how charges sit on a conductor’s surface and how a Faraday cage protects
+160 узнаете, как возникает молния и как от неё защититься|learn how lightning forms and how to stay safe from it
+161 Над следующими вопросами сначала подумайте 60 секунд самостоятельно, затем 30 секунд обменяйтесь мыслями с соседом. Потом расскажите классу.|First think about these questions alone for 60 seconds, then share ideas with your partner for 30 seconds. Then tell the class.
+162 Когда зимой в тёмной комнате снимают шерстяной свитер, слышен треск, а иногда видны маленькие искры. Откуда они берутся?|When you take off a woollen sweater in a dark room in winter, you hear crackling and sometimes see tiny sparks. Where do they come from?
+163 Из каких частиц состоит атом? Какие из них заряжены?|What particles make up an atom? Which of them are charged?
+164 В 7 классе вы узнали, что сила может действовать и при касании тел, и без него. Приведите пример силы, действующей без касания.|In Grade 7 you learned that a force can act with or without contact. Give an example of a force that acts without contact.
+165 Янтарь – окаменевшая смола древних деревьев. Греки называли его «электрон». В VI веке до н. э. Фалес из Милета записал, что янтарь, потёртый о мех, притягивает мелкие соломинки. Само слово «кахрабо» (янтарь) на персидском означает «притягивающий солому». Слово «электричество» происходит от греческого названия этого камня.|Amber is the fossilised resin of ancient trees. The Greeks called it “elektron”. In the 6th century BC Thales of Miletus wrote that amber rubbed with fur attracts small bits of straw. The Uzbek word for amber, “kahrabo”, itself means “straw-puller” in Persian. The word “electricity” comes from the Greek name of this stone.
+166 Наш соотечественник Абу Райхан Беруни (973–1048) в сочинении о минералах сравнил это свойство янтаря с другими камнями. Он не ограничивался наблюдением и требовал проверять услышанное на опыте.|Our compatriot Abu Rayhan Beruni (973–1048) compared this property of amber with other stones in his work on minerals. He did not stop at observation but insisted on testing what he had heard by experiment.
+167 Сегодня это же явление служит нам каждый день. В копировальной машине и лазерном принтере изображение текста сначала «рисуют» на поверхности цилиндра невидимыми электрическими зарядами. Мелкий порошок краски прилипает к заряженным местам, затем переходит на бумагу и закрепляется нагревом. Электрофильтры в заводских трубах тоже заряжают частицы дыма и притягивают их к пластинам. В итоге в воздух попадает меньше золы.|Today the same effect serves us every day. In a photocopier and a laser printer the image of the text is first “drawn” on a drum with invisible electric charges. Fine toner powder sticks to the charged places, then passes to the paper and is fixed by heat. Electric filters in factory chimneys also charge smoke particles and pull them onto plates. As a result less ash goes into the air.
+168 Так маленькое наблюдение, сделанное две с половиной тысячи лет назад, стало технологией. Чтобы пройти этот путь, учёные должны были ответить на один вопрос: что именно меняется в теле при трении?|So a small observation made two and a half thousand years ago became technology. To get there, scientists had to answer one question: what exactly changes in a body when it is rubbed?
+169 Фалес наблюдал явление, но не смог объяснить причину. Каких знаний ему не хватало?|Thales observed the effect but could not explain it. What knowledge did he lack?
+170 Что было бы, если бы порошок краски и цилиндр принтера были заряжены одним знаком?|What would happen if the toner and the printer’s drum had charges of the same sign?
+171 Почему Беруни считал важным проверять услышанное на опыте? Нужно ли это правило сегодня?|Why did Beruni think it important to test what he heard by experiment? Is this rule needed today?
+172 В группе из 4 человек выберите одну из тем и подготовьте выступление на 5 минут: <i>а) лазерный принтер; б) электрофильтр в заводской трубе; в) электростатическая окраска кузова автомобиля; г) защита от статического заряда на автозаправках.</i>|In a group of 4 choose one of these topics and prepare a 5-minute presentation: <i>a) the laser printer; b) the electric filter in a factory chimney; c) electrostatic painting of car bodies; d) protection from static charge at petrol stations.</i>
+173 Форма выступления любая: плакат, презентация, короткое видео или сценка. В нём обязательно должны быть:|The form is up to you: a poster, slides, a short video or a sketch. It must include:
+174 где и как образуется заряд;|where and how the charge forms;
+175 хотя бы один чертёж, показывающий, какие заряды притягиваются или отталкиваются;|at least one drawing showing which charges attract or repel;
+176 одно объяснение с использованием закона Кулона или напряжённости поля;|one explanation using Coulomb’s law or field strength;
+177 польза устройства для людей или окружающей среды и один недостаток.|the device’s benefit to people or the environment and one drawback.
+178 При трении заряжаются оба тела: электроны переходят с одного тела на другое.|In rubbing both bodies become charged: electrons pass from one to the other.
+179 Есть два вида заряда: положительный и отрицательный. Одноимённые отталкиваются, разноимённые притягиваются.|There are two kinds of charge: positive and negative. Like charges repel, unlike charges attract.
+180 Проводники проводят заряд, диэлектрики не проводят.|Conductors carry charge, dielectrics do not.
+181 В ядре атома находятся протоны и нейтроны, вокруг ядра движутся электроны. В нейтральном атоме число протонов и электронов одинаково.|The nucleus of an atom has protons and neutrons, and electrons move around it. A neutral atom has equal numbers of protons and electrons.
+182 Заряд кратен элементарному заряду: {1}, {2}.|Charge is a multiple of the elementary charge: {1}, {2}.
+183 Заряд не возникает из ничего и не исчезает.|Charge does not appear from nothing or disappear.
+184 Закон Кулона: {1}, {2}.|Coulomb’s law: {1}, {2}.
+185 Заряд создаёт вокруг себя электрическое поле. Силовые линии начинаются на положительном заряде и заканчиваются на отрицательном.|A charge creates an electric field around itself. Field lines begin on positive charge and end on negative charge.
+186 Напряжённость поля {1}; для точечного заряда {2}.|Field strength {1}; for a point charge {2}.
+187 Диэлектрик ослабляет поле в ε раз.|A dielectric weakens the field ε times.
+188 Заряд располагается на внешней поверхности проводника, на остриях он гуще. Внутри поля нет.|Charge sits on the outer surface of a conductor and is denser at sharp points. There is no field inside.
+189 Молния – гигантская электрическая искра, а гром – её звук. Молниеотвод отводит заряд в землю.|Lightning is a giant electric spark, and thunder is its sound. A lightning rod carries the charge to the ground.
+190 <b>Вычислите</b> – используя формулу и числа, найдите значение и запишите единицу.|<b>Calculate</b> – use a formula and numbers to find a value and write its unit.
+191 <b>Объясните</b> – скажите, почему и как это происходит.|<b>Explain</b> – say why and how it happens.
+192 <b>Опишите</b> – по порядку изложите, что видите.|<b>Describe</b> – state in order what you see.
+193 <b>Посоветуйте</b> – предложите решение, подходящее к ситуации.|<b>Advise</b> – suggest a solution that suits the situation.
+194 Могу объяснить электризацию переходом электронов|I can explain charging by the movement of electrons
+195 Могу различить проводник и диэлектрик и привести примеры|I can tell a conductor from a dielectric and give examples
+196 Могу найти число электронов по формуле {1}|I can find the number of electrons from {1}
+197 Могу по закону Кулона вычислить силу, заряд или расстояние|I can use Coulomb’s law to calculate force, charge or distance
+198 Могу начертить силовые линии и прочитать по ним поле|I can draw field lines and read the field from them
+199 Могу вычислить напряжённость поля|I can calculate field strength
+200 Могу объяснить, что означает диэлектрическая проницаемость|I can explain what permittivity means
+201 Могу объяснить клетку Фарадея и свойство острия|I can explain the Faraday cage and the effect of a sharp point
+202 Могу рассказать, как возникает молния, и правила защиты от неё|I can say how lightning forms and how to stay safe from it
+203 Какое понятие этой главы показалось вам самым трудным? Что больше помогло его понять: рисунок, опыт или задача?|Which idea in this chapter seemed hardest? What helped most: a picture, an experiment or a problem?
+204 Как изменились ваши представления о заряде и поле по сравнению с началом главы?|How have your ideas about charge and field changed since the start of the chapter?
+205 12 тем и упражнений|12 topics and exercises
+206 Научно-популярный текст: от лапки лягушки до электромобиля|Popular science text: from a frog’s leg to the electric car
+207 Проект: цепь для умного дома|Project: a circuit for a smart home
+208 объясните, что такое электрический ток и когда он возникает|explain what electric current is and when it appears
+209 узнаете, как работают источники тока, научитесь читать и чертить схемы цепей|learn how current sources work, read and draw circuit diagrams
+210 измерите и вычислите напряжение, силу тока и сопротивление|measure and calculate voltage, current and resistance
+211 проверите закон Ома на опыте и примените его в задачах|test Ohm’s law by experiment and use it in problems
+212 отрегулируете ток и напряжение с помощью реостата и потенциометра|adjust current and voltage with a rheostat and a potentiometer
+213 рассчитаете последовательные, параллельные и смешанные цепи|calculate series, parallel and mixed circuits
+214 объясните, как конденсатор накапливает заряд, вычислите ёмкость|explain how a capacitor stores charge and calculate capacitance
+215 Работайте в паре. На каждый вопрос отведите одну минуту.|Work in pairs. Give each question one minute.
+216 В карманном фонарике есть батарейка, выключатель и лампочка. Без чего из этого он не загорится? Каково назначение каждого?|A torch has a battery, a switch and a bulb. Without which of them does it not light? What does each do?
+217 Вы видели на батарейке надпись «1,5 В». Как вы думаете, что означает это число?|You have seen “1.5 V” on a battery. What do you think this number means?
+218 В главе 1 вы узнали, что заряженный электрометр разряжается, если коснуться его металлическим проводом. Что происходит в это время в проводе?|In Chapter 1 you learned that a charged electrometer discharges when touched with a metal wire. What happens in the wire then?
+219 В 1780-х годах итальянский врач Луиджи Гальвани заметил странное явление: лапка лягушки, подвешенная на медном крючке, сокращалась, коснувшись железной решётки. Гальвани решил, что открыл «животное электричество». Его соотечественник Алессандро Вольта не согласился. По его мнению, дело было не в лапке, а в <i>двух разных металлах</i>, касающихся влажной среды.|In the 1780s the Italian doctor Luigi Galvani noticed something strange: a frog’s leg hanging on a copper hook twitched when it touched an iron railing. Galvani thought he had found “animal electricity”. His compatriot Alessandro Volta disagreed. In his view the cause was not the leg but the <i>two different metals</i> touching a moist medium.
+220 Вольта решил спор опытом. В 1800 году он сложил стопкой цинковые и медные кружки, прокладывая между ними ткань, смоченную солёной водой. «Вольтов столб» стал давать непрерывный ток. Это была первая в мире батарея.|Volta settled the argument by experiment. In 1800 he stacked zinc and copper discs with cloth soaked in salt water between them. The “voltaic pile” began to give a continuous current. It was the world’s first battery.
+221 Прошло два века. Сегодня на дорогах Узбекистана становится больше электромобилей. В их полу тысячи маленьких литий-ионных элементов. Принцип тот же: два разных электрода и вещество между ними. Разница в том, что эти элементы можно перезаряжать более тысячи раз.|Two centuries passed. Today there are more and more electric cars on Uzbekistan’s roads. In their floor are thousands of small lithium-ion cells. The principle is the same: two different electrodes and a substance between them. The difference is that these cells can be recharged more than a thousand times.
+222 У батарей есть и проблемы. Добыча лития и кобальта вредит природе, а выброшенная в мусор батарея отравляет почву. Поэтому учёные работают над более дешёвыми и менее вредными батареями, а старые сдают на переработку.|Batteries have problems too. Mining lithium and cobalt harms nature, and a battery thrown in the rubbish poisons the soil. So scientists are working on cheaper, less harmful batteries, and old ones are being recycled.
+223 Почему Гальвани и Вольта, видя одно и то же явление, сделали разные выводы? Что решило спор?|Why did Galvani and Volta draw different conclusions from the same effect? What settled the argument?
+224 Чем электромобиль лучше бензинового автомобиля, а чем неудобнее?|In what way is an electric car better than a petrol car, and in what way less convenient?
+225 Что вы делаете дома с использованными батарейками? Предложите лучшее решение.|What do you do with used batteries at home? Suggest a better solution.
+226 Работайте в группе по 3–4 человека. Сделайте из обувной коробки макет дома и оборудуйте его цепью на батарейках 3–9 В. <b>Пользоваться сетью 220 В нельзя.</b> Выберите один из вариантов:|Work in groups of 3–4. Make a model house from a shoe box and fit it with a circuit that runs on 3–9 V batteries. <b>The 220 V mains must not be used.</b> Choose one option:
+227 не менее трёх комнатных ламп с отдельными выключателями;|at least three room lights with separate switches;
+228 сигнальная лампа, которая загорается при открытии двери;|a signal light that comes on when the door opens;
+229 лампа, яркость которой регулируется реостатом или потенциометром.|a lamp whose brightness is set by a rheostat or a potentiometer.
+230 В презентации должны быть: полная схема цепи; почему выбрано последовательное или параллельное соединение; сила тока и напряжение, измеренные не менее чем в двух местах; расчёт общего сопротивления. Презентация не дольше 5 минут.|The presentation must include: the full circuit diagram; why series or parallel connection was chosen; current and voltage measured in at least two places; the total resistance calculation. No longer than 5 minutes.
+231 Упорядоченное движение заряженных частиц – электрический ток. Для него нужны свободные частицы и электрическое поле.|The ordered movement of charged particles is electric current. It needs free particles and an electric field.
+232 Источник тока разделяет заряды и поддерживает поле в цепи. В гальваническом элементе химическая энергия превращается в электрическую, аккумулятор можно перезаряжать.|A current source separates charges and keeps a field in the circuit. A galvanic cell turns chemical energy into electrical energy; a rechargeable battery can be charged again.
+233 Ток идёт только в замкнутой цепи.|Current flows only in a closed circuit.
+234 Напряжение: {1}, вольт (В). Вольтметр включают параллельно.|Voltage: {1}, volt (V). A voltmeter is connected in parallel.
+235 Сила тока: {1}, ампер (А). Амперметр включают последовательно.|Current: {1}, ampere (A). An ammeter is connected in series.
+236 Сопротивление: {1}, ом (Ом).|Resistance: {1}, ohm (Ω).
+237 Реостат регулирует ток, потенциометр – напряжение.|A rheostat adjusts current, a potentiometer voltage.
+238 Закон Ома: {1}.|Ohm’s law: {1}.
+239 При последовательном соединении ток одинаков, напряжения и сопротивления складываются.|In series the current is the same, and voltages and resistances add up.
+240 При параллельном соединении напряжение одинаково, токи складываются, общее сопротивление меньше наименьшего.|In parallel the voltage is the same, currents add up, and the total resistance is less than the smallest one.
+241 Конденсатор накапливает заряд: {1}. Плоский конденсатор: {2}.|A capacitor stores charge: {1}. Parallel-plate capacitor: {2}.
+242 При параллельном соединении конденсаторов ёмкости складываются, при последовательном общая ёмкость уменьшается.|Capacitors in parallel add their capacitances; in series the total capacitance decreases.
+243 <b>Определите</b> – найдите на основе данных или измерения.|<b>Determine</b> – find from data or a measurement.
+244 <b>Начертите</b> – изобразите схему или график с обозначениями и единицами.|<b>Draw</b> – show a diagram or graph with symbols and units.
+245 <b>Предложите</b> – примените знания в новой ситуации и дайте решение.|<b>Suggest</b> – apply your knowledge to a new situation and give a solution.
+246 Могу назвать два условия возникновения тока|I can state the two conditions for a current
+247 Могу сравнить источники тока, читать и чертить схемы|I can compare current sources and read and draw diagrams
+248 Могу вычислить и измерить напряжение и силу тока|I can calculate and measure voltage and current
+249 Могу вычислить сопротивление по размерам и материалу провода|I can calculate resistance from a wire’s dimensions and material
+250 Могу объяснить отличие реостата от потенциометра|I can explain how a rheostat and a potentiometer differ
+251 Могу применить закон Ома и найти сопротивление по графику|I can use Ohm’s law and find resistance from a graph
+252 Могу рассчитать последовательную и параллельную цепи|I can calculate series and parallel circuits
+253 Могу упростить смешанную цепь с помощью эквивалентной схемы|I can simplify a mixed circuit with an equivalent circuit
+254 Могу вычислить ёмкость, заряд и напряжение конденсатора|I can calculate a capacitor’s capacitance, charge and voltage
+255 Могу применить правила соединения конденсаторов|I can use the rules for connecting capacitors
+256 Помогло ли вам при решении задач черчение схемы? Как?|Did drawing a diagram help you solve problems? How?
+257 Придумайте и запишите свой способ запомнить формулы последовательного и параллельного соединения.|Find and write down your own way to remember the series and parallel formulas.
+258 Если бы вы повторили одну из лабораторных работ, что бы вы изменили?|If you repeated one of the laboratory works, what would you change?
+259 Научно-популярный текст: столетняя история одной лампочки|Popular science text: the hundred-year story of a light bulb
+260 Проект: энергия и безопасность|Project: energy and safety
+261 на примерах объясните, как электрическая энергия превращается в другие виды|explain with examples how electrical energy changes into other forms
+262 вычислите работу и мощность тока, переведёте джоули в киловатт-часы и обратно|calculate the work and power of a current and convert joules and kilowatt-hours
+263 рассчитаете расход электроэнергии в квартире и плату за неё|calculate a home’s electrical energy use and its cost
+264 применяя закон Джоуля–Ленца, найдёте выделившееся тепло|use the Joule–Lenz law to find the heat released
+265 вычислите коэффициент полезного действия потребителя|calculate the efficiency of a consumer
+266 объясните назначение домашней цепи, предохранителя и заземления|explain the purpose of a household circuit, fuse and earthing
+267 узнаете правила электробезопасности и первую помощь при ударе током|learn electrical safety rules and first aid for electric shock
+268 Вспомните из 7 класса: что такое работа и мощность? Как называются их единицы?|Recall from Grade 7: what are work and power? What are their units called?
+269 Запишите пять электроприборов у вас дома. В какую энергию превращает электрическую каждый из них?|Write down five electrical appliances at home. Into what energy does each turn electrical energy?
+270 Обсудите с соседом: что потребляет больше энергии – чайник за 10 минут или светодиодная лампа, горевшая всю ночь? Запишите предположение, в конце главы проверите расчётом.|Discuss with your partner: which uses more energy, a kettle on for 10 minutes or an LED bulb on all night? Write down your guess; at the end of the chapter you will check it by calculation.
+271 1879 год. В лаборатории Томаса Эдисона обугленная нить часами горела в стеклянной колбе. Лампочки были и раньше: русский инженер Александр Лодыгин показал свою лампу в 1870-х, работал над этим и англичанин Джозеф Суон. А команда Эдисона, испытав тысячи материалов, создала долговечную нить и систему, освещающую целый город.|1879. In Thomas Edison’s laboratory a carbonised thread glowed for hours in a glass bulb. There had been bulbs before: the Russian engineer Alexander Lodygin showed his lamp in the 1870s, and the Englishman Joseph Swan worked on the idea too. Edison’s team tested thousands of materials and created a long-lasting filament and a system to light a whole city.
+272 Позже угольную нить сменил вольфрам. Он не плавится даже при температуре около 3000 °C. Но у лампы накаливания есть большой недостаток: в свет превращается лишь 5 процентов энергии, остальное греет воздух. По сути, это печка, которая светит!|Later tungsten replaced the carbon filament. It does not melt even near 3000 °C. But the filament lamp has a big drawback: only 5 percent of the energy becomes light and the rest heats the air. In fact it is a stove that gives light!
+273 Сегодня её место заняли светодиодные лампы. В них свет излучает не раскалённая нить, а кристалл полупроводника. Свет лампы накаливания на 60 ватт светодиод даёт при мощности 7–9 ватт. Трое учёных, создавших синий светодиод, получили Нобелевскую премию 2014 года.|Today LED bulbs have taken its place. In them light comes not from a glowing wire but from a semiconductor crystal. An LED gives the light of a 60 watt filament lamp with 7–9 watts. The three scientists who created the blue LED received the 2014 Nobel Prize.
+274 Заменить пять лампочек в одном доме – небольшое дело. Если это сделают миллионы семей, сэкономится энергия, которую вырабатывает одна большая электростанция.|Changing five bulbs in one home is a small thing. If millions of homes do it, the energy produced by a large power station is saved.
+275 Изобретение создаёт один человек или многие? Что отвечает на это история лампочки?|Is an invention made by one person or by many? What does the story of the bulb say?
+276 Найдите пример, когда тепло лампы накаливания полезно.|Find an example where the heat of a filament lamp is useful.
+277 Как вы думаете, замена каких приборов у вас дома сэкономит больше всего энергии?|Replacing which appliances in your home do you think would save most energy?
+278 В группе (3–5 человек) выберите один вариант:|In a group (3–5 people) choose one option:
+279 <b>Рекламный ролик (60 с):</b> призовите заменить лампу накаливания светодиодной. Расчёт должен показать экономию за год.|<b>Advert (60 s):</b> persuade people to replace filament lamps with LEDs. A calculation must show the saving in a year.
+280 <b>Судебный процесс:</b> «Обвиняется короткое замыкание». Распределите роли прокурора, защитника, свидетеля (предохранитель) и эксперта (закон Джоуля–Ленца).|<b>Trial:</b> “Short circuit stands accused”. Share out the roles of prosecutor, defender, witness (the fuse) and expert (the Joule–Lenz law).
+281 <b>Инструкция:</b> плакат по электробезопасности для школьной столовой. Рядом с каждым правилом должна быть его физическая причина.|<b>Guide:</b> an electrical safety poster for the school canteen. Beside each rule give its physical reason.
+282 В каждой работе обязательно верно применить не менее двух формул и показать один расчёт.|Every project must use at least two formulas correctly and show one calculation.
+283 В потребителях электрическая энергия превращается в тепло, свет, механическую и химическую энергию.|In consumers electrical energy changes into heat, light, mechanical and chemical energy.
+284 Работа тока: {1}.|Work of a current: {1}.
+285 Израсходованная электроэнергия равна работе тока и измеряется счётчиком.|The electrical energy used equals the work of the current and is measured by a meter.
+286 Мощность: {1}, единица – ватт.|Power: {1}; the unit is the watt.
+287 Закон Джоуля–Ленца: {1}.|Joule–Lenz law: {1}.
+288 КПД равен отношению полезной работы к полной: {1}.|Efficiency is the ratio of useful work to total work: {1}.
+289 Нагревательные элементы делают из сплавов с большим удельным сопротивлением.|Heating elements are made of alloys with a high resistivity.
+290 Домашние приборы включают параллельно на 220 В, выключатель и предохранитель ставят в фазный провод.|Home appliances are connected in parallel to 220 V; the switch and fuse are in the live wire.
+291 При коротком замыкании сопротивление близко к нулю, ток резко возрастает.|In a short circuit the resistance is close to zero and the current rises sharply.
+292 Опасность для человека определяется током через тело. При поражении током сначала нужно отключить ток.|The danger to a person is determined by the current through the body. In case of electric shock first switch off the current.
+293 <b>Сравните</b> – назовите сходства и различия.|<b>Compare</b> – give similarities and differences.
+294 <b>Обоснуйте</b> – докажите мысль фактом или расчётом.|<b>Justify</b> – support your idea with evidence or a calculation.
+295 <b>Опишите</b> – изложите признаки, последовательность.|<b>Describe</b> – state the features or the sequence.
+296 Могу привести примеры превращения электрической энергии|I can give examples of electrical energy changing form
+297 Могу вычислить работу тока по трём формулам|I can calculate the work of a current with three formulas
+298 Могу найти мощность, силу тока и сопротивление по надписи на приборе|I can find power, current and resistance from an appliance’s label
+299 Могу вычислить расход энергии в кВт·ч и плату|I can calculate energy use in kW·h and its cost
+300 Могу применить закон Джоуля–Ленца|I can use the Joule–Lenz law
+301 Могу вычислить КПД|I can calculate efficiency
+302 Могу объяснить работу нагревательных приборов|I can explain how heating appliances work
+303 Могу пояснить схему домашней цепи|I can explain a household circuit diagram
+304 Могу объяснить, почему опасно короткое замыкание|I can explain why a short circuit is dangerous
+305 Могу назвать правила безопасности и порядок первой помощи|I can state the safety rules and the order of first aid
+306 Верным ли оказалось ваше предположение о чайнике и светодиодной лампе? Что изменило ваше мнение?|Was your guess about the kettle and the LED right? What changed your mind?
+307 Какую домашнюю привычку вы измените после этой главы?|Which habit at home will you change after this chapter?
+308 8 тем и упражнений|8 topics and exercises
+309 Научно-популярный текст: от света в стеклянной трубке до экрана|Popular science text: from light in a glass tube to the screen
+310 Проект: электрический ток на службе|Project: electric current at work

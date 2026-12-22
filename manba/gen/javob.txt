@@ -1,0 +1,445 @@
+# W — mashq daftari (mavzu-topshiriq), K — kitob savoli (bob-raqam), N — nazorat savoli.  band: katak; katak | qiymat birlik ~ruxsat @yorliq | {variant|variant*} | "matn/matn"
+W1.1-1 a: {itariladi*|tortiladi}@bir xil ishorali; {itariladi|tortiladi*}@turli ishorali
+W1.1-1 b: {musbat*|manfiy}@shisha; {musbat|manfiy*}@shoyi
+W1.1-2 : {o‘tkazgich|dielektrik*}@sim qobig‘i; {o‘tkazgich*|dielektrik}@elektroskop sterjeni; {o‘tkazgich|dielektrik*}@elektrik qo‘lqopi; {o‘tkazgich|dielektrik*}@liniya tutqichi
+W1.1-3 a: {musbat*|manfiy|zaryadsiz}@A juftlik, o‘ng sharcha; {musbat|manfiy*|zaryadsiz}@D juftlik, o‘ng sharcha
+W1.1-4 a: {ochiladi*|ko‘proq ochiladi|yopiladi|o‘zgarmaydi}
+W1.1-4 b: {ochiladi|ko‘proq ochiladi*|yopiladi|o‘zgarmaydi}
+W1.1-4 d: {ochiladi|ko‘proq ochiladi|yopiladi|o‘zgarmaydi*}
+W1.1-4 e: {ochiladi|ko‘proq ochiladi|yopiladi*|o‘zgarmaydi}
+W1.2-1 : 0 =@kislorod, zaryadi (e hisobida); 18 =@xlor ioni, elektronlar; 2 =@magniy ioni, zaryadi (e hisobida); 13 =@aluminiy ioni, protonlar
+W1.2-2 a: 7e-6 C =
+W1.2-2 b: 4.5e-8 C =
+W1.2-2 d: 6e-7 C =
+W1.2-3 b: 3e10 ta
+W1.2-3 d: 4.8 nC
+W1.2-4 a: 1.5e10 ta
+W1.2-4 b: -2.4 nC
+W1.2-5 a: 2 =@1-tomchi; 5 =@2-tomchi; 3 =@3-tomchi; 3.5 =@4-tomchi; 7 =@5-tomchi
+W1.2-6 a: 3.2e-7 C
+W1.2-6 b: 2.5e-12
+W1.3-1 : {9 marta kamayadi*|3 marta kamayadi|9 marta ortadi}@masofa 3 marta ortdi; {5 marta ortadi|6 marta ortadi*|o‘zgarmaydi}@q₁ 2, q₂ 3 marta ortdi; {2 marta ortadi|4 marta ortadi|o‘zgarmaydi*}@q₂ 4, r 2 marta ortdi; {2 marta ortadi|4 marta ortadi*|4 marta kamayadi}@masofa 2 marta kamaydi
+W1.3-3 : 1e-4 N; {tortishadi*|itarishadi}@yo‘nalishi
+W1.3-4 b: 3.6 μN ~25%
+W1.3-4 d: 4 marta
+W1.3-4 e: 1 nC
+W1.3-5 a: {q₁ ga yaqinroq|q₂ ga yaqinroq*|o‘rtada}
+W1.3-5 d: 0.2 m
+W1.3-5 e: {ha|yo‘q*}
+W1.4-1 a: {rost|yolg‘on*}
+W1.4-1 b: {rost*|yolg‘on}
+W1.4-1 d: {rost|yolg‘on*}
+W1.4-3 b: 8 μN@A zaryad; 12 μN@B zaryad
+W1.4-3 d: {ortadi|kamayadi|o‘zgarmaydi*}
+W1.4-4 a: 9 N·m²/C²
+W1.4-4 b: 1 nC
+W1.4-4 d: 430 N/C ~3%
+W1.4-5 b: 2000 N/C; {yuqoriga*|pastga}@yo‘nalishi
+W1.4-5 d: 10 m/s²
+W1.5-1 a: {A*|B|D}
+W1.5-1 b: {A|B|D*}
+W1.5-2 a: {Faradey qafasi*|o‘tkir uch}
+W1.5-2 b: {Faradey qafasi|o‘tkir uch*}
+W1.5-2 d: {Faradey qafasi|o‘tkir uch*}
+W1.5-2 e: {Faradey qafasi*|o‘tkir uch}
+W1.5-3 b: {ha|yo‘q*}
+W1.6-1 : 4 =@havo o‘tkazgichga aylanadi; 1 =@zarralar to‘qnashib zaryadlanadi; 5 =@havo qiziydi, gumburlaydi; 2 =@bulut osti manfiy zaryadlanadi; 3 =@yer sirti musbat zaryadlanadi
+W1.6-2 : 680 m@2 s; 1700 m@5 s; 2720 m@8 s; 10 s@3400 m
+W1.6-3 a: {A|B|D*|E}
+W1.6-4 a: 5100 m@14:00; 2040 m@14:10
+W1.6-4 b: 5.1 m/s; 18 km/h ~3%
+W1.6-4 d: 400 s
+W1.6-5 a: 1.5e20 ta
+W1.6-5 b: 2e-6 N
+W1.6-5 d: 20 marta
+W2.1-1 a: "zaryadli/zaryadlangan"@birinchi so‘z; "tartibli"@ikkinchi so‘z
+W2.1-1 b: "erkin elektronlar/elektronlar/erkin elektron"@tashuvchi; "qarshi/qarama-qarshi/teskari"@yo‘nalish
+W2.1-2 : {ha|yo‘q*}@stol ustidagi sim; {ha|yo‘q*}@shisha tayoqcha; {ha*|yo‘q}@tuzli suv
+W2.1-3 a: {issiqlik*|kimyoviy|magnit|issiqlik va magnit}
+W2.1-3 b: {issiqlik|kimyoviy*|magnit|issiqlik va magnit}
+W2.1-3 d: {issiqlik|kimyoviy|magnit|issiqlik va magnit*}
+W2.1-3 e: {issiqlik|kimyoviy|magnit*|issiqlik va magnit}
+W2.1-5 a: 8.3 h ~2%
+W2.2-2 a: {yorug‘lik*|kimyoviy|mexanik}
+W2.2-2 b: {yorug‘lik|kimyoviy*|mexanik}
+W2.2-2 d: {yorug‘lik|kimyoviy|mexanik*}
+W2.2-3 a: {yonadi*|yonmaydi}@A; {yonadi|yonmaydi*}@B; {yonadi|yonmaydi*}@D; {yonadi|yonmaydi*}@E
+W2.2-5 a: 12 oy
+W2.3-1 b: 250 mV =; 35000 V =; 1.5 V =
+W2.3-2 : 12 V@1-ustun; 200 C@2-ustun; 6600 J@3-ustun; 1.5 V@4-ustun
+W2.3-3 a: 1 V =@A asbob; 0.2 V =@B asbob
+W2.3-3 b: 9 V ~3%@A asbob; 1.4 V ~4%@B asbob
+W2.3-3 d: {A|B*}
+W2.3-4 : 9000 C; 5.6e22 ta
+W2.3-5 a: 7.5 V
+W2.3-5 b: 4.5 V
+W2.4-1 a: 350 mA =
+W2.4-1 b: 0.04 A =
+W2.4-1 d: 2.5 mA =
+W2.4-2 b: 0.3 A
+W2.4-3 a: 0.4 A@2-joy; 0.4 A@3-joy
+W2.4-4 a: 10800 C
+W2.4-4 b: 60 h
+W2.4-5 a: 20 C
+W2.4-5 b: 55 C
+W2.4-5 d: 1.8 A ~3%
+W2.4-6 : 1.9 yil ~3%
+W2.5-1 : 6 Ω@3l, S; 1 Ω@l, 2S; 4 Ω@4l, 2S; 4 Ω@l/2, S/4
+W2.5-2 : 2.5e-6 m² =; 4e-7 m² =
+W2.5-3 : 2 Ω
+W2.5-4 b: 3 m =@nuqta (uzunligi)
+W2.5-4 d: 4e-7 Ω·m ~3%; {mis|nikelin*|nixrom}@moddasi
+W2.5-5 a: 1.65 marta ~3%
+W2.5-5 b: 0.5 ~4%
+W2.6-1 : {A|B*|D}@rezistor; {A|B|D*}@reostat; {A*|B|D}@potensiometr
+W2.6-2 a: 10 Ω@A; 20 Ω@B; 32 Ω@D
+W2.6-2 b: {A*|B|D}
+W2.6-3 a: 3 V
+W2.6-3 b: 6 V
+W2.6-3 d: 12 V
+W2.6-4 a: 40 m
+W2.6-4 b: 400 ta =
+W2.6-4 d: 940 m ~2%
+W2.7-1 b: 3 A@1-ustun; 9 V@2-ustun; 440 Ω@3-ustun; 2 mA@4-ustun
+W2.7-2 a: {A|B|D*}
+W2.7-2 b: 5 Ω@A; 10 Ω@B; 20 Ω@D
+W2.7-2 d: 2.5 A
+W2.7-3 b: 8 V =@xato nuqta; 0.53 A ~4%@to‘g‘ri qiymati
+W2.7-3 d: 15 Ω ~3%
+W2.7-5 a: 5 Ω@1 V; 6.7 Ω@2 V; 9.5 Ω@4 V; 12 Ω@6 V
+W2.8-1 a: {katta|kichik|bir xil*}
+W2.8-1 b: {katta*|kichik|bir xil}
+W2.8-1 d: {katta*|kichik|bir xil}
+W2.8-2 a: 6 V
+W2.8-2 b: 6 Ω@R₁; 12 Ω@R₂
+W2.8-2 d: 18 Ω
+W2.8-3 : 0.2 A@tok; 2 V@10 Ω; 4 V@20 Ω; 6 V@30 Ω
+W2.8-4 b: 8 Ω
+W2.8-4 d: {5 Ω|10 Ω*}
+W2.8-5 a: 19 ta =
+W2.9-1 a: 5 Ω
+W2.9-1 b: 4 Ω
+W2.9-1 d: 2 Ω
+W2.9-2 a: 2 A@A₁; 1 A@A₂; 3 A@A
+W2.9-2 b: 4 Ω
+W2.9-2 d: 2 A@A₁; 2 A@A
+W2.9-3 a: 30 Ω@2 ta; 20 Ω@3 ta; 15 Ω@4 ta; 12 Ω@5 ta; 10 Ω@6 ta
+W2.9-4 b: 15 A
+W2.9-5 : {ketma-ket|parallel*}
+W2.10-1 : {parallel*|ketma-ket}@asboblar; {parallel|ketma-ket*}@saqlagich
+W2.10-2 a: 9 Ω
+W2.10-2 b: 4 Ω
+W2.10-2 d: 7 Ω
+W2.10-3 a: 2 A
+W2.10-3 b: 10 V@5 Ω li rezistor; 8 V@parallel guruh
+W2.10-3 d: 0.4 A
+W2.10-4 a: 11 Ω@eng katta; 1 Ω@eng kichik
+W2.10-5 b: 3 Ω@ketma-ket bo‘lsa; 12 Ω@parallel bo‘lsa
+W2.11-1 : 100 μC@1-ustun; 2 μF@2-ustun; 50 V@3-ustun
+W2.11-2 a: {ortadi*|kamayadi|o‘zgarmaydi}
+W2.11-2 b: {ortadi*|kamayadi|o‘zgarmaydi}
+W2.11-2 d: {ortadi|kamayadi|o‘zgarmaydi*}
+W2.11-3 b: 5 μF
+W2.11-3 d: {yotiqroq*|tikroq}
+W2.11-4 : 177 pF ~3%
+W2.11-5 a: 4 marta
+W2.11-5 b: 0.4425 pF ~2%@bosilmagan; 1.77 pF ~2%@bosilgan
+W2.11-6 a: {o‘zgaradi|o‘zgarmaydi*}@zaryad; {2 marta ortadi|2 marta kamayadi*|o‘zgarmaydi}@sig‘im
+W2.11-6 b: 40 V
+W2.12-1 : {ortadi*|kamayadi}@parallel ulashda umumiy sig‘im; {yuzasi*|oralig‘i}@kattalashadigan kattalik; {katta|kichik*}@ketma-ketda eng kichik sig‘imga nisbatan
+W2.12-2 : 12 μF@parallel; 3 μF@ketma-ket
+W2.12-3 : 12 μF@A; 4 μF@B; 6 μF@D
+W2.12-4 a: 72 μC
+W2.12-4 b: 4 V@18 μF; 8 V@parallel guruh
+W2.12-4 d: 24 μC@3 μF; 48 μC@6 μF
+W2.12-5 b: 4 ta =
+W3.1-1 : {yorug‘lik*|mexanik|kimyoviy}@LED: foydali energiya; {issiqlik*|mexanik|kimyoviy}@choynak: foydali energiya; {yorug‘lik|mexanik|kimyoviy*}@telefon zaryadlanganda: foydali energiya
+W3.1-2 : 720 J
+W3.1-3 b: 0.528 MJ ~1%
+W3.1-4 a: {20 Ω li|40 Ω li*}; 2 marta
+W3.1-4 b: {20 Ω li*|40 Ω li}; 2 marta
+W3.1-5 a: 2.592 MJ ~1%
+W3.1-5 b: 12 h
+W3.1-5 d: {o‘t oladi|o‘t olmaydi*}
+W3.2-1 a: 2400 W =
+W3.2-1 b: 0.35 kW =
+W3.2-1 d: 7.2 MJ =
+W3.2-1 e: 2.5 kW·h =
+W3.2-2 : 10 A@dazmol, I; 22 Ω@dazmol, R; 110 W@muzlatgich, P; 440 Ω@muzlatgich, R; 880 W@qahva qaynatgich, P; 4 A@qahva qaynatgich, I
+W3.2-3 b: 14.4 kW·h
+W3.2-3 d: 259200 so‘m
+W3.2-4 : 640 W
+W3.2-5 a: 0.26 kW·h; 156 so‘m
+W3.2-5 b: 128 kun ~1%
+W3.2-6 a: 3.6 kW·h
+W3.2-6 b: 8 h
+W3.3-1 a: {4 marta ortadi|8 marta ortadi|16 marta ortadi*}
+W3.3-1 b: {2 marta ortadi|2 marta kamayadi*|4 marta kamayadi}
+W3.3-1 d: {o‘zgarmaydi|2 marta ortadi*|4 marta ortadi}
+W3.3-2 a: 75 J
+W3.3-2 b: 75 %
+W3.3-3 : 108 kJ
+W3.3-4 b: 205800 J ~1%
+W3.3-4 d: 85.75 % ~1%
+W3.3-5 a: 40 A@250 V: tok; 3200 W@250 V: yo‘qolish; 32 %@250 V: ulushi; 10 A@1000 V: tok; 200 W@1000 V: yo‘qolish; 2 %@1000 V: ulushi
+W3.3-5 b: 16 marta
+W3.4-1 a: {katta*|kichik}
+W3.4-1 b: {yuqori*|past}
+W3.4-3 a: 200 °C =@uzadi; 180 °C =@ulaydi
+W3.4-3 b: 3 min
+W3.4-3 d: 216 kJ@termorostlagich bilan; 432 kJ@uzluksiz ishlasa
+W3.4-4 : 1250 W
+W3.4-5 a: 6 kW·h@isitgich; 2 kW·h@konditsioner
+W3.4-6 a: 126 W
+W3.4-6 b: 10.5 A; 1.14 Ω ~4%
+W3.5-1 : {A*|B|D|E}@eruvchan saqlagich; {A|B|D|E*}@avtomat saqlagich; {A|B*|D|E}@HUQ; {A|B|D*|E}@yerga ulash simi
+W3.5-3 : 2 A@kompyuter, tok; {3 A*|5 A|10 A|16 A}@kompyuter, saqlagich; 8 A@dazmol, tok; {3 A|5 A|10 A*|16 A}@dazmol, saqlagich; 15 A@suv isitgich, tok; {3 A|5 A|10 A|16 A*}@suv isitgich, saqlagich
+W3.5-4 a: 3520 W
+W3.5-4 b: 35.9 A ~2%; 3 ta =@guruhlar
+W3.5-5 a: 30 mA
+W3.5-5 b: {uziladi|uzilmaydi*}
+W3.6-1 a: {rost|yolg‘on*}
+W3.6-1 b: {rost|yolg‘on*}
+W3.6-1 d: {rost*|yolg‘on}
+W3.6-2 a: {yorqinroq yonadi*|o‘chadi|o‘zgarmaydi}@1-lampochka; {yorqinroq yonadi|o‘chadi*|o‘zgarmaydi}@2-lampochka
+W3.6-2 b: 0.5 A@oldin; 1 A@keyin
+W3.6-3 a: 1320 W
+W3.6-3 b: 10 A
+W3.6-4 a: 2.1 mA@quruq, 42 V; 11 mA@quruq, 220 V; 21 mA@nam, 42 V; 110 mA@nam, 220 V; 52.5 mA@ho‘l, 42 V; 275 mA@ho‘l, 220 V
+W3.6-4 b: {ha|yo‘q*}
+W4.1-1 a: "musbat"@ionlar; "erkin"@elektronlar
+W4.1-1 b: {ortadi*|kamayadi}@qarshilik; "tebranadi/tebranishadi"@ionlar
+W4.1-3 a: 2e18 ta
+W4.1-3 b: {ha|yo‘q*}
+W4.1-4 b: 0.2 Ω
+W4.1-4 d: 110 °C
+W4.1-5 a: 807 Ω ~1%
+W4.1-5 b: 3.67 A ~2%@yoqilgan lahzada; 0.273 A ~2%@barqaror yonishda
+W4.2-1 : {Cu²⁺*|SO₄²⁻}@CuSO₄, katodga; {Ag⁺*|NO₃⁻}@AgNO₃, katodga; {Cu²⁺|Cl⁻*}@CuCl₂, anodga
+W4.2-2 a: {anod*|katod}@chapdagi; {anod|katod*}@o‘ngdagi
+W4.2-3 b: 115 Ω ~2%@2 g; 33.3 Ω ~2%@8 g
+W4.2-4 a: {ortadi|kamayadi*}@metallda; {ortadi*|kamayadi}@eritmada
+W4.3-2 : 658 mg
+W4.3-3 a: 0.395 g ~2%@10 min; 0.79 g ~2%@20 min; 1.18 g ~2%@30 min; 1.58 g ~2%@40 min
+W4.3-3 b: 0.79 g ~2%@1 A, 40 min
+W4.3-4 : 21.9 min ~2%
+W4.3-5 a: 6000 C
+W4.3-5 b: 1.82 g ~2%
+W4.3-5 d: 1.67 A ~2%
+W4.3-6 a: 0.412 mg/C =@shubhali natija; 25 % ~3%@xatosi
+W4.4-1 : 0.339 mg/C ~1%@rux; 0.680 mg/C ~1%@oltin; 0.180 mg/C ~1%@xrom
+W4.4-2 a: 96500 C ~1%
+W4.4-2 b: 193000 C ~1%
+W4.4-2 d: 289500 C ~1%
+W4.4-3 a: 1930 C ~1%
+W4.4-3 b: 0.635 g ~1%@mis; 0.18 g ~1%@aluminiy
+W4.4-4 a: 65.3 g/mol ~1%
+W4.4-4 b: {temir|rux*|nikel}
+W4.4-5 : 1.6e-19 C ~1%
+W4.5-1 a: {tozalash|galvanostegiya|galvanoplastika*}
+W4.5-1 b: {tozalash|galvanostegiya*|galvanoplastika}
+W4.5-1 d: {tozalash*|galvanostegiya|galvanoplastika}
+W4.5-3 a: 2.19 g ~1%
+W4.5-3 b: 12.3 μm ~4%
+W4.5-4 a: 1.08e7 C ~1%
+W4.5-4 b: 12.5 kW·h ~2%
+W4.5-4 d: 22 h ~3%
+W4.6-1 a: "zaryad tashuvchi/zaryadli/zaryadlangan/erkin zaryadli"
+W4.6-1 b: "metall/katod/metalldan/katoddan"@nimadan; {kamroq|ko‘proq*}@harorat ortsa
+W4.6-2 : {tok bor*|tok yo‘q}@A; {tok bor|tok yo‘q*}@B; {tok bor|tok yo‘q*}@D
+W4.6-3 : 2.5e16 ta; 0.24 C
+W4.6-4 a: 300 W
+W4.6-4 b: 9.6e-15 J
+W4.6-4 d: 297 J ~1%
+W4.7-1 a: {ionlashish|rekombinatsiya|dissotsiatsiya*}
+W4.7-1 b: {ionlashish*|rekombinatsiya|dissotsiatsiya}
+W4.7-1 d: {ionlashish|rekombinatsiya*|dissotsiatsiya}
+W4.7-2 : {ha|yo‘q*}@metall: modda ko‘chadimi; {ha*|yo‘q}@elektrolit: modda ko‘chadimi; {ha|yo‘q*}@vakuum: modda ko‘chadimi
+W4.7-4 a: {ortadi|kamayadi*|o‘zgarmaydi}
+W4.8-1 a: {uchqunli|yoy*|miltillama|toj}
+W4.8-1 b: {uchqunli|yoy|miltillama*|toj}
+W4.8-1 d: {uchqunli*|yoy|miltillama|toj}
+W4.8-1 e: {uchqunli|yoy|miltillama|toj*}
+W4.8-2 a: 4 μA ~3%
+W4.8-2 d: 2.5e13 ta
+W4.8-2 e: 600 V ~5%
+W4.8-3 a: 4.5 kV
+W5.1-1 : {tortiladi*|tortilmaydi}@po‘lat igna; {tortiladi|tortilmaydi*}@mis sim; {tortiladi*|tortilmaydi}@nikel tanga; {tortiladi|tortilmaydi*}@aluminiy qoshiq; {tortiladi*|tortilmaydi}@temir qisqich; {tortiladi|tortilmaydi*}@oltin uzuk; {tortiladi*|tortilmaydi}@kobalt parchasi; {tortiladi|tortilmaydi*}@shisha
+W5.1-2 : {N|S*}@har bo‘lakning chap uchi; {N*|S}@har bo‘lakning o‘ng uchi
+W5.1-6 a: {bir xil qutblar*|har xil qutblar}
+W5.1-6 d: {ortadi|kamayadi*|o‘zgarmaydi}
+W5.2-1 : 30 mT =; 0.05 mT =; 1500 mT =
+W5.2-2 : {zaryadlarda*|yopiq, boshi yo‘q}@elektr chiziqlar boshlanadi; {zaryadlarda|yopiq, boshi yo‘q*}@magnit chiziqlar boshlanadi; {kesishadi|kesishmaydi*}@ikkalasi
+W5.2-3 a: {o‘ngga|chapga*}@A; {o‘ngga*|chapga}@B; {o‘ngga|chapga*}@D; {o‘ngga*|chapga}@E
+W5.2-4 a: 8 marta
+W5.2-4 b: 0.0156 mT ~3%; 3 marta ~10%@Yer maydonidan kuchsiz
+W5.2-5 a: 2 cm
+W5.3-1 a: {N|S*}@shimolda; {N*|S}@janubda
+W5.3-2 a: {rost|yolg‘on*}
+W5.3-2 b: {rost*|yolg‘on}
+W5.3-3 b: 1.05 km ~15%
+W5.4-1 a: "elektr"@tinch zaryad; "magnit"@harakatdagi zaryadda qo‘shimcha
+W5.4-1 b: "aylana/aylanalar/aylanalardir"
+W5.4-2 a: {kuchayadi*|susayadi}
+W5.4-2 b: {kuchayadi|susayadi*}
+W5.4-2 d: {kuchayadi*|susayadi}
+W5.4-3 a: {soat strelkasi bo‘yicha|soat strelkasiga qarshi*}@A (⊙); {soat strelkasi bo‘yicha*|soat strelkasiga qarshi}@B (⊗)
+W5.4-3 b: {chapda*|o‘ngda}
+W5.4-5 b: {nolga teng*|2 marta kuchli}
+W5.4-5 d: 2 marta
+W5.5-2 a: {3 marta ortadi*|9 marta ortadi|o‘zgarmaydi}
+W5.5-2 b: {2 marta ortadi|2 marta kamayadi|o‘zgarmaydi*}
+W5.5-2 d: {nolga teng bo‘ladi*|2 marta kamayadi|o‘zgarmaydi}
+W5.5-3 : {o‘ngga*|chapga|yuqoriga|pastga|nol}@A; {o‘ngga|chapga|yuqoriga|pastga*|nol}@B; {o‘ngga|chapga*|yuqoriga|pastga|nol}@D; {o‘ngga|chapga|yuqoriga|pastga|nol*}@E
+W5.5-4 b: 0.2 T ~3%
+W5.5-5 b: 0.015 N; 0.1 T
+W5.5-5 d: 248.5 g ~0.05%
+W5.6-2 b: {A holatda*|B holatda}@buriladi; {A holatda|B holatda*}@muvozanatda
+W5.6-3 : 0.08 N
+W5.6-4 a: 0.1 V
+W5.6-4 b: 0.1 Ω ~1%
+W5.6-4 d: 9900 Ω ~0.5%
+W5.7-1 a: {ha*|yo‘q}
+W5.7-1 b: {ha|yo‘q*}
+W5.7-1 d: {ha*|yo‘q}
+W5.7-1 e: {ha*|yo‘q}
+W5.7-2 : 2.4e-14 N
+W5.7-3 a: {musbat*|manfiy|zaryadsiz}@1; {musbat|manfiy|zaryadsiz*}@2; {musbat|manfiy*|zaryadsiz}@3
+W5.7-3 b: {ha|yo‘q*}
+W5.7-4 a: 2e5 m/s
+W5.7-4 b: {ha|yo‘q*}
+W5.7-5 : 3.2e-18 N
+W5.8-2 b: {0–60 o‘ram*|60–100 o‘ram}
+W5.8-3 : 3 =@bolg‘acha uriladi, kontakt uziladi; 1 =@zanjir berk bo‘ladi; 2 =@yakor tortiladi; 5 =@prujina yakorni qaytaradi; 4 =@tok yo‘qoladi
+W5.9-1 : {A|B|D|E*}@ramka (rotor); {A|B|D*|E}@kollektor; {A|B*|D|E}@cho‘tkalar; {A*|B|D|E}@stator
+W5.9-2 b: {soat strelkasi bo‘yicha*|soat strelkasiga qarshi}
+W5.9-3 a: 1000 J
+W5.9-3 b: 83.3 % ~2%
+W5.9-4 a: 54 MJ@elektromobil; 224 MJ@benzinli mashina
+K1-1 : {o‘tkazgich*|dielektrik}@mis; {o‘tkazgich|dielektrik*}@rezina; {o‘tkazgich*|dielektrik}@tuzli suv; {o‘tkazgich|dielektrik*}@chinni; {o‘tkazgich*|dielektrik}@aluminiy; {o‘tkazgich|dielektrik*}@quruq yog‘och; {o‘tkazgich*|dielektrik}@grafit
+K1-5 a: 6 ta =
+K1-5 b: -9.6e-19 C
+K1-6 : 3.2e-19 C
+K1-7 : 5e10 ta; -8 nC@shoyining zaryadi
+K1-9 a: {3 marta ortadi*|9 marta ortadi|o‘zgarmaydi}
+K1-9 b: {3 marta ortadi|9 marta ortadi*|o‘zgarmaydi}
+K1-9 d: {2 marta ortadi|4 marta ortadi|o‘zgarmaydi*}
+K1-10 : 2.5e-4 N
+K1-11 : 0.2 m
+K1-12 : 2.5e11 ta
+K1-13 : 2 nC
+K1-15 : 6e4 N/C
+K1-16 : 3e-5 N
+K1-17 : 3000 N/C
+K1-18 : 2.5e8 ta
+K1-19 : 0 N/C
+K1-23 : 1530 m@birinchisi; 1020 m@ikkinchisi; {yaqinlashmoqda*|uzoqlashmoqda}@bulut
+K1-24 : 1.25e20 ta
+K2-7 : 12 J
+K2-8 : 4.5 V
+K2-9 : 30 C
+K2-10 : 4 ta =; {ketma-ket*|parallel}@ulanishi
+K2-11 : 5 A
+K2-12 : 300 s
+K2-13 : 14400 C
+K2-14 : 1e19 ta@1 s da; 2.73e-9 kg ~2%@5 min dagi massa
+K2-16 : {birinchisi (yo‘g‘on)*|ikkinchisi (ingichka)}@qarshiligi kichik sim; 4 marta
+K2-17 : 0.85 Ω
+K2-18 : {mis|nikelin*|nixrom}
+K2-19 : 2 m
+K2-21 : {ortadi|kamayadi*}@qarshilik; {ortadi*|kamayadi}@tok kuchi
+K2-23 : 220 V
+K2-24 a: 200 Ω
+K2-24 b: 45 mA
+K2-25 : 4 Ω@1-o‘tkazgich; 8 Ω@2-o‘tkazgich
+K2-26 : 5 A
+K2-27 : 10 m
+K2-28 : 90 mA
+K2-29 : 4 marta
+K2-30 : 2 A@tok; 10 V@5 Ω; 14 V@7 Ω; 24 V@12 Ω
+K2-31 : 44 ta =
+K2-32 : 176 V@birinchisi; 44 V@ikkinchisi
+K2-33 : 4.5 Ω
+K2-34 : 4 Ω
+K2-35 : 10 Ω
+K2-36 : 0.05 A; 4400 Ω
+K2-37 : 2.4 A
+K2-38 : 3 ta =
+K2-39 : 8 Ω
+K2-40 : 15 V@5 Ω dagi kuchlanish; 0.75 A@12 Ω dagi tok
+K2-41 : 4 ta =; 18 Ω@eng katta; 2 Ω@eng kichik
+K2-42 : 3 μF
+K2-43 : 25 V
+K2-44 : {3 marta ortadi|3 marta kamayadi|o‘zgarmaydi*}
+K2-45 : 22.1 pF ~3%@havo; 155 pF ~3%@shisha
+K2-47 : 10 μF@umumiy sig‘im; 20 μC@2 μF; 30 μC@3 μF; 50 μC@5 μF
+K2-48 : 5 μF
+K2-49 : 4 marta
+K2-50 : 8 μF
+K3-1 : 3600 J
+K3-2 : 1200 J
+K3-3 : 4 marta
+K3-5 : 1100 W
+K3-6 : 5 A; 44 Ω
+K3-7 : 18 kW·h
+K3-8 : 185 kW·h =
+K3-9 : 30 W
+K3-10 : 60 W
+K3-11 : 480 kJ
+K3-12 : 5 A
+K3-13 : {mis|temir*}@ketma-ket; {mis*|temir}@parallel
+K3-14 : 14.4 kJ
+K3-15 : 84 % ~1%
+K3-18 : {ortadi*|kamayadi}@quvvati; {ha|yo‘q*}@xavfsizmi
+K3-20 : 1.82 A ~2%; {1 A|3 A*|16 A}@saqlagich
+K3-24 : 8.18 A ~2%; {xavfsiz|xavfli*}@xulosa
+K3-25 : 14 V
+K4-3 : 7.5e20 ta
+K4-6 : {katodga*|anodga}@Cu²⁺; {katodga|anodga*}@Cl⁻
+K4-7 : 1.118 g ~1%
+K4-8 : 6 marta
+K4-9 : 4930 s ~2%
+K4-10 : 5.0 A ~2%@hisoblangan tok; {to‘g‘ri|ortiq ko‘rsatmoqda*|kam ko‘rsatmoqda}@ampermetr
+K4-11 : 0.304 mg/C ~1%
+K4-12 : 96500 C ~1%@kumush; 193000 C ~1%@mis
+K4-13 : 65 g/mol ~1%; {rux*|mis|nikel}@metall
+K4-14 : {musbat|manfiy*}@kalit ulanadigan qutb
+K4-17 : {ha|yo‘q*}
+K4-18 : 5e16 ta
+K4-23 : {2 marta ortadi*|o‘zgarmaydi|2 marta kamayadi}
+K4-24 : 900 MV
+K5-5 : 30000 marta
+K5-11 : {sharqqa|g‘arbga*}
+K5-13 : {soat strelkasi bo‘yicha*|soat strelkasiga qarshi}
+K5-14 : 8 A
+K5-15 : {2 marta ortadi|2 marta kamayadi*|o‘zgarmaydi}
+K5-16 : {o‘ngga*|chapga}
+K5-17 : {siqiladi*|cho‘ziladi}
+K5-21 : 3.2e-14 N
+K5-22 : {yuqoriga|pastga*}
+K5-24 : {to‘g‘ri chiziq*|aylana}
+K5-30 : 75 %
+N1-5 a: 3e10 ta
+N1-5 b: 4.8 nC
+N1-6 b: 1e-3 N
+N1-6 d: 1e5 N/C
+N1-6 e: 4.76e-4 N ~2%
+N1-7 a: 4080 m
+N2-5 a: 4.5 V =@shubhali nuqta kuchlanishi
+N2-5 b: 5 Ω
+N2-5 d: 4e-7 Ω·m; {mis|nikelin*|nixrom}@moddasi
+N2-6 b: 6 Ω
+N2-6 d: 2 A
+N2-6 e: 1.33 A ~2%
+N3-5 a: 8 A
+N3-5 b: 27.5 Ω
+N3-5 d: 79.5 % ~1%
+N3-6 a: 1.56 kW·h
+N3-6 b: 46.8 kW·h
+N4-5 a: {musbat|manfiy*}
+N4-5 b: 3600 C
+N4-5 d: 4.02 g ~2%
+N5-5 a: 0.3 N
+N5-5 b: 1 A
+N5-7 a: {to‘g‘ri chiziq|aylana*}
+N5-7 b: 6.4e-15 N

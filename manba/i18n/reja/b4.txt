@@ -1,0 +1,208 @@
+#4.1
+Сопротивление раскалённой нити лампочки более чем в 10 раз больше, чем холодной. Почему?|A glowing lamp filament has over 10 times the resistance of a cold one. Why?
+объясняю, что ток в металле переносят свободные электроны|explain that free electrons carry current in a metal
+обосновываю вывод опыта Рикке|justify the conclusion of Riecke’s experiment
+объясняю причину изменения сопротивления с температурой|explain why resistance changes with temperature
+Нагреваем|Heating
+Лампочка чаще перегорает в момент включения. Связано ли это с температурой?|Lamps often burn out when switched on. Is temperature involved?
+Если металл нагреть, его сопротивление...|If a metal is heated, its resistance...
+Оставьте 12 В, увеличьте температуру с 20 до 300 °C.|Keep 12 V and raise the temperature from 20 to 300 °C.
+Запишите сопротивление, ток и колебания ионов.|Record the resistance, the current and the ion vibrations.
+Ионы сильно колеблются и мешают электронам. У холодной нити сопротивление мало, поэтому при включении ток наибольший.|Ions vibrate strongly and block the electrons. A cold filament has low resistance, so the current is greatest at switch-on.
+В горячем металле электронов больше, значит, сопротивление меньше // Число электронов почти не меняется, а столкновений больше.|A hot metal has more electrons, so its resistance is lower // The number of electrons hardly changes, but collisions increase.
+Охлаждаем|Cooling
+Вырастет ли ток, если провод заморозить?|If we freeze the wire, does the current rise?
+При понижении температуры сила тока...|When the temperature falls, the current...
+Понизьте температуру со 100 до –100 °C.|Lower the temperature from 100 to –100 °C.
+Запишите сопротивление и ток, следите за графиком *R–T*.|Record the resistance and current and watch the *R–T* graph.
+Колебания ионов слабеют, сопротивление уменьшается, ток растёт. График близок к прямой.|Ion vibrations weaken, the resistance falls and the current rises. The graph is close to a straight line.
+При 0 °C сопротивление равно нулю // 0 °C — условный нуль шкалы Цельсия. В модели при 0 °C оно равно $R_0$.|At 0 °C the resistance is zero // 0 °C is only the zero of the Celsius scale. In this model it equals $R_0$ at 0 °C.
+Сколько электронов|How many electrons
+Сколько электронов проходит через сечение за секунду?|How many electrons pass the cross-section per second?
+Если напряжение увеличить в 2 раза, число электронов (за 1 с)...|If the voltage doubles, the number of electrons (in 1 s)...
+Сохраните температуру, увеличьте напряжение с 6 до 12 В.|Keep the temperature and raise the voltage from 6 to 12 V.
+Запишите ток и рассчитайте $N = I/e$.|Record the current and calculate $N = I/e$.
+Ток — заряд за 1 с; разделив его на заряд электрона, получим число электронов.|Current is the charge in 1 s; dividing it by the electron charge gives the number of electrons.
+Электроны рождаются в источнике и вливаются в провод // Они уже есть в металле, источник лишь приводит их в движение.|Electrons are made in the source and poured into the wire // They are already in the metal; the source only makes them move.
+#4.2
+В один стакан воды положили соль, в другой сахар. Почему лампочка горит только в одном случае?|Salt is put in one glass of water and sugar in another. Why does the lamp light in only one?
+объясняю понятия электролита и диссоциации|explain electrolyte and dissociation
+называю, к какому электроду идут ионы|say which electrode the ions move to
+сравниваю электролит и металл|compare an electrolyte with a metal
+Соль и сахар|Salt and sugar
+Можно ли на глаз узнать, проводит ли прозрачный раствор ток?|Can you tell by eye whether a clear solution conducts?
+В растворе сахара лампочка... // _ // _ // горит ярче, чем в солёном|In sugar solution the lamp... // _ // _ // is brighter than in salt solution
+Меняйте вещество: соль, сахар, дистиллированная вода.|Change the substance: salt, sugar, distilled water.
+Наблюдайте за амперметром и частицами.|Watch the ammeter and the particles.
+Соль распадается на ионы и переносит ток. Молекула сахара нейтральна, поле её не движет.|Salt splits into ions that carry current. A sugar molecule is neutral and the field does not move it.
+Любая вода проводит ток одинаково // Чистая вода проводит плохо, растворённые соли повышают проводимость.|All water conducts equally // Pure water conducts poorly; dissolved salts increase conductivity.
+Соли больше|More salt
+Лучше ли проводит более солёная вода?|Does saltier water conduct better?
+Если соли в 2 раза больше, ток...|If the salt doubles, the current...
+Увеличьте количество соли с 5 до 40 г/л.|Increase the salt from 5 to 40 g/l.
+Запишите число ионов и ток.|Record the number of ions and the current.
+Больше соли — больше ионов, то есть носителей тока. В очень концентрированном растворе рост замедляется.|More salt gives more ions, so more charge carriers. In very concentrated solution the growth slows.
+При добавлении соли растёт напряжение // Напряжение задаёт источник, изменилось сопротивление.|Adding salt raises the voltage // The source sets the voltage; it is the resistance that changed.
+Напряжение и ионы|Voltage and ions
+Что сделают ионы, если поменять полюса батареи?|What do the ions do if the battery terminals are swapped?
+Если напряжение растёт, ионы... // дрейфуют быстрее // замедляются // исчезают|If the voltage rises, the ions... // drift faster // slow down // disappear
+Увеличьте напряжение с 3 до 12 В.|Raise the voltage from 3 to 12 V.
+Запишите направление ионов и ток.|Record the direction of the ions and the current.
+Более сильное поле быстрее движет ионы. Na⁺ идёт к катоду, Cl⁻ — к аноду.|A stronger field moves the ions faster. Na⁺ goes to the cathode, Cl⁻ to the anode.
+Оба иона идут в одну сторону // Их заряды противоположны, поэтому и направления противоположны.|Both ions go the same way // Their charges are opposite, so their directions are opposite too.
+#4.3
+Когда пропустили ток, одна пластинка стала тяжелее, другая легче. Куда ушёл металл?|When current passed, one plate got heavier and the other lighter. Where did the metal go?
+объясняю электролиз через ионы|explain electrolysis in terms of ions
+рассчитываю по формуле $m = k·I·t$|calculate with $m = k·I·t$
+правильно использую единицы (мг/Кл, минута, грамм)|use units correctly (mg/C, minute, gram)
+Ток больше|A larger current
+Быстрее ли покрывает металл больший ток?|Does a larger current deposit metal faster?
+Если ток увеличить в 3 раза, масса...|If the current triples, the mass...
+Выберите медь, оставьте 10 минут. Установите ток 1, 2 и 3 А.|Choose copper and keep 10 minutes. Set the current to 1, 2 and 3 A.
+Запишите массу и отношение $m/I$.|Record the mass and the ratio $m/I$.
+При большем токе за единицу времени к катоду приходит больший заряд, значит, и больше ионов.|A larger current brings more charge per unit time, so more ions reach the cathode.
+Масса пропорциональна квадрату тока // Так в законе Джоуля–Ленца. В законе Фарадея зависимость линейная.|The mass is proportional to the square of the current // That is the Joule–Lenz law. Faraday’s law is linear.
+Время больше|A longer time
+Половина толщины покрытия получилась за 10 минут. Сколько ещё ждать?|Half the coating thickness took 10 minutes. How much longer do we wait?
+Чтобы масса выросла в 2 раза, время... // увеличится в 2 раза // увеличится в 4 раза // _|For the mass to double, the time must... // double // be 4 times longer // _
+Оставьте ток 2 А, увеличьте время с 10 до 40 минут.|Keep the current at 2 A and increase the time from 10 to 40 minutes.
+Запишите заряд и массу, найдите $m/q$.|Record the charge and mass and find $m/q$.
+$m/q$ каждый раз одинаково — это и есть электрохимический эквивалент вещества.|$m/q$ is the same each time: it is the electrochemical equivalent of the substance.
+Массу можно верно найти, подставив минуты // *k* дано в мг/**Кл**, а кулон — это ампер-секунда.|The mass comes out right with time in minutes // *k* is in mg/**C**, and a coulomb is an ampere-second.
+Другой металл|A different metal
+Какого металла выделится больше при одинаковых токе и времени?|Which metal is deposited most for the same current and time?
+Из меди, серебра и алюминия больше всего...|Of copper, silver and aluminium, the most is...
+Сохраните ток и время, меняйте металлы.|Keep the current and time and change the metal.
+Запишите массу каждого металла.|Record the mass of each metal.
+*k* зависит от вещества: у серебра наибольшее, у алюминия очень мало.|*k* depends on the substance: it is greatest for silver and very small for aluminium.
+Одинаковый заряд всегда выделяет одинаковую массу // Одинаковый заряд выделяет разные массы разных веществ.|The same charge always deposits the same mass // The same charge deposits different masses of different substances.
+#4.4
+Через три ванны прошёл одинаковый ток, но серебра выделилось втрое больше, чем меди. Почему?|The same current passed through three cells, yet over three times more silver than copper was deposited. Why?
+объясняю второй закон Фарадея через молярную массу и валентность|explain Faraday’s second law using molar mass and valency
+рассчитываю $k = M/(F·Z)$|calculate $k = M/(F·Z)$
+сравниваю массы в последовательных ваннах|compare the masses in cells in series
+Одинаковый заряд|The same charge
+Зависит ли отношение масс в трёх ваннах от заряда?|Does the ratio of the masses in the three cells depend on the charge?
+Если заряд увеличить в 2 раза, отношение масс...|If the charge doubles, the ratio of the masses...
+Увеличьте заряд с 10 до 40 кКл.|Raise the charge from 10 to 40 kC.
+Запишите массы серебра, меди и алюминия и $m_{Ag}/m_{Cu}$.|Record the masses of silver, copper and aluminium and $m_{Ag}/m_{Cu}$.
+Все три массы растут вместе с зарядом. Отношение определяет только $M/Z$: $108/31,75 = 3,4$.|All three masses grow with the charge. The ratio depends only on $M/Z$: $108/31,75 = 3,4$.
+В трёх ваннах заряд делится на три // При последовательном соединении через каждую ванну проходит весь заряд.|The charge is split three ways between the cells // In series the full charge passes through every cell.
+Влияние валентности|The effect of valency
+Почему для получения алюминия нужно так много электроэнергии?|Why does making aluminium need so much electrical energy?
+Для 1 моль алюминия (Z = 3) по сравнению с 1 моль серебра нужен заряд... // в 3 раза больше // такой же // в 3 раза меньше|For 1 mol of aluminium (Z = 3), compared with 1 mol of silver, the charge is... // 3 times more // equal // 3 times less
+При 20 кКл сравните количество атомов (моль) в каждой ванне.|At 20 kC compare the amount of atoms (mol) in each cell.
+Запишите число молей Al, Cu и Ag.|Record the number of moles of Al, Cu and Ag.
+Al³⁺ принимает три электрона. При том же числе электронов атомов алюминия в 3 раза меньше, чем серебра.|Al³⁺ takes three electrons. The same number of electrons gives 3 times fewer aluminium atoms than silver.
+Алюминий лёгкий, поэтому выделяется легче // Лёгкий атом уменьшает массу, а валентность — ещё в 3 раза.|Aluminium is light, so it is deposited more easily // A light atom reduces the mass, and the valency reduces it 3 times more.
+Обратный расчёт|Working backwards
+Можно ли, взвесив одну ванну, узнать массу в другой?|Can you weigh one cell’s deposit and know the mass in another?
+Если меди выделилось 6,35 г, то серебра...|If 6.35 g of copper is deposited, the silver is...
+Подберите заряд, при котором масса меди близка к 6,35 г.|Find the charge for which the copper mass is close to 6.35 g.
+Снимите массу серебра в этот момент.|Read the mass of silver at that point.
+6,35 г меди — это 0,1 моль, то есть 0,2 моль электронов. Столько же электронов даёт 0,2 моль, то есть 21,6 г серебра.|6.35 g of copper is 0.1 mol, which is 0.2 mol of electrons. These give 0.2 mol, or 21.6 g, of silver.
+Массы относятся как молярные массы // Нужна и валентность: как отношения $M/Z$.|The masses are in the ratio of the molar masses // Valency matters too: they are in the ratio of $M/Z$.
+#4.5
+Почему хром на руле велосипеда не ржавеет и как он «приклеен» к железу?|Why does the chrome on a bicycle handlebar not rust, and how is it “stuck” to the iron?
+различаю гальваностегию и гальванопластику|tell electroplating from electroforming
+рассчитываю толщину, массу и время покрытия|calculate coating thickness, mass and time
+оцениваю пользу и вред технологии|weigh the benefits and harms of the technology
+Время и толщина|Time and thickness
+Что делать, чтобы покрыть ложку серебром толще?|How do we give a spoon a thicker silver coating?
+Если время увеличить в 2 раза, толщина...|If the time doubles, the thickness...
+Сохраните ток и площадь, увеличьте время с 20 до 60 минут.|Keep the current and area; increase the time from 20 to 60 minutes.
+Запишите массу и толщину.|Record the mass and thickness.
+Заряд растёт, выделяется больше серебра. Площадь та же, поэтому толщина увеличивается.|More charge passes and more silver is deposited. The area is the same, so the thickness grows.
+Покрытие появляется мгновенно // Оно растёт атом за атомом по мере прихода ионов.|The coating appears instantly // It grows atom by atom as ions arrive.
+Площадь больше|A larger area
+Одинаково ли покроются большое и малое изделия при одном токе?|Are a large and a small object coated equally at the same current?
+Если площадь в 2 раза больше, толщина...|If the area is twice as large, the thickness is...
+Сохраните ток и время, увеличьте площадь с 50 до 200 см².|Keep the current and time; increase the area from 50 to 200 cm².
+Запишите массу и толщину.|Record the mass and thickness.
+Масса не меняется, потому что заряд тот же. Она распределяется по большей площади и становится тоньше.|The mass is unchanged because the charge is the same. It spreads over a larger area and gets thinner.
+На большом изделии оседает больше металла // Масса металла зависит от заряда, а не от площади.|More metal settles on a large object // The mass of metal depends on the charge, not on the area.
+Выбор тока|Choosing the current
+Можно ли увеличивать ток сколько угодно, чтобы покрыть быстрее?|Can we raise the current as much as we like to plate faster?
+Если ток увеличить в 2 раза, той же толщины достигнем... // в 2 раза быстрее // в 2 раза медленнее // за то же время|If the current doubles, we reach the same thickness... // twice as fast // twice as slowly // in the same time
+Меняя ток и время, получите толщину 10 мкм двумя способами.|Change the current and time to reach 10 μm in two ways.
+Запишите произведение $I·t$ в обоих случаях.|Record the product $I·t$ in both cases.
+$I·t$ одинаково. На практике при слишком большом токе слой получается рыхлым, поэтому есть норма.|$I·t$ is the same. In practice too large a current gives a porous layer, so there is a limit.
+Больше ток — лучше качество // Слишком быстро выросший слой получается неровным.|A larger current gives better quality // A layer that grows too fast is uneven.
+#4.6
+В вакууме нет ни одной заряженной частицы. Как же проходит ток в рентгеновской трубке?|A vacuum has no charged particles. How does current pass in an X-ray tube?
+объясняю термоэлектронную эмиссию|explain thermionic emission
+обосновываю одностороннюю проводимость вакуумного диода|explain why a vacuum diode conducts one way
+рассчитываю число электронов в пучке и ток|calculate the number of electrons in a beam and the current
+Знак анода|The sign of the anode
+Если поменять полюса батареи, ток просто пойдёт обратно?|If the battery is reversed, does the current simply flow backwards?
+Если анод отрицательный, ток... // идёт обратно // отсутствует // увеличивается|If the anode is negative, the current... // flows backwards // is absent // increases
+Температура 2000 °C. Измените анодное напряжение от –20 до +20 В.|Temperature 2000 °C. Change the anode voltage from –20 to +20 V.
+Запишите ток и движение электронов.|Record the current and the motion of the electrons.
+Электроны выходят только из раскалённого катода. Отрицательный анод их отталкивает, а сам он холодный и электронов не испускает.|Electrons leave only the hot cathode. A negative anode repels them, and being cold it emits none itself.
+Диод проводит в обе стороны, как провод // Он проводит только при положительном аноде.|A diode conducts both ways like a wire // It conducts only when the anode is positive.
+Температура катода|Cathode temperature
+Почему радиолампа начинает работать, только немного прогревшись?|Why does a radio valve work only after warming up?
+Если катод холодный, ток... // большой // почти нулевой // не меняется|If the cathode is cold, the current is... // large // almost zero // unchanged
+Оставьте 40 В, увеличьте температуру с 1000 до 2200 °C.|Keep 40 V and raise the temperature from 1000 to 2200 °C.
+Запишите, при какой температуре ток становится заметным.|Record the temperature at which the current becomes noticeable.
+Чтобы покинуть металл, электрону нужна достаточная энергия. Её даёт высокая температура.|An electron needs enough energy to leave the metal. High temperature provides it.
+Анодное напряжение вырывает электроны из катода, нагрев не нужен // При обычном напряжении эмиссия зависит от температуры.|The anode voltage pulls electrons out, so no heating is needed // At ordinary voltages emission depends on temperature.
+Насыщение|Saturation
+Если бесконечно повышать напряжение, будет ли бесконечно расти ток?|If the voltage is raised without limit, does the current rise without limit?
+При большом напряжении ток... // растёт бесконечно // перестаёт меняться // падает до нуля|At a high voltage the current... // grows without limit // stays constant // drops to zero
+Сохраните температуру, увеличьте напряжение с 0 до 100 В.|Keep the temperature and raise the voltage from 0 to 100 V.
+Найдите напряжение, при котором ток перестал расти.|Find the voltage at which the current stops rising.
+До анода доходят все электроны, вышедшие из катода. Чтобы увеличить ток ещё, нужно сильнее нагреть катод.|All the electrons leaving the cathode reach the anode. To get more current the cathode must be hotter.
+Ток всегда пропорционален напряжению // Вакуумный диод не подчиняется закону Ома.|The current is always proportional to the voltage // A vacuum diode does not obey Ohm’s law.
+#4.7
+Почему заряженный электрометр сразу разряжается, если поднести пламя спички?|Why does a charged electrometer discharge at once when a match flame is near?
+объясняю ионизацию и рекомбинацию|explain ionisation and recombination
+называю носители тока в газе|name the charge carriers in a gas
+сравниваю ток в четырёх средах|compare current in four media
+Ионизатор|The ioniser
+Когда воздух становится проводником?|When does air become a conductor?
+Если включить ионизатор, ток... // появится // исчезнет // _|If the ioniser is switched on, the current... // appears // disappears // _
+Оставьте 200 В, увеличьте мощность ионизатора с 0 до 100%.|Keep 200 V and raise the ioniser strength from 0 to 100%.
+Запишите число пар и ток.|Record the number of pairs and the current.
+Сильный ионизатор создаёт больше пар электрон–ион, носителей тока становится больше.|A strong ioniser makes more electron–ion pairs, so there are more charge carriers.
+Пламя заряжает воздух // Оно создаёт поровну электронов и положительных ионов, в целом воздух остаётся нейтральным.|The flame charges the air // It makes equal numbers of electrons and positive ions, so the air as a whole stays neutral.
+Напряжение|Voltage
+Ионы есть, а напряжение нулевое. Будет ли ток?|There are ions but no voltage. Is there a current?
+При повышении напряжения ток сначала...|As the voltage rises, the current at first...
+Оставьте ионизатор 50%, увеличьте напряжение с 0 до 400 В.|Keep the ioniser at 50% and raise the voltage from 0 to 400 V.
+Отметьте место, где рост тока прекращается.|Mark where the current stops rising.
+При малом напряжении много пар рекомбинирует по пути. С его ростом все доходят до электродов, и ток насыщается.|At low voltage many pairs recombine on the way. As it rises all of them reach the electrodes and the current saturates.
+Если есть ионы, ток обязательно есть // Без поля частицы движутся беспорядочно.|If there are ions, there must be a current // Without a field the particles move at random.
+Ионизатор выключен|The ioniser is off
+Продолжится ли ток, если убрать пламя?|Does the current continue if the flame is removed?
+Если ионизатор выключить, ток быстро... // прекратится // увеличится // сменит направление|If the ioniser is switched off, the current quickly... // stops // increases // changes direction
+Когда ток установится, уменьшите ионизатор до 0.|When the current is steady, reduce the ioniser to 0.
+Запишите, как меняется число частиц.|Record how the number of particles changes.
+Новых пар не возникает, имеющиеся рекомбинируют или доходят до электродов. Газ снова становится изолятором.|No new pairs form; the existing ones recombine or reach the electrodes. The gas becomes an insulator again.
+Однажды ионизированный газ остаётся проводником // Рекомбинация за доли секунды возвращает его в изолятор.|Once ionised, a gas stays a conductor // Recombination turns it back into an insulator in fractions of a second.
+#4.8
+Неоновая реклама светится тихо, а молния трещит. В чём разница, если и то и другое — ток в газе?|Neon signs glow quietly while lightning crackles. What is the difference if both are current in a gas?
+различаю самостоятельный и несамостоятельный разряд|tell a self-sustained discharge from a non-self-sustained one
+читаю график ток–напряжение по участкам|read a current–voltage graph section by section
+узнаю вид разряда по признакам|recognise types of discharge by their features
+Повышаем напряжение|Raising the voltage
+Какое напряжение нужно, чтобы «пробить» воздух?|What voltage is needed to break down air?
+При достаточном напряжении искра... // постепенно разгорается // появляется внезапно // никогда не появится|When the voltage is high enough, the spark... // brightens slowly // appears suddenly // never appears
+Оставьте зазор 2 мм и повышайте напряжение.|Keep the gap at 2 mm and raise the voltage.
+Запишите напряжение, при котором появилась искра.|Record the voltage at which the spark appears.
+В сухом воздухе на 1 мм нужно примерно 3 кВ. При 2 мм порог около 6 кВ.|In dry air about 3 kV is needed per 1 mm. For 2 mm the threshold is about 6 kV.
+При малом напряжении искра просто меньше // Ниже порога искры нет вообще.|At a low voltage the spark is just smaller // Below the threshold there is no spark at all.
+Меняем зазор|Changing the gap
+Можно ли оценить напряжение по длине искры со свитера?|Can you estimate the voltage from the length of a spark off a sweater?
+Если зазор увеличить в 2 раза, напряжение пробоя...|If the gap doubles, the breakdown voltage...
+Оставьте 12 кВ, увеличьте зазор с 1 до 6 мм.|Keep 12 kV and increase the gap from 1 to 6 mm.
+Найдите зазор, при котором искра исчезает.|Find the gap at which the spark disappears.
+Напряжённость поля $E = U/d$. При большом зазоре она становится меньше 3 кВ/мм.|The field strength is $E = U/d$. With a larger gap it falls below 3 kV/mm.
+Искра не зависит от расстояния // Зависит: большему зазору нужно большее напряжение.|A spark does not depend on distance // It does: a larger gap needs a higher voltage.
+Какой это разряд|Which discharge is it
+Какой разряд работает в свече двигателя, неоновой лампе и сварочном аппарате?|Which discharge works in a spark plug, a neon lamp and a welder?
+В свече бензинового двигателя разряд... // дуговой // искровой // тлеющий|In a petrol engine’s spark plug it is... // an arc // a spark // a glow discharge
+Для свечи установите d = 1 мм и найдите наименьшее напряжение.|For a spark plug set d = 1 mm and find the lowest voltage.
+Сравните результат с 220 В.|Compare the result with 220 V.
+Для 1 мм воздуха нужно 3 кВ. Поэтому в машине есть катушка, повышающая 12 В до тысяч вольт. В сжатом газе нужно ещё больше.|1 mm of air needs 3 kV. So a car has a coil that raises 12 V to thousands of volts. Compressed gas needs even more.
+Дуговому разряду нужно самое высокое напряжение // Дуга горит и при нескольких десятках вольт, ей нужен большой ток.|An arc needs the highest voltage // An arc burns even at a few tens of volts; it needs a large current.

@@ -1,0 +1,386 @@
+401 Два закреплённых положительных заряда находятся на расстоянии 30 см: {1}, {2}. На соединяющую их прямую поместили третий заряд <i>q</i>, и он остался в равновесии.|Two fixed positive charges are 30 cm apart: {1}, {2}. A third charge <i>q</i> was placed on the line joining them and stayed in equilibrium.
+402 К какому заряду ближе точка равновесия? Ответьте без расчёта и объясните почему.|Which charge is the equilibrium point closer to? Answer without calculating and explain why.
+403 Ближе к <i>q</i>₂: чтобы действие меньшего заряда сравнялось с действием большего, расстояние должно быть меньше.|Closer to <i>q</i>₂: for the smaller charge to match the effect of the larger one, the distance must be smaller.
+404 Обозначьте расстояние от <i>q</i>₁ до точки равновесия через <i>x</i>. Запишите формулой равенство двух сил.|Let <i>x</i> be the distance from <i>q</i>₁ to the equilibrium point. Write the equality of the two forces as a formula.
+405 Найдите <i>x</i>.|Find <i>x</i>.
+406 {1}, отсюда {2}, {3}.|{1}, so {2}, {3}.
+407 Сместится ли точка равновесия, если третий заряд будет в 2 раза больше?|Does the equilibrium point shift if the third charge is 2 times greater?
+408 Нет, <i>q</i> сокращается в равенстве.|No, <i>q</i> cancels in the equation.
+409 Как изменится результат, если увеличить расстояние r?|How does the result change if the distance r increases?
+410 Порошок лазерного принтера притягивается к барабану электрической силой. Инженер хочет уменьшить зазор между барабаном и порошком в 2 раза. Что это даст и чем опасно?|Toner in a laser printer is attracted to the drum by an electric force. An engineer wants to make the gap between the drum and the toner 2 times smaller. What does this give, and what is the risk?
+411 ближе к q₁|closer to q₁
+412 ближе к q₂|closer to q₂
+413 посередине|in the middle
+414 проверите, как сила зависит от заряда и расстояния|test how the force depends on charge and distance
+415 выполните расчёты по закону Кулона и начертите векторы сил|calculate with Coulomb’s law and draw force vectors
+416 построите график зависимости силы от расстояния|draw a graph of force against distance
+417 F = k·|q₁·q₂|/r².¦F = k·|q₁·q₂|/r².
+418 Сила увеличится примерно в 4 раза, порошок ляжет чётче. Но при слишком малом зазоре может проскочить искра или порошок прилипнет и там, где не нужно.|The force becomes about 4 times greater and the toner sticks more precisely. But if the gap is too small, a spark may jump or toner may stick where it is not wanted.
+419 <b>Шаг 1.</b> Переведите нКл в Кл, см в м.|<b>Step 1.</b> Convert nC to C and cm to m.
+420 <b>Шаг 2.</b> Возведите расстояние в квадрат: {1}.|<b>Step 2.</b> Square the distance: {1}.
+421 <b>Шаг 3.</b> Величину силы вычислите по модулям, а направление укажите по знакам.|<b>Step 3.</b> Calculate the size of the force from the magnitudes and state the direction from the signs.
+422 Сравните свой график с графиком соседа. Подписаны ли на осях величины и единицы? Плавно ли линия проходит вблизи точек? Назовите одну удачную сторону и дайте один совет.|Compare your graph with your partner’s. Are quantities and units written on the axes? Does the line pass smoothly near the points? Name one strength and give one piece of advice.
+423 Объясняю, как сила зависит от заряда и расстояния|I can explain how the force depends on charge and distance
+424 Показываю направление сил вектором|I can show the direction of forces with vectors
+425 поле точечного заряда|field of a point charge
+426 В пространстве вокруг заряда возникает <b>электрическое поле</b>. На другой заряд действует именно это поле. Поэтому действие проявляется и в вакууме, и без соприкосновения.|An <b>electric field</b> exists in the space around a charge. It is this field that acts on another charge. That is why the effect is felt in a vacuum and without contact.
+427 Силовые линии|Field lines
+428 Линии начинаются на положительном заряде и заканчиваются на отрицательном или в бесконечности. Они не пересекаются. Где линии гуще, поле сильнее. Поле между двумя параллельными пластинами <b>однородное</b>.|Lines start on a positive charge and end on a negative charge or at infinity. They never cross. Where they are closer together, the field is stronger. The field between two parallel plates is <b>uniform</b>.
+429 Силовые линии одиночных зарядов и пары разноимённых зарядов.|Field lines of single charges and of a pair of unlike charges.
+430 Если изменить заряд, помещённый в точку, изменится и сила, но отношение {1} останется прежним. Это отношение <i>E</i> характеризует само поле, его единица – Н/Кл. Направление совпадает с направлением силы, действующей на положительный заряд.|If the charge placed at a point changes, the force changes too, but the ratio {1} stays the same. This ratio <i>E</i> describes the field itself; its unit is N/C. Its direction is that of the force on a positive charge.
+431 Однородное поле: на положительный заряд сила действует вдоль поля, на отрицательный – против поля.|Uniform field: the force on a positive charge is along the field, on a negative charge against it.
+432 Влияние среды|Effect of the medium
+433 Диэлектрик ослабляет поле в ε раз. В керосине ε = 2,1, в воде 81. Во столько же раз уменьшается и сила Кулона.|An insulator weakens the field by a factor of ε. For kerosene ε = 2.1, for water 81. The Coulomb force also becomes ε times smaller.
+434 Диэлектрическая проницаемость некоторых веществ (приближённо)|Relative permittivity of some materials (approximate)
+435 слюда|mica
+436 воздух|air
+437 На заряд 4 нКл, помещённый в точку электрического поля, действует сила 12 мкН. a) Найдите напряжённость поля в этой точке. b) Какая сила подействует на заряд 10 нКл, помещённый в эту точку?|A force of 12 μN acts on a charge of 4 nC placed at a point in an electric field. a) Find the field strength at this point. b) What force acts on a charge of 10 nC placed at this point?
+438 {1}, отсюда {2}.|{1}, so {2}.
+439 a) 3000 Н/Кл; b) 30 мкН. При изменении заряда сила изменилась, а напряжённость – нет.|a) 3000 N/C; b) 30 μN. When the charge changed, the force changed but the field strength did not.
+440 Капля масла массой 0,2 мг неподвижно висит в вертикальном поле напряжённостью 500 Н/Кл. Найдите заряд капли. Примите {1}.|An oil drop of mass 0.2 mg hangs still in a vertical field of strength 500 N/C. Find the charge of the drop. Take {1}.
+441 Капля в равновесии, значит, электрическая сила равна силе тяжести: {1}. Отсюда|The drop is in equilibrium, so the electric force equals the weight: {1}. Hence
+442 заряд капли 4 нКл.|the charge of the drop is 4 nC.
+443 E = k·|q|/(ε·r²)¦E = k·|q|/(ε·r²)
+444 Среда считается однородной и бесконечной; зонд не изменяет поле.|The medium is taken as uniform and infinite; the probe does not change the field.
+445 На расстоянии 10 см E = 900 Н/Кл. Чему она равна на 30 см?|At 10 cm E = 900 N/C. What is it at 30 cm?
+446 В точку с E = 3000 Н/Кл поместили заряд 5 нКл. Найдите силу.|A charge of 5 nC is placed at a point where E = 3000 N/C. Find the force.
+447 В вакууме E = 8100 Н/Кл. Какой она будет в воде (ε = 81)?|In a vacuum E = 8100 N/C. What will it be in water (ε = 81)?
+448 Когда напряжённость находят по {1}, погрешности силы и заряда складываются. Пробный заряд должен быть малым, иначе он сам изменит поле.|When the field strength is found from {1}, the errors in force and charge add up. The test charge must be small, otherwise it changes the field.
+449 Сила измерена с погрешностью 3%, заряд – 2%. Какова наибольшая относительная погрешность E в процентах?|The force was measured with a 3% error and the charge with 2%. What is the largest relative error in E, in percent?
+450 Если увеличить заряд в точке в 2 раза, напряжённость поля в этой точке тоже увеличится в 2 раза.|If we make the charge at a point 2 times greater, the field strength at that point also becomes 2 times greater.
+451 Неверно. Сила увеличится в 2 раза, отношение {1} не изменится. Проверка: если на 2 нКл действует 8 мкН, на 4 нКл – 16 мкН, в обоих случаях получается 4000 Н/Кл.|Wrong. The force becomes 2 times greater; the ratio {1} does not change. Check: if 2 nC experiences 8 μN and 4 nC experiences 16 μN, both give 4000 N/C.
+452 Силовые линии могут пересекаться|Field lines can cross
+453 В точке пересечения сила имела бы два направления, а это невозможно.|At a crossing point the force would have two directions, which is impossible.
+454 На отрицательный заряд сила действует по стрелке|The force on a negative charge acts along the arrow
+455 Стрелка нарисована для положительного заряда. На отрицательный сила направлена противоположно.|The arrow is drawn for a positive charge. The force on a negative charge is opposite.
+456 Поле бывает только в воздухе|A field exists only in air
+457 Поле есть и в вакууме, там оно даже сильнее всего.|A field exists in a vacuum too; it is even strongest there.
+458 Какова единица напряжённости поля?|What is the unit of field strength?
+459 {1}, то есть ньютон на кулон.|{1}, that is newton per coulomb.
+460 На заряд 4 нКл действует сила 20 мкН. Чему равна E?|A force of 20 μN acts on a charge of 4 nC. What is E?
+461 Где начинаются силовые линии?|Where do field lines begin?
+462 в любой точке|at any point
+463 на нейтральном теле|on a neutral object
+464 на положительном заряде|on a positive charge
+465 на отрицательном заряде|on a negative charge
+466 Они начинаются на положительном и заканчиваются на отрицательном заряде или в бесконечности.|They begin on a positive charge and end on a negative one or at infinity.
+467 В однородном поле заряд приблизили к положительной пластине. Как изменится сила?|In a uniform field a charge was moved closer to the positive plate. How does the force change?
+468 В однородном поле E одинакова во всех точках.|In a uniform field E is the same at every point.
+469 В вакууме E = 420 Н/Кл. Чему она равна в керосине (ε = 2,1)?|In a vacuum E = 420 N/C. What is it in kerosene (ε = 2.1)?
+470 Заряженная капля неподвижно висит в вертикальном поле. Какое равенство верно?|A charged drop hangs still in a vertical field. Which equation is correct?
+471 Электрическая сила уравновешивает силу тяжести.|The electric force balances the weight.
+472 На расстоянии 5 см от заряда E = 3600 Н/Кл. Чему она равна на 15 см?|At 5 cm from a charge E = 3600 N/C. What is it at 15 cm?
+473 Расстояние увеличилось в 3 раза, E уменьшилась в 9 раз.|The distance is 3 times greater, so E is 9 times smaller.
+474 Ученик вычислил в таблице {1}: 9,0; 9,1; 8,9; 12,4. Какой вывод наиболее обоснован?|A student calculated {1} in a table: 9.0; 9.1; 8.9; 12.4. Which conclusion is best supported?
+475 E не зависит от расстояния|E does not depend on distance
+476 первые три значения ошибочны|the first three are wrong
+477 закон не выполняется|the law does not hold
+478 нужно повторить последнее измерение|the last measurement should be repeated
+479 Три значения согласуются, четвёртое выпадает.|Three agree with each other; the fourth stands out.
+480 Что означает место, где силовые линии гуще?|What does a place with closely spaced field lines mean?
+481 Там поле сильное.|The field is strong there.
+482 В какую сторону движется электрон в поле?|Which way does an electron move in a field?
+483 Против силовых линий, так как его заряд отрицательный.|Against the field lines, because its charge is negative.
+484 Чему равна ε в вакууме?|What is ε in a vacuum?
+485 1.|1.
+486 Почему силовые линии электрического поля не пересекаются? Подумайте, куда была бы направлена сила в точке пересечения двух линий.|Why do electric field lines never cross? Think about which way the force would point where two lines crossed.
+487 В точке пересечения сила должна была бы иметь сразу два направления, а это невозможно.|At the crossing point the force would need two directions at once, which is impossible.
+488 Какова напряжённость поля на расстоянии 3 см от точечного заряда 6 нКл?|What is the field strength 3 cm from a point charge of 6 nC?
+489 Какая сила действует на заряд 15 нКл в точке с напряжённостью 2000 Н/Кл?|What force acts on a charge of 15 nC at a point where the field strength is 2000 N/C?
+490 Какую напряжённость создаёт заряд 7 нКл, погружённый в керосин, на расстоянии 10 см от себя?|What field strength does a charge of 7 nC in kerosene produce 10 cm away?
+491 На отрицательно заряженный шарик в поле напряжённостью 800 Н/Кл действует сила 32 нН. Сколько лишних электронов на шарике? Как направлена сила относительно поля?|A force of 32 nN acts on a negatively charged ball in a field of 800 N/C. How many extra electrons are on the ball? How is the force directed relative to the field?
+492 {1}, {2} шт. Сила направлена против поля.|{1}, {2} electrons. The force is opposite to the field.
+493 Какова единица напряжённости электрического поля?|What is the unit of electric field strength?
+494 Силовые линии начинаются на отрицательном заряде.|Field lines begin on a negative charge.
+495 Y: начинаются на положительном заряде и заканчиваются на отрицательном.|Y: they begin on a positive charge and end on a negative one.
+496 Там, где силовые линии гуще, поле сильнее.|Where field lines are closer together, the field is stronger.
+497 Если увеличить заряд в точке в 2 раза, напряжённость поля в этой точке тоже увеличится в 2 раза.|If the charge at a point is made 2 times greater, the field strength at that point also becomes 2 times greater.
+498 Y: сила увеличится в 2 раза, напряжённость не изменится.|Y: the force becomes 2 times greater; the field strength does not change.
+499 В левой половине рамки начертите силовые линии одиночного положительного заряда, в правой – двух разноимённых зарядов. Не забудьте стрелки.|In the left half of the frame draw the field lines of a single positive charge; in the right half, of two unlike charges. Do not forget the arrows.
+500 Одиночный положительный заряд: линии радиальные, наружу. Пара: выходят из положительного, входят в отрицательный. Критерий: линии не пересекаются, стрелки верны, вблизи заряда линии гуще.|Single positive charge: radial lines pointing outwards. Pair: lines leave the positive and enter the negative charge. Criterion: lines do not cross, arrows are correct, lines are denser near the charge.
+501 Поле между пластинами на рис. 1.3 однородное, его напряжённость 4000 Н/Кл. В него помещены заряды A и B: {1}, {2}.|The field between the plates in Fig. 1.3 is uniform with strength 4000 N/C. Charges A and B are placed in it: {1}, {2}.
+502 Заряды в однородном поле|Charges in a uniform field
+503 Изобразите на рисунке направление силы, действующей на каждый заряд.|Draw the direction of the force on each charge.
+504 На A – вниз (к отрицательной пластине), на B – вверх (к положительной пластине).|On A downwards (towards the negative plate), on B upwards (towards the positive plate).
+505 Вычислите обе силы.|Calculate both forces.
+506 заряд A|charge A
+507 заряд B|charge B
+508 заряд A, заряд B|charge A, charge B
+509 Изменится ли сила, действующая на заряд A, если приблизить его к положительной пластине? Почему?|Does the force on charge A change if it is moved closer to the positive plate? Why?
+510 Не изменится: в однородном поле напряжённость одинакова во всех точках.|No: in a uniform field the field strength is the same at every point.
+511 Измерили поле вокруг одиночного заряда.|The field around a single charge was measured.
+512 Для каждого столбца вычислите произведение {1} (<i>r</i> в метрах). Что вы заметили?|For each column calculate the product {1} (<i>r</i> in metres). What do you notice?
+513 Везде 9 Н·м²/Кл, то есть произведение не меняется.|It is 9 N·m²/C everywhere, so the product does not change.
+514 Найдите величину заряда.|Find the size of the charge.
+515 Какой будет напряжённость на расстоянии 10 см, если этот заряд погрузить в керосин ({1})?|What will the field strength be at 10 cm if this charge is immersed in kerosene ({1})?
+516 Капля масла массой 0,4 мг с зарядом +2 нКл неподвижно висит в вертикальном однородном поле.|An oil drop of mass 0.4 mg and charge +2 nC hangs still in a vertical uniform field.
+517 На свободном месте нарисуйте каплю и две действующие на неё силы.|In the empty space draw the drop and the two forces acting on it.
+518 Вниз – сила тяжести, вверх – электрическая сила, длины равны.|Weight downwards, electric force upwards, equal lengths.
+519 Поле направлено вверх или вниз? Какова его напряжённость?|Is the field directed up or down? What is its strength?
+520 Вверх (заряд положительный). {1}.|Up (the charge is positive). {1}.
+521 Напряжённость внезапно увеличили в 2 раза. Как будет двигаться капля? Найдите её ускорение по формуле {1}, изученной в 7 классе.|The field strength was suddenly made 2 times greater. How will the drop move? Find its acceleration using the formula {1} from grade 7.
+522 Электрическая сила 8 мкН, сила тяжести 4 мкН, равнодействующая 4 мкН вверх. {1}, ускоряется вверх.|Electric force 8 μN, weight 4 μN, resultant force 4 μN upwards. {1}, it accelerates upwards.
+523 Как изменится результат, если увеличить расстояние r до зонда?|How does the result change if the probe distance r increases?
+524 На трубу завода ставят электрофильтр: частицы дыма заряжаются и притягиваются к пластине. Какие два изменения улучшат очистку?|An electric filter is fitted to a factory chimney: smoke particles are charged and attracted to a plate. Which two changes would improve the cleaning?
+525 изобразите электрическое поле силовыми линиями|draw an electric field using field lines
+526 вычислите напряжённость поля и силу|calculate field strength and force
+527 проверите равновесие заряженной капли|check the equilibrium of a charged drop
+528 E = k·|q|/(ε·r²).¦E = k·|q|/(ε·r²).
+529 Увеличить напряжённость поля или сообщить частицам больший заряд: {1} возрастёт. Нужно и вовремя очищать пластины. При слишком большой напряжённости возникнет искра.|Increase the field strength or give the particles more charge: {1} increases. The plates must also be cleaned regularly. If the field strength is too high, a spark occurs.
+530 Стрелка силовой линии показывает направление силы, действующей на <i>положительный</i> заряд. На отрицательный заряд сила действует против стрелки.|The arrow on a field line shows the direction of the force on a <i>positive</i> charge. The force on a negative charge acts against the arrow.
+531 Изображаю электрическое поле силовыми линиями|I can draw an electric field using field lines
+532 Вычисляю напряжённость поля и силу|I can calculate field strength and force
+533 Нахожу, во сколько раз среда ослабляет поле|I can find how many times the medium weakens the field
+534 заряд на проводнике|charge on a conductor
+535 Заряд на поверхности|Charge on the surface
+536 В металле заряды движутся свободно. Одноимённые заряды отталкиваются и уходят как можно дальше друг от друга, то есть на внешнюю поверхность. Внутри проводника нет ни избыточного заряда, ни электростатического поля.|Charges move freely in a metal. Like charges repel and move as far apart as possible, to the outer surface. Inside a conductor there is neither excess charge nor an electrostatic field.
+537 Распределение заряда на поверхности проводника.|Distribution of charge on the surface of a conductor.
+538 Металлическая оболочка или густая сетка защищает внутреннюю часть от внешнего поля. На этом основаны кузов автомобиля, сетка в дверце микроволновки и металлические корпуса приборов.|A metal shell or fine mesh shields the inside from an external field. A car body, the mesh in a microwave door and the metal cases of instruments work this way.
+539 Острые концы|Sharp points
+540 На шаре заряд распределён равномерно. На теле неправильной формы он скапливается на острых концах. Сильное поле там ионизует воздух и создаёт <i>электрический ветер</i>. Поэтому детали высоковольтных устройств делают округлыми.|On a sphere the charge is spread evenly. On an irregular object it crowds at sharp points. The strong field there ionises the air and creates an <i>electric wind</i>. That is why parts of high-voltage equipment are made rounded.
+541 А снаружи?|What about outside?
+542 Снаружи заряженного шара поле есть. Его рассчитывают так, как будто заряд находится в центре: {1}, где <i>r</i> – расстояние от центра, большее радиуса шара.|There is a field outside a charged sphere. It is calculated as if the charge were at the centre: {1}, where <i>r</i> is the distance from the centre and is greater than the radius of the sphere.
+543 r &lt; R: E = 0; r ≥ R: E = k·q/r²|r &lt; R: E = 0; r ≥ R: E = k·q/r²
+544 Для тела с остриём поле показано только качественно.|For the pointed object the field is shown only qualitatively.
+545 Чему равна E (в Н/Кл) в точке внутри шара?|What is E, in N/C, at a point inside the sphere?
+546 Внутри проводника в равновесии поле равно нулю.|Inside a conductor in equilibrium the field is zero.
+547 Почему конец стержня молниеотвода острый?|Why is the tip of a lightning rod sharp?
+548 У острия поле сильное, воздух ионизуется, и молния направляется именно к стержню.|The field is strong at the tip, the air is ionised and the lightning heads for the rod.
+549 Чему равна E на расстоянии 30 см от центра шара с зарядом 1 нКл?|What is E 30 cm from the centre of a sphere with a charge of 1 nC?
+550 Модель показывает идеальное равновесие. В реальной клетке есть отверстия, поэтому поле внутри не точно нулевое, а очень малое.|The model shows ideal equilibrium. A real cage has holes, so the field inside is not exactly zero but very small.
+551 Снаружи 2000 Н/Кл, внутри клетки осталось 10 Н/Кл. Сколько процентов поля прошло?|Outside it is 2000 N/C, inside the cage 10 N/C remains. What percentage of the field got through?
+552 В автомобиле человека защищают резиновые колёса, ведь резина не проводит ток.|In a car people are protected by the rubber tyres, because rubber does not conduct.
+553 Главная защита – металлический кузов: заряд проходит по его внешней поверхности. Для молнии, пробившей километры воздуха, несколько сантиметров резины не преграда.|The main protection is the metal body: the charge passes over its outer surface. For lightning that has broken through kilometres of air, a few centimetres of rubber is no barrier.
+554 Заряд распределяется равномерно по всему объёму металла|Charge spreads evenly through the whole volume of the metal
+555 Заряды отталкиваются и выходят на поверхность. Шарик, коснувшийся внутренней стенки, не заряжается.|Charges repel and move to the surface. A ball that touches the inner wall does not become charged.
+556 Клетка обязательно должна быть из сплошного металла|The cage must be made of solid metal
+557 Густая металлическая сетка тоже защищает, лишь бы отверстия были малы.|A fine metal mesh also protects, as long as the holes are small.
+558 Машина с матерчатым верхом тоже безопасна|A car with a fabric roof is just as safe
+559 Ткань – диэлектрик, металлическая оболочка вокруг пассажира прерывается.|Fabric is an insulator, so the metal shell around the passenger is broken.
+560 Чему равна E внутри заряженного металлического шара?|What is E inside a charged metal sphere?
+561 бесконечно велика|infinitely large
+562 В равновесии внутри проводника поля нет.|In equilibrium there is no field inside a conductor.
+563 Где на теле неправильной формы заряд гуще всего?|Where on an irregular object is the charge densest?
+564 во впадине|in the hollow
+565 в центре|at the centre
+566 везде одинаково|the same everywhere
+567 на острие|at the sharp tip
+568 На острие заряды скапливаются.|Charges crowd at a sharp tip.
+569 Какое устройство – пример клетки Фарадея?|Which device is an example of a Faraday cage?
+570 пластмассовая коробка|a plastic box
+571 стеклянная банка|a glass jar
+572 металлическая сетка в дверце микроволновки|the metal mesh in a microwave door
+573 резиновая перчатка|a rubber glove
+574 Металлическая сетка удерживает излучение внутри.|The metal mesh keeps the radiation inside.
+575 Зондом коснулись внутренней стенки полого шара и поднесли его к электроскопу. Что наблюдается?|A probe touched the inner wall of a hollow sphere and was taken to an electroscope. What is observed?
+576 листочки широко расходятся|the leaves open wide
+577 электроскоп заряжается положительно|the electroscope becomes positively charged
+578 проскакивает искра|a spark jumps
+579 листочки не расходятся|the leaves do not open
+580 На внутренней стенке избыточного заряда нет.|There is no excess charge on the inner wall.
+581 Радиус шара 10 см, заряд 4 нКл. Чему равна E на расстоянии 20 см от центра?|A sphere has radius 10 cm and charge 4 nC. What is E 20 cm from the centre?
+582 Какая форма лучше для высоковольтного устройства?|Which shape is best for a high-voltage device?
+583 гладкий шар|a smooth sphere
+584 коробка с острыми рёбрами|a box with sharp edges
+585 игла|a needle
+586 диск с зубьями пилы|a saw-toothed disc
+587 На гладкой поверхности поле слабее, воздух не ионизуется.|The field is weaker on a smooth surface, so the air is not ionised.
+588 Телефон положили в металлическую кастрюлю, но звонок прошёл. Какая причина наиболее вероятна?|A phone was put in a metal pot, but a call still got through. What is the most likely reason?
+589 крышка закрыта неплотно|the lid is not tightly closed
+590 телефон не заряжен|the phone is not charged
+591 кастрюля очень тяжёлая|the pot is very heavy
+592 металл усиливает сигнал|metal amplifies the signal
+593 Сигнал проходит через щель, оболочка не сплошная.|The signal passes through the gap; the shell is not continuous.
+594 Зачем нужны тонкие проволочки на крыле самолёта?|What are the thin wires on an aircraft wing for?
+595 чтобы отводить накопленный заряд в воздух|to release the built-up charge into the air
+596 чтобы нагревать крыло|to heat the wing
+597 чтобы измерять скорость|to measure speed
+598 чтобы заменить антенну|to replace the antenna
+599 С острых концов заряд легко уходит в воздух.|Charge escapes easily into the air from sharp points.
+600 Где находится заряд металлического шара?|Where is the charge on a metal sphere?
+601 На внешней поверхности.|On its outer surface.
+602 Что такое электрический ветер?|What is electric wind?
+603 Поток ионизованного воздуха у острия.|A flow of ionised air near a sharp tip.
+604 Почему в лифте ухудшается телефонная связь?|Why does the phone signal get worse in a lift?
+605 Металлическая кабина, как клетка Фарадея, задерживает сигнал.|The metal cabin blocks the signal like a Faraday cage.
+606 Чему равна напряжённость электрического поля внутри металлического шара? Почему?|What is the electric field strength inside a metal sphere? Why?
+607 Нулю. Избыточные заряды выходят на поверхность, и внутри их поля уничтожают друг друга.|Zero. Excess charges move to the surface, and their fields cancel inside.
+608 Если плотно завернуть мобильный телефон в фольгу, до него нельзя дозвониться. Объясните почему.|If you wrap a mobile phone tightly in foil, it cannot be called. Explain why.
+609 Фольга служит проводящей оболочкой (экраном) и не пропускает внутрь внешнее электромагнитное поле.|The foil acts as a conducting shell (screen) and does not let the external electromagnetic field in.
+610 Почему металлические детали высоковольтных устройств делают округлыми и гладкими?|Why are the metal parts of high-voltage equipment made rounded and smooth?
+611 На острых концах заряд скапливается, и начинается разряд в воздух. На округлой поверхности поле слабее.|Charge crowds at sharp points and discharge into the air begins. The field is weaker on a rounded surface.
+612 Какое утверждение о напряжённости поля внутри заряженного полого металлического шара верно?|Which statement about the field strength inside a charged hollow metal sphere is correct?
+613 такая же, как на поверхности|the same as at the surface
+614 зависит от радиуса шара|it depends on the radius of the sphere
+615 На рис. 1.4 показано сечение заряженного полого металлического тела.|Fig. 1.4 shows a section of a charged hollow metal object.
+616 Заряженный полый проводник|Charged hollow conductor
+617 Вблизи какой точки заряд расположен гуще всего?|Near which point is the charge densest?
+618 A (остриё).|A (the sharp tip).
+619 В какой точке напряжённость поля равна нулю?|At which point is the field strength zero?
+620 D (внутри полости).|D (inside the cavity).
+621 Шариком на изолирующей ручке коснулись сначала точки B, затем D, каждый раз поднося его к электроскопу. Что наблюдается?|A ball on an insulating handle touched point B and then point D, and was taken to an electroscope each time. What is observed?
+622 После B листочки разойдутся, после D – нет, так как заряд находится только на внешней поверхности.|After B the leaves open, after D they do not, because the charge is only on the outer surface.
+623 На каком свойстве основана каждая ситуация? Напишите букву Q (клетка Фарадея) или U (остриё).|Which property is each situation based on? Write Q (Faraday cage) or U (sharp tip).
+624 Металлическая сетка в дверце микроволновки.|The metal mesh in a microwave door.
+625 Конец стержня молниеотвода тонкий.|The tip of a lightning rod is thin.
+626 Тонкие металлические проволочки на крыле самолёта отводят заряд в воздух.|Thin metal wires on an aircraft wing release charge into the air.
+627 Точный измерительный прибор помещён в металлический корпус.|A precise measuring instrument is placed in a metal box.
+628 В автомобиль ударила молния. Пассажиры не пострадали.|Lightning struck a car. The passengers were not hurt.
+629 Объясните, каким путём заряд ушёл в землю.|Explain the path the charge took to the ground.
+630 Заряд проходит по внешней поверхности металлического кузова и через колёса (или искрой поверх них) уходит в землю, внутри поля почти нет.|The charge flows over the outer surface of the metal body and through the wheels (or by a spark over them) to the ground; there is almost no field inside.
+631 Защитит ли так же автомобиль с матерчатым верхом? Обоснуйте.|Would a car with a fabric roof protect in the same way? Justify.
+632 Нет или гораздо хуже: ткань – диэлектрик, вокруг пассажира нет сплошной металлической оболочки.|No, or much less well: fabric is an insulator, so there is no continuous metal shell around the passenger.
+633 Проведите исследование дома: какая посуда задерживает сигнал телефона? Выберите три предмета, например металлическую кастрюлю (с крышкой), пластмассовую коробку, фольгу. Положите телефон внутрь и позвоните на него. Не кладите телефон на нагревательные приборы.|Do a home investigation: which container blocks a phone signal? Choose three, for example a metal pot (with lid), a plastic box, foil. Put the phone inside and call it. Do not place the phone on heating appliances.
+634 Результаты наблюдений|Observation results
+635 Посуда|Container
+636 Предположение: пройдёт ли звонок?|Prediction: will the call get through?
+637 Какой вывод следует из ваших результатов?|What conclusion follows from your results?
+638 Критерий: металлическая посуда задерживает или сильно ослабляет сигнал, пластмассовая нет; вывод опирается на результаты таблицы.|Criterion: metal containers block or greatly weaken the signal, plastic does not; the conclusion is based on the results in the table.
+639 Если и металлическая посуда не полностью задержала сигнал, в чём может быть причина?|If the metal container did not block the signal completely, what could be the reason?
+640 Крышка закрыта неплотно, сигнал проходит через щель; в посуде есть большое отверстие; базовая станция близко.|The lid is not tight and the signal passes through the gap; the container has a large hole; the base station is close.
+641 Для высоковольтной лаборатории проектируют металлический колпак. Один инженер предложил коробку с острыми рёбрами, другой – округлый шар. Что выберете вы? Приведите не менее двух доводов.|A metal cap is being designed for a high-voltage laboratory. One engineer proposed a box with sharp edges, another a round sphere. Which would you choose? Give at least two arguments.
+642 Шар: заряд распределяется равномерно, а на острых рёбрах поле резко усиливается и ионизует воздух, заряд теряется и возможна искра. Критерий: упомянуты плотность заряда и ионизация.|The sphere: charge spreads evenly, while at sharp edges the field becomes very strong and ionises the air, charge is lost and a spark is possible. Criterion: charge density and ionisation are mentioned.
+643 Наблюдение электрического ветра (показывает учитель)|Observing electric wind (shown by the teacher)
+644 Как изменится результат, если увеличить расстояние от центра до зонда?|How does the result change if the distance from the centre to the probe increases?
+645 В школу купили чувствительный измерительный прибор, но электрофорная машина рядом искажает показания. Какую защиту вы предложите?|A school bought a sensitive measuring instrument, but an electrostatic machine nearby disturbs its readings. What protection do you suggest?
+646 остриё|sharp tip
+647 определите, где на проводнике располагается заряд|find where charge sits on a conductor
+648 примените свойства клетки Фарадея и острия в жизненных ситуациях|apply the properties of a Faraday cage and a sharp tip to real situations
+649 r < R: E = 0; r ≥ R: E = k·q/r².|r < R: E = 0; r ≥ R: E = k·q/r².
+650 Поместить прибор в заземлённый металлический корпус или сетку. Внешнее поле внутрь не проникнет. Пластмассовая коробка не поможет.|Put the instrument inside an earthed metal box or mesh. The external field will not get in. A plastic box does not help.
+651 То, что поле внутри проводника <i>равно нулю</i>, не значит, что его нет снаружи. Клетка защищает то, что внутри.|That the field inside a conductor is <i>zero</i> does not mean there is no field outside. The cage protects what is inside.
+652 Объясняю, что заряд располагается на внешней поверхности проводника|I can explain that charge sits on the outer surface of a conductor
+653 Показываю свойство острия на жизненном примере|I can show the property of a sharp tip with a real-life example
+654 расстояние до молнии|distance to lightning
+655 Заряд в облаке|Charge in a cloud
+656 В облаке льдинки и капли сталкиваются и заряжаются. Лёгкие положительные частицы поднимаются вверх, более тяжёлые отрицательные остаются внизу. Поверхность земли под облаком заряжается положительно.|In a cloud, ice particles and drops collide and become charged. Light positive particles rise; heavier negative ones stay below. The ground under the cloud becomes positively charged.
+657 Заряженное облако и молниеотвод.|A charged cloud and a lightning rod.
+658 Молния и гром|Lightning and thunder
+659 Когда поле становится очень сильным, воздух ионизуется, превращается в проводник, и вспыхивает гигантская искра. Воздух на её пути резко нагревается и расширяется, этот звук и есть <b>гром</b>.|When the field becomes very strong, the air is ionised and turns into a conductor, and a giant spark flashes. The air in its path heats up and expands suddenly; this sound is <b>thunder</b>.
+660 Как найти расстояние|Finding the distance
+661 Свет приходит почти мгновенно, а звук проходит 340 м за секунду. Поэтому {1}: каждые 3 секунды соответствуют примерно 1 км.|Light arrives almost instantly, while sound travels 340 m every second. So {1}: every 3 seconds correspond to about 1 km.
+662 Защита|Protection
+663 Молния чаще бьёт в высокие предметы. <b>Молниеотвод</b> отводит заряд в землю в обход здания. В открытом поле не стойте под одиноким деревом, выйдите из воды, укройтесь в здании или закрытом автомобиле.|Lightning usually strikes tall objects. A <b>lightning rod</b> carries the charge to the ground, bypassing the building. In open country do not stand under a lone tree, get out of the water, and go into a building or a closed car.
+664 Гром услышали через 6 с после вспышки молнии. На каком расстоянии была молния?|Thunder was heard 6 s after the lightning flash. How far away was the lightning?
+665 Известная из 7 класса формула: {1}.|The formula known from grade 7: {1}.
+666 молния была на расстоянии примерно 2 км. Удобное правило: каждые 3 секунды соответствуют 1 км.|the lightning was about 2 km away. A handy rule: every 3 seconds correspond to 1 km.
+667 Во время грозы - Не стойте под одиноким деревом, столбом или стогом. - Не оставайтесь в открытом поле, на холме, в воде; если купаетесь, сразу выходите на берег. - Если рядом есть здание или закрытый автомобиль, укройтесь внутри. - Если остались на открытом месте, присядьте, сдвинув ноги, не ложитесь на землю. - Дома отключите проводные электроприборы от розеток.|During a thunderstorm - Do not stand under a lone tree, pole or haystack. - Do not stay in an open field, on a hill or in water; if you are swimming, get to the shore at once. - If there is a building or a closed car nearby, go inside. - If you are caught in the open, crouch with your feet together; do not lie on the ground. - At home, unplug wired electrical appliances.
+668 Ветер и эхо не учтены; считается, что свет приходит мгновенно.|Wind and echo are ignored; light is taken to arrive instantly.
+669 Гром услышали через 5 с. Найдите расстояние.|Thunder was heard after 5 s. Find the distance.
+670 Время уменьшилось с 9 с до 6 с. На сколько метров приблизилась туча?|The time fell from 9 s to 6 s. How many metres closer did the cloud come?
+671 Скорость 340 м/с, расстояние 2,04 км. Найдите время.|Speed 340 m/s, distance 2.04 km. Find the time.
+672 При ручном нажатии секундомера время реакции около 0,2–0,3 с. Это даёт ошибку расстояния {1}.|When a stopwatch is pressed by hand, the reaction time is about 0.2–0.3 s. This gives a distance error of {1}.
+673 Если ошибка реакции 0,2 с, какова ошибка расстояния?|If the reaction error is 0.2 s, what is the error in distance?
+674 Гром услышали через 3 секунды, значит, до молнии 3 км.|Thunder was heard after 3 seconds, so the lightning is 3 km away.
+675 Неверно: {1}, то есть примерно 1 км. Каждые 3 секунды соответствуют 1 км.|Wrong: {1}, that is about 1 km. Every 3 seconds correspond to 1 km.
+676 Под одиноким деревом можно укрыться от молнии|You can shelter from lightning under a lone tree
+677 В высокое дерево молния бьёт часто. От него нужно отойти.|Lightning often strikes a tall tree. Move away from it.
+678 Молниеотвод отталкивает молнию|A lightning rod repels lightning
+679 Он принимает молнию на себя и отводит заряд по проводу в землю.|It takes the strike itself and carries the charge through a wire to the ground.
+680 Резиновые сапоги защищают от молнии|Rubber boots protect from lightning
+681 Для искры, пробившей километры воздуха, тонкая резина не преграда.|Thin rubber is no barrier to a spark that has broken through kilometres of air.
+682 Между вспышкой и громом прошло 4 с. Каково расстояние?|4 s passed between the flash and the thunder. What is the distance?
+683 Отчего возникает гром?|What causes the sound of thunder?
+684 от резкого расширения нагретого воздуха|the sudden expansion of heated air
+685 от капель дождя|raindrops
+686 от сотрясения земли|shaking of the ground
+687 от столкновения туч|clouds hitting each other
+688 Воздух на пути искры расширяется подобно взрыву.|The air in the path of the spark expands explosively.
+689 Где безопаснее всего во время грозы?|Where is the safest place in a thunderstorm?
+690 закрытый автомобиль с металлическим кузовом|a closed car with a metal body
+691 под одиноким деревом|under a lone tree
+692 берег озера|a lake shore
+693 холм|a hill
+694 Кузов играет роль клетки Фарадея.|The car body acts as a Faraday cage.
+695 С молнией в землю ушло 16 Кл. Сколько это электронов?|Lightning carried 16 C to the ground. How many electrons is that?
+696 Без какой части молниеотвод становится опасным?|Without which part does a lightning rod become dangerous?
+697 цвет крыши|the colour of the roof
+698 антенна рядом со стержнем|the antenna next to the rod
+699 краска стержня|the paint on the rod
+700 провод, соединённый с землёй|the wire connected to the ground
+701 Если заряд не может уйти в землю, он пройдёт через здание.|If the charge cannot reach the ground, it passes through the building.
+702 За 10 минут туча приблизилась на 3 км. Какова её скорость?|In 10 minutes the cloud came 3 km closer. What is its speed?
+703 Если нижняя часть тучи отрицательна, как заряжается поверхность земли под ней?|If the bottom of the cloud is negative, how is the ground beneath it charged?
+704 попеременно меняется|it alternates
+705 не заряжается|it is not charged
+706 Электроны в земле отталкиваются, на поверхности остаётся положительный заряд.|Electrons in the ground are repelled, leaving positive charge at the surface.
+707 Какой факт показывает, что туча удаляется?|Which fact shows that the cloud is moving away?
+708 похолодало|it got colder
+709 время запаздывания растёт|the delay is getting longer
+710 дождь усилился|the rain got heavier
+711 вспышка ярче|the flash is brighter
+712 Запаздывание пропорционально расстоянию.|The delay is proportional to the distance.
+713 Скольким километрам соответствует запаздывание 12 секунд?|How many kilometres does a delay of 12 seconds mean?
+714 Примерно 4 км: {1}.|About 4 km: {1}.
+715 Что делают дома во время грозы?|What should you do at home during a thunderstorm?
+716 Проводные приборы отключают от розеток, держатся подальше от окон.|Unplug wired appliances and stay away from windows.
+717 Почему опасно оставаться в воде?|Why is it dangerous to stay in water?
+718 Вода проводит ток, а на открытом месте человек оказывается самой высокой точкой.|Water conducts current, and in the open a person becomes the highest point.
+719 Молния и гром происходят одновременно. Почему мы не воспринимаем их одновременно?|Lightning and thunder happen at the same time. Why do we not sense them at the same time?
+720 Свет очень быстрый (300 000 км/с), а звук идёт со скоростью 340 м/с.|Light is very fast (300 000 km/s), while sound travels at 340 m/s.
+721 Гром услышали через 4,5 с после вспышки. При следующей молнии это время составило 3 с. Гроза приближается или удаляется? Вычислите оба расстояния.|Thunder was heard 4.5 s after the flash. For the next flash the time was 3 s. Is the storm approaching or moving away? Calculate both distances.
+722 первая|the first
+723 вторая|the second
+724 туча|the cloud
+725 первая, вторая, туча|the first, the second, the cloud
+726 Приближается: 1530 м, затем 1020 м.|Approaching: 1530 m, then 1020 m.
+727 При ударе молнии в землю ушёл заряд 20 Кл. Заряду скольких электронов он равен?|A lightning strike carried a charge of 20 C to the ground. How many electrons have this charge?
+728 Какая опасность возникнет для здания, если провод заземления молниеотвода оборвётся?|What danger arises for a building if the earth wire of its lightning rod breaks?
+729 Заряд не сможет уйти в землю, ток пройдёт по стенам, проводам или трубам здания и вызовет пожар и травмы.|The charge cannot reach the ground; the current passes through the walls, wiring or pipes and causes fire and injury.
+730 В таблице дано время между вспышкой молнии и звуком грома.|The table gives the time between the lightning flash and the sound of thunder.
+731 Найдите расстояние до первой молнии. Скорость звука 340 м/с.|Find the distance to the first lightning. The speed of sound is 340 m/s.
+732 Опишите по таблице, как двигалась грозовая туча.|Use the table to describe how the storm cloud moved.
+733 До третьей молнии приближалась (4080, 3060, 2040 м), затем начала удаляться (2380 м).|It approached until the third flash (4080, 3060, 2040 m), then began to move away (2380 m).
+734 Дайте совет человеку, который укрылся под одиноким тополем на краю поля, и объясните причину.|Advise a person sheltering under a lone poplar at the edge of a field, and explain why.
+735 Отойти от тополя и присесть в низине, сдвинув ноги. В одинокое высокое дерево молния бьёт чаще.|Move away from the poplar and crouch in a low place with feet together. Lightning strikes a lone tall tree more often.
+736 Пронумеруйте этапы образования молнии в правильном порядке (1–5).|Number the stages of lightning formation in the correct order (1–5).
+737 …… Воздух становится проводником, вспыхивает искра.|…… The air becomes a conductor and a spark flashes.
+738 …… Льдинки и капли воды сталкиваются и заряжаются.|…… Ice particles and water drops collide and become charged.
+739 …… Воздух резко нагревается и расширяется, слышен гром.|…… The air heats up and expands suddenly; thunder is heard.
+740 …… Нижняя часть тучи заряжается отрицательно.|…… The bottom of the cloud becomes negatively charged.
+741 …… Поверхность земли под тучей заряжается положительно.|…… The ground under the cloud becomes positively charged.
+742 воздух становится проводником|the air becomes a conductor
+743 частицы сталкиваются и заряжаются|particles collide and become charged
+744 воздух нагревается, гремит гром|the air heats up, thunder sounds
+745 низ тучи заряжается отрицательно|the bottom of the cloud becomes negative
+746 поверхность земли заряжается положительно|the ground becomes positive
+747 воздух становится проводником, частицы сталкиваются и заряжаются, воздух нагревается, гремит гром, низ тучи заряжается отрицательно, поверхность земли заряжается положительно|the air becomes a conductor, particles collide and become charged, the air heats up, thunder sounds, the bottom of the cloud becomes negative, the ground becomes positive
+748 Сверху вниз: 4, 1, 5, 2, 3.|From top to bottom: 4, 1, 5, 2, 3.
+749 Найдите расстояние по времени между вспышкой и громом.|Find the distance from the time between the flash and the thunder.
+750 На рис. 1.5 изображена деревня во время грозы.|Fig. 1.5 shows a village during a thunderstorm.
+751 Во время грозы|During a thunderstorm
+752 Какое из мест A, B, D, E самое безопасное?|Which of the places A, B, D, E is the safest?
+753 D (внутри закрытого автомобиля).|D (inside the closed car).
+754 Почему опасно каждое из остальных мест? Запишите по одной причине.|Why is each of the other places dangerous? Write one reason for each.
+755 A: одинокое высокое дерево, молния часто бьёт в высокие предметы; B: в открытом поле сам человек – самая высокая точка; E: вода проводит ток, место открытое.|A: a lone tall tree, lightning often strikes tall objects; B: in an open field the person is the highest point; E: water conducts current and the place is open.
+756 Малика услышала гром в 14:00 через 15 с после вспышки, а в 14:10 – через 6 с.|At 14:00 Malika heard thunder 15 s after the flash, and at 14:10, 6 s after.
+757 Найдите расстояние до грозы в оба момента.|Find the distance to the storm at both times.
+758 5100 м и 2040 м.|5100 m and 2040 m.
+759 Если туча движется прямо к Малике, какова её скорость? Дайте ответ в м/с и км/ч.|If the cloud is moving straight towards Malika, what is its speed? Give the answer in m/s and km/h.
+760 Через какое время после 14:10 туча окажется над Маликой?|How long after 14:10 will the cloud be above Malika?
+761 {1}, то есть около 7 минут.|{1}, that is about 7 minutes.
+762 С молнией в землю ушёл заряд 24 Кл.|Lightning carried a charge of 24 C to the ground.
+763 Заряду скольких электронов он равен?|How many electrons have this charge?
+764 Вблизи молнии напряжённость электрического поля достигла 200 000 Н/Кл. Какая сила действует там на дождевую каплю с зарядом 0,01 нКл?|Near lightning the electric field strength reached 200 000 N/C. What force acts there on a raindrop with a charge of 0.01 nC?
+765 Масса капли 4 мг. Сравните электрическую силу с силой тяжести.|The mass of the drop is 4 mg. Compare the electric force with the weight.
+766 {1}, электрическая сила в 20 раз меньше.|{1}, the electric force is 20 times smaller.
+767 Составьте проект защиты здания вашей школы от молнии.|Design lightning protection for your school building.
+768 Сделайте простой чертёж здания и обозначьте стержень молниеотвода, провод и закопанный в землю металл.|Draw a simple sketch of the building and label the lightning rod, the wire and the metal buried in the ground.
+769 Стержень в самой высокой точке, провод непрерывный, нижний конец соединён с металлом, закопанным в землю.|The rod is at the highest point, the wire is continuous, its lower end is joined to metal buried in the ground.
+770 Зачем нужна каждая часть и из какого материала она должна быть?|What is each part for, and what material should it be made of?
+771 Стержень: высокий и острый, принимает молнию на себя; толстый металлический провод: проводит заряд в обход стен; металл в земле: рассеивает заряд в почве. Всё должно быть из проводника (металла).|Rod: tall and sharp, takes the strike; thick metal wire: carries the charge past the walls; metal in the ground: spreads the charge into the soil. All must be conductors (metal).
+772 Задание из учебника: памятка по безопасности при грозе|Textbook task: lightning safety leaflet
+773 Работайте в группе из трёх человек. Определите 3 самых опасных при грозе места в вашем селе или районе. Для каждого запишите физическую причину: высота, открытость, вода или металл. Затем подготовьте для младших школьников иллюстрированную памятку на одну страницу.|Work in groups of three. Identify the 3 most dangerous places during lightning in your village or neighbourhood. Write the physical reason for each: height, openness, water or metal. Then make a one-page illustrated leaflet for younger pupils.
+774 Оцените памятку другой группы по трём критериям: верны ли советы, объяснена ли причина, поймёт ли её ребёнок 10 лет?|Assess another group’s leaflet by three criteria: is the advice correct, is the reason explained, would a 10-year-old understand it?
+775 Как изменится результат, если увеличить расстояние до молнии?|How does the result change if the distance to the lightning increases?
+776 На экскурсии в открытом поле началась гроза. Запаздывание 9 с, через 5 минут – 5 с. В 1 км есть здание, в 100 м – одинокий тополь. Какое решение вы примете?|On a class trip a thunderstorm began in an open field. The delay was 9 s, and 5 minutes later 5 s. There is a building 1 km away and a lone poplar 100 m away. What will you decide?
+777 приближается|approaching
+778 удаляется|moving away
+779 вычислите расстояние до молнии и перемещение тучи|calculate the distance to lightning and the movement of the cloud
+780 оцените опасность молнии и обоснуете меры защиты|assess the danger of lightning and justify protective measures
+781 Туча приближается: с 3060 м до 1700 м. Нужно сразу идти к зданию. Если не успеть, присесть в низине подальше от тополя, сдвинув ноги.|The cloud is approaching: from 3060 m to 1700 m. Head for the building at once. If there is no time, crouch in a low place away from the poplar with feet together.
+782 Посмотрите на свой проект и спросите себя: не прерывается ли где-нибудь путь заряда до земли? Смог ли я объяснить назначение каждой части физическими терминами? Что можно написать точнее?|Look at your design and ask yourself: is the path of the charge to the ground broken anywhere? Could I explain the job of each part in physics terms? What could be written more precisely?
+783 Поэтапно объясняю, как возникает молния|I can explain step by step how lightning forms
+784 Вычисляю расстояние по времени между вспышкой и громом|I can calculate distance from the time between flash and thunder
+785 Обосновываю правила защиты от молнии|I can justify the lightning safety rules
+786 Контрольная по главе 1|Chapter 1 test

@@ -1,0 +1,462 @@
+@5.1 magnit
+S Magnitni ikkiga bo'lsak, faqat N qutbli bo'lak olamizmi?
+N magnit qutblarining o'zaro ta'sirini aytaman
+N magnitlanishni domenlar orqali tushuntiraman
+N magnitga tortiladigan moddalarni ajrataman
+H Doimiy magnit|Magnitlangan holatini uzoq saqlaydigan jism **doimiy magnit**. U temir, po'lat, nikel va kobaltni kuchli tortadi. Mis va aluminiyni sezilarli tortmaydi.
+H Qutblar|Ta'sir uchlarida eng kuchli. Bir xil qutblar itarishadi, har xil qutblar tortishadi.
+F f5_1
+H Bo'linsa-chi?|Har bir bo'lak ikki qutbli butun magnit bo'ladi. *n* marta kesilsa, $n + 1$ ta magnit va $2(n + 1)$ ta qutb hosil bo'ladi.
+H Domenlar|Temir ichida mayda magnit sohalar bor. Ular tartibsiz bo'lsa, ta'siri yo'qoladi. Bir tomonga tizilsa, jism magnitga aylanadi. Qizdirish va urish tartibni buzadi.
+R Kesamiz @k=0,D=100 #k
+q Magnitni maydalab, alohida N qutb olsa bo'ladimi?
+t 2 marta kesilgan magnitda nechta qutb bor? // 2 // 4 // 6*
+b Kesishlar sonini 0 dan 3 gacha oshiring.
+k Bo'laklar va qutblar sonini yozing.
+e Har bir kesimda yangi N va S paydo bo'ladi, chunki domenlar o'sha tomonga qaragancha qoladi.
+x Kesilsa, bir bo'lak N, ikkinchisi S bo'ladi // Har bir bo'lakda ikkala qutb ham bor.
+y Magnit 4 marta kesildi. Jami nechta qutb? // 10 ta // $2·(4 + 1) = 10$.
+R Domenlarni tizamiz @k=0,D=0 #D
+q Oddiy mixni qanday qilib magnitga aylantiramiz?
+t Domenlar tartibi oshsa, magnit... // kuchayadi* // kuchsizlanadi // o'zgarmaydi
+b Tartibni 0 dan 100% ga oshiring.
+k Domenlar yo'nalishi va qisqichlar sonini yozing.
+e Magnit bilan bir tomonga ishqalash domenlarni tizadi. Hamma domen tizilgach, bundan ortiq kuchaymaydi.
+x Ishqalashda magnitdan mixga "magnit modda" o'tadi // Hech narsa o'tmaydi, mixning o'z domenlari buriladi.
+y Tartib 25% da magnit 3 ta, 100% da necha marta ko'p qisqich tutadi (proporsional deb oling)? // 4 marta // $100/25 = 4$.
+R Magnitni buzamiz @k=0,D=100 #D,k
+q Magnitni bir necha marta yerga tushirsak, nima bo'ladi?
+t Kuchli urilgan magnit... // kuchayadi // kuchsizlanadi* // o'zgarmaydi
+b Tartibni 100 dan 20% ga tushiring.
+k Tortish kuchi o'zgarishini yozing.
+e Silkinish va issiqlik domenlarni tartibsizlashtiradi. Temir 770 °C dan yuqorida magnit xossasini yo'qotadi.
+x Kuchsizlangan magnitning qutblari yo'qoladi // Qutblar bor, ta'siri kichikroq.
+y Magnit avval 20 ta, tushgandan keyin 14 ta qisqich ko'tardi. Kuchi necha foizga kamaydi? // 30 % // $6/20·100% = 30%$.
+U Qisqichlar soni butun son, shuning uchun natija ±1 qisqich aniqlikda. O'lchashni bir necha marta takrorlang. // Uch urinishda 11, 13 va 12 ta qisqich. O'rtachasi? // 12 ta // $36/3 = 12$.
+I Magnit hamma metallni tortadi, shuning uchun oltin uzukni magnit bilan topish mumkin. // Magnit oltin, mis va aluminiyni sezilarli tortmaydi. Bu xossadan aksincha foydalaniladi: magnitga tortilgan "oltin" qalbaki.
+X Katta magnit doim kuchliroq // Kuch moddaga va domenlar tartibiga ham bog'liq: kichik neodim magnit katta oddiysidan kuchli.
+X Magnit faqat tegib turganda tortadi // U masofadan ham ta'sir qiladi.
+X Ko'k qutb har doim N // Bizning rasmda shunday, boshqa joyda teskari bo'lishi mumkin. Harfga qarang.
+T Qaysi modda magnitga kuchli tortiladi? // nikel // mis // aluminiy // yog'och // Temir, po'lat, nikel, kobalt.
+T Ikki magnitning N uchlari yaqinlashtirildi. Nima bo'ladi? // itarishadi // tortishadi // ta'sir yo'q // qutblar almashadi // Bir xil qutblar itarishadi.
+T Magnit 5 ta bo'lakka bo'lindi. Nechta N qutb bor? // 5 // 1 // 10 // 2 // Har bo'lakda bittadan N va S.
+T Ikki bir xil po'lat sterjendan qaysi biri magnitligini qanday bilamiz? // uchini ikkinchisining o'rtasiga tekkizib // tortib // rangiga qarab // isitib // Magnitning o'rtasi deyarli tortmaydi.
+T Magnitni nega olovga yaqin saqlamaydi? // domenlar tartibi buziladi // qutblari almashadi // zaryadlanadi // og'irlashadi // U kuchsizlanadi.
+T Erkin osilgan magnit qanday turadi? // shimol–janub bo'ylab // sharq–g'arb bo'ylab // tik // istalgancha // Yer ham magnit.
+T Jism magnitning ikkala uchiga ham tortildi. U? // magnitlanmagan temir bo'lishi mumkin // albatta magnit // albatta mis // zaryadlangan // Magnit bo'lsa, bir uchidan itarilar edi.
+T Magnit ekanini isbotlaydigan yagona belgi? // itarish // tortish // og'irlik // yaltirash // Tortishni oddiy temir ham beradi.
+B Magnit qayerida eng kuchli? // Qutblarida.
+B Alohida N qutb olsa bo'ladimi? // Yo'q.
+B Bir xil qutblar? // Itarishadi.
+A Bobongiz bolg'a bilan ishlayotib, mayda mixlarni yerga to'kib yubordi. Mixlar orasida mis va aluminiy parchalar ham bor. Qanday tez yig'asiz? // Paketga o'ralgan magnit bilan temir mixlar yig'iladi, paket ag'darilsa, mixlar tushadi. Mis va aluminiy qoladi, ularni qo'lda yig'amiz.
+@5.2 maydonm
+S Magnit qisqichni tegmasdan tortadi. Oraliqda nima bor?
+N magnit maydonni kuch chiziqlari bilan tasvirlayman
+N kompas yordamida maydon yo'nalishini topaman
+N magnit induksiya birligini ishlataman
+H Magnit maydon|Magnit atrofida **magnit maydon** bor. Temir kukuni uning kuch chiziqlari bo'ylab tiziladi.
+F f5_2
+H Chiziqlar xossalari|Tashqarida N dan chiqib, S ga kiradi, ichkarida S dan N ga davom etadi. Ular yopiq, kesishmaydi va zich joyda maydon kuchli.
+H Magnit induksiya|Maydonning kuchi va yo'nalishini **magnit induksiya** *B* ifodalaydi, birligi tesla (T). Yer maydoni 25–65 μT, MRT apparati 1,5–3 T.
+H Bir jinsli maydon|Hamma nuqtasida *B* bir xil maydon *bir jinsli*. U keng va yassi qutblar orasida hosil bo'ladi.
+R Kompasni aylantiramiz @r=6,a=0 #a
+q Kompas strelkasi magnit atrofida qayoqqa qaraydi?
+t Kompas N qutb ro'parasida bo'lsa, uning N uchi... // magnitga qaraydi // magnitdan tashqariga qaraydi* // aylanib turadi
+b Masofani 6 cm da saqlab, burchakni 0 dan 360° gacha o'zgartiring.
+k Strelka yo'nalishini 90° oraliqda chizing.
+e Strelka har joyda kuch chizig'i bo'ylab turadi: N qutbdan chiqib, S qutbga kiruvchi chiziqlarni ko'rsatadi.
+x Kompas doim magnitga qaraydi // U chiziq bo'ylab turadi. Magnit yonida strelka unga parallel va teskari yo'naladi.
+y Ikki kuch chizig'i nega kesishmaydi? // - // Kesishsa, bitta nuqtada kompas bir vaqtda ikki tomonga qarashi kerak bo'lardi.
+R Uzoqlashamiz @r=4,a=0 #r
+q Muzlatgich magniti nega 5 cm dan tortmaydi?
+t Masofa 2 marta ortsa, kichik magnit maydoni... // 2 marta kamayadi // 4 marta kamayadi // 8 marta kamayadi*
+b Magnit o'qida masofani 4 dan 8 cm ga oshiring.
+k Induksiyani yozib, nisbatini toping.
+e Qisqa magnitda N va S ta'siri uzoqda bir-birini yo'qqa chiqara boshlaydi, shuning uchun maydon masofa kubiga teskari kamayadi.
+x Maydon ma'lum masofada birdan tugaydi // U uzluksiz kamayadi, lekin tez kichrayadi.
+y 4 cm da 1 mT edi. 8 cm da necha mT? // 0.125 mT // $1/2^3 = 0,125$.
+R Yer bilan solishtiramiz @r=10,a=0 #r,a
+q Kompas magnitni qaysi masofada "unutadi"?
+t Uzoqda strelkani nima boshqaradi? // magnit // Yer maydoni* // hech narsa
+b Masofani 10 dan 14 cm ga oshirib, B ni kuzating.
+k B ni 50 μT (Yer maydoni) bilan solishtiring.
+e Magnit maydoni 50 μT ga yaqinlashganda strelka asosan Yer maydoniga bo'ysunadi.
+x Magnit yaqinida ham kompas shimolni to'g'ri ko'rsatadi // Magnit maydoni Yernikidan kuchli bo'lsa, u adashtiradi.
+y 0,05 mT necha mikrotesla? // 50 μT // $0,05·1000 = 50$.
+U Kompas atrofidagi temir buyum va telefon ko'rsatishini buzadi. O'lchash oldidan ular uzoqlashtiriladi. // Uch o'lchashda yo'nalish 12°, 15° va 15° chiqdi. O'rtachasi necha gradus? // 14 ° // $42/3 = 14°$.
+I Kuch chiziqlari N qutbda boshlanib, S qutbda tugaydi. // Bu faqat tashqi qismi. Chiziqlar magnit ichida S dan N ga davom etadi va yopiq bo'ladi.
+X Kuch chiziqlari haqiqiy iplar // Ular maydonni tasvirlash usuli. Kukun ularni ko'rinadigan qiladi.
+X Chiziqlar orasida maydon yo'q // Maydon uzluksiz, faqat hamma chiziq chizilmaydi.
+X 1 T kichik qiymat // 1 T Yer maydonidan taxminan 20 000 marta kuchli.
+T Magnitdan tashqarida chiziqlar qayoqqa yo'nalgan? // N dan S ga // S dan N ga // sharqdan g'arbga // markazga // Kompasning N uchi shuni ko'rsatadi.
+T Chiziqlar qayerda zich? // qutblar yaqinida // o'rtasida // uzoqda // hech qayerda // U yerda maydon kuchli.
+T Magnit induksiya birligi? // tesla // volt // amper // nyuton // T bilan belgilanadi.
+T 2,5 mT necha tesla? // 0,0025 // 0,25 // 2500 // 0,025 // $2,5/1000$.
+T Elektr va magnit chiziqlar farqi? // magnit chiziqlar yopiq // elektr chiziqlar yopiq // farqi yo'q // magnit chiziqlar kesishadi // Alohida qutb yo'q.
+T Bir jinsli maydon chiziqlari qanday? // parallel va teng oraliqda // aylana // tartibsiz // bir nuqtaga yig'iladi // *B* hamma joyda bir xil.
+T Yer maydoni 50 μT, magnitniki 5 mT. Necha marta katta? // 100 // 10 // 1000 // 0,1 // $5000/50$.
+T Bank kartasini magnitga yaqin saqlash nega yomon? // magnit tasmadagi yozuv buziladi // karta eriydi // zaryadlanadi // og'irlashadi // Tasmadagi domenlar tartibi o'zgaradi.
+B Kukun nimani ko'rsatadi? // Kuch chiziqlari shaklini.
+B Chiziqlar kesishadimi? // Yo'q.
+B Kuchli neodim magnitning xavfi? // Barmoqni qisadi, yutilsa ichakni shikastlaydi.
+A Ukangiz magnitli o'yinchoqning ikki mayda magnitini yutib yubordi, lekin og'riq yo'q. Kutasizmi? // Yo'q, darhol 103 ga qo'ng'iroq qilinadi. Magnitlar ichak devorini ikki tomondan qisib, teshib qo'yishi mumkin. Og'riq kech paydo bo'ladi.
+@5.3 yer
+S Kompasning N uchi shimolga qaraydi. Demak, Yerning shimolida qaysi magnit qutb bor?
+N Yer magnit qutblarining joylashuvini tushuntiraman
+N magnit og'ishni hisobga olib yo'nalish topaman
+N Yer maydonining himoya vazifasini aytaman
+H Yer katta magnit|N uch faqat S qutbga tortiladi. Demak, Yerning shimolida magnitning **S qutbi**, janubida N qutbi joylashgan.
+F f5_3
+H Magnit og'ish|Magnit va geografik qutblar mos tushmaydi. Kompas ko'rsatgan yo'nalish bilan haqiqiy shimol orasidagi burchak *magnit og'ish* deyiladi.
+H Manbai|Yerning suyuq tashqi yadrosidagi temir va nikel oqimlari tok va magnit maydon hosil qiladi. Qutblar joyidan siljib turadi.
+H Qalqon|Maydon quyosh shamolini og'diradi. Zarralarning bir qismi qutblar yaqinida **qutb yog'dusi** hosil qiladi. Magnit bo'ronlari aloqa va elektr tarmog'iga ta'sir qiladi.
+R Og'ish bilan yuramiz @D=5,s=10 #D
+q Faqat kompasga ishonsak, qancha adashamiz?
+t Og'ish burchagi kattalashsa, chetga chiqish... // ortadi* // kamayadi // o'zgarmaydi
+b Yo'lni 10 km da saqlab, og'ishni 0 dan 10° ga oshiring.
+k Chetga chiqish masofasini yozing.
+e Kompas bo'yicha yurgan kishi haqiqiy shimoldan $s·\sin D$ masofaga og'adi.
+x Kompas aniq geografik shimolni ko'rsatadi // U magnit yo'nalishni ko'rsatadi, xaritadan tuzatma olinadi.
+y Og'ish 6° bo'lsa, 10 km da chetga taxminan necha kilometr chiqiladi ($\sin 6° ≈ 0,105$)? // 1.05 km // $10·0,105 = 1,05 km$.
+R Yo'l uzaysa @D=6,s=5 #s
+q Kichik burchak xatosi uzoq yo'lda nima beradi?
+t Yo'l 4 marta uzaysa, chetga chiqish... // 4 marta ortadi* // o'zgarmaydi // 16 marta ortadi
+b Og'ishni 6° da saqlab, yo'lni 5 dan 20 km ga oshiring.
+k Chetga chiqishni va uning yo'lga nisbatini yozing.
+e Burchak o'zgarmasa, chetga chiqish yo'lga proporsional.
+x Kichik og'ish hech qachon muhim emas // Kema va samolyot yuzlab kilometr yuradi, xato o'nlab kilometrga yetadi.
+y 1° og'ish 100 km da necha kilometr chetga chiqaradi ($\sin 1° ≈ 0,0175$)? // 1.75 km // $100·0,0175$.
+R Tuzatma kiritamiz @D=6,s=10 #D,s
+q Kompas bilan aniq shimolga qanday boramiz?
+t Kompas strelkasi haqiqiy shimoldan 6° sharqqa og'gan. Strelkadan qayoqqa burilamiz? // 6° sharqqa // 6° g'arbga* // burilmaymiz
+b Og'ishni 6° qilib, yo'nalishni kuzating, keyin 0° ga qaytaring.
+k Qaysi tomonga tuzatma kerakligini chizing.
+e Strelka sharqqa og'gan bo'lsa, haqiqiy shimol undan g'arbda. Tuzatmadan keyin chetga chiqish nolga tushadi.
+x Tuzatma hamma joyda bir xil // Og'ish joyga va yilga bog'liq, yangi xarita kerak.
+y Kompas azimuti 40°, og'ish 6° sharqqa. Haqiqiy azimut necha gradus? // 46 ° // $40 + 6 = 46°$.
+U Qo'l kompasi odatda ±2° aniqlikda. Buni og'ish tuzatmasi ham to'g'rilamaydi. // ±2° xato 5 km da necha metr chetga chiqaradi ($\sin 2° ≈ 0,035$)? // 175 m // $5000·0,035 = 175 m$.
+I Kompasning N uchi shimolga qaragani uchun Yerning shimolida N qutb bor. // Bir xil qutblar itarishadi. N uch tortilgani uchun u yerda magnit S qutb bor. "Shimoliy magnit qutb" nomi esa joyni bildiradi.
+X Yer maydoni kuchli, chunki Yer katta // Sirtida u atigi 25–65 μT, muzlatgich magnitidan yuzlab marta kuchsiz.
+X Yer yadrosi oddiy doimiy magnit // Yadro juda issiq, temir u haroratda doimiy magnit bo'la olmaydi. Maydonni toklar hosil qiladi.
+X Qutb yog'dusi Quyosh nurining aksi // Uni atmosfera gaziga urilgan zaryadli zarralar hosil qiladi.
+T Kompasning S uchi qayoqqa qaraydi? // janubga // shimolga // sharqqa // Quyoshga // N uchi shimolga qaraydi.
+T Yer magnit maydonini nima hosil qiladi? // suyuq yadrodagi oqimlar // Oy // bulutlar // shamol // Ular elektr toklarini yaratadi.
+T Magnit og'ish nima? // magnit va haqiqiy shimol orasidagi burchak // kompas xatosi // Yer o'qi qiyaligi // qutblar orasidagi masofa // Joyga qarab o'zgaradi.
+T Qutb yog'dusi nega qutblar yaqinida ko'rinadi? // chiziqlar zarralarni u yerga boshlab boradi // u yer sovuq // kechasi uzun // havo toza // Maydon chiziqlari qutblarda Yerga kiradi.
+T Magnit bo'roni nimaga ta'sir qilishi mumkin? // radioaloqa va elektr tarmoqlariga // tog'lar balandligiga // suvning sho'rligiga // tovush tezligiga // Yo'ldoshlarga ham.
+T Quti ichida kompas doim bir tomonga qaraydi, qutini bursak ham. Bu nimani ko'rsatadi? // u Yer maydoniga bo'ysunadi // qutida magnit bor // kompas buzilgan // u zaryadlangan // Qutida magnit bo'lsa, strelka quti bilan burilardi.
+T Yer maydoni bo'lmasa, birinchi navbatda nima o'zgaradi? // quyosh shamolidan himoya kamayadi // tortishish yo'qoladi // havo muzlaydi // kun qisqaradi // Atmosfera va texnika ko'proq ta'sirlanadi.
+T Navigatsiya modeli nega yangilanadi? // magnit qutblar siljiydi // qit'alar yo'qoladi // kompas eskiradi // Yer sekinlashadi // Yiliga o'nlab kilometrgacha.
+B Yerning shimolida qaysi magnit qutb? // S.
+B Kompasga nima xalal beradi? // Temir buyumlar, magnit, tok o'tayotgan simlar.
+B Yer maydoni taxminan qancha? // 25–65 μT.
+A Siz tog'da kompas bilan yuribsiz, telefon o'chgan. Yo'lning ba'zi joyida strelka keskin burilib ketdi. Nima qilasiz? // Yaqinda temir ruda yoki metall bo'lishi mumkin. Bir necha qadam surilib qayta o'lchayman, Quyosh va relyefga qarab tekshiraman, bitta ko'rsatishga ishonmayman.
+@5.4 toksim
+S Batareya ulangan sim yonidagi kompas burildi. Simda temir yo'q-ku?
+N tok atrofida magnit maydon borligini tushuntiraman
+N o'ng qo'l qoidasi bilan yo'nalishni topaman
+N g'altak maydonini kuchaytirish yo'llarini aytaman
+H Ersted tajribasi|Tokli sim yonida kompas buriladi. Harakatlanayotgan har bir zaryad magnit maydon hosil qiladi.
+H To'g'ri sim|Kuch chiziqlari simni o'ragan aylanalar. Tok katta va masofa kichik bo'lsa, maydon kuchli.
+F f5_4
+H O'ng qo'l qoidasi|Bosh barmoqni tok bo'ylab yo'naltirib simni ushlasak, to'rt barmoq kuch chiziqlari bo'ylab buriladi.
+H G'altak|O'ramlar maydoni qo'shiladi. Tokli g'altak sterjen magnitga o'xshaydi. O'ram zichligi, tok va temir o'zak maydonni kuchaytiradi.
+F f5_5
+R Tok va maydon @mode=0,I=5,r=5 #I
+q Sim yaqinidagi kompas nega faqat tok ulanganda buriladi?
+t Tok 2 marta ortsa, maydon... // 2 marta kuchayadi* // 4 marta kuchayadi // o'zgarmaydi
+b To'g'ri sim, r = 5 cm. Tokni 0 dan 10 A ga oshiring.
+k Induksiyani va kompas yo'nalishini yozing.
+e Maydonni harakatdagi zaryadlar hosil qiladi. Tok katta bo'lsa, maydon ham proporsional kuchayadi.
+x Simning o'zi magnitlanib qoladi // Tok uzilishi bilan maydon yo'qoladi, mis magnitlanmaydi.
+y 5 A tok 5 cm da 20 μT hosil qiladi. 15 A da necha μT? // 60 μT // $20·3 = 60$.
+R Masofa @mode=0,I=10,r=2 #r
+q Uy ichidagi simlar kompasni qancha masofada adashtiradi?
+t Masofa 2 marta ortsa, uzun to'g'ri sim maydoni... // 2 marta kamayadi* // 8 marta kamayadi // o'zgarmaydi
+b Tokni 10 A da saqlab, masofani 2 dan 10 cm ga oshiring.
+k B va $B·r$ ko'paytmani yozing.
+e $B·r$ o'zgarmaydi: maydon masofaga teskari proporsional kamayadi.
+x Maydon faqat sim ichida bor // U sim atrofidagi butun fazoda bor, uzoqda kuchsizlanadi.
+y 2 cm da 100 μT. 10 cm da necha μT? // 20 μT // $100·2/10 = 20$.
+R G'altakka o'raymiz @mode=1,I=2,r=5 #I,mode
+q Bir xil tokdan kuchliroq maydon olsa bo'ladimi?
+t Sim g'altak qilib o'ralsa, ichidagi maydon... // kuchayadi* // yo'qoladi // o'zgarmaydi
+b Rejimni g'altakka o'tkazing, tokni 1 dan 4 A ga oshiring.
+k Induksiya va qutblarni yozing.
+e Har bir o'ram maydoni bir xil yo'naladi va qo'shiladi. Tok yo'nalishi almashsa, N va S ham almashadi.
+x G'altakning qutblari o'zgarmas // Ular tok yo'nalishiga bog'liq.
+y G'altakda 2 A da 2,5 mT. 3 A da necha mT? // 3.75 mT // $2,5·1,5 = 3,75$.
+U Kompas tajribasida Yer maydoni ham ta'sir qiladi. Simni shimol–janub bo'ylab qo'ysak, tok ta'siri aniqroq ko'rinadi. // Strelka uch o'lchashda 28°, 31° va 31° ga burildi. O'rtachasi necha gradus? // 30 ° // $90/3 = 30°$.
+I Zaryadlangan tinch shar yoniga kompas qo'ysak, u buriladi, chunki zaryad magnit maydon hosil qiladi. // Tinch zaryad magnit maydon hosil qilmaydi, atrofida faqat elektr maydon bo'ladi. Magnit maydon uchun zaryad harakatlanishi kerak.
+X Maydon chiziqlari sim bo'ylab yo'naladi // Ular simni aylanib o'tadi.
+X G'altak ichida maydon nol // Aksincha, ichida eng kuchli va deyarli bir jinsli.
+X Chap qo'l bilan ham bir xil javob chiqadi // Maydon yo'nalishi uchun *o'ng* qo'l. Chap qo'l kuch uchun ishlatiladi.
+T Tok bizga qarab oqmoqda. Kuch chiziqlari qanday? // soat strelkasiga teskari aylanalar // soat strelkasi bo'ylab aylanalar // bizga qaragan chiziqlar // chiziq yo'q // Bosh barmoq bizga, barmoqlar teskari buriladi.
+T Tok yo'nalishi almashdi. Kompas? // teskari tomonga buriladi // o'zgarmaydi // aylanaveradi // sinadi // Maydon yo'nalishi ham almashadi.
+T G'altak maydonini kuchaytirmaydigan yo'l? // simni yo'g'onroq bo'yash // tokni oshirish // o'ramni zichlash // temir o'zak qo'yish // Rang ta'sir qilmaydi.
+T Qaysi olim kompas burilishini ko'rgan? // Ersted // Faradey // Kulon // Volta // 1820-yil.
+T Solenoid maydoni nimaga o'xshaydi? // sterjen magnitnikiga // zaryadlangan sharnikiga // Yer tortishishiga // hech nimaga // Uchlarida N va S.
+T 10 A, r = 4 cm da 50 μT. r = 8 cm, 20 A da? // 50 μT // 100 μT // 25 μT // 200 μT // Tok 2 marta, masofa 2 marta ortgan.
+T Ikki sim yonma-yon, toklari qarama-qarshi. Uzoqda umumiy maydon? // deyarli nol // 2 marta katta // 4 marta katta // o'zgarmas // Bir-birini yo'qqa chiqaradi. Shuning uchun juft simlar buraladi.
+T O'ng qo'lning to'rt barmog'i g'altakdagi tok bo'ylab bukildi. Bosh barmoq? // N qutbni ko'rsatadi // S qutbni // tok kuchini // Yer shimolini // G'altak uchun qoida.
+B To'g'ri tok chiziqlari shakli? // Aylana.
+B Temir o'zak nima qiladi? // Maydonni yuzlab marta kuchaytiradi.
+B Tok uzilsa, maydon? // Yo'qoladi.
+A Kema kompasi yonidan yangi kabel o'tkazishmoqchi. Qanday maslahat berasiz? // Kabelni kompasdan uzoqroq o'tkazish, borish va qaytish simlarini yonma-yon burab qo'yish kerak. Shunda toklar maydoni bir-birini yo'qqa chiqaradi. O'rnatgach, kompasni tekshirish shart.
+@5.5 amper
+S Tokli sim magnit orasida o'zi harakatga keladi. Uni kim itaryapti?
+N Amper kuchini $F = B·I·l$ bilan hisoblayman
+N chap qo'l qoidasini qo'llayman
+N parallel toklar ta'sirini aytaman
+H Amper kuchi|Magnit maydon tokli simga ta'sir qiladi. Maydon, tok va simning maydondagi uzunligi qancha katta bo'lsa, kuch shuncha katta.
+F f5_6
+H Shart|$F = B·I·l$ sim kuch chiziqlariga *tik* turganda o'rinli. Parallel bo'lsa, kuch nolga teng. 1 T = 1 N/(A·m).
+H Chap qo'l qoidasi|Kuch chiziqlari kaftga kirsin, to'rt barmoq tok bo'ylab, ochilgan bosh barmoq kuchni ko'rsatadi.
+H Parallel toklar|Bir xil yo'nalgan toklar tortishadi, qarama-qarshilari itarishadi.
+F f5_7
+R Tok ortsa @B=0.2,I=4,l=25 #I
+q Karnay ovozini balandlatganda g'altakka nima bo'ladi?
+t Tok 2 marta ortsa, kuch... // 2 marta ortadi* // 4 marta ortadi // o'zgarmaydi
+b B = 0,2 T, l = 25 cm. Tokni 0 dan 8 A ga oshiring.
+k Kuch va simning og'ishini yozing.
+e Har bir harakatdagi zaryadga maydon ta'sir qiladi, tok ortsa, umumiy kuch ham ortadi.
+x Kuch magnit qutbiga qarab yo'naladi // Kuch ham maydonga, ham simga tik.
+y 0,2 T, 4 A, 25 cm. Kuch qancha? // 0.2 N // $0,2·4·0,25 = 0,2 N$.
+R Uzunlik va maydon @B=0.2,I=5,l=10 #l,B
+q Simning qaysi qismi ishtirok etadi?
+t Maydondagi uzunlik 3 marta ortsa, kuch... // 3 marta ortadi* // 9 marta ortadi // kamayadi
+b Tokni 5 A da saqlab, uzunlikni 10 dan 30 cm ga oshiring.
+k F va $F/l$ ni yozing.
+e Kuch simning faqat maydon ichidagi qismiga ta'sir qiladi va shu uzunlikka proporsional.
+x Butun sim uzunligi olinadi // Faqat maydondagi qismi.
+y $F = 0,3 N$, $I = 5 A$, $l = 0,2 m$. Induksiya necha tesla? // 0.3 T // $0,3/(5·0,2) = 0,3 T$.
+R Muallaq sim @B=0.5,I=0.4,l=20 #I
+q Simni magnit bilan havoda ushlab turish mumkinmi?
+t Sim muallaq turishi uchun kuch og'irlik kuchidan... // katta // teng* // kichik
+b B = 0,5 T, l = 20 cm. Kuch 0,08 N (8 g yuk og'irligi) bo'ladigan tokni toping.
+k Topilgan tokni yozing.
+e $B·I·l = m·g$, bundan $I = 0,08/(0,5·0,2) = 0,8 A$. Kuch yuqoriga yo'nalishi shart.
+x Tok katta bo'lsa, sim albatta ko'tariladi // Yo'nalishi pastga bo'lsa, sim yanada bosiladi.
+y 5 g, 10 cm li sim 0,5 T da muallaq turishi uchun tok qancha ($g = 10 N/kg$)? // 1 A // $0,05/(0,5·0,1) = 1 A$.
+U B, I va l xatolari kuchning nisbiy xatosida qo'shiladi. Ayniqsa, maydon chetida B kichikroq bo'ladi. // B xatosi 3%, I 1%, l 1%. Kuch xatosi necha foiz? // 5 % // $3 + 1 + 1 = 5%$.
+I Bir xil yo'nalgan toklar itarishadi, chunki bir xil zaryadlar ham itarishadi. // Toklar uchun teskari: bir xil yo'nalganlar *tortishadi*. Simlar neytral, ular orasida magnit kuch ta'sir qiladi.
+X Kuch topishda o'ng qo'l ishlatiladi // Maydon uchun o'ng, kuch uchun chap qo'l.
+X Uzunlikni santimetrda qo'ysa bo'ladi // Metrda: 25 cm = 0,25 m.
+X Sim maydonga parallel bo'lsa ham kuch o'sha // Parallel holatda kuch nol.
+T 0,5 T, 2 A, 0,3 m. Kuch? // 0,3 N // 3 N // 0,03 N // 1,3 N // $0,5·2·0,3$.
+T Sim kuch chiziqlariga parallel. Kuch? // 0 // eng katta // yarmi // tokka teng // Faqat tik tashkil etuvchi hissa beradi.
+T Tok ham, magnit qutblari ham almashtirildi. Kuch yo'nalishi? // o'zgarmaydi // teskari bo'ladi // 90° buriladi // yo'qoladi // Ikki marta almashish bir-birini bekor qiladi.
+T Kuch ma'lum, $I$ ni qanday topamiz? // $F/(B·l)$ // $F·B·l$ // $B·l/F$ // $F·l/B$ // $F = B·I·l$ dan.
+T Uzatish liniyasidagi qo'shni simlarda toklar qarama-qarshi. Ular? // itarishadi // tortishadi // ta'sir yo'q // aylanadi // Parallel toklar qoidasi.
+T 0,1 N kuch necha gramm yuk og'irligiga teng ($g = 10 N/kg$)? // 10 g // 1 g // 100 g // 1 kg // $0,1/10 = 0,01 kg$.
+T Karnayda tovush balandligini nima oshiradi? // g'altakdagi tok kuchi // magnit rangi // sim uzunligi kamayishi // havo namligi // $F = B·I·l$.
+T Kuch 4 marta ortishi uchun? // tok va uzunlikni 2 martadan oshirish // faqat tokni 2 marta oshirish // B ni 2 marta kamaytirish // uzunlikni 4 marta kamaytirish // $2·2 = 4$.
+B Kuch yo'nalishi qaysi qo'l bilan? // Chap qo'l.
+B 1 T nimaga teng? // 1 N/(A·m).
+B Bir xil yo'nalgan toklar? // Tortishadi.
+A Maktab ko'rgazmasi uchun "muallaq sim" yasamoqchisiz. Tokni oshirgan yaxshimi yoki kuchliroq magnit olganmi? // Kuchliroq magnit ma'qul: kerakli tok kamayadi va sim kam qiziydi ($Q = I^2·R·t$). Batareya qisqa vaqt ulanadi, neodim magnit bilan ehtiyot bo'linadi.
+@5.6 ramka
+S Strelkali ampermetrda strelkani nima buradi?
+N tokli ramkaning burilishini kuchlar orqali tushuntiraman
+N ramka tomoniga ta'sir qiluvchi kuchni hisoblayman
+N ampermetr va voltmetr tuzilishini farqlayman
+H Nega buriladi?|Ramkaning ikki tomonida tok qarama-qarshi yo'nalgan. Shuning uchun Amper kuchlari ham qarama-qarshi va ramkani buradi.
+F f5_8
+H Muvozanat|Ramka tekisligi kuch chiziqlariga tik bo'lsa, kuchlar uni faqat cho'zadi. Tekislik chiziqlarga parallel bo'lganda burovchi ta'sir eng katta.
+H O'ramlar|*N* o'ramli ramka tomoniga $F = N·B·I·l$ kuch ta'sir qiladi.
+H Strelkali asbob|G'altak burilishiga prujina qarshilik qiladi. Ampermetrda g'altakka parallel kichik qarshilik, voltmetrda ketma-ket katta qarshilik ulanadi.
+R Tok va kuch @I=0.2,B=0.1,N=50,q=0 #I
+q Tok ortsa, strelka nega ko'proq og'adi?
+t Tok 2 marta ortsa, tomonga ta'sir kuchi... // 2 marta ortadi* // o'zgarmaydi // 4 marta ortadi
+b N = 50, B = 0,1 T. Tokni 0,1 dan 0,4 A ga oshiring.
+k Kuch va burovchi momentni yozing.
+e Har bir o'ramdagi kuch tokka proporsional, ular qo'shiladi. Shuning uchun strelka shkalasi teng bo'limli.
+x Strelkani elektr maydon buradi // Uni magnit maydondagi tokka ta'sir qiluvchi kuch buradi.
+y Tomoni 10 cm, 50 o'ram, 0,2 A, 0,1 T. Kuch qancha? // 0.1 N // $50·0,1·0,2·0,1 = 0,1 N$.
+R Burchak @I=0.2,B=0.1,N=50,q=0 #q
+q Ramka qaysi holatda "o'jar" bo'lib turib qoladi?
+t Ramka tekisligi chiziqlarga tik bo'lsa, burovchi moment... // eng katta // nolga teng* // yarmi
+b Burchakni 0 (parallel) dan 90° (tik) gacha o'zgartiring.
+k Kuch va momentni yozing.
+e Kuchlar o'zgarmaydi, lekin 90° da ular bir chiziqda yotadi va faqat cho'zadi.
+x Moment nol bo'lsa, kuch ham nol // Kuchlar bor, faqat bir-birini muvozanatlaydi.
+y Moment 0° da 0,01 N·m. 60° da necha N·m ($\cos 60° = 0,5$)? // 0.005 N·m // $0,01·0,5$.
+R O'ramlar soni @I=0.1,B=0.1,N=20,q=0 #N,B
+q Sezgir asbobda sim nega juda ingichka va ko'p o'ralgan?
+t O'ram 5 marta ko'paysa, kuch... // 5 marta ortadi* // 25 marta ortadi // kamayadi
+b Tokni 0,1 A da saqlab, o'ramni 20 dan 100 ga oshiring.
+k Kuchni yozing.
+e Ko'p o'ram kichik tokda ham sezilarli kuch beradi, asbob sezgir bo'ladi.
+x O'ram ko'paysa, tok ham ko'payadi // Tokni zanjir belgilaydi. O'ram kuchni ko'paytiradi.
+y 1 o'ramda 0,002 N. 200 o'ramda necha nyuton? // 0.4 N // $0,002·200 = 0,4 N$.
+U Strelkaga qiya qaralsa, ko'rsatish xato o'qiladi. Shkalaga tik qarang. // Shkala 0–2 A, 40 bo'lim. Bir bo'lim qiymati necha amper? // 0.05 A // $2/40 = 0,05 A$.
+I Ampermetrga ketma-ket katta qarshilik, voltmetrga parallel kichik qarshilik ulanadi. // Aksincha. Ampermetrda parallel kichik shunt, voltmetrda ketma-ket katta qarshilik bo'ladi.
+X Ramka to'xtovsiz aylanadi // U muvozanat holatida to'xtaydi. Uzluksiz aylanish uchun kollektor kerak.
+X Voltmetr kuchlanishni bevosita "sezadi" // U o'zidan o'tgan kichik tokni sezadi, shkala voltda belgilangan.
+X Prujina strelkani buradi // Prujina uni nolga qaytaradi, buradigan Amper kuchi.
+T Ramka qachon burilmaydi? // tekisligi chiziqlarga tik bo'lganda // parallel bo'lganda // tok katta bo'lganda // o'ram ko'p bo'lganda // Muvozanat holati.
+T $N = 100$, $B = 0,2 T$, $I = 0,1 A$, $l = 5 cm$. Kuch? // 0,1 N // 1 N // 0,01 N // 10 N // $100·0,2·0,1·0,05$.
+T Strelkali asbobda prujina nima uchun? // og'ish tokka proporsional bo'lishi va strelka qaytishi uchun // tok berish uchun // magnitlash uchun // sovitish uchun // Prujina qarshilik ko'rsatadi.
+T Ampermetr shunti qanday? // kichik qarshilik, parallel // katta qarshilik, ketma-ket // kondensator // batareya // Tokning ko'pi undan o'tadi.
+T Tok teskari ulansa, strelka? // teskari tomonga og'adi // o'zgarmaydi // tez aylanadi // to'xtab qoladi // Kuchlar yo'nalishi almashadi.
+T Karnay va strelkali asbobning umumiyligi? // magnitdagi tokli g'altak // batareya // kondensator // termorostlagich // Ikkalasida ham Amper kuchi.
+T Shkala 0–5 V, 50 bo'lim, strelka 32-bo'limda. Kuchlanish? // 3,2 V // 32 V // 0,32 V // 6,4 V // $32·0,1$.
+T Sezgirlikni oshirish yo'li? // kuchliroq magnit // qattiqroq prujina // kam o'ram // og'ir strelka // B ortsa, burilish ham ortadi.
+B Ramkani nima buradi? // Ikki tomonidagi qarama-qarshi Amper kuchlari.
+B N o'ramli ramka tomoniga kuch? // $F = N·B·I·l$.
+B Karnay nimani nimaga aylantiradi? // Elektr energiyani tovush tebranishiga.
+A Raqamli multimetr arzonlashdi. Strelkali asbob nima uchun hali ham kerak bo'lishi mumkin? // Strelka o'zgarishni ko'z bilan tez kuzatishga qulay, ba'zilari batareyasiz ishlaydi. Aniqlik kerak bo'lsa, raqamli asbob yaxshiroq. Tanlov vazifaga bog'liq.
+@5.7 lorens
+S Quyoshdan kelgan zaryadli zarralar nega Yerga to'g'ri tushmay, qutblarga og'adi?
+N Lorens kuchini $F = q·v·B$ bilan hisoblayman
+N kuch yo'nalishini musbat va manfiy zarra uchun topaman
+N zarra nega aylana chizishini tushuntiraman
+H Lorens kuchi|Magnit maydon har bir *harakatlanayotgan* zaryadga ta'sir qiladi. Zarra chiziqlarga tik uchsa, $F = q·v·B$.
+F f5_9
+H Qachon nol?|Zarra tinch tursa yoki kuch chiziqlari bo'ylab uchsa, kuch nolga teng.
+H Aylana|Kuch doim tezlikka tik. U tezlikni oshirmaydi, faqat yo'nalishini buradi. Bir jinsli maydonda zarra aylana chizadi.
+H Yo'nalish|Chap qo'l: chiziqlar kaftga, barmoqlar musbat zarra tezligi bo'ylab, bosh barmoq kuch. Manfiy zarra uchun teskari.
+R Tezlik @v=2,B=50,z=1 #v
+q Tezroq zarra kichikroq aylana chizadimi?
+t Tezlik 2 marta ortsa, kuch... // 2 marta ortadi* // o'zgarmaydi // 2 marta kamayadi
+b Proton, B = 50 mT. Tezlikni 2 dan 4 Mm/s ga oshiring.
+k Kuch va aylana radiusini yozing.
+e Kuch ortadi, lekin tez zarrani burish qiyinroq. Natijada radius ham tezlikka proporsional kattalashadi.
+x Kuch ortgani uchun aylana kichrayadi // Radius tezlik bilan kattalashadi.
+y Proton, $v = 4·10^6 m/s$, $B = 0,01 T$. Kuch necha nyuton? // 6.4e-15 N // $1,6·10^{-19}·4·10^6·0,01 = 6,4·10^{-15} N$.
+R Maydon @v=2,B=50,z=1 #B
+q Tezlatkichda zarrani aylanada ushlab turish uchun nima kerak?
+t Maydon 2 marta kuchaysa, radius... // 2 marta kichrayadi* // 2 marta kattalashadi // o'zgarmaydi
+b Tezlikni 2 Mm/s da saqlab, B ni 50 dan 200 mT ga oshiring.
+k Kuch va radiusni yozing.
+e Kuch katta bo'lsa, yo'l kuchliroq buriladi. Radius maydonga teskari proporsional.
+x Kuchli maydon zarrani tezlashtiradi // Kuch tezlikka tik, ish bajarmaydi. Tezlatish uchun elektr maydon kerak.
+y Radius 0,8 m edi, maydon 4 marta kuchaydi. Yangi radius necha metr? // 0.2 m // $0,8/4 = 0,2 m$.
+R Ishora @v=2,B=50,z=1 #z
+q Proton va elektron bir xil uchsa, bir tomonga buriladimi?
+t Manfiy zarra musbatga nisbatan... // o'sha tomonga buriladi // teskari tomonga buriladi* // burilmaydi
+b Zarrani protondan elektronga almashtiring.
+k Burilish yo'nalishi va radiusni solishtiring.
+e Zaryad ishorasi kuch yo'nalishini almashtiradi. Elektron juda yengil, shuning uchun aylanasi ancha kichik.
+x Elektronga ta'sir kuchi protonnikidan kichik // Zaryad miqdori teng, kuch ham teng. Massasi kichikligi uchun radius kichik.
+y Elektron tezligi $5·10^6 m/s$, $B = 0,02 T$. Kuch necha nyuton? // 1.6e-14 N // $1,6·10^{-19}·5·10^6·0,02 = 1,6·10^{-14} N$.
+U Modelda maydon bir jinsli, zarra vakuumda deb olingan. Havoda to'qnashuvlar yo'lni buzadi. // v xatosi 2%, B xatosi 3%. Kuch xatosi necha foiz? // 5 % // $2 + 3 = 5%$.
+I Lorens kuchi zarraga ta'sir qiladi, demak, uning tezligi doim ortib boradi. // Kuch tezlikka tik, shuning uchun faqat yo'nalish o'zgaradi. Tezlik qiymati va kinetik energiya o'zgarmaydi.
+X Maydon tinch zaryadni ham itaradi // $v = 0$ bo'lsa, $F = 0$.
+X Kuch maydon chiziqlari bo'ylab yo'naladi // U ham maydonga, ham tezlikka tik.
+X $10^{-14} N$ juda kichik, uni hisobga olmasa bo'ladi // Proton massasi ham juda kichik, bu kuch uning og'irligidan yuz milliardlab marta katta.
+T Zarra kuch chiziqlari bo'ylab uchmoqda. Kuch? // 0 // $q·v·B$ // eng katta // $q·B$ // Yo'li to'g'ri chiziq bo'lib qoladi.
+T Zaryad 2 marta, tezlik 3 marta katta. Kuch? // 6 marta katta // 5 marta katta // 1,5 marta katta // teng // $F = q·v·B$.
+T Neytron magnit maydonga kirdi. Yo'li? // to'g'ri // aylana // spiral // orqaga qaytadi // Zaryadi nol.
+T Lorens kuchi kinetik energiyani? // o'zgartirmaydi // oshiradi // kamaytiradi // nolga tushiradi // U ish bajarmaydi.
+T $F = 3,2·10^{-15} N$, $q = 1,6·10^{-19} C$, $B = 0,02 T$. Tezlik? // $10^6 m/s$ // $10^4 m/s$ // $2·10^6 m/s$ // $10^8 m/s$ // $v = F/(q·B)$.
+T Mass-spektrometrda og'irroq ion (zaryad, tezlik bir xil) qanday uchadi? // kattaroq aylana bo'ylab // kichikroq aylana bo'ylab // to'g'ri // to'xtaydi // Uni burish qiyinroq.
+T Qutb yog'dusida Lorens kuchining o'rni? // zarralarni qutblarga boshlaydi // gazni sovitadi // yorug'likni aks ettiradi // o'rni yo'q // Zarralar chiziqlar bo'ylab spiral chizadi.
+T Musbat zarra uchun kuch yuqoriga. Manfiy zarra uchun? // pastga // yuqoriga // chapga // nol // Ishora almashadi.
+B Zarra yo'lining shakli (tik kirsa)? // Aylana.
+B Lorens kuchi formulasi? // $F = q·v·B$.
+B Uch qo'llanish? // Tezlatkich, mass-spektrometr, Yerning himoya qalqoni.
+A Kosmik kema loyihasida ekipajni zaryadli zarralardan magnit maydon bilan himoya qilish taklif qilindi. Bir afzallik va bir muammoni ayting. // Afzalligi: maydon zarralarni og'diradi, og'ir metall devor kerak emas. Muammo: kuchli maydon uchun katta g'altak va energiya kerak, neytral zarra va nurlar og'maydi.
+@5.8 rele
+S Kran bir tonna temirni ko'tardi va bir lahzada qo'yib yubordi. Doimiy magnit shunday qila oladimi?
+N elektromagnitning uch afzalligini aytaman
+N kuchini o'zgartirish yo'llarini tajribada tekshiraman
+N rele ishini bosqichma-bosqich tushuntiraman
+H Elektromagnit|Temir o'zakli tokli g'altak **elektromagnit** deyiladi. Uni yoqish, o'chirish, kuchini va qutblarini o'zgartirish mumkin.
+H O'zak|O'zak *yumshoq temirdan* yasaladi: tok uzilganda tez magnitsizlanadi. Po'lat esa magnitlanib qoladi.
+H Kuchi|O'ramlar soni va tok ortsa, elektromagnit kuchayadi. Temir to'yingach, o'sish sekinlashadi.
+F w5_8
+H Rele|**Rele** kichik tok bilan katta tokli zanjirni ulaydi: elektromagnit yakorni tortadi, kontakt birikadi. Tok uzilsa, prujina yakorni qaytaradi.
+F f5_10
+R O'ramlar @N=20,I=1,c=1 #N
+q Mixga ko'proq sim o'rasak, ko'proq qisqich ko'taradimi?
+t O'ramlar 2 marta ko'paysa (tok bir xil), qisqichlar soni... // ortadi* // kamayadi // o'zgarmaydi
+b Tokni 1 A da saqlab, o'ramni 20 dan 60 ga oshiring.
+k Ko'tarilgan qisqichlar sonini yozing.
+e Har bir o'ram maydonga hissa qo'shadi. O'ram juda ko'paysa, temir to'yinib, o'sish sekinlashadi.
+x Uzunroq sim olinsa ham tok o'zgarmaydi // Batareya bir xil bo'lsa, uzun simda qarshilik ortib, tok kamayadi. Shuning uchun ortiqcha sim kesilmaydi.
+y 20 o'ramda 4 ta, 40 o'ramda 8 ta qisqich. Proporsional bo'lsa, 60 o'ramda nechta? // 12 ta // $4·3 = 12$.
+R Tok @N=40,I=0.5,c=1 #I
+q Kran yukni aynan kerakli joyda qanday tashlaydi?
+t Tok nolga tushsa, yumshoq temir o'zakli elektromagnit... // yukni ushlab turadi // yukni qo'yib yuboradi* // kuchayadi
+b O'ramni 40 da saqlab, tokni 0 dan 2 A ga oshiring, keyin 0 ga qaytaring.
+k Qisqichlar soni va tok uzilgandagi holatni yozing.
+e Maydonni tok hosil qiladi. Tok yo'qolsa, yumshoq temir domenlari tartibsizlashadi.
+x Elektromagnit tok uzilgandan keyin ham ishlaydi // Faqat po'lat o'zakda qoldiq magnitlanish sezilarli.
+y Rele 40 mA da ishlaydi, g'altak qarshiligi 300 Ω. Eng kichik kuchlanish? // 12 V // $0,04·300 = 12 V$.
+R O'zak va rele @N=40,I=1,c=0 #c,N,I
+q O'zak olib tashlansa-chi?
+t Temir o'zak qo'yilsa, kuch... // juda ortadi* // kamayadi // o'zgarmaydi
+b O'zakni "yo'q" dan "temir" ga almashtiring, releni kuzating.
+k Rele qaysi sharoitda ulanishini yozing.
+e Temir domenlari tizilib, maydonni yuzlab marta kuchaytiradi. Yetarli kuchda yakor tortiladi va dvigatel zanjiri ulanadi.
+x Relening ikki zanjiri bir-biriga ulangan // Ular alohida. Bog'lovchi narsa magnit kuch.
+y Rele 0,05 A bilan 10 A li zanjirni boshqaradi. Tok necha marta farq qiladi? // 200 marta // $10/0,05 = 200$.
+U Qisqichlar soni har urinishda biroz farq qiladi. Uch marta takrorlab, o'rtachasi olinadi. // 40 o'ramda 7, 9 va 8 ta qisqich. O'rtacha nechta? // 8 ta // $24/3 = 8$.
+I Kran o'zagini po'latdan yasash yaxshi, u magnitlikni uzoq saqlaydi. // Yaramaydi: tok uzilganda ham yuk tushmay qoladi. Yumshoq temir kerak.
+X Elektromagnit faqat N qutbga ega // Unda ham N, ham S bor, tok yo'nalishi almashsa, ular ham almashadi.
+X Rele tokni kuchaytiradi // U boshqa zanjirni ulaydi. Katta tokni ikkinchi manba beradi.
+X G'altak simi yalang'och bo'lishi kerak // Izolatsiyasiz o'ramlar tutashib, tok g'altak bo'ylab yurmaydi.
+T Elektromagnit kuchini oshirmaydigan yo'l? // tokni kamaytirish // o'ramni ko'paytirish // temir o'zak qo'yish // tokni oshirish // Kuch tok bilan kamayadi.
+T Relening qaysi qismi harakatlanadi? // yakor // g'altak // batareya // o'zak // U kontaktlarni ulaydi.
+T Prujina relening nimasiga kerak? // tok uzilganda yakorni qaytarishga // tokni oshirishga // qizdirishga // magnitlashga // Kontaktlar ajraladi.
+T Starterda rele nega kerak? // kalitdan katta tok o'tmasligi uchun // batareyani zaryadlash uchun // ovoz chiqarish uchun // yorug'lik uchun // Boshqaruv toki kichik.
+T Elektromagnit qutblarini qanday almashtiramiz? // tok yo'nalishini almashtirib // o'zakni olib // o'ramni qo'shib // sim rangini o'zgartirib // O'ng qo'l qoidasi.
+T Domofon qulfida tok uzilsa, elektromagnit eshik? // ochiladi // mahkamlanadi // qiziydi // o'zgarmaydi // Shuning uchun yong'inda bunday eshik ochiladi.
+T Rele 24 V da ishlaydi, g'altagi 480 Ω. Tok? // 50 mA // 20 mA // 5 A // 0,5 A // $24/480$.
+T Metall chiqindidan qaysi buyumni elektromagnit ajrata olmaydi? // aluminiy banka // temir mix // po'lat qopqoq // cho'yan bo'lak // Aluminiy magnitga tortilmaydi.
+B Elektromagnitning asosiy qismlari? // G'altak va yumshoq temir o'zak.
+B Rele vazifasi? // Kichik tok bilan katta tokni boshqarish.
+B O'zak nega po'latdan emas? // Po'lat magnitlanib qoladi.
+A Maktab omboriga signalizatsiya: eshik ochilganda qo'ng'iroq chalsin, tok uzilsa ham ishlasin. Sxema g'oyasini ayting. // Eshikdagi kontakt rele g'altagini ushlab turadi. Eshik ochilsa yoki tarmoq uzilsa, g'altak o'chadi, prujina kontaktni qo'ng'iroqning alohida batareyali zanjiriga ulaydi.
+@5.9 motor
+S Tokli ramka chorak aylanib to'xtaydi. Dvigatel esa minglab marta aylanadi. Sir nimada?
+N kollektorning vazifasini tushuntiraman
+N dvigatelning foydali ishi va FIK ni hisoblayman
+N elektr va ichki yonuv dvigatelini solishtiraman
+H Kollektor|Ramka muvozanatdan o'tganda tok yo'nalishi almashishi kerak. Buni **kollektor**, ya'ni ikki yarim halqa bajaradi. Unga grafit *cho'tkalar* tegib turadi.
+F f5_11
+H Asosiy qismlar|Qo'zg'almas qism *stator*, aylanuvchi qism *rotor*. Amalda rotorda ko'p ramka bor, shunda aylanish ravon.
+H Energiya|Dvigatel elektr energiyani mexanik ishga aylantiradi: $A_f = η·I·U·t$. FIK 70–95%.
+H Taqqoslash|Ichki yonuv dvigatelining FIK 25–40%. Elektr dvigatel tutun chiqarmaydi va past tovushda ishlaydi. Zamonaviylarida cho'tka o'rnida elektron sxema bor.
+R Kollektorsiz va kollektorli @U=6,I=1,k=0 #k
+q Kollektor olib tashlansa, dvigatel nima qiladi?
+t Kollektorsiz ramka... // tez aylanadi // muvozanatda to'xtaydi* // teskari aylanadi
+b "Kollektor" ni yo'q holatida kuzating, keyin qo'ying.
+k Ramka harakatini ikki holatda yozing.
+e Kollektorsiz kuchlar ramkani muvozanatga qaytaradi. Kollektor har yarim aylanishda tokni almashtirib, uni bir tomonga buradi.
+x Ramka inersiya bilan aylanaveradi // Inersiya muvozanatdan o'tkazadi, lekin tok almashmasa, kuch uni orqaga qaytaradi.
+y Dvigatel 1 s da 25 marta aylanadi. Tok sekundiga necha marta yo'nalishini almashtiradi? // 50 marta // Har aylanishda 2 marta.
+R Quvvat @U=12,I=1,k=1 #I,U
+q Yuk ko'paysa, dvigatel nega ko'p tok oladi?
+t Tok 2 marta ortsa, olingan quvvat... // 2 marta ortadi* // o'zgarmaydi // 4 marta ortadi
+b U = 12 V. Tokni 1 dan 3 A ga oshiring.
+k Olingan va foydali quvvatni yozing.
+e $P = I·U$. Modelda FIK 80% deb olingan, foydali quvvat shu ulushni tashkil etadi.
+x Dvigatel hamma energiyani harakatga aylantiradi // Bir qismi chulg'am va ishqalanishda issiqlikka aylanadi.
+y 36 V, 7 A, FIK 80%, 5 minut. Foydali ish necha kilojoul? // 60.48 kJ // $0,8·7·36·300 = 60 480 J$.
+R Aylanish tezligi @U=6,I=1,k=1 #U
+q Ventilator tezligi qanday o'zgartiriladi?
+t Kuchlanish oshirilsa, aylanish... // tezlashadi* // sekinlashadi // to'xtaydi
+b Tokni saqlab, kuchlanishni 3 dan 12 V ga oshiring.
+k Aylanish tezligi va quvvatni yozing.
+e Kuchlanish katta bo'lsa, dvigatelga vaqt birligida ko'proq energiya beriladi.
+x Batareya teskari ulansa, dvigatel buziladi // Kollektorli o'zgarmas tok dvigateli shunchaki teskari aylanadi.
+y Dvigatel 12 V, 2 A oladi va 18 W foydali quvvat beradi. FIK necha foiz? // 75 % // $18/24·100% = 75%$.
+U Foydali ish yuk ko'tarish orqali o'lchanadi: massa, balandlik va vaqt. Eng katta xato odatda vaqtni o'lchashda. // 200 g yuk 1,5 m ga ko'tarildi, $g = 10 N/kg$. Foydali ish necha joul? // 3 J // $0,2·10·1,5 = 3 J$.
+I Dvigatel aylanishi uchun kollektor batareya qutblarini almashtiradi. // Batareya qutblari o'zgarmaydi. Kollektor *ramkadagi* tok yo'nalishini almashtiradi.
+X Dvigatel elektr energiya ishlab chiqaradi // U elektr energiyani mexanik energiyaga aylantiradi, teskarisini generator bajaradi.
+X Elektromobil hech qanday chiqindi bermaydi // Yurganda bermaydi, lekin elektr energiya ko'mirda ishlab chiqarilsa, stansiya chiqaradi.
+X Cho'tka supurgi kabi tozalaydi // U aylanuvchi kollektorga tok uzatadigan grafit bo'lak.
+T Kollektor nimadan iborat? // ikki yarim halqadan // prujinadan // magnitdan // kondensatordan // Ular ramka uchlariga ulangan.
+T Dvigatel yo'nalishini qanday almashtiramiz? // tok yo'nalishini almashtirib // yukni oshirib // cho'tkani olib // kuchlanishni oshirib // Yoki magnit qutblarini almashtirib, lekin ikkalasini birga emas.
+T 24 V, 5 A, FIK 90%. Foydali quvvat? // 108 W // 120 W // 133 W // 12 W // $24·5·0,9$.
+T Rotorda nega ko'p ramka bor? // aylanish ravon bo'lishi uchun // yengil bo'lishi uchun // sovuq bo'lishi uchun // chiroyli bo'lishi uchun // Har doim biror ramka yaxshi holatda turadi.
+T Cho'tkasiz dvigatelning afzalligi? // yeyiladigan qism va uchqun kam // tok kerak emas // magnit kerak emas // FIK 100% // Tokni elektron sxema almashtiradi.
+T Dvigatel qisilib to'xtab qoldi, tok ulangan. Nima bo'ladi? // chulg'am kuchli qiziydi // tok nolga tushadi // elektr ishlab chiqaradi // hech narsa // Energiya issiqlikka aylanadi, darhol o'chirish kerak.
+T Elektr dvigatel FIK 85%, ichki yonuvniki 30%. Bir xil foydali ish uchun energiya nisbati? // taxminan 2,8 marta kam // 2,8 marta ko'p // teng // 55 marta kam // $85/30$.
+T Qaysi asbobda elektr dvigatel yo'q? // dazmol // ventilator // kir yuvish mashinasi // dron // Dazmolda faqat qizdirish elementi bor.
+B Aylanuvchi qism nomi? // Rotor (yakor).
+B Kollektor nima qiladi? // Ramkadagi tok yo'nalishini har yarim aylanishda almashtiradi.
+B Elektr dvigatelning FIK? // 70–95%.
+A Bobongiz mototsiklini elektr skuterga almashtirmoqchi. Qaror uchun qaysi to'rt ma'lumotni solishtirasiz? // Kunlik masofa va bir zaryaddagi yo'l; 100 km ga benzin va elektr narxi; akkumulator narxi va muddati; zaryadlash joyi. Shundan keyin hisob bilan qaror qilinadi.

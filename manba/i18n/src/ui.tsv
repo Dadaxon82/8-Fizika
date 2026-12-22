@@ -1,0 +1,252 @@
+Tinglash	Слушать	Listen
+Mavzuni ovozli tinglash	Прослушать тему	Listen to this topic
+Shu yerdan o‘qish	Читать отсюда	Read from here
+Ovozli o‘qish boshqaruvi	Управление озвучиванием	Read-aloud controls
+Oldingi xatboshi	Предыдущий абзац	Previous paragraph
+Keyingi xatboshi	Следующий абзац	Next paragraph
+To‘xtatish	Остановить	Stop
+Pauza	Пауза	Pause
+Davom etish	Продолжить	Resume
+Tezlik	Скорость	Speed
+O‘qish tezligi	Скорость чтения	Reading speed
+Bu sahifa hali to‘liq tarjima qilinmagan: tarjima qilinmagan qismlar o‘zbekcha ko‘rsatiladi.	Эта страница переведена ещё не полностью: непереведённые части показаны на узбекском языке.	This page is not fully translated yet: untranslated parts are shown in Uzbek.
+Nusxalandi ✓	Скопировано ✓	Copied ✓
+Qo‘lda belgilang	Выделите вручную	Select it manually
+Natija: {#}/{#} ({#}%)	Результат: {#}/{#} ({#} %)	Score: {#}/{#} ({#}%)
+{#} ta natija	Найдено: {#}	{#} results
+To‘g‘ri!	Верно!	Correct!
+Javob kiritilmadi. Bo‘sh javob nol deb hisoblanmaydi.	Ответ не введён. Пустой ответ не считается нулём.	No answer entered. An empty answer does not count as zero.
+Birlikni ham yozing (bu yerda {*} kerak).	Укажите и единицу (здесь нужна единица: {*}).	Include the unit too (here you need {*}).
+massa (kg, g)	массы (кг, г)	mass (kg, g)
+vaqt (s, min, h)	времени (с, мин, ч)	time (s, min, h)
+tezlik (m/s, km/h)	скорости (м/с, км/ч)	speed (m/s, km/h)
+Yordam ({#}/{#})	Подсказка ({#}/{#})	Hints ({#}/{#})
+Keyingi bosqich →	Следующий шаг →	Next step →
+Avval variantlardan birini tanlang.	Сначала выберите один из вариантов.	Choose one of the options first.
+Ovozli namoyish	Озвученная демонстрация	Narrated demo
+Namoyishni to‘xtatish	Остановить демонстрацию	Stop the demo
+cm	см	cm
+mm	мм	mm
+km	км	km
+dm	дм	dm
+kg	кг	kg
+ml	мл	ml
+cm³	см³	cm³
+m³	м³	m³
+cm²	см²	cm²
+m²	м²	m²
+min	мин	min
+{#} cm	{#} см	{#} cm
+{#} mm	{#} мм	{#} mm
+{#} cm³	{#} см³	{#} cm³
+{#} ml	{#} мл	{#} ml
+3D model: {*}. Kamerani sichqoncha yoki barmoq bilan aylantiring; klaviaturada strelkalar — aylantirish, + va − — yaqinlashtirish, 0 — kamerani tiklash.	3D-модель: {*}. Вращайте камеру мышью или пальцем; на клавиатуре: стрелки — вращение, + и − — приближение, 0 — исходный вид.	3D model: {*}. Rotate the camera with the mouse or a finger; on the keyboard: arrow keys rotate, + and − zoom, 0 resets the camera.
+Uzoqlashtirish	Отдалить	Zoom out
+Yaqinlashtirish	Приблизить	Zoom in
+Kamerani tiklash	Сбросить камеру	Reset camera
+Asbob shkalasi yaqindan	Шкала прибора крупно	Instrument scale close-up
+↺ Qayta boshlash	↺ Начать заново	↺ Restart
+Model vaqti tezligi	Скорость времени в модели	Model time speed
+×0,25 (sekin)	×0,25 (медленно)	×0.25 (slow)
+×1 (real)	×1 (реальное время)	×1 (real time)
+▶ Davom etish	▶ Продолжить	▶ Resume
+▶ Boshlash	▶ Старт	▶ Start
+⏸ Pauza	⏸ Пауза	⏸ Pause
+<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. {*}	<b>3D-вид не открылся</b> (в браузере отключён или не поддерживается WebGL). Расчёты модели продолжают работать: меняйте параметры и следите за числами и графиком справа. {*}	<b>The 3D view could not open</b> (WebGL is turned off or not supported in this browser). The model’s calculations still work: change the settings and watch the numbers and the graph on the right. {*}
+<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. 	<b>3D-вид не открылся</b> (в браузере отключён или не поддерживается WebGL). Расчёты модели продолжают работать: меняйте параметры и следите за числами и графиком справа.	<b>The 3D view could not open</b> (WebGL is turned off or not supported in this browser). The model’s calculations still work: change the settings and watch the numbers and the graph on the right.
+Sim uzunligi	Длина проволоки	Length of the wire
+Jism hajmi	Объём тела	Volume of the object
+Jism	Тело	Object
+3D sahna: sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring	3D-сцена: вращайте мышью, приближайте колёсиком	3D scene: rotate with the mouse, zoom with the scroll wheel
+3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.	Не удалось запустить 3D-модель. Проверьте, поддерживает ли ваш браузер WebGL.	The 3D model could not start. Check that your browser supports WebGL.
+Animatsiya tezligi	Скорость анимации	Animation speed
+javob	ответ	answer
+Tekshirish	Проверить	Check
+1 m	1 м	1 m
+Sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring. Klavishlar: 1–8 sahna, Probel — boshlash, R — qaytadan, F — to‘liq ekran.	Вращайте мышью, приближайте колёсиком. Клавиши: 1–8 — сцена, Пробел — старт, R — заново, F — полный экран.	Rotate with the mouse, zoom with the scroll wheel. Keys: 1–8 scene, Space start, R restart, F full screen.
+To‘g‘ri! {*}	Верно! {*}	Correct! {*}
+Hali emas. {*}	Пока нет. {*}	Not yet. {*}
+ta	шт.	pcs
+egri chiziq	кривая линия	curved line
+{#} cm³ = {#} ml = {#} l = {#} m³.	{#} см³ = {#} мл = {#} л = {#} м³.	{#} cm³ = {#} ml = {#} l = {#} m³.
+a = {#} cm	a = {#} см	a = {#} cm
+b = {#} cm	b = {#} см	b = {#} cm
+c = {#} cm	c = {#} см	c = {#} cm
+Menzurka	Мензурка	Measuring cylinder
+Tajriba	Опыт	Experiment
+Boshlang‘ich suv V₁	Начальный объём воды V₁	Starting water V₁
+▼ Toshni botirish	▼ Погрузить камень	▼ Lower the stone
+↑ Toshni chiqarish	↑ Вынуть камень	↑ Lift the stone out
+⟳ Boshqa tosh	⟳ Другой камень	⟳ Another stone
+tosh	камень	stone
+Lupa · menisk	Лупа · мениск	Magnifier · meniscus
+po‘lat	сталь	steel
+yog‘och	дерево	wood
+Kamera	Камера	Camera
+1 cm³	1 см³	1 cm³
+Uchta kubning hajmi bir xil — 125 kubik santimetr. Lekin tarozilar har xil massani ko‘rsatadi: yog‘och yengil, qo‘rg‘oshin esa ancha og‘ir. Demak, moddalarning zichligi har xil.	Объём трёх кубиков одинаковый — 125 кубических сантиметров. Но весы показывают разную массу: дерево лёгкое, а свинец намного тяжелее. Значит, плотность у веществ разная.	The three cubes have the same volume — 125 cubic centimetres. But the balances show different masses: the wood is light, and the lead is much heavier. So the substances have different densities.
+Alyuminiy kubning massasi 72,9 gramm, qirrasi 3 santimetr. Hajmi 27 kubik santimetr. Massani hajmga bo‘lamiz: har bir kubik santimetrda 2,7 gramm. Jadvalga qarasak, bu — alyuminiy.	Масса алюминиевого кубика 72,9 грамма, ребро 3 сантиметра. Объём 27 кубических сантиметров. Делим массу на объём: в каждом кубическом сантиметре 2,7 грамма. По таблице это алюминий.	The aluminium cube has a mass of 72.9 grams and an edge of 3 centimetres. Its volume is 27 cubic centimetres. We divide the mass by the volume: 2.7 grams in every cubic centimetre. The table tells us this is aluminium.
+Toshning shakli noto‘g‘ri. Avval uni tarozida tortamiz, so‘ng menzurkadagi suvga botiramiz. Sath ko‘tarilishi tosh hajmiga teng.	Камень неправильной формы. Сначала взвешиваем его на весах, затем опускаем в воду в мензурке. Подъём уровня равен объёму камня.	The stone has an irregular shape. First we weigh it on the balance, then we lower it into the water in the measuring cylinder. The rise in the level equals the volume of the stone.
+Suyuqlik zichligini topish uchun bo‘sh menzurkada tarozini nolga keltiramiz. Endi suyuqlik quysak, tarozi faqat suyuqlik massasini ko‘rsatadi, hajmini esa menzurkadan o‘qiymiz.	Чтобы найти плотность жидкости, ставим на весы пустую мензурку и обнуляем их. Теперь, если налить жидкость, весы покажут только её массу, а объём мы прочитаем по мензурке.	To find the density of a liquid, we set the balance to zero with the empty measuring cylinder on it. Now, when we pour in the liquid, the balance shows only the mass of the liquid, and we read its volume from the cylinder.
+Muz kubini suvga tashlaymiz. Muzning zichligi suvnikidan biroz kichik, shuning uchun u suzadi, lekin uning qariyb o‘ndan to‘qqiz qismi suv ostida bo‘ladi.	Бросаем кубик льда в воду. Плотность льда немного меньше плотности воды, поэтому он плавает, но почти девять десятых его объёма находятся под водой.	We drop an ice cube into water. Ice is slightly less dense than water, so it floats, but almost nine tenths of it stays under water.
+Temir kub esa suvdan qariyb sakkiz marta zich — u darhol cho‘kadi.	А железный кубик почти в восемь раз плотнее воды — он сразу тонет.	An iron cube, though, is almost eight times denser than water — it sinks at once.
+Aysberg ham xuddi shunday suzadi. Uning faqat o‘ndan bir qismi suv ustida ko‘rinadi, qolgani suv ostida yashiringan.	Айсберг плавает точно так же. Над водой видна только одна десятая его часть, остальное скрыто под водой.	An iceberg floats in just the same way. Only about one tenth of it shows above the water; the rest is hidden below.
+Zichlik minorasida suyuqliklar qatlamlanadi: eng zichi — asal — pastda, eng siyragi — spirt — yuqorida. Plastmassa sharcha moydan zich, suvdan esa siyrak, shuning uchun moy va suv chegarasida to‘xtaydi.	В колонне плотностей жидкости располагаются слоями: самая плотная — мёд — внизу, наименее плотная — спирт — наверху. Пластмассовый шарик плотнее масла, но менее плотный, чем вода, поэтому он останавливается на границе масла и воды.	In the density column the liquids form layers: the densest, honey, is at the bottom, and the least dense, alcohol, is at the top. The plastic ball is denser than oil but less dense than water, so it stops at the boundary between the oil and the water.
+Temir suvdan sakkiz marta zich, lekin temir kema suzadi. Sababi — kema ichidagi havo: butun kemaning o‘rtacha zichligi suvnikidan kichik. Agar teshikdan suv kirsa, kema cho‘kadi.	Железо в восемь раз плотнее воды, но железный корабль плавает. Причина — воздух внутри корабля: средняя плотность всего корабля меньше плотности воды. Если через пробоину зайдёт вода, корабль утонет.	Iron is eight times denser than water, yet an iron ship floats. The reason is the air inside it: the average density of the whole ship is less than that of water. If water gets in through a hole, the ship sinks.
+1 · Bir xil hajm	1 · Одинаковый объём	1 · Same volume
+2 · Kub	2 · Кубик	2 · Cube
+3 · Tosh	3 · Камень	3 · Stone
+4 · Suyuqlik	4 · Жидкость	4 · Liquid
+5 · Suzadimi?	5 · Плавает?	5 · Float or sink?
+6 · Aysberg	6 · Айсберг	6 · Iceberg
+7 · Zichlik minorasi	7 · Колонна плотностей	7 · Density column
+8 · Temir kema	8 · Железный корабль	8 · Iron ship
+po‘kak	пробка	cork
+yog‘och (qarag‘ay)	дерево (сосна)	wood (pine)
+muz	лёд	ice
+plastmassa	пластмасса	plastic
+saksovul	саксаул	saxaul
+g‘isht	кирпич	brick
+alyuminiy	алюминий	aluminium
+temir	железо	iron
+mis	медь	copper
+qo‘rg‘oshin	свинец	lead
+oltin	золото	gold
+suv	вода	water
+spirt	спирт	alcohol
+o‘simlik moyi	растительное масло	vegetable oil
+sut	молоко	milk
+glitserin	глицерин	glycerine
+asal	мёд	honey
+simob	ртуть	mercury
+suyuq sovun	жидкое мыло	liquid soap
+plastmassa (PP)	пластмасса (PP)	plastic (PP)
+plastmassa (PE)	пластмасса (PE)	plastic (PE)
+uzum	виноградина	grape
+po‘lat gayka	стальная гайка	steel nut
+o‘z zichligingiz	своя плотность	your own density
+dengiz suvi	морская вода	sea water
+kema (o‘rtacha)	корабль (в среднем)	ship (average)
+kema (≈ {#} m)	корабль (≈ {#} м)	ship (≈ {#} m)
+suv ustida	над водой	above water
+suv ostida	под водой	under water
+yaxlit temir	сплошное железо	solid iron
+asal {#}	мёд {#}	honey {#}
+suyuq sovun {#}	жидкое мыло {#}	liquid soap {#}
+suv {#}	вода {#}	water {#}
+o‘simlik moyi {#}	растительное масло {#}	vegetable oil {#}
+spirt {#}	спирт {#}	alcohol {#}
+Kublar	Кубики	Cubes
+Kub	Кубик	Cube
+Suyuqlik	Жидкость	Liquid
+Zichliklar	Плотности	Densities
+Sharcha	Шарик	Ball
+Kema	Корабль	Ship
+Qirra a	Ребро a	Edge a
+Zichliklar, g/cm³	Плотности, г/см³	Densities, g/cm³
+Zichliklar jadvali	Таблица плотностей	Table of densities
+O‘zingiz hisoblang	Вычислите сами	Work it out yourself
+{#}-sahna · massa va hajm	Сцена {#} · масса и объём	Scene {#} · mass and volume
+Bir xil hajm — har xil massa	Одинаковый объём — разная масса	Same volume, different mass
+Uchta kubning o‘lchami bir xil, lekin tarozilar har xil massani ko‘rsatadi. Qo‘rg‘oshin yog‘ochdan og‘ir, chunki uning <b>zichligi</b> katta: 1 cm³ qo‘rg‘oshinda ko‘proq massa bor.	Три кубика одного размера, но весы показывают разную массу. Свинец тяжелее дерева, потому что у него больше <b>плотность</b>: в 1 см³ свинца больше массы.	The three cubes are the same size, but the balances show different masses. Lead is heavier than wood because its <b>density</b> is greater: 1 cm³ of lead holds more mass.
+Qo‘rg‘oshin kubning zichligi necha g/cm³?	Какова плотность свинцового кубика в г/см³?	What is the density of the lead cube in g/cm³?
+<div class="k">Bir xil hajm · V = {#} cm³</div>Massalar: <b>{#} g</b> · <b>{#} g</b> · <b>{#} g</b><br>Qo‘rg‘oshin yog‘ochdan <b>{#}</b> marta og‘ir	<div class="k">Одинаковый объём · V = {#} см³</div>Массы: <b>{#} г</b> · <b>{#} г</b> · <b>{#} г</b><br>Свинец тяжелее дерева в <b>{#}</b> раза	<div class="k">Same volume · V = {#} cm³</div>Masses: <b>{#} g</b> · <b>{#} g</b> · <b>{#} g</b><br>Lead is <b>{#}</b> times heavier than wood
+Hajm V = a³ = {#}³ = {#} cm³. Massani tarozidan oling va ρ = m : V ni hisoblang.	Объём V = a³ = {#}³ = {#} см³. Возьмите массу с весов и вычислите ρ = m : V.	Volume V = a³ = {#}³ = {#} cm³. Take the mass from the balance and calculate ρ = m ÷ V.
+Yog‘och {#}, alyuminiy {#}, qo‘rg‘oshin {#} g/cm³: hajm bir xil, massalar zichliklarga proporsional.	Дерево {#}, алюминий {#}, свинец {#} г/см³: объём одинаковый, массы пропорциональны плотностям.	Wood {#}, aluminium {#}, lead {#} g/cm³: the volume is the same, so the masses are proportional to the densities.
+{#}-sahna · to‘g‘ri shakldagi jism	Сцена {#} · тело правильной формы	Scene {#} · a regularly shaped object
+Tarozi va chizg‘ich	Весы и линейка	Balance and ruler
+Massani tarozida o‘lchaymiz, qirrasini chizg‘ich bilan o‘lchab, hajmni hisoblaymiz: V = a³. Zichlikni jadval bilan solishtirib, kub qanday moddadan yasalganini aniqlaymiz. Qirrani o‘zgartirsangiz, massa o‘zgaradi, zichlik esa yo‘q!	Массу измеряем на весах, ребро — линейкой и вычисляем объём: V = a³. Сравнивая плотность с таблицей, узнаём, из какого вещества сделан кубик. Если изменить ребро, масса изменится, а плотность — нет!	We measure the mass on the balance and the edge with the ruler, then calculate the volume: V = a³. Comparing the density with the table tells us what the cube is made of. If you change the edge, the mass changes but the density does not!
+⟳ Sirli kub	⟳ Загадочный кубик	⟳ Mystery cube
+Sirli kub: moddasi yashirin. Zichligini hisoblab, jadvaldan toping!	Загадочный кубик: вещество скрыто. Вычислите плотность и найдите его в таблице!	Mystery cube: the substance is hidden. Work out its density and find it in the table!
+Kubning zichligi necha g/cm³?	Какова плотность кубика в г/см³?	What is the density of the cube in g/cm³?
+<div class="k">Kub · tarozi va chizg‘ich</div>m = <b>{#} g</b> · a = <b>{#} cm</b> · V = a³ = <b>?</b> · ρ = <b>?</b>	<div class="k">Кубик · весы и линейка</div>m = <b>{#} г</b> · a = <b>{#} см</b> · V = a³ = <b>?</b> · ρ = <b>?</b>	<div class="k">Cube · balance and ruler</div>m = <b>{#} g</b> · a = <b>{#} cm</b> · V = a³ = <b>?</b> · ρ = <b>?</b>
+Lupa · kub qirrasi va chizg‘ich	Лупа · ребро кубика и линейка	Magnifier · cube edge and ruler
+Massani tarozi ekranidan, qirra a ni lupadagi chizg‘ichdan o‘qing. V = a³, ρ = m : V.	Массу прочитайте на экране весов, ребро a — по линейке в лупе. V = a³, ρ = m : V.	Read the mass from the balance display and the edge a from the ruler in the magnifier. V = a³, ρ = m ÷ V.
+ρ = {#} g/cm³ = {#} kg/m³ — jadvalda bu «{*}».	ρ = {#} г/см³ = {#} кг/м³ — по таблице это «{*}».	ρ = {#} g/cm³ = {#} kg/m³ — in the table this is “{*}”.
+{#}-sahna · noto‘g‘ri shakldagi jism	Сцена {#} · тело неправильной формы	Scene {#} · an irregularly shaped object
+Tosh zichligi	Плотность камня	Density of a stone
+1) Toshni tarozida tortamiz. 2) Menzurkadagi suvga to‘liq botiramiz: sath ko‘tariladi. Tosh hajmi — ko‘rsatishlar ayirmasi. 3) ρ = m : V.	1) Взвешиваем камень на весах. 2) Полностью опускаем его в воду в мензурке: уровень поднимается. Объём камня — разность показаний. 3) ρ = m : V.	1) Weigh the stone on the balance. 2) Lower it completely into the water in the measuring cylinder: the level rises. The stone's volume is the difference between the readings. 3) ρ = m ÷ V.
+▼ Menzurkaga botirish	▼ Опустить в мензурку	▼ Lower into the cylinder
+Avval toshni tarozida torting, so‘ng «▼ Menzurkaga botirish» tugmasini bosing.	Сначала взвесьте камень на весах, затем нажмите «▼ Опустить в мензурку».	First weigh the stone on the balance, then press “▼ Lower into the cylinder”.
+Toshning zichligi necha g/cm³?	Какова плотность камня в г/см³?	What is the density of the stone in g/cm³?
+V = V₂ − V₁ (V₁ = {#} ml; V₂ ni lupadan o‘qing). Massa tarozida {#} g edi. ρ = m : V.	V = V₂ − V₁ (V₁ = {#} мл; V₂ прочитайте в лупе). Масса на весах была {#} г. ρ = m : V.	V = V₂ − V₁ (V₁ = {#} ml; read V₂ in the magnifier). The balance showed {#} g. ρ = m ÷ V.
+{#}-sahna · suyuqlik zichligi	Сцена {#} · плотность жидкости	Scene {#} · density of a liquid
+Tarozi va menzurka	Весы и мензурка	Balance and measuring cylinder
+Bo‘sh menzurkani taroziga qo‘yib, tarozini <b>«nol»ga keltiramiz</b>. Endi suyuqlik quysak, tarozi faqat suyuqlik massasini ko‘rsatadi. Hajmni menzurka shkalasidan o‘qiymiz.	Ставим пустую мензурку на весы и <b>обнуляем весы</b>. Теперь, если налить жидкость, весы покажут только её массу. Объём читаем по шкале мензурки.	We put the empty measuring cylinder on the balance and <b>set the balance to zero</b>. Now, when we pour in a liquid, the balance shows only the liquid's mass. We read the volume from the cylinder's scale.
+Quyiladigan hajm	Наливаемый объём	Volume to pour
+{#} · Tarozini «nol»ga keltirish	{#} · Обнулить весы	{#} · Zero the balance
+✓ Tarozi «nol»da (bo‘sh menzurka)	✓ Весы обнулены (пустая мензурка)	✓ Balance zeroed (empty cylinder)
+▶ Suyuqlik quyish	▶ Налить жидкость	▶ Pour the liquid
+↺ Menzurkani bo‘shatish	↺ Опорожнить мензурку	↺ Empty the cylinder
+Tarozi bo‘sh menzurka bilan «nol»ga keltiriladi: avval menzurkani bo‘shating.	Весы обнуляют с пустой мензуркой: сначала опорожните мензурку.	The balance is zeroed with the empty cylinder: empty the cylinder first.
+Bo‘sh menzurkada tarozini «nol»ga keltiring, so‘ng suyuqlik quying.	Обнулите весы с пустой мензуркой, затем налейте жидкость.	Zero the balance with the empty cylinder, then pour in the liquid.
+Suyuqlikning zichligi necha g/cm³?	Какова плотность жидкости в г/см³?	What is the density of the liquid in g/cm³?
+Tarozi faqat suyuqlik massasini ko‘rsatyapti. Hajmni menzurkadan (menisk pasti bo‘yicha) o‘qing va ρ = m : V ni hisoblang.	Весы показывают только массу жидкости. Прочитайте объём по мензурке (по низу мениска) и вычислите ρ = m : V.	The balance shows only the mass of the liquid. Read the volume from the cylinder (at the bottom of the meniscus) and calculate ρ = m ÷ V.
+Bu «{*}»: {#} g/cm³ = {#} kg/m³.	Это «{*}»: {#} г/см³ = {#} кг/м³.	This is “{*}”: {#} g/cm³ = {#} kg/m³.
+{#}-sahna · suzish va cho‘kish	Сцена {#} · плавание и погружение	Scene {#} · floating and sinking
+Suzadimi yoki cho‘kadimi?	Плавает или тонет?	Does it float or sink?
+Jism zichligi suyuqlik zichligidan kichik bo‘lsa — suzadi, katta bo‘lsa — cho‘kadi. Suzayotgan jismning botgan ulushi zichliklar nisbatiga teng. Harakat Arximed kuchi, og‘irlik va suyuqlik qarshiligidan hisoblanadi.	Если плотность тела меньше плотности жидкости — оно плавает, если больше — тонет. Погружённая доля плавающего тела равна отношению плотностей. Движение рассчитывается по силе Архимеда, силе тяжести и сопротивлению жидкости.	If the object's density is less than the liquid's, it floats; if greater, it sinks. The submerged fraction of a floating object equals the ratio of the densities. The motion is calculated from the upthrust, the weight and the drag of the liquid.
+botgan ulush = ρ(jism) : ρ(suyuqlik)	погружённая доля = ρ(тела) : ρ(жидкости)	submerged fraction = ρ(object) ÷ ρ(liquid)
+▼ Suyuqlikka tashlash	▼ Бросить в жидкость	▼ Drop into the liquid
+↺ Qaytadan	↺ Заново	↺ Again
+Jismni suyuqlikka tashlang va u to‘xtashini kuting.	Бросьте тело в жидкость и дождитесь, пока оно остановится.	Drop the object into the liquid and wait for it to stop.
+Jism hajmining necha foizi suyuqlik ichida?	Какой процент объёма тела находится в жидкости?	What percentage of the object's volume is in the liquid?
+Jism suyuqlikdan siyrak — suzadi, {#} % qismi tashqarida.	Тело менее плотное, чем жидкость, — плавает, {#} % его объёма снаружи.	The object is less dense than the liquid, so it floats, with {#}% of it sticking out.
+Jism suyuqlikdan zich — cho‘kdi.	Тело плотнее жидкости — утонуло.	The object is denser than the liquid, so it sank.
+{#}-sahna · aysberg	Сцена {#} · айсберг	Scene {#} · iceberg
+Muz tog‘i dengizda	Ледяная гора в море	A mountain of ice at sea
+Muz suvdan biroz siyrak — aysberg suzadi. Lekin uning katta qismi suv ostida yashiringan. Kema esa aysbergning faqat kichik «uchini» ko‘radi. Zichliklarni o‘zgartirib, suv ustidagi qism qanday o‘zgarishini kuzating.	Лёд немного менее плотный, чем вода, — айсберг плавает. Но бо́льшая его часть скрыта под водой, а корабль видит лишь маленькую «верхушку». Меняйте плотности и следите, как меняется надводная часть.	Ice is slightly less dense than water, so the iceberg floats. But most of it is hidden under water, and the ship sees only the small “tip”. Change the densities and watch how the part above water changes.
+suv ustidagi ulush = 1 − ρ(muz) : ρ(suv)	надводная доля = 1 − ρ(льда) : ρ(воды)	fraction above water = 1 − ρ(ice) ÷ ρ(water)
+Muz zichligi	Плотность льда	Density of ice
+Suv zichligi (chuchuk → sho‘r)	Плотность воды (пресная → солёная)	Density of water (fresh → salt)
+Aysberg hajmining necha foizi suv ustida?	Какой процент объёма айсберга находится над водой?	What percentage of the iceberg's volume is above water?
+Suv ostidagi ulush = ρ(muz) : ρ(suv) = {#} : {#}. Suv ustidagisi = {#} % − shu ulush.	Подводная доля = ρ(льда) : ρ(воды) = {#} : {#}. Надводная = {#} % − эта доля.	Fraction under water = ρ(ice) ÷ ρ(water) = {#} ÷ {#}. Above water = {#}% minus that fraction.
+Suv ostida {#} % — aysbergning katta qismi ko‘rinmaydi!	Под водой {#} % — бо́льшую часть айсберга не видно!	{#}% is under water — most of the iceberg cannot be seen!
+<div class="k">Aysberg · ρ(muz) = {#} kg/m³, ρ(suv) = {#} kg/m³</div>Suv ostida: <b>{#} %</b> · suv ustida: <b>?</b>	<div class="k">Айсберг · ρ(льда) = {#} кг/м³, ρ(воды) = {#} кг/м³</div>Под водой: <b>{#} %</b> · над водой: <b>?</b>	<div class="k">Iceberg · ρ(ice) = {#} kg/m³, ρ(water) = {#} kg/m³</div>Under water: <b>{#}%</b> · above water: <b>?</b>
+{#}-sahna · aralashmaydigan suyuqliklar	Сцена {#} · несмешивающиеся жидкости	Scene {#} · liquids that do not mix
+Zichlik minorasi	Колонна плотностей	Density column
+Suyuqliklar zichligi bo‘yicha qatlamlanadi: eng zichi pastda. Tashlangan jism o‘zidan siyrak qatlamlardan o‘tib cho‘kadi va o‘zidan zichroq qatlam ustida to‘xtaydi. Asalda harakat sekin — u juda qovushoq.	Жидкости располагаются слоями по плотности: самая плотная — внизу. Брошенное тело проходит сквозь менее плотные слои и останавливается на более плотном. В мёде движение медленное — он очень вязкий.	The liquids form layers by density, with the densest at the bottom. A dropped object sinks through the less dense layers and stops on top of a denser one. It moves slowly in honey because honey is very viscous.
+Sharcha zichligi	Плотность шарика	Density of the ball
+▼ Sharchani tashlash	▼ Бросить шарик	▼ Drop the ball
+Sharchani tashlang va qayerda to‘xtashini kuzating.	Бросьте шарик и посмотрите, где он остановится.	Drop the ball and watch where it stops.
+Sharcha qayerda to‘xtadi?	Где остановился шарик?	Where did the ball stop?
+idish tubida	на дне сосуда	on the bottom of the container
+«{*}» va «{*}» chegarasida	на границе «{*}» и «{*}»	at the boundary between “{*}” and “{*}”
+spirt sirtida (suzib)	на поверхности спирта (плавает)	on the surface of the alcohol (floating)
+Sharcha zichligi {#} g/cm³. U o‘zidan siyrak qatlamlardan o‘tib cho‘kadi va o‘zidan zichroq qatlam ustida to‘xtaydi.	Плотность шарика {#} г/см³. Он проходит сквозь менее плотные слои и останавливается на более плотном.	The ball's density is {#} g/cm³. It sinks through the less dense layers and stops on top of a denser one.
+Har bir jism o‘zidan siyrak qatlamlardan o‘tib, o‘zidan zichroq qatlam ustida to‘xtaydi.	Каждое тело проходит сквозь менее плотные слои и останавливается на более плотном.	Every object sinks through the less dense layers and stops on top of a denser one.
+<div class="k">Zichlik minorasi</div>Sharcha: <b>{*}</b>, ρ = <b>{#} g/cm³</b>	<div class="k">Колонна плотностей</div>Шарик: <b>{*}</b>, ρ = <b>{#} г/см³</b>	<div class="k">Density column</div>Ball: <b>{*}</b>, ρ = <b>{#} g/cm³</b>
+{#}-sahna · o‘rtacha zichlik	Сцена {#} · средняя плотность	Scene {#} · average density
+Nega temir kema suzadi?	Почему железный корабль плавает?	Why does an iron ship float?
+Temir suvdan 8 marta zich — hovuz tubidagi yaxlit temir bo‘lagi cho‘kib yotibdi. Xuddi shuncha temirdan yasalgan kemaning ichi havo bilan to‘la: butun kemaning o‘rtacha zichligi suvnikidan kichik. Yuk ortsa, kema chuqurroq botadi.	Железо в 8 раз плотнее воды — сплошной кусок железа лежит на дне бассейна. А корабль из такого же количества железа внутри заполнен воздухом: средняя плотность всего корабля меньше плотности воды. Чем больше груз, тем глубже погружается корабль.	Iron is 8 times denser than water: the solid lump of iron lies on the bottom of the pool. A ship made from the same amount of iron is full of air inside, so the average density of the whole ship is less than that of water. The more cargo it carries, the deeper it sits.
+ρ(o‘rt) = m(kema + yuk) : V(kema)	ρ(ср) = m(корабль + груз) : V(корабля)	ρ(avg) = m(ship + cargo) ÷ V(ship)
+Yuk massasi	Масса груза	Mass of cargo
+⚠ Tubida teshik ochish	⚠ Пробить дно	⚠ Make a hole in the bottom
+↺ Kemani tiklash	↺ Восстановить корабль	↺ Restore the ship
+Kemaning (yuk bilan) o‘rtacha zichligi necha kg/m³?	Какова средняя плотность корабля (с грузом) в кг/м³?	What is the average density of the ship (with cargo) in kg/m³?
+ρ = m : V = {#} g : {#} cm³ (g/cm³ da), so‘ng {#} ga ko‘paytiring.	ρ = m : V = {#} г : {#} см³ (в г/см³), затем умножьте на {#}.	ρ = m ÷ V = {#} g ÷ {#} cm³ (in g/cm³), then multiply by {#}.
+O‘rtacha zichlik suvnikidan kichik — kema suzadi.	Средняя плотность меньше плотности воды — корабль плавает.	The average density is less than that of water, so the ship floats.
+O‘rtacha zichlik suvnikidan katta — kema cho‘kadi!	Средняя плотность больше плотности воды — корабль тонет!	The average density is greater than that of water, so the ship sinks!
+<div class="k">Temir kema · o‘rtacha zichlik</div>m(temir) = <b>{#} g</b> · yuk <b>{#} g</b> · V(kema) = <b>{#} cm³</b><br>Cho‘kish chuqurligi: <b>{#} cm</b> / {#} cm	<div class="k">Железный корабль · средняя плотность</div>m(железа) = <b>{#} г</b> · груз <b>{#} г</b> · V(корабля) = <b>{#} см³</b><br>Осадка: <b>{#} см</b> / {#} см	<div class="k">Iron ship · average density</div>m(iron) = <b>{#} g</b> · cargo <b>{#} g</b> · V(ship) = <b>{#} cm³</b><br>Draught: <b>{#} cm</b> / {#} cm
+three.js yuklanmadi	three.js не загрузился	three.js did not load
+g/cm³	г/см³	g/cm³
+kg/m³	кг/м³	kg/m³
+Modda	Вещество	Substance
+Hajm V = a³	Объём V = a³	Volume V = a³
+Jism zichligi	Плотность тела	Density of the object
+kerosin	керосин	paraffin
+kerosin {#}	керосин {#}	paraffin {#}
+T, s	T, с	T, s
+start	старт	start
+kamera	камера	camera
+sekundomer	секундомер	stopwatch
+Sekundomer	Секундомер	Stopwatch
+Model vaqti	Время модели	Model time
+✓ Bajarilgan	✓ Выполнено	✓ Done
+… Boshlangan	… Начато	… Started
+Dielektrik	Диэлектрик	Dielectric
+Ampermetr	Амперметр	Ammeter
+Voltmetr	Вольтметр	Voltmeter
+Tokning ishi	Работа тока	Work done by current
+sanchish seziladi	ощущается покалывание	a tingle is felt
+uchqun bor	есть искра	spark

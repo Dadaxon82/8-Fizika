@@ -1,0 +1,156 @@
+#3.1
+Чайник нагрел воду, вентилятор погнал воздух. Какую работу в обоих случаях совершил ток?|A kettle heated water and a fan moved air. What work did the current do in each?
+рассчитываю работу тока по формуле $A = I·U·t$|calculate the work done by a current from $A = I·U·t$
+перевожу джоули в килоджоули и мегаджоули|convert joules to kilojoules and megajoules
+выбираю формулу работы под условие|choose the work formula that fits the problem
+Время больше|Longer time
+Как изменится расход, если лампочка горит 3 минуты вместо 1?|How does consumption change if a lamp is on for 3 minutes instead of 1?
+Если время увеличить в 3 раза, работа...|If the time triples, the work...
+Сохраните напряжение и ток, увеличьте время с 60 до 180 с.|Keep the voltage and current; increase the time from 60 to 180 s.
+Запишите работу и отношение $A/t$.|Record the work and the ratio $A/t$.
+Каждую секунду совершается одинаковая работа, значит, вся работа пропорциональна времени. $A/t$ не меняется.|The same work is done every second, so the total work is proportional to time. $A/t$ does not change.
+Время можно подставлять и в минутах // Джоуль — произведение ампера, вольта и *секунды*. Минуты умножают на 60.|Time may be substituted in minutes // A joule is ampere times volt times *second*. Multiply minutes by 60.
+Напряжение больше|Higher voltage
+Через лампочки на 12 В и 220 В идёт одинаковый ток. Какая расходует больше энергии?|The same current flows through a 12 V lamp and a 220 V lamp. Which uses more energy?
+Ток и время одинаковы, напряжение в 2 раза больше. Работа...|The current and time are the same, the voltage is twice as great. The work is...
+Оставьте ток 1 А, установите напряжение 6, 12 и 24 В.|Keep the current at 1 A and set the voltage to 6, 12 and 24 V.
+Запишите значения работы.|Record the work values.
+Напряжение показывает работу каждого кулона. При одинаковом заряде работа пропорциональна напряжению.|Voltage tells the work done per coulomb. For the same charge, the work is proportional to the voltage.
+Если ток одинаков, работа тоже одинакова // Работа зависит и от напряжения.|If the current is the same, the work is the same // The work also depends on the voltage.
+Находим неизвестное|Finding the unknown
+Если работа известна, можно ли узнать, сколько времени работал прибор?|If the work is known, can we find how long the appliance ran?
+Если работа та же, а ток в 2 раза больше, время... // увеличится в 2 раза // сократится в 2 раза // _|If the work is the same and the current doubles, the time... // doubles // halves // _
+Меняя ток и время, найдите две разные пары, дающие 5760 Дж.|Change the current and time to find two different pairs that give 5760 J.
+Для каждой пары рассчитайте $I·t$.|Calculate $I·t$ for each pair.
+$A = U·(I·t)$: при постоянном напряжении не меняется и $I·t$. $t = A/(I·U)$.|$A = U·(I·t)$: if the voltage is constant, $I·t$ is constant too. $t = A/(I·U)$.
+Одинаковая работа выполняется только за одинаковое время // При большем токе та же работа выполняется быстрее.|The same work always takes the same time // With a larger current the same work is done faster.
+#3.2
+Что расходует больше: чайник за 10 минут или светодиодная лампа за 10 часов?|Which uses more: a kettle for 10 minutes or an LED lamp for 10 hours?
+рассчитываю мощность по $P = I·U$|calculate power from $P = I·U$
+объясняю разницу между кВт и кВт·ч|explain the difference between kW and kW·h
+рассчитываю месячный расход и оплату|calculate monthly consumption and cost
+Мощный прибор|A powerful appliance
+Чайник 2 кВт и утюг 1 кВт работали одинаковое время. Как различается расход?|A 2 kW kettle and a 1 kW iron ran for the same time. How does their consumption differ?
+Если за то же время мощность в 2 раза больше, энергия...|If the power is twice as great for the same time, the energy is...
+Оставьте время 2 ч, установите мощность 500, 1000 и 2000 Вт.|Keep the time at 2 h and set the power to 500, 1000 and 2000 W.
+Запишите энергию в кВт·ч и МДж.|Record the energy in kW·h and MJ.
+$W = P·t$. При одинаковом времени энергия пропорциональна мощности.|$W = P·t$. For the same time, energy is proportional to power.
+Мощный прибор всегда расходует больше // Важно и время: чайник 2 кВт за 6 минут расходует 0,2 кВт·ч, а лампа 10 Вт за 30 часов — 0,3 кВт·ч.|A more powerful appliance always uses more // Time matters too: a 2 kW kettle uses 0.2 kW·h in 6 minutes, a 10 W lamp uses 0.3 kW·h in 30 hours.
+Долгая работа|Running for a long time
+Холодильник маломощный, но работает весь день. Во сколько это обходится?|A fridge has low power but runs all day. What does it cost?
+Если время увеличить в 5 раз, мощность...|If the time is 5 times longer, the power...
+Оставьте мощность 100 Вт, увеличьте время с 1 до 10 ч.|Keep the power at 100 W and increase the time from 1 to 10 h.
+Запишите рядом энергию и мощность.|Record the energy and power side by side.
+Мощность — свойство прибора, она не зависит от времени. А энергия со временем накапливается.|Power is a property of the appliance and does not depend on time. Energy adds up over time.
+Если прибор работает долго, его мощность растёт // Растёт израсходованная энергия.|If an appliance runs for a long time, its power increases // What increases is the energy used.
+Расчёт оплаты|Working out the cost
+Сколько стоит чай за месяц?|How much does a month of tea cost?
+Чтобы получить кВт·ч, берут мощность... // в ваттах, время в секундах // в киловаттах, время в часах // в ваттах, время в минутах|To get kW·h, take the power... // in watts and time in seconds // in kilowatts and time in hours // in watts and time in minutes
+Найдите три разные пары мощности и времени, дающие 0,5 кВт·ч.|Find three different pairs of power and time that give 0.5 kW·h.
+Запишите оплату при условной цене 600 сум/кВт·ч.|Record the cost at an assumed price of 600 soum/kW·h.
+Энергия — произведение мощности и времени, поэтому мощный прибор за короткое время и маломощный за долгое могут расходовать поровну.|Energy is power times time, so a powerful appliance for a short time can equal a low-power one for a long time.
+Платят за киловатты // Счётчик считает киловатт-часы, то есть энергию.|You pay for kilowatts // The meter counts kilowatt-hours, that is, energy.
+#3.3
+Спираль раскалена, а соединённый с ней провод холодный. Но ведь ток одинаковый?|The coil glows while the wire joined to it stays cool. Isn’t the current the same?
+применяю закон Джоуля–Ленца|use the Joule–Lenz law
+показываю на графике, что ток входит в квадрате|show on a graph that the current is squared
+рассчитываю КПД|calculate efficiency
+Ток в квадрате|Current squared
+Если ток увеличить вдвое, нагреватель даст вдвое больше тепла?|If the current doubles, does the heater give twice the heat?
+Если ток увеличить в 2 раза, количество теплоты...|If the current doubles, the heat...
+R = 10 Ом, время 60 с. Установите ток 1, 2 и 3 А.|R = 10 Ω, time 60 s. Set the current to 1, 2 and 3 A.
+Разделите значения Q на первое.|Divide the values of Q by the first one.
+Получаются отношения 1, 4, 9: теплота пропорциональна квадрату тока.|The ratios are 1, 4, 9: heat is proportional to the square of the current.
+Теплота прямо пропорциональна току // График *Q–I* — не прямая, а парабола.|Heat is directly proportional to current // The *Q–I* graph is a parabola, not a straight line.
+Провод и спираль|Wire and coil
+Что сильнее греется при одинаковом токе: медь или нихром?|Which heats more at the same current: copper or nichrome?
+Из двух последовательных проводов в том, чьё сопротивление в 5 раз больше, теплоты... // в 5 раз больше // в 5 раз меньше // поровну|Of two wires in series, the one with 5 times the resistance releases... // 5 times more heat // 5 times less // the same
+Оставьте ток 2 А, увеличьте сопротивление с 2 до 10 Ом.|Keep the current at 2 A and raise the resistance from 2 to 10 Ω.
+Наблюдайте за теплотой и цветом спирали.|Watch the heat and the colour of the coil.
+При одинаковом токе $Q = I^2·R·t$ пропорциональна сопротивлению.|For the same current, $Q = I^2·R·t$ is proportional to the resistance.
+Прибор с большим сопротивлением и дома всегда греется сильнее // Дома напряжение одинаково: $Q = U^2·t/R$, сильнее греется прибор с малым сопротивлением.|At home too, the appliance with greater resistance always heats more // At home the voltage is the same: $Q = U^2·t/R$, so a smaller resistance heats more.
+Полезная часть|The useful part
+Почему двигатель нагревается при работе?|Why does a motor warm up when it runs?
+Энергия $I^2·R·t$ в двигателе... // полезная // потери // исчезает|In a motor the energy $I^2·R·t$ is... // useful // wasted // destroyed
+Снимите теплоту за 100 с в обмотке с $I = 2 A$, $R = 5 Ω$.|Read the heat in 100 s for a winding with $I = 2 A$, $R = 5 Ω$.
+Если двигатель получил 20 000 Дж, рассчитайте долю теплоты.|If the motor took in 20 000 J, calculate the fraction lost as heat.
+Теплота 2000 Дж, то есть 10%. Без других потерь КПД 90%.|The heat is 2000 J, or 10%. With no other losses the efficiency is 90%.
+КПД может быть больше 100% // Полезная работа не может превышать затраченную энергию.|Efficiency can exceed 100% // Useful work cannot exceed the energy supplied.
+#3.4
+Чайник греет воду, утюг гладит ткань, сварка плавит сталь. Что их объединяет?|A kettle heats water, an iron smooths cloth, a welder melts steel. What do they share?
+объясняю назначение нагревательного элемента и терморегулятора|explain what a heating element and a thermostat do
+рассчитываю время нагрева воды с учётом КПД|calculate water heating time using efficiency
+сравниваю устройства по достоинствам и недостаткам|compare devices by advantages and disadvantages
+Воды больше|More water
+Нужно ли кипятить полный чайник ради одной чашки?|Do you need to boil a full kettle for one cup of tea?
+Если воды в 2 раза больше, время закипания... // увеличится в 2 раза // _ // увеличится в 4 раза|If there is twice as much water, the boiling time... // doubles // _ // is 4 times longer
+Сохраните мощность и КПД, увеличьте массу воды с 0,5 до 1 кг.|Keep the power and efficiency; increase the water mass from 0.5 to 1 kg.
+Запишите время закипания и затраченную энергию.|Record the boiling time and the energy used.
+Большей массе воды нужно больше теплоты: $Q = c·m·Δt$. Мощность та же, поэтому и время растёт во столько же раз.|More water needs more heat: $Q = c·m·Δt$. The power is the same, so the time grows in proportion.
+Лишняя вода не влияет на энергию, всё равно закипит // Каждый лишний литр увеличивает расход энергии.|Extra water does not affect the energy; it boils anyway // Every extra litre increases the energy used.
+Мощность больше|More power
+Мощный чайник неэкономичен?|Is a powerful kettle wasteful?
+Если мощность увеличить в 2 раза, нужная энергия... // _ // почти не изменится // _|If the power doubles, the energy needed... // _ // hardly changes // _
+Сохраните массу и КПД, увеличьте мощность с 1000 до 2000 Вт.|Keep the mass and efficiency; increase the power from 1000 to 2000 W.
+Запишите время и энергию.|Record the time and the energy.
+Нужная воде теплота та же, просто передаётся быстрее. На практике быстро закипевший чайник отдаёт среде меньше тепла.|The water needs the same heat; it is just supplied faster. In practice a quick kettle loses less heat to the surroundings.
+Чайник 2 кВт расходует в 2 раза больше, чем 1 кВт // Время в 2 раза меньше, энергия почти одинакова.|A 2 kW kettle uses twice as much as a 1 kW one // It takes half the time, so the energy is almost equal.
+Накипь|Limescale
+Почему чайник с накипью закипает медленно?|Why does a kettle with limescale boil slowly?
+Если КПД уменьшается, затрачиваемая энергия...|If the efficiency falls, the energy used...
+Уменьшите КПД с 90% до 60%.|Reduce the efficiency from 90% to 60%.
+Запишите, во сколько раз изменились время и энергия.|Record how many times the time and energy changed.
+Полезная теплота не меняется, но её доля падает. Поэтому всего нужно больше энергии и времени.|The useful heat is unchanged but its share falls. So more energy and time are needed in total.
+Накипь полезна, она сохраняет воду горячей // Она затрудняет передачу тепла от элемента воде.|Limescale is useful because it keeps water hot // It hinders heat transfer from the element to the water.
+#3.5
+Почему на кухне пропадает свет, если включить вместе чайник, микроволновку и тостер?|Why do the kitchen lights go off when the kettle, microwave and toaster are on together?
+объясняю параллельную схему домашней цепи|explain the parallel layout of a household circuit
+рассчитываю общий ток и предсказываю срабатывание автомата|calculate the total current and predict when the breaker trips
+различаю предохранитель, УЗО и заземление|tell apart a fuse, an RCD and earthing
+Приборы вместе|Appliances together
+Сколько приборов можно включить на кухне одновременно?|How many kitchen appliances can be on at once?
+Если подключить ещё один прибор, общий ток...|If another appliance is connected, the total current...
+Оставьте автомат 16 А и добавляйте приборы по одному.|Keep the breaker at 16 A and add appliances one by one.
+Запишите общую мощность, ток и состояние автомата.|Record the total power, the current and the state of the breaker.
+Токи ветвей складываются. Когда сумма превышает 16 А, автомат отключается.|The branch currents add up. When the sum exceeds 16 A, the breaker trips.
+Автомат отключается, потому что прибор сломан // Даже при исправных приборах он отключается, если общий ток слишком велик.|The breaker trips because an appliance is faulty // Even with sound appliances it trips if the total current is too large.
+Выбор автомата|Choosing a breaker
+Можно ли заменить часто отключающийся автомат 10 А на 25 А?|Can a 10 A breaker that often trips be replaced with a 25 A one?
+Если сечение провода прежнее, а автомат взять больший... // станет безопаснее // провод может перегреться // ток уменьшится|If the wire is the same but a larger breaker is fitted... // it becomes safer // the wire may overheat // the current decreases
+При двух приборах установите автомат 10, 16 и 25 А.|With two appliances on, set the breaker to 10, 16 and 25 A.
+Запишите, когда он отключается и какой ток идёт по проводу.|Record when it trips and what current flows in the wire.
+Автомат защищает *провод*. Если его ток больше допустимого для провода, провод перегреется раньше отключения.|The breaker protects the *wire*. If its rating exceeds what the wire can carry, the wire overheats before it trips.
+Чем больше автомат, тем лучше // Автомат подбирают по проводу, а не по числу приборов.|A larger breaker is better // The breaker is matched to the wire, not to the number of appliances.
+Распределение нагрузки|Sharing the load
+А если нужны все приборы?|What if you need all of them?
+Если включать приборы по очереди, израсходованная энергия... // уменьшится в 2 раза // почти не изменится // увеличится|If appliances are used in turn, the energy used... // halves // hardly changes // increases
+Начните с состояния, когда автомат отключён, и убавляйте приборы до работающего состояния.|Start with the breaker tripped and reduce the appliances until it stays on.
+Запишите наибольший допустимый набор.|Record the largest allowed set.
+При включении по очереди каждый прибор выполняет свою работу, уменьшается только одновременный ток.|Used in turn, each appliance does its job; only the simultaneous current is reduced.
+Включение по очереди экономит энергию // Оно в основном снижает ток, а энергия зависит от времени и мощности.|Using appliances in turn saves energy // It mainly lowers the current; energy depends on time and power.
+#3.6
+Птица спокойно сидит на голом проводе. Почему человек, коснувшись провода, может погибнуть?|A bird sits safely on a bare wire. Why can a person who touches it be killed?
+оцениваю ток через тело по закону Ома|estimate the current through the body using Ohm’s law
+объясняю причину короткого замыкания|explain what causes a short circuit
+называю правильный порядок действий при поражении током|state the right steps when someone gets an electric shock
+Напряжение и ток|Voltage and current
+Насколько велика разница между батареей 12 В и сетью 220 В?|How big is the difference between a 12 V battery and 220 V?
+При одинаковом сопротивлении кожи ток при 220 В по сравнению с 12 В... // примерно в 18 раз больше // одинаковый // в 2 раза больше|With the same skin resistance, the current at 220 V compared with 12 V is... // about 18 times greater // the same // twice as great
+Для сухой кожи (20 кОм) установите 12, 42 и 220 В.|For dry skin (20 kΩ) set 12, 42 and 220 V.
+Запишите ток через тело и степень опасности.|Record the body current and the danger level.
+$I = U/R$: при одинаковом сопротивлении ток пропорционален напряжению.|$I = U/R$: with the same resistance, the current is proportional to the voltage.
+Низкое напряжение безопасно в любых условиях // Если кожа влажная, сопротивление падает и ток может стать опасным.|Low voltage is safe in any conditions // If the skin is damp, the resistance falls and the current may become dangerous.
+Мокрые руки|Wet hands
+Почему нельзя нажимать выключатель мокрой рукой?|Why must you not press a switch with a wet hand?
+Если сопротивление уменьшится в 20 раз, ток...|If the resistance falls 20 times, the current...
+Оставьте 220 В, уменьшите сопротивление кожи с 20 до 1 кОм.|Keep 220 V and lower the skin resistance from 20 to 1 kΩ.
+Запишите ток и степень опасности.|Record the current and the danger level.
+Вода с растворёнными солями проводит ток, сопротивление тела падает, и ток становится опасным для жизни.|Water with dissolved salts conducts, the body’s resistance falls and the current becomes life-threatening.
+Чистая вода не проводит ток, значит, мокрые руки безопасны // Соль на коже растворяется и образует электролит.|Pure water does not conduct, so wet hands are safe // Salt on the skin dissolves and forms an electrolyte.
+Безопасное напряжение|Safe voltage
+Какие светильники используют в сыром подвале?|What lamps are used in a damp cellar?
+Чтобы ток не превысил 10 мА, при 1 кОм напряжение должно быть не более...|For the current not to exceed 10 mA at 1 kΩ, the voltage must be at most...
+Установите 1 кОм и найдите напряжение, при котором ток меньше 10 мА.|Set the resistance to 1 kΩ and find the voltage at which the current is below 10 mA.
+Запишите найденную границу.|Record the limit you found.
+$U = I·R = 0,01·1000 = 10 V$. Поэтому в сырых местах применяют светильники на 12 В и ниже.|$U = I·R = 0,01·1000 = 10 V$. That is why lamps of 12 V or less are used in damp places.
+42 В безопасны везде // Это примерная граница для сухого помещения, в сыром опасно и меньшее напряжение.|42 V is safe everywhere // This is an approximate limit for dry rooms; in damp places even less is dangerous.

@@ -1,0 +1,176 @@
+zaryadlangan shar ichida va atrofida elektr maydon kuchlanganligi qanday taqsimlanishini aniqlaysiz|определите, как распределена напряжённость поля внутри и вокруг заряженного шара|find out how the field strength is distributed inside and around a charged sphere
+ketma-ket ulangan elementlar batareyasining kuchlanishini o‘lchab, elementlar soniga bog‘liqligini topasiz|измерите напряжение батареи последовательных элементов и найдёте его зависимость от их числа|measure the voltage of cells in series and find how it depends on their number
+zanjirning turli qismlarida tok kuchini solishtirasiz va I = q/t nisbatni tekshirasiz|сравните силу тока в разных частях цепи и проверите отношение I = q/t|compare the current in different parts of a circuit and check the ratio I = q/t
+reostat yordamida lampochkadagi tok kuchini rostlaysiz va lampochka qarshiligini o‘lchovlardan topasiz|будете регулировать ток лампочки реостатом и найдёте её сопротивление по измерениям|control the lamp current with a rheostat and find the lamp’s resistance from measurements
+tok kuchining kuchlanishga bog‘liqligini tekshirasiz va rezistor qarshiligini aniqlaysiz|проверите зависимость силы тока от напряжения и определите сопротивление резистора|test how current depends on voltage and find the resistance of a resistor
+parallel tarmoqlardagi toklarni o‘lchab, umumiy tok bilan solishtirasiz|измерите токи в параллельных ветвях и сравните их с общим током|measure the currents in parallel branches and compare them with the total current
+kuchlanish va tok kuchini o‘lchab, iste’molchining quvvatini hisoblaysiz|измерите напряжение и силу тока и рассчитаете мощность потребителя|measure voltage and current and calculate the power of the load
+eritmalarning tok o‘tkazishini solishtirasiz va tuz miqdorining ta’sirini o‘lchaysiz|сравните проводимость растворов и измерите влияние количества соли|compare how solutions conduct and measure the effect of the amount of salt
+elektromagnitning ko‘tarish kuchi o‘ramlar soni, tok va o‘zakka qanday bog‘liqligini tekshirasiz|проверите, как подъёмная сила электромагнита зависит от числа витков, тока и сердечника|test how an electromagnet’s lifting force depends on turns, current and core
+Bu ish faqat virtual. Yuqori kuchlanish manbai bilan real tajribani o‘qituvchi ko‘rsatadi; uyda takrorlash mumkin emas.|Эта работа только виртуальная. Реальный опыт с источником высокого напряжения показывает учитель; дома повторять нельзя.|This lab is virtual only. The real experiment with a high-voltage source is demonstrated by the teacher; do not repeat it at home.
+Magnit|Магнит|Magnet
+Tarozi|Весы|Balance
+Kompas|Компас|Compass
+Kondensator|Конденсатор|Capacitor
+Elektromagnit|Электромагнит|Electromagnet
+Dinamometr|Динамометр|Newton meter
+Termometr|Термометр|Thermometer
+{#} V li tarmoq|Сеть {#} В|{#} V mains
+Uy tarmog‘i rozetkasi|Розетка домашней сети|Mains socket
+Yog‘och tayoqcha|Деревянная палочка|Wooden rod
+Markazdan masofa r, cm|Расстояние от центра r, см|Distance from centre r, cm
+Kuchlanganlik E, N/C|Напряжённость E, Н/Кл|Field strength E, N/C
+E·r² / 1000, N·cm²/C|E·r² / 1000, Н·см²/Кл|E·r² / 1000, N·cm²/C
+Shar ichida va tashqarisida E qanday o‘zgardi? E·r² haqida nima deysiz?|Как менялась E внутри и снаружи шара? Что можно сказать об E·r²?|How did E change inside and outside the sphere? What can you say about E·r²?
+Shar ichida E = 0. Tashqarida masofa ortishi bilan E kamayadi, E·r² ko‘paytma esa deyarli o‘zgarmaydi. Demak, E masofa kvadratiga teskari proporsional.|Внутри шара E = 0. Снаружи с расстоянием E убывает, а произведение E·r² почти не меняется. Значит, E обратно пропорциональна квадрату расстояния.|Inside the sphere E = 0. Outside, E falls with distance while E·r² hardly changes, so E is inversely proportional to the square of the distance.
+zaryad o‘tkir uchda zichroq to‘planishiga ishonch hosil qilish.|убедиться, что заряд плотнее скапливается на острие.|to confirm that charge concentrates at a sharp point.
+elektrofor mashina, metall igna, ulovchi sim, sham, shtativ.|электрофорная машина, металлическая игла, соединительный провод, свеча, штатив.|electrostatic (Wimshurst) machine, metal needle, connecting wire, candle, stand.
+elektrofor mashina yuqori kuchlanish beradi, ishlayotganda sharchalariga va ignaga tegmang. Sham yonida qog‘oz va sochiq qoldirmang.|электрофорная машина даёт высокое напряжение, не касайтесь шариков и иглы во время работы. Не оставляйте возле свечи бумагу и полотенце.|the machine gives a high voltage; do not touch its spheres or the needle while it runs. Keep paper and towels away from the candle.
+Ignani shtativga mahkamlab, mashinaning sharchalaridan biriga ulang.|Закрепите иглу в штативе и соедините с одним из шариков машины.|Fix the needle in the stand and connect it to one of the machine’s spheres.
+Yonib turgan shamni ignaning uchidan 2–3 cm uzoqqa qo‘ying.|Поставьте горящую свечу в 2–3 см от острия иглы.|Place a lit candle 2–3 cm from the needle point.
+Mashina dastasini aylantiring va alangani kuzating.|Вращайте ручку машины и наблюдайте за пламенем.|Turn the handle and watch the flame.
+Igna o‘rniga metall sharcha qo‘yib, tajribani takrorlang.|Повторите опыт с металлическим шариком вместо иглы.|Repeat with a metal ball instead of the needle.
+Ikki holda alanga o‘zini qanday tutdi? Farqini tushuntiring.|Как вело себя пламя в двух случаях? Объясните разницу.|How did the flame behave in the two cases? Explain the difference.
+Tajribadan keyin mashina sharchalarini nima uchun bir-biriga tekkizib qo‘yish kerak?|Почему после опыта шарики машины нужно соединить друг с другом?|Why should the machine’s spheres be touched together after the experiment?
+Yashin urganda metall kuzovli avtomobil ichidagi odam nima uchun himoyalangan?|Почему человек внутри автомобиля с металлическим кузовом защищён от молнии?|Why is a person inside a metal-bodied car protected from lightning?
+Real ishda faqat 1,5 V li elementlardan foydalaning, batareyani qisqa tutashtirmang.|В реальной работе используйте только элементы 1,5 В и не замыкайте батарею накоротко.|In a real lab use only 1.5 V cells and do not short-circuit the battery.
+Elementlar soni n, ta|Число элементов n|Number of cells n
+Batareya kuchlanishi elementlar soniga qanday bog‘liq?|Как напряжение батареи зависит от числа элементов?|How does the battery voltage depend on the number of cells?
+Kuchlanish elementlar soniga to‘g‘ri proporsional: har bir element 1,5 V qo‘shadi, U/n nisbat o‘zgarmaydi.|Напряжение прямо пропорционально числу элементов: каждый добавляет 1,5 В, отношение U/n постоянно.|The voltage is proportional to the number of cells: each adds 1.5 V and U/n is constant.
+ketma-ket ulangan elementlarning umumiy kuchlanishini aniqlash (23-§ mashg‘uloti).|определить общее напряжение последовательно соединённых элементов (занятие к § 23).|to find the total voltage of cells in series (activity for § 23).
+3 ta 1,5 V li element, voltmetr yoki multimetr, ulovchi simlar.|3 элемента по 1,5 В, вольтметр или мультиметр, соединительные провода.|three 1.5 V cells, a voltmeter or multimeter, connecting wires.
+element qutblarini sim bilan bevosita tutashtirmang, sim va element qizib ketadi.|не соединяйте полюса элемента проводом напрямую: провод и элемент перегреются.|do not join a cell’s terminals directly with a wire: both will overheat.
+Multimetr ishlatsangiz, murvatni o‘zgarmas kuchlanishning 20 V chegarasiga qo‘ying. Qora sim COM ga, qizil sim V belgili uyaga ulanadi.|Если используете мультиметр, установите предел 20 В постоянного напряжения. Чёрный провод — в гнездо COM, красный — в гнездо V.|If you use a multimeter, set it to the 20 V DC range. The black lead goes to COM and the red lead to V.
+Har bir elementning kuchlanishini alohida o‘lchang: <i>U</i>₁, <i>U</i>₂, <i>U</i>₃.|Измерьте напряжение каждого элемента: <i>U</i>₁, <i>U</i>₂, <i>U</i>₃.|Measure each cell’s voltage separately: <i>U</i>₁, <i>U</i>₂, <i>U</i>₃.
+Elementlarni “+” dan “–“ ga ketma-ket ulab, umumiy kuchlanishni o‘lchang.|Соедините элементы последовательно, «+» к «–», и измерьте общее напряжение.|Connect the cells in series, “+” to “–”, and measure the total voltage.
+Bitta elementni teskari qo‘yib, yana o‘lchang.|Переверните один элемент и измерьте снова.|Reverse one cell and measure again.
+Yig‘indi, V|Сумма, В|Sum, V
+O‘lchangan, V|Измерено, В|Measured, V
+Yig‘indi o‘lchangan qiymatga qanchalik yaqin? Farq qayerdan kelib chiqishi mumkin?|Насколько сумма близка к измеренному значению? Откуда может взяться разница?|How close is the sum to the measured value? Where might the difference come from?
+Bitta element teskari qo‘yilganda nima bo‘ldi? Sababini tushuntiring.|Что произошло, когда один элемент перевернули? Объясните причину.|What happened when one cell was reversed? Explain why.
+Pultda bitta batareya teskari qo‘yilsa, nima uchun u ishlamaydi?|Почему пульт не работает, если одна батарейка вставлена наоборот?|Why does a remote control not work if one battery is reversed?
+Ampermetrni manbaga to‘g‘ridan to‘g‘ri ulamang: u iste’molchi bilan ketma-ket turishi kerak.|Не подключайте амперметр прямо к источнику: он должен стоять последовательно с потребителем.|Do not connect the ammeter directly to the source: it must be in series with the load.
+Belgilangan tok, A|Установленный ток, А|Set current, A
+Vaqt t, s|Время t, с|Time t, s
+O‘tgan zaryad q, C|Прошедший заряд q, Кл|Charge passed q, C
+Lampochkadan oldin va keyin tok farq qildimi? q/t nimaga teng chiqdi?|Различался ли ток до и после лампочки? Чему равно q/t?|Did the current differ before and after the lamp? What did q/t equal?
+Tok hamma joyda bir xil. q/t nisbat ampermetr ko‘rsatgan tok kuchiga teng, demak, lampochka tokni «yeb qo‘ymaydi».|Ток везде одинаков. Отношение q/t равно показанию амперметра, значит, лампочка ток не «съедает».|The current is the same everywhere. q/t equals the ammeter reading, so the lamp does not “use up” current.
+ampermetr va voltmetrni to‘g‘ri ulash, ketma-ket zanjirdagi kattaliklarni solishtirish.|научиться правильно включать амперметр и вольтметр, сравнить величины в последовательной цепи.|to connect an ammeter and voltmeter correctly and compare quantities in a series circuit.
+rostlanadigan tok manbai, 2 ta lampochka, ampermetr, voltmetr, kalit, simlar.|регулируемый источник, 2 лампочки, амперметр, вольтметр, ключ, провода.|a variable source, 2 lamps, ammeter, voltmeter, switch, wires.
+zanjirni kalit ochiq holda yig‘ing, chunki noto‘g‘ri ulangan asbob kuyishi mumkin. Manba kuchlanishini 6 V dan oshirmang.|собирайте цепь при разомкнутом ключе: неверно включённый прибор может сгореть. Не превышайте 6 В.|build the circuit with the switch open, as a wrongly connected meter can burn out. Do not exceed 6 V.
+Sxemani chizing. Ampermetrning ko‘rsatishi uning o‘rniga bog‘liq bo‘ladimi? Taxminingizni yozing.|Начертите схему. Зависит ли показание амперметра от его места? Запишите предположение.|Draw the circuit. Does the ammeter reading depend on its position? Write your prediction.
+Manba, kalit, ampermetr va ikki lampochkani ketma-ket ulang.|Соедините последовательно источник, ключ, амперметр и две лампочки.|Connect the source, switch, ammeter and two lamps in series.
+Manbani 4 V ga qo‘ying, kalitni ulang, tok kuchini yozing.|Установите 4 В, замкните ключ и запишите силу тока.|Set the source to 4 V, close the switch and record the current.
+Voltmetrni navbat bilan 1-lampochkaga, 2-lampochkaga va ikkalasiga birga ulang.|Подключите вольтметр по очереди к лампочке 1, лампочке 2 и к обеим вместе.|Connect the voltmeter in turn across lamp 1, lamp 2 and both together.
+Ampermetrni lampochkalar orasiga ko‘chirib, o‘lchashni takrorlang.|Перенесите амперметр между лампочками и повторите измерение.|Move the ammeter between the lamps and repeat the measurement.
+Hammasini 6 V uchun qaytaring.|Повторите всё для 6 В.|Repeat everything for 6 V.
+Manba, V|Источник, В|Source, V
+<i>U</i>₁ + <i>U</i>₂ yig‘indi <i>U</i> ga tengmi?|Равна ли сумма <i>U</i>₁ + <i>U</i>₂ напряжению <i>U</i>?|Is <i>U</i>₁ + <i>U</i>₂ equal to <i>U</i>?
+Ampermetr ko‘chirilganda ko‘rsatishi o‘zgardimi? Taxminingiz to‘g‘ri chiqdimi?|Изменилось ли показание амперметра после переноса? Подтвердилось ли предположение?|Did the reading change when the ammeter was moved? Was your prediction right?
+Nima uchun ampermetrni zanjirning istalgan joyiga ulash mumkin?|Почему амперметр можно включить в любом месте цепи?|Why can the ammeter be placed anywhere in the circuit?
+Reostatni to‘liq qarshilikdan boshlab ulang: tok birdan katta bo‘lib ketmaydi.|Начинайте с полного сопротивления реостата, чтобы ток не вырос резко.|Start with the rheostat at full resistance so that the current does not jump.
+Surgich holati, %|Положение ползунка, %|Slider position, %
+Lampochkadagi kuchlanish U, V|Напряжение на лампочке U, В|Lamp voltage U, V
+Ulangan qism kamayganda tok qanday o‘zgardi? U/I nisbat-chi?|Как изменился ток при уменьшении включённой части? А отношение U/I?|How did the current change as the part in circuit decreased? And U/I?
+Ulangan qism qarshiligi kamayganda tok ortadi. Lampochka uchun U/I nisbat modelda 10 Ω bo‘lib qoladi.|С уменьшением включённого сопротивления ток растёт. Для лампочки U/I в модели остаётся равным 10 Ом.|As the resistance in circuit falls, the current rises. For the lamp U/I stays at 10 Ω in the model.
+reostat qarshiligi o‘zgarganda tok kuchi qanday o‘zgarishini aniqlash.|определить, как меняется сила тока при изменении сопротивления реостата.|to find how the current changes when the rheostat resistance changes.
+6–8 V li manba, reostat, ampermetr, 6 Ω li rezistor, kalit, simlar.|источник 6–8 В, реостат, амперметр, резистор 6 Ом, ключ, провода.|a 6–8 V source, rheostat, ammeter, 6 Ω resistor, switch, wires.
+kalitni ulashdan oldin surgichni <i>eng katta</i> qarshilikka qo‘ying, aks holda boshida juda katta tok o‘tishi mumkin. Reostat simi qiziydi, ushlamang.|перед замыканием ключа поставьте ползунок на <i>наибольшее</i> сопротивление, иначе сначала пойдёт слишком большой ток. Провод реостата греется, не касайтесь его.|before closing the switch set the slider to the <i>greatest</i> resistance, or the initial current may be too large. The rheostat wire gets hot; do not touch it.
+Manba, kalit, ampermetr, rezistor va reostatni ketma-ket ulang.|Соедините последовательно источник, ключ, амперметр, резистор и реостат.|Connect the source, switch, ammeter, resistor and rheostat in series.
+Surgichning to‘rtta holatini belgilang: 1 (eng katta qarshilik), 2, 3, 4 (eng kichik).|Отметьте четыре положения ползунка: 1 (наибольшее сопротивление), 2, 3, 4 (наименьшее).|Mark four slider positions: 1 (greatest resistance), 2, 3, 4 (smallest).
+Har bir holatda kalitni ulab, tok kuchini yozing va kalitni uzing.|В каждом положении замкните ключ, запишите силу тока и разомкните ключ.|At each position close the switch, record the current and open the switch.
+Surgich holati|Положение ползунка|Slider position
+Surgich surilganda qarshilik va tok kuchi qanday o‘zgardi?|Как менялись сопротивление и сила тока при движении ползунка?|How did the resistance and current change as the slider moved?
+Zanjirdagi 6 Ω li rezistor nima uchun kerak? U bo‘lmasa, 4-holatda nima yuz berar edi?|Зачем в цепи резистор 6 Ом? Что случилось бы без него в положении 4?|Why is the 6 Ω resistor needed? What would happen at position 4 without it?
+Musiqa kolonkasi ovozini burovchi murvat qaysi asbobga o‘xshab ishlaydi?|На какой прибор похож регулятор громкости колонки?|Which device does a speaker’s volume knob work like?
+Real ishda rezistor qiziydi: o‘lchashlar orasida kalitni uzib qo‘ying.|В реальной работе резистор греется: размыкайте ключ между измерениями.|In a real lab the resistor heats up: open the switch between measurements.
+Qarshilik U / I, Ω|Сопротивление U / I, Ом|Resistance U / I, Ω
+I(U) grafigi qanday chiziq bo‘ldi? U/I nisbat haqida nima deysiz?|Какой линией оказался график I(U)? Что можно сказать об отношении U/I?|What kind of line was the I(U) graph? What can you say about U/I?
+Grafik koordinatalar boshidan o‘tuvchi to‘g‘ri chiziq. U/I nisbat barcha o‘lchashlarda bir xil: rezistor qarshiligi kuchlanishga bog‘liq emas.|График — прямая через начало координат. Отношение U/I во всех измерениях одинаково: сопротивление резистора не зависит от напряжения.|The graph is a straight line through the origin. U/I is the same in every measurement: the resistance does not depend on voltage.
+o‘tkazgichdagi tok kuchining kuchlanishga bog‘liqligini tekshirish va qarshilikni aniqlash.|проверить зависимость силы тока от напряжения и определить сопротивление.|to test how the current depends on voltage and find the resistance.
+rostlanadigan manba, 50–100 Ω li rezistor, milliampermetr, voltmetr, kalit, simlar.|регулируемый источник, резистор 50–100 Ом, миллиамперметр, вольтметр, ключ, провода.|a variable source, 50–100 Ω resistor, milliammeter, voltmeter, switch, wires.
+rezistor qizishi mumkin, qo‘l tekkizmang. O‘lchashlar orasida kalitni uzib qo‘ying, chunki qizigan rezistorning qarshiligi o‘zgaradi.|резистор может нагреться, не касайтесь его. Размыкайте ключ между измерениями: у нагретого резистора сопротивление меняется.|the resistor may get hot; do not touch it. Open the switch between measurements because a hot resistor’s resistance changes.
+Qaysi kattalikni siz o‘zgartirasiz? Qaysisi o‘zgarmay qoladi? Kutilayotgan grafikni qo‘lda chizing.|Какую величину вы меняете? Какая остаётся постоянной? Набросайте ожидаемый график.|Which quantity do you change? Which stays constant? Sketch the graph you expect.
+{#}-rasmdagi sxema bo‘yicha zanjir yig‘ing, lampochka o‘rniga rezistor qo‘ying.|Соберите цепь по схеме рис. {#}, поставив вместо лампочки резистор.|Build the circuit in Fig. {#}, using a resistor instead of the lamp.
+Kuchlanishni 2, 4, 6, 8 V ga qo‘yib, har safar <i>U</i> va <i>I</i> ni yozing.|Устанавливайте 2, 4, 6, 8 В и каждый раз записывайте <i>U</i> и <i>I</i>.|Set the voltage to 2, 4, 6 and 8 V and record <i>U</i> and <i>I</i> each time.
+Har bir qator uchun \(R = U/I\) ni, so‘ng o‘rtacha qiymatni hisoblang.|Для каждой строки рассчитайте \(R = U/I\), затем среднее значение.|Calculate \(R = U/I\) for each row, then the mean.
+<i>I</i> ning <i>U</i> ga bog‘liqlik grafigini chizing.|Постройте график зависимости <i>I</i> от <i>U</i>.|Plot <i>I</i> against <i>U</i>.
+Grafik nuqtalari bitta to‘g‘ri chiziqda yotdimi? Chetga chiqqan nuqta bo‘lsa, sababi nima?|Легли ли точки на одну прямую? Если какая-то выпала, в чём причина?|Did the points lie on one straight line? If one is off the line, why?
+Natijangizni ommetr ko‘rsatishi yoki rezistordagi yozuv bilan solishtiring.|Сравните результат с показанием омметра или надписью на резисторе.|Compare your result with an ohmmeter reading or the value printed on the resistor.
+Rezistor o‘rniga cho‘g‘lanma lampochka qo‘yilsa, grafik egilib ketadi. Nima uchun ekanini taxmin qiling.|Если вместо резистора взять лампу накаливания, график изогнётся. Предположите почему.|With a filament lamp instead of the resistor the graph bends. Suggest why.
+Rezistor o‘rniga cho‘g‘lanma lampochka ulansa, grafik nima uchun egiladi?|Почему график изгибается, если вместо резистора включить лампу накаливания?|Why does the graph bend if a filament lamp replaces the resistor?
+Parallel tarmoq qo‘shilsa, umumiy tok ortadi. Real ishda manbaning ruxsat etilgan tokidan oshirmang.|При добавлении параллельной ветви общий ток растёт. В реальной работе не превышайте допустимый ток источника.|Adding a parallel branch raises the total current. In a real lab do not exceed the source’s rated current.
+Umumiy tok I, A|Общий ток I, А|Total current I, A
+Umumiy tok tarmoqlardagi toklar bilan qanday bog‘langan?|Как общий ток связан с токами в ветвях?|How is the total current related to the branch currents?
+Umumiy tok tarmoqlardagi toklar yig‘indisiga teng: I = I₁ + I₂. Bir tarmoqni uzish ikkinchisidagi tokni o‘zgartirmaydi.|Общий ток равен сумме токов ветвей: I = I₁ + I₂. Отключение одной ветви не меняет ток в другой.|The total current equals the sum of the branch currents: I = I₁ + I₂. Opening one branch does not change the current in the other.
+ikki xil ulash qonuniyatlarini tajribada tekshirish.|проверить на опыте закономерности двух видов соединения.|to test the rules of the two types of connection by experiment.
+4–6 V li manba, qarshiligi har xil 2 ta rezistor (100–300 Ω), milliampermetr, voltmetr, kalit, simlar.|источник 4–6 В, 2 резистора разного сопротивления (100–300 Ом), миллиамперметр, вольтметр, ключ, провода.|a 4–6 V source, 2 different resistors (100–300 Ω), milliammeter, voltmeter, switch, wires.
+sxemani o‘zgartirishdan oldin har safar kalitni uzing. Milliampermetrni rezistorga parallel ulamang, u kuyadi.|каждый раз размыкайте ключ перед изменением схемы. Не включайте миллиамперметр параллельно резистору: он сгорит.|open the switch before every change to the circuit. Do not connect the milliammeter in parallel with a resistor: it will burn out.
+<i>Ketma-ket.</i> 2.9-rasm bo‘yicha zanjir yig‘ing. <i>I</i>, <i>U</i>₁, <i>U</i>₂ va <i>U</i> ni o‘lchang.|<i>Последовательно.</i> Соберите цепь по рис. 2.9. Измерьте <i>I</i>, <i>U</i>₁, <i>U</i>₂ и <i>U</i>.|<i>Series.</i> Build the circuit in Fig. 2.9. Measure <i>I</i>, <i>U</i>₁, <i>U</i>₂ and <i>U</i>.
+<i>Parallel.</i> 2.10-rasm bo‘yicha yig‘ing. <i>U</i> ni, so‘ng milliampermetrni ko‘chirib, <i>I</i>₁, <i>I</i>₂ va <i>I</i> ni o‘lchang.|<i>Параллельно.</i> Соберите по рис. 2.10. Измерьте <i>U</i>, затем, перенося миллиамперметр, <i>I</i>₁, <i>I</i>₂ и <i>I</i>.|<i>Parallel.</i> Build the circuit in Fig. 2.10. Measure <i>U</i>, then move the milliammeter to measure <i>I</i>₁, <i>I</i>₂ and <i>I</i>.
+O‘lchashlarni boshqa kuchlanishda takrorlang.|Повторите измерения при другом напряжении.|Repeat the measurements at another voltage.
+Natijalar|Результаты|Results
+Ulash|Соединение|Connection
+<i>I</i>₁, mA|<i>I</i>₁, мА|<i>I</i>₁, mA
+<i>I</i>₂, mA|<i>I</i>₂, мА|<i>I</i>₂, mA
+Qaysi kattalik qaysi ulashda bir xil bo‘ldi, qaysisi qo‘shildi?|Какая величина при каком соединении одинакова, а какая складывается?|Which quantity is the same and which adds up in each connection?
+Umumiy qarshilikni \(R = U/I\) bilan toping va formulalar bergan qiymat bilan solishtiring.|Найдите общее сопротивление по \(R = U/I\) и сравните со значением по формулам.|Find the total resistance from \(R = U/I\) and compare it with the formulas.
+O‘lchash xatoligini kamaytirish uchun nima qilar edingiz?|Что бы вы сделали, чтобы уменьшить погрешность измерения?|What would you do to reduce the measurement error?
+Uydagi chiroqlar nima uchun parallel ulanadi?|Почему лампы в доме соединяют параллельно?|Why are the lamps at home connected in parallel?
+Real ishda lampochka qizib turadi, qo‘l tekkizmang. Faqat past kuchlanishli manbadan foydalaning.|В реальной работе лампочка горячая, не касайтесь её. Используйте только источник низкого напряжения.|In a real lab the lamp is hot; do not touch it. Use only a low-voltage source.
+Quvvat P = I·U, W|Мощность P = I·U, Вт|Power P = I·U, W
+Kuchlanish 2 marta ortganda quvvat necha marta ortdi? Sababi nima?|Во сколько раз выросла мощность при удвоении напряжения? Почему?|How many times did the power increase when the voltage doubled? Why?
+Qarshilik o‘zgarmasa, kuchlanish bilan birga tok ham 2 marta ortadi. Shuning uchun P = I·U quvvat 4 marta ortadi.|При постоянном сопротивлении вместе с напряжением и ток растёт в 2 раза. Поэтому мощность P = I·U растёт в 4 раза.|With constant resistance, the current doubles along with the voltage, so the power P = I·U increases 4 times.
+lampochka quvvati va sarflangan energiyani o‘lchash orqali topish.|найти мощность лампочки и затраченную энергию по измерениям.|to find the lamp’s power and the energy used from measurements.
+4–12 V li manba, shu kuchlanishga mos lampochka, ampermetr, voltmetr, kalit, sekundomer.|источник 4–12 В, подходящая лампочка, амперметр, вольтметр, ключ, секундомер.|a 4–12 V source, a suitable lamp, ammeter, voltmeter, switch, stopwatch.
+220 V dan foydalanmang. Yonib turgan lampochka kuydiradi, sovushini kuting.|не используйте 220 В. Горящая лампочка обжигает, дайте ей остыть.|do not use 220 V. A lit lamp burns; let it cool.
+Lampochkaga yozilgan qiymatlarni toping. Quvvat qancha chiqishini kutyapsiz?|Найдите значения, указанные на лампочке. Какую мощность вы ожидаете?|Find the values printed on the lamp. What power do you expect?
+{#}-rasmdagi sxema bo‘yicha zanjir yig‘ing.|Соберите цепь по схеме рис. {#}.|Build the circuit in Fig. {#}.
+Kalitni ulang va sekundomerni yoqing. <i>I</i> va <i>U</i> ni yozing.|Замкните ключ и включите секундомер. Запишите <i>I</i> и <i>U</i>.|Close the switch and start the stopwatch. Record <i>I</i> and <i>U</i>.
+2 minutdan keyin kalitni uzing.|Через 2 минуты разомкните ключ.|Open the switch after 2 minutes.
+\(P = I\cdot U\) va \(W = P\cdot t\) ni hisoblang.|Рассчитайте \(P = I\cdot U\) и \(W = P\cdot t\).|Calculate \(P = I\cdot U\) and \(W = P\cdot t\).
+Yana ikki xil kuchlanishda takrorlang.|Повторите ещё при двух напряжениях.|Repeat at two more voltages.
+Kuchlanish ortganda quvvat va yorug‘lik qanday o‘zgardi?|Как изменились мощность и яркость при росте напряжения?|How did the power and brightness change as the voltage rose?
+Natijangiz yozuvdagi quvvatdan farq qilsa, sababi nimada?|Если результат отличается от указанной мощности, в чём причина?|If your result differs from the printed power, why?
+Lampochka ustidagi «12 V, 6 W» yozuvi nimani bildiradi?|Что означает надпись «12 В, 6 Вт» на лампочке?|What does “12 V, 6 W” on a lamp mean?
+Real ishda 9 V dan yuqori kuchlanish ishlatmang, eritmani tatib ko‘rmang, xonani shamollating.|В реальной работе не используйте напряжение выше 9 В, не пробуйте раствор на вкус, проветривайте помещение.|In a real lab do not use more than 9 V, do not taste the solution, and ventilate the room.
+Tuz miqdori, g/l|Количество соли, г/л|Amount of salt, g/l
+Tok kuchi I, mA|Сила тока I, мА|Current I, mA
+Qaysi modda eritmasi tok o‘tkazdi? Tuz miqdori ortganda qarshilik qanday o‘zgardi?|Раствор какого вещества проводил ток? Как менялось сопротивление с ростом количества соли?|Which solution conducted? How did the resistance change as salt was added?
+Tokni osh tuzi eritmasi o‘tkazdi, chunki unda ionlar bor. Tuz ko‘paygan sari tok ortadi, eritmaning qarshiligi kamayadi.|Ток проводил раствор соли, потому что в нём есть ионы. С добавлением соли ток растёт, а сопротивление раствора падает.|The salt solution conducted because it contains ions. As salt is added, the current rises and the resistance falls.
+qaysi eritmalar tok o‘tkazishini aniqlash.|определить, какие растворы проводят ток.|to find out which solutions conduct.
+9 V li batareya, rezistorli LED (yoki 3,5 V li lampochka), uchta sim, ikkita grafit qalam o‘zagi, stakanlar, toza suv, osh tuzi, shakar, limon sharbati.|батарея 9 В, светодиод с резистором (или лампочка 3,5 В), три провода, два графитовых стержня от карандаша, стаканы, чистая вода, соль, сахар, лимонный сок.|a 9 V battery, an LED with a resistor (or a 3.5 V lamp), three wires, two graphite pencil leads, glasses, pure water, salt, sugar, lemon juice.
+faqat batareyadan foydalaning. Tuzli eritmada ozgina zararli gaz (xlor) ajralishi mumkin, tajribani shamollatilgan xonada va 1 minutdan oshirmay o‘tkazing. Eritmani ichmang.|используйте только батарею. В солёном растворе может выделиться немного вредного газа (хлора): проводите опыт в проветриваемом помещении не дольше 1 минуты. Не пейте раствор.|use only a battery. A little harmful gas (chlorine) may form in salt solution, so work in a ventilated room for no more than 1 minute. Do not drink the solution.
+Har bir eritma uchun bashoratingizni jadvalga yozing.|Запишите в таблицу прогноз для каждого раствора.|Write your prediction for each solution in the table.
+Batareya, LED va ikki o‘zakni ketma-ket ulang. O‘zaklar bir-biriga tegmasin.|Соедините последовательно батарею, светодиод и два стержня. Стержни не должны касаться друг друга.|Connect the battery, LED and two leads in series. The leads must not touch each other.
+O‘zaklarni toza suvga tushiring. LED yondimi?|Опустите стержни в чистую воду. Загорелся ли светодиод?|Put the leads in pure water. Did the LED light?
+Suvga bir choy qoshiq tuz solib, takrorlang.|Добавьте чайную ложку соли и повторите.|Add a teaspoon of salt and repeat.
+O‘zaklarni chayib, shakarli suv va limon sharbatida tekshiring.|Ополосните стержни и проверьте сладкую воду и лимонный сок.|Rinse the leads and test sugar water and lemon juice.
+Bashorat|Прогноз|Prediction
+toza suv|чистая вода|pure water
+shakarli suv|сладкая вода|sugar water
+limon sharbati|лимонный сок|lemon juice
+Qaysi moddalar elektrolit ekan?|Какие вещества оказались электролитами?|Which substances are electrolytes?
+Tuz miqdori ikki marta oshirilsa, LED yorug‘ligi o‘zgaradimi? Tekshiring.|Изменится ли яркость светодиода при удвоении соли? Проверьте.|Does the LED brightness change if the salt is doubled? Test it.
+O‘zaklar atrofida pufakchalar ko‘rdingizmi? Ular qayerdan keldi?|Видели ли вы пузырьки вокруг стержней? Откуда они?|Did you see bubbles around the leads? Where did they come from?
+Nima uchun ho‘l qo‘l bilan elektr asbobga tegish xavfli?|Почему опасно касаться электроприбора мокрыми руками?|Why is it dangerous to touch an electrical appliance with wet hands?
+Real ishda g‘altak qiziydi: tokni bir necha sekunddan ortiq ulab turmang.|В реальной работе катушка греется: не держите ток включённым дольше нескольких секунд.|In a real lab the coil heats up: do not keep the current on for more than a few seconds.
+O‘ramlar soni N, ta|Число витков N|Number of turns N
+Ko‘tarilgan qisqichlar, ta|Поднято скрепок|Clips lifted
+N·I, A·o‘ram|N·I, А·виток|N·I, A·turn
+Ko‘tarilgan qisqichlar soni N·I ga qanday bog‘liq?|Как число поднятых скрепок зависит от N·I?|How does the number of clips lifted depend on N·I?
+N·I ortishi bilan ko‘tarish kuchi ortadi. Katta qiymatlarda o‘sish sekinlashadi, chunki temir o‘zak to‘yinishga yaqinlashadi.|С ростом N·I подъёмная сила увеличивается. При больших значениях рост замедляется: железный сердечник приближается к насыщению.|The lifting force rises with N·I. At large values the growth slows because the iron core approaches saturation.
+elektromagnit kuchi o‘ramlar soniga qanday bog‘liqligini aniqlash.|определить, как сила электромагнита зависит от числа витков.|to find how an electromagnet’s strength depends on the number of turns.
+temir mix (8–10 cm), 2 m izolatsiyali sim, 1,5 V li batareya, kalit, qog‘oz qisqichlar, kompas.|железный гвоздь (8–10 см), 2 м изолированного провода, батарея 1,5 В, ключ, скрепки, компас.|an iron nail (8–10 cm), 2 m of insulated wire, a 1.5 V battery, switch, paper clips, compass.
+zanjirda qarshilik kichik, sim va batareya tez qiziydi. Kalitni 5 sekunddan ortiq ulab turmang. Sim isib ketsa, darhol uzing.|сопротивление цепи мало, провод и батарея быстро греются. Не замыкайте ключ дольше 5 секунд. Если провод нагрелся, сразу разомкните.|the circuit resistance is small, so the wire and battery heat up fast. Do not keep the switch closed for more than 5 seconds. If the wire gets hot, open it at once.
+O‘ramlar ikki marta ko‘paysa, qisqichlar soni necha marta ortadi deb o‘ylaysiz? O‘zgarmas qoladigan kattaliklarni ayting.|Как вы думаете, во сколько раз вырастет число скрепок при удвоении витков? Назовите величины, которые остаются постоянными.|If the turns are doubled, how many times more clips do you expect? Name the quantities kept constant.
+Mixga 20 marta sim o‘rang, ortiqcha simni kesmang.|Намотайте на гвоздь 20 витков, лишний провод не отрезайте.|Wind 20 turns on the nail; do not cut off the spare wire.
+Kalitni ulab, ko‘tarilgan qisqichlarni sanang. Uch marta takrorlab, o‘rtachasini oling.|Замкните ключ и сосчитайте поднятые скрепки. Повторите трижды и найдите среднее.|Close the switch and count the clips lifted. Repeat three times and take the mean.
+40 va 60 o‘ram bilan takrorlang.|Повторите для 40 и 60 витков.|Repeat with 40 and 60 turns.
+Kompas bilan qutblarini aniqlang. Batareyani teskari ulab, yana tekshiring.|Определите полюса компасом. Переверните батарею и проверьте снова.|Identify the poles with a compass. Reverse the battery and check again.
+O‘ramlar|Витки|Turns
+O‘rtacha|Среднее|Mean
+Grafik chizing va bog‘lanishni bir jumlada ifodalang.|Постройте график и выразите зависимость одним предложением.|Draw a graph and state the relationship in one sentence.
+Nima uchun ortiqcha sim kesilmadi? Yo‘riq: tok kuchini o‘ylang.|Почему лишний провод не отрезали? Подсказка: подумайте о силе тока.|Why was the spare wire not cut off? Hint: think about the current.
+Mix tok uzilgandan keyin ham qisqichni ushlab turdimi? Sababi nima?|Удерживал ли гвоздь скрепку после отключения тока? Почему?|Did the nail still hold a clip after the current was switched off? Why?
+Kran elektromagniti nima uchun doimiy magnitdan qulayroq?|Почему электромагнит крана удобнее постоянного магнита?|Why is a crane’s electromagnet more convenient than a permanent magnet?
