@@ -18,8 +18,7 @@
   const reduced = () => W.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   let LANG = LANGS.includes(H.dataset.lang) ? H.dataset.lang : 'uz';
   const AL = W.YAF_ALIF || { toNew: s => s, toOld: s => s };
-  // Alifbo: standart — amaldagi lotin (o‘, g‘, sh, ch); «Öş» tugmasi yangi alifboga o'tkazadi. Teg va formulalarga tegilmaydi.
-  const conv = s => { s = String(s); return LANG === 'uz' && H.classList.contains('alif-new') ? s.split(/(<[^>]+>|\\\([\s\S]*?\\\)|\$\$[\s\S]*?\$\$|&\w+;)/).map((x, i) => (i % 2 ? x : AL.toNew(x))).join('') : s; };
+  const conv = s => String(s);
 
   const fnv = s => { let h = 0x811c9dc5; for (const b of new TextEncoder().encode(s)) { h ^= b; h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); };
   const jcache = {};
@@ -58,7 +57,7 @@
   }
   async function loadUI(lang) {
     if (lang === 'uz') { UI = { exact: new Map(), pats: [] }; return; }
-    const [uz, tr] = await Promise.all([getJSON('i18n/ui.uz.json'), getJSON(`i18n/ui.${lang}.json`)]);
+    const ich = W.F8LUGAT && W.F8LUGAT.ui[lang], [uz, tr] = ich ? [Object.fromEntries(Object.keys(ich).map(k => [k, k])), ich] : await Promise.all([getJSON('i18n/ui.uz.json'), getJSON(`i18n/ui.${lang}.json`)]);
     const ex = new Map(), pats = [];
     if (uz && tr) for (const k in uz) {
       const v = tr[k]; if (v == null) continue;
@@ -107,26 +106,19 @@
     b.textContent = t('Bu sahifa hali to‘liq tarjima qilinmagan: tarjima qilinmagan qismlar o‘zbekcha ko‘rsatiladi.');
   }
 
-  function setAlif(on) {
-    H.classList.toggle('alif-new', on); store.set('f8-alif', on ? 'new' : 'old'); alifBtn(); if (LANG !== 'uz') return;
-    applyPage(PDICT); W.dispatchEvent(new CustomEvent('f8:lang', { detail: LANG })); V.label();
-    $$('iframe').forEach(f => { try { f.contentWindow && f.contentWindow.postMessage({ f8alif: on }, ORIGIN); } catch (e) { } });
-  }
-  const alifBtn = () => $$('[data-alif]').forEach(b => { b.setAttribute('aria-pressed', String(H.classList.contains('alif-new'))); b.hidden = LANG !== 'uz'; });
-
   /* ================= Tilni almashtirish ================= */
   function setButtons() {
-    $$('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === LANG))); alifBtn();
+    $$('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)));
   }
   async function setLang(lang, opts = {}) {
     if (!LANGS.includes(lang)) lang = 'uz';
     const changed = lang !== LANG; LANG = lang;
-    H.dataset.lang = lang; H.lang = HTML_LANG[lang]; store.set('f8-lang', lang);
+    H.dataset.lang = lang; H.lang = HTML_LANG[lang]; store.set(W.F8LUGAT ? 'f8-til3' : 'f8-lang', lang);
     const u = new URL(location.href);
     if (u.searchParams.has('lang') || opts.url) { if (lang === 'uz') u.searchParams.delete('lang'); else u.searchParams.set('lang', lang); history.replaceState(history.state, '', u); }
     setButtons();
     if (changed || opts.first) V.onLang();
-    const [, dict] = await Promise.all([loadUI(lang), lang === 'uz' ? null : getJSON(`i18n/${PAGE}.${lang}.json`)]);
+    const [, dict] = await Promise.all([loadUI(lang), lang === 'uz' ? null : W.F8LUGAT ? W.F8LUGAT.sahifa[lang] : getJSON(`i18n/${PAGE}.${lang}.json`)]);
     if (lang !== LANG) return;
     PDICT = dict || {};
     DONE = new Set(Object.values(PDICT).map(v => String(v).trim())); UI.exact.forEach(v => DONE.add(v.trim()));
@@ -321,7 +313,6 @@
     const d = e.data; if (!d || typeof d !== 'object') return;
     if (d.f8v === 'stop') { V.halt(); if (V.state === 'playing') { V.state = 'paused'; V.update(); } W.dispatchEvent(new Event('f8:voice')); }
     if (d.f8v === 'start' && e.source !== W) { V.halt(); if (V.state === 'playing') { V.state = 'paused'; V.update(); } $$('iframe').forEach(f => { if (f.contentWindow !== e.source) try { f.contentWindow.postMessage({ f8v: 'stop' }, ORIGIN); } catch (x) { } }); }
-    if (typeof d.f8alif === 'boolean' && W.parent !== W && e.source === W.parent) setAlif(d.f8alif);
     if (d.f8lang && LANGS.includes(d.f8lang) && d.f8lang !== LANG) setLang(d.f8lang);
   });
   W.addEventListener('pagehide', () => V.halt());
@@ -342,7 +333,6 @@
   if (W.YAF_ALIF) W.YAF_ALIF.A = s => t(s);
 
   $$('.lang-switch button').forEach(b => b.addEventListener('click', () => { if (b.dataset.lang !== LANG) setLang(b.dataset.lang); }));
-  $$('[data-alif]').forEach(b => b.addEventListener('click', () => setAlif(!H.classList.contains('alif-new'))));
   const start = () => { capture(); V.init(); setLang(LANG, { first: true }).then(() => readyRes(LANG)); };
   setTimeout(() => H.classList.remove('i18n-wait'), 2500);
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', start); else start();

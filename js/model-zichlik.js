@@ -22,7 +22,7 @@
   const MAT = [['po‘kak', .25, 0xd9a86c], ['yog‘och (qarag‘ay)', .5, 0xc98d4a], ['muz', .92, 0xdff3ff], ['plastmassa', .95, 0x22c55e], ['saksovul', 1.1, 0x6b4423],
     ['g‘isht', 1.9, 0xb4532a], ['alyuminiy', 2.7, 0xcfd6de], ['temir', 7.9, 0x8a939e], ['mis', 8.9, 0xc8743c], ['qo‘rg‘oshin', 11.34, 0x6b7280], ['oltin', 19.3, 0xf5c542], ['o‘z zichligingiz', 0, 0xf43f5e]];
   const LIQ = [['suv', 1, 0x3fa9ff], ['spirt', .79, 0xe8f1ff], ['o‘simlik moyi', .92, 0xf2c230], ['sut', 1.03, 0xf8fafc], ['glitserin', 1.26, 0xf472b6], ['asal', 1.42, 0xd97706], ['simob', 13.6, 0xb8c0cc]];
-  const PRACT = new URLSearchParams(location.search).get('mode') === 'practice'; // mashq rejimi: noma'lumni o'quvchi topadi
+  const PRACT = new URLSearchParams(location.search || '?' + location.hash.slice(1)).get('mode') === 'practice'; // mashq rejimi: noma'lumni o'quvchi topadi
   const P = { slow: 1 };
   // Hisob funksiyalari bitta joyda: sahna, savol va sinov shu qiymatlardan foydalanadi. Ma'nosiz kirishda null qaytadi (NaN yoki Infinity emas).
   const Z = window.ZICHLIK = {
@@ -829,7 +829,7 @@
     try {
       if (!window.THREE) throw new Error('three.js yuklanmadi');
       initThree(); bindUI(); upd1(); upd2(); upd3(); upd4(); set5(); upd6(); set7(); settle8();
-      const want = SCN.indexOf(new URLSearchParams(location.search).get('scene') || decodeURIComponent((location.hash || '').slice(1)));
+      const want = SCN.indexOf(new URLSearchParams(location.search || '?' + location.hash.slice(1)).get('scene') || decodeURIComponent((location.hash || '').slice(1)));
       const i = want >= 0 ? want : 0, [t, r, th] = FR[i];
       CAM.t.copy(t); CAM.r = r * 1.8; CAM.th = th - .8; CAM.ph = .7; setScene(i);
     } catch (err) {

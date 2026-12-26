@@ -10,11 +10,11 @@
   const LSOK = (() => { try { localStorage.setItem('f8:_', '1'); localStorage.removeItem('f8:_'); return true; } catch (e) { return false; } })();
   const LS = {
     ok: LSOK,
-    get(k) { try { if (LSOK) return localStorage.getItem('f8:' + k); } catch (e) { } return MEM.has(k) ? MEM.get(k) : null; },
-    set(k, v) { try { if (LSOK) { localStorage.setItem('f8:' + k, v); return; } } catch (e) { } MEM.set(k, String(v)); },
+    get(k) { try { if (LSOK) return localStorage.getItem('f8m:' + k); } catch (e) { } return MEM.has(k) ? MEM.get(k) : null; },
+    set(k, v) { try { if (LSOK) { localStorage.setItem('f8m:' + k, v); return; } } catch (e) { } MEM.set(k, String(v)); },
     json(k, d) { try { return JSON.parse(this.get(k)) ?? d; } catch (e) { return d; } },
     put(k, o) { this.set(k, JSON.stringify(o)); },
-    keys() { try { if (LSOK) return Object.keys(localStorage).filter(k => k.startsWith('f8:')); } catch (e) { } return [...MEM.keys()].map(k => 'f8:' + k); },
+    keys() { try { if (LSOK) return Object.keys(localStorage).filter(k => k.startsWith('f8m:')); } catch (e) { } return [...MEM.keys()].map(k => 'f8m:' + k); },
     wipe() { this.keys().forEach(k => { try { localStorage.removeItem(k); } catch (e) { } }); MEM.clear(); },
   };
   const fmt = v => { if (!isFinite(v)) return '—'; const a = Math.abs(v), s = a !== 0 && (a >= 1e6 || a < 1e-3) ? v.toExponential(3).replace(/\.?0*e/, 'e').replace(/e\+?(-?\d+)/, '·10^$1') : String(+v.toPrecision(4)); return s.replace('.', ','); };
@@ -22,8 +22,8 @@
   const escH = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
   // ================= Birliklar =================
-  // o'lchamlik: [m, kg, s, A, mol, so'm]; maxsus: 'pct', 'deg', 'temp'
-  const D = (m = 0, kg = 0, s = 0, a = 0, mol = 0, som = 0) => [m, kg, s, a, mol, som];
+  // o'lchamlik: [m, kg, s, A, mol, so'm, K]; maxsus: 'pct', 'deg', 'temp'
+  const D = (m = 0, kg = 0, s = 0, a = 0, mol = 0, som = 0, k = 0) => [m, kg, s, a, mol, som, k];
   const BASE = {}, unit = (d, o) => { for (const k in o) BASE[k] = [o[k], d]; };
   unit(D(1), { m: 1, dm: .1, cm: .01, mm: 1e-3, 'μm': 1e-6, nm: 1e-9, km: 1e3, Mm: 1e6 });
   unit(D(0, 1), { kg: 1, g: 1e-3, mg: 1e-6, 'μg': 1e-9, t: 1e3 });
@@ -35,19 +35,21 @@
   unit(D(2, 1, -3, -2), { 'Ω': 1, 'kΩ': 1e3, 'MΩ': 1e6, 'mΩ': 1e-3 });
   unit(D(-2, -1, 4, 2), { F: 1, mF: 1e-3, 'μF': 1e-6, nF: 1e-9, pF: 1e-12 });
   unit(D(1, 1, -2), { N: 1, kN: 1e3, MN: 1e6, mN: 1e-3, 'μN': 1e-6, nN: 1e-9 });
-  unit(D(2, 1, -2), { J: 1, kJ: 1e3, MJ: 1e6, GJ: 1e9, mJ: 1e-3, 'μJ': 1e-6, kWh: 3.6e6, Wh: 3600 });
+  unit(D(-1, 1, -2), { Pa: 1, hPa: 100, kPa: 1e3, MPa: 1e6 });
+  unit(D(2, 1, -2), { J: 1, kJ: 1e3, MJ: 1e6, GJ: 1e9, mJ: 1e-3, 'μJ': 1e-6, kWh: 3.6e6, MWh: 3.6e9, GWh: 3.6e12, Wh: 3600 });
   unit(D(2, 1, -3), { W: 1, kW: 1e3, MW: 1e6, GW: 1e9, mW: 1e-3 });
   unit(D(0, 1, -2, -1), { T: 1, mT: 1e-3, 'μT': 1e-6 });
   unit(D(0, 0, 0, 0, 1), { mol: 1, kmol: 1e3 });
-  unit(D(0, 0, 0, 0, 0, 1), { som: 1 });
+  unit(D(0, 0, 0, 0, 0, 1), { som: 1 }); unit(D(0, 0, 0, 0, 0, 0, 1), { K: 1, '°C': 1 }); // faqat murakkab birlik ichida: J/(kg·°C)
+  unit(D(0, 0, -1), { Hz: 1, kHz: 1e3, MHz: 1e6 }); unit(D(), { ayl: 1, 'o‘ram': 1, 'o.k': 1, ming: 1e3, mln: 1e6 }); // sanoq so‘zlari
   const ALIAS = { soat: 'h', saat: 'h', sek: 's', sekund: 's', minut: 'min', daqiqa: 'min', litr: 'l', L: 'l', mL: 'ml', tonna: 't', gramm: 'g', metr: 'm', kilogramm: 'kg', nyuton: 'N', joul: 'J', kilojoul: 'kJ', megajoul: 'MJ', vatt: 'W', kilovatt: 'kW', volt: 'V', kilovolt: 'kV', amper: 'A', milliamper: 'mA', kulon: 'C', farad: 'F', tesla: 'T', om: 'Ω', ohm: 'Ω', Om: 'Ω', Ohm: 'Ω', kOm: 'kΩ', kom: 'kΩ', kohm: 'kΩ', MOm: 'MΩ', mOm: 'mΩ',
     um: 'μm', mkm: 'μm', uA: 'μA', mkA: 'μA', uC: 'μC', mkC: 'μC', uF: 'μF', mkF: 'μF', uN: 'μN', mkN: 'μN', uT: 'μT', mkT: 'μT', uV: 'μV', sutka: 'kun', day: 'kun', month: 'oy', year: 'yil', sum: 'som', 'so‘m': 'som', hour: 'h', hours: 'h', minute: 'min', minutes: 'min' };
   // katta-kichik harf farqi muhim: faqat boshqa ma'nosi yo'q yozuvlar tuzatiladi
   const LOWER = { v: 'V', a: 'A', w: 'W', j: 'J', n: 'N', c: 'C', f: 'F', kv: 'kV', kw: 'kW', kj: 'kJ', kn: 'kN', KG: 'kg', Kg: 'kg', KM: 'km', Km: 'km', KV: 'kV', Kv: 'kV', KW: 'kW', Kw: 'kW', KJ: 'kJ', Kj: 'kJ', kwh: 'kWh', KWh: 'kWh', KWH: 'kWh', kwt: 'kW', ah: 'Ah', mah: 'mAh', S: 's', H: 'h', M: 'm', SM: 'cm', sm: 'cm', gr: 'g', 'μa': 'μA', 'μf': 'μF', 'μc': 'μC', 'μt': 'μT', 'μn': 'μN', pf: 'pF', nf: 'nF', nc: 'nC', na: 'nA', 'ω': 'Ω', 'kω': 'kΩ' };
   const AMBIG = { ma: ['mA', 'MA'], mv: ['mV', 'MV'], mw: ['mW', 'MW'], mj: ['mJ', 'MJ'], 'mω': ['mΩ', 'MΩ'], mn: ['mN', 'MN'] };
-  const NAMES = [[D(), 'birliksiz son'], [D(1), 'uzunlik (m, cm, km)'], [D(2), 'yuza (m², cm²)'], [D(3), 'hajm (m³, cm³, ml)'], [D(0, 0, 1), 'vaqt (s, min, h)'], [D(0, 1), 'massa (kg, g)'], [D(1, 0, -1), 'tezlik (m/s, km/h)'], [D(1, 0, -2), 'tezlanish (m/s²)'], [D(1, 1, -2), 'kuch (N, mN)'], [D(-3, 1), 'zichlik (kg/m³, g/cm³)'],
+  const NAMES = [[D(), 'birliksiz son'], [D(1), 'uzunlik (m, cm, km)'], [D(2), 'yuza (m², cm²)'], [D(3), 'hajm (m³, cm³, ml)'], [D(0, 0, 1), 'vaqt (s, min, h)'], [D(0, 1), 'massa (kg, g)'], [D(1, 0, -1), 'tezlik (m/s, km/h)'], [D(1, 0, -2), 'tezlanish (m/s²)'], [D(0, 0, -1), 'chastota (Hz, ayl/s)'], [D(1, 1, -2), 'kuch (N, mN)'], [D(-1, 1, -2), 'bosim (Pa, kPa)'], [D(-3, 1), 'zichlik (kg/m³, g/cm³)'],
     [D(2, 1, -2), 'energiya yoki ish (J, kJ, kW·h)'], [D(2, 1, -3), 'quvvat (W, kW)'], [D(0, 0, 0, 1), 'tok kuchi (A, mA)'], [D(0, 0, 1, 1), 'elektr zaryad (C, μC, nC)'], [D(2, 1, -3, -1), 'kuchlanish (V, kV)'], [D(2, 1, -3, -2), 'qarshilik (Ω, kΩ)'], [D(3, 1, -3, -2), 'solishtirma qarshilik (Ω·m)'], [D(-2, -1, 4, 2), 'elektr sig‘im (F, μF, pF)'],
-    [D(1, 1, -3, -1), 'maydon kuchlanganligi (N/C, V/m)'], [D(0, 1, -2, -1), 'magnit induksiya (T, mT)'], [D(0, 1, -1, -1), 'elektrokimyoviy ekvivalent (kg/C, mg/C)'], [D(0, 1, 0, 0, -1), 'molyar massa (g/mol)'], [D(0, 0, 0, 0, 0, 1), 'pul (so‘m)'], ['pct', 'foiz (%)'], ['deg', 'burchak (°)'], ['temp', 'harorat (°C)']];
+    [D(1, 1, -3, -1), 'maydon kuchlanganligi (N/C, V/m)'], [D(0, 1, -2, -1), 'magnit induksiya (T, mT)'], [D(0, 1, -1, -1), 'elektrokimyoviy ekvivalent (kg/C, mg/C)'], [D(0, 1, 0, 0, -1), 'molyar massa (g/mol)'], [D(0, 0, 0, 0, 0, 1), 'pul (so‘m)'], [D(2, 0, -2, 0, 0, 0, -1), 'solishtirma issiqlik sig‘imi (J/(kg·°C))'], [D(2, 1, -2, 0, 0, 0, -1), 'issiqlik sig‘imi (J/°C)'], [D(1, 1, -3, 0, 0, 0, -1), 'issiqlik o‘tkazuvchanlik (W/(m·K))'], [D(0, -1, 3, 0, 0, 0, 1), 'issiqlik qarshiligi (m²·K/W)'], [D(2, 0, -2), 'solishtirma issiqlik (J/kg)'], [D(0, 0, 0, 0, 0, 0, -1), 'kengayish koeffitsiyenti (1/°C)'], ['pct', 'foiz (%)'], ['deg', 'burchak (°)'], ['temp', 'harorat (°C)'], ['kelvin', 'harorat (K)']];
   const sameDim = (a, b) => (typeof a === 'string' || typeof b === 'string') ? a === b : a.every((x, i) => Math.abs(x - b[i]) < 1e-9);
   const dimName = d => (NAMES.find(x => sameDim(x[0], d)) || [0, 'boshqa kattalik'])[1];
   const CYR = { 'мм': 'mm', 'см': 'cm', 'дм': 'dm', 'м': 'm', 'км': 'km', 'мкм': 'μm', 'нм': 'nm', 'л': 'l', 'мл': 'ml', 'г': 'g', 'кг': 'kg', 'мг': 'mg', 'т': 't', 'с': 's', 'мс': 'ms', 'мин': 'min', 'ч': 'h', 'Н': 'N', 'кН': 'kN', 'мН': 'mN', 'мкН': 'μN', 'Дж': 'J', 'кДж': 'kJ', 'МДж': 'MJ', 'Вт': 'W', 'кВт': 'kW', 'МВт': 'MW', 'мВт': 'mW', 'А': 'A', 'мА': 'mA', 'мкА': 'μA', 'нА': 'nA', 'В': 'V', 'кВ': 'kV', 'мВ': 'mV', 'МВ': 'MV', 'Ом': 'Ω', 'кОм': 'kΩ', 'МОм': 'MΩ', 'Кл': 'C', 'мКл': 'mC', 'мкКл': 'μC', 'нКл': 'nC', 'Ф': 'F', 'мкФ': 'μF', 'нФ': 'nF', 'пФ': 'pF', 'Тл': 'T', 'мТл': 'mT', 'мкТл': 'μT', 'моль': 'mol', 'сум': 'som', 'сутки': 'kun', 'год': 'yil', 'лет': 'yil', 'раз': 'marta', 'шт': 'ta' };
@@ -66,6 +68,7 @@
     if (/^(|ta|marta|dona|times|bo‘lak|elektron|e|nechta)$/.test(u)) return { f: 1, d: D() };
     if (/^(%|foiz|percent)$/.test(u)) return { f: 1, d: 'pct' };
     if (/^(°|gradus|deg|degrees?)$/.test(u)) return { f: 1, d: 'deg' };
+    if (/^(K|kelvin)$/.test(u)) return { f: 1, d: 'kelvin' };
     if (/^(°\s*C|gradus C|C°|℃|°С)$/i.test(u)) return { f: 1, d: 'temp' };
     u = u.replace(/\s+/g, ' ').replace(/[*•⋅×]/g, '·').replace(/kW ?·? ?(soat|h|ch|hour)\b/gi, 'kWh').replace(/(^|[^k])W ?· ?(soat|h)\b/g, '$1Wh').replace(/mA ?· ?(soat|h)\b/g, 'mAh').replace(/(^|[^mkμn])A ?· ?(soat|h)\b/g, '$1Ah');
     const [num, ...dens] = u.replace(/\s*\/\s*/g, '/').split('/'); let f = 1, d = D();
@@ -100,7 +103,7 @@
       return { ok: false, msg: `Birlikni ham yozing (bu yerda ${dimName(U.d)} kerak).` };
     }
     if (r.u && !gu) return { ok: false, msg: `«${escH(r.u)}» birligi tanilmadi. Kutilayotgan kattalik: ${dimName(U.d)}.` };
-    if (!gu) gu = U;
+    if (!gu) gu = pure && U.f !== 1 && close(r.v / U.f, ev) ? { f: 1, d: U.d } : U; // «712 ming» o‘rniga 712000 ham to‘g‘ri
     if (!sameDim(gu.d, U.d)) return { ok: false, msg: `«${escH(r.u)}» — ${dimName(gu.d)} birligi. Bu yerda ${dimName(U.d)} kerak.` };
     const x = r.v * gu.f / U.f;
     if (close(x, ev)) return { ok: true, msg: Math.abs(gu.f / U.f - 1) > 1e-9 ? `To‘g‘ri! ${fmt(r.v)} ${escH(r.u)} = ${fmt(x)} ${eu}` : 'To‘g‘ri!' };
@@ -287,9 +290,36 @@
     addEventListener('f8:lang', lab);
   }
 
+  // ================= 3D laboratoriya: 1-bosqich — tizim tushuntiradi, 2-bosqich — o'quvchi mustaqil bajaradi =================
+  const son = x => (Math.abs(x) >= 1e4 || (x && Math.abs(x) < 1e-3) ? fmt(x) : String(+(+x).toPrecision(3)).replace('.', ','));
+  // o: { root, V(), base, steps: [[model holati | null, matn]], key, start() } — 2-bosqich faqat oxirgi qadamdan keyin ochiladi
+  function initTushun(o) {
+    const q = s => $(s, o.root), cap = q('.tushun-cap'), nn = q('.tushun-n'), prev = q('[data-tq="prev"]'), next = q('[data-tq="next"]'), voice = q('[data-tq="ovoz"]'), T = q('.tushun'), M = q('.mustaqil'), bs = $$('[data-bosqich]', o.root), N = o.steps.length; let i = 0, id = 0;
+    const open = () => !!LS.get(o.key);
+    const show = k => { i = Math.max(0, Math.min(N - 1, k)); const [p, txt] = o.steps[i]; if (p) { const V = o.V(); V.set(Object.assign({}, o.base, p)); if (V.sc.dyn) V.play(); } cap.innerHTML = A(txt); nn.textContent = `${i + 1} / ${N}`; prev.disabled = i === 0; next.textContent = A(i === N - 1 ? 'O‘zim bajaraman →' : 'Keyingi qadam →'); if (i === N - 1) LS.set(o.key, '1'); lock(); };
+    const lock = () => { bs[1].disabled = !open(); bs[1].title = open() ? '' : A('Avval tushuntirishni oxirigacha ko‘ring'); };
+    const mute = () => { id++; voice.classList.remove('on'); $('span', voice).textContent = A('Ovozli tushuntirish'); window.F8V && F8V.stop(); };
+    const stage = m => { mute(); T.hidden = m === 1; M.hidden = m !== 1; bs.forEach((b, k) => { b.setAttribute('aria-pressed', String(k === m)); b.classList.toggle('primary', k === m); b.classList.toggle('secondary', k !== m); }); if (m === 1) o.start(); else show(0); };
+    bs.forEach((b, k) => b.addEventListener('click', () => { if (k === 0 || open()) stage(k); }));
+    prev.addEventListener('click', () => { mute(); show(i - 1); }); next.addEventListener('click', () => { mute(); if (i === N - 1) stage(1); else show(i + 1); });
+    voice.addEventListener('click', async () => {
+      if (voice.classList.contains('on')) { mute(); return; } const me = ++id; voice.classList.add('on'); $('span', voice).textContent = A('Ovozni to‘xtatish');
+      for (let k = i; k < N; k++) { show(k); const txt = o.steps[k][1].replace(/<[^>]+>/g, ''), t0 = Date.now(), r = window.F8V ? await F8V.say(txt) : 'none'; if (me !== id) return; const rest = Math.max(3500, txt.length * 60) - (Date.now() - t0); await new Promise(z => setTimeout(z, r !== 'end' && rest > 0 ? rest : 500)); if (me !== id) return; }
+      mute();
+    });
+    cap.innerHTML = A(o.steps[0][1]); nn.textContent = `1 / ${N}`; prev.disabled = true; lock();
+  }
+
   // ================= Qo'shimcha mini-tajriba =================
   function initMini(m) {
-    const d = JSON.parse(m.dataset.mini), host = $('#model3d .v3'), rows = $$('tbody tr', m), key = 'mt:' + d.id, st = LS.json(key, { v: [] }), fb = $('.fbk', m);
+    const d = JSON.parse(m.dataset.mini), host = $('.v3', m), rows = $$('tbody tr', m), key = 'mt:' + d.id, st = LS.json(key, { v: [] }), fb = $('.fbk', m);
+    { const sc = L3.S[d.sc], c = sc.ctl[d.k], T = x => sc.truth(Object.assign({}, d.p, { [d.k]: x }))[d.ask], bir = u => (u ? ' ' + u : ''), x1 = d.nam[0], x2 = d.nam[1], a = T(x1), b = T(x2), q = x => `${c.l} = ${son(x)}${bir(c.u)}`, dy = Math.abs(a - b) <= Math.abs(a) * .01 ? 'o‘zgarmadi' : b > a ? 'ortdi' : 'kamaydi';
+      initTushun({ root: m, V: () => L3.ensure(host), base: d.p, key: 'mtush:' + d.id, start: () => { }, steps: [
+        [{ [d.k]: x1 }, `<b>Maqsad.</b> Bitta kattalikni o‘zgartirib, natijani kuzatamiz. O‘zgaradi: ${c.l}. O‘lchanadi: ${d.nom}. Qolgan kattaliklarga tegmaymiz, aks holda sababni ajratib bo‘lmaydi.`],
+        [{ [d.k]: x1 }, `<b>Qonun.</b> ${sc.law}. Modelning cheklovi: ${sc.lim}.`],
+        [{ [d.k]: x1 }, `<b>1-namuna.</b> Modelda ${q(x1)} qilib qo‘ydik. Modeldan o‘qiymiz: ${d.nom} = ${son(a)}${bir(d.nu)}.`],
+        [{ [d.k]: x2 }, `<b>2-namuna.</b> Endi ${q(x2)}. Natija: ${son(b)}${bir(d.nu)}. Birinchi o‘lchashga nisbatan natija ${dy}.`],
+        [null, '<b>Endi navbat Sizda.</b> Jadvalda boshqa qiymatlar berilgan. Avval taxmin qiling, keyin har qator uchun modelni o‘zingiz sozlab, natijani yozing.']] }); }
     rows.forEach((tr, i) => {
       const inp = $('input', tr); inp.value = st.v[i] || '';
       $('[data-mset]', tr).addEventListener('click', () => { const V = L3.ensure(host); V.set(Object.assign({}, d.p, { [d.k]: d.vs[i] })); host.scrollIntoView({ behavior: smooth(), block: 'center' }); });
@@ -303,13 +333,13 @@
 
   // ================= Masalalar filtri =================
   function initFilter(f) {
-    const cards = $$('.mlist .mcard'), cnt = $('.mcount'), P = new URLSearchParams(location.search), K = ['q', 'src', 'bob', 'mavzu', 'tur', 'daraja', 'holat', 'bet', 'ref'];
+    const cards = $$('.mlist .mcard'), cnt = $('.mcount'), P = new URLSearchParams(location.search || '?' + location.hash.slice(1)), K = ['q', 'src', 'bob', 'mavzu', 'tur', 'daraja', 'holat', 'ref'].filter(k => f.elements[k]);
     if (P.get('manba')) P.set('src', P.get('manba')); K.forEach(k => { if (P.get(k)) f.elements[k].value = P.get(k); });
     const run = () => {
-      const v = Object.fromEntries(K.map(k => [k, f.elements[k].value.trim()])), q = word(v.q), ref = word(v.ref); let n = 0;
-      cards.forEach(c => { const d = c.dataset; const ok = (!v.bob || d.bob === v.bob) && (!v.mavzu || d.topic === v.mavzu) && (!v.bet || d.bet === v.bet) && (!v.src || d.src === v.src) && (!v.tur || d.tur === v.tur) && (!v.daraja || d.daraja === v.daraja) && (!v.holat || cardState(d.id, $$('.sub', c).map(band)) === v.holat) && (!ref || word(d.ref).includes(ref)) && (!q || word(d.q).includes(q) || d.id.toLowerCase().includes(q) || word(d.ref).includes(q)); c.hidden = !ok; if (ok) n++; });
+      const v = Object.fromEntries(K.map(k => [k, f.elements[k].value.trim()])), q = word(v.q), ref = word(v.ref || ''); let n = 0;
+      cards.forEach(c => { const d = c.dataset; const ok = (!v.bob || d.bob === v.bob) && (!v.mavzu || d.topic === v.mavzu) && (!v.src || d.src === v.src) && (!v.tur || d.tur === v.tur) && (!v.daraja || d.daraja === v.daraja) && (!v.holat || cardState(d.id, $$('.sub', c).map(band)) === v.holat) && (!ref || word(d.ref).includes(ref)) && (!q || word(d.q).includes(q) || d.id.toLowerCase().includes(q) || word(d.ref).includes(q)); c.hidden = !ok; if (ok) n++; });
       cnt.textContent = A(`Topildi: ${n} ta topshiriq (jami ${cards.length})`);
-      const u = new URLSearchParams(); K.forEach(k => { if (v[k]) u.set(k === 'src' ? 'manba' : k, v[k]); }); history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '') + location.hash);
+      const u = new URLSearchParams(); K.forEach(k => { if (v[k]) u.set(k === 'src' ? 'manba' : k, v[k]); }); try { history.replaceState(null, '', location.pathname + (u.toString() ? '#' + u : '')); } catch (e) { };
     };
     f.addEventListener('input', run); f.addEventListener('change', run); addEventListener('f8:lang', run); run();
   }
@@ -322,9 +352,6 @@
   const today = () => { const d = new Date(), z = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}`; };
   function initLab(main) {
     const L = JSON.parse($('.labdata', main).textContent), host = $('.v3', main), V = host._v, sc = L3.S[L.sc]; if (!V) return;
-    const demoBox = $('.lab-demo', main), selfBox = $('.lab-self', main), cap = $('.demo-cap', main), dn = $('.demo-n', main); let di = 0, timer = null, playing = false;
-    const show = i => { di = Math.max(0, Math.min(L.demo.length - 1, i)); const [p, txt] = L.demo[di]; V.set(Object.assign({}, L.p, p)); if (sc.dyn) V.play(); cap.innerHTML = `<b>${A(`${di + 1}-qadam.`)}</b> ${A(txt)}`; dn.textContent = `${di + 1} / ${L.demo.length}`; clearTimeout(timer); if (playing && di < L.demo.length - 1) timer = setTimeout(() => show(di + 1), Math.max(6000, txt.length * 70)); if (di === L.demo.length - 1) LS.set('labdemo:' + L.id, '1'); };
-    $$('[data-demo]', main).forEach(b => b.addEventListener('click', () => { const a = b.dataset.demo; if (a === 'pause') { playing = false; clearTimeout(timer); V.pause(); } if (a === 'play') { playing = true; if (sc.dyn) V.play(); clearTimeout(timer); timer = setTimeout(() => show(di + 1), 2500); } if (a === 'prev') show(di - 1); if (a === 'again') { playing = true; show(0); } }));
     let rows = [], eq = null; const tb = $('table.lt tbody', main), xul = $('.lxul', main);
     const colVal = (c, v) => (sc.ctl[c[0]] && sc.ctl[c[0]].opts ? A(sc.ctl[c[0]].opts[v]) : typeof v === 'number' ? L3.fmt(v, (String(v).split('.')[1] || '').length) : v), truth = p => sc.truth(Object.assign({}, L.p, p)), num = s => { const r = parseAnswer(s); return r.empty || r.bad ? NaN : r.v; }, cell = (tr, k) => $(`td[data-k="${k}"] input`, tr);
     const build = () => {
@@ -358,16 +385,22 @@
     $('[data-labsave]', main).addEventListener('click', () => { const r = result(), arr = LS.json('lab:' + L.id, []); arr.push(r); LS.put('lab:' + L.id, arr.slice(-10)); say($('.lsave', main), 'ok', `Saqlandi. Avtomatik ball: ${r.score.reduce((a, b) => a + b, 0)}/8. Xulosa: o‘qituvchi tekshiruvi kutilmoqda.`); });
     $('[data-again]', main).addEventListener('click', () => { build(); say($('.lsave', main), 'info', 'Yangi variant: qator shartlari o‘zgardi. Oldin saqlangan natijalar o‘chmaydi.'); });
     $('[data-csv]', main).addEventListener('click', () => { const r = result(); download(L.id + '.csv', [csvRow([L.id, r.date]), csvRow(['№', ...L.cols.map(c => A(c[1]) + (c[2] ? ', ' + c[2] : ''))]), ...r.rows.map((x, i) => csvRow([i + 1, ...L.cols.map(c => (c[3] === 'set' ? colVal(c, x[c[0]] ?? L.p[c[0]]) : x[c[0]]))])), csvRow([A('Avtomatik ball'), r.score.reduce((a, b) => a + b, 0) + ' / 8']), csvRow([A('Xulosa'), r.xulosa]), csvRow([A('Holat'), A(r.tek)])].join('\r\n')); });
-    const mode = m => { $$('.lab-modes [data-labmode]', main).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.labmode === m))); demoBox.hidden = m !== 'demo'; selfBox.hidden = m !== 'self'; if (m === 'demo') { playing = true; show(0); } else { playing = false; clearTimeout(timer); V.set(Object.assign({}, L.p)); } };
-    $$('[data-labmode]', main).forEach(b => b.addEventListener('click', () => mode(b.dataset.labmode))); addEventListener('f8:lang', () => { if (!demoBox.hidden) show(di); score(); $$('[data-set]', tb).forEach(b => { b.textContent = A('O‘rnatish'); }); $$('[data-row]', tb).forEach(b => { b.textContent = A('Tekshirish'); }); });
-    build(); playing = false; show(0);
+    const dp = c => Math.max(0, Math.round(-Math.log10(2 * c[4]))), bir = c => (c[2] ? ' ' + c[2] : ''), of = k => L.cols.filter(c => c[3] === k);
+    // namuna qator: hamma o'lchashi noldan farqli bo'lgan birinchi namoyish holati
+    const nam = [1, 0, 2, 3].filter(i => L.demo[i]).map(i => { const p = Object.assign({}, L.p, L.demo[i][0]), t = truth(p), v = Object.assign({}, p); of('read').forEach(c => { v[c[0]] = +t[c[0]].toFixed(dp(c)); }); of('calc').forEach(c => { v[c[0]] = Function(...Object.keys(v), `return (${c[4]});`)(...Object.values(v)); }); return { p, v, ok: of('read').every(c => v[c[0]]) && of('calc').every(c => isFinite(v[c[0]])) }; }).find(x => x.ok);
+    const steps = [[{}, `<b>Maqsad.</b> Bu ishda ${L.maqsad}.`], [{}, `<b>Jihozlar.</b> ${L.equip.filter(e => e[1]).map(e => `${e[0]}: ${e[2]}`).join('; ')}.`], [{}, `<b>Xavfsizlik.</b> ${L.xavf}`]]
+      .concat(L.demo.map(([p, t], i) => [p, `<b>${i + 1}-kuzatish.</b> ${t}`]));
+    if (nam) steps.push([nam.p, `<b>Namuna qator.</b> Berilgan: ${of('set').map(c => `${c[1]} = ${colVal(c, nam.p[c[0]])}${bir(c)}`).join(', ')}. Asbobdan o‘qiymiz: ${of('read').map(c => `${c[1]} = ${L3.fmt(nam.v[c[0]], dp(c))}${bir(c)}`).join(', ')}. Hisoblaymiz: ${of('calc').map(c => `${c[1]} = ${son(nam.v[c[0]])}${bir(c)}`).join(', ')}.`]);
+    steps.push([null, '<b>Endi navbat Sizda.</b> Jihozlarni tanlang, har qatorni o‘zingiz o‘lchang, hisoblang va xulosa yozing. Jadvaldagi shartlar namunadagidan boshqacha bo‘lishi mumkin.']);
+    initTushun({ root: main, V: () => V, base: L.p, key: 'labdemo:' + L.id, steps, start: () => V.set(Object.assign({}, L.p)) });
+    build();
   }
 
   // ================= Natijalarim =================
   function initNatija(box) {
     const I = JSON.parse($('#f8ids').textContent); let csv = [];
     const draw = () => {
-      csv = [['ID', 'Nomi', 'Ko‘rsatkich', 'Qiymat'].map(A)]; const by = {}; LS.keys().forEach(k => { const m = k.match(/^f8:m:(.+):([^:]+)$/); if (m) (by[m[1]] = by[m[1]] || []).push(LS.json(k.slice(3), {})); });
+      csv = [['ID', 'Nomi', 'Ko‘rsatkich', 'Qiymat'].map(A)]; const by = {}; LS.keys().forEach(k => { const m = k.match(/^f8m:m:(.+):([^:]+)$/); if (m) (by[m[1]] = by[m[1]] || []).push(LS.json(k.slice(4), {})); });
       const tot = { s: [0, 0], a: 0, ind: 0, first: 0, help: 0, self: 0, selfRe: 0, all: 0, auto: 0 }; let h = `<h3>${A('Mavzular')}</h3><div class="tw"><table class="t"><thead><tr>${['Mavzu', 'Qadamlar', 'Taxminlar', 'Test (eng yaxshi)', 'Tekshirilgan', 'Mustaqil', 'Yordam bilan', 'O‘zim baholadim'].map(x => `<th>${A(x)}</th>`).join('')}</tr></thead><tbody>`;
       I.topics.forEach(([id, n, title, file, rids]) => {
         const steps = rids.reduce((a, r) => a + (+(LS.get('st:' + r) ?? -1) + 1), 0), sm = rids.length * 7, tx = rids.filter(r => LS.get('tx:' + r) != null).length, q = LS.json('quiz:' + id, null); let ok = 0, ind = 0, hp = 0, self = 0, all = 0, auto = 0;
@@ -390,7 +423,7 @@
 
   // ================= To'liq oynadagi model =================
   function initFull(h) {
-    const T = JSON.parse($('#sahnalar').textContent), P = new URLSearchParams(location.search), sc = T[P.get('sahna')] ? P.get('sahna') : 'om', [n, title, file, ctl, def] = T[sc], b = $('[data-back]'), pr = P.get('mode') === 'practice'; b.href = (pr ? file.replace('mavzu-', 'mashq-') : file) + '#model3d';
+    const T = JSON.parse($('#sahnalar').textContent), P = new URLSearchParams(location.search || '?' + location.hash.slice(1)), sc = T[P.get('sahna')] ? P.get('sahna') : 'om', [n, title, file, ctl, def] = T[sc], b = $('[data-back]'), pr = P.get('mode') === 'practice'; b.href = (pr ? file.replace('mavzu-', 'mashq-') : file) + '#model3d';
     const v = document.createElement('div'); v.className = 'v3'; v.dataset.scene = sc; v.dataset.p = JSON.stringify(def); v.dataset.ctl = ctl; if (pr) v.dataset.practice = 'F8-X-' + sc; h.appendChild(v); L3.ensure(v);
     const lab = () => { b.textContent = A(`${n}. ${title}`); $('.mtitle').textContent = A(L3.S[sc].title) + ' (3D)'; }; lab(); addEventListener('f8:lang', lab);
   }

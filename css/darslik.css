@@ -344,3 +344,9 @@ table.birlik { max-width:560px; }
 @media(max-width:400px){ table.t th, table.t td { padding:.4rem .35rem; overflow-wrap:anywhere; } }
 [data-theme="light"] .fig { background:#f8fafc; } [data-theme="light"] .fig svg text { fill:#0f172a; } [data-theme="light"] .fig svg text.rn { fill:#1c1c22; }
 .toc ol.raqam li { counter-increment:t; } .toc ol.raqam li a::before { content:counter(t) ". "; color:var(--cyan); font-weight:700; }
+/* Mundarija nusxasi: tayyor bo'lmagan mavzular */
+.chip.kutil{background:transparent;border:1px dashed currentColor;opacity:.7}
+.mv li[data-holat=reja]>a{opacity:.72}
+.mv li{margin:.35rem 0}
+.mv .chip,.raqamsiz .chip{display:inline;margin:0 0 0 .25rem;font-size:.7rem;line-height:1;padding:.08rem .45rem;white-space:nowrap}
+.holat{border-left:4px solid var(--accent,#0e7490);padding:.5rem .9rem}

@@ -244,7 +244,7 @@
       if (!e) { e = this.lbl[key] = h('span', 'v3-l ' + cls); this.lblLayer.appendChild(e); }
       if (text == null) { e.style.display = 'none'; return; }
       if (this.hid && key === 'v_' + this.hid) text = text.replace(/=.*/, '= ?');
-      if (e._t !== text) { e.innerHTML = A(text); e._t = text; e._w = 0; }
+      if (e._t !== text) { e.innerHTML = A(text); e._t = text; }
       e._p = pos; e.style.display = '';
     }
     placeLabels() {
@@ -254,10 +254,7 @@
         v.set(...e._p).project(this.camera);
         if (v.z > 1) { e.style.visibility = 'hidden'; continue; }
         e.style.visibility = '';
-        const w = e._w || (e._w = e.offsetWidth), x = Math.max(w / 2 + 4, Math.min(this.W - w / 2 - 4, (v.x + 1) / 2 * this.W));
-        let y = Math.max(26, (1 - v.y) / 2 * this.Hh);
-        if (y < 80 && x + w / 2 > this.W - 152) y = 80; // yuqori o'ngdagi kamera tugmalari ostida qolmasin
-        e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(-50%,-120%)`;
+        e.style.transform = `translate(${((v.x + 1) / 2 * this.W).toFixed(1)}px,${((1 - v.y) / 2 * this.Hh).toFixed(1)}px) translate(-50%,-120%)`;
       }
     }
     buildControls() {
