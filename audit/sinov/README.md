@@ -86,6 +86,7 @@ Brauzer sinovlarini bittalab o‘tkazing: bir vaqtda bir nechtasi 16 GB xotirani
 | [korinish.py](korinish.py) | Sinov sahifalari: siljish, kontrast, klaviatura, 200 % | `KOR-` | `python korinish.py` |
 | [korinish_hamma.py](korinish_hamma.py) | Qolgan sahifalar: siljish, kontrast, til tugmalari | `KORH-` | `python korinish_hamma.py 0/1` |
 | [nomlar.py](nomlar.py) | Ekran o‘quvchisi uchun nomlar, sarlavha tartibi | `NOM-` | `python nomlar.py` |
+| [vergul_en.py](vergul_en.py) | Inglizcha sahifa, laboratoriya va topshiriqlarda o‘nli belgi nuqtami (156 sahifa) | `VERGUL-` | `python vergul_en.py` |
 | [tezlik.py](tezlik.py) | Ikki nusxaning tezligi bir xil sharoitda; `oqim` rejimi asosiy oqimning protsessor vaqtini o‘lchaydi | — | `python tezlik.py <eski manzil> <yangi manzil>`<br>`python tezlik.py <eski manzil> <yangi manzil> 4 oqim` |
 | [kesh.py](kesh.py) | Eski nusxani ochgan brauzerda sahifa yangilansa, yangi modul yuklanadimi | `KESH-` | `python kesh.py <eski nusxa papkasi> $L` |
 

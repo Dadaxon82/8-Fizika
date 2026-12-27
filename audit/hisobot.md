@@ -6,7 +6,7 @@ Sana: 27.12.2026. Tarmoq: `8-fizika-yakuniy-audit`. Tasdiqlovchi: Dadaxon ustoz.
 
 ## 1. Qisqa xulosa
 
-- **Qamrov.** 262 sahifa uch tilda, ya’ni 786 holatning hammasi brauzerda ochildi. 21 869 ta sinov natijasi yozildi, yana 1 653 tasi taqqoslash uchun o‘zgartirilmagan nusxada olindi.
+- **Qamrov.** 262 sahifa uch tilda, ya’ni 786 holatning hammasi brauzerda ochildi. 22 025 ta sinov natijasi yozildi, yana 1 653 tasi taqqoslash uchun o‘zgartirilmagan nusxada olindi.
 - **Tuzatilgan sahifalar.** Bosh sahifa, 1-bob, 1.1-mavzu (nazariya, test, ichki laboratoriya), 1.1 mashq va masalalari, 3.2 mustaqil laboratoriyasi uch tilda tuzatildi. 1-bobga tegishli mustaqil laboratoriya yo‘q, shuning uchun sinov uchun 3.2 olindi.
 - **Til tanlagichi.** Yuqori panelda bitta umumiy tanlagich bor sahifa holatlari: 462 → 471. 51 ichki va 9 mustaqil laboratoriyada, topshiriq va to‘liq ekran oynalarida ichki tanlagich 0 ta.
 - **Qolgan tarjima.** Qolgan 50 mavzu sahifasining har birida RU va EN da 14–17 ta doimiy yozuv o‘zbekcha turibdi (N-17), laboratoriyalarning 234 xabari (N-16) va 106 qo‘shimcha sahifa (N-10) hali tarjima qilinmagan.
@@ -40,7 +40,7 @@ Alifbo haqidagi qonun: [lex.uz](https://lex.uz/uz/docs/8548754). Kichikroq savol
 | Asos | `main`, commit `48b11c3` |
 | Tekshirilgan dastlabki nusxa | Commit `dc4c609`: ishchi papkadagi yangi nashr hech narsa o‘zgartirilmasdan saqlangan |
 | Tuzatilgan nusxa | Commit `f5ae8c4` (umumiy modullar), `d0b6750` (1.1-mavzu), `6b91ba4` (bosh sahifa, 1-bob, 3.2 laboratoriyasi) |
-| Audit vaqtidagi boshqa ish | Ishchi papkada 1.2–1.5, 1.9 va 1.10-mavzularga fotosuratlar qo‘shilmoqda (`mavzu-1-*.html`, `js/til/mavzu-1-*.js`, `img/foto/`). Ular auditga tegishli emas, bu commitlarga kirmagan va sinalmagan. Shu mavzularga oid sinovlar o‘zgarishdan oldin yoki `6b91ba4` ning toza nusxasida o‘tgan, 262 sahifaning yakuniy ochilish sinovi ham toza nusxada |
+| Audit vaqtidagi boshqa ish | Ishchi papkada 1.2–1.5, 1.9 va 1.10-mavzularga fotosuratlar qo‘shilgan (`mavzu-1-*.html`, `js/til/mavzu-1-*.js`, `img/foto/`). Ular auditga tegishli emas, bu commitlarga kirmagan va sinalmagan. Shu mavzularga oid sinovlar o‘zgarishdan oldin yoki `6b91ba4` ning toza nusxasida o‘tgan, 262 sahifaning yakuniy ochilish sinovi ham toza nusxada |
 | Brauzer | Chromium 149.0.7827.55 (Playwright 1.61.0), har sinov uchun alohida bo‘sh profil va sun’iy o‘quvchi ma’lumotlari |
 | Ekranlar | 1366×768 va 390×844 (telefon emulyatsiyasi), yorug‘ va qorong‘i, 200 % kattalashtirish |
 | Kompyuter | Windows 11 Pro 10.0.22621, Intel Core i7-11700K, 16 GB xotira, NVIDIA GeForce RTX 3050 |
@@ -60,13 +60,14 @@ Alifbo haqidagi qonun: [lex.uz](https://lex.uz/uz/docs/8548754). Kichikroq savol
 | Bitta umumiy tanlagichli holatlar | 462 | 471 |
 | RU va EN lug‘atida yetishmagan kalitlar | 7 | 7 (matni tayyor, N-14) |
 | Mavzu sahifalarida RU va EN da o‘zbekcha qolgan doimiy yozuvlar | 1 612 | 1 582 (50 mavzu, N-17) |
+| Inglizcha sahifalarda vergul bilan qolgan o‘nli sonlar | 104 | 104 (32 sahifa, N-19) |
 | Uzilgan mahalliy havolalar | 0 / 12 511 | 0 / 12 511 |
 | Hash manzillar: kerakli sahna ochilishi | 112 / 112 | 112 / 112 |
 | Uch tilda tekshirgichdan o‘tkazilgan topshiriqlar | 3 366 | 3 366 |
 | To‘g‘ri javob rad etilgan holatlar (asosiy savol) | 1 182 | 3 (yechib bo‘lmaydigan `masala-6-8` M6) |
 | Noto‘g‘ri javob qabul qilingan holatlar | 1 128 | 0 |
 | Yozib olingan nazariy bayon | 0 / 153 | 0 / 153 |
-| Sinov qatorlari | 1 653 | 21 869 |
+| Sinov qatorlari | 1 653 | 22 025 |
 
 Har sahifaning vazifasi, bobi, mavzusi, ota sahifasi va majburiy tekshiruvlari: [royxat.csv](royxat.csv). Bitta tanlagichli holatlar: 153 asosiy sahifa va uch tuzatilgan sahifa uch tilda, yana `mavzu-1-2` ga yo‘naltiriladigan eski manzil (3 holat). Menyudan ochilmaydigan sahifalar uchta: `404.html` va eski manzildan yo‘naltiruvchi `namuna-1-2.html`, `namuna-1-2-oqituvchi.html`.
 
@@ -122,7 +123,7 @@ Ustunlar bo‘yicha, har ustunda 786 holat ([sahifalar.csv](sahifalar.csv)):
 
 | Tekshiruv | Jami | PASS | FAIL | BLOCKED | NOT_RUN | N/A | Bajarilgan | Muvaffaqiyatli |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Matn | 786 | 18 | 414 | 0 | 348 | 6 | 55,4 % | 2,3 % |
+| Matn | 786 | 18 | 422 | 0 | 340 | 6 | 56,4 % | 2,3 % |
 | Audio | 786 | 306 | 285 | 0 | 0 | 195 | 100,0 % | 51,8 % |
 | Tinglash | 786 | 0 | 0 | 0 | 459 | 327 | 0,0 % | 0,0 % |
 | 3D | 786 | 400 | 176 | 0 | 0 | 210 | 100,0 % | 69,4 % |
@@ -130,15 +131,15 @@ Ustunlar bo‘yicha, har ustunda 786 holat ([sahifalar.csv](sahifalar.csv)):
 | Ilmiy javob | 786 | 102 | 417 | 208 | 47 | 12 | 67,1 % | 13,2 % |
 | Havola | 786 | 771 | 15 | 0 | 0 | 0 | 100,0 % | 98,1 % |
 | Mobil ko‘rinish | 786 | 569 | 5 | 206 | 0 | 6 | 73,6 % | 72,9 % |
-| **Yakuniy holat** | 786 | 3 | 752 | 0 | 31 | 0 | 96,1 % | 0,4 % |
+| **Yakuniy holat** | 786 | 3 | 755 | 0 | 28 | 0 | 96,4 % | 0,4 % |
 
 Sahifa guruhlari bo‘yicha yakuniy holat:
 
 | Guruh | Jami | PASS | FAIL | BLOCKED | NOT_RUN | N/A | Bajarilgan | Muvaffaqiyatli |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Mavzu | 153 | 0 | 153 | 0 | 0 | 0 | 100,0 % | 0,0 % |
-| Mashq | 153 | 0 | 136 | 0 | 17 | 0 | 88,9 % | 0,0 % |
-| Masala | 153 | 0 | 139 | 0 | 14 | 0 | 90,8 % | 0,0 % |
+| Mashq | 153 | 0 | 138 | 0 | 15 | 0 | 90,2 % | 0,0 % |
+| Masala | 153 | 0 | 140 | 0 | 13 | 0 | 91,5 % | 0,0 % |
 | O‘qituvchi qo‘llanmasi | 153 | 0 | 153 | 0 | 0 | 0 | 100,0 % | 0,0 % |
 | Qo‘shimcha mavzu | 81 | 0 | 81 | 0 | 0 | 0 | 100,0 % | 0,0 % |
 | Umumiy sahifalar | 42 | 3 | 39 | 0 | 0 | 0 | 100,0 % | 7,1 % |
@@ -199,7 +200,7 @@ Nazorat misoli laboratoriyada tekshirildi: 12 V va 6 Ω da 2 A va 24 W, 12 Ω da
 
 ### 5.5. Sinovlar
 
-[sinovlar.csv](sinovlar.csv): har qatorda qadamlar, kutilgan va olingan natija bor. Hozirgi nusxadagi 21 869 sinov:
+[sinovlar.csv](sinovlar.csv): har qatorda qadamlar, kutilgan va olingan natija bor. Hozirgi nusxadagi 22 025 sinov:
 
 | Sinov guruhi | Jami | PASS | FAIL | BLOCKED | NOT_RUN | N/A | Bajarilgan | Muvaffaqiyatli |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -228,6 +229,7 @@ Nazorat misoli laboratoriyada tekshirildi: 12 V va 6 Ω da 2 A va 24 W, 12 Ω da
 | Hash manzillar: ochilish | 112 | 112 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
 | Hash manzillar: bosish, yangilash, ortga | 95 | 93 | 2 | 0 | 0 | 0 | 100,0 % | 97,9 % |
 | Havola va takror nomlar | 262 | 261 | 1 | 0 | 0 | 0 | 100,0 % | 99,6 % |
+| Inglizcha sahifalarda o‘nli belgi | 156 | 116 | 40 | 0 | 0 | 0 | 100,0 % | 74,4 % |
 | Nashrdan keyingi kesh | 10 | 10 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
 | Ko‘rinish: sinov sahifalari | 288 | 288 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
 | Ko‘rinish: qolgan sahifalar | 6034 | 6028 | 6 | 0 | 0 | 0 | 100,0 % | 99,9 % |
@@ -391,7 +393,7 @@ python korinish.py
 | [sahifalar.csv](sahifalar.csv) | 786 sahifa holati, 8 tekshiruv bo‘yicha |
 | [audio.csv](audio.csv) | 4 806 qator: har ovoz bo‘lagi va yozilmagan nazariy bayon |
 | [fizika.csv](fizika.csv) | 3 436 qator: mustaqil hisob, og‘ish, xulosa |
-| [sinovlar.csv](sinovlar.csv) | 23 522 sinov: qadam, kutilgan va olingan natija |
+| [sinovlar.csv](sinovlar.csv) | 23 678 sinov: qadam, kutilgan va olingan natija |
 | [royxat.csv](royxat.csv) | 262 sahifaning vazifasi, bobi, ota sahifasi, tillari, majburiy tekshiruvlari |
 | [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) | 497 tasdiqlangan xato: hozirgi matn, uch tildagi taklif, asos |
 | [bayon/](bayon/) | 51 fayl: nazariyaning uch tildagi o‘qish matni (UZ 18,6, RU 12,9, EN 13,2 soat) |

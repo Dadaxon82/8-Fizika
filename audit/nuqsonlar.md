@@ -24,6 +24,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-06](#n-06) | O‘rta | Audio | Yozuv yuklanmasa yoki internet uzilsa, tugma jim qolardi | Qisman: umumiy pleyerlar va 1.1, 1.3–1.10 laboratoriyalari tuzatildi | 126 |
 | [N-14](#n-14) | O‘rta | Til | RU va EN lug‘atlarida 7 kalit yetishmaydi | Ochiq: matn tayyor, tasdiq kutilmoqda | 10 |
 | [N-15](#n-15) | O‘rta | Til | Ruscha lug‘atlarda «Силы тока» deb yozilgan (to‘g‘risi «Сила тока») | Ochiq: tasdiq kutilmoqda | 34 |
+| [N-19](#n-19) | O‘rta | Til | Inglizcha sahifalarda o‘nli vergul qolgan: formula, grafik va jadvallarda | Ochiq: tasdiq kutilmoqda | 32 |
 | [N-22](#n-22) | O‘rta | Fizika | Ijodiy topshiriqlarning namunaviy yechimi o‘z shartini bajarmaydi | Qisman: 1.1 tuzatildi, 84 tasi muallif qarorini kutadi | 252 |
 | [N-24](#n-24) | O‘rta | Havola | `mavzu-4-2.html` da `id="manba"` ikki marta | Ochiq: tuzatish tayyor | 3 |
 | [N-28](#n-28) | O‘rta | Havola | Ochiq turgan model yoki masalalar sahifasida manzil hashi o‘zgarsa, sahna almashmaydi | Ochiq: tuzatish tayyor | 6 |
@@ -31,7 +32,6 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-33](#n-33) | O‘rta | Fizika | Belgi izohlari kattalikka mos emas (93 ta) | Ochiq: matnlar tayyor | 57 |
 | [N-36](#n-36) | O‘rta | Til | «N ga oshdi» va «N gacha oshdi» aralashgan (37 joy) | Ochiq: ro‘yxat tayyor | 30 |
 | [N-37](#n-37) | O‘rta | Fizika | Misning solishtirma erish issiqligi manbalarda ikki xil | Ochiq: muallif qarori kerak | 6 |
-| [N-19](#n-19) | Past | Til | Inglizcha formulalarda o‘nli vergul qolgan | Ochiq: tasdiq kutilmoqda | 7 |
 | [N-23](#n-23) | Past | Test | Birlik ko‘paytuvchisi teskari yozilgan topshiriqlar | Qisman: 1.1 tuzatildi | — |
 | [N-26](#n-26) | Past | Ko‘rinish | Telefonda ikki sahifa gorizontal suriladi | Ochiq: tasdiq kutilmoqda | 2 |
 | [N-27](#n-27) | Past | Ma’lumot | Bosh sahifa va bob sahifalaridagi sonlar amaldagiga mos emas | Qisman: bosh sahifa va bob-1 tuzatildi | 15 |
@@ -336,18 +336,18 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 <a id="n-19"></a>
 
-### N-19. Inglizcha formulalarda o‘nli vergul qolgan
+### N-19. Inglizcha sahifalarda o‘nli vergul qolgan: formula, grafik va jadvallarda
 
-**Daraja:** Past. **Turi:** Til. **Holati:** Ochiq: tasdiq kutilmoqda.
+**Daraja:** O‘rta. **Turi:** Til. **Holati:** Ochiq: tasdiq kutilmoqda.
 
-- **Ta’siri:** 7 mavzuda 17 formulada «0,5» yoziladi, matnda esa «0.5».
-- **Takrorlash yo‘li:** `mavzu-2-1.html?lang=en`.
-- **Sababi:** KaTeX ichidagi `{,}` almashtirilmagan.
-- **Fayl va joyi:** `js/til/mavzu-1-9.js`, `1-10`, `2-1`, `2-2`, `2-3`, `2-4`, `3-1`.
-- **Tuzatish:** Almashtirish ro‘yxati tayyor.
-- **Avval:** 17 formula.
-- **Keyin:** O‘zgarmagan.
-- **Qayta sinov:** [sinov/lugat_tekshir.py](sinov/lugat_tekshir.py)
+- **Ta’siri:** 32 sahifaning inglizcha ko‘rinishida 104 joyda o‘nli belgi nuqta emas, vergul: 19 formula, 34 grafik yozuvi va 51 jadval katakchasi. Inglizchada vergul minglikni ajratadi, shuning uchun `mavzu-5-8` grafigidagi «1,118» 1118 deb o‘qilishi mumkin.
+- **Takrorlash yo‘li:** `mavzu-2-3.html?lang=en`: to‘yingan bug‘ zichligi grafigi va jadvalida «9,4», shu sahifadagi matnda esa «9.4».
+- **Sababi:** Formuladagi `{,}` almashtirilmagan. Grafik va jadvaldagi sof sonlarga `data-i` kaliti qo‘yilmagan, shuning uchun ular hamma tilda bir xil yozuvda chiqadi.
+- **Fayl va joyi:** Formula: `js/til/` dagi `mavzu-1-9`, `1-10`, `2-1`, `2-2`, `2-3`, `2-4`, `3-1` lug‘atlari. Grafik: `mavzu-1-5`, `mavzu-1-8`, `mavzu-2-2`, `mavzu-2-3`, `mavzu-4-2`, `mavzu-4-5`, `mavzu-4-7`, `mavzu-4-12`, `mavzu-4-13`, `mavzu-5-1`, `mavzu-5-3`, `mavzu-5-8`, `mavzu-6-4`, `mavzu-6-5`, `mavzu-6-6`, `mavzu-6-8`, `mavzu-6-9`. Jadval: `masala-1-2`, `masala-1-4`, `masala-1-5`, `masala-1-10`, `mashq-1-2`, `mashq-1-4`, `mashq-1-5`, `mashq-1-10`, `mavzu-1-2`, `mavzu-1-4`, `mavzu-1-10`, `mavzu-2-1`, `mavzu-2-2`, `mavzu-2-3`.
+- **Tuzatish:** Formulalar uchun almashtirish ro‘yxati tayyor. Kalitsiz sonlar uchun `js/f8.js` da bitta qoida yetadi: inglizcha rejimda grafik va jadvaldagi sof son nuqta bilan chiqariladi (laboratoriya matnida shunday qoida bor). Tasdiqdan keyin kiritiladi. Yana 16 ta vergulli son tarjimasiz yozuvlar ichida: ular N-14 va N-17 bilan birga tuzaladi.
+- **Avval:** 104 joy.
+- **Keyin:** O‘zgarmagan: 104 joy. 51 laboratoriyaning ochilish holatida, 1 122 topshiriqda va sinov sahifalarida vergul topilmadi. Ruscha matnlarda teskari xato (o‘nli nuqta) yo‘q.
+- **Qayta sinov:** `VERGUL-*`: 116 PASS, 40 FAIL; [sinov/vergul_en.py](sinov/vergul_en.py); [sinov/lugat_tekshir.py](sinov/lugat_tekshir.py)
 
 <a id="n-20"></a>
 
@@ -684,7 +684,7 @@ Bular nuqson deb hisoblanmadi: qaror muallifniki, shuning uchun o‘zgartirilmad
 Tasdiqdan keyin, bob-bob tartibda:
 
 1. `js/lab/bob2.js`–`bob6.js` va `js/namuna/lab12.js` ga 1.1 da sinalgan ovoz tuzatishlari (N-04, N-05, N-06).
-2. 234 tarjimasiz laboratoriya xabari (N-16), 50 mavzudagi doimiy yozuvlar (N-17, 140 xil matn), 7 kalit (N-14), «Сила тока» (N-15), inglizcha o‘nli nuqta (N-19).
+2. 234 tarjimasiz laboratoriya xabari (N-16), 50 mavzudagi doimiy yozuvlar (N-17, 140 xil matn), 7 kalit (N-14), «Сила тока» (N-15), inglizcha o‘nli nuqta: kalitsiz sonlar uchun umumiy modulda bitta qoida (N-19).
 3. 106 qo‘shimcha sahifaga til tanlagichi va lug‘at (N-10), ovoz tugmasi (N-03).
 4. `ilmiy-tuzatishlar.csv` dagi tasdiqlangan qatorlar (N-29 – N-36), muallif qarori kutilayotganlari alohida.
 5. `mavzu-4-2.html` dagi takror nom (N-24), 2 sahifadagi gorizontal siljish (N-26), hash almashishi (N-28), «Diffuziya» zaxira ko‘rinishi (N-38), `model-zichlik.html` ga umumiy panel va eski manzillar (N-39).
