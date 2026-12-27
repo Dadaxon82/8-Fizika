@@ -1,0 +1,520 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+4-14|vfb1359eb|uz;uz;1;;4.14. Masalalar: aralash ulash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbc6fabaa|uz;uz;2;;Elektron plata chalkash ko‘rinadi. Lekin har qanday murakkab zanjirni ikki oddiy qoida bilan yechish mumkin.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb102258e|uz;uz;3;Yurganda o‘zini qayta ulaydigan batareya;1. Yurganda o‘zini qayta ulaydigan batareya;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5fed2c49|uz;uz;4;Yurganda o‘zini qayta ulaydigan batareya;2026-yil oktyabrda Shvetsiyaning Chalmers universiteti olimlari elementlari ketma-ket va parallel guruhlarga o‘zi qayta ulanadigan elektromobil batareyasini taklif qildi.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef2d2f65|uz;uz;5;Yurganda o‘zini qayta ulaydigan batareya;Kompyuter hisobiga ko‘ra, bunday batareya 20 foizdan ko‘proq uzoq xizmat qilishi mumkin, bu taxminan 14 oy. Narxi esa 9 foizga oshadi. Hisob 80 kWh batareya va yiliga 12 000 km yo‘l uchun qilingan. Bu hali faqat model: bunday batareyali avtomobil ishlab chiqarilmagan. Mingta elementli bunday zanjirni ham olimlar siz bugun o‘rganadigan usulda, bo‘laklab hisoblaydi.;47;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v199b5432|uz;uz;6;Yurganda o‘zini qayta ulaydigan batareya;Chalmers universiteti, 08.10.2026. Kompyuter modeli natijasi, avtomobilda sinov emas.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v545a3111|uz;uz;7;Yurganda o‘zini qayta ulaydigan batareya;Muammoli savol. Zanjirda bitta rezistor ketma-ket, ikkitasi parallel. Hisobni qaysi joydan boshlaysiz va nega?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v583c99b4|uz;uz;8;Yurganda o‘zini qayta ulaydigan batareya;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve181d73a|uz;uz;9;Yurganda o‘zini qayta ulaydigan batareya;"aralash zanjirda ketma-ket va parallel qismlarni ajratasiz;";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va17c3e94|uz;uz;10;Yurganda o‘zini qayta ulaydigan batareya;"umumiy qarshilikni bosqichma-bosqich topasiz;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2a73f228|uz;uz;11;Yurganda o‘zini qayta ulaydigan batareya;har rezistordagi tok va kuchlanishni topib, tekshirasiz.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v112c874f|uz;uz;12;Yurganda o‘zini qayta ulaydigan batareya;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v058d4ffb|uz;uz;13;Yurganda o‘zini qayta ulaydigan batareya;1. 30 Ω va 60 Ω parallel. Umumiy qarshilik?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7cfba277|uz;uz;14;Yurganda o‘zini qayta ulaydigan batareya;30 · 60 / 90 = 20 Ω.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v701b02eb|uz;uz;15;Yurganda o‘zini qayta ulaydigan batareya;2. Ketma-ket 10 Ω va 20 Ω, 12 V. Tok?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2ccd54c5|uz;uz;16;Yurganda o‘zini qayta ulaydigan batareya;12 / 30 = 0,4 A.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v611d5feb|uz;uz;17;Yurganda o‘zini qayta ulaydigan batareya;Nomi. Qayta ulanadigan batareya arxitekturasi;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4a5b3ef8|uz;uz;18;Yurganda o‘zini qayta ulaydigan batareya;"E’lon sanasi. 2026-yil 8-oktyabr; maqola Nature Communications jurnalida";9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5277045e|uz;uz;19;Yurganda o‘zini qayta ulaydigan batareya;Natija. modelda xizmat muddati 20% dan ko‘proq uzayadi, almashtirish 14 oycha kechikadi, narx +9%;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v85aea0b7|uz;uz;20;Yurganda o‘zini qayta ulaydigan batareya;Sharoit. 80 kWh, yiliga 12 000 km uchun hisob;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4a165271|uz;uz;21;Yurganda o‘zini qayta ulaydigan batareya;"Maqomi. kompyuter modeli; ishlab chiqarilgan avtomobil yo‘q";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5dc73a29|uz;uz;22;Yurganda o‘zini qayta ulaydigan batareya;Kim aytgan. universitet va mualliflar;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v139af52c|uz;uz;23;Yurganda o‘zini qayta ulaydigan batareya;Manba. Chalmers universiteti;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc4ed0a3f|uz;uz;24;Yurganda o‘zini qayta ulaydigan batareya;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v174e78d7|uz;uz;26;Kuzating va faraz qiling;Eski, batareyasi olingan pult yoki o‘yinchoq platasiga qarang (yoki rasmini toping). Bitta metall yo‘lkani barmoq bilan kuzatib, qayerda tarmoqlanishini belgilang. Tugunlarni sanang.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v69867d56|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: televizor, zaryadlagich va boshqa tarmoq asboblari ochilmaydi: ichidagi kondensator uzilgandan keyin ham tok urishi mumkin.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf0022143|uz;uz;29;Aralash ulash va ekvivalent sxema;3. Aralash ulash va ekvivalent sxema;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vffec46cd|uz;uz;30;Aralash ulash va ekvivalent sxema;Zanjirning bir qismi ketma-ket, boshqasi parallel bo‘lsa, u aralash ulash deyiladi. Yechish tartibi:;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef28ebff|uz;uz;31;Aralash ulash va ekvivalent sxema;Tugunlarni belgilang. Sim bilan ulangan nuqtalar bitta tugun.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v854332f4|uz;uz;32;Aralash ulash va ekvivalent sxema;Eng ichki guruhni toping: faqat ketma-ket yoki faqat parallel turgan ikki rezistor.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v0441056d|uz;uz;33;Aralash ulash va ekvivalent sxema;Uni bitta teng qarshilik bilan almashtirib, sxemani qayta chizing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vce569843|uz;uz;34;Aralash ulash va ekvivalent sxema;Bitta rezistor qolguncha takrorlang.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78bc9a24|uz;uz;35;Aralash ulash va ekvivalent sxema;Umumiy tokni toping va orqaga qayting: har bosqichda I yoki U ni toping.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va193f746|uz;uz;36;Javobni tekshirishning uch yo‘li;4. Javobni tekshirishning uch yo‘li;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06e648b4|uz;uz;37;Javobni tekshirishning uch yo‘li;Bitta yo‘l bo‘ylab kuchlanishlar yig‘indisi manbanikiga tengmi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4e226b7f|uz;uz;38;Javobni tekshirishning uch yo‘li;Tugunga kirgan tok chiqqan toklar yig‘indisiga tengmi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbfaaf76a|uz;uz;39;Javobni tekshirishning uch yo‘li;Umumiy qarshilik mantiqlimi: ketma-ket qismdan katta, hammasining yig‘indisidan kichikmi?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vecb99da3|uz;uz;40;Javobni tekshirishning uch yo‘li;Uchalasi bajarilsa, hisobda xato qolgan bo‘lish ehtimoli juda kam.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd7d3019a|uz;uz;41;3D laboratoriya: aralash zanjirni bo‘laklab yechish;5. 3D laboratoriya: aralash zanjirni bo‘laklab yechish;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf282888c|uz;uz;42;3D laboratoriya: aralash zanjirni bo‘laklab yechish;R₁ ketma-ket, R₂ va R₃ parallel. Avval hisoblaymiz, keyin asbob bilan tekshiramiz. Oxirida noma’lum rezistorni topasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9919a6e7|uz;uz;43;3D laboratoriya: aralash zanjirni bo‘laklab yechish;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v41cf33ae|uz;uz;44;3D laboratoriya: aralash zanjirni bo‘laklab yechish;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9aee3f4a|uz;uz;45;3D laboratoriya: aralash zanjirni bo‘laklab yechish;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va9f77595|uz;uz;46;3D laboratoriya: aralash zanjirni bo‘laklab yechish;Haqiqiy laboratoriyada. Kerak: 12 V manba, 10 va 30 Ω rezistorlar, 10–60 Ω to‘plami. R₁ da 5 W gacha quvvat ajraladi, mos rezistor tanlang. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06eaf921|uz;uz;47;Zanjir bosqichma-bosqich qisqaradi;6. Zanjir bosqichma-bosqich qisqaradi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v3fddd940|uz;uz;48;Zanjir bosqichma-bosqich qisqaradi;Bosqich surgichini 1 dan 4 gacha suring. Avval oldinga (soddalashtirish), keyin orqaga (tok va kuchlanish).;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc00c2b30|uz;uz;49;Zanjir bosqichma-bosqich qisqaradi;12 V manba, R₁ = 10 Ω, R₂ = 30 Ω. Yashil quti — o‘rinbosar qarshilik.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v33645f81|uz;uz;50;Zanjir bosqichma-bosqich qisqaradi;R₃ kichraysa, parallel qism qarshiligi kamayadi, umumiy tok ortadi. R₁ dan butun tok o‘tgani uchun undagi kuchlanish ham ortadi. Parallel qismga esa kamroq qoladi. Bitta rezistor o‘zgarsa, butun zanjir o‘zgaradi.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb8f5eb95|uz;uz;51;Bizning zanjir uchun hisob;7. Bizning zanjir uchun hisob;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2816016a|uz;uz;52;Bizning zanjir uchun hisob;"R teng R 1 plyus surati: R 2 R 3, maxraji: R 2 plyus R 3, I teng U bo‘lingan R, U 23 teng U minus I R 1. R₁ — ketma-ket qism, Ω; R₂, R₃ — parallel qism, Ω; U₂₃ — parallel qismdagi kuchlanish, V.";25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1639a0a7|uz;uz;53;Bizning zanjir uchun hisob;Bu formula faqat shu sxema uchun. Yodlash shart emas: boshqa sxemada tartibni qo‘llab, o‘z formulangizni tuzasiz.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v437e98f1|uz;uz;54;Bizning zanjir uchun hisob;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v38706a8f|uz;uz;55;Bizning zanjir uchun hisob;Platada R₁ = 6 Ω, undan keyin R₂ = 12 Ω va R₃ = 4 Ω parallel. Manba 9 V. R₃ dagi tokni toping.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd7114c1a|uz;uz;56;Bizning zanjir uchun hisob;1. R 23 teng 12 ko‘paytirilgan 4 bo‘lingan 16 teng 3 Ω. 2. R = 6 + 3 = 9 Ω. 3. I = 9 / 9 = 1 A.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v737f8d8a|uz;uz;57;Bizning zanjir uchun hisob;4. U₂₃ = 1 · 3 = 3 V. 5. I 3 teng 3 bo‘lingan 4 teng 0,75 A.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb63ca647|uz;uz;58;Bizning zanjir uchun hisob;"Tekshirish: I₂ = 3/12 = 0,25 A; 0,25 + 0,75 = 1 A.";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8ea3b4af|uz;uz;59;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2413269d|uz;uz;60;Shu fikrlar to‘g‘rimi?;1. «Avval yonma-yon chizilgan ikkitasi qo‘shiladi».;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|veed7bf3c|uz;uz;61;Shu fikrlar to‘g‘rimi?;Chizma emas, tugunlar muhim. R₁ dan keyin tok bo‘linadi, shuning uchun R₁ va R₂ ketma-ket emas. Qayta tekshiring: R₁ dan o‘tgan tokning hammasi R₂ ga boradimi?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va70616f2|uz;uz;62;Shu fikrlar to‘g‘rimi?;2. «Hamma rezistorda manba kuchlanishi».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc89941ba|uz;uz;63;Shu fikrlar to‘g‘rimi?;Faqat uchlari bevosita manbaga ulangan qismda. Qolganlarida uning bir bo‘lagi. Qayta tekshiring: laboratoriyada 12 V qanday bo‘lindi?;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v75e55944|uz;uz;64;Shu fikrlar to‘g‘rimi?;3. «R₃ o‘zgarsa, R₁ da hech narsa o‘zgarmaydi».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa8db815|uz;uz;65;Shu fikrlar to‘g‘rimi?;Umumiy tok o‘zgaradi, u R₁ dan o‘tadi. Qayta tekshiring: R₃ ni 60 dan 10 ga tushirganda U₁ necha volt bo‘ldi?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v873473ba|uz;uz;66;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v07a1b07a|uz;uz;67;Atrofimizda va texnologiyada;Uy. Avtomat va kirish simi ketma-ket, xonalar parallel: katta aralash zanjir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vab87da44|uz;uz;68;Atrofimizda va texnologiyada;Telefon platasi. Minglab rezistor va kondensator bir necha qavatli yo‘lkalar bilan ulangan.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v48037335|uz;uz;69;Atrofimizda va texnologiyada;Elektromobil batareyasi. Elementlar parallel guruhlarga, guruhlar ketma-ket ulanadi: ham tok, ham kuchlanish yetarli bo‘ladi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbd975efe|uz;uz;70;Atrofimizda va texnologiyada;Plata tuproqda parchalansa-chi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf2b0a9d4|uz;uz;71;Atrofimizda va texnologiyada;2026-yil 20-yanvarda Glazgo universiteti rux yo‘lkali, tabiiy asosdagi elektr platani tasvirladi. Yo‘lkalar 5 mikrometr atrofida. Mualliflar materialning 99 foizini oddiy usulda chiqindiga chiqarish mumkinligini va iqlimga ta’siri 79 foizgacha kam bo‘lishini hisoblagan. Namuna bir yildan ko‘proq barqaror turgan. Zanjir qoidalari esa mis platada ham, bunda ham bir xil: rux misdan yomonroq o‘tkazgani uchun yo‘lka qarshiligini hisobga olish kerak xolos.;58;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v582767d1|uz;uz;72;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v40131159|uz;uz;73;Atrofimizda va texnologiyada;Informatika. Uchta qarshilikni kiritsa, umumiysini aytadigan dastur algoritmini blok-sxema qilib yozing.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va715901c|uz;uz;74;Atrofimizda va texnologiyada;Ekologiya. 99 foiz material parchalanadi. Qolgan 1 foizda nima bo‘lishi mumkin va nega muhim?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9ae6590c|uz;uz;75;Atrofimizda va texnologiyada;Mas’uliyat savoli. Batareya 9 foiz qimmat, lekin modelda 20 foiz uzoq xizmat qiladi. Model haqiqatda tasdiqlanmaguncha shunday avtomobil sotib olarmidingiz?;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9b7f7e45|uz;uz;76;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v91a02326|uz;uz;77;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5c6aa23e|uz;uz;78;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5dca71fa|uz;uz;79;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v478d830d|uz;uz;80;O‘zingizni tekshiring;1. Aralash zanjirni hisoblash qayerdan boshlanadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v416b1a06|uz;uz;81;O‘zingizni tekshiring;A) Manbadan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbba883ec|uz;uz;82;O‘zingizni tekshiring;B) Eng ichki guruhdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1184cd7b|uz;uz;83;O‘zingizni tekshiring;D) Eng katta rezistordan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2c47904f|uz;uz;84;O‘zingizni tekshiring;E) Kalitdan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4dc864f3|uz;uz;85;O‘zingizni tekshiring;To‘g‘ri javob: B. Keyin tashqariga qarab boramiz.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc40eb2a5|uz;uz;86;O‘zingizni tekshiring;2. 5 Ω ga ketma-ket ikkita 6 Ω li parallel guruh. Umumiy?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v08525903|uz;uz;87;O‘zingizni tekshiring;A) 17 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve2b82a6c|uz;uz;88;O‘zingizni tekshiring;B) 2 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9a7ff020|uz;uz;89;O‘zingizni tekshiring;D) 8 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06c10fe5|uz;uz;90;O‘zingizni tekshiring;E) 11 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v20dcf06c|uz;uz;91;O‘zingizni tekshiring;To‘g‘ri javob: D. 5 + 3.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v602a17cf|uz;uz;92;O‘zingizni tekshiring;3. Tugunga 2 A keldi, bir tarmoqqa 1,3 A ketdi. Ikkinchisida?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa1512aa|uz;uz;93;O‘zingizni tekshiring;A) 0,7 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v58e1ad2f|uz;uz;94;O‘zingizni tekshiring;B) 3,3 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va36c5b76|uz;uz;95;O‘zingizni tekshiring;D) 2 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa4ab385|uz;uz;96;O‘zingizni tekshiring;E) 1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v0726b14a|uz;uz;97;O‘zingizni tekshiring;To‘g‘ri javob: A. Kelgan tok ketganiga teng.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v537e4453|uz;uz;98;O‘zingizni tekshiring;4. Manba 9 V, umumiy qismda 3 V. Parallel guruhda?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd4acb139|uz;uz;99;O‘zingizni tekshiring;A) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vecdbb3f4|uz;uz;100;O‘zingizni tekshiring;B) 9 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v18fc5fa0|uz;uz;101;O‘zingizni tekshiring;D) 12 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v28bdaf7c|uz;uz;102;O‘zingizni tekshiring;E) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v3e2abe7e|uz;uz;103;O‘zingizni tekshiring;To‘g‘ri javob: E. 9 − 3.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve9886428|uz;uz;104;O‘zingizni tekshiring;5. Umumiy qismdagi rezistor uzildi. Tarmoqlarda tok bormi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v34cef26f|uz;uz;105;O‘zingizni tekshiring;A) Ha, hammasida;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4aa607e7|uz;uz;106;O‘zingizni tekshiring;B) Yo‘q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd9e79b7a|uz;uz;107;O‘zingizni tekshiring;D) Faqat birinchisida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd38ef06f|uz;uz;108;O‘zingizni tekshiring;E) Ikki baravar ko‘p;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v49326c3d|uz;uz;109;O‘zingizni tekshiring;To‘g‘ri javob: B. Yagona umumiy yo‘l yopildi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6e8ab3f3|uz;uz;110;O‘zingizni tekshiring;6. Tarmoqlardan biri uzildi. Umumiy tok qanday o‘zgaradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf21eb2e2|uz;uz;111;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vffd1568a|uz;uz;112;O‘zingizni tekshiring;B) Nol bo‘ladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6ac8d2b5|uz;uz;113;O‘zingizni tekshiring;D) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4535577b|uz;uz;114;O‘zingizni tekshiring;E) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v82cd6f7a|uz;uz;115;O‘zingizni tekshiring;To‘g‘ri javob: D. Umumiy qarshilik ortadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf4cb26b6|uz;uz;116;O‘zingizni tekshiring;7. (4 Ω + 6 Ω) tarmoq 10 Ω bilan parallel. Umumiy?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4da2b09e|uz;uz;117;O‘zingizni tekshiring;A) 5 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v84dd71bf|uz;uz;118;O‘zingizni tekshiring;B) 20 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb7b20d72|uz;uz;119;O‘zingizni tekshiring;D) 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve0f4811a|uz;uz;120;O‘zingizni tekshiring;E) 2,4 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v18357c5b|uz;uz;121;O‘zingizni tekshiring;To‘g‘ri javob: A. Ikki teng 10 Ω li tarmoq.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7bf2e4ee|uz;uz;122;O‘zingizni tekshiring;8. Uch bir xil lampochka: biri umumiyda, ikkitasi parallel. Qaysi biri yorug‘?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78480d6d|uz;uz;123;O‘zingizni tekshiring;A) Parallellardan biri;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1e711350|uz;uz;124;O‘zingizni tekshiring;B) Umumiydagi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8f069a3f|uz;uz;125;O‘zingizni tekshiring;D) Hammasi teng;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va172e21e|uz;uz;126;O‘zingizni tekshiring;E) Hech biri yonmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vdea0ef15|uz;uz;127;O‘zingizni tekshiring;To‘g‘ri javob: B. Undan butun tok o‘tadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v258225bc|uz;uz;128;O‘zingizni tekshiring;9. Parallel guruh uchlari sim bilan tutashdi. Guruh qarshiligi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vdae75970|uz;uz;129;O‘zingizni tekshiring;A) Cheksiz;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaf85de21|uz;uz;130;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va61b3b9a|uz;uz;131;O‘zingizni tekshiring;D) Ikki baravar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vab259a3a|uz;uz;132;O‘zingizni tekshiring;E) Deyarli nol;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v56d12e20|uz;uz;133;O‘zingizni tekshiring;To‘g‘ri javob: E. Tok simdan o‘tib ketadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4f89abb9|uz;uz;134;O‘zingizni tekshiring;10. Javobni tekshirishning ishonchli usuli qaysi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve6cfd941|uz;uz;135;O‘zingizni tekshiring;A) Kuchlanishlar yig‘indisi manbaga tengmi, qarash;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v65561b9f|uz;uz;136;O‘zingizni tekshiring;B) Javob butun sonmi, qarash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va0a498fb|uz;uz;137;O‘zingizni tekshiring;D) Do‘stning javobiga qarash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8a8f75aa|uz;uz;138;O‘zingizni tekshiring;E) Tekshirmaslik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaef76f88|uz;uz;139;O‘zingizni tekshiring;To‘g‘ri javob: A. Tugunda toklar ham mos kelishi kerak.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v714a2408|uz;uz;140;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf26a7f2b|uz;uz;141;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va1c4e89e|uz;uz;142;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v354dc9af|uz;uz;143;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6802cb46|uz;uz;144;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbc142b42|uz;uz;145;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vcd4b2df3|uz;uz;146;Loyiha: berilgan qarshilikni yig‘ing;13. Loyiha: berilgan qarshilikni yig‘ing;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7a179d00|uz;uz;147;Loyiha: berilgan qarshilikni yig‘ing;Vazifa. Faqat 100 Ω li to‘rtta rezistordan foydalanib, iloji boricha ko‘p xil umumiy qarshilik hosil qiling.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|veafa901f|uz;uz;148;Loyiha: berilgan qarshilikni yig‘ing;Material: 4 ta 100 Ω rezistor, yig‘ish taxtasi, multimetr (Ω);8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef5a047f|uz;uz;149;Loyiha: berilgan qarshilikni yig‘ing;"Cheklov: avval hisob, keyin yig‘ish; o‘lchashda manba ulanmaydi";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va945c014|uz;uz;150;Loyiha: berilgan qarshilikni yig‘ing;Mahsulot: sxema, hisob va o‘lchov yozilgan jadval;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v411bde4a|uz;uz;151;Loyiha: berilgan qarshilikni yig‘ing;Sinash: har birini o‘lchab, hisobdan farqini foizda yozing;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc3c04e62|uz;uz;152;Loyiha: berilgan qarshilikni yig‘ing;Takomillashtirish: 250 Ω ga eng yaqin variantni toping va uni yaxshilash uchun yana nima kerakligini ayting;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v00072456|uz;uz;153;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4267548d|uz;uz;154;Bilimlar xaritasi;Qiziqish. Qayta ulanadigan batareya;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1bc9ef3f|uz;uz;155;Bilimlar xaritasi;Qurilma. Elektron plata;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v63fb24bc|uz;uz;156;Bilimlar xaritasi;Hodisa. Tok va kuchlanish taqsimoti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5875f81f|uz;uz;157;Bilimlar xaritasi;Mavzu. Bosqichma-bosqich soddalashtirish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6555b77d|uz;uz;158;Bilimlar xaritasi;Tajriba. Noma’lum rezistorni topish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfdbe8949|uz;uz;159;Bilimlar xaritasi;Kasb. Sxema loyihachisi, batareya muhandisi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfbd86031|uz;uz;160;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd973e6df|uz;uz;161;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v709ed3bd|uz;uz;162;Yakun;4.14-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd8d72f25|uz;uz;163;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v961d7d46|uz;uz;164;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v70756044|uz;uz;165;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v182c8573|uz;uz;168;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78a512aa|uz;uz;169;Manbalar;Chalmers universiteti: yangi batareya arxitekturasi, 2026-yil 8-oktyabr.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6e09cd03|uz;uz;170;Manbalar;Glazgo universiteti: parchalanadigan elektr plata, 2026-yil 20-yanvar.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v50a16cc0|uz;uz;171;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim, aralash zanjir misoli.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va3d34a2b|uz;uz;172;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd39a143c|uz;uz;173;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfb1359eb|ru;ru;1;;4.14. Задачи: смешанное соединение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbc6fabaa|ru;ru;2;;Электронная плата кажется запутанной. Но любую сложную цепь можно решить двумя простыми правилами.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb102258e|ru;ru;3;Батарея, которая переключает себя в пути;1. Батарея, которая переключает себя в пути;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5fed2c49|ru;ru;4;Батарея, которая переключает себя в пути;В октябре 2026 года учёные университета Чалмерса (Швеция) предложили батарею электромобиля, элементы которой сами переключаются в последовательные и параллельные группы.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef2d2f65|ru;ru;5;Батарея, которая переключает себя в пути;По компьютерному расчёту такая батарея может служить более чем на 20 процентов дольше, это примерно 14 месяцев. А цена вырастет на 9 процентов. Расчёт сделан для батареи 80 кВт·ч и пробега 12 000 км в год. Пока это только модель: автомобиля с такой батареей не выпускали. И цепь из тысяч элементов учёные считают так же, как вы сегодня, по частям.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v199b5432|ru;ru;6;Батарея, которая переключает себя в пути;Университет Чалмерса, 08.10.2026. Результат компьютерной модели, а не испытания на автомобиле.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v545a3111|ru;ru;7;Батарея, которая переключает себя в пути;Проблемный вопрос. В цепи один резистор последовательно и два параллельно. С какого места вы начнёте расчёт и почему?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v583c99b4|ru;ru;8;Батарея, которая переключает себя в пути;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve181d73a|ru;ru;9;Батарея, которая переключает себя в пути;"выделите в смешанной цепи последовательные и параллельные части;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va17c3e94|ru;ru;10;Батарея, которая переключает себя в пути;"шаг за шагом найдёте общее сопротивление;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2a73f228|ru;ru;11;Батарея, которая переключает себя в пути;найдёте ток и напряжение каждого резистора и проверите их.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v112c874f|ru;ru;12;Батарея, которая переключает себя в пути;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v058d4ffb|ru;ru;13;Батарея, которая переключает себя в пути;1. 30 Ом и 60 Ом параллельно. Общее сопротивление?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7cfba277|ru;ru;14;Батарея, которая переключает себя в пути;30 · 60 / 90 = 20 Ом.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v701b02eb|ru;ru;15;Батарея, которая переключает себя в пути;2. Последовательно 10 Ом и 20 Ом, 12 В. Ток?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2ccd54c5|ru;ru;16;Батарея, которая переключает себя в пути;12 / 30 = 0,4 А.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v611d5feb|ru;ru;17;Батарея, которая переключает себя в пути;Название. Архитектура переключаемой батареи;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4a5b3ef8|ru;ru;18;Батарея, которая переключает себя в пути;"Дата сообщения. 8 октября 2026 года; статья в журнале Nature Communications";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5277045e|ru;ru;19;Батарея, которая переключает себя в пути;Результат. в модели срок службы больше чем на 20%, замена отодвигается примерно на 14 месяцев, цена +9%;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v85aea0b7|ru;ru;20;Батарея, которая переключает себя в пути;Условия. расчёт для 80 кВт·ч и 12 000 км в год;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4a165271|ru;ru;21;Батарея, которая переключает себя в пути;"Статус. компьютерная модель; выпущенного автомобиля нет";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5dc73a29|ru;ru;22;Батарея, которая переключает себя в пути;Кто сообщил. университет и авторы;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v139af52c|ru;ru;23;Батарея, которая переключает себя в пути;Источник. Университет Чалмерса;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc4ed0a3f|ru;ru;24;Батарея, которая переключает себя в пути;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v174e78d7|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;Посмотрите на плату старого пульта или игрушки без батареек (или найдите её фото). Проведите пальцем по одной металлической дорожке и отметьте, где она разветвляется. Посчитайте узлы.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v69867d56|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: телевизор, зарядку и другие сетевые приборы не вскрывают: конденсатор внутри может ударить током и после отключения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf0022143|ru;ru;29;Смешанное соединение и эквивалентная схема;3. Смешанное соединение и эквивалентная схема;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vffec46cd|ru;ru;30;Смешанное соединение и эквивалентная схема;Если часть цепи соединена последовательно, а другая параллельно, это смешанное соединение. Порядок решения:;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef28ebff|ru;ru;31;Смешанное соединение и эквивалентная схема;Отметьте узлы. Точки, соединённые проводом, это один узел.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v854332f4|ru;ru;32;Смешанное соединение и эквивалентная схема;Найдите самую внутреннюю группу: два резистора, стоящие только последовательно или только параллельно.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v0441056d|ru;ru;33;Смешанное соединение и эквивалентная схема;Замените её одним равным сопротивлением и перечертите схему.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vce569843|ru;ru;34;Смешанное соединение и эквивалентная схема;Повторяйте, пока не останется один резистор.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78bc9a24|ru;ru;35;Смешанное соединение и эквивалентная схема;Найдите общий ток и идите обратно: на каждом шаге находите I или U.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va193f746|ru;ru;36;Три способа проверить ответ;4. Три способа проверить ответ;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06e648b4|ru;ru;37;Три способа проверить ответ;Равна ли сумма напряжений вдоль одного пути напряжению источника?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4e226b7f|ru;ru;38;Три способа проверить ответ;Равен ли ток, вошедший в узел, сумме вышедших?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbfaaf76a|ru;ru;39;Три способа проверить ответ;Разумно ли общее сопротивление: больше последовательной части и меньше суммы всех?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vecb99da3|ru;ru;40;Три способа проверить ответ;Если выполнены все три, вероятность ошибки очень мала.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd7d3019a|ru;ru;41;3D-лаборатория: решение смешанной цепи по частям;5. 3D-лаборатория: решение смешанной цепи по частям;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf282888c|ru;ru;42;3D-лаборатория: решение смешанной цепи по частям;R₁ последовательно, R₂ и R₃ параллельно. Сначала считаем, потом проверяем приборами. В конце найдёте неизвестный резистор.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9919a6e7|ru;ru;43;3D-лаборатория: решение смешанной цепи по частям;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v41cf33ae|ru;ru;44;3D-лаборатория: решение смешанной цепи по частям;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9aee3f4a|ru;ru;45;3D-лаборатория: решение смешанной цепи по частям;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va9f77595|ru;ru;46;3D-лаборатория: решение смешанной цепи по частям;В настоящей лаборатории. Нужны: источник 12 В, резисторы 10 и 30 Ом, набор 10–60 Ом. На R₁ выделяется до 5 Вт, выберите подходящий резистор. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06eaf921|ru;ru;47;Цепь упрощается шаг за шагом;6. Цепь упрощается шаг за шагом;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v3fddd940|ru;ru;48;Цепь упрощается шаг за шагом;Двигайте ползунок шагов от 1 до 4. Сначала вперёд (упрощение), потом назад (ток и напряжение).;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc00c2b30|ru;ru;49;Цепь упрощается шаг за шагом;Источник 12 В, R₁ = 10 Ом, R₂ = 30 Ом. Зелёный прямоугольник — заменяющее сопротивление.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v33645f81|ru;ru;50;Цепь упрощается шаг за шагом;Если R₃ уменьшить, сопротивление параллельной части падает, общий ток растёт. Через R₁ идёт весь ток, поэтому растёт и напряжение на нём. А параллельной части остаётся меньше. Меняется один резистор — меняется вся цепь.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb8f5eb95|ru;ru;51;Расчёт для нашей цепи;7. Расчёт для нашей цепи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2816016a|ru;ru;52;Расчёт для нашей цепи;"R равно R 1 плюс числитель: R 2 R 3, знаменатель: R 2 плюс R 3, I равно U делить на R, U 23 равно U минус I R 1. R₁ — последовательная часть, Ом; R₂, R₃ — параллельная часть, Ом; U₂₃ — напряжение на параллельной части, В.";20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1639a0a7|ru;ru;53;Расчёт для нашей цепи;Эта формула только для этой схемы. Заучивать её не нужно: для другой схемы вы примените порядок и составите свою формулу.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v437e98f1|ru;ru;54;Расчёт для нашей цепи;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v38706a8f|ru;ru;55;Расчёт для нашей цепи;На плате R₁ = 6 Ом, за ним параллельно R₂ = 12 Ом и R₃ = 4 Ом. Источник 9 В. Найдите ток в R₃.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd7114c1a|ru;ru;56;Расчёт для нашей цепи;1. R 23 равно 12 умножить на 4 делить на 16 равно 3 Ом. 2. R = 6 + 3 = 9 Ом. 3. I = 9 / 9 = 1 А.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v737f8d8a|ru;ru;57;Расчёт для нашей цепи;4. U₂₃ = 1 · 3 = 3 В. 5. I 3 равно 3 делить на 4 равно 0,75 А.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb63ca647|ru;ru;58;Расчёт для нашей цепи;"Проверка: I₂ = 3/12 = 0,25 А; 0,25 + 0,75 = 1 А.";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8ea3b4af|ru;ru;59;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2413269d|ru;ru;60;Верны ли эти утверждения?;1. «Сначала складывают два резистора, нарисованные рядом».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|veed7bf3c|ru;ru;61;Верны ли эти утверждения?;Важен не рисунок, а узлы. После R₁ ток делится, поэтому R₁ и R₂ не последовательны. Проверьте снова: весь ли ток из R₁ идёт в R₂?;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va70616f2|ru;ru;62;Верны ли эти утверждения?;2. «На каждом резисторе напряжение источника».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc89941ba|ru;ru;63;Верны ли эти утверждения?;Только на участке, концы которого соединены прямо с источником. На остальных лишь его часть. Проверьте снова: как разделились 12 В в лаборатории?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v75e55944|ru;ru;64;Верны ли эти утверждения?;3. «Если меняется R₃, на R₁ ничего не меняется».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa8db815|ru;ru;65;Верны ли эти утверждения?;Меняется общий ток, а он идёт через R₁. Проверьте снова: сколько вольт стало U₁, когда R₃ уменьшили с 60 до 10?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v873473ba|ru;ru;66;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v07a1b07a|ru;ru;67;Вокруг нас и в технике;Дом. Автомат и вводной провод последовательно, комнаты параллельно: большая смешанная цепь.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vab87da44|ru;ru;68;Вокруг нас и в технике;Плата телефона. Тысячи резисторов и конденсаторов соединены дорожками в несколько слоёв.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v48037335|ru;ru;69;Вокруг нас и в технике;Батарея электромобиля. Элементы соединены в параллельные группы, а группы последовательно: хватает и тока, и напряжения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbd975efe|ru;ru;70;Вокруг нас и в технике;А если плата разлагается в почве?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf2b0a9d4|ru;ru;71;Вокруг нас и в технике;20 января 2026 года университет Глазго описал плату на природной основе с цинковыми дорожками. Их ширина около 5 микрометров. По расчёту авторов, 99 процентов материала можно выбросить обычным способом, а влияние на климат меньше до 79 процентов. Образец оставался стабильным больше года. Правила цепей одинаковы и для медной платы, и для этой: только цинк проводит хуже меди, и сопротивление дорожки нужно учитывать.;37;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v582767d1|ru;ru;72;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v40131159|ru;ru;73;Вокруг нас и в технике;Информатика. Запишите блок-схемой алгоритм программы, которая по трём сопротивлениям называет общее.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va715901c|ru;ru;74;Вокруг нас и в технике;Экология. 99 процентов материала разлагается. Что может быть в оставшемся 1 проценте и почему это важно?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9ae6590c|ru;ru;75;Вокруг нас и в технике;Вопрос об ответственности. Батарея на 9 процентов дороже, но в модели служит на 20 процентов дольше. Купили бы вы такой автомобиль, пока модель не подтверждена?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9b7f7e45|ru;ru;76;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v91a02326|ru;ru;77;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5c6aa23e|ru;ru;78;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5dca71fa|ru;ru;79;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v478d830d|ru;ru;80;Проверьте себя;1. С чего начинают расчёт смешанной цепи?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v416b1a06|ru;ru;81;Проверьте себя;A) С источника;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbba883ec|ru;ru;82;Проверьте себя;B) С внутренней группы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1184cd7b|ru;ru;83;Проверьте себя;D) С большего резистора;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2c47904f|ru;ru;84;Проверьте себя;E) С ключа;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4dc864f3|ru;ru;85;Проверьте себя;Верный ответ: B. Затем идём наружу.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc40eb2a5|ru;ru;86;Проверьте себя;2. К 5 Ом последовательно группа из двух по 6 Ом. Общее?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v08525903|ru;ru;87;Проверьте себя;A) 17 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve2b82a6c|ru;ru;88;Проверьте себя;B) 2 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9a7ff020|ru;ru;89;Проверьте себя;D) 8 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06c10fe5|ru;ru;90;Проверьте себя;E) 11 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v20dcf06c|ru;ru;91;Проверьте себя;Верный ответ: D. 5 + 3.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v602a17cf|ru;ru;92;Проверьте себя;3. В узел пришло 2 А, в одну ветвь ушло 1,3 А. В другой?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa1512aa|ru;ru;93;Проверьте себя;A) 0,7 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v58e1ad2f|ru;ru;94;Проверьте себя;B) 3,3 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va36c5b76|ru;ru;95;Проверьте себя;D) 2 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa4ab385|ru;ru;96;Проверьте себя;E) 1 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v0726b14a|ru;ru;97;Проверьте себя;Верный ответ: A. Пришло столько, сколько ушло.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v537e4453|ru;ru;98;Проверьте себя;4. Источник 9 В, на общей части 3 В. На группе?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd4acb139|ru;ru;99;Проверьте себя;A) 3 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vecdbb3f4|ru;ru;100;Проверьте себя;B) 9 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v18fc5fa0|ru;ru;101;Проверьте себя;D) 12 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v28bdaf7c|ru;ru;102;Проверьте себя;E) 6 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v3e2abe7e|ru;ru;103;Проверьте себя;Верный ответ: E. 9 − 3.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve9886428|ru;ru;104;Проверьте себя;5. Резистор общей части оборвался. Есть ли ток в ветвях?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v34cef26f|ru;ru;105;Проверьте себя;A) Да, во всех;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4aa607e7|ru;ru;106;Проверьте себя;B) Нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd9e79b7a|ru;ru;107;Проверьте себя;D) Только в первой;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd38ef06f|ru;ru;108;Проверьте себя;E) Вдвое больше;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v49326c3d|ru;ru;109;Проверьте себя;Верный ответ: B. Единственный общий путь закрыт.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6e8ab3f3|ru;ru;110;Проверьте себя;6. Одна из ветвей оборвалась. Как изменится общий ток?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf21eb2e2|ru;ru;111;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vffd1568a|ru;ru;112;Проверьте себя;B) Равен нулю;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6ac8d2b5|ru;ru;113;Проверьте себя;D) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4535577b|ru;ru;114;Проверьте себя;E) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v82cd6f7a|ru;ru;115;Проверьте себя;Верный ответ: D. Общее сопротивление растёт.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf4cb26b6|ru;ru;116;Проверьте себя;7. Ветвь (4 Ом + 6 Ом) параллельна 10 Ом. Общее?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4da2b09e|ru;ru;117;Проверьте себя;A) 5 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v84dd71bf|ru;ru;118;Проверьте себя;B) 20 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb7b20d72|ru;ru;119;Проверьте себя;D) 10 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve0f4811a|ru;ru;120;Проверьте себя;E) 2,4 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v18357c5b|ru;ru;121;Проверьте себя;Верный ответ: A. Две равные ветви по 10 Ом.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7bf2e4ee|ru;ru;122;Проверьте себя;8. Три одинаковые лампочки: одна общая, две параллельно. Какая ярче?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78480d6d|ru;ru;123;Проверьте себя;A) Одна из параллельных;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1e711350|ru;ru;124;Проверьте себя;B) Общая;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8f069a3f|ru;ru;125;Проверьте себя;D) У всех одинаково;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va172e21e|ru;ru;126;Проверьте себя;E) Ни одна не горит;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vdea0ef15|ru;ru;127;Проверьте себя;Верный ответ: B. Через неё идёт весь ток.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v258225bc|ru;ru;128;Проверьте себя;9. Концы группы замкнули проводом. Сопротивление группы?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vdae75970|ru;ru;129;Проверьте себя;A) Бесконечно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaf85de21|ru;ru;130;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va61b3b9a|ru;ru;131;Проверьте себя;D) Вдвое больше;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vab259a3a|ru;ru;132;Проверьте себя;E) Почти ноль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v56d12e20|ru;ru;133;Проверьте себя;Верный ответ: E. Ток идёт по проводу.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4f89abb9|ru;ru;134;Проверьте себя;10. Какой способ проверки ответа надёжен?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve6cfd941|ru;ru;135;Проверьте себя;A) Проверить, равна ли сумма напряжений источнику;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v65561b9f|ru;ru;136;Проверьте себя;B) Проверить, целое ли число;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va0a498fb|ru;ru;137;Проверьте себя;D) Посмотреть ответ друга;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8a8f75aa|ru;ru;138;Проверьте себя;E) Не проверять;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaef76f88|ru;ru;139;Проверьте себя;Верный ответ: A. В узле должны сойтись и токи.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v714a2408|ru;ru;140;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf26a7f2b|ru;ru;141;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va1c4e89e|ru;ru;142;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v354dc9af|ru;ru;143;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6802cb46|ru;ru;144;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbc142b42|ru;ru;145;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vcd4b2df3|ru;ru;146;Проект: соберите заданное сопротивление;13. Проект: соберите заданное сопротивление;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7a179d00|ru;ru;147;Проект: соберите заданное сопротивление;Задача. Используя только четыре резистора по 100 Ом, получите как можно больше разных общих сопротивлений.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|veafa901f|ru;ru;148;Проект: соберите заданное сопротивление;Материалы: 4 резистора 100 Ом, макетная плата, мультиметр (Ω);5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef5a047f|ru;ru;149;Проект: соберите заданное сопротивление;"Ограничения: сначала расчёт, потом сборка; при измерении источник не подключают";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va945c014|ru;ru;150;Проект: соберите заданное сопротивление;Результат: таблица со схемой, расчётом и измерением;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v411bde4a|ru;ru;151;Проект: соберите заданное сопротивление;Испытание: измерьте каждое и запишите отличие от расчёта в процентах;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc3c04e62|ru;ru;152;Проект: соберите заданное сопротивление;Улучшение: найдите вариант, самый близкий к 250 Ом, и скажите, что ещё нужно, чтобы его улучшить;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v00072456|ru;ru;153;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4267548d|ru;ru;154;Карта знаний;Интерес. Переключаемая батарея;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1bc9ef3f|ru;ru;155;Карта знаний;Устройство. Электронная плата;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v63fb24bc|ru;ru;156;Карта знаний;Явление. Распределение тока и напряжения;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5875f81f|ru;ru;157;Карта знаний;Тема. Упрощение шаг за шагом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6555b77d|ru;ru;158;Карта знаний;Опыт. Поиск неизвестного резистора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfdbe8949|ru;ru;159;Карта знаний;Профессия. Разработчик схем, инженер батарей;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfbd86031|ru;ru;160;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd973e6df|ru;ru;161;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v709ed3bd|ru;ru;162;Итог;Упражнение 4.14;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd8d72f25|ru;ru;163;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v961d7d46|ru;ru;164;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v70756044|ru;ru;165;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78a512aa|ru;ru;169;Источники;Университет Чалмерса: новая архитектура батареи, 8 октября 2026 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6e09cd03|ru;ru;170;Источники;Университет Глазго: разлагаемая плата, 20 января 2026 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v50a16cc0|ru;ru;171;Источники;OpenStax, University Physics 2, раздел 10.2, пример смешанной цепи.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va3d34a2b|ru;ru;172;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd39a143c|ru;ru;173;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfb1359eb|en;en;1;;4.14. Problems: mixed connections;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbc6fabaa|en;en;2;;A circuit board looks tangled. Yet any complex circuit can be solved with two simple rules.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb102258e|en;en;3;A battery that rewires itself on the road;1. A battery that rewires itself on the road;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5fed2c49|en;en;4;A battery that rewires itself on the road;In October 2026 scientists at Chalmers University in Sweden proposed an electric-car battery whose cells switch themselves into series and parallel groups.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef2d2f65|en;en;5;A battery that rewires itself on the road;A computer calculation says such a battery may last more than 20 per cent longer, about 14 months. Its price would rise by 9 per cent. The calculation was for an 80 kWh battery and 12 000 km a year. So far this is only a model: no car with such a battery has been made. Even a circuit of thousands of cells is calculated the way you will learn today, part by part.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v199b5432|en;en;6;A battery that rewires itself on the road;Chalmers University, 08.10.2026. The result of a computer model, not a test in a car.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v545a3111|en;en;7;A battery that rewires itself on the road;The big question. A circuit has one resistor in series and two in parallel. Where do you start the calculation, and why?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v583c99b4|en;en;8;A battery that rewires itself on the road;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve181d73a|en;en;9;A battery that rewires itself on the road;"pick out the series and parallel parts of a mixed circuit;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va17c3e94|en;en;10;A battery that rewires itself on the road;"find the total resistance step by step;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2a73f228|en;en;11;A battery that rewires itself on the road;find the current and voltage of every resistor and check them.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v112c874f|en;en;12;A battery that rewires itself on the road;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v058d4ffb|en;en;13;A battery that rewires itself on the road;1. 30 Ω and 60 Ω in parallel. The total resistance?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7cfba277|en;en;14;A battery that rewires itself on the road;30 · 60 / 90 = 20 Ω.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v701b02eb|en;en;15;A battery that rewires itself on the road;2. 10 Ω and 20 Ω in series, 12 V. The current?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2ccd54c5|en;en;16;A battery that rewires itself on the road;12 / 30 = 0.4 A.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v611d5feb|en;en;17;A battery that rewires itself on the road;Name. Reconfigurable battery architecture;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4a5b3ef8|en;en;18;A battery that rewires itself on the road;"Date announced. 8 October 2026; paper in Nature Communications";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5277045e|en;en;19;A battery that rewires itself on the road;Result. in the model the life is over 20% longer, replacement comes about 14 months later, price +9%;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v85aea0b7|en;en;20;A battery that rewires itself on the road;Conditions. calculated for 80 kWh and 12 000 km a year;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4a165271|en;en;21;A battery that rewires itself on the road;"Status. a computer model; no car has been produced";4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5dc73a29|en;en;22;A battery that rewires itself on the road;Source of the claim. the university and the authors;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v139af52c|en;en;23;A battery that rewires itself on the road;Source. Chalmers University;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc4ed0a3f|en;en;24;A battery that rewires itself on the road;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v174e78d7|en;en;26;Observe and make a hypothesis;Look at the board of an old remote or toy with its batteries removed (or find a photo). Follow one metal track with your finger and mark where it branches. Count the nodes.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v69867d56|en;en;27;Observe and make a hypothesis;Safety: do not open a TV, a charger or other mains devices: the capacitor inside can give a shock even after unplugging.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf0022143|en;en;29;Mixed connections and the equivalent circuit;3. Mixed connections and the equivalent circuit;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vffec46cd|en;en;30;Mixed connections and the equivalent circuit;If part of a circuit is in series and another part in parallel, this is a mixed connection. How to solve it:;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef28ebff|en;en;31;Mixed connections and the equivalent circuit;Mark the nodes. Points joined by a wire are one node.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v854332f4|en;en;32;Mixed connections and the equivalent circuit;Find the innermost group: two resistors that are only in series or only in parallel.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v0441056d|en;en;33;Mixed connections and the equivalent circuit;Replace it with one equal resistance and redraw the diagram.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vce569843|en;en;34;Mixed connections and the equivalent circuit;Repeat until one resistor is left.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78bc9a24|en;en;35;Mixed connections and the equivalent circuit;Find the total current and work back: find I or U at every step.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va193f746|en;en;36;Three ways to check an answer;4. Three ways to check an answer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06e648b4|en;en;37;Three ways to check an answer;Do the voltages along one path add up to the source voltage?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4e226b7f|en;en;38;Three ways to check an answer;Does the current entering a node equal the sum of those leaving it?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbfaaf76a|en;en;39;Three ways to check an answer;Does the total resistance make sense: larger than the series part and smaller than the sum of all?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vecb99da3|en;en;40;Three ways to check an answer;If all three hold, a mistake is very unlikely.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd7d3019a|en;en;41;3D laboratory: solving a mixed circuit part by part;5. 3D laboratory: solving a mixed circuit part by part;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf282888c|en;en;42;3D laboratory: solving a mixed circuit part by part;R₁ is in series, R₂ and R₃ in parallel. First we calculate, then check with meters. At the end you will find an unknown resistor.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9919a6e7|en;en;43;3D laboratory: solving a mixed circuit part by part;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v41cf33ae|en;en;44;3D laboratory: solving a mixed circuit part by part;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9aee3f4a|en;en;45;3D laboratory: solving a mixed circuit part by part;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va9f77595|en;en;46;3D laboratory: solving a mixed circuit part by part;"In a real laboratory. You need: a 12 V source, 10 and 30 Ω resistors and a set of 10–60 Ω. R₁ gives off up to 5 W; choose a suitable resistor. An action allowed in a virtual experiment is not necessarily safe in reality.";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06eaf921|en;en;47;The circuit shrinks step by step;6. The circuit shrinks step by step;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v3fddd940|en;en;48;The circuit shrinks step by step;Move the step slider from 1 to 4. First forward (simplifying), then back (current and voltage).;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc00c2b30|en;en;49;The circuit shrinks step by step;12 V source, R₁ = 10 Ω, R₂ = 30 Ω. The green box is the replacement resistance.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v33645f81|en;en;50;The circuit shrinks step by step;If R₃ gets smaller, the parallel part's resistance falls and the total current grows. All the current passes through R₁, so its voltage grows too. Less is left for the parallel part. Change one resistor and the whole circuit changes.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb8f5eb95|en;en;51;Calculation for our circuit;7. Calculation for our circuit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2816016a|en;en;52;Calculation for our circuit;"R equals R 1 plus numerator: R 2 R 3, denominator: R 2 plus R 3, I equals U over R, U 23 equals U minus I R 1. R₁ — series part, Ω; R₂, R₃ — parallel part, Ω; U₂₃ — voltage across the parallel part, V.";18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1639a0a7|en;en;53;Calculation for our circuit;This formula is only for this circuit. There is no need to memorise it: for another circuit follow the steps and make your own formula.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v437e98f1|en;en;54;Calculation for our circuit;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v38706a8f|en;en;55;Calculation for our circuit;On a board R₁ = 6 Ω is followed by R₂ = 12 Ω and R₃ = 4 Ω in parallel. The source is 9 V. Find the current in R₃.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd7114c1a|en;en;56;Calculation for our circuit;1. R 23 equals 12 times 4 over 16 equals 3 Ω. 2. R = 6 + 3 = 9 Ω. 3. I = 9 / 9 = 1 A.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v737f8d8a|en;en;57;Calculation for our circuit;4. U₂₃ = 1 · 3 = 3 V. 5. I 3 equals 3 over 4 equals 0.75 A.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb63ca647|en;en;58;Calculation for our circuit;"Check: I₂ = 3/12 = 0.25 A; 0.25 + 0.75 = 1 A.";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8ea3b4af|en;en;59;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2413269d|en;en;60;Are these ideas right?;1. “First add the two resistors drawn side by side”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|veed7bf3c|en;en;61;Are these ideas right?;The nodes matter, not the drawing. After R₁ the current splits, so R₁ and R₂ are not in series. Check again: does all the current from R₁ go to R₂?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va70616f2|en;en;62;Are these ideas right?;2. “Every resistor has the source voltage”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc89941ba|en;en;63;Are these ideas right?;Only a part joined directly to the source has it. The others have a share. Check again: how were the 12 V shared in the laboratory?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v75e55944|en;en;64;Are these ideas right?;3. “If R₃ changes, nothing changes on R₁”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa8db815|en;en;65;Are these ideas right?;The total current changes, and it flows through R₁. Check again: how many volts did U₁ become when R₃ went from 60 to 10?;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v873473ba|en;en;66;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v07a1b07a|en;en;67;Around us and in technology;Home. The breaker and the supply wire are in series, the rooms in parallel: a large mixed circuit.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vab87da44|en;en;68;Around us and in technology;Phone board. Thousands of resistors and capacitors are joined by tracks in several layers.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v48037335|en;en;69;Around us and in technology;Electric-car battery. Cells are joined in parallel groups and the groups in series: this gives enough current and enough voltage.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbd975efe|en;en;70;Around us and in technology;What if a board breaks down in soil?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf2b0a9d4|en;en;71;Around us and in technology;"On 20 January 2026 the University of Glasgow described a circuit board on a natural base with zinc tracks. The tracks are about 5 micrometres wide. The authors calculated that 99 per cent of the material can be thrown away in the usual way and that its effect on the climate is up to 79 per cent lower. A sample stayed stable for over a year. The circuit rules are the same for a copper board and this one; only, zinc conducts worse than copper, so the resistance of the tracks must be counted.";44;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v582767d1|en;en;72;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v40131159|en;en;73;Around us and in technology;Computing. Draw a flow chart for a program that takes three resistances and gives the total.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va715901c|en;en;74;Around us and in technology;Ecology. 99 per cent of the material breaks down. What may be in the remaining 1 per cent, and why does it matter?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9ae6590c|en;en;75;Around us and in technology;A question of responsibility. The battery costs 9 per cent more but lasts 20 per cent longer in the model. Would you buy such a car before the model is confirmed?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9b7f7e45|en;en;76;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v91a02326|en;en;77;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5c6aa23e|en;en;78;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5dca71fa|en;en;79;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v478d830d|en;en;80;Check yourself;1. Where does the calculation of a mixed circuit begin?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v416b1a06|en;en;81;Check yourself;A) With the source;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbba883ec|en;en;82;Check yourself;B) With the innermost group;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1184cd7b|en;en;83;Check yourself;D) With the largest resistor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v2c47904f|en;en;84;Check yourself;E) With the switch;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4dc864f3|en;en;85;Check yourself;Correct answer: B. Then we work outwards.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc40eb2a5|en;en;86;Check yourself;2. 5 Ω in series with a group of two parallel 6 Ω. The total?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v08525903|en;en;87;Check yourself;A) 17 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve2b82a6c|en;en;88;Check yourself;B) 2 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v9a7ff020|en;en;89;Check yourself;D) 8 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v06c10fe5|en;en;90;Check yourself;E) 11 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v20dcf06c|en;en;91;Check yourself;Correct answer: D. 5 + 3.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v602a17cf|en;en;92;Check yourself;3. 2 A reaches a junction and 1.3 A enters one branch. The other?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa1512aa|en;en;93;Check yourself;A) 0.7 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v58e1ad2f|en;en;94;Check yourself;B) 3.3 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va36c5b76|en;en;95;Check yourself;D) 2 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaa4ab385|en;en;96;Check yourself;E) 1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v0726b14a|en;en;97;Check yourself;Correct answer: A. As much leaves as arrives.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v537e4453|en;en;98;Check yourself;4. The source is 9 V and the common part has 3 V. The group?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd4acb139|en;en;99;Check yourself;A) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vecdbb3f4|en;en;100;Check yourself;B) 9 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v18fc5fa0|en;en;101;Check yourself;D) 12 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v28bdaf7c|en;en;102;Check yourself;E) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v3e2abe7e|en;en;103;Check yourself;Correct answer: E. 9 − 3.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve9886428|en;en;104;Check yourself;5. The resistor in the common part breaks. Is there current in the branches?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v34cef26f|en;en;105;Check yourself;A) Yes, in all;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4aa607e7|en;en;106;Check yourself;B) No;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd9e79b7a|en;en;107;Check yourself;D) Only in the first;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd38ef06f|en;en;108;Check yourself;E) Twice as much;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v49326c3d|en;en;109;Check yourself;Correct answer: B. The only common path is closed.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6e8ab3f3|en;en;110;Check yourself;6. One of the branches breaks. How does the total current change?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf21eb2e2|en;en;111;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vffd1568a|en;en;112;Check yourself;B) It is zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6ac8d2b5|en;en;113;Check yourself;D) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4535577b|en;en;114;Check yourself;E) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v82cd6f7a|en;en;115;Check yourself;Correct answer: D. The total resistance grows.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf4cb26b6|en;en;116;Check yourself;7. A (4 Ω + 6 Ω) branch is in parallel with 10 Ω. The total?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4da2b09e|en;en;117;Check yourself;A) 5 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v84dd71bf|en;en;118;Check yourself;B) 20 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vb7b20d72|en;en;119;Check yourself;D) 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve0f4811a|en;en;120;Check yourself;E) 2.4 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v18357c5b|en;en;121;Check yourself;Correct answer: A. Two equal 10 Ω branches.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7bf2e4ee|en;en;122;Check yourself;8. Three equal bulbs: one common, two in parallel. Which is brighter?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78480d6d|en;en;123;Check yourself;A) One of the parallel ones;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1e711350|en;en;124;Check yourself;B) The common one;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8f069a3f|en;en;125;Check yourself;D) All are equal;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va172e21e|en;en;126;Check yourself;E) None is lit;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vdea0ef15|en;en;127;Check yourself;Correct answer: B. It carries all the current.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v258225bc|en;en;128;Check yourself;9. A wire joins the ends of the group. The group's resistance?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vdae75970|en;en;129;Check yourself;A) Infinite;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaf85de21|en;en;130;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va61b3b9a|en;en;131;Check yourself;D) Twice as large;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vab259a3a|en;en;132;Check yourself;E) Almost zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v56d12e20|en;en;133;Check yourself;Correct answer: E. The current takes the wire.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4f89abb9|en;en;134;Check yourself;10. Which way of checking the answer is reliable?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|ve6cfd941|en;en;135;Check yourself;A) See whether the voltages add up to the source;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v65561b9f|en;en;136;Check yourself;B) See whether it is a whole number;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va0a498fb|en;en;137;Check yourself;D) Look at a friend's answer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v8a8f75aa|en;en;138;Check yourself;E) Do not check;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vaef76f88|en;en;139;Check yourself;Correct answer: A. The currents at the junction must match too.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v714a2408|en;en;140;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vf26a7f2b|en;en;141;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va1c4e89e|en;en;142;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v354dc9af|en;en;143;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6802cb46|en;en;144;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vbc142b42|en;en;145;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vcd4b2df3|en;en;146;Project: build a given resistance;13. Project: build a given resistance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v7a179d00|en;en;147;Project: build a given resistance;Task. Using only four 100 Ω resistors, make as many different total resistances as you can.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|veafa901f|en;en;148;Project: build a given resistance;Materials: 4 resistors of 100 Ω, a breadboard, a multimeter (Ω);6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vef5a047f|en;en;149;Project: build a given resistance;"Limits: calculate first, then build; do not connect a source while measuring";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va945c014|en;en;150;Project: build a given resistance;Product: a table with the diagram, calculation and measurement;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v411bde4a|en;en;151;Project: build a given resistance;Testing: measure each one and write the difference from the calculation in per cent;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vc3c04e62|en;en;152;Project: build a given resistance;Improvement: find the version closest to 250 Ω and say what else you need to improve it;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v00072456|en;en;153;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v4267548d|en;en;154;Knowledge map;Interest. Reconfigurable battery;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v1bc9ef3f|en;en;155;Knowledge map;Device. Circuit board;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v63fb24bc|en;en;156;Knowledge map;Phenomenon. How current and voltage are shared;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v5875f81f|en;en;157;Knowledge map;Topic. Simplifying step by step;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6555b77d|en;en;158;Knowledge map;Experiment. Finding an unknown resistor;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfdbe8949|en;en;159;Knowledge map;Career. Circuit designer, battery engineer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vfbd86031|en;en;160;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd973e6df|en;en;161;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v709ed3bd|en;en;162;Wrap-up;Exercise 4.14;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd8d72f25|en;en;163;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v961d7d46|en;en;164;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v70756044|en;en;165;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v78a512aa|en;en;169;Sources;Chalmers University: a new battery architecture, 8 October 2026.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v6e09cd03|en;en;170;Sources;University of Glasgow: a degradable circuit board, 20 January 2026.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|v50a16cc0|en;en;171;Sources;OpenStax, University Physics 2, section 10.2, an example of a mixed circuit.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|va3d34a2b|en;en;172;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-14|vd39a143c|en;en;173;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

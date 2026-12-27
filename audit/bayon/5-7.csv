@@ -1,0 +1,511 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+5-7|ve260edd0|uz;uz;1;;5.7. Loyiha: maktabda elektrni tejash;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5add7adf|uz;uz;2;;Maktabingiz elektr sarfini 20 foiz kamaytirish mumkinmi? Shior bilan emas, o‘lchov va hisob bilan.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v177af606|uz;uz;3;Bostondagi ikki sinfda o‘lchangan tejash;1. Bostondagi ikki sinfda o‘lchangan tejash;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc700f626|uz;uz;4;Bostondagi ikki sinfda o‘lchangan tejash;AQShning Boston shahridagi maktabda ikki sinf chirog‘i almashtirildi va natijasi o‘lchandi. Lourens nomidagi Berkli laboratoriyasi hisobotiga ko‘ra, bir sinfda eski lyuminessent lampalar o‘rniga LED va boshqaruv qo‘yilganda yoritishga ketgan energiya 48 foiz kamaydi.;34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v582abc56|uz;uz;5;Bostondagi ikki sinfda o‘lchangan tejash;Ikkinchi sinfda avvaldan LED bor edi. U yerda yangi LED faqat 10 foiz berdi. Bir xil ish, natijasi besh marta farqli. Demak, avval o‘lchash, keyin sarflash kerak.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v22cc95e6|uz;uz;6;Bostondagi ikki sinfda o‘lchangan tejash;Berkli laboratoriyasi, Boston Green Academy, ikkita sinf. Butun maktab uchun sonlar o‘lchov emas, model.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v64378647|uz;uz;7;Bostondagi ikki sinfda o‘lchangan tejash;Muammoli savol. Direktor loyihangizga pul beradi, lekin bitta shart bilan: «tejaganingizni isbotlang». Buning uchun ishni nimadan boshlaysiz?;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v583c99b4|uz;uz;8;Bostondagi ikki sinfda o‘lchangan tejash;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf34c9eae|uz;uz;9;Bostondagi ikki sinfda o‘lchangan tejash;"tejash loyihasini o‘lchovdan boshlab rejalashtirasiz;";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7cc33634|uz;uz;10;Bostondagi ikki sinfda o‘lchangan tejash;"yillik tejashni va o‘zini oqlash muddatini hisoblaysiz;";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9c10f023|uz;uz;11;Bostondagi ikki sinfda o‘lchangan tejash;yorug‘lik me’yorini buzmaydigan yechim tanlaysiz.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v112c874f|uz;uz;12;Bostondagi ikki sinfda o‘lchangan tejash;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb2059822|uz;uz;13;Bostondagi ikki sinfda o‘lchangan tejash;1. 10 ta 40 W li chiroq 5 soatda necha kWh oladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7c3cea04|uz;uz;14;Bostondagi ikki sinfda o‘lchangan tejash;0,4 · 5 = 2 kWh.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v14b070b1|uz;uz;15;Bostondagi ikki sinfda o‘lchangan tejash;2. Yoritilish qaysi birlikda o‘lchanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v1758fe03|uz;uz;16;Bostondagi ikki sinfda o‘lchangan tejash;Lyuks (lx).;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v264f8236|uz;uz;17;Bostondagi ikki sinfda o‘lchangan tejash;Nomi. Boston maktabidagi yoritish loyihasi;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v22c4a026|uz;uz;18;Bostondagi ikki sinfda o‘lchangan tejash;"Sana. hisobot fayli laboratoriya saytida 2026-yil noyabr papkasida turibdi; o‘lchov kunlari biz o‘qigan qismda aniq emas";15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v83d4ddaa|uz;uz;19;Bostondagi ikki sinfda o‘lchangan tejash;Natija. 48% (lyuminessentdan LED ga) va 10% (LED dan LED ga);8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v82c227c3|uz;uz;20;Bostondagi ikki sinfda o‘lchangan tejash;"Sharoit. ikkita sinf; parta yoritilishi 655 dan 478 lx ga tushgan (birinchi sinf)";10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v1efa0dd6|uz;uz;21;Bostondagi ikki sinfda o‘lchangan tejash;"Maqomi. davlat laboratoriyasining o‘lchovi; butun maktab bo‘yicha hisob — model";10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3a522bb6|uz;uz;22;Bostondagi ikki sinfda o‘lchangan tejash;Kim aytgan. laboratoriya, vazirlik mablag‘i bilan. 3,8 yillik qoplash muddati mahalliy narxga bog‘liq;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcb0b204f|uz;uz;23;Bostondagi ikki sinfda o‘lchangan tejash;Manba. Berkli laboratoriyasi hisoboti (PDF);5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc4ed0a3f|uz;uz;24;Bostondagi ikki sinfda o‘lchangan tejash;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v477192b7|uz;uz;26;Kuzating va faraz qiling;Tanaffusda uch sinfga kiring: chiroqlar yoniqmi, derazadan yorug‘lik yetarlimi, proyektor va kompyuterlar kutish holatidami? Jadvalga yozing: sinf, vaqt, nima yoniq, kerakmidi?;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve9df8a77|uz;uz;27;Kuzating va faraz qiling;"Xavfsizlik: faqat kuzatiladi: chiroq, shchit va rozetkalarga tegilmaydi; dars paytida sinfga ruxsatsiz kirilmaydi.";15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf0fea6cf|uz;uz;29;Loyihaning besh bosqichi;3. Loyihaning besh bosqichi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v637fda08|uz;uz;30;Loyihaning besh bosqichi;Audit. Hozir nima, necha vatt, kuniga necha soat ishlaydi? Bu «boshlang‘ich holat».;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v650083a5|uz;uz;31;Loyihaning besh bosqichi;Maqsad. Son va muddat bilan: «mayga qadar yoritish sarfini 25% kamaytiramiz».;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v55d87f02|uz;uz;32;Loyihaning besh bosqichi;Yechimlar. Bepul (odat), arzon (yorliq, taymer), qimmat (LED, datchik).;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v07371ae5|uz;uz;33;Loyihaning besh bosqichi;Sinov. Avval bitta sinfda. Yonidagi o‘xshash sinf o‘zgarmaydi — u taqqoslash sinfi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcaec15bd|uz;uz;34;Loyihaning besh bosqichi;Hisobot. Oldin va keyin, xatosi bilan. Ishlamagan narsa ham yoziladi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc2d9475f|uz;uz;35;Tejash qachon haqiqiy?;4. Tejash qachon haqiqiy?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vce0322e4|uz;uz;36;Tejash qachon haqiqiy?;Dekabr va aprelni solishtirsangiz, kun uzaygani uchun ham sarf kamayadi. Bu sizning yutug‘ingiz emas. Shuning uchun:;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd83728fa|uz;uz;37;Tejash qachon haqiqiy?;"bir xil oylar yoki bir vaqtda ikki sinf solishtiriladi;";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf090b7db|uz;uz;38;Tejash qachon haqiqiy?;"yorug‘lik yetarli qolgani tekshiriladi. Biz partada 300 lx ni mo‘ljal qilamiz, maktabingizdagi amaldagi me’yorni ma’muriyatdan so‘rang;";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v48913853|uz;uz;39;Tejash qachon haqiqiy?;o‘quvchi va o‘qituvchidan qulaymi, deb so‘raladi.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va8cb7a7c|uz;uz;40;Tejash qachon haqiqiy?;Qorong‘i sinf — tejash emas.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v83e3073a|uz;uz;41;3D laboratoriya: sinf yoritilishini tejamli qilish;5. 3D laboratoriya: sinf yoritilishini tejamli qilish;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vde787641|uz;uz;42;3D laboratoriya: sinf yoritilishini tejamli qilish;Sinf maketida chiroq turi, yoqilgan qatorlar va deraza yorug‘ligini o‘zgartirib, partadagi lyuks va vattni o‘lchaymiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9919a6e7|uz;uz;43;3D laboratoriya: sinf yoritilishini tejamli qilish;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v41cf33ae|uz;uz;44;3D laboratoriya: sinf yoritilishini tejamli qilish;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9aee3f4a|uz;uz;45;3D laboratoriya: sinf yoritilishini tejamli qilish;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v710559a6|uz;uz;46;3D laboratoriya: sinf yoritilishini tejamli qilish;Haqiqiy laboratoriyada. Haqiqiy sinfda ham shu usul: lyuksmetr (yoki telefon dasturi, faqat taqqoslash uchun) va chiroq yorlig‘idagi vattlar. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v4e32525d|uz;uz;47;Maktab miqyosida qancha?;6. Maktab miqyosida qancha?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb0831b65|uz;uz;48;Maktab miqyosida qancha?;Sinflar soni va soatni o‘z maktabingizga moslang.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v96eac929|uz;uz;49;Maktab miqyosida qancha?;Eski: sinfga 864 W, LED: 432 W. 170 o‘quv kuni. 1 MWh = 1000 kWh.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8c26999c|uz;uz;50;Maktab miqyosida qancha?;LED ga o‘tish sarfni yarimlatdi. Datchik endi qolgan yarmidan tejaydi, shuning uchun uning qo‘shgan kWh i kichikroq. Bostondagi ikkinchi sinfda ham shunday bo‘lgan. Foizlar qo‘shilmaydi: 50% va yana 30% — 80% emas, 65%.;28;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb6fc8c64|uz;uz;51;Tejash va qoplash muddati;7. Tejash va qoplash muddati;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb42477df|uz;uz;52;Tejash va qoplash muddati;"delta W teng (P 1 t 1 minus P 2 t 2) n, T teng xarajat bo‘lingan yillik tejalgan pul. P — quvvat, kW; t — kunlik ishlash vaqti, soat; n — kunlar soni; T — oddiy qoplash muddati, yil.";23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb93ab60f|uz;uz;53;Tejash va qoplash muddati;T formulasi ta’mir, narx o‘zgarishi va qurilma umrini hisobga olmaydi. Bu birinchi baho.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v437e98f1|uz;uz;54;Tejash va qoplash muddati;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8d8e4b4b|uz;uz;55;Tejash va qoplash muddati;Yo‘lakda 20 ta 72 W li chiroq kuniga 10 soat yonadi. 36 W li LED ga almashtirildi va taymer vaqtni 7 soatga tushirdi. 170 kunda qancha tejaladi? Xarajat 6 mln so‘m, shartli tarif 1000 so‘m/kWh.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd19aa19c|uz;uz;56;Tejash va qoplash muddati;Oldin: 1,44 · 10 · 170 = 2448 kWh. Keyin: 0,72 · 7 · 170 = 857 kWh.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va5c3dd16|uz;uz;57;Tejash va qoplash muddati;"Tejash: 1591 kWh, 65%; pulda 1,59 mln so‘m.";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va59719a5|uz;uz;58;Tejash va qoplash muddati;Qoplash: 6 / 1,59 ≈ 3,8 yil. Taymer deyarli tekin, shuning uchun undan boshlash oqilona.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8ea3b4af|uz;uz;59;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va4ca1e3f|uz;uz;60;Shu fikrlar to‘g‘rimi?;1. «Ikki tejash foizi qo‘shiladi».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v23d9459f|uz;uz;61;Shu fikrlar to‘g‘rimi?;Ikkinchisi birinchisidan qolgan qismga ta’sir qiladi: 0,5 · 0,7 = 0,35, tejash 65%. Qayta tekshiring: 50% va yana 50% tejalsa, sarf nolga tushadimi?;19;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v31b15452|uz;uz;62;Shu fikrlar to‘g‘rimi?;2. «Chiroqni tez-tez o‘chirib-yoqish ko‘proq elektr oladi».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v13002a70|uz;uz;63;Shu fikrlar to‘g‘rimi?;LED uchun yoqilish energiyasi arzimas. Bir minutga ham o‘chirish foyda beradi. Qayta tekshiring: 72 W li chiroq 10 minutda necha joul oladi?;18;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v19ce5faf|uz;uz;64;Shu fikrlar to‘g‘rimi?;3. «Eng qimmat yechim eng yaxshi».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v18082177|uz;uz;65;Shu fikrlar to‘g‘rimi?;Bostonda LED ustiga LED 10% berdi. Avval qayerda ko‘p sarflanayotgani topiladi. Qayta tekshiring: maktabda eng ko‘p energiyani chiroq oladimi yoki isitish-sovitishmi? Buni qanday bilasiz?;24;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v873473ba|uz;uz;66;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v59f5325d|uz;uz;67;Atrofimizda va texnologiyada;Kompyuter xonasi. 15 ta kompyuter kechasi kutish holatida 3 W dan olsa, yiliga taxminan 300 kWh ketadi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8afc3ec0|uz;uz;68;Atrofimizda va texnologiyada;Konditsioner. Ochiq deraza bilan ishlasa, ko‘chani sovitadi. Bostondagi hisobda uni kechasi avtomatik uzish 15% gacha tejashi mumkin deb baholangan.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vaadccf94|uz;uz;69;Atrofimizda va texnologiyada;Quyosh panellari. Tomga qo‘yishdan oldin sarf kamaytirilsa, kichikroq panel yetadi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve41a80d4|uz;uz;70;Atrofimizda va texnologiyada;Bir maktab, ikki xil natija;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2b109431|uz;uz;71;Atrofimizda va texnologiyada;Birinchi sinfda 12 ta eski chiroq bor edi, ularga 24 ta LED naycha va simsiz boshqaruv qo‘yildi. Yoritilish 655 dan 478 lx ga tushdi, ya’ni ilgari ortiqcha yorug‘ edi va shu ham tejashga qo‘shildi. Ikkinchi sinfda LED allaqachon bor edi. Hisobot muammolarni ham yashirmaydi: ba’zi boshqaruvchilarni qayta sozlash kerak bo‘lgan, eski shiftda zararli asbest bo‘lishi mumkin. Yaxshi loyiha hisoboti aynan shunday bo‘ladi: natija, shart va kamchilik birga.;58;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v582767d1|uz;uz;72;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v31e8bbca|uz;uz;73;Atrofimizda va texnologiyada;Matematika. Uch oylik sarfni ustunli diagrammada ko‘rsating va o‘rtacha o‘zgarishni foizda toping.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve715e5ce|uz;uz;74;Atrofimizda va texnologiyada;Ona tili. Direktorga bir betlik taklif xati yozing: muammo, son, yechim, so‘rov.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9b553055|uz;uz;75;Atrofimizda va texnologiyada;Mas’uliyat savoli. Tejalgan pulni nimaga sarflash kerak: yangi LED ga, kutubxonagami yoki sinf ta’miriga? Kim qaror qilsin?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9b7f7e45|uz;uz;76;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v91a02326|uz;uz;77;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5c6aa23e|uz;uz;78;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5dca71fa|uz;uz;79;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbedd64e9|uz;uz;80;O‘zingizni tekshiring;1. Tejash loyihasi nimadan boshlanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb46f0b49|uz;uz;81;O‘zingizni tekshiring;A) xariddan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6312b976|uz;uz;82;O‘zingizni tekshiring;B) hisobotdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd0f27692|uz;uz;83;O‘zingizni tekshiring;D) reklamadan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf624faa6|uz;uz;84;O‘zingizni tekshiring;E) auditdan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0a74a866|uz;uz;85;O‘zingizni tekshiring;To‘g‘ri javob: E. Avval hozirgi sarf o‘lchanadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va428ffc0|uz;uz;86;O‘zingizni tekshiring;2. 100 W li yuk kuniga 3 soat kam ishladi. 10 kunda tejash?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v76049666|uz;uz;87;O‘zingizni tekshiring;A) 30 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vce59d861|uz;uz;88;O‘zingizni tekshiring;B) 3 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd7fbee4c|uz;uz;89;O‘zingizni tekshiring;D) 0,3 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v34ad1939|uz;uz;90;O‘zingizni tekshiring;E) 300 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfb6c92df|uz;uz;91;O‘zingizni tekshiring;To‘g‘ri javob: B. 0,1 · 3 · 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0dd35edd|uz;uz;92;O‘zingizni tekshiring;3. Sarf 80 dan 60 kWh ga tushdi. Necha foiz?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2958dfd4|uz;uz;93;O‘zingizni tekshiring;A) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfd7b6957|uz;uz;94;O‘zingizni tekshiring;B) 20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve623e277|uz;uz;95;O‘zingizni tekshiring;D) 33%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve1f9bd12|uz;uz;96;O‘zingizni tekshiring;E) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfe32a952|uz;uz;97;O‘zingizni tekshiring;To‘g‘ri javob: A. 20 / 80.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v12d7ad55|uz;uz;98;O‘zingizni tekshiring;4. Ikki chora 50% dan tejasa, jami qancha?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9924dac6|uz;uz;99;O‘zingizni tekshiring;A) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf7d45139|uz;uz;100;O‘zingizni tekshiring;B) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5669a1e7|uz;uz;101;O‘zingizni tekshiring;D) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd1b73dfc|uz;uz;102;O‘zingizni tekshiring;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v663c6331|uz;uz;103;O‘zingizni tekshiring;To‘g‘ri javob: A. 0,5 · 0,5 = 0,25 qoladi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3e6205b4|uz;uz;104;O‘zingizni tekshiring;5. Taqqoslash guruhi nima uchun kerak?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v4d7ef903|uz;uz;105;O‘zingizni tekshiring;A) musobaqa uchun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd4d034bb|uz;uz;106;O‘zingizni tekshiring;B) tabiiy o‘zgarishni ajratish uchun;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v805eefb1|uz;uz;107;O‘zingizni tekshiring;D) jazo uchun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v36fd340a|uz;uz;108;O‘zingizni tekshiring;E) bezak uchun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v27a45fef|uz;uz;109;O‘zingizni tekshiring;To‘g‘ri javob: B. Unda faqat loyiha bo‘lmaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v71824352|uz;uz;110;O‘zingizni tekshiring;6. Qaysi chora xarajatsiz?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v03d9e546|uz;uz;111;O‘zingizni tekshiring;A) LED sotib olish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v079966ed|uz;uz;112;O‘zingizni tekshiring;B) chiqishda chiroqni o‘chirish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd1dda631|uz;uz;113;O‘zingizni tekshiring;D) panel o‘rnatish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7cd31a4b|uz;uz;114;O‘zingizni tekshiring;E) deraza almashtirish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfe16397c|uz;uz;115;O‘zingizni tekshiring;To‘g‘ri javob: B. Bu faqat odat.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0897deec|uz;uz;116;O‘zingizni tekshiring;7. Yaxshi maqsad qaysi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5eb9f6bb|uz;uz;117;O‘zingizni tekshiring;A) ko‘proq tejash;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0d11ab59|uz;uz;118;O‘zingizni tekshiring;B) yaxshi bo‘lish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc9ccd0ab|uz;uz;119;O‘zingizni tekshiring;D) mayga qadar sarfni 10% kamaytirish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd59ce9b8|uz;uz;120;O‘zingizni tekshiring;E) hammani ogohlantirish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf3073684|uz;uz;121;O‘zingizni tekshiring;To‘g‘ri javob: D. Son va muddat bor.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v09b64f59|uz;uz;122;O‘zingizni tekshiring;8. Kutish holatidagi asbob nima qiladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v265d26aa|uz;uz;123;O‘zingizni tekshiring;A) energiya beradi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v34cd8493|uz;uz;124;O‘zingizni tekshiring;B) hech narsa olmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v72ddd935|uz;uz;125;O‘zingizni tekshiring;D) oz bo‘lsa ham energiya oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc1f11745|uz;uz;126;O‘zingizni tekshiring;E) ikki barobar oladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfa77f6f2|uz;uz;127;O‘zingizni tekshiring;To‘g‘ri javob: D. Vaqt uzun bo‘lgani uchun yig‘iladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcf5b43e1|uz;uz;128;O‘zingizni tekshiring;9. Yorug‘likni kamaytirib tejash qachon noto‘g‘ri?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve3d581a9|uz;uz;129;O‘zingizni tekshiring;A) bo‘sh xonada;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5e49384b|uz;uz;130;O‘zingizni tekshiring;B) kunduzi deraza yonida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd8f37de8|uz;uz;131;O‘zingizni tekshiring;D) hech kim yo‘qda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2739299f|uz;uz;132;O‘zingizni tekshiring;E) o‘qish uchun yetmay qolsa;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v084daa30|uz;uz;133;O‘zingizni tekshiring;To‘g‘ri javob: E. Sog‘liq birinchi o‘rinda.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v555037b3|uz;uz;134;O‘zingizni tekshiring;10. Loyiha natijasi qanday isbotlanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc83badff|uz;uz;135;O‘zingizni tekshiring;A) his qilib;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbcbae20c|uz;uz;136;O‘zingizni tekshiring;B) ovoz berib;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va3858ea0|uz;uz;137;O‘zingizni tekshiring;D) rasm chizib;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|veae2556e|uz;uz;138;O‘zingizni tekshiring;E) oldin va keyin o‘lchab;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9bef599c|uz;uz;139;O‘zingizni tekshiring;To‘g‘ri javob: E. Sharoit bir xil bo‘lishi kerak.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v714a2408|uz;uz;140;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf26a7f2b|uz;uz;141;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va1c4e89e|uz;uz;142;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v354dc9af|uz;uz;143;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6802cb46|uz;uz;144;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbc142b42|uz;uz;145;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2ea9dee2|uz;uz;146;Loyiha: maktabda elektrni tejash;13. Loyiha: maktabda elektrni tejash;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf8ecb300|uz;uz;147;Loyiha: maktabda elektrni tejash;Vazifa. Guruhingiz bilan bitta sinf yoki yo‘lak uchun to‘liq tejash loyihasini tayyorlang va himoya qiling.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3e14ce0c|uz;uz;148;Loyiha: maktabda elektrni tejash;Material: o‘lchov jadvali, lyuksmetr dasturi, chiroq yorliqlari, elektron jadval;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb8b9cc08|uz;uz;149;Loyiha: maktabda elektrni tejash;"Cheklov: tarmoqqa va shchitga tegilmaydi; almashtirishni faqat maktab elektrigi bajaradi; yoritilish me’yordan past tushmasin";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v607124d8|uz;uz;150;Loyiha: maktabda elektrni tejash;Mahsulot: audit jadvali, hisob, bir betlik taklif va 3 minutlik taqdimot;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v25bd6d62|uz;uz;151;Loyiha: maktabda elektrni tejash;Sinash: kamida 5 kun oldin, 5 kun keyin va taqqoslash sinfi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v53895c56|uz;uz;152;Loyiha: maktabda elektrni tejash;Takomillashtirish: ishlamagan taklifni ayting va uni nimaga almashtirganingizni yozing;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v00072456|uz;uz;153;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v63f8e0cb|uz;uz;154;Bilimlar xaritasi;Qiziqish. Bostondagi sinflar;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v015a2d23|uz;uz;155;Bilimlar xaritasi;Qurilma. LED, taymer, datchik;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v41de8aa9|uz;uz;156;Bilimlar xaritasi;Hodisa. Energiya sarfi va yoritilish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9db3d08b|uz;uz;157;Bilimlar xaritasi;Mavzu. ΔW, qoplash muddati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v75066239|uz;uz;158;Bilimlar xaritasi;Tajriba. Sinf maketi va audit;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6232d02e|uz;uz;159;Bilimlar xaritasi;Kasb. Energiya auditori, loyiha rahbari;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfbd86031|uz;uz;160;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd973e6df|uz;uz;161;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va4ce869a|uz;uz;162;Yakun;5.7-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd8d72f25|uz;uz;163;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va47a0627|uz;uz;164;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v748d9131|uz;uz;165;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v182c8573|uz;uz;166;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5a2af10d|uz;uz;167;Manbalar;Berkli laboratoriyasi: Boston Green Academy yoritish loyihasi (PDF).;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2c7cc21b|uz;uz;168;Manbalar;OpenStax, University Physics 2, 9.5-bo‘lim, lampalar narxi taqqosi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va3d34a2b|uz;uz;169;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd39a143c|uz;uz;170;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve260edd0|ru;ru;1;;5.7. Проект: экономим электричество в школе;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5add7adf|ru;ru;2;;Можно ли снизить расход электричества в вашей школе на 20 процентов? Не лозунгом, а измерением и расчётом.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v177af606|ru;ru;3;Измеренная экономия в двух классах Бостона;1. Измеренная экономия в двух классах Бостона;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc700f626|ru;ru;4;Измеренная экономия в двух классах Бостона;В школе города Бостон (США) заменили светильники в двух классах и измерили результат. По отчёту Лаборатории имени Лоуренса в Беркли, в одном классе вместо старых люминесцентных ламп поставили светодиоды и управление, и энергия на освещение уменьшилась на 48 процентов.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v582abc56|ru;ru;5;Измеренная экономия в двух классах Бостона;Во втором классе светодиоды уже были. Там новые светодиоды дали только 10 процентов. Одна и та же работа, а результат отличается в пять раз. Значит, сначала измеряют, а потом тратят.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v22cc95e6|ru;ru;6;Измеренная экономия в двух классах Бостона;Лаборатория в Беркли, Boston Green Academy, два класса. Числа для всей школы это не измерение, а модель.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v64378647|ru;ru;7;Измеренная экономия в двух классах Бостона;Проблемный вопрос. Директор даст деньги на ваш проект, но с одним условием: «докажите, что сэкономили». С чего вы начнёте?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v583c99b4|ru;ru;8;Измеренная экономия в двух классах Бостона;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf34c9eae|ru;ru;9;Измеренная экономия в двух классах Бостона;"планировать проект экономии, начиная с измерений;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7cc33634|ru;ru;10;Измеренная экономия в двух классах Бостона;"рассчитывать годовую экономию и срок окупаемости;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9c10f023|ru;ru;11;Измеренная экономия в двух классах Бостона;выбирать решение, которое не нарушает норму освещённости.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v112c874f|ru;ru;12;Измеренная экономия в двух классах Бостона;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb2059822|ru;ru;13;Измеренная экономия в двух классах Бостона;1. Сколько кВт·ч берут 10 ламп по 40 Вт за 5 часов?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7c3cea04|ru;ru;14;Измеренная экономия в двух классах Бостона;0,4 · 5 = 2 кВт·ч.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v14b070b1|ru;ru;15;Измеренная экономия в двух классах Бостона;2. В каких единицах измеряют освещённость?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v1758fe03|ru;ru;16;Измеренная экономия в двух классах Бостона;Люкс (лк).;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v264f8236|ru;ru;17;Измеренная экономия в двух классах Бостона;Название. Проект освещения в школе Бостона;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v22c4a026|ru;ru;18;Измеренная экономия в двух классах Бостона;"Дата. файл отчёта лежит на сайте лаборатории в папке за ноябрь 2026 года; в прочитанной нами части дни измерений не указаны точно";11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v83d4ddaa|ru;ru;19;Измеренная экономия в двух классах Бостона;Результат. 48% (с люминесцентных на LED) и 10% (с LED на LED);5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v82c227c3|ru;ru;20;Измеренная экономия в двух классах Бостона;"Условия. два класса; освещённость парт снизилась с 655 до 478 лк (первый класс)";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v1efa0dd6|ru;ru;21;Измеренная экономия в двух классах Бостона;"Статус. измерение государственной лаборатории; расчёт для всей школы это модель";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3a522bb6|ru;ru;22;Измеренная экономия в двух классах Бостона;Кто сообщил. лаборатория, на средства министерства. Срок окупаемости 3,8 года зависит от местных цен;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcb0b204f|ru;ru;23;Измеренная экономия в двух классах Бостона;Источник. Отчёт Лаборатории в Беркли (PDF);4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc4ed0a3f|ru;ru;24;Измеренная экономия в двух классах Бостона;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v477192b7|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;На перемене зайдите в три класса: горит ли свет, хватает ли света из окна, стоят ли проектор и компьютеры в режиме ожидания? Запишите в таблицу: класс, время, что включено, нужно ли это было?;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve9df8a77|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;"Безопасность: только наблюдение: светильников, щита и розеток не касаются; во время урока в класс без разрешения не входят.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf0fea6cf|ru;ru;29;Пять этапов проекта;3. Пять этапов проекта;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v637fda08|ru;ru;30;Пять этапов проекта;Аудит. Что сейчас работает, сколько ватт, сколько часов в день? Это «начальное состояние».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v650083a5|ru;ru;31;Пять этапов проекта;Цель. С числом и сроком: «к маю снизим расход на освещение на 25%».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v55d87f02|ru;ru;32;Пять этапов проекта;Решения. Бесплатные (привычка), дешёвые (наклейка, таймер), дорогие (LED, датчик).;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v07371ae5|ru;ru;33;Пять этапов проекта;Испытание. Сначала в одном классе. Похожий соседний класс не меняют: это класс для сравнения.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcaec15bd|ru;ru;34;Пять этапов проекта;Отчёт. До и после, с погрешностью. Пишут и о том, что не сработало.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc2d9475f|ru;ru;35;Когда экономия настоящая?;4. Когда экономия настоящая?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vce0322e4|ru;ru;36;Когда экономия настоящая?;Если сравнить декабрь и апрель, расход упадёт и потому, что день стал длиннее. Это не ваша заслуга. Поэтому:;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd83728fa|ru;ru;37;Когда экономия настоящая?;"сравнивают одинаковые месяцы или два класса в одно и то же время;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf090b7db|ru;ru;38;Когда экономия настоящая?;"проверяют, что света по-прежнему достаточно. Мы берём ориентир 300 лк на парте, а действующую норму вашей школы спросите у администрации;";12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v48913853|ru;ru;39;Когда экономия настоящая?;спрашивают учеников и учителей, удобно ли им.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va8cb7a7c|ru;ru;40;Когда экономия настоящая?;Тёмный класс это не экономия.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v83e3073a|ru;ru;41;3D-лаборатория: сделать освещение класса экономным;5. 3D-лаборатория: сделать освещение класса экономным;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vde787641|ru;ru;42;3D-лаборатория: сделать освещение класса экономным;На макете класса меняем вид светильников, число включённых рядов и свет из окна и измеряем люксы на парте и ватты.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9919a6e7|ru;ru;43;3D-лаборатория: сделать освещение класса экономным;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v41cf33ae|ru;ru;44;3D-лаборатория: сделать освещение класса экономным;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9aee3f4a|ru;ru;45;3D-лаборатория: сделать освещение класса экономным;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v710559a6|ru;ru;46;3D-лаборатория: сделать освещение класса экономным;В настоящей лаборатории. В настоящем классе способ тот же: люксметр (или приложение телефона, только для сравнения) и ватты с этикеток светильников. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v4e32525d|ru;ru;47;Сколько это для всей школы?;6. Сколько это для всей школы?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb0831b65|ru;ru;48;Сколько это для всей школы?;Подберите число классов и часы под свою школу.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v96eac929|ru;ru;49;Сколько это для всей школы?;Старые: 864 Вт на класс, LED: 432 Вт. 170 учебных дней. 1 МВт·ч = 1000 кВт·ч.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8c26999c|ru;ru;50;Сколько это для всей школы?;Переход на LED сократил расход вдвое. Датчик экономит уже от оставшейся половины, поэтому добавленные им кВт·ч меньше. Так было и во втором классе Бостона. Проценты не складываются: 50% и ещё 30% это не 80%, а 65%.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb6fc8c64|ru;ru;51;Экономия и срок окупаемости;7. Экономия и срок окупаемости;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb42477df|ru;ru;52;Экономия и срок окупаемости;"дельта W равно (P 1 t 1 минус P 2 t 2) n, T равно затраты делить на деньги, сэкономленные за год. P — мощность, кВт; t — время работы в день, ч; n — число дней; T — простой срок окупаемости, лет.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb93ab60f|ru;ru;53;Экономия и срок окупаемости;Формула T не учитывает ремонт, изменение цен и срок службы. Это первая оценка.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v437e98f1|ru;ru;54;Экономия и срок окупаемости;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8d8e4b4b|ru;ru;55;Экономия и срок окупаемости;В коридоре 20 светильников по 72 Вт горят 10 часов в день. Их заменили на LED по 36 Вт, а таймер сократил время до 7 часов. Сколько сэкономят за 170 дней? Затраты 6 млн сумов, условный тариф 1000 сум/кВт·ч.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd19aa19c|ru;ru;56;Экономия и срок окупаемости;До: 1,44 · 10 · 170 = 2448 кВт·ч. После: 0,72 · 7 · 170 = 857 кВт·ч.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va5c3dd16|ru;ru;57;Экономия и срок окупаемости;"Экономия: 1591 кВт·ч, 65%; в деньгах 1,59 млн сумов.";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va59719a5|ru;ru;58;Экономия и срок окупаемости;Окупаемость: 6 / 1,59 ≈ 3,8 года. Таймер почти бесплатный, поэтому разумно начать с него.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8ea3b4af|ru;ru;59;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va4ca1e3f|ru;ru;60;Верны ли эти утверждения?;1. «Два процента экономии складываются».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v23d9459f|ru;ru;61;Верны ли эти утверждения?;Второй действует на то, что осталось после первого: 0,5 · 0,7 = 0,35, экономия 65%. Проверьте снова: если сэкономить 50% и ещё 50%, упадёт ли расход до нуля?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v31b15452|ru;ru;62;Верны ли эти утверждения?;2. «Если часто включать и выключать свет, электричества уйдёт больше».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v13002a70|ru;ru;63;Верны ли эти утверждения?;У LED энергия включения ничтожна. Выключить даже на минуту выгодно. Проверьте снова: сколько джоулей берёт светильник 72 Вт за 10 минут?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v19ce5faf|ru;ru;64;Верны ли эти утверждения?;3. «Самое дорогое решение самое лучшее».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v18082177|ru;ru;65;Верны ли эти утверждения?;В Бостоне LED вместо LED дали 10%. Сначала находят, где расходуется больше всего. Проверьте снова: что берёт в школе больше энергии, свет или отопление и охлаждение? Как вы это узнаете?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v873473ba|ru;ru;66;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v59f5325d|ru;ru;67;Вокруг нас и в технике;Компьютерный класс. Если 15 компьютеров ночью берут по 3 Вт в режиме ожидания, за год уходит примерно 300 кВт·ч.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8afc3ec0|ru;ru;68;Вокруг нас и в технике;Кондиционер. При открытом окне он охлаждает улицу. В расчёте для Бостона оценили, что автоматическое отключение на ночь может сэкономить до 15%.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vaadccf94|ru;ru;69;Вокруг нас и в технике;Солнечные панели. Если до установки на крышу снизить расход, хватит панели поменьше.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve41a80d4|ru;ru;70;Вокруг нас и в технике;Одна школа, два разных результата;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2b109431|ru;ru;71;Вокруг нас и в технике;В первом классе было 12 старых светильников, в них поставили 24 светодиодные трубки и беспроводное управление. Освещённость упала с 655 до 478 лк, то есть раньше света было слишком много, и это тоже добавило экономии. Во втором классе LED уже были. Отчёт не скрывает и проблемы: некоторые блоки управления пришлось настраивать заново, а в старом потолке может быть вредный асбест. Именно таким и бывает хороший отчёт: результат, условия и недостатки вместе.;40;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v582767d1|ru;ru;72;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v31e8bbca|ru;ru;73;Вокруг нас и в технике;Математика. Покажите расход за три месяца на столбчатой диаграмме и найдите среднее изменение в процентах.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve715e5ce|ru;ru;74;Вокруг нас и в технике;Родной язык. Напишите директору письмо с предложением на одну страницу: проблема, число, решение, просьба.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9b553055|ru;ru;75;Вокруг нас и в технике;Вопрос об ответственности. На что потратить сэкономленные деньги: на новые LED, на библиотеку или на ремонт класса? Кто должен решать?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9b7f7e45|ru;ru;76;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v91a02326|ru;ru;77;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5c6aa23e|ru;ru;78;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5dca71fa|ru;ru;79;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbedd64e9|ru;ru;80;Проверьте себя;1. С чего начинается проект экономии?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb46f0b49|ru;ru;81;Проверьте себя;A) с покупки;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6312b976|ru;ru;82;Проверьте себя;B) с отчёта;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd0f27692|ru;ru;83;Проверьте себя;D) с рекламы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf624faa6|ru;ru;84;Проверьте себя;E) с аудита;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0a74a866|ru;ru;85;Проверьте себя;Верный ответ: E. Сначала измеряют нынешний расход.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va428ffc0|ru;ru;86;Проверьте себя;2. Нагрузка 100 Вт работала на 3 часа в день меньше. Экономия за 10 дней?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v76049666|ru;ru;87;Проверьте себя;A) 30 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vce59d861|ru;ru;88;Проверьте себя;B) 3 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd7fbee4c|ru;ru;89;Проверьте себя;D) 0,3 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v34ad1939|ru;ru;90;Проверьте себя;E) 300 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfb6c92df|ru;ru;91;Проверьте себя;Верный ответ: B. 0,1 · 3 · 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0dd35edd|ru;ru;92;Проверьте себя;3. Расход снизился с 80 до 60 кВт·ч. Сколько процентов?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2958dfd4|ru;ru;93;Проверьте себя;A) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfd7b6957|ru;ru;94;Проверьте себя;B) 20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve623e277|ru;ru;95;Проверьте себя;D) 33%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve1f9bd12|ru;ru;96;Проверьте себя;E) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfe32a952|ru;ru;97;Проверьте себя;Верный ответ: A. 20 / 80.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v12d7ad55|ru;ru;98;Проверьте себя;4. Две меры экономят по 50%. Сколько всего?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9924dac6|ru;ru;99;Проверьте себя;A) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf7d45139|ru;ru;100;Проверьте себя;B) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5669a1e7|ru;ru;101;Проверьте себя;D) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd1b73dfc|ru;ru;102;Проверьте себя;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v663c6331|ru;ru;103;Проверьте себя;Верный ответ: A. Останется 0,5 · 0,5 = 0,25.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3e6205b4|ru;ru;104;Проверьте себя;5. Зачем нужна группа сравнения?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v4d7ef903|ru;ru;105;Проверьте себя;A) для соревнования;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd4d034bb|ru;ru;106;Проверьте себя;B) чтобы отделить естественные изменения;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v805eefb1|ru;ru;107;Проверьте себя;D) для наказания;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v36fd340a|ru;ru;108;Проверьте себя;E) для украшения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v27a45fef|ru;ru;109;Проверьте себя;Верный ответ: B. В ней нет только проекта.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v71824352|ru;ru;110;Проверьте себя;6. Какая мера бесплатна?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v03d9e546|ru;ru;111;Проверьте себя;A) купить светодиоды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v079966ed|ru;ru;112;Проверьте себя;B) гасить свет, уходя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd1dda631|ru;ru;113;Проверьте себя;D) поставить панели;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7cd31a4b|ru;ru;114;Проверьте себя;E) сменить окна;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfe16397c|ru;ru;115;Проверьте себя;Верный ответ: B. Это просто привычка.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0897deec|ru;ru;116;Проверьте себя;7. Какая цель хорошая?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5eb9f6bb|ru;ru;117;Проверьте себя;A) экономить больше;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0d11ab59|ru;ru;118;Проверьте себя;B) быть лучше;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc9ccd0ab|ru;ru;119;Проверьте себя;D) снизить расход на 10% к маю;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd59ce9b8|ru;ru;120;Проверьте себя;E) всех предупредить;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf3073684|ru;ru;121;Проверьте себя;Верный ответ: D. Есть число и срок.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v09b64f59|ru;ru;122;Проверьте себя;8. Что делает прибор в режиме ожидания?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v265d26aa|ru;ru;123;Проверьте себя;A) отдаёт энергию;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v34cd8493|ru;ru;124;Проверьте себя;B) ничего не берёт;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v72ddd935|ru;ru;125;Проверьте себя;D) берёт энергию, хоть и мало;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc1f11745|ru;ru;126;Проверьте себя;E) берёт очень много;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfa77f6f2|ru;ru;127;Проверьте себя;Верный ответ: D. За долгое время она накапливается.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcf5b43e1|ru;ru;128;Проверьте себя;9. Когда неверно экономить на свете?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve3d581a9|ru;ru;129;Проверьте себя;A) в пустой комнате;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5e49384b|ru;ru;130;Проверьте себя;B) днём у окна;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd8f37de8|ru;ru;131;Проверьте себя;D) когда никого нет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2739299f|ru;ru;132;Проверьте себя;E) если его не хватает для чтения;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v084daa30|ru;ru;133;Проверьте себя;Верный ответ: E. Здоровье важнее.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v555037b3|ru;ru;134;Проверьте себя;10. Чем доказывают результат проекта?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc83badff|ru;ru;135;Проверьте себя;A) ощущением;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbcbae20c|ru;ru;136;Проверьте себя;B) голосованием;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va3858ea0|ru;ru;137;Проверьте себя;D) рисунком;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|veae2556e|ru;ru;138;Проверьте себя;E) измерением до и после;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9bef599c|ru;ru;139;Проверьте себя;Верный ответ: E. Условия должны быть одинаковыми.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v714a2408|ru;ru;140;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf26a7f2b|ru;ru;141;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va1c4e89e|ru;ru;142;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v354dc9af|ru;ru;143;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6802cb46|ru;ru;144;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbc142b42|ru;ru;145;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2ea9dee2|ru;ru;146;Проект: экономим электричество в школе;13. Проект: экономим электричество в школе;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf8ecb300|ru;ru;147;Проект: экономим электричество в школе;Задача. Подготовьте с группой полный проект экономии для одного класса или коридора и защитите его.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3e14ce0c|ru;ru;148;Проект: экономим электричество в школе;Материалы: таблица измерений, приложение-люксметр, этикетки светильников, электронная таблица;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb8b9cc08|ru;ru;149;Проект: экономим электричество в школе;"Ограничения: сети и щита не касаются; замену делает только школьный электрик; освещённость не должна упасть ниже нормы";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v607124d8|ru;ru;150;Проект: экономим электричество в школе;Результат: таблица аудита, расчёт, предложение на одну страницу и выступление на 3 минуты;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v25bd6d62|ru;ru;151;Проект: экономим электричество в школе;Испытание: не меньше 5 дней до, 5 дней после и класс для сравнения;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v53895c56|ru;ru;152;Проект: экономим электричество в школе;Улучшение: назовите предложение, которое не сработало, и напишите, чем вы его заменили;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v00072456|ru;ru;153;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v63f8e0cb|ru;ru;154;Карта знаний;Интерес. Классы в Бостоне;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v015a2d23|ru;ru;155;Карта знаний;Устройство. LED, таймер, датчик;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v41de8aa9|ru;ru;156;Карта знаний;Явление. Расход энергии и освещённость;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9db3d08b|ru;ru;157;Карта знаний;Тема. ΔW, срок окупаемости;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v75066239|ru;ru;158;Карта знаний;Опыт. Макет класса и аудит;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6232d02e|ru;ru;159;Карта знаний;Профессия. Энергоаудитор, руководитель проекта;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfbd86031|ru;ru;160;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd973e6df|ru;ru;161;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va4ce869a|ru;ru;162;Итог;Упражнение 5.7;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd8d72f25|ru;ru;163;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va47a0627|ru;ru;164;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v748d9131|ru;ru;165;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v182c8573|ru;ru;166;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5a2af10d|ru;ru;167;Источники;Лаборатория в Беркли: проект освещения Boston Green Academy (PDF).;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2c7cc21b|ru;ru;168;Источники;OpenStax, University Physics 2, раздел 9.5, сравнение стоимости ламп.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va3d34a2b|ru;ru;169;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd39a143c|ru;ru;170;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve260edd0|en;en;1;;5.7. Project: saving electricity at school;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5add7adf|en;en;2;;Can your school's use of electricity be cut by 20 per cent? Not with a slogan but with measurement and calculation.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v177af606|en;en;3;A measured saving in two Boston classrooms;1. A measured saving in two Boston classrooms;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc700f626|en;en;4;A measured saving in two Boston classrooms;At a school in Boston, USA, the lights in two classrooms were replaced and the result was measured. According to a report by Lawrence Berkeley National Laboratory, in one room LEDs with controls took the place of old fluorescent lamps and the energy used for lighting fell by 48 per cent.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v582abc56|en;en;5;A measured saving in two Boston classrooms;The second room already had LEDs. There the new LEDs gave only 10 per cent. The same work, but the results differ five times. So measure first and spend later.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v22cc95e6|en;en;6;A measured saving in two Boston classrooms;Berkeley Lab, Boston Green Academy, two classrooms. The numbers for the whole school are a model, not a measurement.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v64378647|en;en;7;A measured saving in two Boston classrooms;The big question. The head teacher will fund your project on one condition: “prove that you saved”. What do you start with?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v583c99b4|en;en;8;A measured saving in two Boston classrooms;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf34c9eae|en;en;9;A measured saving in two Boston classrooms;"plan a saving project that starts from measurements;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7cc33634|en;en;10;A measured saving in two Boston classrooms;"calculate the yearly saving and the payback time;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9c10f023|en;en;11;A measured saving in two Boston classrooms;choose a solution that keeps the lighting standard.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v112c874f|en;en;12;A measured saving in two Boston classrooms;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb2059822|en;en;13;A measured saving in two Boston classrooms;1. How many kWh do 10 lamps of 40 W take in 5 hours?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7c3cea04|en;en;14;A measured saving in two Boston classrooms;0.4 · 5 = 2 kWh.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v14b070b1|en;en;15;A measured saving in two Boston classrooms;2. In what unit is illuminance measured?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v1758fe03|en;en;16;A measured saving in two Boston classrooms;Lux (lx).;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v264f8236|en;en;17;A measured saving in two Boston classrooms;Name. The lighting project at a Boston school;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v22c4a026|en;en;18;A measured saving in two Boston classrooms;"Date. the report file is on the laboratory's site in the folder for November 2026; the part we read does not state the measurement days clearly";13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v83d4ddaa|en;en;19;A measured saving in two Boston classrooms;Result. 48% (fluorescent to LED) and 10% (LED to LED);5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v82c227c3|en;en;20;A measured saving in two Boston classrooms;"Conditions. two classrooms; the illuminance on the desks fell from 655 to 478 lx (first room)";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v1efa0dd6|en;en;21;A measured saving in two Boston classrooms;"Status. a measurement by a national laboratory; the estimate for the whole school is a model";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3a522bb6|en;en;22;A measured saving in two Boston classrooms;Source of the claim. the laboratory, funded by the department of energy. The 3.8-year payback depends on local prices;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcb0b204f|en;en;23;A measured saving in two Boston classrooms;Source. Berkeley Lab report (PDF);3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc4ed0a3f|en;en;24;A measured saving in two Boston classrooms;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v477192b7|en;en;26;Observe and make a hypothesis;At break visit three classrooms: are the lights on, is the daylight enough, are the projector and computers on standby? Fill in a table: room, time, what is on, was it needed?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve9df8a77|en;en;27;Observe and make a hypothesis;"Safety: only observe: do not touch the lights, the panel or the sockets; do not enter a classroom during a lesson without permission.";12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf0fea6cf|en;en;29;Five stages of the project;3. Five stages of the project;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v637fda08|en;en;30;Five stages of the project;Audit. What is running now, how many watts, how many hours a day? This is the “baseline”.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v650083a5|en;en;31;Five stages of the project;Goal. With a number and a date: “by May we cut the lighting energy by 25%”.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v55d87f02|en;en;32;Five stages of the project;Solutions. Free (a habit), cheap (a sticker, a timer), expensive (LEDs, a sensor).;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v07371ae5|en;en;33;Five stages of the project;Trial. First in one classroom. A similar room next door stays unchanged: it is the comparison room.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcaec15bd|en;en;34;Five stages of the project;Report. Before and after, with the uncertainty. What did not work is written down too.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc2d9475f|en;en;35;When is a saving real?;4. When is a saving real?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vce0322e4|en;en;36;When is a saving real?;If you compare December with April, the use falls also because the days are longer. That is not your achievement. So:;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd83728fa|en;en;37;When is a saving real?;"compare the same months, or two rooms at the same time;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf090b7db|en;en;38;When is a saving real?;"check that the light is still enough. We aim for 300 lx on a desk; ask your school office for the standard in force;";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v48913853|en;en;39;When is a saving real?;ask students and teachers whether it is comfortable.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va8cb7a7c|en;en;40;When is a saving real?;A dark classroom is not a saving.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v83e3073a|en;en;41;3D laboratory: making classroom lighting economical;5. 3D laboratory: making classroom lighting economical;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vde787641|en;en;42;3D laboratory: making classroom lighting economical;In a model classroom we change the type of light, the number of rows on and the daylight, and measure the lux on the desk and the watts.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9919a6e7|en;en;43;3D laboratory: making classroom lighting economical;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v41cf33ae|en;en;44;3D laboratory: making classroom lighting economical;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9aee3f4a|en;en;45;3D laboratory: making classroom lighting economical;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v710559a6|en;en;46;3D laboratory: making classroom lighting economical;In a real laboratory. The method is the same in a real classroom: a lux meter (or a phone app, for comparison only) and the watts on the lamp labels. An action allowed in a virtual experiment is not necessarily safe in reality.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v4e32525d|en;en;47;How much is it for a whole school?;6. How much is it for a whole school?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb0831b65|en;en;48;How much is it for a whole school?;Set the number of classrooms and the hours for your own school.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v96eac929|en;en;49;How much is it for a whole school?;Old: 864 W a classroom, LED: 432 W. 170 school days. 1 MWh = 1000 kWh.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8c26999c|en;en;50;How much is it for a whole school?;Changing to LED halved the use. The sensor now saves from the remaining half, so the kWh it adds are fewer. It was the same in the second Boston room. Percentages do not add: 50% and another 30% is not 80% but 65%.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb6fc8c64|en;en;51;Saving and payback time;7. Saving and payback time;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb42477df|en;en;52;Saving and payback time;"delta W equals (P 1 t 1 minus P 2 t 2) n, T equals cost over money saved in a year. P — power, kW; t — working time a day, h; n — number of days; T — simple payback time, years.";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb93ab60f|en;en;53;Saving and payback time;The formula for T leaves out repairs, price changes and the lifetime of the device. It is a first estimate.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v437e98f1|en;en;54;Saving and payback time;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8d8e4b4b|en;en;55;Saving and payback time;In a corridor 20 lights of 72 W are on for 10 hours a day. They were replaced with 36 W LEDs and a timer cut the time to 7 hours. How much is saved in 170 days? The cost is 6 million soums, the made-up tariff is 1000 soum/kWh.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd19aa19c|en;en;56;Saving and payback time;Before: 1.44 · 10 · 170 = 2448 kWh. After: 0.72 · 7 · 170 = 857 kWh.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va5c3dd16|en;en;57;Saving and payback time;"Saving: 1591 kWh, 65%; in money 1.59 million soums.";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va59719a5|en;en;58;Saving and payback time;Payback: 6 / 1.59 ≈ 3.8 years. The timer is almost free, so it makes sense to start with it.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8ea3b4af|en;en;59;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va4ca1e3f|en;en;60;Are these ideas right?;1. “Two saving percentages add up”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v23d9459f|en;en;61;Are these ideas right?;The second acts on what is left after the first: 0.5 · 0.7 = 0.35, a saving of 65%. Check again: if you save 50% and another 50%, does the use fall to zero?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v31b15452|en;en;62;Are these ideas right?;2. “Switching a light on and off often takes more electricity”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v13002a70|en;en;63;Are these ideas right?;For an LED the energy of switching on is tiny. Switching off even for a minute pays. Check again: how many joules does a 72 W light take in 10 minutes?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v19ce5faf|en;en;64;Are these ideas right?;3. “The most expensive solution is the best”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v18082177|en;en;65;Are these ideas right?;In Boston LED in place of LED gave 10%. First find where the most is used. Check again: what takes more energy at school, the lights or heating and cooling? How do you find out?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v873473ba|en;en;66;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v59f5325d|en;en;67;Around us and in technology;Computer room. If 15 computers take 3 W each on standby at night, about 300 kWh go in a year.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v8afc3ec0|en;en;68;Around us and in technology;Air conditioner. With an open window it cools the street. The Boston estimate says that switching it off automatically at night may save up to 15%.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vaadccf94|en;en;69;Around us and in technology;Solar panels. If the use is cut before they go on the roof, a smaller panel is enough.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve41a80d4|en;en;70;Around us and in technology;One school, two different results;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2b109431|en;en;71;Around us and in technology;"The first room had 12 old lights; they got 24 LED tubes and wireless controls. The illuminance fell from 655 to 478 lx, so there had been too much light before, and this too added to the saving. The second room already had LEDs. The report does not hide the problems either: some controllers had to be set up again, and an old ceiling may contain harmful asbestos. This is what a good project report looks like: the result, the conditions and the shortcomings together.";41;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v582767d1|en;en;72;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v31e8bbca|en;en;73;Around us and in technology;Mathematics. Show three months of use on a bar chart and find the average change as a percentage.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve715e5ce|en;en;74;Around us and in technology;Language. Write a one-page proposal letter to the head teacher: the problem, a number, a solution, a request.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9b553055|en;en;75;Around us and in technology;A question of responsibility. What should the saved money go to: new LEDs, the library or repairing a classroom? Who should decide?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9b7f7e45|en;en;76;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v91a02326|en;en;77;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5c6aa23e|en;en;78;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5dca71fa|en;en;79;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbedd64e9|en;en;80;Check yourself;1. What does a saving project start with?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb46f0b49|en;en;81;Check yourself;A) a purchase;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6312b976|en;en;82;Check yourself;B) a report;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd0f27692|en;en;83;Check yourself;D) an advert;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf624faa6|en;en;84;Check yourself;E) an audit;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0a74a866|en;en;85;Check yourself;Correct answer: E. The present use is measured first.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va428ffc0|en;en;86;Check yourself;2. A 100 W load ran 3 hours less each day. The saving in 10 days?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v76049666|en;en;87;Check yourself;A) 30 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vce59d861|en;en;88;Check yourself;B) 3 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd7fbee4c|en;en;89;Check yourself;D) 0.3 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v34ad1939|en;en;90;Check yourself;E) 300 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfb6c92df|en;en;91;Check yourself;Correct answer: B. 0.1 · 3 · 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0dd35edd|en;en;92;Check yourself;3. The use fell from 80 to 60 kWh. What percentage?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2958dfd4|en;en;93;Check yourself;A) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfd7b6957|en;en;94;Check yourself;B) 20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve623e277|en;en;95;Check yourself;D) 33%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve1f9bd12|en;en;96;Check yourself;E) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfe32a952|en;en;97;Check yourself;Correct answer: A. 20 / 80.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v12d7ad55|en;en;98;Check yourself;4. Two steps save 50% each. What is the total?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9924dac6|en;en;99;Check yourself;A) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf7d45139|en;en;100;Check yourself;B) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5669a1e7|en;en;101;Check yourself;D) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd1b73dfc|en;en;102;Check yourself;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v663c6331|en;en;103;Check yourself;Correct answer: A. 0.5 · 0.5 = 0.25 is left.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3e6205b4|en;en;104;Check yourself;5. What is a comparison group for?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v4d7ef903|en;en;105;Check yourself;A) for a contest;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd4d034bb|en;en;106;Check yourself;B) to separate natural changes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v805eefb1|en;en;107;Check yourself;D) for punishment;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v36fd340a|en;en;108;Check yourself;E) for decoration;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v27a45fef|en;en;109;Check yourself;Correct answer: B. Only the project is missing there.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v71824352|en;en;110;Check yourself;6. Which step costs nothing?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v03d9e546|en;en;111;Check yourself;A) buying LEDs;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v079966ed|en;en;112;Check yourself;B) turning off the light on leaving;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd1dda631|en;en;113;Check yourself;D) fitting panels;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v7cd31a4b|en;en;114;Check yourself;E) changing windows;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfe16397c|en;en;115;Check yourself;Correct answer: B. It is only a habit.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0897deec|en;en;116;Check yourself;7. Which is a good goal?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5eb9f6bb|en;en;117;Check yourself;A) to save more;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v0d11ab59|en;en;118;Check yourself;B) to be better;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc9ccd0ab|en;en;119;Check yourself;D) to cut the use by 10% by May;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd59ce9b8|en;en;120;Check yourself;E) to warn everybody;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf3073684|en;en;121;Check yourself;Correct answer: D. It has a number and a date.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v09b64f59|en;en;122;Check yourself;8. What does a device on standby do?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v265d26aa|en;en;123;Check yourself;A) it gives energy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v34cd8493|en;en;124;Check yourself;B) it uses nothing;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v72ddd935|en;en;125;Check yourself;D) it uses energy, though little;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc1f11745|en;en;126;Check yourself;E) it uses very much;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfa77f6f2|en;en;127;Check yourself;Correct answer: D. Over a long time it adds up.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vcf5b43e1|en;en;128;Check yourself;9. When is it wrong to save on light?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|ve3d581a9|en;en;129;Check yourself;A) in an empty room;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5e49384b|en;en;130;Check yourself;B) by a window in the day;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd8f37de8|en;en;131;Check yourself;D) when nobody is there;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2739299f|en;en;132;Check yourself;E) if there is too little to read by;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v084daa30|en;en;133;Check yourself;Correct answer: E. Health comes first.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v555037b3|en;en;134;Check yourself;10. How is a project's result proved?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vc83badff|en;en;135;Check yourself;A) by feeling;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbcbae20c|en;en;136;Check yourself;B) by voting;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va3858ea0|en;en;137;Check yourself;D) by drawing;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|veae2556e|en;en;138;Check yourself;E) by measuring before and after;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9bef599c|en;en;139;Check yourself;Correct answer: E. The conditions must be the same.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v714a2408|en;en;140;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf26a7f2b|en;en;141;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va1c4e89e|en;en;142;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v354dc9af|en;en;143;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6802cb46|en;en;144;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vbc142b42|en;en;145;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2ea9dee2|en;en;146;Project: saving electricity at school;13. Project: saving electricity at school;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vf8ecb300|en;en;147;Project: saving electricity at school;Task. With your group prepare a full saving project for one classroom or corridor and defend it.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v3e14ce0c|en;en;148;Project: saving electricity at school;Materials: a table of measurements, a lux meter app, lamp labels, a spreadsheet;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vb8b9cc08|en;en;149;Project: saving electricity at school;"Limits: do not touch the mains or the panel; only the school electrician replaces anything; the illuminance must not fall below the standard";12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v607124d8|en;en;150;Project: saving electricity at school;Product: an audit table, a calculation, a one-page proposal and a 3-minute talk;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v25bd6d62|en;en;151;Project: saving electricity at school;Testing: at least 5 days before, 5 days after and a comparison room;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v53895c56|en;en;152;Project: saving electricity at school;Improvement: name a proposal that did not work and write what you replaced it with;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v00072456|en;en;153;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v63f8e0cb|en;en;154;Knowledge map;Interest. The Boston classrooms;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v015a2d23|en;en;155;Knowledge map;Device. LED, timer, sensor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v41de8aa9|en;en;156;Knowledge map;Phenomenon. Energy use and illuminance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v9db3d08b|en;en;157;Knowledge map;Topic. ΔW, payback time;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v75066239|en;en;158;Knowledge map;Experiment. Model classroom and audit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v6232d02e|en;en;159;Knowledge map;Career. Energy auditor, project manager;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vfbd86031|en;en;160;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd973e6df|en;en;161;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va4ce869a|en;en;162;Wrap-up;Exercise 5.7;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd8d72f25|en;en;163;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va47a0627|en;en;164;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v748d9131|en;en;165;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v182c8573|en;en;166;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v5a2af10d|en;en;167;Sources;Berkeley Lab: Boston Green Academy lighting project (PDF).;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|v2c7cc21b|en;en;168;Sources;OpenStax, University Physics 2, section 9.5, comparing the cost of lamps.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|va3d34a2b|en;en;169;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-7|vd39a143c|en;en;170;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

@@ -1,0 +1,508 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+4-6|v47a7aff2|uz;uz;1;;4.6. Laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8c1c3f47|uz;uz;2;;Bitta zanjir, ikki asbob, bitta xato ulanish. Asbobni kuydirmasdan ishni qanday bajaramiz?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdeeb8bbe|uz;uz;3;Siqilganda ulanadigan zanjir;1. Siqilganda ulanadigan zanjir;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4514dcfd|uz;uz;4;Siqilganda ulanadigan zanjir;2026-yil 29-oktyabrda AQShning Virjiniya texnologiya universiteti yumshoq materialda tok yo‘li qanday paydo bo‘lishini tushuntirdi. Material ichida suyuq metall tomchilari bor. Uni siqishganda tomchilar orasidagi qatlam yoriladi, metall yoriqqa kirib, tomchilarni bog‘laydi.;35;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v29c88279|uz;uz;5;Siqilganda ulanadigan zanjir;Tadqiqotchilar buning uchun qancha kuch kerakligini oldindan hisoblaydigan model tuzgan. Tomchi o‘lchami o‘nlab mikrometrdan millimetrgacha bo‘lgan. Bunday ishda ham birinchi asboblar siz bugun ishlatadigan asboblar: kuch o‘lchagich va tok yo‘lini tekshiradigan elektr o‘lchagich.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vfdf68285|uz;uz;6;Siqilganda ulanadigan zanjir;"Tomchilar: «o‘nlab mikrometrdan millimetrgacha» (Virjiniya Tech, 29.10.2026); 30 μm misol uchun olindi. Soch: odatiy qiymat.";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3ab872b5|uz;uz;7;Siqilganda ulanadigan zanjir;Muammoli savol. Lampochkaga beriladigan kuchlanishni 2 marta oshirsak, tok ham 2 marta ortadimi?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v583c99b4|uz;uz;8;Siqilganda ulanadigan zanjir;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v165d0525|uz;uz;9;Siqilganda ulanadigan zanjir;"sxema bo‘yicha zanjirni xatosiz yig‘asiz;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2652ba8a|uz;uz;10;Siqilganda ulanadigan zanjir;"ampermetr va voltmetrni birga ishlatasiz;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v80e26728|uz;uz;11;Siqilganda ulanadigan zanjir;o‘lchov jadvali va I–U grafigini tuzasiz.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v112c874f|uz;uz;12;Siqilganda ulanadigan zanjir;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbefb43d2|uz;uz;13;Siqilganda ulanadigan zanjir;1. Ampermetr qanday ulanadi va nega?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v82fd8df9|uz;uz;14;Siqilganda ulanadigan zanjir;Ketma-ket: hamma zaryad undan o‘tishi kerak. Qarshiligi juda kichik.;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4b2f53eb|uz;uz;15;Siqilganda ulanadigan zanjir;2. Voltmetr qanday ulanadi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v87dfacbc|uz;uz;16;Siqilganda ulanadigan zanjir;O‘lchanayotgan qismning ikki uchiga, parallel. Qarshiligi juda katta.;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd9943fef|uz;uz;17;Siqilganda ulanadigan zanjir;Nomi. Siqilganda tok yo‘li hosil qiladigan material modeli;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v36258640|uz;uz;18;Siqilganda ulanadigan zanjir;"E’lon sanasi. 2026-yil 29-oktyabr; maqola Matter jurnalida";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v60500df3|uz;uz;19;Siqilganda ulanadigan zanjir;Natija. tomchilar orasidagi qatlam yorilib, metall yo‘l hosil bo‘lishi va kerakli kuch hisoblangan;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v57cd7cd0|uz;uz;20;Siqilganda ulanadigan zanjir;"Sharoit. turli o‘lchamdagi tomchilar; to‘liq shartlar maqolada";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2fcd56d5|uz;uz;21;Siqilganda ulanadigan zanjir;Maqomi. taqrizdan o‘tgan laboratoriya tadqiqoti;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5dc73a29|uz;uz;22;Siqilganda ulanadigan zanjir;Kim aytgan. universitet va mualliflar;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0e33f458|uz;uz;23;Siqilganda ulanadigan zanjir;Manba. Virginia Tech News;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc4ed0a3f|uz;uz;24;Siqilganda ulanadigan zanjir;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vefa15e05|uz;uz;26;Kuzating va faraz qiling;"Quyidagi uch xatoni o‘qing va har birida nima bo‘lishini yozib qo‘ying: 1) ampermetr lampochkaga parallel; 2) voltmetr lampochka bilan ketma-ket; 3) batareya teskari. Laboratoriyadan keyin taxminlaringizga qayting.";27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve23f309f|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: xato ulanishlarni haqiqiy asbobda sinamang, faqat muhokama qiling.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3afcb451|uz;uz;29;Zanjirni yig‘ish tartibi;3. Zanjirni yig‘ish tartibi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc03cbc09|uz;uz;30;Zanjirni yig‘ish tartibi;Sxemani chizing va kerakli asboblarni stolga qo‘ying.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd74a3249|uz;uz;31;Zanjirni yig‘ish tartibi;Kalitni oching. Murvatni nolga keltiring.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vae1d39cf|uz;uz;32;Zanjirni yig‘ish tartibi;Avval bitta halqani yig‘ing: manba +, ampermetr, lampochka, kalit, manba −. Voltmetrni unutib turing.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc7783c1e|uz;uz;33;Zanjirni yig‘ish tartibi;Oxirida voltmetrni lampochkaning ikki uchiga ulang.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4264806a|uz;uz;34;Zanjirni yig‘ish tartibi;Qutblarni va chegarani tekshiring, o‘qituvchiga ko‘rsating.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdbf6aef8|uz;uz;35;Zanjirni yig‘ish tartibi;Kalitni yopib, murvatni sekin oshiring.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5eb30f17|uz;uz;36;Zanjirni yig‘ish tartibi;Ish tugagach, avval kalit ochiladi, keyin simlar olinadi.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v70cbe7ed|uz;uz;37;O‘lchov va xato;4. O‘lchov va xato;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v26a41572|uz;uz;38;O‘lchov va xato;Har o‘lchovda asbobning o‘z xatosi bor. Raqamli asbobda oxirgi raqam bir-ikkitaga farq qilishi mumkin: 0,205 A ni 0,205 ± 0,002 A deb yozamiz.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0238e80c|uz;uz;39;O‘lchov va xato;Nisbiy xato kichik sonlarda katta: 0,002 A xato 0,2 A da 1 foiz, 0,02 A da esa 10 foiz. Shuning uchun asbob chegarasini o‘lchanadigan songa yaqinroq tanlash foydali.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6d5e85a0|uz;uz;40;3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;5. 3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd7705d3f|uz;uz;41;3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;Murvatni 1 dan 6 V gacha oshirib, lampochkadagi kuchlanish va tokni birga yozamiz. Keyin lampochka o‘rniga rezistor qo‘yamiz.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9919a6e7|uz;uz;42;3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v41cf33ae|uz;uz;43;3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9aee3f4a|uz;uz;44;3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v421c597b|uz;uz;45;3D laboratoriya: zanjirni yig‘ish, tok kuchi va kuchlanishni o‘lchash;Haqiqiy laboratoriyada. Kerak: 0–6 V manba, 6 V 0,3 A lampochka, 20 Ω rezistor, ampermetr, voltmetr, kalit, simlar. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc5c89411|uz;uz;46;Nega lampochka chizig‘i egri?;6. Nega lampochka chizig‘i egri?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v182f85bb|uz;uz;47;Nega lampochka chizig‘i egri?;Rezistorda nuqtalar to‘g‘ri chiziqqa tushdi, lampochkada esa egrildi. Modelda U/I nisbatini kuzating.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9ab9285e|uz;uz;48;Nega lampochka chizig‘i egri?;"Ko‘k — 20 Ω li rezistor, sariq — cho‘g‘lanma lampochka (6 V; 0,3 A).";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v72b0d243|uz;uz;49;Nega lampochka chizig‘i egri?;6 V da lampochka tolasi 2500 °C atrofida qiziydi. Issiq metallda ionlar kuchliroq tebranadi va elektronlar yo‘liga ko‘proq to‘siq bo‘ladi. Shuning uchun kuchlanish 6 marta ortganda tok atigi 2,7 marta ortdi. Rezistor deyarli qizimadi va uning nisbati o‘zgarmadi. Bu farqni 4.7- va 4.9-mavzularda nomlaymiz.;39;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc8415ac5|uz;uz;50;Ikki asbobdan uchinchi kattalik;7. Ikki asbobdan uchinchi kattalik;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve9872486|uz;uz;51;Ikki asbobdan uchinchi kattalik;"A teng U I t. A — tok bajargan ish, J; U — iste’molchidagi kuchlanish, V; I — undan o‘tgan tok, A; t — vaqt, s.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdf37877d|uz;uz;52;Ikki asbobdan uchinchi kattalik;Bu yangi qonun emas: A teng q U va q teng I t ni birlashtirdik. U va I bitta qismga tegishli va vaqt davomida o‘zgarmas bo‘lsin.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v437e98f1|uz;uz;53;Ikki asbobdan uchinchi kattalik;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4ecfbed6|uz;uz;54;Ikki asbobdan uchinchi kattalik;Lampochkada 3,00 V va 0,205 A o‘lchandi. 2 minutda qancha energiya sarflandi? Xatosini ham baholang (±0,02 V, ±0,002 A).;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf2c94e69|uz;uz;55;Ikki asbobdan uchinchi kattalik;Hisob: A teng 3,00 ko‘paytirilgan 0,205 ko‘paytirilgan 120 teng 73,8 J.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v960ae238|uz;uz;56;Ikki asbobdan uchinchi kattalik;Xato: kuchlanishda 0,7%, tokda 1%. Birga ko‘pi bilan 1,7%, ya’ni ±1,2 J.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1415de7e|uz;uz;57;Ikki asbobdan uchinchi kattalik;Javob: 74 ± 1 J.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8ea3b4af|uz;uz;58;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1d9daaea|uz;uz;59;Shu fikrlar to‘g‘rimi?;1. «Zanjirni ulab bo‘lib, keyin sxema chizsa ham bo‘ladi».;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9ba0752d|uz;uz;60;Shu fikrlar to‘g‘rimi?;Sxema xatoni kalit yopilishidan oldin ko‘rsatadi. Ampermetr noto‘g‘ri ulansa, bir soniyada kuyishi mumkin. Qayta tekshiring: sxemangizda ampermetrdan o‘tadigan yagona yo‘l bormi?;23;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v09074bcb|uz;uz;61;Shu fikrlar to‘g‘rimi?;2. «Asbob ekranidagi son mutlaqo aniq».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7959b469|uz;uz;62;Shu fikrlar to‘g‘rimi?;Har asbobning xatosi bor, u pasportida yoziladi. Qayta tekshiring: ikki multimetr bitta batareyada 1,52 va 1,54 V ko‘rsatsa, qaysi biri buzuq?;18;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc3f0c22c|uz;uz;63;Shu fikrlar to‘g‘rimi?;3. «Kuchlanish 2 marta ortsa, har qanday asbobda tok ham 2 marta ortadi».;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1630eecd|uz;uz;64;Shu fikrlar to‘g‘rimi?;Bu qarshiligi o‘zgarmaydigan qism uchun to‘g‘ri. Qizigan lampochkada tok kamroq ortadi. Qayta tekshiring: 3 V da 0,205 A. 6 V da nechta o‘lchadingiz?;19;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v873473ba|uz;uz;65;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v11a998e9|uz;uz;66;Atrofimizda va texnologiyada;Elektrik. Yangi liniyada avval kuchlanish yo‘qligini tekshiradi, keyin ishlaydi.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v93fc80c7|uz;uz;67;Atrofimizda va texnologiyada;Batareya sinash uskunasi. Zavodda har elementning toki va kuchlanishi vaqt bo‘yicha yoziladi.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vadf4d5d6|uz;uz;68;Atrofimizda va texnologiyada;Aqlli rozetka. Ichida U va I ni birga o‘lchaydigan kichik mikrosxema bor, telefonda sarf ko‘rinadi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v090aab7e|uz;uz;69;Atrofimizda va texnologiyada;Yumshoq zanjirda ulanish qanday tekshiriladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7c891f30|uz;uz;70;Atrofimizda va texnologiyada;Namuna press ostiga qo‘yiladi va ikki tomoniga elektr o‘lchagich ulanadi. Kuch asta oshiriladi. Tomchilar bir-biridan ajralgan paytda tok deyarli yo‘q. Biror kuchda yo‘l ochiladi va tok birdan ortadi. Model shu kuchni tomchi kattaligi va materialning mustahkamligidan oldindan aytadi. O‘lchov va bashorat solishtiriladi: siz ham hozir xuddi shunday, avval faraz, keyin o‘lchov bilan ishlaysiz.;50;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v582767d1|uz;uz;71;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6432d12d|uz;uz;72;Atrofimizda va texnologiyada;Informatika. Jadvalni elektron jadvalga kiritib, U/I ustunini formula bilan hisoblating.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6993de69|uz;uz;73;Atrofimizda va texnologiyada;Matematika. To‘g‘ri proporsionallik grafigi koordinata boshidan o‘tishi shart. Qaysi chiziq shunday?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va0ea4ce7|uz;uz;74;Atrofimizda va texnologiyada;Mas’uliyat savoli. Guruhdosh bitta «chiqib ketgan» nuqtani jadvaldan o‘chirib, grafikni chiroyli qildi. Unga nima deysiz?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9b7f7e45|uz;uz;75;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v91a02326|uz;uz;76;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5c6aa23e|uz;uz;77;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5dca71fa|uz;uz;78;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v77165cda|uz;uz;79;O‘zingizni tekshiring;1. Zanjirni yig‘ishdan oldin nima qilinadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v476e47d4|uz;uz;80;O‘zingizni tekshiring;A) Kalit yopiladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2f7de8d2|uz;uz;81;O‘zingizni tekshiring;B) Batareya ulanadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|veb7b9f0d|uz;uz;82;O‘zingizni tekshiring;D) Lampochka yoqiladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v60fe07e5|uz;uz;83;O‘zingizni tekshiring;E) Sxema chiziladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4da137da|uz;uz;84;O‘zingizni tekshiring;To‘g‘ri javob: E. Sxema xatoni oldindan ko‘rsatadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v15c2766f|uz;uz;85;O‘zingizni tekshiring;2. Shkala 0–2 A, 20 ta bo‘lim. Bir bo‘lim qancha?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2bf10720|uz;uz;86;O‘zingizni tekshiring;A) 0,1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v417410e7|uz;uz;87;O‘zingizni tekshiring;B) 10 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5cb1b909|uz;uz;88;O‘zingizni tekshiring;D) 0,2 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va0bf800e|uz;uz;89;O‘zingizni tekshiring;E) 40 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v80db96e7|uz;uz;90;O‘zingizni tekshiring;To‘g‘ri javob: A. 2 : 20 = 0,1.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc4616594|uz;uz;91;O‘zingizni tekshiring;3. Tok ishi formulasi qaysi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v733353be|uz;uz;92;O‘zingizni tekshiring;A) A = U/(It);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v92b6b59c|uz;uz;93;O‘zingizni tekshiring;B) A = I/(Ut);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5ea6da0b|uz;uz;94;O‘zingizni tekshiring;D) A = UIt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v191d930c|uz;uz;95;O‘zingizni tekshiring;E) A = Ut/I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v73477344|uz;uz;96;O‘zingizni tekshiring;To‘g‘ri javob: D. Uchala kattalik ko‘paytiriladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va2813c0a|uz;uz;97;O‘zingizni tekshiring;4. Xatoni sezganda birinchi ish?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vef1edb4c|uz;uz;98;O‘zingizni tekshiring;A) Sim almashtirish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd4929145|uz;uz;99;O‘zingizni tekshiring;B) Batareya qo‘shish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve9742c16|uz;uz;100;O‘zingizni tekshiring;D) Asbobni silkitish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4b368576|uz;uz;101;O‘zingizni tekshiring;E) Kalitni ochish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v21cca9a5|uz;uz;102;O‘zingizni tekshiring;To‘g‘ri javob: E. Avval tok uziladi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6da3230d|uz;uz;103;O‘zingizni tekshiring;5. 3 V, 0,1 A, 50 s. Tok ishi qancha?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf6e3ca77|uz;uz;104;O‘zingizni tekshiring;A) 150 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v53fc325f|uz;uz;105;O‘zingizni tekshiring;B) 15 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3d999cf9|uz;uz;106;O‘zingizni tekshiring;D) 1,5 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va9e409f3|uz;uz;107;O‘zingizni tekshiring;E) 0,3 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v017bceab|uz;uz;108;O‘zingizni tekshiring;To‘g‘ri javob: B. 3 · 0,1 · 50 = 15.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vae2fa2f2|uz;uz;109;O‘zingizni tekshiring;6. Notanish kuchlanishni o‘lchash qaysi chegaradan boshlanadi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8a321325|uz;uz;110;O‘zingizni tekshiring;A) Eng kichigidan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0ecdc47a|uz;uz;111;O‘zingizni tekshiring;B) Tok chegarasidan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v23327554|uz;uz;112;O‘zingizni tekshiring;D) Eng kattasidan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0ca71ac7|uz;uz;113;O‘zingizni tekshiring;E) Farqi yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4bcbdb34|uz;uz;114;O‘zingizni tekshiring;To‘g‘ri javob: D. Asbob zo‘riqmaydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbc27b059|uz;uz;115;O‘zingizni tekshiring;7. Bir xil asbobda qaysi o‘lchovning nisbiy xatosi katta?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vba413da7|uz;uz;116;O‘zingizni tekshiring;A) Kichik qiymatniki;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd2f54661|uz;uz;117;O‘zingizni tekshiring;B) Katta qiymatniki;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8f069a3f|uz;uz;118;O‘zingizni tekshiring;D) Hammasi teng;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdaf2eaba|uz;uz;119;O‘zingizni tekshiring;E) Xato doim nol;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5faaf946|uz;uz;120;O‘zingizni tekshiring;To‘g‘ri javob: A. Xato kichik songa bo‘linadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vac8e16c5|uz;uz;121;O‘zingizni tekshiring;8. Bitta nuqta grafikdan chiqib ketdi. Nima qilasiz?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v32feb527|uz;uz;122;O‘zingizni tekshiring;A) Yashirib qo‘yaman;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v75265a6c|uz;uz;123;O‘zingizni tekshiring;B) Grafikni tashlayman;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2a2c6b0d|uz;uz;124;O‘zingizni tekshiring;D) Boshqa nuqtalarni o‘zgartiraman;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6413ec0c|uz;uz;125;O‘zingizni tekshiring;E) Qayta o‘lchayman;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v76b5f7dd|uz;uz;126;O‘zingizni tekshiring;To‘g‘ri javob: E. Halol natija muhim.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v65be672b|uz;uz;127;O‘zingizni tekshiring;9. Voltmetr lampochkaga ketma-ket ulanib qoldi. Belgisi nima?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v21abb46d|uz;uz;128;O‘zingizni tekshiring;A) Lampochka kuyadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vb0d7dfde|uz;uz;129;O‘zingizni tekshiring;B) Lampochka yonmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v57226b3b|uz;uz;130;O‘zingizni tekshiring;D) Batareya qiziydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v083c03fa|uz;uz;131;O‘zingizni tekshiring;E) Tok juda katta;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ved568276|uz;uz;132;O‘zingizni tekshiring;To‘g‘ri javob: B. Voltmetr qarshiligi juda katta.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v919157c9|uz;uz;133;O‘zingizni tekshiring;"10. Uch o‘lchov: 2,0; 2,2; 2,4 V. O‘rtachasi?";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd466bf3b|uz;uz;134;O‘zingizni tekshiring;A) 6,6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v355db47b|uz;uz;135;O‘zingizni tekshiring;B) 2,4 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3379b941|uz;uz;136;O‘zingizni tekshiring;D) 2,2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v48ef8113|uz;uz;137;O‘zingizni tekshiring;E) 2,0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf8294b2f|uz;uz;138;O‘zingizni tekshiring;To‘g‘ri javob: D. 6,6 : 3 = 2,2.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v714a2408|uz;uz;139;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf26a7f2b|uz;uz;140;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va1c4e89e|uz;uz;141;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v354dc9af|uz;uz;142;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6802cb46|uz;uz;143;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbc142b42|uz;uz;144;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6cbf709a|uz;uz;145;Loyiha: yig‘ish yo‘riqnomasi;13. Loyiha: yig‘ish yo‘riqnomasi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf0686347|uz;uz;146;Loyiha: yig‘ish yo‘riqnomasi;Vazifa. 7-sinf o‘quvchisi yordamsiz bajara oladigan bir betli rasmli yo‘riqnoma tuzing: zanjirni yig‘ish va U, I ni o‘lchash.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf834b918|uz;uz;147;Loyiha: yig‘ish yo‘riqnomasi;Material: qog‘oz yoki taqdimot dasturi, sinfdagi asboblar rasmi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7a00cbf3|uz;uz;148;Loyiha: yig‘ish yo‘riqnomasi;"Cheklov: ko‘pi bilan 8 qadam; har qadamda bitta amal; xavfsizlik birinchi o‘rinda; 6 V dan oshmaydi";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1c8b83fe|uz;uz;149;Loyiha: yig‘ish yo‘riqnomasi;Mahsulot: bir betli varaqa;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v990a7422|uz;uz;150;Loyiha: yig‘ish yo‘riqnomasi;Sinash: bitta o‘quvchiga berib, qayerda to‘xtaganini yozing, yordam bermang;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd64f0da8|uz;uz;151;Loyiha: yig‘ish yo‘riqnomasi;Takomillashtirish: to‘xtagan qadamni qayta yozib, ikkinchi o‘quvchida sinang;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v00072456|uz;uz;152;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd127adf3|uz;uz;153;Bilimlar xaritasi;Qiziqish. Siqilganda ulanadigan material;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf42d2343|uz;uz;154;Bilimlar xaritasi;Qurilma. Multimetr;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v904f4960|uz;uz;155;Bilimlar xaritasi;Hodisa. Zanjirda U va I;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v96b45226|uz;uz;156;Bilimlar xaritasi;Mavzu. A = UIt, o‘lchash xatosi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va4d37938|uz;uz;157;Bilimlar xaritasi;Tajriba. Lampochka va rezistor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|veebd6ca6|uz;uz;158;Bilimlar xaritasi;Kasb. Laborant, sinov muhandisi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vfbd86031|uz;uz;159;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd973e6df|uz;uz;160;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3e978b30|uz;uz;161;Yakun;4.6-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd8d72f25|uz;uz;162;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va47a0627|uz;uz;163;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v748d9131|uz;uz;164;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v182c8573|uz;uz;165;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vaf835aef|uz;uz;166;Manbalar;Virginia Tech News: suyuq metall tomchilaridan elektr ulanish, 2026-yil 29-oktyabr, DOI 10.1016/j.matt.2026.103089.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va09f0b4b|uz;uz;167;Manbalar;PhET: o‘zgarmas tok zanjirlari varaqasi.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va8614d3b|uz;uz;168;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd39a143c|uz;uz;169;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v47a7aff2|ru;ru;1;;4.6. Лабораторная работа: сборка цепи, измерение силы тока и напряжения;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8c1c3f47|ru;ru;2;;Одна цепь, два прибора, одно неверное включение. Как выполнить работу и не сжечь прибор?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdeeb8bbe|ru;ru;3;Цепь, которая замыкается при сжатии;1. Цепь, которая замыкается при сжатии;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4514dcfd|ru;ru;4;Цепь, которая замыкается при сжатии;29 октября 2026 года Политехнический университет Виргинии в США объяснил, как в мягком материале возникает путь для тока. В материале находятся капли жидкого металла. При сжатии слой между каплями трескается, металл затекает в трещину и связывает капли.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v29c88279|ru;ru;5;Цепь, которая замыкается при сжатии;Исследователи создали модель, которая заранее рассчитывает нужную силу. Размер капель был от десятков микрометров до миллиметра. И в такой работе первые приборы те же, что у вас сегодня: силомер и электрический измеритель, проверяющий путь тока.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vfdf68285|ru;ru;6;Цепь, которая замыкается при сжатии;"Капли: «от десятков микрометров до миллиметра» (Virginia Tech, 29.10.2026); 30 мкм взято для примера. Волос: обычное значение.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3ab872b5|ru;ru;7;Цепь, которая замыкается при сжатии;Проблемный вопрос. Если увеличить напряжение на лампочке в 2 раза, вырастет ли ток тоже в 2 раза?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v583c99b4|ru;ru;8;Цепь, которая замыкается при сжатии;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v165d0525|ru;ru;9;Цепь, которая замыкается при сжатии;"соберёте цепь по схеме без ошибок;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2652ba8a|ru;ru;10;Цепь, которая замыкается при сжатии;"будете работать с амперметром и вольтметром вместе;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v80e26728|ru;ru;11;Цепь, которая замыкается при сжатии;составите таблицу измерений и график I–U.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v112c874f|ru;ru;12;Цепь, которая замыкается при сжатии;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbefb43d2|ru;ru;13;Цепь, которая замыкается при сжатии;1. Как включают амперметр и почему?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v82fd8df9|ru;ru;14;Цепь, которая замыкается при сжатии;Последовательно: через него должен пройти весь заряд. Его сопротивление очень мало.;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4b2f53eb|ru;ru;15;Цепь, которая замыкается при сжатии;2. Как включают вольтметр?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v87dfacbc|ru;ru;16;Цепь, которая замыкается при сжатии;К двум концам измеряемой части, параллельно. Его сопротивление очень велико.;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd9943fef|ru;ru;17;Цепь, которая замыкается при сжатии;Название. Модель материала, в котором путь для тока возникает при сжатии;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v36258640|ru;ru;18;Цепь, которая замыкается при сжатии;"Дата сообщения. 29 октября 2026 года; статья в журнале Matter";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v60500df3|ru;ru;19;Цепь, которая замыкается при сжатии;Результат. рассчитано, как трескается слой между каплями, как возникает металлический путь и какая нужна сила;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v57cd7cd0|ru;ru;20;Цепь, которая замыкается при сжатии;"Условия. капли разных размеров; полные условия в статье";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2fcd56d5|ru;ru;21;Цепь, которая замыкается при сжатии;Статус. рецензированное лабораторное исследование;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5dc73a29|ru;ru;22;Цепь, которая замыкается при сжатии;Кто сообщил. университет и авторы;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0e33f458|ru;ru;23;Цепь, которая замыкается при сжатии;Источник. Virginia Tech News;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc4ed0a3f|ru;ru;24;Цепь, которая замыкается при сжатии;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vefa15e05|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;"Прочтите три ошибки и запишите, к чему приведёт каждая: 1) амперметр параллельно лампочке; 2) вольтметр последовательно с лампочкой; 3) батарея наоборот. После лаборатории вернитесь к своим предположениям.";18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve23f309f|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: не проверяйте ошибочные включения на настоящих приборах, только обсудите.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3afcb451|ru;ru;29;Порядок сборки цепи;3. Порядок сборки цепи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc03cbc09|ru;ru;30;Порядок сборки цепи;Начертите схему и положите на стол нужные приборы.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd74a3249|ru;ru;31;Порядок сборки цепи;Разомкните ключ. Поставьте регулятор на ноль.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vae1d39cf|ru;ru;32;Порядок сборки цепи;Сначала соберите одно кольцо: + источника, амперметр, лампочка, ключ, − источника. О вольтметре пока забудьте.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc7783c1e|ru;ru;33;Порядок сборки цепи;В конце подключите вольтметр к двум концам лампочки.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4264806a|ru;ru;34;Порядок сборки цепи;Проверьте полюса и предел измерения, покажите учителю.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdbf6aef8|ru;ru;35;Порядок сборки цепи;Замкните ключ и медленно увеличивайте напряжение.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5eb30f17|ru;ru;36;Порядок сборки цепи;После работы сначала размыкают ключ, затем снимают провода.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v70cbe7ed|ru;ru;37;Измерение и погрешность;4. Измерение и погрешность;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v26a41572|ru;ru;38;Измерение и погрешность;У каждого измерения есть погрешность прибора. На цифровом приборе последняя цифра может отличаться на одну-две единицы: 0,205 А запишем как 0,205 ± 0,002 А.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0238e80c|ru;ru;39;Измерение и погрешность;Для малых чисел относительная погрешность велика: 0,002 А при 0,2 А это 1 процент, а при 0,02 А уже 10 процентов. Поэтому предел прибора лучше выбирать ближе к измеряемой величине.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6d5e85a0|ru;ru;40;3D-лаборатория: сборка цепи, измерение силы тока и напряжения;5. 3D-лаборатория: сборка цепи, измерение силы тока и напряжения;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd7705d3f|ru;ru;41;3D-лаборатория: сборка цепи, измерение силы тока и напряжения;Увеличиваем напряжение от 1 до 6 В и записываем вместе напряжение и ток лампочки. Затем вместо лампочки ставим резистор.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9919a6e7|ru;ru;42;3D-лаборатория: сборка цепи, измерение силы тока и напряжения;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v41cf33ae|ru;ru;43;3D-лаборатория: сборка цепи, измерение силы тока и напряжения;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9aee3f4a|ru;ru;44;3D-лаборатория: сборка цепи, измерение силы тока и напряжения;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v421c597b|ru;ru;45;3D-лаборатория: сборка цепи, измерение силы тока и напряжения;В настоящей лаборатории. Нужны: источник 0–6 В, лампочка 6 В 0,3 А, резистор 20 Ом, амперметр, вольтметр, ключ, провода. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc5c89411|ru;ru;46;Почему линия лампочки кривая?;6. Почему линия лампочки кривая?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v182f85bb|ru;ru;47;Почему линия лампочки кривая?;У резистора точки легли на прямую, а у лампочки линия изогнулась. Следите в модели за отношением U/I.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9ab9285e|ru;ru;48;Почему линия лампочки кривая?;"Синяя — резистор 20 Ом, жёлтая — лампочка накаливания (6 В; 0,3 А).";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v72b0d243|ru;ru;49;Почему линия лампочки кривая?;При 6 В нить нагревается примерно до 2500 °C. В горячем металле ионы колеблются сильнее и больше мешают электронам. Поэтому напряжение выросло в 6 раз, а ток лишь в 2,7 раза. Резистор почти не нагрелся, и его отношение не изменилось. Названия этому дадим в темах 4.7 и 4.9.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc8415ac5|ru;ru;50;Третья величина по двум приборам;7. Третья величина по двум приборам;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve9872486|ru;ru;51;Третья величина по двум приборам;"A равно U I t. A — работа тока, Дж; U — напряжение на потребителе, В; I — ток через него, А; t — время, с.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdf37877d|ru;ru;52;Третья величина по двум приборам;Это не новый закон: мы объединили A равно q U и q равно I t . U и I должны относиться к одной части и не меняться со временем.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v437e98f1|ru;ru;53;Третья величина по двум приборам;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4ecfbed6|ru;ru;54;Третья величина по двум приборам;На лампочке измерили 3,00 В и 0,205 А. Сколько энергии израсходовано за 2 минуты? Оцените и погрешность (±0,02 В, ±0,002 А).;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf2c94e69|ru;ru;55;Третья величина по двум приборам;Расчёт: A равно 3,00 умножить на 0,205 умножить на 120 равно 73,8 Дж.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v960ae238|ru;ru;56;Третья величина по двум приборам;Погрешность: напряжение 0,7%, ток 1%. Вместе не больше 1,7%, то есть ±1,2 Дж.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1415de7e|ru;ru;57;Третья величина по двум приборам;Ответ: 74 ± 1 Дж.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8ea3b4af|ru;ru;58;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1d9daaea|ru;ru;59;Верны ли эти утверждения?;1. «Схему можно начертить и после сборки цепи».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9ba0752d|ru;ru;60;Верны ли эти утверждения?;Схема показывает ошибку до замыкания ключа. Неверно включённый амперметр может сгореть за секунду. Проверьте снова: есть ли на вашей схеме единственный путь через амперметр?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v09074bcb|ru;ru;61;Верны ли эти утверждения?;2. «Число на экране прибора абсолютно точное».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7959b469|ru;ru;62;Верны ли эти утверждения?;У любого прибора есть погрешность, она указана в паспорте. Проверьте снова: два мультиметра на одной батарейке показали 1,52 и 1,54 В. Какой сломан?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc3f0c22c|ru;ru;63;Верны ли эти утверждения?;3. «Если напряжение вырастет в 2 раза, то и ток в любом приборе вырастет в 2 раза».;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1630eecd|ru;ru;64;Верны ли эти утверждения?;Это верно для участка с постоянным сопротивлением. В нагретой лампочке ток растёт меньше. Проверьте снова: при 3 В 0,205 А. Сколько вы измерили при 6 В?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v873473ba|ru;ru;65;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v11a998e9|ru;ru;66;Вокруг нас и в технике;Электрик. На новой линии сначала проверяет, что напряжения нет, и лишь потом работает.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v93fc80c7|ru;ru;67;Вокруг нас и в технике;Стенд для батарей. На заводе ток и напряжение каждого элемента записывают во времени.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vadf4d5d6|ru;ru;68;Вокруг нас и в технике;Умная розетка. Внутри микросхема измеряет U и I вместе, а расход видно в телефоне.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v090aab7e|ru;ru;69;Вокруг нас и в технике;Как проверяют соединение в мягкой цепи?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7c891f30|ru;ru;70;Вокруг нас и в технике;Образец кладут под пресс и подключают к его сторонам электрический измеритель. Силу медленно увеличивают. Пока капли разделены, тока почти нет. При некоторой силе путь открывается, и ток резко растёт. Модель предсказывает эту силу по размеру капель и прочности материала. Измерение сравнивают с предсказанием: так же сейчас работаете и вы, сначала гипотеза, потом измерение.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v582767d1|ru;ru;71;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6432d12d|ru;ru;72;Вокруг нас и в технике;Информатика. Введите таблицу в электронную и посчитайте столбец U/I формулой.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6993de69|ru;ru;73;Вокруг нас и в технике;Математика. График прямой пропорциональности обязан проходить через начало координат. Какая линия такая?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va0ea4ce7|ru;ru;74;Вокруг нас и в технике;Вопрос об ответственности. Одногруппник стёр из таблицы одну «выскочившую» точку, чтобы график был красивым. Что вы ему скажете?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9b7f7e45|ru;ru;75;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v91a02326|ru;ru;76;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5c6aa23e|ru;ru;77;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5dca71fa|ru;ru;78;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v77165cda|ru;ru;79;Проверьте себя;1. Что делают до сборки цепи?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v476e47d4|ru;ru;80;Проверьте себя;A) Замыкают ключ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2f7de8d2|ru;ru;81;Проверьте себя;B) Подключают батарею;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|veb7b9f0d|ru;ru;82;Проверьте себя;D) Включают лампочку;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v60fe07e5|ru;ru;83;Проверьте себя;E) Чертят схему;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4da137da|ru;ru;84;Проверьте себя;Верный ответ: E. Схема заранее показывает ошибку.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v15c2766f|ru;ru;85;Проверьте себя;2. Шкала 0–2 А, 20 делений. Какова цена деления?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2bf10720|ru;ru;86;Проверьте себя;A) 0,1 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v417410e7|ru;ru;87;Проверьте себя;B) 10 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5cb1b909|ru;ru;88;Проверьте себя;D) 0,2 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va0bf800e|ru;ru;89;Проверьте себя;E) 40 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v80db96e7|ru;ru;90;Проверьте себя;Верный ответ: A. 2 : 20 = 0,1.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc4616594|ru;ru;91;Проверьте себя;3. Какая формула верна для работы тока?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v733353be|ru;ru;92;Проверьте себя;A) A = U/(It);1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v92b6b59c|ru;ru;93;Проверьте себя;B) A = I/(Ut);1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5ea6da0b|ru;ru;94;Проверьте себя;D) A = UIt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v191d930c|ru;ru;95;Проверьте себя;E) A = Ut/I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v73477344|ru;ru;96;Проверьте себя;Верный ответ: D. Все три величины перемножают.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va2813c0a|ru;ru;97;Проверьте себя;4. Первое действие при ошибке?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vef1edb4c|ru;ru;98;Проверьте себя;A) Сменить провод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd4929145|ru;ru;99;Проверьте себя;B) Добавить батарею;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve9742c16|ru;ru;100;Проверьте себя;D) Потрясти прибор;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4b368576|ru;ru;101;Проверьте себя;E) Разомкнуть ключ;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v21cca9a5|ru;ru;102;Проверьте себя;Верный ответ: E. Сначала отключают ток.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6da3230d|ru;ru;103;Проверьте себя;5. 3 В, 0,1 А, 50 с. Какова работа тока?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf6e3ca77|ru;ru;104;Проверьте себя;A) 150 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v53fc325f|ru;ru;105;Проверьте себя;B) 15 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3d999cf9|ru;ru;106;Проверьте себя;D) 1,5 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va9e409f3|ru;ru;107;Проверьте себя;E) 0,3 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v017bceab|ru;ru;108;Проверьте себя;Верный ответ: B. 3 · 0,1 · 50 = 15.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vae2fa2f2|ru;ru;109;Проверьте себя;6. С какого предела начинают измерять неизвестное напряжение?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8a321325|ru;ru;110;Проверьте себя;A) С самого малого;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0ecdc47a|ru;ru;111;Проверьте себя;B) С предела тока;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v23327554|ru;ru;112;Проверьте себя;D) С самого большого;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0ca71ac7|ru;ru;113;Проверьте себя;E) Разницы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4bcbdb34|ru;ru;114;Проверьте себя;Верный ответ: D. Прибор не перегрузится.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbc27b059|ru;ru;115;Проверьте себя;7. У какого измерения одним прибором больше относительная погрешность?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vba413da7|ru;ru;116;Проверьте себя;A) У малого значения;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd2f54661|ru;ru;117;Проверьте себя;B) У большого значения;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8f069a3f|ru;ru;118;Проверьте себя;D) У всех одинаково;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdaf2eaba|ru;ru;119;Проверьте себя;E) Погрешность всегда нулевая;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5faaf946|ru;ru;120;Проверьте себя;Верный ответ: A. Погрешность делят на малое число.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vac8e16c5|ru;ru;121;Проверьте себя;8. Одна точка выбилась из графика. Что делать?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v32feb527|ru;ru;122;Проверьте себя;A) Скрою её;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v75265a6c|ru;ru;123;Проверьте себя;B) Выброшу график;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2a2c6b0d|ru;ru;124;Проверьте себя;D) Изменю другие точки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6413ec0c|ru;ru;125;Проверьте себя;E) Измерю заново;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v76b5f7dd|ru;ru;126;Проверьте себя;Верный ответ: E. Важен честный результат.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v65be672b|ru;ru;127;Проверьте себя;9. Вольтметр включили последовательно с лампочкой. Как это заметно?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v21abb46d|ru;ru;128;Проверьте себя;A) Лампочка перегорает;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vb0d7dfde|ru;ru;129;Проверьте себя;B) Лампочка не горит;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v57226b3b|ru;ru;130;Проверьте себя;D) Батарея греется;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v083c03fa|ru;ru;131;Проверьте себя;E) Ток очень велик;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ved568276|ru;ru;132;Проверьте себя;Верный ответ: B. Сопротивление вольтметра очень велико.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v919157c9|ru;ru;133;Проверьте себя;"10. Три измерения: 2,0; 2,2; 2,4 В. Каково среднее?";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd466bf3b|ru;ru;134;Проверьте себя;A) 6,6 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v355db47b|ru;ru;135;Проверьте себя;B) 2,4 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3379b941|ru;ru;136;Проверьте себя;D) 2,2 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v48ef8113|ru;ru;137;Проверьте себя;E) 2,0 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf8294b2f|ru;ru;138;Проверьте себя;Верный ответ: D. 6,6 : 3 = 2,2.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v714a2408|ru;ru;139;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf26a7f2b|ru;ru;140;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va1c4e89e|ru;ru;141;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v354dc9af|ru;ru;142;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6802cb46|ru;ru;143;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbc142b42|ru;ru;144;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6cbf709a|ru;ru;145;Проект: инструкция по сборке;13. Проект: инструкция по сборке;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf0686347|ru;ru;146;Проект: инструкция по сборке;Задача. Составьте инструкцию с рисунками на одну страницу, по которой семиклассник сам соберёт цепь и измерит U и I.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf834b918|ru;ru;147;Проект: инструкция по сборке;Материалы: бумага или программа презентаций, фото приборов класса;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7a00cbf3|ru;ru;148;Проект: инструкция по сборке;"Ограничения: не больше 8 шагов; в каждом шаге одно действие; безопасность на первом месте; не выше 6 В";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1c8b83fe|ru;ru;149;Проект: инструкция по сборке;Результат: лист на одну страницу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v990a7422|ru;ru;150;Проект: инструкция по сборке;Испытание: дайте её одному ученику и запишите, где он остановился, не помогая;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd64f0da8|ru;ru;151;Проект: инструкция по сборке;Улучшение: перепишите этот шаг и проверьте на другом ученике;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v00072456|ru;ru;152;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd127adf3|ru;ru;153;Карта знаний;Интерес. Материал, проводящий при сжатии;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf42d2343|ru;ru;154;Карта знаний;Устройство. Мультиметр;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v904f4960|ru;ru;155;Карта знаний;Явление. U и I в цепи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v96b45226|ru;ru;156;Карта знаний;Тема. A = UIt, погрешность измерения;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va4d37938|ru;ru;157;Карта знаний;Опыт. Лампочка и резистор;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|veebd6ca6|ru;ru;158;Карта знаний;Профессия. Лаборант, инженер-испытатель;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vfbd86031|ru;ru;159;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd973e6df|ru;ru;160;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3e978b30|ru;ru;161;Итог;Упражнение 4.6;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd8d72f25|ru;ru;162;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va47a0627|ru;ru;163;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v748d9131|ru;ru;164;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v182c8573|ru;ru;165;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vaf835aef|ru;ru;166;Источники;Virginia Tech News: электрический контакт из капель жидкого металла, 29 октября 2026 года, DOI 10.1016/j.matt.2026.103089.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va09f0b4b|ru;ru;167;Источники;PhET: лист по цепям постоянного тока.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va8614d3b|ru;ru;168;Источники;OpenStax, University Physics 2, раздел 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd39a143c|ru;ru;169;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v47a7aff2|en;en;1;;4.6. Laboratory: building a circuit, measuring current and voltage;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8c1c3f47|en;en;2;;One circuit, two meters, one wrong connection. How do we do the work without burning a meter?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdeeb8bbe|en;en;3;A circuit that connects when squeezed;1. A circuit that connects when squeezed;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4514dcfd|en;en;4;A circuit that connects when squeezed;On 29 October 2026 Virginia Tech in the USA explained how a path for current forms in a soft material. The material holds drops of liquid metal. When it is squeezed, the layer between the drops cracks, and metal flows into the crack and joins them.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v29c88279|en;en;5;A circuit that connects when squeezed;The researchers built a model that predicts how much force is needed. The drops ranged from tens of micrometres to a millimetre. Even in such work the first instruments are the ones you use today: a force meter and an electric meter that checks the current's path.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vfdf68285|en;en;6;A circuit that connects when squeezed;"Drops: “tens of micrometres to a millimetre” (Virginia Tech, 29.10.2026); 30 μm is taken as an example. Hair: a typical value.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3ab872b5|en;en;7;A circuit that connects when squeezed;The big question. If the voltage across a bulb is doubled, does the current also grow 2 times?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v583c99b4|en;en;8;A circuit that connects when squeezed;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v165d0525|en;en;9;A circuit that connects when squeezed;"build a circuit from a diagram without mistakes;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2652ba8a|en;en;10;A circuit that connects when squeezed;"use an ammeter and a voltmeter together;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v80e26728|en;en;11;A circuit that connects when squeezed;make a table of measurements and an I–U graph.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v112c874f|en;en;12;A circuit that connects when squeezed;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbefb43d2|en;en;13;A circuit that connects when squeezed;1. How is an ammeter connected, and why?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v82fd8df9|en;en;14;A circuit that connects when squeezed;In series: all the charge must pass through it. Its resistance is very small.;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4b2f53eb|en;en;15;A circuit that connects when squeezed;2. How is a voltmeter connected?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v87dfacbc|en;en;16;A circuit that connects when squeezed;Across the two ends of the part measured, in parallel. Its resistance is very large.;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd9943fef|en;en;17;A circuit that connects when squeezed;Name. A model of a material that forms a current path when squeezed;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v36258640|en;en;18;A circuit that connects when squeezed;"Date announced. 29 October 2026; paper in the journal Matter";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v60500df3|en;en;19;A circuit that connects when squeezed;Result. it calculates how the layer between drops cracks, how a metal path forms and what force is needed;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v57cd7cd0|en;en;20;A circuit that connects when squeezed;"Conditions. drops of different sizes; full conditions are in the paper";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2fcd56d5|en;en;21;A circuit that connects when squeezed;Status. a peer-reviewed laboratory study;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5dc73a29|en;en;22;A circuit that connects when squeezed;Source of the claim. the university and the authors;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0e33f458|en;en;23;A circuit that connects when squeezed;Source. Virginia Tech News;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc4ed0a3f|en;en;24;A circuit that connects when squeezed;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vefa15e05|en;en;26;Observe and make a hypothesis;"Read these three mistakes and write what each would cause: 1) an ammeter in parallel with the bulb; 2) a voltmeter in series with the bulb; 3) the battery reversed. Come back to your guesses after the laboratory.";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve23f309f|en;en;27;Observe and make a hypothesis;"Safety: do not try wrong connections on real meters; only discuss them.";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3afcb451|en;en;29;How to build the circuit;3. How to build the circuit;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc03cbc09|en;en;30;How to build the circuit;Draw the diagram and put the instruments on the table.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd74a3249|en;en;31;How to build the circuit;Open the switch. Turn the knob to zero.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vae1d39cf|en;en;32;How to build the circuit;First build one loop: source +, ammeter, bulb, switch, source −. Forget the voltmeter for now.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc7783c1e|en;en;33;How to build the circuit;Last, connect the voltmeter across the bulb.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4264806a|en;en;34;How to build the circuit;Check the poles and the range, and show the teacher.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdbf6aef8|en;en;35;How to build the circuit;Close the switch and turn the knob up slowly.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5eb30f17|en;en;36;How to build the circuit;When finished, first open the switch, then take off the wires.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v70cbe7ed|en;en;37;Measurement and error;4. Measurement and error;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v26a41572|en;en;38;Measurement and error;Every measurement has the meter's own error. On a digital meter the last digit may be off by one or two: we write 0.205 A as 0.205 ± 0.002 A.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0238e80c|en;en;39;Measurement and error;The relative error is large for small numbers: 0.002 A is 1 per cent of 0.2 A but 10 per cent of 0.02 A. So it helps to choose a range close to the value measured.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6d5e85a0|en;en;40;3D laboratory: building a circuit, measuring current and voltage;5. 3D laboratory: building a circuit, measuring current and voltage;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd7705d3f|en;en;41;3D laboratory: building a circuit, measuring current and voltage;We raise the voltage from 1 to 6 V and write down the bulb's voltage and current together. Then we put a resistor in place of the bulb.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9919a6e7|en;en;42;3D laboratory: building a circuit, measuring current and voltage;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v41cf33ae|en;en;43;3D laboratory: building a circuit, measuring current and voltage;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9aee3f4a|en;en;44;3D laboratory: building a circuit, measuring current and voltage;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v421c597b|en;en;45;3D laboratory: building a circuit, measuring current and voltage;In a real laboratory. You need: a 0–6 V source, a 6 V 0.3 A bulb, a 20 Ω resistor, an ammeter, a voltmeter, a switch, wires. An action allowed in a virtual experiment is not necessarily safe in reality.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc5c89411|en;en;46;Why is the bulb's line curved?;6. Why is the bulb's line curved?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v182f85bb|en;en;47;Why is the bulb's line curved?;The resistor's points lie on a straight line, but the bulb's line bends. Watch the ratio U/I in the model.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9ab9285e|en;en;48;Why is the bulb's line curved?;"Blue is a 20 Ω resistor, yellow a filament bulb (6 V; 0.3 A).";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v72b0d243|en;en;49;Why is the bulb's line curved?;At 6 V the filament heats to about 2500 °C. In a hot metal the ions vibrate more and get in the electrons' way. So while the voltage grew 6 times, the current grew only 2.7 times. The resistor hardly warmed up and its ratio did not change. We name this difference in topics 4.7 and 4.9.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc8415ac5|en;en;50;A third quantity from two meters;7. A third quantity from two meters;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve9872486|en;en;51;A third quantity from two meters;"A equals U I t. A — work done by the current, J; U — voltage across the load, V; I — current through it, A; t — time, s.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdf37877d|en;en;52;A third quantity from two meters;This is not a new law: we joined A equals q U and q equals I t . U and I must belong to the same part and stay constant in time.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v437e98f1|en;en;53;A third quantity from two meters;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4ecfbed6|en;en;54;A third quantity from two meters;A bulb had 3.00 V and 0.205 A. How much energy was used in 2 minutes? Estimate the error too (±0.02 V, ±0.002 A).;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf2c94e69|en;en;55;A third quantity from two meters;Calculation: A equals 3.00 times 0.205 times 120 equals 73.8 J.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v960ae238|en;en;56;A third quantity from two meters;Error: 0.7% in the voltage and 1% in the current. Together at most 1.7%, that is, ±1.2 J.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1415de7e|en;en;57;A third quantity from two meters;Answer: 74 ± 1 J.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8ea3b4af|en;en;58;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1d9daaea|en;en;59;Are these ideas right?;1. “You may draw the diagram after building the circuit”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9ba0752d|en;en;60;Are these ideas right?;A diagram shows a mistake before the switch is closed. A wrongly connected ammeter can burn out in a second. Check again: is there a single path through the ammeter in your diagram?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v09074bcb|en;en;61;Are these ideas right?;2. “The number on a meter's screen is perfectly exact”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7959b469|en;en;62;Are these ideas right?;Every meter has an error, given in its manual. Check again: two multimeters show 1.52 V and 1.54 V on the same cell. Which one is broken?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc3f0c22c|en;en;63;Are these ideas right?;3. “If the voltage doubles, the current doubles in any device”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1630eecd|en;en;64;Are these ideas right?;This is true for a part with a constant resistance. In a hot bulb the current grows less. Check again: 0.205 A at 3 V. How much did you measure at 6 V?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v873473ba|en;en;65;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v11a998e9|en;en;66;Around us and in technology;Electrician. On a new line they first check that there is no voltage and only then work.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v93fc80c7|en;en;67;Around us and in technology;Battery tester. In a factory the current and voltage of every cell are recorded over time.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vadf4d5d6|en;en;68;Around us and in technology;Smart plug. A small chip inside measures U and I together, and the use shows on your phone.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v090aab7e|en;en;69;Around us and in technology;How is a connection tested in a soft circuit?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7c891f30|en;en;70;Around us and in technology;The sample goes under a press with an electric meter joined to its two sides. The force is raised slowly. While the drops are apart there is almost no current. At some force the path opens and the current jumps. The model predicts this force from the size of the drops and the strength of the material. The measurement is compared with the prediction, just as you work now: first a hypothesis, then a measurement.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v582767d1|en;en;71;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6432d12d|en;en;72;Around us and in technology;Computing. Enter the table in a spreadsheet and compute the U/I column with a formula.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6993de69|en;en;73;Around us and in technology;Mathematics. A graph of direct proportion must pass through the origin. Which line does?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va0ea4ce7|en;en;74;Around us and in technology;A question of responsibility. A group mate deleted one “odd” point from the table to make the graph look nice. What do you tell them?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v9b7f7e45|en;en;75;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v91a02326|en;en;76;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5c6aa23e|en;en;77;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5dca71fa|en;en;78;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v77165cda|en;en;79;Check yourself;1. What is done before building a circuit?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v476e47d4|en;en;80;Check yourself;A) The switch is closed;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2f7de8d2|en;en;81;Check yourself;B) The battery is connected;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|veb7b9f0d|en;en;82;Check yourself;D) The bulb is switched on;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v60fe07e5|en;en;83;Check yourself;E) A diagram is drawn;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4da137da|en;en;84;Check yourself;Correct answer: E. A diagram shows a mistake beforehand.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v15c2766f|en;en;85;Check yourself;2. A scale is 0–2 A with 20 divisions. What is one division worth?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2bf10720|en;en;86;Check yourself;A) 0.1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v417410e7|en;en;87;Check yourself;B) 10 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5cb1b909|en;en;88;Check yourself;D) 0.2 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va0bf800e|en;en;89;Check yourself;E) 40 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v80db96e7|en;en;90;Check yourself;Correct answer: A. 2 : 20 = 0.1.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vc4616594|en;en;91;Check yourself;3. Which formula gives the work of a current?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v733353be|en;en;92;Check yourself;A) A = U/(It);1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v92b6b59c|en;en;93;Check yourself;B) A = I/(Ut);1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5ea6da0b|en;en;94;Check yourself;D) A = UIt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v191d930c|en;en;95;Check yourself;E) A = Ut/I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v73477344|en;en;96;Check yourself;Correct answer: D. All three quantities are multiplied.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va2813c0a|en;en;97;Check yourself;4. What is done first when something is wrong?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vef1edb4c|en;en;98;Check yourself;A) Change a wire;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd4929145|en;en;99;Check yourself;B) Add a battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ve9742c16|en;en;100;Check yourself;D) Shake the meter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4b368576|en;en;101;Check yourself;E) Open the switch;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v21cca9a5|en;en;102;Check yourself;Correct answer: E. First the current is cut.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6da3230d|en;en;103;Check yourself;5. 3 V, 0.1 A, 50 s. What is the work?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf6e3ca77|en;en;104;Check yourself;A) 150 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v53fc325f|en;en;105;Check yourself;B) 15 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3d999cf9|en;en;106;Check yourself;D) 1.5 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va9e409f3|en;en;107;Check yourself;E) 0.3 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v017bceab|en;en;108;Check yourself;Correct answer: B. 3 · 0.1 · 50 = 15.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vae2fa2f2|en;en;109;Check yourself;6. Which range do you start with for an unknown voltage?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8a321325|en;en;110;Check yourself;A) The smallest;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0ecdc47a|en;en;111;Check yourself;B) A current range;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v23327554|en;en;112;Check yourself;D) The largest;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v0ca71ac7|en;en;113;Check yourself;E) It makes no difference;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v4bcbdb34|en;en;114;Check yourself;Correct answer: D. The meter is not overloaded.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbc27b059|en;en;115;Check yourself;7. With the same meter, which measurement has the larger relative error?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vba413da7|en;en;116;Check yourself;A) The small value;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd2f54661|en;en;117;Check yourself;B) The large value;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v8f069a3f|en;en;118;Check yourself;D) All are equal;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vdaf2eaba|en;en;119;Check yourself;E) The error is always zero;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v5faaf946|en;en;120;Check yourself;Correct answer: A. The error is divided by a small number.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vac8e16c5|en;en;121;Check yourself;8. One point is off the graph. What do you do?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v32feb527|en;en;122;Check yourself;A) Hide it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v75265a6c|en;en;123;Check yourself;B) Throw the graph away;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v2a2c6b0d|en;en;124;Check yourself;D) Change the other points;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6413ec0c|en;en;125;Check yourself;E) Measure it again;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v76b5f7dd|en;en;126;Check yourself;Correct answer: E. An honest result matters.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v65be672b|en;en;127;Check yourself;9. A voltmeter was put in series with a bulb. How can you tell?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v21abb46d|en;en;128;Check yourself;A) The bulb burns out;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vb0d7dfde|en;en;129;Check yourself;B) The bulb does not shine;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v57226b3b|en;en;130;Check yourself;D) The battery heats up;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v083c03fa|en;en;131;Check yourself;E) The current is very large;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|ved568276|en;en;132;Check yourself;Correct answer: B. A voltmeter's resistance is very large.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v919157c9|en;en;133;Check yourself;"10. Three readings: 2.0; 2.2; 2.4 V. What is the average?";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd466bf3b|en;en;134;Check yourself;A) 6.6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v355db47b|en;en;135;Check yourself;B) 2.4 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3379b941|en;en;136;Check yourself;D) 2.2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v48ef8113|en;en;137;Check yourself;E) 2.0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf8294b2f|en;en;138;Check yourself;Correct answer: D. 6.6 : 3 = 2.2.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v714a2408|en;en;139;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf26a7f2b|en;en;140;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va1c4e89e|en;en;141;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v354dc9af|en;en;142;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6802cb46|en;en;143;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vbc142b42|en;en;144;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v6cbf709a|en;en;145;Project: assembly instructions;13. Project: assembly instructions;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf0686347|en;en;146;Project: assembly instructions;Task. Make a one-page picture guide that a 7th-grader can follow alone to build a circuit and measure U and I.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf834b918|en;en;147;Project: assembly instructions;Materials: paper or presentation software, photos of the class instruments;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v7a00cbf3|en;en;148;Project: assembly instructions;"Limits: at most 8 steps; one action per step; safety first; no more than 6 V";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v1c8b83fe|en;en;149;Project: assembly instructions;Product: a one-page sheet;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v990a7422|en;en;150;Project: assembly instructions;Testing: give it to one student and note where they get stuck, without helping;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd64f0da8|en;en;151;Project: assembly instructions;Improvement: rewrite that step and test it with another student;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v00072456|en;en;152;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd127adf3|en;en;153;Knowledge map;Interest. A material that connects when squeezed;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vf42d2343|en;en;154;Knowledge map;Device. Multimeter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v904f4960|en;en;155;Knowledge map;Phenomenon. U and I in a circuit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v96b45226|en;en;156;Knowledge map;Topic. A = UIt, measurement error;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va4d37938|en;en;157;Knowledge map;Experiment. Bulb and resistor;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|veebd6ca6|en;en;158;Knowledge map;Career. Laboratory assistant, test engineer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vfbd86031|en;en;159;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd973e6df|en;en;160;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v3e978b30|en;en;161;Wrap-up;Exercise 4.6;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd8d72f25|en;en;162;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va47a0627|en;en;163;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v748d9131|en;en;164;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|v182c8573|en;en;165;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vaf835aef|en;en;166;Sources;Virginia Tech News: electrical connection from liquid metal drops, 29 October 2026, DOI 10.1016/j.matt.2026.103089.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va09f0b4b|en;en;167;Sources;PhET: a sheet on DC circuits.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|va8614d3b|en;en;168;Sources;OpenStax, University Physics 2, section 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-6|vd39a143c|en;en;169;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

@@ -1,0 +1,505 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+4-13|v1a19e93d|uz;uz;1;;4.13. Laboratoriya: ketma-ket va parallel zanjirni qiyoslash;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9b1fea1e|uz;uz;2;;Uchta lampochka, bitta batareya. Bir ulashda batareya to‘qqiz marta tezroq tugaydi. Qaysi birida?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7c9d2098|uz;uz;3;Ulanishini o‘zi tanlaydigan quyosh paneli;1. Ulanishini o‘zi tanlaydigan quyosh paneli;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4580bfac|uz;uz;4;Ulanishini o‘zi tanlaydigan quyosh paneli;Niderlandiyaning Delft texnika universitetida quyosh paneli elementlarini ketma-ketdan parallelga o‘zi qayta ulaydigan qilib yasashdi. 96 ta element 6 guruhga bo‘lingan, guruhlarni 27 xil usulda ulash mumkin. Natija 2023-yil dekabrda e’lon qilingan.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v177ca19b|uz;uz;5;Ulanishini o‘zi tanlaydigan quyosh paneli;Panelning bir qismiga mo‘ri soyasi tushsa, ketma-ket zanjirda butun qator zaiflashadi. Qayta ulanadigan panel soyada o‘rtacha 10,2 foiz ko‘proq energiya berdi. Ammo soyasiz ochiq joyda 1,9 foiz kam berdi: qo‘shimcha kalitlarda energiya yo‘qoldi.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3af1686b|uz;uz;6;Ulanishini o‘zi tanlaydigan quyosh paneli;Nature Communications, 08.12.2023. Delft, 2021-yil may–avgust, bitta namuna, sun’iy soya to‘siqlari bilan.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v80ad68e0|uz;uz;7;Ulanishini o‘zi tanlaydigan quyosh paneli;Muammoli savol. Bir xil lampochkalardan ikkitasi berilgan. Yorug‘roq bo‘lsin desangiz qanday, batareya uzoq yetsin desangiz qanday ulaysiz?;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v583c99b4|uz;uz;8;Ulanishini o‘zi tanlaydigan quyosh paneli;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v05854e39|uz;uz;9;Ulanishini o‘zi tanlaydigan quyosh paneli;"ikki ulashni bir xil sharoitda solishtirasiz;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7ba8d879|uz;uz;10;Ulanishini o‘zi tanlaydigan quyosh paneli;"umumiy qarshilik nisbati n² ekanini topasiz;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf4a26063|uz;uz;11;Ulanishini o‘zi tanlaydigan quyosh paneli;vazifaga mos ulashni dalil bilan tanlaysiz.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v112c874f|uz;uz;12;Ulanishini o‘zi tanlaydigan quyosh paneli;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc87f1912|uz;uz;13;Ulanishini o‘zi tanlaydigan quyosh paneli;1. Ketma-ket ulashda nima bir xil?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v76155e82|uz;uz;14;Ulanishini o‘zi tanlaydigan quyosh paneli;Tok kuchi. Kuchlanishlar qo‘shiladi.;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f420f47|uz;uz;15;Ulanishini o‘zi tanlaydigan quyosh paneli;2. Parallel ulashda nima bir xil?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v62a92ebb|uz;uz;16;Ulanishini o‘zi tanlaydigan quyosh paneli;Kuchlanish. Toklar qo‘shiladi.;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3cf794de|uz;uz;17;Ulanishini o‘zi tanlaydigan quyosh paneli;Nomi. Qayta ulanadigan quyosh paneli;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v61581dd2|uz;uz;18;Ulanishini o‘zi tanlaydigan quyosh paneli;E’lon sanasi. 2023-yil 8-dekabr, Nature Communications;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vce8b41f6|uz;uz;19;Ulanishini o‘zi tanlaydigan quyosh paneli;Natija. qisman soyada o‘rtacha +10,2%, bir tekis yorug‘likda −1,9%;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v0c661c41|uz;uz;20;Ulanishini o‘zi tanlaydigan quyosh paneli;Sharoit. Delft shahri, 4 oy, bitta namuna, 30° qiyalik;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v858da398|uz;uz;21;Ulanishini o‘zi tanlaydigan quyosh paneli;"Maqomi. taqrizdan o‘tgan tadqiqot; boshqaruv elektronikasi sarfi alohida baholangan";11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe7f7074|uz;uz;22;Ulanishini o‘zi tanlaydigan quyosh paneli;Kim aytgan. Delft texnika universiteti guruhi. 3 yil oldingi natija: shu mavzuga eng mos ochiq o‘lchov bo‘lgani uchun tanlandi;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7452ede7|uz;uz;23;Ulanishini o‘zi tanlaydigan quyosh paneli;Manba. maqolaning ochiq matni;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc4ed0a3f|uz;uz;24;Ulanishini o‘zi tanlaydigan quyosh paneli;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v167a958f|uz;uz;26;Kuzating va faraz qiling;Batareyali fonar, pult va bezak chirog‘ini solishtiring. Batareyalar va lampochkalar qaysi birida ketma-ket, qaysi birida parallel ekanini ishorasiga (+ va −) qarab taxmin qiling. Dalilingizni yozing.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb595322b|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: tarmoqqa ulanadigan asboblar ochilmaydi.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7164cb61|uz;uz;29;Ikki ulashning farqi;3. Ikki ulashning farqi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v23d93d01|uz;uz;30;Ikki ulashning farqi;Belgi. Ketma-ket. Parallel;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7e967a36|uz;uz;31;Ikki ulashning farqi;Tok kuchi. hammasida bir xil. qo‘shiladi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v24a0a9a3|uz;uz;32;Ikki ulashning farqi;Kuchlanish. qo‘shiladi. hammasida bir xil;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v71f5279b|uz;uz;33;Ikki ulashning farqi;Umumiy qarshilik. eng kattasidan ham katta. eng kichigidan ham kichik;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va18a5447|uz;uz;34;Ikki ulashning farqi;Bittasi uzilsa. hammasi to‘xtaydi. qolganlari ishlaydi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcd6d0729|uz;uz;35;Ikki ulashning farqi;Bir xil n ta lampochka uchun: ketma-ket nR, parallel R/n.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5fc8e661|uz;uz;36;Adolatli taqqoslash;4. Adolatli taqqoslash;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vedc2b112|uz;uz;37;Adolatli taqqoslash;Ikki usulni solishtirishda faqat ulash usuli o‘zgarishi kerak. Manba, lampochkalar va ularning soni bir xil bo‘lsin. Aks holda farq nimadan kelganini bilib bo‘lmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3880be46|uz;uz;38;Adolatli taqqoslash;Bitta usulda uchta lampochka, ikkinchisida ikkita bo‘lsa, qanday xato xulosa chiqishi mumkin? Guruhda muhokama qiling.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbe5b3725|uz;uz;39;3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;5. 3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6de2d193|uz;uz;40;3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;Bir xil lampochkalardan 1, 2 va 3 tasini avval ketma-ket, keyin parallel ulab, manbadagi tok va bitta lampochkadagi kuchlanishni yozamiz.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9919a6e7|uz;uz;41;3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v41cf33ae|uz;uz;42;3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9aee3f4a|uz;uz;43;3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbed26edf|uz;uz;44;3D laboratoriya: ketma-ket va parallel ulashni taqqoslash;Haqiqiy laboratoriyada. Kerak: 6 V manba, uchta 12 Ω rezistor yoki bir xil lampochka, ampermetr, voltmetr. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45acdabd|uz;uz;45;Uch lampochkada nega aynan 9 marta?;6. Uch lampochkada nega aynan 9 marta?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45c5b765|uz;uz;46;Uch lampochkada nega aynan 9 marta?;Sonini o‘zgartirib, ikki usulni yonma-yon ko‘ring.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v93fe1562|uz;uz;47;Uch lampochkada nega aynan 9 marta?;6 V manba, 12 Ω li bir xil lampochkalar. Chapda ketma-ket, o‘ngda parallel.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va9b85cc4|uz;uz;48;Uch lampochkada nega aynan 9 marta?;Ketma-ketda qarshilik n marta ortadi, parallelda n marta kamayadi. Ular orasidagi farq n · n = n² marta. Shuning uchun uchta lampochkada parallel zanjir 9 marta ko‘p tok va quvvat oladi. Lampochkalar yorug‘, lekin batareya 9 marta tez bo‘shaydi. Bepul yorug‘lik yo‘q.;34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ebf8ca6|uz;uz;49;Bir xil n ta iste’molchi;7. Bir xil n ta iste’molchi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v413a413b|uz;uz;50;Bir xil n ta iste’molchi;"R k-k teng n R 1, R par teng R 1 bo‘lingan n, R k-k bo‘lingan R par teng n kvadrat. R₁ — bitta iste’molchining qarshiligi, Ω; n — soni.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd26cc5ee|uz;uz;51;Bir xil n ta iste’molchi;Formula hamma iste’molchi bir xil va qarshiligi o‘zgarmas bo‘lganda to‘g‘ri. Cho‘g‘lanma lampochkada nisbat biroz kichik chiqadi, chunki xira yonganda tola sovuqroq va qarshiligi kichikroq.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v437e98f1|uz;uz;52;Bir xil n ta iste’molchi;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc6139a66|uz;uz;53;Bir xil n ta iste’molchi;Ikki 12 Ω li lampochka 2 Ah li 6 V batareyaga ulanadi. Batareya har usulda necha soatga yetadi?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v77330f3a|uz;uz;54;Bir xil n ta iste’molchi;Ketma-ket: R = 24 Ω, I = 0,25 A, t = 2 / 0,25 = 8 soat.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2c942ff8|uz;uz;55;Bir xil n ta iste’molchi;Parallel: R = 6 Ω, I = 1 A, t = 2 soat.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3e2457b0|uz;uz;56;Bir xil n ta iste’molchi;Xulosa: farq n² = 4 marta.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ea3b4af|uz;uz;57;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v94d37616|uz;uz;58;Shu fikrlar to‘g‘rimi?;1. «Batareya doim bir xil tok beradi».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9a7abcee|uz;uz;59;Shu fikrlar to‘g‘rimi?;Tokni zanjirning umumiy qarshiligi belgilaydi. Bir xil bo‘lgani — kuchlanish (taxminan). Qayta tekshiring: jadvalingizda 6 V o‘zgarmay turib, tok necha xil chiqdi?;21;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc0a1476b|uz;uz;60;Shu fikrlar to‘g‘rimi?;2. «Parallel ulash har doim yaxshiroq».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc1107996|uz;uz;61;Shu fikrlar to‘g‘rimi?;Yorug‘lik va mustaqillik uchun ha. Kuchlanishni oshirish (batareya, LED qatori) yoki tokni kamaytirish uchun ketma-ket kerak. Qayta tekshiring: pultga 1,5 V li ikki batareyani parallel qo‘ysak, 3 V chiqadimi?;27;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve7ab4176|uz;uz;62;Shu fikrlar to‘g‘rimi?;3. «Uch lampochka uch marta ko‘p energiya oladi».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5ab2b35d|uz;uz;63;Shu fikrlar to‘g‘rimi?;Parallelda shunday, ketma-ketda esa umumiy quvvat uch marta kamayadi. Qayta tekshiring: 3 W ga teng bitta lampochka: ketma-ket uchtasi jami qancha oladi?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v873473ba|uz;uz;64;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbcfa712a|uz;uz;65;Atrofimizda va texnologiyada;Batareyali matkap. Ichida elementlar ketma-ket (18 V uchun 5 ta), kattaroq batareyada yana parallel qatorlar bor.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v96b2f530|uz;uz;66;Atrofimizda va texnologiyada;Oshxona pechi. Ikki spiralni ketma-ket, yolg‘iz va parallel ulab, uch xil quvvat olinadi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v14b7dd19|uz;uz;67;Atrofimizda va texnologiyada;Gulzor chiroqlari. Har chiroqda o‘z paneli bor: bittasiga soya tushsa, qolganlari ishlaydi.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcfee91f0|uz;uz;68;Atrofimizda va texnologiyada;Soya nega butun qatorni to‘xtatadi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v002927e8|uz;uz;69;Atrofimizda va texnologiyada;Panel elementlari ketma-ket: bitta yo‘l. Soyadagi element kam tok beradi va butun qator tokini cheklaydi, xuddi torayib qolgan shlang kabi. Delft paneli har guruh yorug‘ligini tekshirib, qaysi guruhlarni parallel, qaysilarini ketma-ket ulashni tanlaydi. Lekin har qo‘shimcha kalitning qarshiligi bor. Shuning uchun u soyali tomda foyda, ochiq dalada esa ozgina zarar keltiradi. Yaxshi muhandislik savoli «qaysi biri zo‘r?» emas, «qayerda zo‘r?».;57;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v582767d1|uz;uz;70;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vee10cc17|uz;uz;71;Atrofimizda va texnologiyada;Matematika. R(n) ning ikki grafigini chizing: nR va R/n. Qaysi biri to‘g‘ri chiziq?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7849c3c9|uz;uz;72;Atrofimizda va texnologiyada;Geografiya. Toshkentda ko‘p qavatli uylar orasidagi tom va Qizilqumdagi stansiya uchun qaysi panel mos?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45325501|uz;uz;73;Atrofimizda va texnologiyada;Mas’uliyat savoli. Uyingiz tomiga panel qo‘ymoqchisiz, qo‘shni daraxti soya beradi. Daraxtni kesish, panelni qayta ulanadigan qilish yoki boshqa joy tanlash: qaysi birini va nega?;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9b7f7e45|uz;uz;74;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v91a02326|uz;uz;75;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5c6aa23e|uz;uz;76;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5dca71fa|uz;uz;77;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v00c594ec|uz;uz;78;O‘zingizni tekshiring;1. Uchta bir xil lampochkadan biri kuydi, qolgan ikkitasi yonyapti. Ulash turi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe8e51eb|uz;uz;79;O‘zingizni tekshiring;A) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45c8c244|uz;uz;80;O‘zingizni tekshiring;B) Parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfb112b33|uz;uz;81;O‘zingizni tekshiring;D) Aralash bo‘lolmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8774c930|uz;uz;82;O‘zingizni tekshiring;E) Bilib bo‘lmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v988f1cc1|uz;uz;83;O‘zingizni tekshiring;To‘g‘ri javob: B. Tarmoqlar mustaqil.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v312fa8f3|uz;uz;84;O‘zingizni tekshiring;2. Ikki 10 Ω: ketma-ket va parallel qarshiliklar?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v02a44178|uz;uz;85;O‘zingizni tekshiring;A) 5 Ω va 20 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v0dd42355|uz;uz;86;O‘zingizni tekshiring;B) 20 Ω va 5 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7fe7f18f|uz;uz;87;O‘zingizni tekshiring;D) 10 Ω va 10 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ebc64ab|uz;uz;88;O‘zingizni tekshiring;E) 20 Ω va 10 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8e3a10d2|uz;uz;89;O‘zingizni tekshiring;To‘g‘ri javob: B. Nisbati 4.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v62c45ee9|uz;uz;90;O‘zingizni tekshiring;3. Kalit iste’molchiga qanday ulanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vdcbdabf3|uz;uz;91;O‘zingizni tekshiring;A) Parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v348d5ff3|uz;uz;92;O‘zingizni tekshiring;B) Farqi yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4110cbad|uz;uz;93;O‘zingizni tekshiring;D) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v606e6f84|uz;uz;94;O‘zingizni tekshiring;E) Ulanmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v735fa66d|uz;uz;95;O‘zingizni tekshiring;To‘g‘ri javob: D. Parallel kalit qisqa tutashuv qiladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4b37727f|uz;uz;96;O‘zingizni tekshiring;4. Batareyalar parallel ulansa, nima ortadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve48aa78d|uz;uz;97;O‘zingizni tekshiring;A) Kuchlanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbdcb419f|uz;uz;98;O‘zingizni tekshiring;B) Qarshilik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vafa11185|uz;uz;99;O‘zingizni tekshiring;D) Ishlash vaqti;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v041fd7a3|uz;uz;100;O‘zingizni tekshiring;E) Hech narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f351ecc|uz;uz;101;O‘zingizni tekshiring;To‘g‘ri javob: D. Zaryad zaxirasi qo‘shiladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb4d24fe0|uz;uz;102;O‘zingizni tekshiring;5. 12 V dan 6 V li ikki bir xil lampochka to‘g‘ri yonishi kerak. Qanday ulaymiz?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vdcbdabf3|uz;uz;103;O‘zingizni tekshiring;A) Parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf6314936|uz;uz;104;O‘zingizni tekshiring;B) Bittasini teskari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1ae947df|uz;uz;105;O‘zingizni tekshiring;D) Mumkin emas;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5fdc9438|uz;uz;106;O‘zingizni tekshiring;E) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb70048b8|uz;uz;107;O‘zingizni tekshiring;To‘g‘ri javob: E. Har biriga 6 V tegadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v893212d8|uz;uz;108;O‘zingizni tekshiring;6. Qaysi holda manbadan tok kattaroq?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v57cb9c39|uz;uz;109;O‘zingizni tekshiring;A) Ketma-ketda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve692874f|uz;uz;110;O‘zingizni tekshiring;B) Teng;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2f9acb02|uz;uz;111;O‘zingizni tekshiring;D) Ikkalasida nol;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f737f6b|uz;uz;112;O‘zingizni tekshiring;E) Parallelda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb1222857|uz;uz;113;O‘zingizni tekshiring;To‘g‘ri javob: E. Umumiy qarshilik kichikroq.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd776a373|uz;uz;114;O‘zingizni tekshiring;7. 5 ta bir xil rezistorda ketma-ket qarshilik parallelnikidan necha marta katta?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2b8c7d73|uz;uz;115;O‘zingizni tekshiring;A) 5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1468b43e|uz;uz;116;O‘zingizni tekshiring;B) 10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc6e85746|uz;uz;117;O‘zingizni tekshiring;D) 25;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v762b0c16|uz;uz;118;O‘zingizni tekshiring;E) 2,5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcaa8714a|uz;uz;119;O‘zingizni tekshiring;To‘g‘ri javob: D. 5 · 5.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfb481247|uz;uz;120;O‘zingizni tekshiring;8. Saqlagich nega parallel ulanmaydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v05f3a56f|uz;uz;121;O‘zingizni tekshiring;A) Asbob tokini uza olmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf48fbf3b|uz;uz;122;O‘zingizni tekshiring;B) Rangi mos emas;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb4887e48|uz;uz;123;O‘zingizni tekshiring;D) Juda qimmat;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v61c8d0a0|uz;uz;124;O‘zingizni tekshiring;E) Yorug‘ yonadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2051702e|uz;uz;125;O‘zingizni tekshiring;To‘g‘ri javob: A. Himoya butun tok yo‘lida turadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8be416ee|uz;uz;126;O‘zingizni tekshiring;9. Bir xil ikki isitkichni qanday ulasak, suv tezroq isiydi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe8e51eb|uz;uz;127;O‘zingizni tekshiring;A) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v91a20620|uz;uz;128;O‘zingizni tekshiring;B) Bittasini olib tashlab;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8565c8f7|uz;uz;129;O‘zingizni tekshiring;D) Farqi yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4c4bbf6f|uz;uz;130;O‘zingizni tekshiring;E) Parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb8a78512|uz;uz;131;O‘zingizni tekshiring;To‘g‘ri javob: E. Quvvat 4 marta katta.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbcafc8a6|uz;uz;132;O‘zingizni tekshiring;10. Ketma-ket ulashning afzalligi qaysi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcda0b035|uz;uz;133;O‘zingizni tekshiring;A) Har biri mustaqil;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v29c12e5c|uz;uz;134;O‘zingizni tekshiring;B) Kuchlanishni bo‘lish mumkin;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v48b5460c|uz;uz;135;O‘zingizni tekshiring;D) Tok doim katta;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vda87706e|uz;uz;136;O‘zingizni tekshiring;E) Hech biri o‘chmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v36b44ca6|uz;uz;137;O‘zingizni tekshiring;To‘g‘ri javob: B. LED ga rezistor shuning uchun qo‘yiladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v714a2408|uz;uz;138;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf26a7f2b|uz;uz;139;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va1c4e89e|uz;uz;140;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v354dc9af|uz;uz;141;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6802cb46|uz;uz;142;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbc142b42|uz;uz;143;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v799478a4|uz;uz;144;Loyiha: uch rejimli chiroq;13. Loyiha: uch rejimli chiroq;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9f2ec02e|uz;uz;145;Loyiha: uch rejimli chiroq;Vazifa. Bitta batareya va ikki lampochkadan foydalanib, uch xil yorug‘lik beradigan (ketma-ket, bitta, parallel) chiroq yasang.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vaea7f247|uz;uz;146;Loyiha: uch rejimli chiroq;Material: 3–4,5 V batareya, 2 ta bir xil lampochka, 2–3 ta kalit, simlar;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9237b356|uz;uz;147;Loyiha: uch rejimli chiroq;Cheklov: qisqa tutashuv bo‘ladigan kalit holati bo‘lmasin: sxemani avval o‘qituvchi tekshiradi;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v50baa5d9|uz;uz;148;Loyiha: uch rejimli chiroq;Mahsulot: maket, sxema va rejimlar jadvali;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1aa90ff0|uz;uz;149;Loyiha: uch rejimli chiroq;Sinash: har rejimda tok va lampochka kuchlanishini 3 marta o‘lchang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3dff0864|uz;uz;150;Loyiha: uch rejimli chiroq;Takomillashtirish: batareya vaqtini hisoblab, tejamkor rejimni belgilang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v00072456|uz;uz;151;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3762c3fe|uz;uz;152;Bilimlar xaritasi;Qiziqish. Qayta ulanadigan panel;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb25c0837|uz;uz;153;Bilimlar xaritasi;Qurilma. Uch rejimli chiroq;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v63fb24bc|uz;uz;154;Bilimlar xaritasi;Hodisa. Tok va kuchlanish taqsimoti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf1e27407|uz;uz;155;Bilimlar xaritasi;Mavzu. nR, R/n, n²;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v68ebf317|uz;uz;156;Bilimlar xaritasi;Tajriba. Bir xil lampochkalar taqqosi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb5ce0893|uz;uz;157;Bilimlar xaritasi;Kasb. Quyosh energetikasi muhandisi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfbd86031|uz;uz;158;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd973e6df|uz;uz;159;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd1403f61|uz;uz;160;Yakun;4.13-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd8d72f25|uz;uz;161;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va47a0627|uz;uz;162;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v748d9131|uz;uz;163;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v182c8573|uz;uz;164;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf808b82d|uz;uz;165;Manbalar;Delft texnika universiteti: qayta ulanadigan quyosh paneli, Nature Communications, 2023-yil 8-dekabr, DOI 10.1038/s41467-023-43927-3.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va8614d3b|uz;uz;166;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va3d34a2b|uz;uz;167;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd39a143c|uz;uz;168;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1a19e93d|ru;ru;1;;4.13. Лабораторная работа: сравнение последовательной и параллельной цепи;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9b1fea1e|ru;ru;2;;Три лампочки, одна батарея. При одном соединении батарея садится в девять раз быстрее. При каком?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7c9d2098|ru;ru;3;Солнечная панель, которая сама выбирает соединение;1. Солнечная панель, которая сама выбирает соединение;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4580bfac|ru;ru;4;Солнечная панель, которая сама выбирает соединение;В Делфтском техническом университете (Нидерланды) сделали солнечную панель, элементы которой сами переключаются с последовательного соединения на параллельное. 96 элементов разделены на 6 групп, соединить их можно 27 способами. Результат опубликован в декабре 2023 года.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v177ca19b|ru;ru;5;Солнечная панель, которая сама выбирает соединение;Если на часть панели падает тень трубы, в последовательной цепи слабеет весь ряд. Переключаемая панель в тени дала в среднем на 10,2 процента больше энергии. Но на открытом месте без тени на 1,9 процента меньше: энергия терялась в дополнительных ключах.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3af1686b|ru;ru;6;Солнечная панель, которая сама выбирает соединение;Nature Communications, 08.12.2023. Делфт, май–август 2021 года, один образец, с искусственными преградами для тени.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v80ad68e0|ru;ru;7;Солнечная панель, которая сама выбирает соединение;Проблемный вопрос. Даны две одинаковые лампочки. Как соединить их, чтобы было светлее, и как, чтобы батареи хватило надолго?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v583c99b4|ru;ru;8;Солнечная панель, которая сама выбирает соединение;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v05854e39|ru;ru;9;Солнечная панель, которая сама выбирает соединение;"сравните два соединения в одинаковых условиях;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7ba8d879|ru;ru;10;Солнечная панель, которая сама выбирает соединение;"найдёте, что отношение общих сопротивлений равно n²;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf4a26063|ru;ru;11;Солнечная панель, которая сама выбирает соединение;с доказательством выберете соединение для задачи.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v112c874f|ru;ru;12;Солнечная панель, которая сама выбирает соединение;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc87f1912|ru;ru;13;Солнечная панель, которая сама выбирает соединение;1. Что одинаково при последовательном соединении?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v76155e82|ru;ru;14;Солнечная панель, которая сама выбирает соединение;Сила тока. Напряжения складываются.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f420f47|ru;ru;15;Солнечная панель, которая сама выбирает соединение;2. Что одинаково при параллельном соединении?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v62a92ebb|ru;ru;16;Солнечная панель, которая сама выбирает соединение;Напряжение. Токи складываются.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3cf794de|ru;ru;17;Солнечная панель, которая сама выбирает соединение;Название. Переключаемая солнечная панель;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v61581dd2|ru;ru;18;Солнечная панель, которая сама выбирает соединение;Дата сообщения. 8 декабря 2023 года, Nature Communications;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vce8b41f6|ru;ru;19;Солнечная панель, которая сама выбирает соединение;Результат. в частичной тени в среднем +10,2%, при равномерном свете −1,9%;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v0c661c41|ru;ru;20;Солнечная панель, которая сама выбирает соединение;Условия. город Делфт, 4 месяца, один образец, наклон 30°;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v858da398|ru;ru;21;Солнечная панель, которая сама выбирает соединение;"Статус. рецензированное исследование; расход управляющей электроники оценён отдельно";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe7f7074|ru;ru;22;Солнечная панель, которая сама выбирает соединение;Кто сообщил. группа Делфтского технического университета. Результат 3-летней давности: выбран как самое подходящее к теме открытое измерение;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7452ede7|ru;ru;23;Солнечная панель, которая сама выбирает соединение;Источник. открытый текст статьи;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc4ed0a3f|ru;ru;24;Солнечная панель, которая сама выбирает соединение;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v167a958f|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;Сравните фонарик, пульт и гирлянду на батарейках. По знакам (+ и −) предположите, где батарейки и лампочки соединены последовательно, а где параллельно. Запишите доказательства.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb595322b|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: приборы, включаемые в сеть, не вскрывают.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7164cb61|ru;ru;29;Разница двух соединений;3. Разница двух соединений;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v23d93d01|ru;ru;30;Разница двух соединений;Признак. Последовательно. Параллельно;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7e967a36|ru;ru;31;Разница двух соединений;Силы тока. одинаково для всех. складывается;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v24a0a9a3|ru;ru;32;Разница двух соединений;Напряжение. складывается. одинаково для всех;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v71f5279b|ru;ru;33;Разница двух соединений;Общее сопротивление. больше самого большого. меньше самого малого;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va18a5447|ru;ru;34;Разница двух соединений;Если одна оборвётся. всё останавливается. остальные работают;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcd6d0729|ru;ru;35;Разница двух соединений;Для n одинаковых лампочек: последовательно nR, параллельно R/n.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5fc8e661|ru;ru;36;Честное сравнение;4. Честное сравнение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vedc2b112|ru;ru;37;Честное сравнение;При сравнении двух способов должен меняться только способ соединения. Источник, лампочки и их число одинаковы. Иначе нельзя понять, откуда разница.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3880be46|ru;ru;38;Честное сравнение;Если в одном способе три лампочки, а в другом две, какой неверный вывод можно сделать? Обсудите в группе.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbe5b3725|ru;ru;39;3D-лаборатория: сравнение последовательного и параллельного соединения;5. 3D-лаборатория: сравнение последовательного и параллельного соединения;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6de2d193|ru;ru;40;3D-лаборатория: сравнение последовательного и параллельного соединения;Соединяем 1, 2 и 3 одинаковые лампочки сначала последовательно, потом параллельно и записываем ток источника и напряжение на одной лампочке.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9919a6e7|ru;ru;41;3D-лаборатория: сравнение последовательного и параллельного соединения;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v41cf33ae|ru;ru;42;3D-лаборатория: сравнение последовательного и параллельного соединения;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9aee3f4a|ru;ru;43;3D-лаборатория: сравнение последовательного и параллельного соединения;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbed26edf|ru;ru;44;3D-лаборатория: сравнение последовательного и параллельного соединения;В настоящей лаборатории. Нужны: источник 6 В, три резистора 12 Ом или одинаковые лампочки, амперметр, вольтметр. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45acdabd|ru;ru;45;Почему при трёх лампочках именно в 9 раз?;6. Почему при трёх лампочках именно в 9 раз?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45c5b765|ru;ru;46;Почему при трёх лампочках именно в 9 раз?;Меняйте число и смотрите оба способа рядом.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v93fe1562|ru;ru;47;Почему при трёх лампочках именно в 9 раз?;Источник 6 В, одинаковые лампочки 12 Ом. Слева последовательно, справа параллельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va9b85cc4|ru;ru;48;Почему при трёх лампочках именно в 9 раз?;При последовательном соединении сопротивление растёт в n раз, при параллельном падает в n раз. Разница между ними n · n = n² раз. Поэтому при трёх лампочках параллельная цепь берёт в 9 раз больший ток и мощность. Лампочки яркие, но батарея садится в 9 раз быстрее. Бесплатного света не бывает.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ebf8ca6|ru;ru;49;n одинаковых потребителей;7. n одинаковых потребителей;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v413a413b|ru;ru;50;n одинаковых потребителей;"R посл равно n R 1, R пар равно R 1 делить на n, R посл делить на R пар равно n в квадрате. R₁ — сопротивление одного потребителя, Ом; n — их число.";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd26cc5ee|ru;ru;51;n одинаковых потребителей;Формула верна, когда все потребители одинаковы и их сопротивление постоянно. У лампочек накаливания отношение выходит чуть меньше: при слабом свечении нить холоднее и её сопротивление меньше.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v437e98f1|ru;ru;52;n одинаковых потребителей;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc6139a66|ru;ru;53;n одинаковых потребителей;Две лампочки 12 Ом подключают к батарее 6 В ёмкостью 2 А·ч. На сколько часов хватит батареи в каждом случае?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v77330f3a|ru;ru;54;n одинаковых потребителей;Последовательно: R = 24 Ом, I = 0,25 А, t = 2 / 0,25 = 8 часов.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2c942ff8|ru;ru;55;n одинаковых потребителей;Параллельно: R = 6 Ом, I = 1 А, t = 2 часа.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3e2457b0|ru;ru;56;n одинаковых потребителей;Вывод: разница n² = 4 раза.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ea3b4af|ru;ru;57;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v94d37616|ru;ru;58;Верны ли эти утверждения?;1. «Батарея всегда даёт один и тот же ток».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9a7abcee|ru;ru;59;Верны ли эти утверждения?;Ток определяет общее сопротивление цепи. Одинаковым остаётся напряжение (примерно). Проверьте снова: сколько разных токов вышло в вашей таблице при постоянных 6 В?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc0a1476b|ru;ru;60;Верны ли эти утверждения?;2. «Параллельное соединение всегда лучше».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc1107996|ru;ru;61;Верны ли эти утверждения?;Для яркости и независимости да. Чтобы повысить напряжение (батарея, ряд светодиодов) или уменьшить ток, нужно последовательное. Проверьте снова: если в пульте две батарейки 1,5 В поставить параллельно, получится ли 3 В?;19;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve7ab4176|ru;ru;62;Верны ли эти утверждения?;3. «Три лампочки берут в три раза больше энергии».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5ab2b35d|ru;ru;63;Верны ли эти утверждения?;При параллельном да, а при последовательном общая мощность в три раза меньше. Проверьте снова: одна лампочка берёт 3 Вт. Сколько возьмут всего три последовательно?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v873473ba|ru;ru;64;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbcfa712a|ru;ru;65;Вокруг нас и в технике;Аккумуляторная дрель. Внутри элементы соединены последовательно (5 штук для 18 В), в батарее побольше есть ещё параллельные ряды.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v96b2f530|ru;ru;66;Вокруг нас и в технике;Кухонная плита. Две спирали включают последовательно, по одной и параллельно, получая три разные мощности.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v14b7dd19|ru;ru;67;Вокруг нас и в технике;Садовые фонарики. У каждого своя панель: если один в тени, остальные работают.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcfee91f0|ru;ru;68;Вокруг нас и в технике;Почему тень останавливает весь ряд?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v002927e8|ru;ru;69;Вокруг нас и в технике;Элементы панели соединены последовательно: путь один. Элемент в тени даёт малый ток и ограничивает ток всего ряда, как пережатый шланг. Панель из Делфта проверяет освещённость каждой группы и выбирает, какие группы соединить параллельно, а какие последовательно. Но у каждого дополнительного ключа есть сопротивление. Поэтому на затенённой крыше она выгодна, а в открытом поле чуть убыточна. Хороший инженерный вопрос не «что лучше?», а «где лучше?».;40;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v582767d1|ru;ru;70;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vee10cc17|ru;ru;71;Вокруг нас и в технике;Математика. Постройте два графика R(n): nR и R/n. Какой из них прямая?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7849c3c9|ru;ru;72;Вокруг нас и в технике;География. Какая панель подойдёт для крыши между высокими домами Ташкента, а какая для станции в Кызылкумах?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45325501|ru;ru;73;Вокруг нас и в технике;Вопрос об ответственности. Вы хотите поставить панель на крышу, но соседское дерево даёт тень. Срубить дерево, взять переключаемую панель или выбрать другое место: что и почему?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9b7f7e45|ru;ru;74;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v91a02326|ru;ru;75;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5c6aa23e|ru;ru;76;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5dca71fa|ru;ru;77;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v00c594ec|ru;ru;78;Проверьте себя;1. Из трёх лампочек одна сгорела, две горят. Какое соединение?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe8e51eb|ru;ru;79;Проверьте себя;A) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45c8c244|ru;ru;80;Проверьте себя;B) Параллельно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfb112b33|ru;ru;81;Проверьте себя;D) Никакое;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8774c930|ru;ru;82;Проверьте себя;E) Неизвестно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v988f1cc1|ru;ru;83;Проверьте себя;Верный ответ: B. Ветви независимы.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v312fa8f3|ru;ru;84;Проверьте себя;2. Два по 10 Ом: последовательно и параллельно?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v02a44178|ru;ru;85;Проверьте себя;A) 5 Ом и 20 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v0dd42355|ru;ru;86;Проверьте себя;B) 20 Ом и 5 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7fe7f18f|ru;ru;87;Проверьте себя;D) 10 Ом и 10 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ebc64ab|ru;ru;88;Проверьте себя;E) 20 Ом и 10 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8e3a10d2|ru;ru;89;Проверьте себя;Верный ответ: B. Отношение 4.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v62c45ee9|ru;ru;90;Проверьте себя;3. Как включают ключ к потребителю?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vdcbdabf3|ru;ru;91;Проверьте себя;A) Параллельно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v348d5ff3|ru;ru;92;Проверьте себя;B) Разницы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4110cbad|ru;ru;93;Проверьте себя;D) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v606e6f84|ru;ru;94;Проверьте себя;E) Не включают;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v735fa66d|ru;ru;95;Проверьте себя;Верный ответ: D. Параллельный ключ даёт замыкание.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4b37727f|ru;ru;96;Проверьте себя;4. Что растёт при параллельном соединении батареек?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve48aa78d|ru;ru;97;Проверьте себя;A) Напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbdcb419f|ru;ru;98;Проверьте себя;B) Сопротивление;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vafa11185|ru;ru;99;Проверьте себя;D) Время работы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v041fd7a3|ru;ru;100;Проверьте себя;E) Ничего;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f351ecc|ru;ru;101;Проверьте себя;Верный ответ: D. Запас заряда складывается.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb4d24fe0|ru;ru;102;Проверьте себя;5. От 12 В должны гореть две лампочки по 6 В. Как соединить?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vdcbdabf3|ru;ru;103;Проверьте себя;A) Параллельно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf6314936|ru;ru;104;Проверьте себя;B) Одну наоборот;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1ae947df|ru;ru;105;Проверьте себя;D) Невозможно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5fdc9438|ru;ru;106;Проверьте себя;E) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb70048b8|ru;ru;107;Проверьте себя;Верный ответ: E. Каждой достанется 6 В.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v893212d8|ru;ru;108;Проверьте себя;6. Когда ток источника больше?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v57cb9c39|ru;ru;109;Проверьте себя;A) При последовательном;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve692874f|ru;ru;110;Проверьте себя;B) Равны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2f9acb02|ru;ru;111;Проверьте себя;D) У обоих нуль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f737f6b|ru;ru;112;Проверьте себя;E) При параллельном;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb1222857|ru;ru;113;Проверьте себя;Верный ответ: E. Общее сопротивление меньше.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd776a373|ru;ru;114;Проверьте себя;7. Для 5 одинаковых резисторов во сколько раз последовательное больше?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2b8c7d73|ru;ru;115;Проверьте себя;A) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1468b43e|ru;ru;116;Проверьте себя;B) 10;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc6e85746|ru;ru;117;Проверьте себя;D) 25;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v762b0c16|ru;ru;118;Проверьте себя;E) 2,5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcaa8714a|ru;ru;119;Проверьте себя;Верный ответ: D. 5 · 5.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfb481247|ru;ru;120;Проверьте себя;8. Почему предохранитель не включают параллельно?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v05f3a56f|ru;ru;121;Проверьте себя;A) Он не разорвёт ток прибора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf48fbf3b|ru;ru;122;Проверьте себя;B) Не тот цвет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb4887e48|ru;ru;123;Проверьте себя;D) Слишком дорого;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v61c8d0a0|ru;ru;124;Проверьте себя;E) Ярко светит;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2051702e|ru;ru;125;Проверьте себя;Верный ответ: A. Защита стоит на пути всего тока.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8be416ee|ru;ru;126;Проверьте себя;9. Как соединить два нагревателя, чтобы вода грелась быстрее?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe8e51eb|ru;ru;127;Проверьте себя;A) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v91a20620|ru;ru;128;Проверьте себя;B) Убрать один;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8565c8f7|ru;ru;129;Проверьте себя;D) Разницы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4c4bbf6f|ru;ru;130;Проверьте себя;E) Параллельно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb8a78512|ru;ru;131;Проверьте себя;Верный ответ: E. Мощность в 4 раза больше.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbcafc8a6|ru;ru;132;Проверьте себя;10. В чём плюс последовательного соединения?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcda0b035|ru;ru;133;Проверьте себя;A) Каждый независим;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v29c12e5c|ru;ru;134;Проверьте себя;B) Можно разделить напряжение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v48b5460c|ru;ru;135;Проверьте себя;D) Ток всегда большой;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vda87706e|ru;ru;136;Проверьте себя;E) Ничто не гаснет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v36b44ca6|ru;ru;137;Проверьте себя;Верный ответ: B. Поэтому к светодиоду ставят резистор.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v714a2408|ru;ru;138;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf26a7f2b|ru;ru;139;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va1c4e89e|ru;ru;140;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v354dc9af|ru;ru;141;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6802cb46|ru;ru;142;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbc142b42|ru;ru;143;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v799478a4|ru;ru;144;Проект: фонарь с тремя режимами;13. Проект: фонарь с тремя режимами;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9f2ec02e|ru;ru;145;Проект: фонарь с тремя режимами;Задача. Из одной батареи и двух лампочек сделайте фонарь с тремя уровнями яркости (последовательно, одна, параллельно).;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vaea7f247|ru;ru;146;Проект: фонарь с тремя режимами;Материалы: батарея 3–4,5 В, 2 одинаковые лампочки, 2–3 ключа, провода;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9237b356|ru;ru;147;Проект: фонарь с тремя режимами;Ограничения: не должно быть положения ключей с коротким замыканием: сначала схему проверяет учитель;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v50baa5d9|ru;ru;148;Проект: фонарь с тремя режимами;Результат: макет, схема и таблица режимов;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1aa90ff0|ru;ru;149;Проект: фонарь с тремя режимами;Испытание: измерьте ток и напряжение лампочки в каждом режиме 3 раза;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3dff0864|ru;ru;150;Проект: фонарь с тремя режимами;Улучшение: рассчитайте время работы батареи и отметьте экономичный режим;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v00072456|ru;ru;151;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3762c3fe|ru;ru;152;Карта знаний;Интерес. Переключаемая панель;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb25c0837|ru;ru;153;Карта знаний;Устройство. Фонарь с тремя режимами;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v63fb24bc|ru;ru;154;Карта знаний;Явление. Распределение тока и напряжения;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf1e27407|ru;ru;155;Карта знаний;Тема. nR, R/n, n²;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v68ebf317|ru;ru;156;Карта знаний;Опыт. Сравнение одинаковых лампочек;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb5ce0893|ru;ru;157;Карта знаний;Профессия. Инженер солнечной энергетики;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfbd86031|ru;ru;158;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd973e6df|ru;ru;159;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd1403f61|ru;ru;160;Итог;Упражнение 4.13;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd8d72f25|ru;ru;161;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va47a0627|ru;ru;162;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v748d9131|ru;ru;163;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v182c8573|ru;ru;164;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf808b82d|ru;ru;165;Источники;Делфтский технический университет: переключаемая солнечная панель, Nature Communications, 8 декабря 2023 года, DOI 10.1038/s41467-023-43927-3.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va8614d3b|ru;ru;166;Источники;OpenStax, University Physics 2, раздел 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va3d34a2b|ru;ru;167;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd39a143c|ru;ru;168;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1a19e93d|en;en;1;;4.13. Laboratory: comparing series and parallel circuits;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9b1fea1e|en;en;2;;Three bulbs, one battery. In one connection the battery runs down nine times faster. Which one?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7c9d2098|en;en;3;A solar panel that chooses its own connection;1. A solar panel that chooses its own connection;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4580bfac|en;en;4;A solar panel that chooses its own connection;Delft University of Technology in the Netherlands built a solar panel whose cells switch themselves from series to parallel. Its 96 cells are split into 6 groups that can be joined in 27 ways. The result was published in December 2023.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v177ca19b|en;en;5;A solar panel that chooses its own connection;If a chimney's shadow falls on part of a panel, the whole row in series weakens. In shade the switching panel gave on average 10.2 per cent more energy. But in the open, without shade, it gave 1.9 per cent less: energy was lost in the extra switches.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3af1686b|en;en;6;A solar panel that chooses its own connection;Nature Communications, 08.12.2023. Delft, May–August 2021, one sample, with artificial obstacles for shade.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v80ad68e0|en;en;7;A solar panel that chooses its own connection;The big question. You have two equal bulbs. How do you connect them for more light, and how to make the battery last?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v583c99b4|en;en;8;A solar panel that chooses its own connection;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v05854e39|en;en;9;A solar panel that chooses its own connection;"compare the two connections under equal conditions;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7ba8d879|en;en;10;A solar panel that chooses its own connection;"find that the ratio of the total resistances is n²;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf4a26063|en;en;11;A solar panel that chooses its own connection;choose the right connection for a task and give evidence.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v112c874f|en;en;12;A solar panel that chooses its own connection;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc87f1912|en;en;13;A solar panel that chooses its own connection;1. What is the same in a series connection?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v76155e82|en;en;14;A solar panel that chooses its own connection;The current. The voltages add up.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f420f47|en;en;15;A solar panel that chooses its own connection;2. What is the same in parallel?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v62a92ebb|en;en;16;A solar panel that chooses its own connection;The voltage. The currents add up.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3cf794de|en;en;17;A solar panel that chooses its own connection;Name. A reconfigurable solar panel;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v61581dd2|en;en;18;A solar panel that chooses its own connection;Date announced. 8 December 2023, Nature Communications;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vce8b41f6|en;en;19;A solar panel that chooses its own connection;Result. on average +10.2% in partial shade, −1.9% in even light;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v0c661c41|en;en;20;A solar panel that chooses its own connection;Conditions. the city of Delft, 4 months, one sample, tilt 30°;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v858da398|en;en;21;A solar panel that chooses its own connection;"Status. a peer-reviewed study; the use of the control electronics was estimated separately";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe7f7074|en;en;22;A solar panel that chooses its own connection;Source of the claim. a group at Delft University of Technology. The result is 3 years old: chosen as the open measurement that best fits this topic;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7452ede7|en;en;23;A solar panel that chooses its own connection;Source. open text of the paper;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc4ed0a3f|en;en;24;A solar panel that chooses its own connection;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v167a958f|en;en;26;Observe and make a hypothesis;Compare a torch, a remote and a battery string of lights. From the signs (+ and −) guess where the cells and bulbs are in series and where in parallel. Write down your evidence.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb595322b|en;en;27;Observe and make a hypothesis;Safety: do not open devices that plug into the mains.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7164cb61|en;en;29;How the two connections differ;3. How the two connections differ;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v23d93d01|en;en;30;How the two connections differ;Feature. In series. In parallel;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7e967a36|en;en;31;How the two connections differ;Current. the same for all. it adds up;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v24a0a9a3|en;en;32;How the two connections differ;A voltage. it adds up. the same for all;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v71f5279b|en;en;33;How the two connections differ;Total resistance. greater than the largest. smaller than the smallest;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va18a5447|en;en;34;How the two connections differ;If one breaks. everything stops. the rest work;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcd6d0729|en;en;35;How the two connections differ;For n equal bulbs: nR in series, R/n in parallel.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5fc8e661|en;en;36;A fair comparison;4. A fair comparison;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vedc2b112|en;en;37;A fair comparison;When two ways are compared, only the way of connecting may change. The source, the bulbs and their number stay the same. Otherwise you cannot tell where the difference comes from.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3880be46|en;en;38;A fair comparison;If one way has three bulbs and the other two, what wrong conclusion could you draw? Discuss it in your group.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbe5b3725|en;en;39;3D laboratory: comparing series and parallel connections;5. 3D laboratory: comparing series and parallel connections;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6de2d193|en;en;40;3D laboratory: comparing series and parallel connections;We join 1, 2 and 3 equal bulbs first in series and then in parallel, and write down the source current and the voltage across one bulb.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9919a6e7|en;en;41;3D laboratory: comparing series and parallel connections;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v41cf33ae|en;en;42;3D laboratory: comparing series and parallel connections;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9aee3f4a|en;en;43;3D laboratory: comparing series and parallel connections;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbed26edf|en;en;44;3D laboratory: comparing series and parallel connections;In a real laboratory. You need: a 6 V source, three 12 Ω resistors or equal bulbs, an ammeter, a voltmeter. An action allowed in a virtual experiment is not necessarily safe in reality.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45acdabd|en;en;45;Why exactly 9 times with three bulbs?;6. Why exactly 9 times with three bulbs?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45c5b765|en;en;46;Why exactly 9 times with three bulbs?;Change the number and see the two ways side by side.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v93fe1562|en;en;47;Why exactly 9 times with three bulbs?;6 V source, equal 12 Ω bulbs. Series on the left, parallel on the right.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va9b85cc4|en;en;48;Why exactly 9 times with three bulbs?;In series the resistance grows n times, in parallel it falls n times. The difference between them is n · n = n² times. So with three bulbs the parallel circuit takes 9 times the current and power. The bulbs are bright, but the battery runs down 9 times faster. There is no free light.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ebf8ca6|en;en;49;n equal loads;7. n equal loads;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v413a413b|en;en;50;n equal loads;"R ser equals n R 1, R par equals R 1 over n, R ser over R par equals n squared. R₁ — resistance of one load, Ω; n — their number.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd26cc5ee|en;en;51;n equal loads;The formula holds when all the loads are equal and their resistance is constant. With filament bulbs the ratio comes out a little smaller: a dim filament is cooler and has less resistance.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v437e98f1|en;en;52;n equal loads;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc6139a66|en;en;53;n equal loads;Two 12 Ω bulbs are connected to a 6 V battery of 2 Ah. How many hours does the battery last each way?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v77330f3a|en;en;54;n equal loads;Series: R = 24 Ω, I = 0.25 A, t = 2 / 0.25 = 8 hours.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2c942ff8|en;en;55;n equal loads;Parallel: R = 6 Ω, I = 1 A, t = 2 hours.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3e2457b0|en;en;56;n equal loads;Conclusion: the difference is n² = 4 times.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ea3b4af|en;en;57;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v94d37616|en;en;58;Are these ideas right?;1. “A battery always gives the same current”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9a7abcee|en;en;59;Are these ideas right?;The circuit's total resistance sets the current. What stays the same is the voltage (roughly). Check again: how many different currents are in your table while the 6 V stayed constant?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc0a1476b|en;en;60;Are these ideas right?;2. “A parallel connection is always better”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc1107996|en;en;61;Are these ideas right?;For brightness and independence, yes. To raise the voltage (a battery, a row of LEDs) or lower the current you need series. Check again: if a remote's two 1.5 V cells are put in parallel, do you get 3 V?;18;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve7ab4176|en;en;62;Are these ideas right?;3. “Three bulbs take three times the energy”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5ab2b35d|en;en;63;Are these ideas right?;In parallel, yes, but in series the total power is three times smaller. Check again: one bulb takes 3 W. How much do three in series take in all?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v873473ba|en;en;64;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbcfa712a|en;en;65;Around us and in technology;"Cordless drill. Inside, the cells are in series (5 of them for 18 V); a larger battery also has rows in parallel.";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v96b2f530|en;en;66;Around us and in technology;Kitchen cooker. Two coils used in series, singly and in parallel give three different powers.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v14b7dd19|en;en;67;Around us and in technology;Garden lights. Each has its own panel: if one is in shade, the others still work.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcfee91f0|en;en;68;Around us and in technology;Why does a shadow stop the whole row?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v002927e8|en;en;69;Around us and in technology;A panel's cells are in series: there is one path. A shaded cell gives little current and limits the whole row, like a squeezed hose. The Delft panel checks the light on each group and chooses which groups to join in parallel and which in series. But every extra switch has resistance. So it pays on a shaded roof and loses a little in an open field. A good engineering question is not “which is better?” but “where is it better?”.;38;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v582767d1|en;en;70;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vee10cc17|en;en;71;Around us and in technology;Mathematics. Draw the two graphs of R(n): nR and R/n. Which is a straight line?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7849c3c9|en;en;72;Around us and in technology;Geography. Which panel suits a roof among tall buildings in Tashkent, and which a station in the Kyzylkum desert?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45325501|en;en;73;Around us and in technology;A question of responsibility. You want a panel on your roof, but a neighbour's tree shades it. Cut down the tree, use a switching panel or choose another place: which, and why?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9b7f7e45|en;en;74;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v91a02326|en;en;75;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5c6aa23e|en;en;76;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5dca71fa|en;en;77;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v00c594ec|en;en;78;Check yourself;1. One of three bulbs burnt out and two are lit. Which connection?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe8e51eb|en;en;79;Check yourself;A) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v45c8c244|en;en;80;Check yourself;B) In parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfb112b33|en;en;81;Check yourself;D) None;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8774c930|en;en;82;Check yourself;E) It is unknown;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v988f1cc1|en;en;83;Check yourself;Correct answer: B. The branches are independent.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v312fa8f3|en;en;84;Check yourself;2. Two 10 Ω resistors: in series and in parallel?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v02a44178|en;en;85;Check yourself;A) 5 Ω and 20 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v0dd42355|en;en;86;Check yourself;B) 20 Ω and 5 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v7fe7f18f|en;en;87;Check yourself;D) 10 Ω and 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8ebc64ab|en;en;88;Check yourself;E) 20 Ω and 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8e3a10d2|en;en;89;Check yourself;Correct answer: B. The ratio is 4.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v62c45ee9|en;en;90;Check yourself;3. How is a switch connected to a device?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vdcbdabf3|en;en;91;Check yourself;A) In parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v348d5ff3|en;en;92;Check yourself;B) It makes no difference;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4110cbad|en;en;93;Check yourself;D) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v606e6f84|en;en;94;Check yourself;E) It is not connected;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v735fa66d|en;en;95;Check yourself;Correct answer: D. A parallel switch would cause a short circuit.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4b37727f|en;en;96;Check yourself;4. What grows when cells are in parallel?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve48aa78d|en;en;97;Check yourself;A) A voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbdcb419f|en;en;98;Check yourself;B) Resistance;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vafa11185|en;en;99;Check yourself;D) The running time;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v041fd7a3|en;en;100;Check yourself;E) Nothing;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f351ecc|en;en;101;Check yourself;Correct answer: D. The stored charge adds up.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb4d24fe0|en;en;102;Check yourself;5. Two equal 6 V bulbs must run from 12 V. How do we connect them?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vdcbdabf3|en;en;103;Check yourself;A) In parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf6314936|en;en;104;Check yourself;B) One backwards;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1ae947df|en;en;105;Check yourself;D) It is impossible;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v5fdc9438|en;en;106;Check yourself;E) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb70048b8|en;en;107;Check yourself;Correct answer: E. Each gets 6 V.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v893212d8|en;en;108;Check yourself;6. When is the source current larger?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v57cb9c39|en;en;109;Check yourself;A) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|ve692874f|en;en;110;Check yourself;B) Equal;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2f9acb02|en;en;111;Check yourself;D) Zero in both;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3f737f6b|en;en;112;Check yourself;E) In parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb1222857|en;en;113;Check yourself;Correct answer: E. The total resistance is smaller.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd776a373|en;en;114;Check yourself;7. For 5 equal resistors, how many times is series larger than parallel?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2b8c7d73|en;en;115;Check yourself;A) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1468b43e|en;en;116;Check yourself;B) 10;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vc6e85746|en;en;117;Check yourself;D) 25;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v762b0c16|en;en;118;Check yourself;E) 2.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcaa8714a|en;en;119;Check yourself;Correct answer: D. 5 · 5.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfb481247|en;en;120;Check yourself;8. Why is a fuse not put in parallel?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v05f3a56f|en;en;121;Check yourself;A) It could not cut the device's current;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf48fbf3b|en;en;122;Check yourself;B) The colour is wrong;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb4887e48|en;en;123;Check yourself;D) It costs too much;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v61c8d0a0|en;en;124;Check yourself;E) It glows;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v2051702e|en;en;125;Check yourself;Correct answer: A. Protection sits in the path of the whole current.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8be416ee|en;en;126;Check yourself;9. How should two equal heaters be joined to heat water faster?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfe8e51eb|en;en;127;Check yourself;A) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v91a20620|en;en;128;Check yourself;B) Remove one;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v8565c8f7|en;en;129;Check yourself;D) It makes no difference;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v4c4bbf6f|en;en;130;Check yourself;E) In parallel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb8a78512|en;en;131;Check yourself;Correct answer: E. The power is 4 times larger.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbcafc8a6|en;en;132;Check yourself;10. What is an advantage of series?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vcda0b035|en;en;133;Check yourself;A) Each is independent;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v29c12e5c|en;en;134;Check yourself;B) The voltage can be divided;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v48b5460c|en;en;135;Check yourself;D) The current is always large;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vda87706e|en;en;136;Check yourself;E) Nothing goes out;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v36b44ca6|en;en;137;Check yourself;Correct answer: B. That is why an LED gets a resistor.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v714a2408|en;en;138;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf26a7f2b|en;en;139;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va1c4e89e|en;en;140;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v354dc9af|en;en;141;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v6802cb46|en;en;142;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vbc142b42|en;en;143;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v799478a4|en;en;144;Project: a lamp with three modes;13. Project: a lamp with three modes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9f2ec02e|en;en;145;Project: a lamp with three modes;Task. With one battery and two bulbs make a lamp with three levels of brightness (series, single, parallel).;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vaea7f247|en;en;146;Project: a lamp with three modes;Materials: a 3–4.5 V battery, 2 equal bulbs, 2–3 switches, wires;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v9237b356|en;en;147;Project: a lamp with three modes;Limits: no switch position may cause a short circuit: the teacher checks the diagram first;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v50baa5d9|en;en;148;Project: a lamp with three modes;Product: the model, its diagram and a table of modes;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v1aa90ff0|en;en;149;Project: a lamp with three modes;Testing: measure the current and the bulb's voltage 3 times in each mode;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3dff0864|en;en;150;Project: a lamp with three modes;Improvement: calculate how long the battery lasts and mark the saving mode;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v00072456|en;en;151;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v3762c3fe|en;en;152;Knowledge map;Interest. Reconfigurable panel;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb25c0837|en;en;153;Knowledge map;Device. Lamp with three modes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v63fb24bc|en;en;154;Knowledge map;Phenomenon. How current and voltage are shared;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf1e27407|en;en;155;Knowledge map;Topic. nR, R/n, n²;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v68ebf317|en;en;156;Knowledge map;Experiment. Comparing equal bulbs;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vb5ce0893|en;en;157;Knowledge map;Career. Solar energy engineer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vfbd86031|en;en;158;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd973e6df|en;en;159;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd1403f61|en;en;160;Wrap-up;Exercise 4.13;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd8d72f25|en;en;161;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va47a0627|en;en;162;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v748d9131|en;en;163;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|v182c8573|en;en;164;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vf808b82d|en;en;165;Sources;Delft University of Technology: a reconfigurable solar panel, Nature Communications, 8 December 2023, DOI 10.1038/s41467-023-43927-3.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va8614d3b|en;en;166;Sources;OpenStax, University Physics 2, section 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|va3d34a2b|en;en;167;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-13|vd39a143c|en;en;168;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

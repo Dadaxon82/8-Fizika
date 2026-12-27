@@ -1,0 +1,520 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+5-3|va15464e7|uz;uz;1;;5.3. Masalalar: elektr energiyasi, J va kVt·soat;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e0f4623|uz;uz;2;;Bitta savolga javob bergan sun’iy intellekt qancha elektr sarflaydi? Choynak-chi? Endi ularni bitta birlikda solishtiramiz.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v34e377a5|uz;uz;3;Sun’iy intellektga bitta savol — necha joul?;1. Sun’iy intellektga bitta savol — necha joul?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4a7f19c5|uz;uz;4;Sun’iy intellektga bitta savol — necha joul?;Oddiy matnli savolga sun’iy intellekt taxminan 0,24–0,34 Wh elektr sarflaydi. Bu sonlarni 2026-yil 20-iyulda «Our World in Data» jamladi. Televizor shuncha energiyani 10 sekundda oladi. Juda murakkab topshiriq esa 50 Wh gacha yetishi mumkin.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vef30073c|uz;uz;5;Sun’iy intellektga bitta savol — necha joul?;Bitta savol arzimas. Lekin butun dunyodagi ma’lumotlar markazlari 2025-yilda taxminan 485 teravatt-soat elektr oldi, bu jahon sarfining 1,5 foizi. Joul, vatt-soat, kilovatt-soat, teravatt-soat: birliklarni erkin aylantira olmasangiz, bunday xabarni tekshira olmaysiz.;34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v15514600|uz;uz;6;Sun’iy intellektga bitta savol — necha joul?;Our World in Data, 20.07.2026 (Google, OpenAI, Epoch AI, IEA baholari asosida). Qurilmangizning o‘zi olgan energiya kirmaydi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2814ad09|uz;uz;7;Sun’iy intellektga bitta savol — necha joul?;Muammoli savol. Kuni bo‘yi yoniq turadigan 12 vattli modem va 10 minutda ishini tugatadigan 1800 vattli choynak: bir kunda qaysi biri ko‘proq elektr oladi?;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v583c99b4|uz;uz;8;Sun’iy intellektga bitta savol — necha joul?;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v15cab03c|uz;uz;9;Sun’iy intellektga bitta savol — necha joul?;"J, Wh, kWh va MJ ni bir-biriga aylantirasiz;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v39d8a2a1|uz;uz;10;Sun’iy intellektga bitta savol — necha joul?;"hisoblagichdan sarf va to‘lovni topasiz;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v167258f4|uz;uz;11;Sun’iy intellektga bitta savol — necha joul?;xabardagi energiya sonini tekshirasiz.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v112c874f|uz;uz;12;Sun’iy intellektga bitta savol — necha joul?;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v71be930d|uz;uz;13;Sun’iy intellektga bitta savol — necha joul?;1. 1 kWh necha joul?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8feb9f4e|uz;uz;14;Sun’iy intellektga bitta savol — necha joul?;1000 W · 3600 s = 3,6 MJ.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v1738739a|uz;uz;15;Sun’iy intellektga bitta savol — necha joul?;2. 500 W li asbob 2 soatda necha kWh oladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v681c30aa|uz;uz;16;Sun’iy intellektga bitta savol — necha joul?;0,5 · 2 = 1 kWh.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v39485615|uz;uz;17;Sun’iy intellektga bitta savol — necha joul?;Nomi. Ma’lumotlar markazlari sarfini hisoblash;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5ff9b3e9|uz;uz;18;Sun’iy intellektga bitta savol — necha joul?;"E’lon sanasi. 2026-yil 20-iyul (Our World in Data); 2026-yil 16-aprel (IEA)";10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v51518f3d|uz;uz;19;Sun’iy intellektga bitta savol — necha joul?;"Natija. 485 TWh, jahon elektrining 1,5% i (2025); bir yilda 17% o‘sish";9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v121afc73|uz;uz;20;Sun’iy intellektga bitta savol — necha joul?;Sharoit. IEA bahosi, kriptovalyuta kirmaydi. Boshqa tashkilot uni qo‘shib, 790 TWh deb baholagan;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v38f8ae0c|uz;uz;21;Sun’iy intellektga bitta savol — necha joul?;Maqomi. baholash, bevosita o‘lchov emas;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v937db88f|uz;uz;22;Sun’iy intellektga bitta savol — necha joul?;Kim aytgan. bir savol sarfini kompaniyalar o‘zi e’lon qilgan, mustaqil tekshirilgan ma’lumot kam;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3ba62656|uz;uz;23;Sun’iy intellektga bitta savol — necha joul?;"Manba. Our World in Data; IEA";4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc4ed0a3f|uz;uz;24;Sun’iy intellektga bitta savol — necha joul?;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v384da4eb|uz;uz;26;Kuzating va faraz qiling;Kattalar ruxsati bilan uyingiz hisoblagichi ekraniga qarang va sonni yozing. 24 soatdan keyin yana qarang. Ayirma necha kWh? U necha megajoul?;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e77ed3e|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: hisoblagichga faqat ko‘z bilan qaraladi: qutisi ochilmaydi, simlariga tegilmaydi. Balandda bo‘lsa, narvonga chiqilmaydi.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vabb99171|uz;uz;29;Joul juda kichik birlik;3. Joul juda kichik birlik;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va5141361|uz;uz;30;Joul juda kichik birlik;1 J — olmani 1 m ga ko‘tarish ishi. Bir oilaning bir kunlik elektri esa o‘nlab million joul. Shuning uchun energetikada boshqa birlik ishlatiladi.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve3a26be4|uz;uz;31;Joul juda kichik birlik;Birlik. Joulda. Nimaga mos;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3f18fd91|uz;uz;32;Joul juda kichik birlik;1 Wh. 3600 J. televizorning yarim minuti;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va17fc2be|uz;uz;33;Joul juda kichik birlik;1 kWh. 3,6 MJ. choynakning yarim soati;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf71a731d|uz;uz;34;Joul juda kichik birlik;1 MWh. 3,6 GJ. katta oilaning bir necha oyi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd70460e9|uz;uz;35;Joul juda kichik birlik;1 TWh. 3,6 PJ. shaharning yillik sarfi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v12dca2f6|uz;uz;36;Joul juda kichik birlik;Har qatorda birlik 1000 marta (oxirgisida million marta) katta.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdb913d92|uz;uz;37;Masalani yechish tartibi;4. Masalani yechish tartibi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbc98c6e3|uz;uz;38;Masalani yechish tartibi;Quvvatni kilovattda, vaqtni soatda yozing: javob darrov kWh chiqadi. Yoki ikkalasini SI da: vatt va sekund, javob joul.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5992db8e|uz;uz;39;Masalani yechish tartibi;Aralashtirmang: kW · s yoki W · soat ni oxirida aylantirish kerak.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v83fc4ccb|uz;uz;40;Masalani yechish tartibi;Bir necha asbob bo‘lsa, har biri uchun P · t ni toping va qo‘shing.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|veb4d0c9a|uz;uz;41;Masalani yechish tartibi;Hisoblagichda: keyingi ko‘rsatish − oldingi ko‘rsatish.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v300acd3e|uz;uz;42;Masalani yechish tartibi;To‘lov = sarf · tarif. Tarif o‘zgarib turadi, uni to‘lov qog‘ozidan oling.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va6c353f3|uz;uz;43;Masalani yechish tartibi;Yozuvida 150 W turgan muzlatgich 24 soatda 3,6 kWh olmaydi: kompressori vaqtning bir qismida ishlaydi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3ff36624|uz;uz;44;3D laboratoriya: hisoblagichni o‘qish;5. 3D laboratoriya: hisoblagichni o‘qish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v596b248e|uz;uz;45;3D laboratoriya: hisoblagichni o‘qish;Virtual hisoblagichga televizor, choynak, modem va muzlatgichni navbat bilan ulaymiz. Oldingi va keyingi sonlardan sarfni topamiz.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9919a6e7|uz;uz;46;3D laboratoriya: hisoblagichni o‘qish;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v41cf33ae|uz;uz;47;3D laboratoriya: hisoblagichni o‘qish;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9aee3f4a|uz;uz;48;3D laboratoriya: hisoblagichni o‘qish;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44ba1d9b|uz;uz;49;3D laboratoriya: hisoblagichni o‘qish;Haqiqiy laboratoriyada. Faqat virtual ish. Haqiqiy hisoblagichda tajriba qilinmaydi. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va87040f9|uz;uz;50;Kim ko‘p oladi: kuchlimi yoki sabrlimi?;6. Kim ko‘p oladi: kuchlimi yoki sabrlimi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfde3480d|uz;uz;51;Kim ko‘p oladi: kuchlimi yoki sabrlimi?;Choynak va konditsioner vaqtini o‘zgartirib, kunlik sarfni kuzating.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ved3b4c78|uz;uz;52;Kim ko‘p oladi: kuchlimi yoki sabrlimi?;Choynak 1800 W, LED 5 × 9 W, modem 12 W, muzlatgich o‘rtacha 50 W, konditsioner 900 W.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4cb723ab|uz;uz;53;Kim ko‘p oladi: kuchlimi yoki sabrlimi?;Modem kuniga 0,29 kWh, choynak 10 minutda 0,30 kWh oldi: deyarli teng! Energiya — quvvat va vaqt ko‘paytmasi, ya’ni P–t grafigi ostidagi yuza. Baland va tor to‘rtburchak past va uzuniga teng bo‘lishi mumkin.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd91f8a3b|uz;uz;54;Sarf va to‘lov;7. Sarf va to‘lov;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v77def7db|uz;uz;55;Sarf va to‘lov;"W teng P t, 1 kWh teng 3,6 ko‘paytirilgan 10 ning 6-darajasi J, W teng N 2 minus N 1. W — sarflangan elektr energiya; N₁, N₂ — hisoblagichning oldingi va keyingi ko‘rsatishi, kWh.";23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v437e98f1|uz;uz;56;Sarf va to‘lov;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve637b4a5|uz;uz;57;Sarf va to‘lov;Oshxonada 9 W li 4 ta LED kuniga 5 soat, 1,8 kW li choynak 15 minut, 700 W li mikroto‘lqinli pech 6 minut ishlaydi. 30 kunlik sarf?;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v58029820|uz;uz;58;Sarf va to‘lov;LED: 0,036 · 5 = 0,18 kWh. Choynak: 1,8 · 0,25 = 0,45 kWh. Pech: 0,7 · 0,1 = 0,07 kWh.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf7baeb86|uz;uz;59;Sarf va to‘lov;Bir kunda: 0,70 kWh. 30 kunda: 21 kWh ≈ 76 MJ.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5313b994|uz;uz;60;Sarf va to‘lov;Tekshirish: 21 · 3,6 = 75,6. Eng katta ulush choynakda, 64%.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8ea3b4af|uz;uz;61;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd98af0ad|uz;uz;62;Shu fikrlar to‘g‘rimi?;1. «kWh — bu kilovatt bo‘lingan soat».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6ce4a3ef|uz;uz;63;Shu fikrlar to‘g‘rimi?;Ko‘paytma: kilovatt · soat. Bo‘linma «kW/soat» quvvat o‘zgarishining tezligi bo‘lardi. Qayta tekshiring: 3 kW li asbob 2 soat ishlasa, 6 chiqadimi yoki 1,5?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfdf25d23|uz;uz;64;Shu fikrlar to‘g‘rimi?;2. «Hisoblagichdagi son — shu oygi sarf».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4c620c4c|uz;uz;65;Shu fikrlar to‘g‘rimi?;U o‘rnatilganidan beri jami sarf. Oylik sarf ikki sonning ayirmasi. Qayta tekshiring: laboratoriyada boshlang‘ich son 200 edi. Televizor shuncha sarfladimi?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc71f78d0|uz;uz;66;Shu fikrlar to‘g‘rimi?;3. «Kutish holatidagi asbob elektr olmaydi».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vafc3f9b3|uz;uz;67;Shu fikrlar to‘g‘rimi?;Oz bo‘lsa ham oladi va 24 soat davomida yig‘iladi. Qayta tekshiring: 2 W li kutish rejimi yiliga necha kWh?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v873473ba|uz;uz;68;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9737d751|uz;uz;69;Atrofimizda va texnologiyada;To‘lov qog‘ozi. Unda oldingi va keyingi ko‘rsatish, ayirma va tarif yoziladi. O‘zingiz qayta hisoblab ko‘ring.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v07af4078|uz;uz;70;Atrofimizda va texnologiyada;Telefon batareyasi. 15 Wh atrofida: uni to‘ldirish 0,02 kWh, bir yilda ham 7 kWh ga yaqin.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v18e6cd0c|uz;uz;71;Atrofimizda va texnologiyada;Elektromobil. 60 kWh li batareyasi oddiy oilaning bir necha kunlik elektriga teng.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v87333b7e|uz;uz;72;Atrofimizda va texnologiyada;Bitta savoldan teravatt-soatgacha;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2db10bbe|uz;uz;73;Atrofimizda va texnologiyada;0,3 Wh li savol — 1080 J, ya’ni 1 stakan suvni 1,3 gradusga isitadigan energiya. Bir kunda milliard savol bo‘lsa, 300 MWh chiqadi. Murakkab topshiriqlar 50 Wh gacha borgani uchun umumiy son savollar soniga emas, ularning turiga ko‘proq bog‘liq. IEA ga ko‘ra, bitta topshiriq sarfi tez kamaymoqda, lekin foydalanish undan tez o‘smoqda: 2025-yilda ma’lumotlar markazlari elektri 17 foizga oshdi. Bu sonlar baho. Tashkilotlar 485 va 790 TWh deb farqli aytadi, chunki nimani qo‘shishni turlicha tanlagan.;64;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v582767d1|uz;uz;74;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2113f082|uz;uz;75;Atrofimizda va texnologiyada;Matematika. P–t grafigida energiya qanday shaklning yuzasi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9d7bd5f7|uz;uz;76;Atrofimizda va texnologiyada;Informatika. Elektron jadvalda oylik sarf va to‘lovni hisoblaydigan formula yozing.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vca7cfeec|uz;uz;77;Atrofimizda va texnologiyada;Mas’uliyat savoli. Uy vazifangizni sun’iy intellektga 20 marta qayta so‘radingiz. Elektr sarfi muhimmi yoki o‘zingiz o‘ylamaganingizmi? Fikringizni son bilan asoslang.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9b7f7e45|uz;uz;78;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v91a02326|uz;uz;79;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5c6aa23e|uz;uz;80;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5dca71fa|uz;uz;81;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vcd8483a1|uz;uz;82;O‘zingizni tekshiring;1. Uy hisoblagichi nimani yozadi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdc593210|uz;uz;83;O‘zingizni tekshiring;A) quvvatni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve9b81297|uz;uz;84;O‘zingizni tekshiring;B) kuchlanishni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfc6ac566|uz;uz;85;O‘zingizni tekshiring;D) tok kuchini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve9fa5cb9|uz;uz;86;O‘zingizni tekshiring;E) elektr energiyani;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd584f56b|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: E. Birligi kilovatt-soat.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3451dd1e|uz;uz;88;O‘zingizni tekshiring;2. 1 kWh necha joul?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8e1e8810|uz;uz;89;O‘zingizni tekshiring;A) 3600;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v54523849|uz;uz;90;O‘zingizni tekshiring;B) 1000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v96d8c35c|uz;uz;91;O‘zingizni tekshiring;D) 60 000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd44df7db|uz;uz;92;O‘zingizni tekshiring;E) 3 600 000;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8a7d372e|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: E. 1000 · 3600.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v1e027831|uz;uz;94;O‘zingizni tekshiring;3. 3 kW li asbob 4 soat ishladi. Energiya qancha?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v266fd703|uz;uz;95;O‘zingizni tekshiring;A) 0,75 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v95438e60|uz;uz;96;O‘zingizni tekshiring;B) 7 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbaf95127|uz;uz;97;O‘zingizni tekshiring;D) 12 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v488c8a27|uz;uz;98;O‘zingizni tekshiring;E) 12 kW;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7464de7a|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: D. 3 · 4 = 12.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v48bd769f|uz;uz;100;O‘zingizni tekshiring;4. Hisoblagich 200 dan 260 kWh ga yetdi. Sarf qancha?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b77e0fa|uz;uz;101;O‘zingizni tekshiring;A) 60 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v660f06d5|uz;uz;102;O‘zingizni tekshiring;B) 260 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb7b740ea|uz;uz;103;O‘zingizni tekshiring;D) 460 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v41c591c5|uz;uz;104;O‘zingizni tekshiring;E) 200 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44705503|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: A. 260 − 200.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v26bc15a2|uz;uz;106;O‘zingizni tekshiring;5. 500 W necha kilovatt?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b8c7d73|uz;uz;107;O‘zingizni tekshiring;A) 5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdaa80b8d|uz;uz;108;O‘zingizni tekshiring;B) 50;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbe1fced1|uz;uz;109;O‘zingizni tekshiring;D) 0,05;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8bf06236|uz;uz;110;O‘zingizni tekshiring;E) 0,5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6cae886c|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: E. 1 kW = 1000 W.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v685baddc|uz;uz;112;O‘zingizni tekshiring;6. Qaysi yozuv energiyani bildiradi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3a77a590|uz;uz;113;O‘zingizni tekshiring;A) 5 kW;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc29b95e9|uz;uz;114;O‘zingizni tekshiring;B) 5 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2f27e9f2|uz;uz;115;O‘zingizni tekshiring;D) 5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc8bf9ecb|uz;uz;116;O‘zingizni tekshiring;E) 5 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve71abeba|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: B. Kilovatt esa quvvat birligi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v42d218e8|uz;uz;118;O‘zingizni tekshiring;7. Quvvati kichik asbob qachon ko‘p energiya oladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va186a1aa|uz;uz;119;O‘zingizni tekshiring;A) uzoq ishlaganda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44107f19|uz;uz;120;O‘zingizni tekshiring;B) hech qachon;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b85c27d|uz;uz;121;O‘zingizni tekshiring;D) sovuqda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9ce9d2a0|uz;uz;122;O‘zingizni tekshiring;E) o‘chiq bo‘lsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e033947|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: A. W = P · t.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8ff2814f|uz;uz;124;O‘zingizni tekshiring;8. Kutish holatidagi televizor energiya oladimi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va231d9c9|uz;uz;125;O‘zingizni tekshiring;A) ha, ozgina;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdb8b43a1|uz;uz;126;O‘zingizni tekshiring;B) yo‘q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v011c643f|uz;uz;127;O‘zingizni tekshiring;D) yoniqdagidek;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc9e5fe7f|uz;uz;128;O‘zingizni tekshiring;E) qaytarib beradi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vffe9714d|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: A. Uzoq vaqtda u yig‘iladi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v479fa4ee|uz;uz;130;O‘zingizni tekshiring;9. Quvvat grafigi ostidagi yuza nima?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbfc4639b|uz;uz;131;O‘zingizni tekshiring;A) kuchlanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va72adb67|uz;uz;132;O‘zingizni tekshiring;B) energiya;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve54195a5|uz;uz;133;O‘zingizni tekshiring;D) qarshilik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb586fc2f|uz;uz;134;O‘zingizni tekshiring;E) tok;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v32721bb4|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: B. Quvvat vaqtga ko‘paytiriladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb22dd4ec|uz;uz;136;O‘zingizni tekshiring;10. 60 W li lampa o‘rniga 10 W lisi qo‘yildi. 100 soatda necha kWh tejaldi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf8e851dd|uz;uz;137;O‘zingizni tekshiring;A) 6;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0b1464a0|uz;uz;138;O‘zingizni tekshiring;B) 5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v80a7eefd|uz;uz;139;O‘zingizni tekshiring;D) 50;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v14c49dc1|uz;uz;140;O‘zingizni tekshiring;E) 1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf003510a|uz;uz;141;O‘zingizni tekshiring;To‘g‘ri javob: B. 50 W · 100 h = 5000 Wh.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v714a2408|uz;uz;142;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf26a7f2b|uz;uz;143;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va1c4e89e|uz;uz;144;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v354dc9af|uz;uz;145;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6802cb46|uz;uz;146;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbc142b42|uz;uz;147;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2557bd02|uz;uz;148;Loyiha: bir haftalik energiya kundaligi;13. Loyiha: bir haftalik energiya kundaligi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf17ffb74|uz;uz;149;Loyiha: bir haftalik energiya kundaligi;Vazifa. Oilangizning bir haftalik elektr sarfini kuzatib, uni asboblarga taqsimlang.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2bca2c44|uz;uz;150;Loyiha: bir haftalik energiya kundaligi;Material: hisoblagich ekrani, daftar yoki elektron jadval;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5b8c84b5|uz;uz;151;Loyiha: bir haftalik energiya kundaligi;"Cheklov: hisoblagichga tegilmaydi, faqat o‘qiladi; kattalar xabardor";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v277fb182|uz;uz;152;Loyiha: bir haftalik energiya kundaligi;Mahsulot: 7 kunlik grafik va asboblar jadvali;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0a47d394|uz;uz;153;Loyiha: bir haftalik energiya kundaligi;Sinash: asboblar yig‘indisi hisoblagich ayirmasidan necha foiz farq qiladi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v23427dbb|uz;uz;154;Loyiha: bir haftalik energiya kundaligi;Takomillashtirish: farqni kamaytirish uchun qaysi asbob vaqtini aniqroq yozasiz?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v00072456|uz;uz;155;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7b089e67|uz;uz;156;Bilimlar xaritasi;Qiziqish. Sun’iy intellekt sarfi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9330b53c|uz;uz;157;Bilimlar xaritasi;Qurilma. Elektr hisoblagich;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4c16f43a|uz;uz;158;Bilimlar xaritasi;Hodisa. Energiya to‘planishi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44e2a771|uz;uz;159;Bilimlar xaritasi;Mavzu. W = Pt, 1 kWh = 3,6 MJ;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfcb6e817|uz;uz;160;Bilimlar xaritasi;Tajriba. Virtual hisoblagich;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v11e8618c|uz;uz;161;Bilimlar xaritasi;Kasb. Energiya auditori, ma’lumot tahlilchisi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfbd86031|uz;uz;162;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd973e6df|uz;uz;163;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v702651ec|uz;uz;164;Yakun;5.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd8d72f25|uz;uz;165;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v182c8573|uz;uz;168;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdecce834|uz;uz;169;Manbalar;Our World in Data: ma’lumotlar markazlari va sun’iy intellekt, 2026-yil 20-iyul.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8eba5f76|uz;uz;170;Manbalar;Xalqaro energetika agentligi (IEA) xabari, 2026-yil 16-aprel.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v921120b5|uz;uz;171;Manbalar;OpenStax, University Physics 2, 9.5-bo‘lim, kWh narxi misoli.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va3d34a2b|uz;uz;172;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd39a143c|uz;uz;173;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va15464e7|ru;ru;1;;5.3. Задачи: электроэнергия, Дж и кВт·ч;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e0f4623|ru;ru;2;;Сколько электричества тратит искусственный интеллект на один ответ? А чайник? Сравним их в одних единицах.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v34e377a5|ru;ru;3;Один вопрос искусственному интеллекту: сколько джоулей?;1. Один вопрос искусственному интеллекту: сколько джоулей?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4a7f19c5|ru;ru;4;Один вопрос искусственному интеллекту: сколько джоулей?;На простой текстовый вопрос искусственный интеллект тратит примерно 0,24–0,34 Вт·ч электроэнергии. Эти числа 20 июля 2026 года собрал «Our World in Data». Телевизор берёт столько за 10 секунд. А очень сложное задание может потребовать до 50 Вт·ч.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vef30073c|ru;ru;5;Один вопрос искусственному интеллекту: сколько джоулей?;Один вопрос это мелочь. Но центры обработки данных всего мира в 2025 году взяли примерно 485 тераватт-часов, это 1,5 процента мирового потребления. Джоуль, ватт-час, киловатт-час, тераватт-час: не умея переводить единицы, такую новость не проверить.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v15514600|ru;ru;6;Один вопрос искусственному интеллекту: сколько джоулей?;Our World in Data, 20.07.2026 (по оценкам Google, OpenAI, Epoch AI, IEA). Энергия вашего собственного устройства не входит.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2814ad09|ru;ru;7;Один вопрос искусственному интеллекту: сколько джоулей?;Проблемный вопрос. Роутер 12 ватт, включённый весь день, и чайник 1800 ватт, который справляется за 10 минут: кто за день берёт больше электроэнергии?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v583c99b4|ru;ru;8;Один вопрос искусственному интеллекту: сколько джоулей?;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v15cab03c|ru;ru;9;Один вопрос искусственному интеллекту: сколько джоулей?;"переводить друг в друга Дж, Вт·ч, кВт·ч и МДж;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v39d8a2a1|ru;ru;10;Один вопрос искусственному интеллекту: сколько джоулей?;"находить по счётчику расход и оплату;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v167258f4|ru;ru;11;Один вопрос искусственному интеллекту: сколько джоулей?;проверять число энергии в новости.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v112c874f|ru;ru;12;Один вопрос искусственному интеллекту: сколько джоулей?;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v71be930d|ru;ru;13;Один вопрос искусственному интеллекту: сколько джоулей?;1. Сколько джоулей в 1 кВт·ч?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8feb9f4e|ru;ru;14;Один вопрос искусственному интеллекту: сколько джоулей?;1000 Вт · 3600 с = 3,6 МДж.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v1738739a|ru;ru;15;Один вопрос искусственному интеллекту: сколько джоулей?;2. Сколько кВт·ч берёт прибор 500 Вт за 2 часа?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v681c30aa|ru;ru;16;Один вопрос искусственному интеллекту: сколько джоулей?;0,5 · 2 = 1 кВт·ч.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v39485615|ru;ru;17;Один вопрос искусственному интеллекту: сколько джоулей?;Название. Расчёт потребления центров данных;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5ff9b3e9|ru;ru;18;Один вопрос искусственному интеллекту: сколько джоулей?;"Дата сообщения. 20 июля 2026 года (Our World in Data); 16 апреля 2026 года (IEA)";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v51518f3d|ru;ru;19;Один вопрос искусственному интеллекту: сколько джоулей?;"Результат. 485 ТВт·ч, 1,5% мировой электроэнергии (2025); рост за год 17%";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v121afc73|ru;ru;20;Один вопрос искусственному интеллекту: сколько джоулей?;Условия. оценка IEA, криптовалюты не входят. Другая организация с ними получила 790 ТВт·ч;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v38f8ae0c|ru;ru;21;Один вопрос искусственному интеллекту: сколько джоулей?;Статус. оценка, а не прямое измерение;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v937db88f|ru;ru;22;Один вопрос искусственному интеллекту: сколько джоулей?;Кто сообщил. расход на один вопрос компании объявили сами, независимо проверенных данных мало;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3ba62656|ru;ru;23;Один вопрос искусственному интеллекту: сколько джоулей?;"Источник. Our World in Data; IEA";3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc4ed0a3f|ru;ru;24;Один вопрос искусственному интеллекту: сколько джоулей?;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v384da4eb|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;С разрешения взрослых посмотрите на экран домашнего счётчика и запишите число. Через 24 часа посмотрите снова. Сколько кВт·ч составляет разность? Сколько это мегаджоулей?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e77ed3e|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: на счётчик только смотрят: коробку не открывают, проводов не касаются. Если он высоко, на лестницу не поднимаются.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vabb99171|ru;ru;29;Джоуль это очень маленькая единица;3. Джоуль это очень маленькая единица;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va5141361|ru;ru;30;Джоуль это очень маленькая единица;1 Дж это работа, чтобы поднять яблоко на 1 м. А электричество семьи за один день это десятки миллионов джоулей. Поэтому в энергетике берут другую единицу.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve3a26be4|ru;ru;31;Джоуль это очень маленькая единица;Единица. В джоулях. Чему соответствует;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3f18fd91|ru;ru;32;Джоуль это очень маленькая единица;1 Вт·ч. 3600 Дж. полминуты телевизора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va17fc2be|ru;ru;33;Джоуль это очень маленькая единица;1 кВт·ч. 3,6 МДж. полчаса чайника;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf71a731d|ru;ru;34;Джоуль это очень маленькая единица;1 МВт·ч. 3,6 GJ. несколько месяцев большой семьи;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd70460e9|ru;ru;35;Джоуль это очень маленькая единица;1 ТВт·ч. 3,6 PJ. год целого города;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v12dca2f6|ru;ru;36;Джоуль это очень маленькая единица;В каждой строке единица в 1000 раз больше (в последней в миллион раз).;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdb913d92|ru;ru;37;Порядок решения задачи;4. Порядок решения задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbc98c6e3|ru;ru;38;Порядок решения задачи;Записывайте мощность в киловаттах, а время в часах: ответ сразу в кВт·ч. Или обе величины в СИ: ватты и секунды, ответ в джоулях.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5992db8e|ru;ru;39;Порядок решения задачи;Не смешивайте: кВт · с или Вт · ч в конце придётся переводить.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v83fc4ccb|ru;ru;40;Порядок решения задачи;Если приборов несколько, найдите P · t для каждого и сложите.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|veb4d0c9a|ru;ru;41;Порядок решения задачи;По счётчику: новое показание − прежнее показание.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v300acd3e|ru;ru;42;Порядок решения задачи;Оплата = расход · тариф. Тариф меняется, берите его из квитанции.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va6c353f3|ru;ru;43;Порядок решения задачи;Холодильник с надписью 150 Вт за 24 часа не возьмёт 3,6 кВт·ч: его компрессор работает только часть времени.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3ff36624|ru;ru;44;3D-лаборатория: чтение счётчика;5. 3D-лаборатория: чтение счётчика;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v596b248e|ru;ru;45;3D-лаборатория: чтение счётчика;К виртуальному счётчику по очереди подключим телевизор, чайник, роутер и холодильник. Расход найдём по прежнему и новому показаниям.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9919a6e7|ru;ru;46;3D-лаборатория: чтение счётчика;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v41cf33ae|ru;ru;47;3D-лаборатория: чтение счётчика;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9aee3f4a|ru;ru;48;3D-лаборатория: чтение счётчика;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44ba1d9b|ru;ru;49;3D-лаборатория: чтение счётчика;В настоящей лаборатории. Работа только виртуальная. С настоящим счётчиком опытов не делают. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va87040f9|ru;ru;50;Кто берёт больше: мощный или терпеливый?;6. Кто берёт больше: мощный или терпеливый?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfde3480d|ru;ru;51;Кто берёт больше: мощный или терпеливый?;Меняйте время чайника и кондиционера и следите за дневным расходом.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ved3b4c78|ru;ru;52;Кто берёт больше: мощный или терпеливый?;Чайник 1800 Вт, светодиоды 5 × 9 Вт, роутер 12 Вт, холодильник в среднем 50 Вт, кондиционер 900 Вт.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4cb723ab|ru;ru;53;Кто берёт больше: мощный или терпеливый?;Роутер взял за день 0,29 кВт·ч, чайник за 10 минут 0,30 кВт·ч: почти поровну! Энергия это произведение мощности на время, то есть площадь под графиком P–t. Высокий узкий прямоугольник может быть равен низкому и длинному.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd91f8a3b|ru;ru;54;Расход и оплата;7. Расход и оплата;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v77def7db|ru;ru;55;Расход и оплата;"W равно P t, 1 кВт·ч равно 3,6 умножить на 10 в степени 6 Дж, W равно N 2 минус N 1. W — израсходованная электроэнергия; N₁, N₂ — прежнее и новое показания счётчика, кВт·ч.";15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v437e98f1|ru;ru;56;Расход и оплата;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve637b4a5|ru;ru;57;Расход и оплата;На кухне 4 светодиода по 9 Вт горят 5 часов в день, чайник 1,8 кВт работает 15 минут, микроволновка 700 Вт 6 минут. Каков расход за 30 дней?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v58029820|ru;ru;58;Расход и оплата;Светодиоды: 0,036 · 5 = 0,18 кВт·ч. Чайник: 1,8 · 0,25 = 0,45 кВт·ч. Микроволновка: 0,7 · 0,1 = 0,07 кВт·ч.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf7baeb86|ru;ru;59;Расход и оплата;За день: 0,70 кВт·ч. За 30 дней: 21 кВт·ч ≈ 76 МДж.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5313b994|ru;ru;60;Расход и оплата;Проверка: 21 · 3,6 = 75,6. Наибольшая доля у чайника, 64%.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8ea3b4af|ru;ru;61;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd98af0ad|ru;ru;62;Верны ли эти утверждения?;1. «кВт·ч это киловатт, делённый на час».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6ce4a3ef|ru;ru;63;Верны ли эти утверждения?;Это произведение: киловатт · час. Частное «кВт/ч» было бы скоростью изменения мощности. Проверьте снова: прибор 3 кВт работал 2 часа: получится 6 или 1,5?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfdf25d23|ru;ru;64;Верны ли эти утверждения?;2. «Число на счётчике это расход за месяц».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4c620c4c|ru;ru;65;Верны ли эти утверждения?;Это весь расход с момента установки. Месячный расход равен разности двух чисел. Проверьте снова: в лаборатории начальное число было 200. Разве столько взял телевизор?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc71f78d0|ru;ru;66;Верны ли эти утверждения?;3. «Прибор в режиме ожидания не берёт электричества».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vafc3f9b3|ru;ru;67;Верны ли эти утверждения?;Берёт, хоть и мало, и за 24 часа накапливается. Проверьте снова: сколько кВт·ч в год берёт режим ожидания 2 Вт?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v873473ba|ru;ru;68;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9737d751|ru;ru;69;Вокруг нас и в технике;Квитанция. В ней есть прежнее и новое показания, разность и тариф. Пересчитайте сами.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v07af4078|ru;ru;70;Вокруг нас и в технике;Батарея телефона. Около 15 Вт·ч: зарядка берёт 0,02 кВт·ч, а за год примерно 7 кВт·ч.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v18e6cd0c|ru;ru;71;Вокруг нас и в технике;Электромобиль. Его батарея 60 кВт·ч равна электричеству обычной семьи за несколько дней.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v87333b7e|ru;ru;72;Вокруг нас и в технике;От одного вопроса до тераватт-часов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2db10bbe|ru;ru;73;Вокруг нас и в технике;Вопрос на 0,3 Вт·ч это 1080 Дж: столько нужно, чтобы нагреть 1 стакан воды на 1,3 градуса. Миллиард вопросов в день даёт 300 МВт·ч. Сложные задания доходят до 50 Вт·ч, поэтому сумма зависит не столько от числа вопросов, сколько от их вида. По данным IEA, расход на одно задание быстро падает, но пользуются ими всё больше: в 2025 году центры данных взяли на 17 процентов больше. Эти числа оценки. Организации называют 485 и 790 ТВт·ч, потому что по-разному выбрали, что считать.;42;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v582767d1|ru;ru;74;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2113f082|ru;ru;75;Вокруг нас и в технике;Математика. Площадь какой фигуры на графике P–t даёт энергию?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9d7bd5f7|ru;ru;76;Вокруг нас и в технике;Информатика. Напишите в электронной таблице формулу для месячного расхода и оплаты.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vca7cfeec|ru;ru;77;Вокруг нас и в технике;Вопрос об ответственности. Вы 20 раз переспросили искусственный интеллект о домашнем задании. Что важнее: расход электричества или то, что вы не думали сами? Обоснуйте числом.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9b7f7e45|ru;ru;78;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v91a02326|ru;ru;79;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5c6aa23e|ru;ru;80;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5dca71fa|ru;ru;81;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vcd8483a1|ru;ru;82;Проверьте себя;1. Что записывает домашний счётчик?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdc593210|ru;ru;83;Проверьте себя;A) мощность;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve9b81297|ru;ru;84;Проверьте себя;B) напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfc6ac566|ru;ru;85;Проверьте себя;D) силу тока;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve9fa5cb9|ru;ru;86;Проверьте себя;E) электроэнергию;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd584f56b|ru;ru;87;Проверьте себя;Верный ответ: E. Единица киловатт-час.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3451dd1e|ru;ru;88;Проверьте себя;2. Сколько джоулей в 1 кВт·ч?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8e1e8810|ru;ru;89;Проверьте себя;A) 3600;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v54523849|ru;ru;90;Проверьте себя;B) 1000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v96d8c35c|ru;ru;91;Проверьте себя;D) 60 000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd44df7db|ru;ru;92;Проверьте себя;E) 3 600 000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8a7d372e|ru;ru;93;Проверьте себя;Верный ответ: E. 1000 · 3600.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v1e027831|ru;ru;94;Проверьте себя;3. Прибор 3 кВт работал 4 часа. Какова энергия?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v266fd703|ru;ru;95;Проверьте себя;A) 0,75 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v95438e60|ru;ru;96;Проверьте себя;B) 7 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbaf95127|ru;ru;97;Проверьте себя;D) 12 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v488c8a27|ru;ru;98;Проверьте себя;E) 12 кВт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7464de7a|ru;ru;99;Проверьте себя;Верный ответ: D. 3 · 4 = 12.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v48bd769f|ru;ru;100;Проверьте себя;4. Счётчик изменился с 200 до 260 кВт·ч. Каков расход?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b77e0fa|ru;ru;101;Проверьте себя;A) 60 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v660f06d5|ru;ru;102;Проверьте себя;B) 260 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb7b740ea|ru;ru;103;Проверьте себя;D) 460 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v41c591c5|ru;ru;104;Проверьте себя;E) 200 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44705503|ru;ru;105;Проверьте себя;Верный ответ: A. 260 − 200.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v26bc15a2|ru;ru;106;Проверьте себя;5. Сколько киловатт в 500 Вт?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b8c7d73|ru;ru;107;Проверьте себя;A) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdaa80b8d|ru;ru;108;Проверьте себя;B) 50;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbe1fced1|ru;ru;109;Проверьте себя;D) 0,05;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8bf06236|ru;ru;110;Проверьте себя;E) 0,5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6cae886c|ru;ru;111;Проверьте себя;Верный ответ: E. 1 кВт = 1000 Вт.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v685baddc|ru;ru;112;Проверьте себя;6. Какая запись обозначает энергию?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3a77a590|ru;ru;113;Проверьте себя;A) 5 кВт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc29b95e9|ru;ru;114;Проверьте себя;B) 5 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2f27e9f2|ru;ru;115;Проверьте себя;D) 5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc8bf9ecb|ru;ru;116;Проверьте себя;E) 5 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve71abeba|ru;ru;117;Проверьте себя;Верный ответ: B. А киловатт единица мощности.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v42d218e8|ru;ru;118;Проверьте себя;7. Когда прибор малой мощности берёт много энергии?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va186a1aa|ru;ru;119;Проверьте себя;A) при долгой работе;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44107f19|ru;ru;120;Проверьте себя;B) никогда;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b85c27d|ru;ru;121;Проверьте себя;D) на морозе;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9ce9d2a0|ru;ru;122;Проверьте себя;E) когда выключен;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e033947|ru;ru;123;Проверьте себя;Верный ответ: A. W = P · t.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8ff2814f|ru;ru;124;Проверьте себя;8. Берёт ли энергию телевизор в режиме ожидания?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va231d9c9|ru;ru;125;Проверьте себя;A) да, немного;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdb8b43a1|ru;ru;126;Проверьте себя;B) нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v011c643f|ru;ru;127;Проверьте себя;D) как включённый;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc9e5fe7f|ru;ru;128;Проверьте себя;E) отдаёт обратно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vffe9714d|ru;ru;129;Проверьте себя;Верный ответ: A. За долгое время она накапливается.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v479fa4ee|ru;ru;130;Проверьте себя;9. Что такое площадь под графиком мощности?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbfc4639b|ru;ru;131;Проверьте себя;A) напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va72adb67|ru;ru;132;Проверьте себя;B) энергия;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve54195a5|ru;ru;133;Проверьте себя;D) сопротивление;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb586fc2f|ru;ru;134;Проверьте себя;E) ток;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v32721bb4|ru;ru;135;Проверьте себя;Верный ответ: B. Мощность умножают на время.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb22dd4ec|ru;ru;136;Проверьте себя;10. Вместо лампы 60 Вт поставили 10 Вт. Сколько кВт·ч сэкономили за 100 часов?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf8e851dd|ru;ru;137;Проверьте себя;A) 6;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0b1464a0|ru;ru;138;Проверьте себя;B) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v80a7eefd|ru;ru;139;Проверьте себя;D) 50;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v14c49dc1|ru;ru;140;Проверьте себя;E) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf003510a|ru;ru;141;Проверьте себя;Верный ответ: B. 50 Вт · 100 ч = 5000 Вт·ч.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v714a2408|ru;ru;142;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf26a7f2b|ru;ru;143;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va1c4e89e|ru;ru;144;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v354dc9af|ru;ru;145;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6802cb46|ru;ru;146;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbc142b42|ru;ru;147;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2557bd02|ru;ru;148;Проект: недельный дневник энергии;13. Проект: недельный дневник энергии;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf17ffb74|ru;ru;149;Проект: недельный дневник энергии;Задача. Неделю следите за расходом электричества в семье и распределите его по приборам.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2bca2c44|ru;ru;150;Проект: недельный дневник энергии;Материалы: экран счётчика, тетрадь или электронная таблица;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5b8c84b5|ru;ru;151;Проект: недельный дневник энергии;"Ограничения: счётчик не трогают, только читают; взрослые знают об этом";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v277fb182|ru;ru;152;Проект: недельный дневник энергии;Результат: график за 7 дней и таблица приборов;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0a47d394|ru;ru;153;Проект: недельный дневник энергии;Испытание: на сколько процентов сумма по приборам отличается от разности показаний?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v23427dbb|ru;ru;154;Проект: недельный дневник энергии;Улучшение: время какого прибора вы запишете точнее, чтобы уменьшить разницу?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v00072456|ru;ru;155;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7b089e67|ru;ru;156;Карта знаний;Интерес. Расход искусственного интеллекта;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9330b53c|ru;ru;157;Карта знаний;Устройство. Электрический счётчик;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4c16f43a|ru;ru;158;Карта знаний;Явление. Накопление энергии;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44e2a771|ru;ru;159;Карта знаний;Тема. W = Pt, 1 кВт·ч = 3,6 МДж;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfcb6e817|ru;ru;160;Карта знаний;Опыт. Виртуальный счётчик;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v11e8618c|ru;ru;161;Карта знаний;Профессия. Энергоаудитор, аналитик данных;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfbd86031|ru;ru;162;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v702651ec|ru;ru;164;Итог;Упражнение 5.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdecce834|ru;ru;169;Источники;Our World in Data: центры данных и искусственный интеллект, 20 июля 2026 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8eba5f76|ru;ru;170;Источники;Сообщение Международного энергетического агентства (IEA), 16 апреля 2026 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v921120b5|ru;ru;171;Источники;OpenStax, University Physics 2, раздел 9.5, пример с ценой кВт·ч.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va3d34a2b|ru;ru;172;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd39a143c|ru;ru;173;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va15464e7|en;en;1;;5.3. Problems: electrical energy, J and kWh;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e0f4623|en;en;2;;How much electricity does artificial intelligence use to answer one question? And a kettle? Now we compare them in one unit.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v34e377a5|en;en;3;One question to artificial intelligence: how many joules?;1. One question to artificial intelligence: how many joules?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4a7f19c5|en;en;4;One question to artificial intelligence: how many joules?;Artificial intelligence uses about 0.24–0.34 Wh of electricity for a simple text question. “Our World in Data” collected these numbers on 20 July 2026. A TV takes that much energy in 10 seconds. A very complex task can need up to 50 Wh.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vef30073c|en;en;5;One question to artificial intelligence: how many joules?;One question is nothing. But in 2025 the world's data centres took about 485 terawatt-hours, which is 1.5 per cent of the world's use. Joule, watt-hour, kilowatt-hour, terawatt-hour: if you cannot change units freely, you cannot check such news.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v15514600|en;en;6;One question to artificial intelligence: how many joules?;Our World in Data, 20.07.2026 (from estimates by Google, OpenAI, Epoch AI, IEA). The energy of your own device is not included.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2814ad09|en;en;7;One question to artificial intelligence: how many joules?;The big question. A 12 watt router that is on all day and an 1800 watt kettle that finishes in 10 minutes: which takes more electricity in a day?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v583c99b4|en;en;8;One question to artificial intelligence: how many joules?;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v15cab03c|en;en;9;One question to artificial intelligence: how many joules?;"change J, Wh, kWh and MJ into one another;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v39d8a2a1|en;en;10;One question to artificial intelligence: how many joules?;"find the use and the payment from a meter;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v167258f4|en;en;11;One question to artificial intelligence: how many joules?;check an energy number in the news.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v112c874f|en;en;12;One question to artificial intelligence: how many joules?;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v71be930d|en;en;13;One question to artificial intelligence: how many joules?;1. How many joules are there in 1 kWh?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8feb9f4e|en;en;14;One question to artificial intelligence: how many joules?;1000 W · 3600 s = 3.6 MJ.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v1738739a|en;en;15;One question to artificial intelligence: how many joules?;2. How many kWh does a 500 W device take in 2 hours?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v681c30aa|en;en;16;One question to artificial intelligence: how many joules?;0.5 · 2 = 1 kWh.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v39485615|en;en;17;One question to artificial intelligence: how many joules?;Name. Working out what data centres use;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5ff9b3e9|en;en;18;One question to artificial intelligence: how many joules?;"Date announced. 20 July 2026 (Our World in Data); 16 April 2026 (IEA)";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v51518f3d|en;en;19;One question to artificial intelligence: how many joules?;"Result. 485 TWh, 1.5% of the world's electricity (2025); up 17% in a year";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v121afc73|en;en;20;One question to artificial intelligence: how many joules?;Conditions. an IEA estimate without cryptocurrency. Another organisation included it and got 790 TWh;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v38f8ae0c|en;en;21;One question to artificial intelligence: how many joules?;Status. an estimate, not a direct measurement;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v937db88f|en;en;22;One question to artificial intelligence: how many joules?;"Source of the claim. companies gave the use per question themselves; little of it has been checked independently";10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3ba62656|en;en;23;One question to artificial intelligence: how many joules?;"Source. Our World in Data; IEA";3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc4ed0a3f|en;en;24;One question to artificial intelligence: how many joules?;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v384da4eb|en;en;26;Observe and make a hypothesis;With an adult's permission look at your home meter's screen and write down the number. Look again after 24 hours. How many kWh is the difference? How many megajoules is that?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e77ed3e|en;en;27;Observe and make a hypothesis;Safety: only look at the meter: do not open its box or touch its wires. If it is high up, do not climb a ladder.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vabb99171|en;en;29;The joule is a very small unit;3. The joule is a very small unit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va5141361|en;en;30;The joule is a very small unit;1 J is the work to raise an apple by 1 m. A family's electricity for one day is tens of millions of joules. That is why another unit is used in the energy industry.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve3a26be4|en;en;31;The joule is a very small unit;Unit. In joules. What it matches;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3f18fd91|en;en;32;The joule is a very small unit;1 Wh. 3600 J. half a minute of TV;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va17fc2be|en;en;33;The joule is a very small unit;1 kWh. 3.6 MJ. half an hour of a kettle;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf71a731d|en;en;34;The joule is a very small unit;1 MWh. 3.6 GJ. several months of a large family;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd70460e9|en;en;35;The joule is a very small unit;1 TWh. 3.6 PJ. a year of a whole city;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v12dca2f6|en;en;36;The joule is a very small unit;In each row the unit is 1000 times larger (a million times in the last one).;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdb913d92|en;en;37;How to solve such a problem;4. How to solve such a problem;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbc98c6e3|en;en;38;How to solve such a problem;Write the power in kilowatts and the time in hours: the answer comes out in kWh. Or use SI for both: watts and seconds give joules.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5992db8e|en;en;39;How to solve such a problem;Do not mix them: kW · s or W · h must be changed at the end.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v83fc4ccb|en;en;40;How to solve such a problem;If there are several devices, find P · t for each and add.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|veb4d0c9a|en;en;41;How to solve such a problem;From the meter: later reading − earlier reading.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v300acd3e|en;en;42;How to solve such a problem;Payment = use · tariff. The tariff changes, so take it from the bill.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va6c353f3|en;en;43;How to solve such a problem;A fridge marked 150 W does not take 3.6 kWh in 24 hours: its compressor works only part of the time.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3ff36624|en;en;44;3D laboratory: reading a meter;5. 3D laboratory: reading a meter;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v596b248e|en;en;45;3D laboratory: reading a meter;We connect a TV, a kettle, a router and a fridge to a virtual meter in turn. We find the use from the earlier and later readings.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9919a6e7|en;en;46;3D laboratory: reading a meter;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v41cf33ae|en;en;47;3D laboratory: reading a meter;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9aee3f4a|en;en;48;3D laboratory: reading a meter;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44ba1d9b|en;en;49;3D laboratory: reading a meter;In a real laboratory. This work is virtual only. No experiments are done with a real meter. An action allowed in a virtual experiment is not necessarily safe in reality.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va87040f9|en;en;50;Which takes more: the strong or the patient?;6. Which takes more: the strong or the patient?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfde3480d|en;en;51;Which takes more: the strong or the patient?;Change the times of the kettle and the air conditioner and watch the daily use.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ved3b4c78|en;en;52;Which takes more: the strong or the patient?;Kettle 1800 W, LEDs 5 × 9 W, router 12 W, fridge 50 W on average, air conditioner 900 W.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4cb723ab|en;en;53;Which takes more: the strong or the patient?;The router took 0.29 kWh in a day and the kettle 0.30 kWh in 10 minutes: almost equal! Energy is power times time, the area under the P–t graph. A tall narrow rectangle can equal a low long one.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd91f8a3b|en;en;54;Use and payment;7. Use and payment;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v77def7db|en;en;55;Use and payment;"W equals P t, 1 kWh equals 3.6 times 10 to the power 6 J, W equals N 2 minus N 1. W — electrical energy used; N₁, N₂ — the earlier and later meter readings, kWh.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v437e98f1|en;en;56;Use and payment;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve637b4a5|en;en;57;Use and payment;In a kitchen 4 LEDs of 9 W are on for 5 hours a day, a 1.8 kW kettle for 15 minutes and a 700 W microwave oven for 6 minutes. How much is used in 30 days?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v58029820|en;en;58;Use and payment;LEDs: 0.036 · 5 = 0.18 kWh. Kettle: 1.8 · 0.25 = 0.45 kWh. Microwave: 0.7 · 0.1 = 0.07 kWh.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf7baeb86|en;en;59;Use and payment;In a day: 0.70 kWh. In 30 days: 21 kWh ≈ 76 MJ.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5313b994|en;en;60;Use and payment;Check: 21 · 3.6 = 75.6. The kettle has the largest share, 64%.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8ea3b4af|en;en;61;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd98af0ad|en;en;62;Are these ideas right?;1. “kWh is a kilowatt divided by an hour”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6ce4a3ef|en;en;63;Are these ideas right?;It is a product: kilowatt · hour. The quotient “kW/h” would be how fast the power changes. Check again: a 3 kW device runs for 2 hours: is it 6 or 1.5?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfdf25d23|en;en;64;Are these ideas right?;2. “The number on the meter is this month's use”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4c620c4c|en;en;65;Are these ideas right?;It is all the use since the meter was fitted. The monthly use is the difference of two numbers. Check again: the starting number in the lab was 200. Did the TV use that much?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc71f78d0|en;en;66;Are these ideas right?;3. “A device on standby takes no electricity”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vafc3f9b3|en;en;67;Are these ideas right?;It does, though little, and it adds up over 24 hours. Check again: how many kWh a year does a 2 W standby take?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v873473ba|en;en;68;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9737d751|en;en;69;Around us and in technology;The bill. It gives the earlier and later readings, the difference and the tariff. Work it out again yourself.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v07af4078|en;en;70;Around us and in technology;Phone battery. About 15 Wh: one charge takes 0.02 kWh, and a year about 7 kWh.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v18e6cd0c|en;en;71;Around us and in technology;Electric car. Its 60 kWh battery equals an ordinary family's electricity for several days.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v87333b7e|en;en;72;Around us and in technology;From one question to terawatt-hours;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2db10bbe|en;en;73;Around us and in technology;A 0.3 Wh question is 1080 J, enough to warm 1 glass of water by 1.3 degrees. A billion questions a day give 300 MWh. Complex tasks go up to 50 Wh, so the total depends less on how many questions there are than on their kind. According to the IEA the use per task is falling fast, but the number of tasks is growing faster: in 2025 data centres took 17 per cent more electricity. These numbers are estimates. Organisations say 485 and 790 TWh because they chose differently what to include.;43;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v582767d1|en;en;74;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2113f082|en;en;75;Around us and in technology;Mathematics. On a P–t graph, the area of which shape is the energy?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9d7bd5f7|en;en;76;Around us and in technology;Computing. In a spreadsheet write a formula for the monthly use and payment.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vca7cfeec|en;en;77;Around us and in technology;A question of responsibility. You asked artificial intelligence about your homework 20 times. What matters more: the electricity or that you did not think for yourself? Support your view with a number.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9b7f7e45|en;en;78;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v91a02326|en;en;79;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5c6aa23e|en;en;80;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5dca71fa|en;en;81;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vcd8483a1|en;en;82;Check yourself;1. What does a home meter record?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdc593210|en;en;83;Check yourself;A) power;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve9b81297|en;en;84;Check yourself;B) voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfc6ac566|en;en;85;Check yourself;D) current;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve9fa5cb9|en;en;86;Check yourself;E) electrical energy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd584f56b|en;en;87;Check yourself;Correct answer: E. The unit is the kilowatt-hour.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3451dd1e|en;en;88;Check yourself;2. How many joules are there in 1 kWh?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8e1e8810|en;en;89;Check yourself;A) 3600;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v54523849|en;en;90;Check yourself;B) 1000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v96d8c35c|en;en;91;Check yourself;D) 60 000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd44df7db|en;en;92;Check yourself;E) 3 600 000;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8a7d372e|en;en;93;Check yourself;Correct answer: E. 1000 · 3600.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v1e027831|en;en;94;Check yourself;3. A 3 kW device ran for 4 hours. How much energy?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v266fd703|en;en;95;Check yourself;A) 0.75 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v95438e60|en;en;96;Check yourself;B) 7 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbaf95127|en;en;97;Check yourself;D) 12 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v488c8a27|en;en;98;Check yourself;E) 12 kW;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7464de7a|en;en;99;Check yourself;Correct answer: D. 3 · 4 = 12.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v48bd769f|en;en;100;Check yourself;4. A meter went from 200 to 260 kWh. How much was used?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b77e0fa|en;en;101;Check yourself;A) 60 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v660f06d5|en;en;102;Check yourself;B) 260 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb7b740ea|en;en;103;Check yourself;D) 460 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v41c591c5|en;en;104;Check yourself;E) 200 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44705503|en;en;105;Check yourself;Correct answer: A. 260 − 200.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v26bc15a2|en;en;106;Check yourself;5. How many kilowatts are in 500 W?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b8c7d73|en;en;107;Check yourself;A) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdaa80b8d|en;en;108;Check yourself;B) 50;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbe1fced1|en;en;109;Check yourself;D) 0.05;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8bf06236|en;en;110;Check yourself;E) 0.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6cae886c|en;en;111;Check yourself;Correct answer: E. 1 kW = 1000 W.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v685baddc|en;en;112;Check yourself;6. Which one is an amount of energy?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3a77a590|en;en;113;Check yourself;A) 5 kW;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc29b95e9|en;en;114;Check yourself;B) 5 kWh;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2f27e9f2|en;en;115;Check yourself;D) 5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc8bf9ecb|en;en;116;Check yourself;E) 5 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve71abeba|en;en;117;Check yourself;Correct answer: B. A kilowatt is a unit of power.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v42d218e8|en;en;118;Check yourself;7. When does a low-power device use much energy?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va186a1aa|en;en;119;Check yourself;A) when it runs for a long time;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44107f19|en;en;120;Check yourself;B) never;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2b85c27d|en;en;121;Check yourself;D) in the cold;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9ce9d2a0|en;en;122;Check yourself;E) when it is off;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0e033947|en;en;123;Check yourself;Correct answer: A. W = P · t.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8ff2814f|en;en;124;Check yourself;8. Does a TV on standby use energy?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va231d9c9|en;en;125;Check yourself;A) yes, a little;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdb8b43a1|en;en;126;Check yourself;B) no;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v011c643f|en;en;127;Check yourself;D) as much as when it is on;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vc9e5fe7f|en;en;128;Check yourself;E) it gives energy back;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vffe9714d|en;en;129;Check yourself;Correct answer: A. Over a long time it adds up.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v479fa4ee|en;en;130;Check yourself;9. What is the area under a power graph?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbfc4639b|en;en;131;Check yourself;A) voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va72adb67|en;en;132;Check yourself;B) energy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve54195a5|en;en;133;Check yourself;D) resistance;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb586fc2f|en;en;134;Check yourself;E) the current;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v32721bb4|en;en;135;Check yourself;Correct answer: B. Power is multiplied by time.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vb22dd4ec|en;en;136;Check yourself;10. A 10 W lamp replaces a 60 W one. How many kWh are saved in 100 hours?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf8e851dd|en;en;137;Check yourself;A) 6;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0b1464a0|en;en;138;Check yourself;B) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v80a7eefd|en;en;139;Check yourself;D) 50;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v14c49dc1|en;en;140;Check yourself;E) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf003510a|en;en;141;Check yourself;Correct answer: B. 50 W · 100 h = 5000 Wh.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v714a2408|en;en;142;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf26a7f2b|en;en;143;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va1c4e89e|en;en;144;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v354dc9af|en;en;145;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v6802cb46|en;en;146;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vbc142b42|en;en;147;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2557bd02|en;en;148;Project: a week's energy diary;13. Project: a week's energy diary;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf17ffb74|en;en;149;Project: a week's energy diary;Task. Follow your family's electricity use for a week and divide it among the devices.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2bca2c44|en;en;150;Project: a week's energy diary;Materials: the meter's screen, a notebook or a spreadsheet;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v5b8c84b5|en;en;151;Project: a week's energy diary;"Limits: do not touch the meter, only read it; adults know about it";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v277fb182|en;en;152;Project: a week's energy diary;Product: a 7-day graph and a table of devices;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0a47d394|en;en;153;Project: a week's energy diary;Testing: by what percentage does the sum for the devices differ from the meter's difference?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v23427dbb|en;en;154;Project: a week's energy diary;Improvement: which device's time would you record more exactly to make the difference smaller?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v00072456|en;en;155;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v7b089e67|en;en;156;Knowledge map;Interest. What artificial intelligence uses;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v9330b53c|en;en;157;Knowledge map;Device. Electricity meter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4c16f43a|en;en;158;Knowledge map;Phenomenon. Energy adding up;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v44e2a771|en;en;159;Knowledge map;Topic. W = Pt, 1 kWh = 3.6 MJ;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfcb6e817|en;en;160;Knowledge map;Experiment. Virtual meter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v11e8618c|en;en;161;Knowledge map;Career. Energy auditor, data analyst;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfbd86031|en;en;162;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v702651ec|en;en;164;Wrap-up;Exercise 5.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vdecce834|en;en;169;Sources;Our World in Data: data centres and artificial intelligence, 20 July 2026.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v8eba5f76|en;en;170;Sources;News from the International Energy Agency (IEA), 16 April 2026.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v921120b5|en;en;171;Sources;OpenStax, University Physics 2, section 9.5, an example with the price of a kWh.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va3d34a2b|en;en;172;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd39a143c|en;en;173;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

@@ -1,0 +1,505 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+4-8|v87bbff92|uz;uz;1;;4.8. Rezistor va reostat. Amaliy mashg‘ulot: tokni rostlash;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf6f0544a|uz;uz;2;;Murvatni burasangiz, chiroq xiralashadi. Murvat ichida nima surilyapti?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf0e5a408|uz;uz;3;O‘z tarixini eslaydigan rezistor;1. O‘z tarixini eslaydigan rezistor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vba93de71|uz;uz;4;O‘z tarixini eslaydigan rezistor;2026-yil martda Kembrij universiteti olimlari miyaga o‘xshab ishlaydigan chip uchun yangi element yasaganini aytdi. Bu memristor: undan o‘tgan tokka qarab qarshiligi o‘zgaradi va o‘sha holatda qoladi.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v773e4e16|uz;uz;5;O‘z tarixini eslaydigan rezistor;Element gafniy oksidi asosida. U yuzlab turli o‘tkazuvchanlik holatini ushlaydi, o‘n minglab marta qayta yozilgan, holatini bir kuncha saqlagan. Mualliflar hisobicha, bunday chip sun’iy intellekt sarflaydigan energiyani 70 foizgacha kamaytirishi mumkin. Hozircha to‘siq bor: tayyorlash uchun 700 °C atrofida qizdirish kerak, bu oddiy chip zavodiga mos emas.;46;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfade5b09|uz;uz;6;O‘z tarixini eslaydigan rezistor;Kembrij universiteti, 20.03.2026: «70 foizgacha». Bu hisob-kitob, tayyor kompyuterda o‘lchangan natija emas.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v43372839|uz;uz;7;O‘z tarixini eslaydigan rezistor;Muammoli savol. Chiroqni xiralashtirish uchun qarshilik qo‘shamiz. Shunda ortiqcha energiya tejaladimi yoki boshqa joyga ketadimi?;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v583c99b4|uz;uz;8;O‘z tarixini eslaydigan rezistor;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v16bde075|uz;uz;9;O‘z tarixini eslaydigan rezistor;"rezistor, reostat va potensiometrni farqlaysiz;";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4e2936bf|uz;uz;10;O‘z tarixini eslaydigan rezistor;"reostat bilan tokni rostlaysiz;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8cfbc2c0|uz;uz;11;O‘z tarixini eslaydigan rezistor;kerakli rezistorni hisoblab tanlaysiz.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v112c874f|uz;uz;12;O‘z tarixini eslaydigan rezistor;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23e94876|uz;uz;13;O‘z tarixini eslaydigan rezistor;1. Sim uzunligi 2 marta oshsa, qarshiligi nima bo‘ladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc2b6ef97|uz;uz;14;O‘z tarixini eslaydigan rezistor;2 marta ortadi: R = ρl/S.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v458b8785|uz;uz;15;O‘z tarixini eslaydigan rezistor;2. Zanjirdagi qarshilik ortsa, manba o‘zgarmaganda tok nima bo‘ladi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v15058dbf|uz;uz;16;O‘z tarixini eslaydigan rezistor;Kamayadi.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6c78f5f0|uz;uz;17;O‘z tarixini eslaydigan rezistor;Nomi. Gafniyli memristor;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfde2b520|uz;uz;18;O‘z tarixini eslaydigan rezistor;"E’lon sanasi. 2026-yil 20-mart; maqola Science Advances jurnalida";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6ea5e989|uz;uz;19;O‘z tarixini eslaydigan rezistor;Natija. yuzlab barqaror holat, o‘n minglab qayta yozish, holat bir kuncha saqlanadi;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf3b25b66|uz;uz;20;O‘z tarixini eslaydigan rezistor;"Sharoit. laboratoriya namunasi; tayyorlash harorati 700 °C atrofida";9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf7ed8048|uz;uz;21;O‘z tarixini eslaydigan rezistor;"Maqomi. taqrizdan o‘tgan tadqiqot; energiya tejash hisob-kitob";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5dc73a29|uz;uz;22;O‘z tarixini eslaydigan rezistor;Kim aytgan. universitet va mualliflar;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v99a77940|uz;uz;23;O‘z tarixini eslaydigan rezistor;Manba. Kembrij universiteti;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc4ed0a3f|uz;uz;24;O‘z tarixini eslaydigan rezistor;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3bb1c7db|uz;uz;26;Kuzating va faraz qiling;Uydagi murvatli yoki surgichli narsalarni toping: radio ovozi, stol chirog‘i yorug‘ligi, quloqchin simi. Har birida qiymat silliq o‘zgaradimi yoki pog‘ona bilanmi?;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3c99f076|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: asbobni ochmang, faqat murvatini burang.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd68651a1|uz;uz;29;Rezistor;3. Rezistor;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2b425f14|uz;uz;30;Rezistor;Qarshiligi oldindan belgilangan element rezistor deyiladi. Uning vazifasi tokni kerakli qiymatgacha cheklash. Qiymati rangli halqalar bilan yoziladi: birinchi ikki halqa raqam, uchinchisi nollar soni, to‘rtinchisi aniqlik.;28;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9540bbd5|uz;uz;31;Rezistor;Qora 0, jigarrang 1, qizil 2, to‘q sariq 3, sariq 4, yashil 5, ko‘k 6, binafsha 7, kulrang 8, oq 9. Masalan, sariq–binafsha–qora: 47 Ω. Rezistorda qizishga chidaydigan quvvat ham muhim: undan oshsa, kuyadi.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd82bf74d|uz;uz;32;Reostat va potensiometr;4. Reostat va potensiometr;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7b4c16cb|uz;uz;33;Reostat va potensiometr;Reostat — qarshiligi qo‘lda o‘zgartiriladigan asbob. Uzun sim g‘altakka o‘ralgan, surgich uning qancha qismidan tok o‘tishini belgilaydi. Zanjirga iste’molchi bilan ketma-ket ulanadi va tokni rostlaydi.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va61493e9|uz;uz;34;Reostat va potensiometr;Potensiometr — xuddi shu asbob, lekin uch nuqtasi bilan ulanadi. Manba kuchlanishini ikkiga bo‘ladi va kerakli qismini beradi. U kuchlanishni noldan boshlab rostlay oladi, reostat esa ola olmaydi.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc52951c8|uz;uz;35;Reostat va potensiometr;Qoida: ishni boshlashdan oldin surgichni tok eng kichik bo‘ladigan holatga qo‘ying.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8b9c45f8|uz;uz;36;3D laboratoriya: reostat bilan tokni rostlash;5. 3D laboratoriya: reostat bilan tokni rostlash;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v34a11554|uz;uz;37;3D laboratoriya: reostat bilan tokni rostlash;40 Ω li surgichli asbobni lampochkaga ikki usulda ulaymiz va har holatda tok bilan kuchlanishni yozamiz.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9919a6e7|uz;uz;38;3D laboratoriya: reostat bilan tokni rostlash;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v41cf33ae|uz;uz;39;3D laboratoriya: reostat bilan tokni rostlash;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9aee3f4a|uz;uz;40;3D laboratoriya: reostat bilan tokni rostlash;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb26e246b|uz;uz;41;3D laboratoriya: reostat bilan tokni rostlash;Haqiqiy laboratoriyada. Reostat ish vaqtida qiziydi, sim o‘ramlariga tegmang. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vefad2f07|uz;uz;42;Nega reostat chiroqni butunlay o‘chira olmaydi?;6. Nega reostat chiroqni butunlay o‘chira olmaydi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4db05d2d|uz;uz;43;Nega reostat chiroqni butunlay o‘chira olmaydi?;Ikki usul natijasini bitta grafikda solishtiring.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va948ba7f|uz;uz;44;Nega reostat chiroqni butunlay o‘chira olmaydi?;Ko‘k — reostat, qizil — potensiometr. Manba 6 V, lampochka 10 Ω, surgichli asbob 40 Ω.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v84277cf4|uz;uz;45;Nega reostat chiroqni butunlay o‘chira olmaydi?;Reostat eng ko‘pi 40 Ω qo‘shadi, tok baribir o‘tadi: 6 V ni 50 Ω ga bo‘lsak, 0,12 A. Potensiometrda esa surgich − tomonga yetganda lampochkaning ikki uchi bitta nuqtaga ulanib qoladi, farq yo‘q.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1f2471eb|uz;uz;46;Nega reostat chiroqni butunlay o‘chira olmaydi?;Muammoli savolga javob: reostatda ortiqcha energiya issiqlikka ketadi. Shuning uchun zamonaviy chiroqda boshqa usul bor: tok sekundiga minglab marta uzib-ulanadi, ko‘z esa o‘rtacha yorug‘likni ko‘radi.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v20128290|uz;uz;47;Kerakli rezistorni topish;7. Kerakli rezistorni topish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd5353ee3|uz;uz;48;Kerakli rezistorni topish;"R teng surati: U minus U ist, maxraji: I. R — qo‘shiladigan rezistor, Ω; U — manba kuchlanishi, V; Uist — iste’molchiga kerakli kuchlanish, V; I — iste’molchining ish toki, A.";22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va38a2ab2|uz;uz;49;Kerakli rezistorni topish;Rezistorga manbaning «ortiqcha» kuchlanishi tegadi. Formula rezistor iste’molchi bilan ketma-ket turganda va tok ma’lum bo‘lganda ishlaydi.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v437e98f1|uz;uz;50;Kerakli rezistorni topish;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v516b3b5a|uz;uz;51;Kerakli rezistorni topish;Qizil LED ga 2 V va 15 mA kerak. Uni 5 V li USB dan yoqish uchun qanday rezistor kerak?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v46379451|uz;uz;52;Kerakli rezistorni topish;Berilgan: U = 5 V, Uist = 2 V, I = 0,015 A.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|ved6bd391|uz;uz;53;Kerakli rezistorni topish;Hisob: R teng surati: 5 minus 2, maxraji: 0,015, teng 200 Ω.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7fe47f86|uz;uz;54;Kerakli rezistorni topish;Tanlash: do‘konda 220 Ω bor. Tok 13,6 mA bo‘ladi, LED uchun xavfsiz.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8ea3b4af|uz;uz;55;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7c7fa1b3|uz;uz;56;Shu fikrlar to‘g‘rimi?;1. «Rezistor tokni «yutib», kamaytirib chiqaradi».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd64cb582|uz;uz;57;Shu fikrlar to‘g‘rimi?;Rezistordan oldin ham, keyin ham tok bir xil. U butun zanjirdagi tokni kamaytiradi. Qayta tekshiring: rezistorni LED dan keyin qo‘ysak, uni himoya qiladimi?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbdc9e101|uz;uz;58;Shu fikrlar to‘g‘rimi?;2. «Reostat energiyani tejaydi».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v670418f4|uz;uz;59;Shu fikrlar to‘g‘rimi?;Ortiqcha energiya reostatda issiqlikka aylanadi. Tejash kam, qizish ko‘p. Qayta tekshiring: lampochka 2 V, reostat 4 V oldi. Energiyaning necha qismi foydali?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23d77b88|uz;uz;60;Shu fikrlar to‘g‘rimi?;3. «Surgich surilganda lampochkaning qarshiligi o‘zgaradi».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd5fbbb18|uz;uz;61;Shu fikrlar to‘g‘rimi?;O‘zgaradigani reostatning zanjirga ulangan qismi. Qayta tekshiring: laboratoriyada U/I nisbati o‘zgardimi?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v873473ba|uz;uz;62;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9c01df3c|uz;uz;63;Atrofimizda va texnologiyada;Ovoz murvati. Eski radioda bu haqiqiy potensiometr: signalning bir qismini oladi.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8c03d85c|uz;uz;64;Atrofimizda va texnologiyada;Avtomobil yoqilg‘i ko‘rsatkichi. Bakdagi qalqovich surgichni suradi, qarshilik sathni bildiradi.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6913959e|uz;uz;65;Atrofimizda va texnologiyada;Tikuv mashinasi pedali. Bosilganda qarshilik kamayib, motor tezlashadi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfe855fcd|uz;uz;66;Atrofimizda va texnologiyada;Memristor reostatdan nimasi bilan farq qiladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd8a7ee7a|uz;uz;67;Atrofimizda va texnologiyada;Reostat qarshiligini qo‘l o‘zgartiradi. Memristor qarshiligini esa undan o‘tgan tok impulslari o‘zgartiradi va u manba uzilgach ham saqlanadi. Shuning uchun bitta element ham xotira, ham hisoblagich bo‘la oladi. Hozirgi kompyuter ma’lumotni xotira bilan protsessor orasida to‘xtovsiz tashiydi va energiyaning katta qismi shunga ketadi. Tashish kamaysa, sarf ham kamayishi kutiladi. Yuqori harorat muammosi hal bo‘lmaguncha, bu faqat umid.;56;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v582767d1|uz;uz;68;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5b1deeba|uz;uz;69;Atrofimizda va texnologiyada;Musiqa. Ovoz murvatida qarshilik nega bir tekis emas, logarifmik o‘zgaradi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3ed4bb6e|uz;uz;70;Atrofimizda va texnologiyada;Biologiya. Neyronlar orasidagi aloqa ko‘p ishlatilganda kuchayadi. Memristorning o‘xshash xossasi qaysi?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v67aaed8c|uz;uz;71;Atrofimizda va texnologiyada;Mas’uliyat savoli. Ko‘cha chiroqlarini tunda 50 foizga xiralashtirish energiya tejaydi, lekin yo‘l xavfsizligiga ta’sir qiladi. Qaysi joyda mumkin, qaysi joyda yo‘q?;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9b7f7e45|uz;uz;72;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v91a02326|uz;uz;73;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5c6aa23e|uz;uz;74;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5dca71fa|uz;uz;75;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf6e7593a|uz;uz;76;O‘zingizni tekshiring;1. Rezistorning vazifasi nima?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v49269e2f|uz;uz;77;O‘zingizni tekshiring;A) Tokni cheklash;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8abbad83|uz;uz;78;O‘zingizni tekshiring;B) Zaryad yaratish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7939d612|uz;uz;79;O‘zingizni tekshiring;D) Kuchlanish oshirish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5ea94498|uz;uz;80;O‘zingizni tekshiring;E) Tokni o‘lchash;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v01a790fd|uz;uz;81;O‘zingizni tekshiring;To‘g‘ri javob: A. Ma’lum qarshilik qo‘shadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf9f6bdb4|uz;uz;82;O‘zingizni tekshiring;2. Reostat zanjirga qanday ulanadi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb86442dd|uz;uz;83;O‘zingizni tekshiring;A) Batareyaga parallel;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2a18b3c3|uz;uz;84;O‘zingizni tekshiring;B) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4cb9a362|uz;uz;85;O‘zingizni tekshiring;D) Faqat voltmetrga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6fa56af7|uz;uz;86;O‘zingizni tekshiring;E) Zanjirdan tashqarida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v711f024c|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: B. Undan o‘tgan tok rostlanadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v93f355f4|uz;uz;88;O‘zingizni tekshiring;3. Potensiometrning nechta uchi ishlatiladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va7d11841|uz;uz;89;O‘zingizni tekshiring;A) 2;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vcc191749|uz;uz;90;O‘zingizni tekshiring;B) 1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1782cd1d|uz;uz;91;O‘zingizni tekshiring;D) 4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6b22a88b|uz;uz;92;O‘zingizni tekshiring;E) 3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v85e4c3e2|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: E. Ikki chekka va surgich.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v760f742e|uz;uz;94;O‘zingizni tekshiring;4. Halqalar: sariq (4), binafsha (7), jigarrang (×10). Qarshilik?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v44079963|uz;uz;95;O‘zingizni tekshiring;A) 470 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vac4d8940|uz;uz;96;O‘zingizni tekshiring;B) 47 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v07038c1d|uz;uz;97;O‘zingizni tekshiring;D) 471 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd420529f|uz;uz;98;O‘zingizni tekshiring;E) 4700 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v31a46e98|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: A. 47 · 10 = 470.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0483ca40|uz;uz;100;O‘zingizni tekshiring;5. Reostatda ulangan sim qisqarsa, tok nima qiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9bee706d|uz;uz;101;O‘zingizni tekshiring;A) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vaf85de21|uz;uz;102;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v32f7a0f0|uz;uz;103;O‘zingizni tekshiring;D) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v020a6126|uz;uz;104;O‘zingizni tekshiring;E) Nol bo‘ladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0592ace5|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: D. Qarshilik kamaydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6450d538|uz;uz;106;O‘zingizni tekshiring;6. 5 V manba, LED 3 V, tok 20 mA. Rezistor?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vdb498fcf|uz;uz;107;O‘zingizni tekshiring;A) 250 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23bad205|uz;uz;108;O‘zingizni tekshiring;B) 150 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9609d719|uz;uz;109;O‘zingizni tekshiring;D) 40 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1d5fe589|uz;uz;110;O‘zingizni tekshiring;E) 100 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf75d50c7|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: E. 2 V : 0,02 A = 100 Ω.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3410e7ba|uz;uz;112;O‘zingizni tekshiring;7. Potensiometr surgichi o‘rtada, kirish 8 V. Chiqish (yuksiz)?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v98818fc2|uz;uz;113;O‘zingizni tekshiring;A) 8 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3925d2d6|uz;uz;114;O‘zingizni tekshiring;B) 4 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd1dcf0ca|uz;uz;115;O‘zingizni tekshiring;D) 0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v77cdb735|uz;uz;116;O‘zingizni tekshiring;E) 16 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2dfe5f21|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: B. Yarmi olinadi.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|ve98af05b|uz;uz;118;O‘zingizni tekshiring;8. Rezistordan oldin va keyin tok qanday?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v44c177c6|uz;uz;119;O‘zingizni tekshiring;A) Keyin kichik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vecd8100b|uz;uz;120;O‘zingizni tekshiring;B) Keyin katta;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vadb1f909|uz;uz;121;O‘zingizni tekshiring;D) Bir xil;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vabebe57a|uz;uz;122;O‘zingizni tekshiring;E) Keyin nol;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8aba1685|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: D. Zaryad yo‘qolmaydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6927ed9d|uz;uz;124;O‘zingizni tekshiring;9. 100 Ω ±10% rezistor qaysi oraliqda bo‘ladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb9a725fc|uz;uz;125;O‘zingizni tekshiring;A) 90–110 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7161b55c|uz;uz;126;O‘zingizni tekshiring;B) 99–101 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbba1cbc3|uz;uz;127;O‘zingizni tekshiring;D) 100–110 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vafd04787|uz;uz;128;O‘zingizni tekshiring;E) 10–100 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v935ad69f|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: A. 100 ning 10% i 10.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0e5b11f0|uz;uz;130;O‘zingizni tekshiring;10. Reostat ish vaqtida nega qiziydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6628137d|uz;uz;131;O‘zingizni tekshiring;A) Surgich ishqalanadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbaad3b11|uz;uz;132;O‘zingizni tekshiring;B) U zaryad to‘playdi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va334dcaf|uz;uz;133;O‘zingizni tekshiring;D) Havo uni isitadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v70139f51|uz;uz;134;O‘zingizni tekshiring;E) Ortiqcha energiya unda issiqlikka aylanadi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v48bb1816|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: E. Shuning uchun u tejamkor emas.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v714a2408|uz;uz;136;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf26a7f2b|uz;uz;137;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va1c4e89e|uz;uz;138;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v354dc9af|uz;uz;139;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6802cb46|uz;uz;140;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbc142b42|uz;uz;141;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4e3f8a37|uz;uz;142;Loyiha: grafitli murvat;13. Loyiha: grafitli murvat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf40ba109|uz;uz;143;Loyiha: grafitli murvat;Vazifa. Qalam grafitidan surgichli rezistor yasab, LED yorug‘ligini rostlang.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vba822471|uz;uz;144;Loyiha: grafitli murvat;Material: 9 V gacha batareya, LED, 330 Ω himoya rezistori, yumshoq qalam, qisqichlar;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb05b51ef|uz;uz;145;Loyiha: grafitli murvat;"Cheklov: himoya rezistorisiz LED ulanmaydi; tarmoq manbai ishlatilmaydi";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v24ce25bd|uz;uz;146;Loyiha: grafitli murvat;Mahsulot: ishlaydigan maket va shkalasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf7f7d48a|uz;uz;147;Loyiha: grafitli murvat;Sinash: surgichning 5 holatida tokni uch martadan o‘lchang;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vab123f3c|uz;uz;148;Loyiha: grafitli murvat;Takomillashtirish: yorug‘lik bir tekis o‘zgarishi uchun chiziq shaklini o‘zgartiring;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v00072456|uz;uz;149;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3f8f11fc|uz;uz;150;Bilimlar xaritasi;Qiziqish. Memristor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v90c65295|uz;uz;151;Bilimlar xaritasi;Qurilma. Yorug‘lik murvati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v18a27608|uz;uz;152;Bilimlar xaritasi;Hodisa. Qarshilikni o‘zgartirish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v52a8dd66|uz;uz;153;Bilimlar xaritasi;Mavzu. R = (U − U_ist)/I;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v89c76328|uz;uz;154;Bilimlar xaritasi;Tajriba. Reostat va potensiometr;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf2ef622d|uz;uz;155;Bilimlar xaritasi;Kasb. Ovoz muhandisi, chip loyihachisi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfbd86031|uz;uz;156;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd973e6df|uz;uz;157;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v67aca421|uz;uz;158;Yakun;4.8-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd8d72f25|uz;uz;159;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v961d7d46|uz;uz;160;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v70756044|uz;uz;161;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va47a0627|uz;uz;162;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v748d9131|uz;uz;163;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v182c8573|uz;uz;164;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc992c75c|uz;uz;165;Manbalar;Kembrij universiteti: miyadan ilhomlangan chip materiali, 2026-yil 20-mart, DOI 10.1126/sciadv.aec2324.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v278d4e73|uz;uz;166;Manbalar;OpenStax, University Physics 2, 9.3-bo‘lim, rezistorlar va rang kodi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va3d34a2b|uz;uz;167;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd39a143c|uz;uz;168;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v87bbff92|ru;ru;1;;4.8. Резистор и реостат. Практическое занятие: регулирование тока;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf6f0544a|ru;ru;2;;Поворачиваете ручку, и свет тускнеет. Что сдвигается внутри ручки?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf0e5a408|ru;ru;3;Резистор, который помнит своё прошлое;1. Резистор, который помнит своё прошлое;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vba93de71|ru;ru;4;Резистор, который помнит своё прошлое;В марте 2026 года учёные Кембриджского университета сообщили, что создали новый элемент для чипа, работающего подобно мозгу. Это мемристор: его сопротивление меняется от прошедшего тока и таким остаётся.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v773e4e16|ru;ru;5;Резистор, который помнит своё прошлое;Элемент сделан на основе оксида гафния. Он держит сотни разных состояний проводимости, его перезаписывали десятки тысяч раз, состояние сохранялось около суток. По расчёту авторов, такой чип может уменьшить расход энергии искусственного интеллекта до 70 процентов. Пока есть препятствие: при изготовлении нужен нагрев около 700 °C, а это не подходит обычному заводу чипов.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfade5b09|ru;ru;6;Резистор, который помнит своё прошлое;Кембриджский университет, 20.03.2026: «до 70 процентов». Это расчёт, а не измерение на готовом компьютере.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v43372839|ru;ru;7;Резистор, который помнит своё прошлое;Проблемный вопрос. Чтобы свет стал тусклее, добавим сопротивление. Лишняя энергия тогда экономится или уходит в другое место?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v583c99b4|ru;ru;8;Резистор, который помнит своё прошлое;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v16bde075|ru;ru;9;Резистор, который помнит своё прошлое;"отличите резистор, реостат и потенциометр;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4e2936bf|ru;ru;10;Резистор, который помнит своё прошлое;"отрегулируете ток реостатом;";2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8cfbc2c0|ru;ru;11;Резистор, который помнит своё прошлое;рассчитаете и подберёте нужный резистор.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v112c874f|ru;ru;12;Резистор, который помнит своё прошлое;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23e94876|ru;ru;13;Резистор, который помнит своё прошлое;1. Что будет с сопротивлением провода, если его длина вырастет в 2 раза?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc2b6ef97|ru;ru;14;Резистор, который помнит своё прошлое;Вырастет в 2 раза: R = ρl/S.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v458b8785|ru;ru;15;Резистор, который помнит своё прошлое;2. Что будет с током, если сопротивление цепи растёт, а источник тот же?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v15058dbf|ru;ru;16;Резистор, который помнит своё прошлое;Уменьшится.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6c78f5f0|ru;ru;17;Резистор, который помнит своё прошлое;Название. Мемристор на гафнии;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfde2b520|ru;ru;18;Резистор, который помнит своё прошлое;"Дата сообщения. 20 марта 2026 года; статья в журнале Science Advances";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6ea5e989|ru;ru;19;Резистор, который помнит своё прошлое;Результат. сотни устойчивых состояний, десятки тысяч перезаписей, состояние хранится около суток;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf3b25b66|ru;ru;20;Резистор, который помнит своё прошлое;"Условия. лабораторный образец; температура изготовления около 700 °C";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf7ed8048|ru;ru;21;Резистор, который помнит своё прошлое;"Статус. рецензированное исследование; экономия энергии это расчёт";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5dc73a29|ru;ru;22;Резистор, который помнит своё прошлое;Кто сообщил. университет и авторы;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v99a77940|ru;ru;23;Резистор, который помнит своё прошлое;Источник. Кембриджский университет;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc4ed0a3f|ru;ru;24;Резистор, который помнит своё прошлое;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3bb1c7db|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;Найдите дома вещи с ручкой или ползунком: громкость радио, яркость настольной лампы, провод наушников. Меняется ли значение плавно или ступенями?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3c99f076|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: не открывайте прибор, только поворачивайте ручку.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd68651a1|ru;ru;29;Резистор;3. Резистор;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2b425f14|ru;ru;30;Резистор;Элемент с заранее заданным сопротивлением называют резистором. Его задача ограничить ток до нужного значения. Значение записано цветными кольцами: первые два кольца — цифры, третье — число нулей, четвёртое — точность.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9540bbd5|ru;ru;31;Резистор;Чёрный 0, коричневый 1, красный 2, оранжевый 3, жёлтый 4, зелёный 5, синий 6, фиолетовый 7, серый 8, белый 9. Например, жёлтый–фиолетовый–чёрный: 47 Ом. Важна и мощность, которую резистор выдерживает: если её превысить, он сгорит.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd82bf74d|ru;ru;32;Реостат и потенциометр;4. Реостат и потенциометр;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7b4c16cb|ru;ru;33;Реостат и потенциометр;Реостат — прибор, сопротивление которого меняют рукой. Длинный провод намотан на катушку, ползунок задаёт, через какую её часть идёт ток. Его включают последовательно с потребителем, он регулирует ток.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va61493e9|ru;ru;34;Реостат и потенциометр;Потенциометр — тот же прибор, но подключённый тремя точками. Он делит напряжение источника на две части и отдаёт нужную. Он может регулировать напряжение от нуля, а реостат нет.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc52951c8|ru;ru;35;Реостат и потенциометр;Правило: перед началом работы поставьте ползунок так, чтобы ток был наименьшим.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8b9c45f8|ru;ru;36;3D-лаборатория: регулирование тока реостатом;5. 3D-лаборатория: регулирование тока реостатом;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v34a11554|ru;ru;37;3D-лаборатория: регулирование тока реостатом;Прибор с ползунком на 40 Ом подключаем к лампочке двумя способами и каждый раз записываем ток и напряжение.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9919a6e7|ru;ru;38;3D-лаборатория: регулирование тока реостатом;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v41cf33ae|ru;ru;39;3D-лаборатория: регулирование тока реостатом;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9aee3f4a|ru;ru;40;3D-лаборатория: регулирование тока реостатом;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb26e246b|ru;ru;41;3D-лаборатория: регулирование тока реостатом;В настоящей лаборатории. Реостат при работе нагревается, не касайтесь витков провода. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vefad2f07|ru;ru;42;Почему реостат не может погасить лампу полностью?;6. Почему реостат не может погасить лампу полностью?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4db05d2d|ru;ru;43;Почему реостат не может погасить лампу полностью?;Сравните оба способа на одном графике.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va948ba7f|ru;ru;44;Почему реостат не может погасить лампу полностью?;Синяя — реостат, красная — потенциометр. Источник 6 В, лампочка 10 Ом, прибор с ползунком 40 Ом.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v84277cf4|ru;ru;45;Почему реостат не может погасить лампу полностью?;Реостат добавляет не больше 40 Ом, и ток всё равно идёт: 6 В делим на 50 Ом, получаем 0,12 А. А в потенциометре, когда ползунок у края −, оба конца лампочки соединены с одной точкой, и разности нет.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1f2471eb|ru;ru;46;Почему реостат не может погасить лампу полностью?;Ответ на вопрос-задачу: в реостате лишняя энергия уходит в тепло. Поэтому в современных лампах другой способ: ток включают и выключают тысячи раз в секунду, а глаз видит среднюю яркость.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v20128290|ru;ru;47;Подбор нужного резистора;7. Подбор нужного резистора;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd5353ee3|ru;ru;48;Подбор нужного резистора;"R равно числитель: U минус U потр, знаменатель: I. R — добавляемый резистор, Ом; U — напряжение источника, В; Uпотр — нужное потребителю напряжение, В; I — рабочий ток потребителя, А.";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va38a2ab2|ru;ru;49;Подбор нужного резистора;На резистор приходится «лишнее» напряжение источника. Формула работает, когда резистор стоит последовательно с потребителем и ток известен.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v437e98f1|ru;ru;50;Подбор нужного резистора;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v516b3b5a|ru;ru;51;Подбор нужного резистора;Красному светодиоду нужны 2 В и 15 мА. Какой резистор нужен, чтобы питать его от USB 5 В?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v46379451|ru;ru;52;Подбор нужного резистора;Дано: U = 5 В, Uпотр = 2 В, I = 0,015 А.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|ved6bd391|ru;ru;53;Подбор нужного резистора;Расчёт: R равно числитель: 5 минус 2, знаменатель: 0,015, равно 200 Ом.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7fe47f86|ru;ru;54;Подбор нужного резистора;Выбор: в магазине есть 220 Ом. Ток будет 13,6 мА, для светодиода это безопасно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8ea3b4af|ru;ru;55;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7c7fa1b3|ru;ru;56;Верны ли эти утверждения?;1. «Резистор «поглощает» ток, и после него ток меньше».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd64cb582|ru;ru;57;Верны ли эти утверждения?;До и после резистора ток одинаков. Резистор уменьшает ток во всей цепи. Проверьте снова: защитит ли он светодиод, если поставить его после светодиода?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbdc9e101|ru;ru;58;Верны ли эти утверждения?;2. «Реостат экономит энергию».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v670418f4|ru;ru;59;Верны ли эти утверждения?;Лишняя энергия превращается в реостате в тепло. Экономии мало, нагрева много. Проверьте снова: лампочка получила 2 В, реостат 4 В. Какая доля энергии полезна?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23d77b88|ru;ru;60;Верны ли эти утверждения?;3. «Когда ползунок сдвигают, меняется сопротивление лампочки».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd5fbbb18|ru;ru;61;Верны ли эти утверждения?;Меняется включённая в цепь часть реостата. Проверьте снова: изменилось ли отношение U/I в лаборатории?;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v873473ba|ru;ru;62;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9c01df3c|ru;ru;63;Вокруг нас и в технике;Ручка громкости. В старом радио это настоящий потенциометр: он берёт часть сигнала.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8c03d85c|ru;ru;64;Вокруг нас и в технике;Указатель топлива. Поплавок в баке сдвигает ползунок, и сопротивление сообщает уровень.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6913959e|ru;ru;65;Вокруг нас и в технике;Педаль швейной машины. При нажатии сопротивление падает, и мотор ускоряется.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfe855fcd|ru;ru;66;Вокруг нас и в технике;Чем мемристор отличается от реостата?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd8a7ee7a|ru;ru;67;Вокруг нас и в технике;Сопротивление реостата меняет рука. А сопротивление мемристора меняют импульсы тока, и оно сохраняется после отключения источника. Поэтому один элемент может и помнить, и считать. Сегодняшний компьютер непрерывно переносит данные между памятью и процессором, на это уходит большая часть энергии. Если переносить меньше, ожидают и меньшего расхода. Пока не решена проблема высокой температуры, это только надежда.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v582767d1|ru;ru;68;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5b1deeba|ru;ru;69;Вокруг нас и в технике;Музыка. Почему в ручке громкости сопротивление меняется не равномерно, а логарифмически?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3ed4bb6e|ru;ru;70;Вокруг нас и в технике;Биология. Связь между нейронами усиливается, если ею часто пользуются. Какое свойство мемристора похоже на это?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v67aaed8c|ru;ru;71;Вокруг нас и в технике;Вопрос об ответственности. Если ночью приглушить уличные фонари на 50 процентов, энергия экономится, но это влияет на безопасность дороги. Где так можно, а где нет?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9b7f7e45|ru;ru;72;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v91a02326|ru;ru;73;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5c6aa23e|ru;ru;74;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5dca71fa|ru;ru;75;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf6e7593a|ru;ru;76;Проверьте себя;1. Для чего нужен резистор?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v49269e2f|ru;ru;77;Проверьте себя;A) Ограничивать ток;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8abbad83|ru;ru;78;Проверьте себя;B) Создавать заряд;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7939d612|ru;ru;79;Проверьте себя;D) Повышать напряжение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5ea94498|ru;ru;80;Проверьте себя;E) Измерять ток;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v01a790fd|ru;ru;81;Проверьте себя;Верный ответ: A. Он добавляет известное сопротивление.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf9f6bdb4|ru;ru;82;Проверьте себя;2. Как включают реостат?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb86442dd|ru;ru;83;Проверьте себя;A) Параллельно батарее;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2a18b3c3|ru;ru;84;Проверьте себя;B) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4cb9a362|ru;ru;85;Проверьте себя;D) Только к вольтметру;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6fa56af7|ru;ru;86;Проверьте себя;E) Вне цепи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v711f024c|ru;ru;87;Проверьте себя;Верный ответ: B. Регулируют ток, идущий через него.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v93f355f4|ru;ru;88;Проверьте себя;3. Сколько выводов потенциометра используют?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va7d11841|ru;ru;89;Проверьте себя;A) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vcc191749|ru;ru;90;Проверьте себя;B) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1782cd1d|ru;ru;91;Проверьте себя;D) 4;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6b22a88b|ru;ru;92;Проверьте себя;E) 3;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v85e4c3e2|ru;ru;93;Проверьте себя;Верный ответ: E. Два крайних и ползунок.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v760f742e|ru;ru;94;Проверьте себя;4. Кольца: жёлтое (4), фиолетовое (7), коричневое (×10). Сопротивление?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v44079963|ru;ru;95;Проверьте себя;A) 470 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vac4d8940|ru;ru;96;Проверьте себя;B) 47 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v07038c1d|ru;ru;97;Проверьте себя;D) 471 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd420529f|ru;ru;98;Проверьте себя;E) 4700 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v31a46e98|ru;ru;99;Проверьте себя;Верный ответ: A. 47 · 10 = 470.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0483ca40|ru;ru;100;Проверьте себя;5. Включённый провод реостата стал короче. Что с током?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9bee706d|ru;ru;101;Проверьте себя;A) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vaf85de21|ru;ru;102;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v32f7a0f0|ru;ru;103;Проверьте себя;D) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v020a6126|ru;ru;104;Проверьте себя;E) Равен нулю;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0592ace5|ru;ru;105;Проверьте себя;Верный ответ: D. Сопротивление уменьшилось.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6450d538|ru;ru;106;Проверьте себя;6. Источник 5 В, светодиод 3 В, ток 20 мА. Резистор?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vdb498fcf|ru;ru;107;Проверьте себя;A) 250 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23bad205|ru;ru;108;Проверьте себя;B) 150 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9609d719|ru;ru;109;Проверьте себя;D) 40 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1d5fe589|ru;ru;110;Проверьте себя;E) 100 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf75d50c7|ru;ru;111;Проверьте себя;Верный ответ: E. 2 В : 0,02 А = 100 Ом.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3410e7ba|ru;ru;112;Проверьте себя;7. Ползунок потенциометра посередине, вход 8 В. Выход без нагрузки?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v98818fc2|ru;ru;113;Проверьте себя;A) 8 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3925d2d6|ru;ru;114;Проверьте себя;B) 4 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd1dcf0ca|ru;ru;115;Проверьте себя;D) 0 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v77cdb735|ru;ru;116;Проверьте себя;E) 16 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2dfe5f21|ru;ru;117;Проверьте себя;Верный ответ: B. Берётся половина.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|ve98af05b|ru;ru;118;Проверьте себя;8. Каков ток до и после резистора?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v44c177c6|ru;ru;119;Проверьте себя;A) После меньше;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vecd8100b|ru;ru;120;Проверьте себя;B) После больше;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vadb1f909|ru;ru;121;Проверьте себя;D) Одинаков;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vabebe57a|ru;ru;122;Проверьте себя;E) После нулевой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8aba1685|ru;ru;123;Проверьте себя;Верный ответ: D. Заряд не исчезает.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6927ed9d|ru;ru;124;Проверьте себя;9. В каком диапазоне резистор 100 Ом ±10%?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb9a725fc|ru;ru;125;Проверьте себя;A) 90–110 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7161b55c|ru;ru;126;Проверьте себя;B) 99–101 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbba1cbc3|ru;ru;127;Проверьте себя;D) 100–110 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vafd04787|ru;ru;128;Проверьте себя;E) 10–100 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v935ad69f|ru;ru;129;Проверьте себя;Верный ответ: A. 10% от 100 это 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0e5b11f0|ru;ru;130;Проверьте себя;10. Почему реостат при работе греется?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6628137d|ru;ru;131;Проверьте себя;A) Ползунок трётся;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbaad3b11|ru;ru;132;Проверьте себя;B) Он копит заряд;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va334dcaf|ru;ru;133;Проверьте себя;D) Его греет воздух;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v70139f51|ru;ru;134;Проверьте себя;E) Лишняя энергия превращается в тепло;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v48bb1816|ru;ru;135;Проверьте себя;Верный ответ: E. Поэтому он не экономичен.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v714a2408|ru;ru;136;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf26a7f2b|ru;ru;137;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va1c4e89e|ru;ru;138;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v354dc9af|ru;ru;139;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6802cb46|ru;ru;140;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbc142b42|ru;ru;141;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4e3f8a37|ru;ru;142;Проект: графитовый регулятор;13. Проект: графитовый регулятор;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf40ba109|ru;ru;143;Проект: графитовый регулятор;Задача. Сделайте из графита карандаша резистор с ползунком и регулируйте яркость светодиода.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vba822471|ru;ru;144;Проект: графитовый регулятор;Материалы: батарея до 9 В, светодиод, защитный резистор 330 Ом, мягкий карандаш, зажимы;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb05b51ef|ru;ru;145;Проект: графитовый регулятор;"Ограничения: светодиод не подключать без защитного резистора; сетевой источник не использовать";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v24ce25bd|ru;ru;146;Проект: графитовый регулятор;Результат: работающий макет и его шкала;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf7f7d48a|ru;ru;147;Проект: графитовый регулятор;Испытание: измерьте ток по три раза в 5 положениях ползунка;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vab123f3c|ru;ru;148;Проект: графитовый регулятор;Улучшение: измените форму линии, чтобы яркость менялась равномерно;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v00072456|ru;ru;149;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3f8f11fc|ru;ru;150;Карта знаний;Интерес. Мемристор;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v90c65295|ru;ru;151;Карта знаний;Устройство. Регулятор яркости;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v18a27608|ru;ru;152;Карта знаний;Явление. Изменение сопротивления;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v52a8dd66|ru;ru;153;Карта знаний;Тема. R = (U − U_потр)/I;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v89c76328|ru;ru;154;Карта знаний;Опыт. Реостат и потенциометр;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf2ef622d|ru;ru;155;Карта знаний;Профессия. Звукоинженер, проектировщик чипов;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfbd86031|ru;ru;156;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd973e6df|ru;ru;157;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v67aca421|ru;ru;158;Итог;Упражнение 4.8;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd8d72f25|ru;ru;159;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v961d7d46|ru;ru;160;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v70756044|ru;ru;161;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va47a0627|ru;ru;162;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v748d9131|ru;ru;163;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v182c8573|ru;ru;164;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc992c75c|ru;ru;165;Источники;Кембриджский университет: материал для чипа, вдохновлённого мозгом, 20 марта 2026 года, DOI 10.1126/sciadv.aec2324.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v278d4e73|ru;ru;166;Источники;OpenStax, University Physics 2, раздел 9.3, резисторы и цветовой код.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va3d34a2b|ru;ru;167;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd39a143c|ru;ru;168;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v87bbff92|en;en;1;;4.8. The resistor and the rheostat. Practical work: controlling a current;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf6f0544a|en;en;2;;You turn a knob and the light dims. What is sliding inside the knob?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf0e5a408|en;en;3;A resistor that remembers its past;1. A resistor that remembers its past;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vba93de71|en;en;4;A resistor that remembers its past;In March 2026 scientists at the University of Cambridge said they had made a new element for a chip that works like a brain. It is a memristor: its resistance changes with the current that has passed and then stays that way.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v773e4e16|en;en;5;A resistor that remembers its past;The element is based on hafnium oxide. It holds hundreds of different conducting states, has been rewritten tens of thousands of times and kept its state for about a day. By the authors' estimate such a chip could cut the energy used by artificial intelligence by up to 70 per cent. There is still an obstacle: making it needs heating to about 700 °C, which does not suit an ordinary chip factory.;35;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfade5b09|en;en;6;A resistor that remembers its past;University of Cambridge, 20.03.2026: “up to 70 per cent”. This is an estimate, not a result measured on a finished computer.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v43372839|en;en;7;A resistor that remembers its past;The big question. To dim a light we add resistance. Is the extra energy then saved, or does it go somewhere else?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v583c99b4|en;en;8;A resistor that remembers its past;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v16bde075|en;en;9;A resistor that remembers its past;"tell a resistor, a rheostat and a potentiometer apart;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4e2936bf|en;en;10;A resistor that remembers its past;"control a current with a rheostat;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8cfbc2c0|en;en;11;A resistor that remembers its past;calculate and choose the right resistor.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v112c874f|en;en;12;A resistor that remembers its past;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23e94876|en;en;13;A resistor that remembers its past;1. What happens to a wire's resistance if its length doubles?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc2b6ef97|en;en;14;A resistor that remembers its past;It grows 2 times: R = ρl/S.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v458b8785|en;en;15;A resistor that remembers its past;2. What happens to the current if the resistance grows and the source stays the same?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v15058dbf|en;en;16;A resistor that remembers its past;It falls.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6c78f5f0|en;en;17;A resistor that remembers its past;Name. A hafnium memristor;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfde2b520|en;en;18;A resistor that remembers its past;"Date announced. 20 March 2026; paper in Science Advances";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6ea5e989|en;en;19;A resistor that remembers its past;Result. hundreds of stable states, tens of thousands of rewrites, a state kept for about a day;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf3b25b66|en;en;20;A resistor that remembers its past;"Conditions. a laboratory sample; made at about 700 °C";5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf7ed8048|en;en;21;A resistor that remembers its past;"Status. a peer-reviewed study; the energy saving is an estimate";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5dc73a29|en;en;22;A resistor that remembers its past;Source of the claim. the university and the authors;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v99a77940|en;en;23;A resistor that remembers its past;Source. University of Cambridge;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc4ed0a3f|en;en;24;A resistor that remembers its past;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3bb1c7db|en;en;26;Observe and make a hypothesis;Find things at home with a knob or a slider: a radio's volume, a desk lamp's brightness, an earphone wire. Does the value change smoothly or in steps?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3c99f076|en;en;27;Observe and make a hypothesis;"Safety: do not open the device; only turn the knob.";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd68651a1|en;en;29;A resistor;3. A resistor;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2b425f14|en;en;30;A resistor;An element with a set resistance is called a resistor. Its job is to limit the current to the value needed. The value is written in coloured rings: the first two are digits, the third is the number of zeros and the fourth the accuracy.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9540bbd5|en;en;31;A resistor;Black 0, brown 1, red 2, orange 3, yellow 4, green 5, blue 6, violet 7, grey 8, white 9. For example, yellow–violet–black is 47 Ω. The power a resistor can stand also matters: above it the resistor burns out.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd82bf74d|en;en;32;Rheostat and potentiometer;4. Rheostat and potentiometer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7b4c16cb|en;en;33;Rheostat and potentiometer;A rheostat is a device whose resistance is changed by hand. A long wire is wound on a coil, and a slider sets how much of it carries the current. It is connected in series with the load and controls the current.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va61493e9|en;en;34;Rheostat and potentiometer;"A potentiometer is the same device connected at three points. It divides the source voltage in two and gives the part needed. It can control the voltage from zero; a rheostat cannot.";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc52951c8|en;en;35;Rheostat and potentiometer;Rule: before you start, put the slider where the current is smallest.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8b9c45f8|en;en;36;3D laboratory: controlling a current with a rheostat;5. 3D laboratory: controlling a current with a rheostat;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v34a11554|en;en;37;3D laboratory: controlling a current with a rheostat;We connect a 40 Ω slider device to a bulb in two ways and write down the current and voltage each time.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9919a6e7|en;en;38;3D laboratory: controlling a current with a rheostat;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v41cf33ae|en;en;39;3D laboratory: controlling a current with a rheostat;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9aee3f4a|en;en;40;3D laboratory: controlling a current with a rheostat;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb26e246b|en;en;41;3D laboratory: controlling a current with a rheostat;"In a real laboratory. A rheostat gets hot in use; do not touch its wire coils. An action allowed in a virtual experiment is not necessarily safe in reality.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vefad2f07|en;en;42;Why can a rheostat not turn the bulb off completely?;6. Why can a rheostat not turn the bulb off completely?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4db05d2d|en;en;43;Why can a rheostat not turn the bulb off completely?;Compare the two methods on one graph.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va948ba7f|en;en;44;Why can a rheostat not turn the bulb off completely?;Blue is the rheostat, red the potentiometer. Source 6 V, bulb 10 Ω, slider device 40 Ω.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v84277cf4|en;en;45;Why can a rheostat not turn the bulb off completely?;A rheostat adds at most 40 Ω, so a current still flows: 6 V divided by 50 Ω is 0.12 A. In a potentiometer, when the slider reaches the − end, both ends of the bulb are joined to one point and there is no difference.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1f2471eb|en;en;46;Why can a rheostat not turn the bulb off completely?;The answer to the problem question: in a rheostat the extra energy goes into heat. So modern lights use another way: the current is switched on and off thousands of times a second, and the eye sees the average brightness.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v20128290|en;en;47;Finding the right resistor;7. Finding the right resistor;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd5353ee3|en;en;48;Finding the right resistor;"R equals numerator: U minus U load, denominator: I. R — the resistor to add, Ω; U — source voltage, V; Uload — voltage the load needs, V; I — working current of the load, A.";15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va38a2ab2|en;en;49;Finding the right resistor;The resistor takes the “extra” source voltage. The formula works when the resistor is in series with the load and the current is known.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v437e98f1|en;en;50;Finding the right resistor;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v516b3b5a|en;en;51;Finding the right resistor;A red LED needs 2 V and 15 mA. What resistor lets it run from a 5 V USB port?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v46379451|en;en;52;Finding the right resistor;Given: U = 5 V, Uload = 2 V, I = 0.015 A.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|ved6bd391|en;en;53;Finding the right resistor;Calculation: R equals numerator: 5 minus 2, denominator: 0.015, equals 200 Ω.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7fe47f86|en;en;54;Finding the right resistor;Choice: the shop has 220 Ω. The current will be 13.6 mA, which is safe for the LED.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8ea3b4af|en;en;55;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7c7fa1b3|en;en;56;Are these ideas right?;1. “A resistor “absorbs” current, so less comes out”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd64cb582|en;en;57;Are these ideas right?;The current is the same before and after a resistor. It lowers the current in the whole circuit. Check again: does it protect an LED if it is placed after the LED?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbdc9e101|en;en;58;Are these ideas right?;2. “A rheostat saves energy”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v670418f4|en;en;59;Are these ideas right?;The extra energy turns into heat in the rheostat. Little is saved and much is heated. Check again: the bulb got 2 V and the rheostat 4 V. What share of the energy is useful?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23d77b88|en;en;60;Are these ideas right?;3. “Moving the slider changes the bulb's resistance”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd5fbbb18|en;en;61;Are these ideas right?;What changes is the part of the rheostat in the circuit. Check again: did the ratio U/I change in the laboratory?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v873473ba|en;en;62;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9c01df3c|en;en;63;Around us and in technology;Volume knob. In an old radio it is a real potentiometer: it takes part of the signal.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8c03d85c|en;en;64;Around us and in technology;Fuel gauge. A float in the tank moves a slider, and the resistance tells the level.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6913959e|en;en;65;Around us and in technology;Sewing machine pedal. Pressing it lowers the resistance and the motor speeds up.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfe855fcd|en;en;66;Around us and in technology;How does a memristor differ from a rheostat?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd8a7ee7a|en;en;67;Around us and in technology;A hand changes a rheostat's resistance. Pulses of current change a memristor's, and it stays after the source is off. So one element can both remember and compute. Today's computer keeps moving data between its memory and processor, and most of the energy goes on that. Less moving should mean less use. Until the high-temperature problem is solved, this is only a hope.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v582767d1|en;en;68;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5b1deeba|en;en;69;Around us and in technology;Music. Why does the resistance in a volume knob change logarithmically and not evenly?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3ed4bb6e|en;en;70;Around us and in technology;Biology. The link between neurons grows stronger with frequent use. Which property of a memristor is similar?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v67aaed8c|en;en;71;Around us and in technology;A question of responsibility. Dimming street lights by 50 per cent at night saves energy but affects road safety. Where is it acceptable and where is it not?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9b7f7e45|en;en;72;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v91a02326|en;en;73;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5c6aa23e|en;en;74;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5dca71fa|en;en;75;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf6e7593a|en;en;76;Check yourself;1. What is a resistor for?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v49269e2f|en;en;77;Check yourself;A) To limit the current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8abbad83|en;en;78;Check yourself;B) To create charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7939d612|en;en;79;Check yourself;D) To raise the voltage;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v5ea94498|en;en;80;Check yourself;E) To measure the current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v01a790fd|en;en;81;Check yourself;Correct answer: A. It adds a known resistance.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf9f6bdb4|en;en;82;Check yourself;2. How is a rheostat connected?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb86442dd|en;en;83;Check yourself;A) In parallel with the battery;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2a18b3c3|en;en;84;Check yourself;B) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4cb9a362|en;en;85;Check yourself;D) Only to the voltmeter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6fa56af7|en;en;86;Check yourself;E) Outside the circuit;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v711f024c|en;en;87;Check yourself;Correct answer: B. It adjusts the current passing through it.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v93f355f4|en;en;88;Check yourself;3. How many terminals of a potentiometer are used?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va7d11841|en;en;89;Check yourself;A) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vcc191749|en;en;90;Check yourself;B) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1782cd1d|en;en;91;Check yourself;D) 4;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6b22a88b|en;en;92;Check yourself;E) 3;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v85e4c3e2|en;en;93;Check yourself;Correct answer: E. The two ends and the slider.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v760f742e|en;en;94;Check yourself;4. Bands: yellow (4), violet (7), brown (×10). The resistance?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v44079963|en;en;95;Check yourself;A) 470 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vac4d8940|en;en;96;Check yourself;B) 47 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v07038c1d|en;en;97;Check yourself;D) 471 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd420529f|en;en;98;Check yourself;E) 4700 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v31a46e98|en;en;99;Check yourself;Correct answer: A. 47 · 10 = 470.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0483ca40|en;en;100;Check yourself;5. The rheostat's wire in use gets shorter. What does the current do?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9bee706d|en;en;101;Check yourself;A) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vaf85de21|en;en;102;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v32f7a0f0|en;en;103;Check yourself;D) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v020a6126|en;en;104;Check yourself;E) It is zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0592ace5|en;en;105;Check yourself;Correct answer: D. The resistance fell.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6450d538|en;en;106;Check yourself;6. Source 5 V, LED 3 V, current 20 mA. The resistor?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vdb498fcf|en;en;107;Check yourself;A) 250 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v23bad205|en;en;108;Check yourself;B) 150 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v9609d719|en;en;109;Check yourself;D) 40 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v1d5fe589|en;en;110;Check yourself;E) 100 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf75d50c7|en;en;111;Check yourself;Correct answer: E. 2 V : 0.02 A = 100 Ω.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3410e7ba|en;en;112;Check yourself;7. A potentiometer's slider is in the middle, input 8 V. The output with no load?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v98818fc2|en;en;113;Check yourself;A) 8 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3925d2d6|en;en;114;Check yourself;B) 4 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd1dcf0ca|en;en;115;Check yourself;D) 0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v77cdb735|en;en;116;Check yourself;E) 16 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v2dfe5f21|en;en;117;Check yourself;Correct answer: B. Half is taken.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|ve98af05b|en;en;118;Check yourself;8. How do the currents before and after a resistor compare?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v44c177c6|en;en;119;Check yourself;A) Smaller after;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vecd8100b|en;en;120;Check yourself;B) Larger after;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vadb1f909|en;en;121;Check yourself;D) They are the same;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vabebe57a|en;en;122;Check yourself;E) Zero after;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v8aba1685|en;en;123;Check yourself;Correct answer: D. Charge is not lost.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6927ed9d|en;en;124;Check yourself;9. What is the range of a 100 Ω ±10% resistor?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb9a725fc|en;en;125;Check yourself;A) 90–110 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v7161b55c|en;en;126;Check yourself;B) 99–101 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbba1cbc3|en;en;127;Check yourself;D) 100–110 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vafd04787|en;en;128;Check yourself;E) 10–100 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v935ad69f|en;en;129;Check yourself;Correct answer: A. 10% of 100 is 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v0e5b11f0|en;en;130;Check yourself;10. Why does a rheostat heat up in use?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6628137d|en;en;131;Check yourself;A) The slider rubs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbaad3b11|en;en;132;Check yourself;B) It stores charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va334dcaf|en;en;133;Check yourself;D) The air heats it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v70139f51|en;en;134;Check yourself;E) The extra energy turns into heat in it;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v48bb1816|en;en;135;Check yourself;Correct answer: E. That is why it is not economical.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v714a2408|en;en;136;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf26a7f2b|en;en;137;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va1c4e89e|en;en;138;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v354dc9af|en;en;139;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v6802cb46|en;en;140;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vbc142b42|en;en;141;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v4e3f8a37|en;en;142;Project: a graphite dimmer;13. Project: a graphite dimmer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf40ba109|en;en;143;Project: a graphite dimmer;Task. Make a sliding resistor from pencil graphite and control an LED's brightness.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vba822471|en;en;144;Project: a graphite dimmer;Materials: a battery up to 9 V, an LED, a 330 Ω protective resistor, a soft pencil, clips;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vb05b51ef|en;en;145;Project: a graphite dimmer;"Limits: do not connect the LED without the protective resistor; do not use a mains source";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v24ce25bd|en;en;146;Project: a graphite dimmer;Product: a working model with a scale;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf7f7d48a|en;en;147;Project: a graphite dimmer;Testing: measure the current three times at 5 slider positions;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vab123f3c|en;en;148;Project: a graphite dimmer;Improvement: change the shape of the line so that the brightness changes evenly;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v00072456|en;en;149;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v3f8f11fc|en;en;150;Knowledge map;Interest. Memristor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v90c65295|en;en;151;Knowledge map;Device. Dimmer knob;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v18a27608|en;en;152;Knowledge map;Phenomenon. Changing the resistance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v52a8dd66|en;en;153;Knowledge map;Topic. R = (U − U_load)/I;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v89c76328|en;en;154;Knowledge map;Experiment. Rheostat and potentiometer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vf2ef622d|en;en;155;Knowledge map;Career. Sound engineer, chip designer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vfbd86031|en;en;156;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd973e6df|en;en;157;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v67aca421|en;en;158;Wrap-up;Exercise 4.8;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd8d72f25|en;en;159;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v961d7d46|en;en;160;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v70756044|en;en;161;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va47a0627|en;en;162;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v748d9131|en;en;163;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v182c8573|en;en;164;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vc992c75c|en;en;165;Sources;University of Cambridge: a brain-inspired chip material, 20 March 2026, DOI 10.1126/sciadv.aec2324.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|v278d4e73|en;en;166;Sources;OpenStax, University Physics 2, section 9.3, resistors and the colour code.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|va3d34a2b|en;en;167;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-8|vd39a143c|en;en;168;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

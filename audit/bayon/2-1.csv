@@ -1,0 +1,538 @@
+﻿Kontent ID si;Til;Tartib;Bo‘lim;O‘qish matni;Taxminiy davomiylik, s;Ko‘rinishi;Matn holati;Yozuv holati
+2-1|v308f4be0|uz;uz;1;;2.1. Erish va qotish. Solishtirma erish issiqligi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6550ab9e|uz;uz;2;;Issiqlikni «muzlatib» saqlash mumkinmi? Modda erir ekan, nega uning harorati o‘zgarmay turadi?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc926eaba|uz;uz;3;Qotayotgan modda uyni isitadi;1. Qotayotgan modda uyni isitadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc550801c|uz;uz;4;Qotayotgan modda uyni isitadi;2026-yil mart oyida Loughborough universiteti (Buyuk Britaniya) uy isitish tizimi uchun erib-qotuvchi issiqlik batareyasini e’lon qildi. Har bir modul taxminan 3,5 kWh foydali issiqlik saqlaydi. Sinovda uchinchi avlod model issiqlikni 50 °C dan yuqori haroratda 162 soat, ya’ni deyarli bir hafta ushlab turgan.;40;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v79e78dc6|uz;uz;5;Qotayotgan modda uyni isitadi;Batareya ichida oddiy suv emas, faza o‘zgartiruvchi material bor. U arzon elektr paytida eriydi va energiyani oladi. Issiqlik kerak bo‘lganda qotadi va shu energiyani qaytaradi. Material nomini universitet xabarida aytmagan.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v85c381ec|uz;uz;6;Qotayotgan modda uyni isitadi;Bizning hisob: suv uchun Q = cmΔt, muz uchun Q = λm. Batareyadagi material muz emas, muz faqat solishtirish uchun olingan.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v4cfbbc2e|uz;uz;7;Qotayotgan modda uyni isitadi;Muammoli savol. Choynakdagi suvga issiqlik bersak, u isiydi. Eriyotgan muzga ham issiqlik beramiz, lekin termometr 0 °C dan qimirlamaydi. Berilgan energiya qayerga ketmoqda?;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v583c99b4|uz;uz;8;Qotayotgan modda uyni isitadi;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vda8a3344|uz;uz;9;Qotayotgan modda uyni isitadi;"erish va qotish paytida harorat nega o‘zgarmasligini zarralar orqali tushuntirasiz;";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfc0743ba|uz;uz;10;Qotayotgan modda uyni isitadi;"Q = λm formulasi bilan hisoblaysiz;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v03765db4|uz;uz;11;Qotayotgan modda uyni isitadi;muzning solishtirma erish issiqligini nazorat tajribasi bilan o‘lchaysiz.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v112c874f|uz;uz;12;Qotayotgan modda uyni isitadi;Avval bilganlaringiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v56eb0778|uz;uz;13;Qotayotgan modda uyni isitadi;1. Jismga issiqlik berilganda uning harorati doim oshadimi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb3b2067a|uz;uz;14;Qotayotgan modda uyni isitadi;Yo‘q. Holat o‘zgarayotganda energiya zarralar orasidagi bog‘lanishga ketadi. «Doim oshadi» deb javob bergan bo‘lsangiz, erish grafigiga alohida e’tibor bering.;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd70fa0d4|uz;uz;15;Qotayotgan modda uyni isitadi;2. 0,2 kg suvni 10 °C ga isitish uchun qancha issiqlik kerak?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve5c66ca9|uz;uz;16;Qotayotgan modda uyni isitadi;4186 · 0,2 · 10 ≈ 8400 J. Eslay olmasangiz, 1.6-mavzuga qayting.;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc9aa4057|uz;uz;17;Qotayotgan modda uyni isitadi;Nomi. Loughborough universitetining faza o‘zgaruvchan issiqlik batareyasi;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v47a58622|uz;uz;18;Qotayotgan modda uyni isitadi;E’lon sanasi. 2026-yil 5-mart;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v67f5214f|uz;uz;19;Qotayotgan modda uyni isitadi;Natija. har modulda taxminan 3,5 kWh, 50 °C dan yuqori haroratda taxminan 162 soat;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v168f9327|uz;uz;20;Qotayotgan modda uyni isitadi;Sharoit. uchta moduldan iborat tizim, uchinchi avlod model, laboratoriya sinovi;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdf64214d|uz;uz;21;Qotayotgan modda uyni isitadi;Maqomi. tadqiqot namunasi, sotuvda emas;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6cce610c|uz;uz;22;Qotayotgan modda uyni isitadi;"Kim aytgan. universitet matbuot xabari; maqola International Journal of Heat and Mass Transfer jurnalida. Narx va samaradorlik haqida son berilmagan";19;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8d490f6e|uz;uz;23;Qotayotgan modda uyni isitadi;Manba. Loughborough University;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc4ed0a3f|uz;uz;24;Qotayotgan modda uyni isitadi;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v10dccd5e|uz;uz;26;Kuzating va faraz qiling;Ikki bir xil likopchaga bir xil muz bo‘lagini qo‘ying. Birini metall qoshiq ustiga, ikkinchisini yog‘och taxta ustiga joylang. Qaysi biri tez eriydi? Muz ostidagi suv haroratini termometr bilan o‘lchang: muz tugaguncha u qanday o‘zgaradi?;30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v627c918e|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: muz bo‘lagini uzoq vaqt qo‘lda ushlamang, sovuq ham terini shikastlaydi. Ho‘l polda sirpanib ketmang.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v39db0123|uz;uz;29;Zarralarga nima bo‘ladi?;3. Zarralarga nima bo‘ladi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v288653e5|uz;uz;30;Zarralarga nima bo‘ladi?;Erish — moddaning qattiq holatdan suyuq holatga o‘tishi. Qotish (kristallanish) — aksincha jarayon. Kristall modda uchun ikkalasi bir xil haroratda bo‘ladi, u erish harorati deyiladi.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfb6b4a39|uz;uz;31;Zarralarga nima bo‘ladi?;Muzda molekulalar tartibli panjarada turadi. Issiqlik berilsa, ular kuchliroq tebranadi, ya’ni harorat oshadi. 0 °C da yangi energiya tebranishni kuchaytirmaydi, balki panjaradagi bog‘lanishlarni buzadi. Shuning uchun muz tugamaguncha harorat o‘zgarmaydi.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v586d583c|uz;uz;32;Zarralarga nima bo‘ladi?;Qotishda bog‘lanishlar qayta tiklanadi va aynan shuncha energiya ajralib chiqadi.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc57ad50b|uz;uz;33;Har qattiq jism ham bir haroratda erimaydi;4. Har qattiq jism ham bir haroratda erimaydi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v11f3016a|uz;uz;34;Har qattiq jism ham bir haroratda erimaydi;Shisha, mum, asfalt va plastmassa asta yumshaydi. Ularning aniq erish harorati yo‘q. Bunday jismlar amorf deyiladi. Grafigida tekis qism bo‘lmaydi.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9ec0c4fd|uz;uz;35;Solishtirma erish issiqligi;5. Solishtirma erish issiqligi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va9fd8e29|uz;uz;36;Solishtirma erish issiqligi;Erish haroratidagi 1 kg kristall moddani suyuqlikka aylantirish uchun kerak issiqlik solishtirma erish issiqligi deyiladi, λ (lambda) bilan belgilanadi, birligi J/kg.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v203293dc|uz;uz;37;Solishtirma erish issiqligi;Modda. Erish harorati, °C. λ, kJ/kg;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v84133a36|uz;uz;38;Solishtirma erish issiqligi;muz. 0. 334;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|veaf42fa1|uz;uz;39;Solishtirma erish issiqligi;simob. −38,9. 11,8;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v801d5652|uz;uz;40;Solishtirma erish issiqligi;etil spirt. −114. 104;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va64eb054|uz;uz;41;Solishtirma erish issiqligi;qo‘rg‘oshin. 327. 24,5;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v11bdc4a8|uz;uz;42;Solishtirma erish issiqligi;aluminiy. 660. 380;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc954453f|uz;uz;43;Solishtirma erish issiqligi;mis. 1083. 134;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v15cf2dba|uz;uz;44;Solishtirma erish issiqligi;OpenStax, University Physics 2, 1.4-jadval. Bosim 1 atm.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v358756a6|uz;uz;45;3D laboratoriya: muzning solishtirma erish issiqligi;6. 3D laboratoriya: muzning solishtirma erish issiqligi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb0d14975|uz;uz;46;3D laboratoriya: muzning solishtirma erish issiqligi;Voronkadagi 0 °C li muzni isitgich eritadi, erigan suv tarozidagi stakanga tomadi. Xona issiqligi ham muzni eritadi, shuning uchun nazorat tajribasi kerak: xuddi shu voronka, lekin isitgich o‘chiq.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9919a6e7|uz;uz;47;3D laboratoriya: muzning solishtirma erish issiqligi;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v41cf33ae|uz;uz;48;3D laboratoriya: muzning solishtirma erish issiqligi;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9aee3f4a|uz;uz;49;3D laboratoriya: muzning solishtirma erish issiqligi;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v402a8daf|uz;uz;50;3D laboratoriya: muzning solishtirma erish issiqligi;Haqiqiy laboratoriyada. Isitgich faqat muz ichida, 12 V manbadan yoqiladi. Muz kamayib, isitgich ochilib qolsa, uni darhol o‘chiring: quruq isitgich qizib ketadi. Stol quruq bo‘lsin. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v58ba8c03|uz;uz;51;Nega grafikda tekis qism bor?;7. Nega grafikda tekis qism bor?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v072f0918|uz;uz;52;Nega grafikda tekis qism bor?;Laboratoriyada isitgich to‘xtamay ishladi, termometr esa 0,0 °C da turdi. Har bir joul bog‘lanishni buzishga ketdi. Faqat muz tugagach, suv isiy boshlaydi.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf1b6d361|uz;uz;53;Nega grafikda tekis qism bor?;Modelda −20 °C li muzga issiqlik bering va grafikdagi nuqtani kuzating.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc8289121|uz;uz;54;Nega grafikda tekis qism bor?;Muzni isitish grafigi. Yotiq qismlar: 0 °C da erish, 100 °C da qaynash.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfd5586ba|uz;uz;55;Hisoblash;8. Hisoblash;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbf2c7182|uz;uz;56;Hisoblash;Ko‘proq muzga ko‘proq bog‘lanish to‘g‘ri keladi, demak, issiqlik massaga proporsional:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2d033c5e|uz;uz;57;Hisoblash;Q teng lyambda m. λ solishtirma erish issiqligi (J/kg), m erigan modda massasi (kg). Qotishda ham shuncha issiqlik ajraladi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v182bc248|uz;uz;58;Hisoblash;Qachon ishlaydi? Modda allaqachon erish haroratida bo‘lsa. Muz sovuqroq bo‘lsa, avval uni 0 °C gacha isitish kerak: Q = cmuzmΔt, cmuz = 2090 J/(kg·°C).;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v437e98f1|uz;uz;59;Hisoblash;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v156326a2|uz;uz;60;Hisoblash;−15 °C li 0,4 kg muzni 10 °C li suvga aylantirish uchun qancha issiqlik kerak?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v74699d68|uz;uz;61;Hisoblash;1. Muz isiydi: 2090 ko‘paytirilgan 0,4 ko‘paytirilgan 15 teng 12540 J.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va38fa77e|uz;uz;62;Hisoblash;2. Muz eriydi: 334000 ko‘paytirilgan 0,4 teng 133600 J.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbc9e61a0|uz;uz;63;Hisoblash;3. Suv isiydi: 4186 ko‘paytirilgan 0,4 ko‘paytirilgan 10 teng 16744 J.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v53dd2ce6|uz;uz;64;Hisoblash;Javob: Q taxminan 163 kJ. Energiyaning 82% i erishga ketdi.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v92097522|uz;uz;65;Hisoblash;Tekshirish: uch bosqichning har birida birlik J, erish hissasi eng katta. Mantiqqa to‘g‘ri keladi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v86d75e40|uz;uz;66;Shu fikrlar to‘g‘rimi?;9. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc56afa14|uz;uz;67;Shu fikrlar to‘g‘rimi?;1. «Muz har doim 0 °C da bo‘ladi».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v72d46458|uz;uz;68;Shu fikrlar to‘g‘rimi?;Muzlatgichdagi muz −18 °C bo‘ladi. 0 °C — uning erish harorati, muz undan sovuq bo‘lishi mumkin. Qayta tekshiring: −18 °C li muzni issiq xonaga olib chiqsangiz, u darhol eriy boshlaydimi?;24;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve14182c4|uz;uz;69;Shu fikrlar to‘g‘rimi?;2. «Eriyotganda harorat o‘zgarmasa, issiqlik ham olinmayapti».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfa36baf5|uz;uz;70;Shu fikrlar to‘g‘rimi?;Isitgich ishlab turibdi va muz kamaymoqda. Energiya bog‘lanishlarni buzishga ketadi. Qayta tekshiring: isitgichni o‘chirsak, erish tezligi o‘zgaradimi?;19;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc0ba40ed|uz;uz;71;Shu fikrlar to‘g‘rimi?;3. «Suv muzlaganda atrofdan issiqlik oladi».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9556ffbe|uz;uz;72;Shu fikrlar to‘g‘rimi?;Aksincha, qotayotgan suv issiqlik beradi. Muzlatgich orqa panelining issiqligi qisman shundan. Qayta tekshiring: batareyadagi modda qotganda xona isiydimi yoki soviydimi?;22;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd2220abc|uz;uz;73;Atrofimizda va texnologiyada;10. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7e8decee|uz;uz;74;Atrofimizda va texnologiyada;Bog‘. Bahorgi qora sovuqda bog‘bonlar gullagan daraxtga suv purkaydi. Suv muzlab, har kilogrammidan 334 kJ issiqlik beradi va g‘unchani 0 °C atrofida ushlab turadi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd5f9922d|uz;uz;75;Atrofimizda va texnologiyada;Uy. Muzli suv ichidagi ichimlik muz tugaguncha deyarli 0 °C da turadi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3b0df133|uz;uz;76;Atrofimizda va texnologiyada;Tog‘. Qor erishi haftalab davom etadi: katta λ toshqinni sekinlashtiradi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7cb7aeee|uz;uz;77;Atrofimizda va texnologiyada;Batareya hisobi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90cba350|uz;uz;78;Atrofimizda va texnologiyada;3,5 kWh = 12,6 MJ. Agar hamma issiqlik 162 soatda sizib chiqib ketgan bo‘lsa, o‘rtacha yo‘qotish 3500 / 162 ≈ 22 W dan oshmaydi, bu bitta kichik lampochkadek. Bu eng yuqori baho: universitet qancha issiqlik qolganini aytmagan.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v730b334d|uz;uz;79;Atrofimizda va texnologiyada;Uy uchun material erish harorati ham muhim: 0 °C da eriydigan muz uyni isita olmaydi. Isitish batareyasiga 50–60 °C atrofida eriydigan modda kerak.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v582767d1|uz;uz;80;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7fa91eec|uz;uz;81;Atrofimizda va texnologiyada;Kimyo. Osh tuzi va shakar kristallari panjarasini solishtiring. Qaysi birida bog‘lanish kuchliroq?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3dbaf5c0|uz;uz;82;Atrofimizda va texnologiyada;Geografiya. Orol dengizi atrofida suv kamaygach, qishda sovuq kuchaygan. Suv qotganda ajraladigan issiqlik bunga qanday aloqador?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v50977fc4|uz;uz;83;Atrofimizda va texnologiyada;Mas’uliyat savoli. Issiqlik batareyasi elektr arzon paytda zaryadlanadi. Bu elektr ko‘mir stansiyasidan kelsa ham foydalimi? Fikringizni dalillang.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v10601353|uz;uz;84;Haqiqiy suratlarda;11. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v91a02326|uz;uz;85;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vcc569d46|uz;uz;86;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5dca71fa|uz;uz;87;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1dd39cf0|uz;uz;88;O‘zingizni tekshiring;1. Kristall modda eriyotganda harorati qanday o‘zgaradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v691ea963|uz;uz;89;O‘zingizni tekshiring;A) Doim oshadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf5d922fa|uz;uz;90;O‘zingizni tekshiring;B) Pasayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v58dc486d|uz;uz;91;O‘zingizni tekshiring;D) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb01a835b|uz;uz;92;O‘zingizni tekshiring;E) Avval oshib, keyin pasayadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v226ee184|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: D. Energiya bog‘lanishlarni buzishga ketadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5f91e349|uz;uz;94;O‘zingizni tekshiring;2. λ ning birligi qaysi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve2afc8be|uz;uz;95;O‘zingizni tekshiring;A) J/°C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va161b2bd|uz;uz;96;O‘zingizni tekshiring;B) J/(kg·°C);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v759bdfa4|uz;uz;97;O‘zingizni tekshiring;D) W;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v76534d4b|uz;uz;98;O‘zingizni tekshiring;E) J/kg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6c647ccc|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: E. Bu 1 kg moddani eritish issiqligi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6da9802d|uz;uz;100;O‘zingizni tekshiring;3. Suv muzlaganda nima bo‘ladi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7b7d2e6a|uz;uz;101;O‘zingizni tekshiring;A) Atrofdan issiqlik oladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2c7f00e3|uz;uz;102;O‘zingizni tekshiring;B) Atrofga issiqlik beradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v42a7e513|uz;uz;103;O‘zingizni tekshiring;D) Issiqlik almashmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve8206462|uz;uz;104;O‘zingizni tekshiring;E) Harorati oshib ketadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va65ede63|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: B. Qotishda λm issiqlik ajraladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb8fab396|uz;uz;106;O‘zingizni tekshiring;4. 0 °C li 2 kg muzni eritishga qancha issiqlik kerak? λ = 334 kJ/kg.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf70ec44a|uz;uz;107;O‘zingizni tekshiring;A) 167 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v613c8168|uz;uz;108;O‘zingizni tekshiring;B) 334 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8595424a|uz;uz;109;O‘zingizni tekshiring;D) 668 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v756bfb66|uz;uz;110;O‘zingizni tekshiring;E) 0 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd95304b0|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: D. 334 · 2 = 668.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc1841747|uz;uz;112;O‘zingizni tekshiring;5. Muzlatgichdagi muz −18 °C da. Uni suvga aylantirish uchun avval nima qilinadi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v886a9a07|uz;uz;113;O‘zingizni tekshiring;A) 0 °C gacha isitiladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v45a5da72|uz;uz;114;O‘zingizni tekshiring;B) Darhol eritiladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf0a2dc0e|uz;uz;115;O‘zingizni tekshiring;D) 100 °C gacha isitiladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6531835d|uz;uz;116;O‘zingizni tekshiring;E) Sovitiladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdf3483a7|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: A. Erish faqat erish haroratida boshlanadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v05eb5e78|uz;uz;118;O‘zingizni tekshiring;6. Qaysi jism amorf?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb34aaff0|uz;uz;119;O‘zingizni tekshiring;A) Muz;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v582bb8fa|uz;uz;120;O‘zingizni tekshiring;B) Mis;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1d2f181c|uz;uz;121;O‘zingizni tekshiring;D) Osh tuzi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v200ff1c8|uz;uz;122;O‘zingizni tekshiring;E) Shisha;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2695f5ca|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: E. Shisha asta yumshaydi, aniq erish harorati yo‘q.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90c81178|uz;uz;124;O‘zingizni tekshiring;7. Isitish grafigidagi yotiq qism nimani bildiradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v46e4ecc6|uz;uz;125;O‘zingizni tekshiring;A) Isitgich o‘chgan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0ca9367d|uz;uz;126;O‘zingizni tekshiring;B) Modda erimoqda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v955812f6|uz;uz;127;O‘zingizni tekshiring;D) Modda isimoqda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v47787712|uz;uz;128;O‘zingizni tekshiring;E) Modda yo‘q bo‘ldi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|veef13dc5|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: B. Issiqlik olinadi, harorat o‘zgarmaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc93b8b22|uz;uz;130;O‘zingizni tekshiring;8. Muz massasi 3 marta ko‘p. Eritish issiqligi qanday o‘zgaradi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve725a79d|uz;uz;131;O‘zingizni tekshiring;A) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve82afac5|uz;uz;132;O‘zingizni tekshiring;B) 3 marta kam;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2f14c9af|uz;uz;133;O‘zingizni tekshiring;D) 3 marta ko‘p;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3a37f580|uz;uz;134;O‘zingizni tekshiring;E) 9 marta ko‘p;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5d26efe5|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: D. Q = λm, massaga proporsional.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1f0eddee|uz;uz;136;O‘zingizni tekshiring;9. Laboratoriyada nazorat tajribasi nega kerak?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8c0d274e|uz;uz;137;O‘zingizni tekshiring;A) Xona issiqligi eritgan muzni ayirish uchun;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v20d33ef6|uz;uz;138;O‘zingizni tekshiring;B) Isitgichni sovitish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc56dd7ac|uz;uz;139;O‘zingizni tekshiring;D) Muzni ko‘paytirish uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v569f0b54|uz;uz;140;O‘zingizni tekshiring;E) Vaqtni cho‘zish uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0d7a95eb|uz;uz;141;O‘zingizni tekshiring;To‘g‘ri javob: A. Isitgichsiz ham muzning bir qismi eriydi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5925cb55|uz;uz;142;O‘zingizni tekshiring;10. Uy isitadigan erish batareyasiga nega muz yaramaydi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2752b6f1|uz;uz;143;O‘zingizni tekshiring;A) λ si juda kichik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8ed1c6c1|uz;uz;144;O‘zingizni tekshiring;B) U 0 °C da eriydi va qotadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdd2a2b70|uz;uz;145;O‘zingizni tekshiring;D) U og‘ir;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v70bca920|uz;uz;146;O‘zingizni tekshiring;E) U issiqlik saqlamaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vabbfb30e|uz;uz;147;O‘zingizni tekshiring;To‘g‘ri javob: B. Xona 0 °C dan issiqroq, muz uni isita olmaydi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va2b3bfa6|uz;uz;148;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf26a7f2b|uz;uz;149;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va1c4e89e|uz;uz;150;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v354dc9af|uz;uz;151;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6802cb46|uz;uz;152;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbc142b42|uz;uz;153;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v69f2afdc|uz;uz;154;Loyiha: dori-darmon uchun sovuq quti;14. Loyiha: dori-darmon uchun sovuq quti;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8eaf8e77|uz;uz;155;Loyiha: dori-darmon uchun sovuq quti;Vazifa. Muz yordamida 2 soat davomida 8 °C dan oshmaydigan kichik quti yasang.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve44d078d|uz;uz;156;Loyiha: dori-darmon uchun sovuq quti;Material: karton quti, ko‘pik yoki jun mato, muzli paket, termometr;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5aa5f63b|uz;uz;157;Loyiha: dori-darmon uchun sovuq quti;Cheklov: muz 200 g dan oshmasin, haqiqiy dori ishlatilmasin;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90482f6f|uz;uz;158;Loyiha: dori-darmon uchun sovuq quti;Mahsulot: quti, harorat–vaqt grafigi va erigan muz massasi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vee3f19d1|uz;uz;159;Loyiha: dori-darmon uchun sovuq quti;Sinash: har 15 minutda harorat, oxirida suv massasi o‘lchangan;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2c8a81e1|uz;uz;160;Loyiha: dori-darmon uchun sovuq quti;Takomillashtirish: eritilgan muz massasidan qutiga kirgan issiqlikni hisoblab, eng zaif devorni kuchaytiring;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1416d823|uz;uz;161;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9969267a|uz;uz;162;Bilimlar xaritasi;Qiziqish. Qotib isitadigan batareya;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3ee961a7|uz;uz;163;Bilimlar xaritasi;Qurilma. Faza o‘zgaruvchan material;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0f5e8350|uz;uz;164;Bilimlar xaritasi;Hodisa. Erish va qotish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1703b954|uz;uz;165;Bilimlar xaritasi;Mavzu. Q = λm, tekis qism;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0c8be9bb|uz;uz;166;Bilimlar xaritasi;Tajriba. Muz, isitgich, nazorat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v40146edf|uz;uz;167;Bilimlar xaritasi;Kasb. Energetik, muzlatish ustasi, metallurg;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf75c0f15|uz;uz;168;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd973e6df|uz;uz;169;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc61bab16|uz;uz;170;Yakun;2.1-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd8d72f25|uz;uz;171;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va47a0627|uz;uz;172;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v748d9131|uz;uz;173;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va9541a2d|uz;uz;174;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va1fb857b|uz;uz;175;Manbalar;Loughborough universiteti, issiqlik batareyasi xabari, 2026-yil 5-mart.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdfd6d690|uz;uz;176;Manbalar;OpenStax, University Physics 2, 1.5-bo‘lim, erish issiqligi jadvali.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb8255198|uz;uz;177;Manbalar;University College Cork: muzning erish issiqligini o‘lchash.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v73269338|uz;uz;178;Manbalar;Bog‘ sovuqqa qarshi sug‘orilishi haqidagi misol umumiy agronomiya amaliyoti, son esa λ dan hisoblangan.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd39a143c|uz;uz;179;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v308f4be0|ru;ru;1;;2.1. Плавление и отвердевание. Удельная теплота плавления;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6550ab9e|ru;ru;2;;Можно ли запасать теплоту «замораживая»? И почему температура вещества не меняется, пока оно плавится?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc926eaba|ru;ru;3;Отвердевающее вещество греет дом;1. Отвердевающее вещество греет дом;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc550801c|ru;ru;4;Отвердевающее вещество греет дом;В марте 2026 года Университет Лафборо (Великобритания) сообщил о плавящейся тепловой батарее для системы отопления дома. Каждый модуль запасает примерно 3,5 кВт·ч полезной теплоты. В испытании модель третьего поколения удерживала теплоту при температуре выше 50 °C 162 часа, то есть почти неделю.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v79e78dc6|ru;ru;5;Отвердевающее вещество греет дом;Внутри батареи не обычная вода, а материал с фазовым переходом. Когда электричество дешёвое, он плавится и забирает энергию. Когда нужна теплота, он отвердевает и возвращает её. Название материала в сообщении университета не указано.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v85c381ec|ru;ru;6;Отвердевающее вещество греет дом;Наш расчёт: для воды Q = cmΔt, для льда Q = λm. Материал батареи — не лёд, лёд взят только для сравнения.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v4cfbbc2e|ru;ru;7;Отвердевающее вещество греет дом;Проблемный вопрос. Если нагревать воду в чайнике, она становится теплее. Тающему льду мы тоже даём теплоту, но термометр не сдвигается с 0 °C. Куда уходит переданная энергия?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v583c99b4|ru;ru;8;Отвердевающее вещество греет дом;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vda8a3344|ru;ru;9;Отвердевающее вещество греет дом;"объясните с помощью частиц, почему температура не меняется при плавлении и отвердевании;";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfc0743ba|ru;ru;10;Отвердевающее вещество греет дом;"будете рассчитывать по формуле Q = λm;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v03765db4|ru;ru;11;Отвердевающее вещество греет дом;измерите удельную теплоту плавления льда с контрольным опытом.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v112c874f|ru;ru;12;Отвердевающее вещество греет дом;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v56eb0778|ru;ru;13;Отвердевающее вещество греет дом;1. Всегда ли растёт температура тела, когда ему передают теплоту?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb3b2067a|ru;ru;14;Отвердевающее вещество греет дом;Нет. Когда меняется состояние, энергия идёт на связи между частицами. Если вы ответили «всегда растёт», обратите особое внимание на график плавления.;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd70fa0d4|ru;ru;15;Отвердевающее вещество греет дом;2. Сколько теплоты нужно, чтобы нагреть 0,2 кг воды на 10 °C?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve5c66ca9|ru;ru;16;Отвердевающее вещество греет дом;4186 · 0,2 · 10 ≈ 8400 Дж. Если не можете вспомнить, вернитесь к теме 1.6.;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc9aa4057|ru;ru;17;Отвердевающее вещество греет дом;Название. Тепловая батарея с фазовым переходом Университета Лафборо;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v47a58622|ru;ru;18;Отвердевающее вещество греет дом;Дата сообщения. 5 марта 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v67f5214f|ru;ru;19;Отвердевающее вещество греет дом;Результат. примерно 3,5 кВт·ч в каждом модуле, около 162 часов при температуре выше 50 °C;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v168f9327|ru;ru;20;Отвердевающее вещество греет дом;Условия. система из трёх модулей, модель третьего поколения, лабораторное испытание;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdf64214d|ru;ru;21;Отвердевающее вещество греет дом;Статус. исследовательский образец, в продаже нет;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6cce610c|ru;ru;22;Отвердевающее вещество греет дом;"Кто сообщил. пресс-релиз университета; статья в журнале International Journal of Heat and Mass Transfer. О цене и эффективности чисел не приведено";13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8d490f6e|ru;ru;23;Отвердевающее вещество греет дом;Источник. Университет Лафборо;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc4ed0a3f|ru;ru;24;Отвердевающее вещество греет дом;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v10dccd5e|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;Положите на два одинаковых блюдца одинаковые кусочки льда: один на металлическую ложку, другой на деревянную дощечку. Какой растает быстрее? Измерьте термометром температуру воды под льдом: как она меняется, пока лёд не кончится?;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v627c918e|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: не держите лёд долго в руке, холод тоже повреждает кожу. Не поскользнитесь на мокром полу.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v39db0123|ru;ru;29;Что происходит с частицами?;3. Что происходит с частицами?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v288653e5|ru;ru;30;Что происходит с частицами?;Плавление — переход вещества из твёрдого состояния в жидкое. Отвердевание (кристаллизация) — обратный процесс. У кристаллического вещества оба происходят при одной температуре, её называют температурой плавления.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfb6b4a39|ru;ru;31;Что происходит с частицами?;Во льду молекулы стоят в упорядоченной решётке. Получая теплоту, они колеблются сильнее, то есть температура растёт. При 0 °C новая энергия не усиливает колебания, а разрывает связи в решётке. Поэтому, пока лёд не кончится, температура не меняется.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v586d583c|ru;ru;32;Что происходит с частицами?;При отвердевании связи восстанавливаются, и выделяется ровно столько же энергии.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc57ad50b|ru;ru;33;Не каждое твёрдое тело плавится при одной температуре;4. Не каждое твёрдое тело плавится при одной температуре;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v11f3016a|ru;ru;34;Не каждое твёрдое тело плавится при одной температуре;Стекло, воск, асфальт и пластмасса размягчаются постепенно. У них нет точной температуры плавления. Такие тела называют аморфными. На их графике нет горизонтального участка.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9ec0c4fd|ru;ru;35;Удельная теплота плавления;5. Удельная теплота плавления;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va9fd8e29|ru;ru;36;Удельная теплота плавления;Теплота, необходимая, чтобы превратить в жидкость 1 кг кристаллического вещества при температуре плавления, называется удельной теплотой плавления. Её обозначают λ (лямбда), единица Дж/кг.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v203293dc|ru;ru;37;Удельная теплота плавления;Вещество. Температура плавления, °C. λ, kJ/kg;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v84133a36|ru;ru;38;Удельная теплота плавления;лёд. 0. 334;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|veaf42fa1|ru;ru;39;Удельная теплота плавления;ртуть. −38,9. 11,8;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v801d5652|ru;ru;40;Удельная теплота плавления;этиловый спирт. −114. 104;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va64eb054|ru;ru;41;Удельная теплота плавления;свинец. 327. 24,5;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v11bdc4a8|ru;ru;42;Удельная теплота плавления;алюминий. 660. 380;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc954453f|ru;ru;43;Удельная теплота плавления;медь. 1083. 134;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v15cf2dba|ru;ru;44;Удельная теплота плавления;OpenStax, University Physics 2, таблица 1.4. Давление 1 атм.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v358756a6|ru;ru;45;3D-лаборатория: удельная теплота плавления льда;6. 3D-лаборатория: удельная теплота плавления льда;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb0d14975|ru;ru;46;3D-лаборатория: удельная теплота плавления льда;Нагреватель плавит в воронке лёд при 0 °C, талая вода капает в стакан на весах. Тепло комнаты тоже плавит лёд, поэтому нужен контрольный опыт: такая же воронка, но нагреватель выключен.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9919a6e7|ru;ru;47;3D-лаборатория: удельная теплота плавления льда;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v41cf33ae|ru;ru;48;3D-лаборатория: удельная теплота плавления льда;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9aee3f4a|ru;ru;49;3D-лаборатория: удельная теплота плавления льда;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v402a8daf|ru;ru;50;3D-лаборатория: удельная теплота плавления льда;В настоящей лаборатории. Нагреватель включают только внутри льда, от источника 12 В. Если льда стало мало и нагреватель открылся, сразу выключите его: сухой нагреватель перегревается. Стол должен быть сухим. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v58ba8c03|ru;ru;51;Почему на графике есть горизонтальный участок?;7. Почему на графике есть горизонтальный участок?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v072f0918|ru;ru;52;Почему на графике есть горизонтальный участок?;В лаборатории нагреватель работал без остановки, а термометр показывал 0,0 °C. Каждый джоуль шёл на разрыв связей. Только когда лёд кончится, вода начнёт нагреваться.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf1b6d361|ru;ru;53;Почему на графике есть горизонтальный участок?;В модели дайте теплоту льду при −20 °C и следите за точкой на графике.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc8289121|ru;ru;54;Почему на графике есть горизонтальный участок?;График нагрева льда. Горизонтальные участки: плавление при 0 °C, кипение при 100 °C.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfd5586ba|ru;ru;55;Вычисление;8. Вычисление;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbf2c7182|ru;ru;56;Вычисление;Чем больше льда, тем больше связей, значит, теплота пропорциональна массе:;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2d033c5e|ru;ru;57;Вычисление;Q равно лямбда m. λ — удельная теплота плавления (Дж/кг), m — масса расплавленного вещества (кг). При отвердевании выделяется столько же теплоты.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v182bc248|ru;ru;58;Вычисление;Когда работает? Когда вещество уже при температуре плавления. Если лёд холоднее, сначала его нужно нагреть до 0 °C: Q = cльдаmΔt, cльда = 2090 Дж/(кг·°C).;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v437e98f1|ru;ru;59;Вычисление;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v156326a2|ru;ru;60;Вычисление;Сколько теплоты нужно, чтобы превратить 0,4 кг льда при −15 °C в воду при 10 °C?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v74699d68|ru;ru;61;Вычисление;1. Лёд нагревается: 2090 умножить на 0,4 умножить на 15 равно 12540 Дж.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va38fa77e|ru;ru;62;Вычисление;2. Лёд плавится: 334000 умножить на 0,4 равно 133600 Дж.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbc9e61a0|ru;ru;63;Вычисление;3. Вода нагревается: 4186 умножить на 0,4 умножить на 10 равно 16744 Дж.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v53dd2ce6|ru;ru;64;Вычисление;Ответ: Q примерно равно 163 кДж. На плавление ушло 82% энергии.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v92097522|ru;ru;65;Вычисление;Проверка: на каждом из трёх этапов единица — Дж, доля плавления самая большая. Это разумно.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v86d75e40|ru;ru;66;Верны ли эти утверждения?;9. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc56afa14|ru;ru;67;Верны ли эти утверждения?;1. «Лёд всегда при 0 °C».;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v72d46458|ru;ru;68;Верны ли эти утверждения?;Лёд в морозилке имеет −18 °C. 0 °C — его температура плавления, а сам лёд может быть холоднее. Проверьте себя: если вынести лёд при −18 °C в тёплую комнату, начнёт ли он сразу таять?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve14182c4|ru;ru;69;Верны ли эти утверждения?;2. «Раз при плавлении температура не меняется, то и теплота не поступает».;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfa36baf5|ru;ru;70;Верны ли эти утверждения?;Нагреватель работает, и льда становится меньше. Энергия идёт на разрыв связей. Проверьте себя: если выключить нагреватель, изменится ли скорость таяния?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc0ba40ed|ru;ru;71;Верны ли эти утверждения?;3. «Замерзая, вода берёт теплоту из окружения».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9556ffbe|ru;ru;72;Верны ли эти утверждения?;Наоборот, замерзающая вода отдаёт теплоту. Отчасти поэтому тёплая задняя стенка холодильника. Проверьте себя: когда вещество в батарее отвердевает, комната нагревается или остывает?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd2220abc|ru;ru;73;Вокруг нас и в технике;10. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7e8decee|ru;ru;74;Вокруг нас и в технике;Сад. В весенние заморозки садовники опрыскивают цветущие деревья водой. Замерзая, каждый килограмм воды отдаёт 334 кДж теплоты и удерживает бутоны около 0 °C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd5f9922d|ru;ru;75;Вокруг нас и в технике;Дом. Напиток в воде со льдом остаётся почти при 0 °C, пока лёд не растает.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3b0df133|ru;ru;76;Вокруг нас и в технике;Горы. Снег тает неделями: большая λ замедляет паводок.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7cb7aeee|ru;ru;77;Вокруг нас и в технике;Расчёт батареи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90cba350|ru;ru;78;Вокруг нас и в технике;3,5 кВт·ч = 12,6 МДж. Если бы за 162 часа ушла вся теплота, средняя потеря не превысила бы 3500 / 162 ≈ 22 Вт, как у одной маленькой лампочки. Это верхняя оценка: университет не сообщил, сколько теплоты осталось.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v730b334d|ru;ru;79;Вокруг нас и в технике;Для дома важна и температура плавления: лёд, который плавится при 0 °C, дом не согреет. Батарее отопления нужно вещество, плавящееся примерно при 50–60 °C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v582767d1|ru;ru;80;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7fa91eec|ru;ru;81;Вокруг нас и в технике;Химия. Сравните кристаллические решётки поваренной соли и сахара. В какой связь прочнее?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3dbaf5c0|ru;ru;82;Вокруг нас и в технике;География. Вокруг Аральского моря, когда воды стало меньше, зимние холода усилились. Как с этим связана теплота, выделяемая при замерзании воды?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v50977fc4|ru;ru;83;Вокруг нас и в технике;Вопрос об ответственности. Тепловую батарею заряжают, когда электричество дешёвое. Полезно ли это, если оно идёт с угольной станции? Обоснуйте своё мнение.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v10601353|ru;ru;84;На настоящих фотографиях;11. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v91a02326|ru;ru;85;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vcc569d46|ru;ru;86;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5dca71fa|ru;ru;87;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1dd39cf0|ru;ru;88;Проверьте себя;1. Как меняется температура кристаллического вещества при плавлении?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v691ea963|ru;ru;89;Проверьте себя;A) Всё время растёт;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf5d922fa|ru;ru;90;Проверьте себя;B) Понижается;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v58dc486d|ru;ru;91;Проверьте себя;D) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb01a835b|ru;ru;92;Проверьте себя;E) Сначала растёт, потом падает;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v226ee184|ru;ru;93;Проверьте себя;Верный ответ: D. Энергия идёт на разрыв связей.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5f91e349|ru;ru;94;Проверьте себя;2. Какова единица λ?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve2afc8be|ru;ru;95;Проверьте себя;A) Дж/°C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va161b2bd|ru;ru;96;Проверьте себя;B) Дж/(кг·°C);1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v759bdfa4|ru;ru;97;Проверьте себя;D) Вт;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v76534d4b|ru;ru;98;Проверьте себя;E) Дж/кг;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6c647ccc|ru;ru;99;Проверьте себя;Верный ответ: E. Это теплота плавления 1 кг вещества.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6da9802d|ru;ru;100;Проверьте себя;3. Что происходит, когда вода замерзает?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7b7d2e6a|ru;ru;101;Проверьте себя;A) Берёт теплоту извне;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2c7f00e3|ru;ru;102;Проверьте себя;B) Отдаёт теплоту окружению;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v42a7e513|ru;ru;103;Проверьте себя;D) Теплообмена нет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve8206462|ru;ru;104;Проверьте себя;E) Её температура растёт;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va65ede63|ru;ru;105;Проверьте себя;Верный ответ: B. При отвердевании выделяется λm.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb8fab396|ru;ru;106;Проверьте себя;4. Сколько теплоты нужно, чтобы растопить 2 кг льда при 0 °C? λ = 334 кДж/кг.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf70ec44a|ru;ru;107;Проверьте себя;A) 167 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v613c8168|ru;ru;108;Проверьте себя;B) 334 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8595424a|ru;ru;109;Проверьте себя;D) 668 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v756bfb66|ru;ru;110;Проверьте себя;E) 0 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd95304b0|ru;ru;111;Проверьте себя;Верный ответ: D. 334 · 2 = 668.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc1841747|ru;ru;112;Проверьте себя;5. Лёд в морозилке при −18 °C. Что нужно сделать сначала, чтобы получить воду?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v886a9a07|ru;ru;113;Проверьте себя;A) Нагреть до 0 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v45a5da72|ru;ru;114;Проверьте себя;B) Сразу плавить;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf0a2dc0e|ru;ru;115;Проверьте себя;D) Нагреть до 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6531835d|ru;ru;116;Проверьте себя;E) Охладить;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdf3483a7|ru;ru;117;Проверьте себя;Верный ответ: A. Плавление начинается только при температуре плавления.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v05eb5e78|ru;ru;118;Проверьте себя;6. Какое тело аморфное?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb34aaff0|ru;ru;119;Проверьте себя;A) Лёд;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v582bb8fa|ru;ru;120;Проверьте себя;B) Медь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1d2f181c|ru;ru;121;Проверьте себя;D) Поваренная соль;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v200ff1c8|ru;ru;122;Проверьте себя;E) Стекло;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2695f5ca|ru;ru;123;Проверьте себя;Верный ответ: E. Стекло размягчается постепенно, точной температуры плавления нет.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90c81178|ru;ru;124;Проверьте себя;7. Что означает горизонтальный участок графика нагрева?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v46e4ecc6|ru;ru;125;Проверьте себя;A) Нагреватель выключен;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0ca9367d|ru;ru;126;Проверьте себя;B) Вещество плавится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v955812f6|ru;ru;127;Проверьте себя;D) Вещество нагревается;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v47787712|ru;ru;128;Проверьте себя;E) Вещество исчезло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|veef13dc5|ru;ru;129;Проверьте себя;Верный ответ: B. Теплота поступает, температура постоянна.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc93b8b22|ru;ru;130;Проверьте себя;8. Льда в 3 раза больше. Как изменится теплота плавления?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve725a79d|ru;ru;131;Проверьте себя;A) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve82afac5|ru;ru;132;Проверьте себя;B) В 3 раза меньше;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2f14c9af|ru;ru;133;Проверьте себя;D) В 3 раза больше;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3a37f580|ru;ru;134;Проверьте себя;E) В 9 раз больше;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5d26efe5|ru;ru;135;Проверьте себя;Верный ответ: D. Q = λm, пропорционально массе.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1f0eddee|ru;ru;136;Проверьте себя;9. Зачем в лаборатории контрольный опыт?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8c0d274e|ru;ru;137;Проверьте себя;A) Чтобы вычесть лёд, растаявший от тепла комнаты;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v20d33ef6|ru;ru;138;Проверьте себя;B) Чтобы охладить нагреватель;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc56dd7ac|ru;ru;139;Проверьте себя;D) Чтобы получить больше льда;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v569f0b54|ru;ru;140;Проверьте себя;E) Чтобы растянуть время;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0d7a95eb|ru;ru;141;Проверьте себя;Верный ответ: A. Часть льда тает и без нагревателя.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5925cb55|ru;ru;142;Проверьте себя;10. Почему лёд не подходит для домашней тепловой батареи?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2752b6f1|ru;ru;143;Проверьте себя;A) У него очень малая λ;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8ed1c6c1|ru;ru;144;Проверьте себя;B) Он плавится и замерзает при 0 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdd2a2b70|ru;ru;145;Проверьте себя;D) Он тяжёлый;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v70bca920|ru;ru;146;Проверьте себя;E) Он не запасает теплоту;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vabbfb30e|ru;ru;147;Проверьте себя;Верный ответ: B. Комната теплее 0 °C, лёд её не согреет.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va2b3bfa6|ru;ru;148;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf26a7f2b|ru;ru;149;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va1c4e89e|ru;ru;150;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v354dc9af|ru;ru;151;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6802cb46|ru;ru;152;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbc142b42|ru;ru;153;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v69f2afdc|ru;ru;154;Проект: холодный ящик для лекарств;14. Проект: холодный ящик для лекарств;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8eaf8e77|ru;ru;155;Проект: холодный ящик для лекарств;Задача. Сделайте с помощью льда маленький ящик, в котором 2 часа температура не превышает 8 °C.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve44d078d|ru;ru;156;Проект: холодный ящик для лекарств;Материалы: картонная коробка, пенопласт или шерстяная ткань, пакет со льдом, термометр;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5aa5f63b|ru;ru;157;Проект: холодный ящик для лекарств;Ограничения: льда не больше 200 г, настоящие лекарства не использовать;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90482f6f|ru;ru;158;Проект: холодный ящик для лекарств;Результат: ящик, график температура–время и масса растаявшего льда;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vee3f19d1|ru;ru;159;Проект: холодный ящик для лекарств;Испытание: температура измерена каждые 15 минут, в конце измерена масса воды;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2c8a81e1|ru;ru;160;Проект: холодный ящик для лекарств;Улучшение: рассчитайте по массе растаявшего льда теплоту, вошедшую в ящик, и усильте самую слабую стенку;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1416d823|ru;ru;161;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9969267a|ru;ru;162;Карта знаний;Интерес. Батарея, которая греет, отвердевая;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3ee961a7|ru;ru;163;Карта знаний;Устройство. Материал с фазовым переходом;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0f5e8350|ru;ru;164;Карта знаний;Явление. Плавление и отвердевание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1703b954|ru;ru;165;Карта знаний;Тема. Q = λm, горизонтальный участок;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0c8be9bb|ru;ru;166;Карта знаний;Опыт. Лёд, нагреватель, контроль;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v40146edf|ru;ru;167;Карта знаний;Профессия. Энергетик, мастер холодильных установок, металлург;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf75c0f15|ru;ru;168;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd973e6df|ru;ru;169;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc61bab16|ru;ru;170;Итог;Упражнение 2.1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd8d72f25|ru;ru;171;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va47a0627|ru;ru;172;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v748d9131|ru;ru;173;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va9541a2d|ru;ru;174;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va1fb857b|ru;ru;175;Источники;Университет Лафборо, сообщение о тепловой батарее, 5 марта 2026 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdfd6d690|ru;ru;176;Источники;OpenStax, University Physics 2, раздел 1.5, таблица теплоты плавления.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb8255198|ru;ru;177;Источники;University College Cork: измерение теплоты плавления льда.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v73269338|ru;ru;178;Источники;Пример об опрыскивании сада от мороза — общая агрономическая практика, а число рассчитано по λ.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd39a143c|ru;ru;179;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v308f4be0|en;en;1;;2.1. Melting and solidification. Specific heat of fusion;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6550ab9e|en;en;2;;Can heat be stored by “freezing” it? And why does a substance's temperature stay the same while it melts?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc926eaba|en;en;3;A solidifying substance heats a house;1. A solidifying substance heats a house;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc550801c|en;en;4;A solidifying substance heats a house;In March 2026 Loughborough University (UK) announced a melting heat battery for home heating. Each module stores about 3.5 kWh of useful heat. In a test the third-generation model held its heat above 50 °C for 162 hours, almost a week.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v79e78dc6|en;en;5;A solidifying substance heats a house;Inside the battery is not ordinary water but a phase change material. When electricity is cheap it melts and takes in energy. When heat is needed it solidifies and gives that energy back. The university's report does not name the material.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v85c381ec|en;en;6;A solidifying substance heats a house;"Our calculation: Q = cmΔt for water and Q = λm for ice. The battery material is not ice; ice is used only for comparison.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v4cfbbc2e|en;en;7;A solidifying substance heats a house;The big question. If we heat water in a kettle it gets warmer. We also give heat to melting ice, but the thermometer does not move from 0 °C. Where does the energy go?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v583c99b4|en;en;8;A solidifying substance heats a house;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vda8a3344|en;en;9;A solidifying substance heats a house;"explain with particles why the temperature does not change during melting and solidifying;";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfc0743ba|en;en;10;A solidifying substance heats a house;"calculate with the formula Q = λm;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v03765db4|en;en;11;A solidifying substance heats a house;measure the specific latent heat of fusion of ice with a control experiment.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v112c874f|en;en;12;A solidifying substance heats a house;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v56eb0778|en;en;13;A solidifying substance heats a house;1. Does a body's temperature always rise when it is given heat?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb3b2067a|en;en;14;A solidifying substance heats a house;No. While the state is changing the energy goes into the bonds between particles. If you answered “it always rises”, look closely at the melting graph.;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd70fa0d4|en;en;15;A solidifying substance heats a house;2. How much heat is needed to warm 0.2 kg of water by 10 °C?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve5c66ca9|en;en;16;A solidifying substance heats a house;4186 · 0.2 · 10 ≈ 8400 J. If you cannot remember, go back to topic 1.6.;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc9aa4057|en;en;17;A solidifying substance heats a house;Name. Loughborough University's phase change heat battery;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v47a58622|en;en;18;A solidifying substance heats a house;Date announced. 5 March 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v67f5214f|en;en;19;A solidifying substance heats a house;Result. about 3.5 kWh in each module, about 162 hours above 50 °C;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v168f9327|en;en;20;A solidifying substance heats a house;Conditions. a three-module system, third-generation model, laboratory test;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdf64214d|en;en;21;A solidifying substance heats a house;Status. a research prototype, not on sale;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6cce610c|en;en;22;A solidifying substance heats a house;"Source of the claim. a university press release; paper in the International Journal of Heat and Mass Transfer. No figures are given for price or efficiency";14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8d490f6e|en;en;23;A solidifying substance heats a house;Source. Loughborough University;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc4ed0a3f|en;en;24;A solidifying substance heats a house;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v10dccd5e|en;en;26;Observe and make a hypothesis;Put identical pieces of ice on two identical saucers, one on a metal spoon and the other on a wooden board. Which melts faster? Measure the temperature of the water under the ice: how does it change until the ice is gone?;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v627c918e|en;en;27;Observe and make a hypothesis;Safety: do not hold ice in your hand for long, cold also damages skin. Take care not to slip on a wet floor.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v39db0123|en;en;29;What happens to the particles?;3. What happens to the particles?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v288653e5|en;en;30;What happens to the particles?;Melting is the change of a substance from solid to liquid. Solidifying (crystallisation) is the reverse process. For a crystalline substance both happen at the same temperature, called the melting point.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfb6b4a39|en;en;31;What happens to the particles?;In ice the molecules stand in an ordered lattice. When heated they vibrate more strongly, so the temperature rises. At 0 °C new energy does not strengthen the vibration but breaks bonds in the lattice. That is why the temperature does not change until the ice is gone.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v586d583c|en;en;32;What happens to the particles?;On solidifying the bonds form again and exactly the same energy is released.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc57ad50b|en;en;33;Not every solid melts at one temperature;4. Not every solid melts at one temperature;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v11f3016a|en;en;34;Not every solid melts at one temperature;Glass, wax, asphalt and plastic soften gradually. They have no exact melting point. Such bodies are called amorphous. Their graph has no flat part.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9ec0c4fd|en;en;35;Specific latent heat of fusion;5. Specific latent heat of fusion;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va9fd8e29|en;en;36;Specific latent heat of fusion;The heat needed to turn 1 kg of a crystalline substance at its melting point into liquid is called the specific latent heat of fusion. Its symbol is λ (lambda) and its unit is J/kg.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v203293dc|en;en;37;Specific latent heat of fusion;Substance. Melting point, °C. λ, kJ/kg;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v84133a36|en;en;38;Specific latent heat of fusion;ice. 0. 334;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|veaf42fa1|en;en;39;Specific latent heat of fusion;mercury. −38,9. 11,8;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v801d5652|en;en;40;Specific latent heat of fusion;ethanol. −114. 104;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va64eb054|en;en;41;Specific latent heat of fusion;lead. 327. 24,5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v11bdc4a8|en;en;42;Specific latent heat of fusion;aluminium. 660. 380;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc954453f|en;en;43;Specific latent heat of fusion;copper. 1083. 134;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v15cf2dba|en;en;44;Specific latent heat of fusion;OpenStax, University Physics 2, Table 1.4. Pressure 1 atm.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v358756a6|en;en;45;3D laboratory: the specific latent heat of fusion of ice;6. 3D laboratory: the specific latent heat of fusion of ice;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb0d14975|en;en;46;3D laboratory: the specific latent heat of fusion of ice;A heater melts ice at 0 °C in a funnel and the water drips into a beaker on a balance. The room's heat melts ice too, so a control experiment is needed: the same funnel with the heater off.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9919a6e7|en;en;47;3D laboratory: the specific latent heat of fusion of ice;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v41cf33ae|en;en;48;3D laboratory: the specific latent heat of fusion of ice;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9aee3f4a|en;en;49;3D laboratory: the specific latent heat of fusion of ice;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v402a8daf|en;en;50;3D laboratory: the specific latent heat of fusion of ice;In a real laboratory. Switch the heater on only inside the ice, from a 12 V supply. If the ice shrinks and the heater is exposed, switch it off at once: a dry heater overheats. Keep the table dry. An action allowed in a virtual experiment is not necessarily safe in reality.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v58ba8c03|en;en;51;Why does the graph have a flat part?;7. Why does the graph have a flat part?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v072f0918|en;en;52;Why does the graph have a flat part?;In the laboratory the heater ran without a break while the thermometer stayed at 0.0 °C. Every joule went into breaking bonds. Only when the ice is gone does the water start to warm.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf1b6d361|en;en;53;Why does the graph have a flat part?;In the model give heat to ice at −20 °C and watch the point on the graph.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc8289121|en;en;54;Why does the graph have a flat part?;Heating graph of ice. Flat parts: melting at 0 °C, boiling at 100 °C.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfd5586ba|en;en;55;Calculation;8. Calculation;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbf2c7182|en;en;56;Calculation;More ice means more bonds, so the heat is proportional to the mass:;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2d033c5e|en;en;57;Calculation;Q equals lambda m. λ is the specific latent heat of fusion (J/kg) and m the mass melted (kg). The same heat is released on solidifying.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v182bc248|en;en;58;Calculation;When does it work? When the substance is already at its melting point. If the ice is colder, it must first be warmed to 0 °C: Q = cicemΔt, cice = 2090 J/(kg·°C).;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v437e98f1|en;en;59;Calculation;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v156326a2|en;en;60;Calculation;How much heat is needed to turn 0.4 kg of ice at −15 °C into water at 10 °C?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v74699d68|en;en;61;Calculation;1. The ice warms: 2090 times 0,4 times 15 equals 12540 J.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va38fa77e|en;en;62;Calculation;2. The ice melts: 334000 times 0,4 equals 133600 J.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbc9e61a0|en;en;63;Calculation;3. The water warms: 4186 times 0,4 times 10 equals 16744 J.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v53dd2ce6|en;en;64;Calculation;Answer: Q is approximately 163 kJ. Melting took 82% of the energy.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v92097522|en;en;65;Calculation;Check: in each of the three stages the unit is J and melting takes the largest share. This makes sense.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v86d75e40|en;en;66;Are these ideas right?;9. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc56afa14|en;en;67;Are these ideas right?;1. “Ice is always at 0 °C”.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v72d46458|en;en;68;Are these ideas right?;Ice in a freezer is at −18 °C. 0 °C is its melting point, and ice can be colder. Check yourself: if you take ice at −18 °C into a warm room, does it start melting at once?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve14182c4|en;en;69;Are these ideas right?;2. “If the temperature does not change during melting, no heat is taken in”.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vfa36baf5|en;en;70;Are these ideas right?;The heater is running and there is less and less ice. The energy goes into breaking bonds. Check yourself: if we switch the heater off, does the melting rate change?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc0ba40ed|en;en;71;Are these ideas right?;3. “Freezing water takes heat from its surroundings”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9556ffbe|en;en;72;Are these ideas right?;On the contrary, freezing water gives out heat. This is partly why the back of a freezer is warm. Check yourself: when the substance in the battery solidifies, does the room warm or cool?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd2220abc|en;en;73;Around us and in technology;10. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7e8decee|en;en;74;Around us and in technology;Orchard. During spring frosts gardeners spray blossoming trees with water. Each kilogram of water gives out 334 kJ of heat as it freezes and keeps the buds near 0 °C.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd5f9922d|en;en;75;Around us and in technology;Home. A drink standing in iced water stays almost at 0 °C until the ice is gone.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3b0df133|en;en;76;Around us and in technology;Mountains. Snow takes weeks to melt: the large λ slows down flooding.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7cb7aeee|en;en;77;Around us and in technology;Calculating the battery;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90cba350|en;en;78;Around us and in technology;3.5 kWh = 12.6 MJ. If all the heat had leaked away in 162 hours, the average loss would be no more than 3500 / 162 ≈ 22 W, like one small light bulb. This is an upper estimate: the university has not said how much heat remained.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v730b334d|en;en;79;Around us and in technology;For a house the melting point matters too: ice, which melts at 0 °C, cannot heat a house. A heating battery needs a substance that melts at about 50–60 °C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v582767d1|en;en;80;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7fa91eec|en;en;81;Around us and in technology;Chemistry. Compare the crystal lattices of table salt and sugar. In which are the bonds stronger?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3dbaf5c0|en;en;82;Around us and in technology;Geography. Around the Aral Sea winters became colder as the water shrank. How is this connected with the heat released when water freezes?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v50977fc4|en;en;83;Around us and in technology;A question of responsibility. A heat battery is charged when electricity is cheap. Is it still useful if that electricity comes from a coal power station? Give reasons.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v10601353|en;en;84;In real photographs;11. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v91a02326|en;en;85;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vcc569d46|en;en;86;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5dca71fa|en;en;87;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1dd39cf0|en;en;88;Check yourself;1. How does the temperature of a crystalline substance change while it melts?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v691ea963|en;en;89;Check yourself;A) It keeps rising;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf5d922fa|en;en;90;Check yourself;B) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v58dc486d|en;en;91;Check yourself;D) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb01a835b|en;en;92;Check yourself;E) It rises and then falls;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v226ee184|en;en;93;Check yourself;Correct answer: D. The energy goes into breaking bonds.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5f91e349|en;en;94;Check yourself;2. What is the unit of λ?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve2afc8be|en;en;95;Check yourself;A) J/°C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va161b2bd|en;en;96;Check yourself;B) J/(kg·°C);1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v759bdfa4|en;en;97;Check yourself;D) W;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v76534d4b|en;en;98;Check yourself;E) J/kg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6c647ccc|en;en;99;Check yourself;Correct answer: E. It is the heat that melts 1 kg of the substance.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6da9802d|en;en;100;Check yourself;3. What happens when water freezes?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v7b7d2e6a|en;en;101;Check yourself;A) It takes heat from the surroundings;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2c7f00e3|en;en;102;Check yourself;B) It gives heat to the surroundings;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v42a7e513|en;en;103;Check yourself;D) No heat is exchanged;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve8206462|en;en;104;Check yourself;E) Its temperature rises;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va65ede63|en;en;105;Check yourself;Correct answer: B. Solidifying releases λm.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb8fab396|en;en;106;Check yourself;4. How much heat melts 2 kg of ice at 0 °C? λ = 334 kJ/kg.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf70ec44a|en;en;107;Check yourself;A) 167 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v613c8168|en;en;108;Check yourself;B) 334 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8595424a|en;en;109;Check yourself;D) 668 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v756bfb66|en;en;110;Check yourself;E) 0 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd95304b0|en;en;111;Check yourself;Correct answer: D. 334 · 2 = 668.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc1841747|en;en;112;Check yourself;5. Ice in a freezer is at −18 °C. What must happen first to turn it into water?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v886a9a07|en;en;113;Check yourself;A) It is warmed to 0 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v45a5da72|en;en;114;Check yourself;B) It is melted at once;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf0a2dc0e|en;en;115;Check yourself;D) It is warmed to 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6531835d|en;en;116;Check yourself;E) It is cooled;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdf3483a7|en;en;117;Check yourself;Correct answer: A. Melting starts only at the melting point.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v05eb5e78|en;en;118;Check yourself;6. Which body is amorphous?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb34aaff0|en;en;119;Check yourself;A) Ice;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v582bb8fa|en;en;120;Check yourself;B) Copper;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1d2f181c|en;en;121;Check yourself;D) Table salt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v200ff1c8|en;en;122;Check yourself;E) Glass;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2695f5ca|en;en;123;Check yourself;Correct answer: E. Glass softens gradually and has no exact melting point.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90c81178|en;en;124;Check yourself;7. What does the flat part of a heating graph mean?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v46e4ecc6|en;en;125;Check yourself;A) The heater is off;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0ca9367d|en;en;126;Check yourself;B) The substance is melting;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v955812f6|en;en;127;Check yourself;D) The substance is warming;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v47787712|en;en;128;Check yourself;E) The substance has disappeared;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|veef13dc5|en;en;129;Check yourself;Correct answer: B. Heat is taken in at a constant temperature.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc93b8b22|en;en;130;Check yourself;8. There is 3 times more ice. How does the melting heat change?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve725a79d|en;en;131;Check yourself;A) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve82afac5|en;en;132;Check yourself;B) 3 times less;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2f14c9af|en;en;133;Check yourself;D) 3 times more;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3a37f580|en;en;134;Check yourself;E) 9 times more;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5d26efe5|en;en;135;Check yourself;Correct answer: D. Q = λm, proportional to mass.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1f0eddee|en;en;136;Check yourself;9. Why is a control experiment needed in the laboratory?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8c0d274e|en;en;137;Check yourself;A) To subtract the ice melted by the room's heat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v20d33ef6|en;en;138;Check yourself;B) To cool the heater;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc56dd7ac|en;en;139;Check yourself;D) To get more ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v569f0b54|en;en;140;Check yourself;E) To make it last longer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0d7a95eb|en;en;141;Check yourself;Correct answer: A. Some ice melts even without the heater.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5925cb55|en;en;142;Check yourself;10. Why is ice unsuitable for a home heat battery?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2752b6f1|en;en;143;Check yourself;A) Its λ is very small;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8ed1c6c1|en;en;144;Check yourself;B) It melts and freezes at 0 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdd2a2b70|en;en;145;Check yourself;D) It is heavy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v70bca920|en;en;146;Check yourself;E) It stores no heat;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vabbfb30e|en;en;147;Check yourself;Correct answer: B. The room is warmer than 0 °C, so ice cannot heat it.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va2b3bfa6|en;en;148;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf26a7f2b|en;en;149;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va1c4e89e|en;en;150;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v354dc9af|en;en;151;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v6802cb46|en;en;152;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vbc142b42|en;en;153;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v69f2afdc|en;en;154;Project: a cool box for medicines;14. Project: a cool box for medicines;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v8eaf8e77|en;en;155;Project: a cool box for medicines;Task. Use ice to make a small box that stays at or below 8 °C for 2 hours.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|ve44d078d|en;en;156;Project: a cool box for medicines;Materials: a cardboard box, foam or woollen cloth, a bag of ice, a thermometer;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v5aa5f63b|en;en;157;Project: a cool box for medicines;Limits: no more than 200 g of ice, do not use real medicines;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v90482f6f|en;en;158;Project: a cool box for medicines;Product: the box, a temperature–time graph and the mass of ice melted;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vee3f19d1|en;en;159;Project: a cool box for medicines;Testing: the temperature is measured every 15 minutes and the mass of water at the end;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v2c8a81e1|en;en;160;Project: a cool box for medicines;Improvement: work out the heat that entered the box from the mass of ice melted, and improve the weakest wall;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1416d823|en;en;161;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v9969267a|en;en;162;Knowledge map;Interest. A battery that heats by solidifying;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v3ee961a7|en;en;163;Knowledge map;Device. Phase change material;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0f5e8350|en;en;164;Knowledge map;Phenomenon. Melting and solidifying;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v1703b954|en;en;165;Knowledge map;Topic. Q = λm, the flat part;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v0c8be9bb|en;en;166;Knowledge map;Experiment. Ice, heater, control;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v40146edf|en;en;167;Knowledge map;Career. Energy engineer, refrigeration technician, metallurgist;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vf75c0f15|en;en;168;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd973e6df|en;en;169;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vc61bab16|en;en;170;Wrap-up;Exercise 2.1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd8d72f25|en;en;171;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va47a0627|en;en;172;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v748d9131|en;en;173;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va9541a2d|en;en;174;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|va1fb857b|en;en;175;Sources;Loughborough University, heat battery news, 5 March 2026.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vdfd6d690|en;en;176;Sources;OpenStax, University Physics 2, section 1.5, table of heats of fusion.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vb8255198|en;en;177;Sources;University College Cork: measuring the latent heat of fusion of ice.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|v73269338|en;en;178;Sources;"The example of spraying orchards against frost is common farming practice; the number is calculated from λ.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-1|vd39a143c|en;en;179;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
