@@ -21,7 +21,7 @@ body { line-height:1.6; }
 .doc { min-width:0; display:flex; flex-direction:column; gap:1.2rem; }
 .doc-sec { scroll-margin-top:90px; background:linear-gradient(145deg,rgba(17,29,51,.82),rgba(10,18,34,.94)); border:1px solid var(--line); border-radius:20px; padding:1.5rem 1.6rem; }
 .doc-sec > h2 { font-size:1.35rem; letter-spacing:-.02em; margin:0 0 .9rem; display:flex; align-items:center; gap:.6rem; }
-.doc-sec > h2 .num { display:inline-grid; place-items:center; min-width:2rem; height:2rem; border-radius:10px; background:linear-gradient(135deg,#2563eb,#06b6d4); font:700 .8rem 'JetBrains Mono',monospace; color:#fff; }
+.doc-sec > h2 .num { display:inline-grid; place-items:center; min-width:2rem; height:2rem; border-radius:10px; background:linear-gradient(135deg,#2563eb,#0e7490); font:700 .8rem 'JetBrains Mono',monospace; color:#fff; }
 .doc-sec h3 { font-size:1.05rem; color:#e0f2fe; margin:1.2rem 0 .5rem; }
 .doc-sec p, .doc-sec li { color:#c7d2e2; }
 .doc-sec ul, .doc-sec ol { padding-left:1.2rem; } .doc-sec li { margin:.28rem 0; }
@@ -93,7 +93,7 @@ body { top:0!important; position:static!important; }
 .voice-btn { display:inline-flex; align-items:center; gap:.45rem; padding:.55rem .8rem; border-radius:999px; border:1px solid #0891b277; background:#0b1a33cc; color:#67e8f9; font:700 .74rem Inter,sans-serif; cursor:pointer; backdrop-filter:blur(8px); transition:.2s; }
 .voice-btn:hover { border-color:#22d3ee; transform:translateY(-1px); }
 .voice-btn svg { width:18px; height:18px; }
-.voice-btn.on { background:linear-gradient(135deg,#2563eb,#0891b2); color:#fff; border-color:transparent; animation:pulse 1.6s infinite; }
+.voice-btn.on { background:linear-gradient(135deg,#2563eb,#0e7490); color:#fff; border-color:transparent; animation:pulse 1.6s infinite; }
 @keyframes pulse { 0%,100% { box-shadow:0 0 0 0 #22d3ee55; } 50% { box-shadow:0 0 0 8px #22d3ee00; } }
 .reading { outline:2px solid #22d3ee; outline-offset:4px; border-radius:6px; background:#22d3ee12; transition:.2s; }
 .yaf-toast { position:fixed; left:50%; bottom:1.2rem; transform:translateX(-50%); max-width:min(40rem,92vw); z-index:60; padding:.8rem 1rem; border-radius:14px; background:#0b1a33; color:#e2e8f0; border:1px solid #22d3ee66; box-shadow:0 12px 40px #0008; font-size:.85rem; }
@@ -350,3 +350,6 @@ table.birlik { max-width:560px; }
 .mv li{margin:.35rem 0}
 .mv .chip,.raqamsiz .chip{display:inline;margin:0 0 0 .25rem;font-size:.7rem;line-height:1;padding:.08rem .45rem;white-space:nowrap}
 .holat{border-left:4px solid var(--accent,#0e7490);padding:.5rem .9rem}
+/* Ovoz xabari pleyer tugmalarini (ayniqsa «Davom etish») to'sib qo'ymaydi, telefonda ham keng o'qiladi */
+.yaf-toast { width:max-content; }
+body.has-player .yaf-toast { bottom:6.5rem; }

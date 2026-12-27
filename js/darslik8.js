@@ -218,17 +218,18 @@
 
   // ================= Test (10 savol) =================
   function initQuiz(qz) {
-    const tid = qz.dataset.tid, out = $('.quiz-result', qz), qs = $$('.q', qz); let checked = false;
+    const tid = qz.dataset.tid, out = $('.quiz-result', qz), qs = $$('.q', qz); let checked = false, xabar = '';
+    const ayt = uz => { xabar = uz; out.textContent = uz ? A(uz) : ''; }; addEventListener('f8:lang', () => ayt(xabar));
     const lockQ = (q, on) => $$('input', q).forEach(i => { i.disabled = on; });
     $('[data-check]', qz).addEventListener('click', () => {
       let ok = 0; const none = qs.filter(q => !$('input:checked', q));
-      if (none.length) { out.textContent = A(`Avval hamma savolga javob bering. Javobsiz: ${none.length} ta.`); $('input', none[0]).focus(); return; }
+      if (none.length) { ayt(`Avval hamma savolga javob bering. Javobsiz: ${none.length} ta.`); $('input', none[0]).focus(); return; }
       qs.forEach(q => { const r = $('input:checked', q).value === q.dataset.a; if (r) ok++; q.classList.toggle('right', r); q.classList.toggle('wrong', !r); lockQ(q, true); }); checked = true;
       const s = Object.assign({ best: 0, first: null, n: 0 }, LS.json('quiz:' + tid, {})); s.n++; if (s.first === null) s.first = ok; s.best = Math.max(s.best, ok); LS.put('quiz:' + tid, s);
-      out.textContent = A(`Natija: ${ok}/${qs.length}. Birinchi urinish: ${s.first}/${qs.length}.`);
+      ayt(`Natija: ${ok}/${qs.length}. Birinchi urinish: ${s.first}/${qs.length}.`);
     });
     // qayta urinish: to'g'ri javoblar saqlanadi, faqat xato savollar bo'shatiladi
-    $('[data-reset-quiz]', qz).addEventListener('click', () => { const all = checked && qs.every(q => q.classList.contains('right')); qs.forEach(q => { if (all || !q.classList.contains('right')) { q.classList.remove('right', 'wrong'); lockQ(q, false); $$('input', q).forEach(i => { i.checked = false; }); } }); out.textContent = ''; checked = false; });
+    $('[data-reset-quiz]', qz).addEventListener('click', () => { const all = checked && qs.every(q => q.classList.contains('right')); qs.forEach(q => { if (all || !q.classList.contains('right')) { q.classList.remove('right', 'wrong'); lockQ(q, false); $$('input', q).forEach(i => { i.checked = false; }); } }); ayt(''); checked = false; });
   }
 
   // ================= Mashq rejimi (3D model, noma'lum yashirin) =================
@@ -296,18 +297,23 @@
   function initTushun(o) {
     const q = s => $(s, o.root), cap = q('.tushun-cap'), nn = q('.tushun-n'), prev = q('[data-tq="prev"]'), next = q('[data-tq="next"]'), voice = q('[data-tq="ovoz"]'), T = q('.tushun'), M = q('.mustaqil'), bs = $$('[data-bosqich]', o.root), N = o.steps.length; let i = 0, id = 0;
     const open = () => !!LS.get(o.key);
-    const show = k => { i = Math.max(0, Math.min(N - 1, k)); const [p, txt] = o.steps[i]; if (p) { const V = o.V(); V.set(Object.assign({}, o.base, p)); if (V.sc.dyn) V.play(); } cap.innerHTML = A(txt); nn.textContent = `${i + 1} / ${N}`; prev.disabled = i === 0; next.textContent = A(i === N - 1 ? 'O‘zim bajaraman →' : 'Keyingi qadam →'); if (i === N - 1) LS.set(o.key, '1'); lock(); };
+    const chiz = () => { cap.innerHTML = A(o.steps[i][1]); nn.textContent = `${i + 1} / ${N}`; prev.disabled = i === 0; next.textContent = A(i === N - 1 ? 'O‘zim bajaraman →' : 'Keyingi qadam →'); lock(); };
+    const show = k => { i = Math.max(0, Math.min(N - 1, k)); const p = o.steps[i][0]; if (p) { const V = o.V(); V.set(Object.assign({}, o.base, p)); if (V.sc.dyn) V.play(); } if (i === N - 1) LS.set(o.key, '1'); chiz(); };
     const lock = () => { bs[1].disabled = !open(); bs[1].title = open() ? '' : A('Avval tushuntirishni oxirigacha ko‘ring'); };
     const mute = () => { id++; voice.classList.remove('on'); $('span', voice).textContent = A('Ovozli tushuntirish'); window.F8V && F8V.stop(); };
     const stage = m => { mute(); T.hidden = m === 1; M.hidden = m !== 1; bs.forEach((b, k) => { b.setAttribute('aria-pressed', String(k === m)); b.classList.toggle('primary', k === m); b.classList.toggle('secondary', k !== m); }); if (m === 1) o.start(); else show(0); };
     bs.forEach((b, k) => b.addEventListener('click', () => { if (k === 0 || open()) stage(k); }));
     prev.addEventListener('click', () => { mute(); show(i - 1); }); next.addEventListener('click', () => { mute(); if (i === N - 1) stage(1); else show(i + 1); });
-    voice.addEventListener('click', async () => {
-      if (voice.classList.contains('on')) { mute(); return; } const me = ++id; voice.classList.add('on'); $('span', voice).textContent = A('Ovozni to‘xtatish');
-      for (let k = i; k < N; k++) { show(k); const txt = o.steps[k][1].replace(/<[^>]+>/g, ''), t0 = Date.now(), r = window.F8V ? await F8V.say(txt) : 'none'; if (me !== id) return; const rest = Math.max(3500, txt.length * 60) - (Date.now() - t0); await new Promise(z => setTimeout(z, r !== 'end' && rest > 0 ? rest : 500)); if (me !== id) return; }
+    // davom — til almashganda: model holatiga tegmasdan o'sha qadam boshidan yangi tilda gapiradi
+    const gapir = async davom => {
+      const me = ++id, k0 = i; voice.classList.add('on'); $('span', voice).textContent = A('Ovozni to‘xtatish');
+      for (let k = k0; k < N; k++) { if (!(davom && k === k0)) show(k); const uz = o.steps[k][1], n = A(uz).replace(/<[^>]+>/g, '').length, t0 = Date.now(), r = window.F8V ? await F8V.say(uz) : 'none'; if (me !== id) return; const rest = Math.max(3500, n * 60) - (Date.now() - t0); await new Promise(z => setTimeout(z, r !== 'end' && rest > 0 ? rest : 500)); if (me !== id) return; }
       mute();
-    });
-    cap.innerHTML = A(o.steps[0][1]); nn.textContent = `1 / ${N}`; prev.disabled = true; lock();
+    };
+    voice.addEventListener('click', () => (voice.classList.contains('on') ? mute() : gapir()));
+    addEventListener('f8:lang', () => { chiz(); if (voice.classList.contains('on')) gapir(true); });
+    addEventListener('f8:voice', () => { if (voice.classList.contains('on')) mute(); });
+    chiz();
   }
 
   // ================= Qo'shimcha mini-tajriba =================
@@ -367,9 +373,9 @@
       L.cols.forEach(c => {
         const td = $(`td[data-k="${c[0]}"]`, tr); if (!td) return; const raw = $('input', td).value, v = num(raw); $('.why', td)?.remove(); let ok = false, why = '';
         if (!raw.trim()) why = 'Bo‘sh.'; else if (isNaN(v)) why = 'Son emas.';
-        else if (c[3] === 'read') { const t = T[c[0]]; ok = Math.abs(v - t) <= c[4] * (1 + 1e-9); if (!ok) { const k = Math.log10(Math.abs(v / t)); why = isFinite(k) && Math.round(k) && Math.abs(k - Math.round(k)) < .02 ? 'Birlikka qarang: vergul o‘rni noto‘g‘ri.' : `Ko‘rsatishni qayta o‘qing (ruxsat ±${L3.fmt(c[4], 3).replace(/0+$/, '')}).`; } }
+        else if (c[3] === 'read') { const t = T[c[0]]; ok = Math.abs(v - t) <= c[4] * (1 + 1e-9); if (!ok) { const k = Math.log10(Math.abs(v / t)); why = isFinite(k) && Math.round(k) && Math.abs(k - Math.round(k)) < .02 ? 'Birlikka qarang: vergul o‘rni noto‘g‘ri.' : `Ko‘rsatishni qayta o‘qing (ruxsat ±${L3.fmt(c[4], 3).replace(/[,.]?0+$/, '')}).`; } }
         else { let e = NaN; try { e = Function(...Object.keys(vals), `return (${c[4]});`)(...Object.values(vals)); } catch (x) { } ok = isFinite(e) && Math.abs(v - e) <= Math.abs(e) * .03 + .005; vals[c[0]] = v; if (!ok) why = isFinite(e) ? 'O‘z o‘lchashlaringiz bilan qayta hisoblang.' : 'Avval o‘lchash ustunlarini to‘ldiring.'; }
-        td.className = ok ? 'ok' : 'no'; res[c[0]] = ok; if (!ok) td.insertAdjacentHTML('beforeend', `<span class="why">${A(why)}</span>`);
+        td.className = ok ? 'ok' : 'no'; res[c[0]] = ok; if (!ok) { td.insertAdjacentHTML('beforeend', `<span class="why">${A(why)}</span>`); $('.why', td)._uz = why; }
       }); tr._res = res; score();
     };
     // 0/1/2 — kuzatiladigan belgilar; xulosani dastur baholamaydi
@@ -379,8 +385,19 @@
       $('[data-r="4"]', main).textContent = A(xul.value.trim().length < 15 ? 'xulosa yozilmagan' : 'o‘qituvchi tekshiruvi kutilmoqda'); $('[data-r="sum"]', main).textContent = A(`${s.reduce((a, b) => a + b, 0)} / 8 (yana 2 ball — o‘qituvchi)`); return s;
     };
     xul.addEventListener('input', () => { LS.set('lx:' + L.id, xul.value); score(); });
-    $('[data-equip]', main).addEventListener('click', () => { let bad = 0; const n = []; $$('.equip label', main).forEach((lb, i) => { const ch = $('input', lb).checked, need = !!L.equip[i][1]; lb.classList.remove('good', 'bad'); if (ch !== need) { bad++; lb.classList.add('bad'); n.push(`${A(L.equip[i][0])}: ${A(L.equip[i][2])}`); } else if (ch) lb.classList.add('good'); }); if (eq === null) eq = bad === 0 ? 2 : bad <= 2 ? 1 : 0; const fb = $('.eqfb', main); fb.hidden = false; fb.className = 'fbk eqfb ' + (bad ? 'no' : 'ok'); fb.innerHTML = bad ? A('Tanlovni qayta ko‘ring:') + '<br>' + n.join('<br>') : A('Jihozlar to‘g‘ri tanlandi. Endi jadval bo‘yicha o‘lchang.'); score(); });
-    $('[data-help]', main).addEventListener('click', () => { const e = $('.lhelp', main); e.hidden = false; e.innerHTML = L.cols.filter(c => c[3] !== 'set').map(c => `<b>${A(c[1])}</b>: ${A(c[3] === 'read' ? 'modeldagi asbobdan o‘qing.' : 'o‘z o‘lchashlaringizdan hisoblang.')}`).join('<br>'); });
+    const eqfb = $('.eqfb', main), lhelp = $('.lhelp', main); let eqN = [];
+    const eqChiz = () => { eqfb.innerHTML = eqN.length ? A('Tanlovni qayta ko‘ring:') + '<br>' + eqN.map(i => `${A(L.equip[i][0])}: ${A(L.equip[i][2])}`).join('<br>') : A('Jihozlar to‘g‘ri tanlandi. Endi jadval bo‘yicha o‘lchang.'); };
+    const helpChiz = () => { lhelp.innerHTML = L.cols.filter(c => c[3] !== 'set').map(c => `<b>${A(c[1])}</b>: ${A(c[3] === 'read' ? 'modeldagi asbobdan o‘qing.' : 'o‘z o‘lchashlaringizdan hisoblang.')}`).join('<br>'); };
+    $('[data-equip]', main).addEventListener('click', () => { eqN = []; $$('.equip label', main).forEach((lb, i) => { const ch = $('input', lb).checked, need = !!L.equip[i][1]; lb.classList.remove('good', 'bad'); if (ch !== need) { eqN.push(i); lb.classList.add('bad'); } else if (ch) lb.classList.add('good'); }); const bad = eqN.length; if (eq === null) eq = bad === 0 ? 2 : bad <= 2 ? 1 : 0; eqfb.hidden = false; eqfb.className = 'fbk eqfb ' + (bad ? 'no' : 'ok'); eqChiz(); score(); });
+    $('[data-help]', main).addEventListener('click', () => { lhelp.hidden = false; helpChiz(); });
+    // til almashganda kiritilgan sonlar, tekshiruv natijasi va qator shartlari saqlanadi, faqat yozuvlar yangilanadi
+    addEventListener('f8:lang', () => {
+      $$('tr', tb).forEach((tr, i) => {
+        $('[data-set]', tr).textContent = A('O‘rnatish'); $('[data-row]', tr).textContent = A('Tekshirish');
+        L.cols.forEach((c, j) => { const td = tr.children[j + 1]; if (c[3] === 'set') { td.textContent = colVal(c, rows[i][c[0]] ?? L.p[c[0]]); return; } $('input', td).setAttribute('aria-label', `${i + 1}: ${A(c[1])}`); const w = $('.why', td); if (w && w._uz) w.textContent = A(w._uz); });
+      });
+      if (!eqfb.hidden) eqChiz(); if (!lhelp.hidden) helpChiz(); score();
+    });
     const result = () => ({ date: today(), score: score(), xulosa: xul.value.trim(), tek: 'o‘qituvchi tekshiruvi kutilmoqda', rows: $$('tr', tb).map((tr, i) => Object.assign({}, rows[i], Object.fromEntries(L.cols.filter(c => c[3] !== 'set').map(c => [c[0], cell(tr, c[0]).value])))) });
     $('[data-labsave]', main).addEventListener('click', () => { const r = result(), arr = LS.json('lab:' + L.id, []); arr.push(r); LS.put('lab:' + L.id, arr.slice(-10)); say($('.lsave', main), 'ok', `Saqlandi. Avtomatik ball: ${r.score.reduce((a, b) => a + b, 0)}/8. Xulosa: o‘qituvchi tekshiruvi kutilmoqda.`); });
     $('[data-again]', main).addEventListener('click', () => { build(); say($('.lsave', main), 'info', 'Yangi variant: qator shartlari o‘zgardi. Oldin saqlangan natijalar o‘chmaydi.'); });
