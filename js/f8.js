@@ -101,13 +101,14 @@
   }
 
   /* ================= Sahifa matni ================= */
-  const ORIG = new Map(), ORIGA = new Map();
+  const ORIG = new Map(), ORIGA = new Map(), SONLAR = new Map(); // SONLAR: grafik va jadvaldagi kalitsiz sof sonlar
   function capture(root = D) {
     $$('[data-i]', root).forEach(el => { if (!ORIG.has(el)) ORIG.set(el, el.tagName === 'TITLE' ? el.textContent : el.innerHTML); });
     $$('[data-ia]', root).forEach(el => {
       if (ORIGA.has(el)) return;
       const o = {}; el.dataset.ia.split(' ').forEach(p => { const [a] = p.split(':'); o[a] = el.getAttribute(a); }); ORIGA.set(el, o);
     });
+    $$('svg text, td, th', root).forEach(el => { const s = el.textContent; if (!SONLAR.has(el) && !el.firstElementChild && /\d,\d/.test(s) && !/\p{L}/u.test(s) && !el.closest('[data-i]')) SONLAR.set(el, s); });
   }
   const MATH = { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }], throwOnError: false };
   function renderMath(el) { if (W.renderMathInElement && /\\\(|\$\$/.test(el.innerHTML)) try { renderMathInElement(el, MATH); } catch (e) { } }
@@ -126,6 +127,7 @@
       const [a, k] = p.split(':'); const v = LANG === 'uz' ? conv(o[a]) : (dict[k] ?? o[a]);
       if (el.getAttribute(a) !== v) el.setAttribute(a, v);
     }));
+    SONLAR.forEach((s, el) => { const v = LANG === 'en' ? numFmt(s) : s; if (el.textContent !== v) el.textContent = v; }); // inglizchada o'nli belgi — nuqta
     coverage = n ? hit / n : 1;
   }
   function notice() {

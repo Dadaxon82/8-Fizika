@@ -337,17 +337,21 @@
     });
   }
 
+  // manzildagi sozlama: «?lang=ru#mavzu=4.9» da ikkala qism ham o'qiladi
+  const manzil = () => new URLSearchParams(location.search.slice(1) + '&' + location.hash.slice(1));
+
   // ================= Masalalar filtri =================
   function initFilter(f) {
-    const cards = $$('.mlist .mcard'), cnt = $('.mcount'), P = new URLSearchParams(location.search || '?' + location.hash.slice(1)), K = ['q', 'src', 'bob', 'mavzu', 'tur', 'daraja', 'holat', 'ref'].filter(k => f.elements[k]);
+    const cards = $$('.mlist .mcard'), cnt = $('.mcount'), P = manzil(), K = ['q', 'src', 'bob', 'mavzu', 'tur', 'daraja', 'holat', 'ref'].filter(k => f.elements[k]);
     if (P.get('manba')) P.set('src', P.get('manba')); K.forEach(k => { if (P.get(k)) f.elements[k].value = P.get(k); });
     const run = () => {
       const v = Object.fromEntries(K.map(k => [k, f.elements[k].value.trim()])), q = word(v.q), ref = word(v.ref || ''); let n = 0;
       cards.forEach(c => { const d = c.dataset; const ok = (!v.bob || d.bob === v.bob) && (!v.mavzu || d.topic === v.mavzu) && (!v.src || d.src === v.src) && (!v.tur || d.tur === v.tur) && (!v.daraja || d.daraja === v.daraja) && (!v.holat || cardState(d.id, $$('.sub', c).map(band)) === v.holat) && (!ref || word(d.ref).includes(ref)) && (!q || word(d.q).includes(q) || d.id.toLowerCase().includes(q) || word(d.ref).includes(q)); c.hidden = !ok; if (ok) n++; });
       cnt.textContent = A(`Topildi: ${n} ta topshiriq (jami ${cards.length})`);
-      const u = new URLSearchParams(); K.forEach(k => { if (v[k]) u.set(k === 'src' ? 'manba' : k, v[k]); }); try { history.replaceState(null, '', location.pathname + (u.toString() ? '#' + u : '')); } catch (e) { };
+      const u = new URLSearchParams(); K.forEach(k => { if (v[k]) u.set(k === 'src' ? 'manba' : k, v[k]); }); const l = new URLSearchParams(location.search).get('lang'); try { history.replaceState(null, '', location.pathname + (l ? '?lang=' + l : '') + (u.toString() ? '#' + u : '')); } catch (e) { };
     };
     f.addEventListener('input', run); f.addEventListener('change', run); addEventListener('f8:lang', run); run();
+    addEventListener('hashchange', () => { if (!location.hash.includes('=')) return; const Y = manzil(); K.forEach(k => { f.elements[k].value = Y.get(k === 'src' ? 'manba' : k) || ''; }); run(); });
   }
 
   // ================= Laboratoriya =================
@@ -440,9 +444,10 @@
 
   // ================= To'liq oynadagi model =================
   function initFull(h) {
-    const T = JSON.parse($('#sahnalar').textContent), P = new URLSearchParams(location.search || '?' + location.hash.slice(1)), sc = T[P.get('sahna')] ? P.get('sahna') : 'om', [n, title, file, ctl, def] = T[sc], b = $('[data-back]'), pr = P.get('mode') === 'practice'; b.href = (pr ? file.replace('mavzu-', 'mashq-') : file) + '#model3d';
+    const T = JSON.parse($('#sahnalar').textContent), P = manzil(), sc = T[P.get('sahna')] ? P.get('sahna') : 'om', [n, title, file, ctl, def] = T[sc], b = $('[data-back]'), pr = P.get('mode') === 'practice'; b.href = (pr ? file.replace('mavzu-', 'mashq-') : file) + '#model3d';
     const v = document.createElement('div'); v.className = 'v3'; v.dataset.scene = sc; v.dataset.p = JSON.stringify(def); v.dataset.ctl = ctl; if (pr) v.dataset.practice = 'F8-X-' + sc; h.appendChild(v); L3.ensure(v);
     const lab = () => { b.textContent = A(`${n}. ${title}`); $('.mtitle').textContent = A(L3.S[sc].title) + ' (3D)'; }; lab(); addEventListener('f8:lang', lab);
+    addEventListener('hashchange', () => { const Y = manzil(); if (T[Y.get('sahna')] && (Y.get('sahna') !== sc || (Y.get('mode') === 'practice') !== pr)) location.reload(); }); // manzilda boshqa sahna yozilsa, o'sha ochiladi
   }
 
   // lab3d modellari tarjima lug'ati yuklangach chiziladi — sahifa qismlari shundan keyin ulanadi

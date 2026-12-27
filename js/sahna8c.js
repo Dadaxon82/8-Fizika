@@ -7,7 +7,7 @@
   { const N = 84, BX = 1.25, BY = 1.3, BZ = .4, ph = p => ({ K: p.T + 273, v: Math.sqrt(3 * 8.314 * (p.T + 273) / .028) });
     const joy = (h, i) => { // 7×4×3 tugun: qattiq va suyuqda pastda zich, gazda butun idishda
       const x = i % 7, y = Math.floor(i / 7) % 4, z = Math.floor(i / 28); return h === 2 ? [-1.1 + x * .365, .25 + y * .33, -.28 + z * .28] : [-.54 + x * .18, .2 + y * .18, -.18 + z * .18]; };
-    const init = o => { o.h = o.hol; o.P.forEach((m, i) => { m._q = joy(o.h, i); m._v = [rnd(i) - .5, rnd(i + 90) - .5, rnd(i + 200) - .5]; m.position.set(...m._q); }); };
+    const init = o => { o.h = o.hol; (o.P || []).forEach((m, i) => { m._q = joy(o.h, i); m._v = [rnd(i) - .5, rnd(i + 90) - .5, rnd(i + 200) - .5]; m.position.set(...m._q); }); };
     def('diffuziya', { title: 'Modda zarralari va diffuziya', ph, anim: true, dyn: true, tags: ['zarralar kattalashtirilgan, harakat sekinlashtirilgan'], ctl: { hol: { l: 'Modda holati', opts: ['qattiq', 'suyuq', 'gaz'] }, T: { l: 'Harorat', min: 0, max: 100, st: 5, u: '°C', dp: 0 } }, def: { hol: 1, T: 20 }, cam: { t: [0, .85, 0], r: 3.9, th: .15, ph: 1.25 },
       build(v) { const o = v.o; K.table(v, 3.2, 1.4); const g = new THREE.Mesh(new THREE.BoxGeometry(2 * BX + .16, BY + .16, 2 * BZ + .16), K.glass(.14)); g.castShadow = false; K.add(v, K.at(g, 0, .16 + BY / 2, 0)); o.P = Array.from({ length: N }, (_, i) => { const m = L3.sph(.082, i % 7 < 3 ? C.pos : C.neg); K.add(v, m); return m; }); o.hol = v.p.hol; init(o); },
       reset(v) { v.o.hol = v.p.hol; init(v.o); },
