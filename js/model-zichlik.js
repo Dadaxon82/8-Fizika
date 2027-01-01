@@ -132,9 +132,10 @@
     if (v.z > 1) { e.style.display = 'none'; return; }
     e.style.display = 'block'; e.style.color = col; const t = AL(txt); if (e.textContent !== t) e.textContent = t;
     const W = stage.clientWidth, q = e.offsetWidth / 2 + 3, h = e.offsetHeight + 3; let x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * stage.clientHeight - 6;
+    for (const k in lbs) { const o = lbs[k], d = o.j ? q + o.j[1] - 3 - Math.abs(x - o.j[0]) : 0; if (o === e) break; if (d > 0 && d < 45 && o.style.display !== 'none' && Math.abs(y - o.j[2]) < h) x += x < o.j[0] ? -d : d; } // tor ekranda qo'shni yorliq ustiga tushsa, yoniga suriladi
     if (x > -q && x < MENU.w + q) x = clamp(x, q, MENU.w - q); // yorliq chetda kesilmasin, yon panel va sahna tugmalari ostida qolmasin
     if (y > 0 && y < MENU.b + h && x + q > MENU.l && x - q < MENU.r) y = MENU.b + h;
-    e.style.left = x + 'px'; e.style.top = y + 'px';
+    e.j = [x, q, y]; e.style.left = x + 'px'; e.style.top = y + 'px';
   }
   function hideLabels(pre) { for (const k in lbs) if (!k.startsWith(pre)) lbs[k].style.display = 'none'; }
   function hud(h) { const e = $('#hud'); if (e._h !== h) { e._h = h; e.innerHTML = AL(h); } }
