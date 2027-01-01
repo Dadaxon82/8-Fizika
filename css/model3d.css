@@ -58,3 +58,25 @@ details summary{cursor:pointer;font:700 10.5px 'JetBrains Mono',monospace;letter
   #lupa{width:150px;height:104px;left:auto;right:10px;top:auto;bottom:12px}
   #cap{max-width:calc(100% - 20px)}
 }
+/* Mustaqil ochilganda umumiy yuqori panel. Sahifa ichidagi oynada (iframe) va to‘liq ekranda u yo‘q: til yuqoridagi yagona tanlagichdan keladi */
+body{--p:0px}
+body.panelli{--p:56px}
+.site-header{position:fixed;left:0;right:0;top:0;height:var(--p);z-index:10;display:flex;align-items:center;gap:6px 16px;padding:0 14px;background:#060b16;border-bottom:1px solid #1e2b42;color:#e5eefc}
+.site-header h1{flex:1;min-width:0;margin:0;font:600 15px/1.25 Inter,system-ui,sans-serif}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:800 17px/1.1 Figtree,Inter,system-ui,sans-serif;white-space:nowrap;border-radius:8px}
+.brand-mark{display:block;width:34px;height:34px;color:#60a5fa}.brand-mark svg{display:block;width:100%;height:100%}
+.hdr-tools,.lang-switch{display:flex;align-items:center;gap:4px}
+.lang-switch button{min-width:40px;min-height:36px;padding:0 10px;border:0;border-radius:999px;background:none;color:inherit;font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
+.lang-switch button[aria-pressed=true]{background:#1d4ed8;color:#fff;font-weight:600}
+.icon-btn{display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}.icon-btn svg{width:26px;height:26px}
+.theme-btn .sun,[data-theme=light] .theme-btn .moon{display:none}[data-theme=light] .theme-btn .sun{display:block}
+.brand:focus-visible,.lang-switch button:focus-visible,.icon-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+[data-theme=light] .site-header{background:#fff;border-color:#e3e8ef;color:#0b1530}[data-theme=light] .brand-mark{color:#0550fd}
+.panelli #stage,.panelli #loader{top:var(--p)}.panelli .top,.panelli #side{top:calc(var(--p) + 12px)}
+:root:fullscreen .site-header{display:none}:root:fullscreen body.panelli{--p:0px}
+@media (max-width:760px){
+  body.panelli{--p:84px;padding-top:var(--p)}
+  .site-header{flex-wrap:wrap;align-content:center;justify-content:space-between;padding:0 10px}.site-header h1{order:3;flex:1 0 100%;font-size:14px}
+  .brand{font-size:15px;gap:7px}.brand-mark{width:28px;height:28px}.lang-switch button{min-width:36px;padding:0 7px}
+  .panelli #stage{top:0}.panelli #side{top:0}
+}

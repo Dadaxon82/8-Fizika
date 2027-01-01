@@ -15,6 +15,7 @@
   const rnd = (a, b, st) => { const v = a + Math.random() * (b - a); return st ? Math.round(v / st) * st : v; };
   const ease = u => u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
   const GRAV = 980; // cm/s²
+  const QAYTA = []; // til almashganda kanvasdagi yozuvlar (cm, ml, nom) qayta chiziladi
 
   const SCN = ['hajm', 'kub', 'tosh', 'suyuqlik', 'suzish', 'aysberg', 'minora', 'kema'];
   const NAMES = ['1 · Bir xil hajm', '2 · Kub', '3 · Tosh', '4 · Suyuqlik', '5 · Suzadimi?', '6 · Aysberg', '7 · Zichlik minorasi', '8 · Temir kema'];
@@ -144,16 +145,17 @@
       x.fillStyle = '#06140c'; x.fillRect(0, 0, 320, 96); x.fillStyle = '#4ade80'; x.font = '700 58px "JetBrains Mono", monospace'; x.textAlign = 'right'; x.textBaseline = 'middle';
       x.fillText(txt, 300, 52); tex.needsUpdate = true;
     };
-    set('0,0 g');
+    set(gtxt(0));
     return { g, set, top: 2.6, scr };
   }
-  const gtxt = m => f(m, 1) + ' g';
+  const gtxt = m => AL(f(m, 1) + ' g');
 
   // ---------------- chizg‘ich ----------------
   function makeRuler(len, o = {}) {
     const off = o.off == null ? .6 : o.off, w = o.w || 3, th = o.th || .7, tot = len + off + .6, ppc = Math.min(110, Math.floor(4000 / tot));
     const cv = document.createElement('canvas'); cv.width = Math.round(tot * ppc); cv.height = Math.round(w * ppc);
-    const x = cv.getContext('2d');
+    const x = cv.getContext('2d'), tex = new THREE.CanvasTexture(cv); tex.anisotropy = MAXA();
+    const chiz = () => {
     const gr = x.createLinearGradient(0, 0, 0, cv.height); gr.addColorStop(0, '#f3e6c4'); gr.addColorStop(1, '#e2cf9d');
     x.fillStyle = gr; x.fillRect(0, 0, cv.width, cv.height);
     const H = cv.height; x.fillStyle = '#1c1c22'; x.strokeStyle = '#1c1c22'; x.textAlign = 'center'; x.textBaseline = 'bottom';
@@ -163,8 +165,8 @@
       x.beginPath(); x.moveTo(X, H); x.lineTo(X, H - L * ppc); x.stroke();
       if (i % 10 === 0) { x.font = `600 ${Math.round(ppc * .42)}px Inter, Arial`; x.fillText(String(i / 10), X, H - .98 * ppc); }
     }
-    x.font = `600 ${Math.round(ppc * .32)}px Inter, Arial`; x.textAlign = 'left'; x.fillText('cm', (off + .15) * ppc, H - 1.55 * ppc);
-    const tex = new THREE.CanvasTexture(cv); tex.anisotropy = MAXA();
+    x.font = `600 ${Math.round(ppc * .32)}px Inter, Arial`; x.textAlign = 'left'; x.fillText(AL('cm'), (off + .15) * ppc, H - 1.55 * ppc); tex.needsUpdate = true;
+    }; chiz(); QAYTA.push(chiz);
     const side = std(0xc9ae6e, { roughness: .7 }), top = new THREE.MeshStandardMaterial({ map: tex, roughness: .55 });
     const m = cast(new THREE.Mesh(new THREE.BoxGeometry(tot, th, w), [side, side, top, side, side, side]));
     m.position.set(tot / 2 - off, -th / 2, -w / 2);
@@ -181,8 +183,9 @@
     const bot = new THREE.Mesh(new THREE.CylinderGeometry(r + .08, r + .08, .3, 48), new THREE.MeshStandardMaterial({ color: 0xcfe8ff, transparent: true, opacity: .35, depthWrite: false })); bot.position.y = BASE - .15; g.add(bot);
     const foot = cast(new THREE.Mesh(new THREE.CylinderGeometry(r * 1.9 + .6, r * 1.9 + .8, .5, 6), std(0x2f6fd6, { roughness: .5 }))); foot.position.y = .25; g.add(foot);
     const ppc = Math.min(120, Math.floor(3800 / Hg)), arc = 1.25, wcm = arc * (r + .09);
-    const cv = document.createElement('canvas'); cv.width = Math.round(wcm * ppc); cv.height = Math.round(Hg * ppc); const x = cv.getContext('2d');
-    x.strokeStyle = '#f4f8ff'; x.fillStyle = '#f4f8ff'; x.textBaseline = 'middle'; x.textAlign = 'right';
+    const cv = document.createElement('canvas'); cv.width = Math.round(wcm * ppc); cv.height = Math.round(Hg * ppc); const x = cv.getContext('2d'), tex = new THREE.CanvasTexture(cv); tex.anisotropy = MAXA();
+    const chiz = () => {
+    x.clearRect(0, 0, cv.width, cv.height); x.strokeStyle = '#f4f8ff'; x.fillStyle = '#f4f8ff'; x.textBaseline = 'middle'; x.textAlign = 'right';
     const nd = Math.round(cap / C.div), cx = cv.width * .62;
     for (let i = 0; i <= nd; i++) {
       const v = i * C.div, Y = cv.height - v / cap * cv.height, big = Math.abs(v / C.lab - Math.round(v / C.lab)) < 1e-6, mid = !big && Math.abs(v / (C.lab / 2) - Math.round(v / (C.lab / 2))) < 1e-6;
@@ -190,8 +193,8 @@
       x.beginPath(); x.moveTo(cx - L / 2, Y); x.lineTo(cx + L / 2, Y); x.stroke();
       if (big && v > 0) { x.font = `600 ${Math.round(ppc * .36)}px Inter, Arial`; x.fillText(String(v), cx - L / 2 - .1 * ppc, Y); }
     }
-    x.font = `700 ${Math.round(ppc * .3)}px Inter, Arial`; x.textAlign = 'center'; x.fillText('ml', cx, ppc * .3 + 2);
-    const tex = new THREE.CanvasTexture(cv); tex.anisotropy = MAXA();
+    x.font = `700 ${Math.round(ppc * .3)}px Inter, Arial`; x.textAlign = 'center'; x.fillText(AL('ml'), cx, ppc * .3 + 2); tex.needsUpdate = true;
+    }; chiz(); QAYTA.push(chiz);
     const sc = new THREE.Mesh(new THREE.CylinderGeometry(r + .09, r + .09, Hg, 48, 1, true, -arc / 2, arc), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
     sc.position.y = BASE + Hg / 2; sc.renderOrder = 4; g.add(sc);
     const wm = liqM(liqCol); const col = new THREE.Mesh(new THREE.CylinderGeometry(r - .01, r - .01, 1, 48), wm); col.renderOrder = 2; g.add(col);
@@ -346,7 +349,7 @@
   const fr5 = () => sub5(S5.y) / J5.a; // haqiqiy botgan ulush
 
   // ---------------- hayotiy kema (protsedural, 1 birlik = 1 m): L ≈ 30 m, eni 7 m, suvga botishi ≈ 1,2 m ----------------
-  function canvasTex(w, h, f) { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.anisotropy = 4; return t; }
+  function canvasTex(w, h, f) { const c = document.createElement('canvas'); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.anisotropy = 4; t.chiz = () => { f(c.getContext('2d'), w, h); t.needsUpdate = true; }; t.chiz(); return t; }
   function makeShip() {
     const ship = new THREE.Group(), L = 30, B = 3.5, NX = 48, NS = 14;
     const yb = x => -1.2 + Math.max(0, (x - 9) / 6) ** 2 * 1.6; // tub (burunda ko‘tariladi)
@@ -410,7 +413,7 @@
     const ctex = canvasTex(64, 64, (x, w, h) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(0,0,0,.22)'; for (let k = 0; k < w; k += 5) x.fillRect(k, 0, 2, h); });
     for (let k = 0; k < 6; k++) { const c = cast(new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.3, 1.25), std(cc[k % 5], { map: ctex, roughness: .6 }))); c.position.set(1 + (k >> 1) * 2.6, yd(1 + (k >> 1) * 2.6) + .65, (k & 1 ? 1 : -1) * .7); ship.add(c); }
     // langar zanjiri teshigi va nom
-    const nm = canvasTex(256, 64, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = '#f8fafc'; x.font = '700 34px Inter, Arial'; x.textAlign = 'center'; x.fillText('FIZIKA-8', w / 2, 44); });
+    const nm = canvasTex(256, 64, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = '#f8fafc'; x.font = '700 34px Inter, Arial'; x.textAlign = 'center'; x.fillText(AL('FIZIKA-8'), w / 2, 44); }); QAYTA.push(nm.chiz);
     [-1, 1].forEach(sgn => { const p = new THREE.Mesh(new THREE.PlaneGeometry(3, .75), new THREE.MeshBasicMaterial({ map: nm, transparent: true, depthWrite: false })); const an = Math.atan2(hb(9.6) - hb(11), 1.4); p.position.set(10.3, yd(10.3) - .75, sgn * (hb(10.3) + .04)); p.rotation.y = sgn > 0 ? an : Math.PI - an; ship.add(p);
       const hw = new THREE.Mesh(new THREE.CircleGeometry(.22, 16), std(0x05070c)); hw.position.set(12.6, yd(12.6) - .35, sgn * (hb(12.6) + .02)); const a2 = Math.atan2(hb(12) - hb(13.2), 1.2); hw.rotation.y = sgn > 0 ? a2 : Math.PI - a2; ship.add(hw); });
     // suv sirtida ko‘pik izi (burun va orqa)
@@ -558,7 +561,7 @@
     if (r.empty) { fb.className = 'fb hint'; fb.innerHTML = AL(r.msg); return; }
     if (r.ok) {
       const st = SCENE === 1 ? S2 : S3;
-      if (PRACT && (SCENE === 1 || SCENE === 2) && !st.st) { st.st = 1; const v = f(q.v, SCENE === 1 ? 1 : 0); renderPanel(); const n = $('#ansFb'); n.className = 'fb ok'; n.textContent = AL(`Hajm to‘g‘ri: ${v} cm³. Endi zichlikni toping.`); return; }
+      if (PRACT && (SCENE === 1 || SCENE === 2) && !st.st) { st.st = 1; const v = () => f(q.v, SCENE === 1 ? 1 : 0); renderPanel(); const n = $('#ansFb'); n.className = 'fb ok'; (n.izoh = () => { n.textContent = AL(`Hajm to‘g‘ri: ${v()} cm³. Endi zichlikni toping.`); })(); return; }
       fb.className = 'fb ok'; fb.innerHTML = AL(`To‘g‘ri! ${extra()}`); return;
     }
     fb.className = 'fb no';
@@ -659,7 +662,7 @@
     $$('[data-l5]', el).forEach(b => b.onclick = () => { S5.liq = +b.dataset.l5; set5(); renderPanel(); });
     $$('[data-o7]', el).forEach(b => b.onclick = () => { S7.obj = +b.dataset.o7; set7(); renderPanel(); });
     $$('[data-opt]', el).forEach(b => b.onclick = () => pick(+b.dataset.opt));
-    const tb = $('[data-tare]', el); if (tb) tb.onclick = () => { if (S4.u === 0 && !S4.run) S4.tare = !S4.tare; else { const fb = $('#ansFb'); fb.className = 'fb hint'; fb.textContent = AL('Tarozi bo‘sh menzurka bilan «nol»ga keltiriladi: avval menzurkani bo‘shating.'); return; } upd4(); renderPanel(); };
+    const tb = $('[data-tare]', el); if (tb) tb.onclick = () => { if (S4.u === 0 && !S4.run) S4.tare = !S4.tare; else { const fb = $('#ansFb'); fb.className = 'fb hint'; (fb.izoh = () => { fb.textContent = AL('Tarozi bo‘sh menzurka bilan «nol»ga keltiriladi: avval menzurkani bo‘shating.'); })(); return; } upd4(); renderPanel(); };
     const lk = $('[data-leak]', el); if (lk) lk.onclick = () => { if (S8.leak) { S8.leak = false; J8.flood = 0; settle8(); } else S8.leak = true; renderPanel(); };
     const g = $('[data-go]', el); if (g) g.onclick = go;
     const n = $('[data-new]', el); if (n) n.onclick = () => { renew(); renderPanel(); };
@@ -815,8 +818,15 @@
     renderer.domElement.setAttribute('aria-label', AL('3D sahna: sichqoncha bilan aylantiring, g‘ildirakcha bilan yaqinlashtiring'));
     $('#hud')._h = null; const sp = $('#lupa span'); if (sp) sp._n = null;
     for (const k in lbs) lbs[k].textContent = '';
-    upd1(); upd2(); upd3(); upd4(); // tarozi ekranlarida o‘nli belgi
-    renderPanel(); const c = $('#cap'); if (c.style.display === 'block' && c._t) c.textContent = AL(c._t);
+    QAYTA.forEach(q => q()); upd1(); upd2(); upd3(); upd4(); // tarozi ekranlarida o‘nli belgi
+    // kiritilgan javob, tekshiruv izohi va ochiq jadval yo‘qolmaydi
+    const inp = $('#ansIn'), javob = inp ? inp.value : '', eski = $('#ansFb'), tan = $('[data-opt].on'), jad = $('#side details');
+    renderPanel(); const yangi = $('#ansFb');
+    if (jad && jad.open) $('#side details').open = true;
+    if (javob && $('#ansIn')) $('#ansIn').value = javob;
+    if (eski && eski.izoh) { yangi.className = eski.className; const iz = eski.izoh; iz.call(null); yangi.textContent = eski.textContent; yangi.izoh = () => { iz(); yangi.textContent = eski.textContent; }; }
+    else if (tan) pick(+tan.dataset.opt); else if (eski && eski.className !== 'fb') check();
+    draw(); const c = $('#cap'); if (c.style.display === 'block' && c._t) c.textContent = AL(c._t);
   });
   addEventListener('message', e => {
     if (e.source !== window.parent || (location.origin !== 'null' && e.origin !== location.origin)) return;
@@ -833,7 +843,7 @@
       const i = want >= 0 ? want : 0, [t, r, th] = FR[i];
       CAM.t.copy(t); CAM.r = r * 1.8; CAM.th = th - .8; CAM.ph = .7; setScene(i);
     } catch (err) {
-      console.error(err); const L = $('#loader'); L.textContent = AL('3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.'); return;
+      console.error(err); const L = $('#loader'), xabar = () => { L.textContent = AL('3D modelni ishga tushirib bo‘lmadi. Brauzeringiz WebGL’ni qo‘llab-quvvatlashini tekshiring.'); }; L.removeAttribute('data-i'); xabar(); addEventListener('f8:lang', xabar); return;
     }
     $('#loader').style.opacity = 0; setTimeout(() => { const l = $('#loader'); if (l) l.remove(); }, 900);
     last = performance.now() / 1000; animate(); READY = true;
