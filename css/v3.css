@@ -37,7 +37,7 @@
 .v3-nogl { padding:1rem; color:#e2e8f0; font-size:.9rem; }
 .v3-stage.nogl .v3-cam { display:none; }
 @media (max-width:860px){ .v3-grid { grid-template-columns:1fr; } }
-@media (max-width:560px){ .v3-stage:not(.nogl) { background:var(--panel-2); } .v3-cam { position:static; justify-content:flex-end; padding:.4rem; } } /* telefonda tugmalar chizma ostida: 3D yorliqlarni yopmaydi */
+@media (max-width:560px){ .v3-stage:not(.nogl) { background:var(--panel-2); min-height:calc(284px + .8rem); } .v3-cam { position:static; justify-content:flex-end; padding:.4rem; } } /* telefonda tugmalar chizma ostida: 3D yorliqlarni yopmaydi */
 
 /* Reja bandi: 7 qadam */
 .reja { border:1px solid var(--line); border-radius:16px; padding:1rem; margin:1rem 0; background:rgba(13,22,40,.5); }
