@@ -114,6 +114,7 @@ a.btn { display:inline-flex; align-items:center; min-height:44px; padding:0 1.1r
 a.btn.primary { background:linear-gradient(135deg,#2563eb,#0e7490); color:#fff; } a.btn.secondary { border:1px solid var(--line); color:inherit; }
 .bobgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(19rem,1fr)); gap:1rem; }
 .bobgrid .card ul { padding-left:1.1rem; margin:.5rem 0; } .bobgrid .card li { margin:.25rem 0; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:.7rem; margin-top:1rem; } a.card { display:block; } /* havola-kartochkalar: mavzudagi .n-kart bilan bir xil */
 .author { display:flex; gap:1rem; align-items:center; } .author img { border-radius:16px; object-fit:cover; }
 .mtext { width:100%; min-height:3.2rem; border-radius:10px; border:1px solid var(--line); background:#0b1424; color:#e2e8f0; padding:.5rem .7rem; font:inherit; margin:.4rem 0; }
 [data-theme="light"] .mtext { background:#fff; color:#0f172a; }
@@ -143,6 +144,7 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#0e7490); color:#fff; 
 .pt { display:flex; flex-direction:column; gap:.2rem; min-width:min(15rem,100%); max-width:100%; }
 .pt .plab { font-size:.82rem; color:var(--muted); font-weight:600; }
 .pt input[type=text], .pt select, .mfilter select, .mini input, table.t select { min-height:44px; padding:.45rem .7rem; border-radius:10px; border:1px solid #7c8aa0; background:#0a1427; color:#f1f5f9; font:inherit; max-width:100%; }
+table.t select { min-width:10.5rem; } /* tanlangan yozuv telefonda ham to'liq ko'rinadi */
 [data-theme="light"] .pt input[type=text], [data-theme="light"] .pt select, [data-theme="light"] .mfilter select, [data-theme="light"] .mini input, [data-theme="light"] table.t select { background:#fff; color:#0f172a; }
 .pt input[readonly] { border-color:#059669; }
 .pt.opt-list { flex:1 1 100%; }

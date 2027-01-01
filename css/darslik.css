@@ -341,7 +341,7 @@ h1, h2, h3, .doc p, .doc li, .t td, .t th { overflow-wrap:break-word; hyphens:au
 .fig figcaption { margin-top:.45rem; color:var(--muted); font-size:.84rem; }
 .m3d-go { margin:.4rem 0 1rem; } .m3d-go a.btn { font-size:.85rem; padding:.45rem .8rem; }
 table.birlik { max-width:560px; }
-@media(max-width:400px){ table.t th, table.t td { padding:.4rem .35rem; overflow-wrap:anywhere; } }
+@media(max-width:400px){ table.t th, table.t td { padding:.4rem .35rem; } } /* so'z o'rtasidan bo'linmaydi: sig'magan jadval .tw ichida suriladi */
 [data-theme="light"] .fig { background:#f8fafc; } [data-theme="light"] .fig svg text { fill:#0f172a; } [data-theme="light"] .fig svg text.rn { fill:#1c1c22; }
 .toc ol.raqam li { counter-increment:t; } .toc ol.raqam li a::before { content:counter(t) ". "; color:var(--cyan); font-weight:700; }
 /* Mundarija nusxasi: tayyor bo'lmagan mavzular */

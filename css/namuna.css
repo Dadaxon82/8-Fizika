@@ -72,4 +72,4 @@
 section .ms .ms-sahna p.ms-sub,.ms .ms-sahna p.ms-sub{color:#fff!important}
 .ms-post{position:absolute;inset:0;background-repeat:no-repeat}.jonli .ms-post{visibility:hidden}
 .ms-yor .katex,.ms-yech .katex,.ms-xato .katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}.ms-tana>*{min-width:0}
-@media(max-width:400px){ .doc-sec table th, .doc-sec table td { hyphens:auto; overflow-wrap:anywhere; } } /* uzun ruscha so‘z jadvalni 390 px ekrandan chiqarib yubormasin */
+@media(max-width:400px){ .doc-sec table th, .doc-sec table td { hyphens:auto; overflow-wrap:break-word; } } /* uzun ruscha so‘z jadvalni 390 px ekrandan chiqarib yubormasin: bo‘g‘inga bo‘linadi */
