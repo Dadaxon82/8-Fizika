@@ -40,7 +40,7 @@
     const g = new THREE.Group(), b = L3.box(.62, .36, .34, 0x334155), t = L3.canvasTex(256, 128, () => { });
     const fc = new THREE.Mesh(new THREE.PlaneGeometry(.42, .2), new THREE.MeshBasicMaterial({ map: t })); fc.position.set(0, .04, .172); g.add(b, fc);
     g.add(K.at(L3.cyl(.03, .03, .06, C.pos, {}, 12), .22, .2, 0), K.at(L3.cyl(.03, .03, .06, C.neg, {}, 12), -.22, .2, 0));
-    g.position.set(x, .27, z); K.add(v, g); return { g, set: s => seg(t, s) };
+    g.position.set(x, .27, z); K.add(v, g); return { g, set: s => seg(t, L3.A(s)) };
   };
   const seg = (t, s) => { if (t._s === s) return; t._s = s; const c = t._c.getContext('2d'), w = t._c.width, h = t._c.height; c.fillStyle = '#082032'; c.fillRect(0, 0, w, h); c.fillStyle = '#5eead4'; c.font = `700 ${s.length > 8 ? 40 : 54}px "JetBrains Mono",monospace`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(s, w / 2, h / 2 + 3); t.needsUpdate = true; };
   K.meter = (v, sym, x, z, col = 0xf8fafc) => { // ampermetr / voltmetr
