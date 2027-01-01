@@ -71,7 +71,7 @@
     const g1 = new THREE.GridHelper(600, 120, 0x22365a, 0x16243f); g1.position.y = .01; scene.add(g1);
     G.forEach(g => scene.add(g));
     build1(); build2(); build3(); build4(); build5(); build6(); build7(); build8();
-    resize(); new ResizeObserver(resize).observe(stage);
+    resize(); new ResizeObserver(resize).observe(stage); new ResizeObserver(viewOffset).observe($('#scenes'));
     bindOrbit();
   }
   function resize() {
@@ -82,9 +82,11 @@
   function viewOffset() {
     const W = stage.clientWidth, H = stage.clientHeight, r = $('#side').getBoundingClientRect(), c = stage.getBoundingClientRect();
     const right = r.left > c.left + W * .4 && r.top < c.top + H * .5;
-    const ox = right ? (c.right - r.left + 12) / 2 : 0;
-    camera.setViewOffset(W, H, ox, 0, W, H); camera.updateProjectionMatrix();
+    const ox = right ? (c.right - r.left + 12) / 2 : 0, m = $('#scenes').getBoundingClientRect();
+    MENU = { l: m.left - c.left, r: m.right - c.left, b: m.bottom - c.top };
+    camera.setViewOffset(W, H, ox, right ? 0 : -MENU.b / 4, W, H); camera.updateProjectionMatrix(); // telefonda sahna tugmalari ostidan pastroq turadi
   }
+  let MENU = { l: 0, r: 0, b: 0 };
 
   // ---------------- orbit (inersiya bilan) ----------------
   const CAM = { t: V3(0, 0, 0), r: 40, th: .2, ph: 1, vth: 0, vph: 0, drag: false };
@@ -112,10 +114,11 @@
     camera.position.set(CAM.t.x + CAM.r * s * Math.sin(CAM.th), CAM.t.y + CAM.r * Math.cos(CAM.ph), CAM.t.z + CAM.r * s * Math.cos(CAM.th));
     camera.lookAt(CAM.t);
   }
-  const FR = [[V3(0, 5, 0), 62, .15, 1.15], [V3(2, 4, 0), 36, .35, 1.12], [V3(0, 10, 0), 44, .25, 1.25], [V3(0, 10, 0), 44, .25, 1.22],
-    [V3(0, 12, 0), 70, .2, 1.22], [V3(10, 55, 0), 250, .55, 1.28], [V3(0, 16, 0), 58, .15, 1.38], [V3(-4, 7, 0), 100, .45, 1.12]];
+  // oxirgi son: telefonda kamera necha marta uzoqroq turadi (sahnaning ikki cheti ham sig'adi)
+  const FR = [[V3(0, 5, 0), 62, .15, 1.15, 1.8], [V3(2, 4, 0), 36, .35, 1.12, 1.3], [V3(0, 10, 0), 44, .25, 1.25, 1.7], [V3(0, 10, 0), 44, .25, 1.22, 1.8],
+    [V3(0, 12, 0), 70, .2, 1.22, 1.7], [V3(10, 55, 0), 250, .55, 1.28, 1.3], [V3(0, 16, 0), 58, .15, 1.38, 1.7], [V3(-4, 7, 0), 100, .45, 1.12, 1.8]];
   function frame(i) {
-    const [t, r, th, ph] = FR[i], k = innerWidth < 760 ? 1.3 : 1;
+    const [t, r, th, ph, uz] = FR[i], k = innerWidth < 760 ? uz : 1;
     let tth = th; while (tth - CAM.th > Math.PI) tth -= 2 * Math.PI; while (CAM.th - tth > Math.PI) tth += 2 * Math.PI;
     fly = { t0: performance.now() / 1000, ft: CAM.t.clone(), tt: t, fr: CAM.r, tr: r * k, fth: CAM.th, tth, fph: CAM.ph, tph: ph };
   }
@@ -127,7 +130,10 @@
     const v = pos.clone().project(camera);
     if (v.z > 1) { e.style.display = 'none'; return; }
     e.style.display = 'block'; e.style.color = col; const t = AL(txt); if (e.textContent !== t) e.textContent = t;
-    e.style.left = ((v.x + 1) / 2 * stage.clientWidth) + 'px'; e.style.top = ((1 - v.y) / 2 * stage.clientHeight - 6) + 'px';
+    const W = stage.clientWidth, q = e.offsetWidth / 2 + 3, h = e.offsetHeight + 3; let x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * stage.clientHeight - 6;
+    if (x > 0 && x < W) x = clamp(x, q, W - q); // yorliq chetda kesilmasin, sahna tugmalari ostida qolmasin
+    if (y > 0 && y < MENU.b + h && x + q > MENU.l && x - q < MENU.r) y = MENU.b + h;
+    e.style.left = x + 'px'; e.style.top = y + 'px';
   }
   function hideLabels(pre) { for (const k in lbs) if (!k.startsWith(pre)) lbs[k].style.display = 'none'; }
   function hud(h) { const e = $('#hud'); if (e._h !== h) { e._h = h; e.innerHTML = AL(h); } }
