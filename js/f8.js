@@ -80,10 +80,11 @@
     s = String(s ?? '');
     if (LANG === 'uz' || !s.trim()) return conv(s);
     const ex = UI.exact.get(s) ?? OZIM[LANG]?.[s]; if (ex != null) return ex;
+    if (DONE.has(s.trim())) return s; // shu tildagi tayyor matn naqshga tushib buzilmaydi («2D view» → «2D: view»)
     const nums = []; const s2 = s.replace(NUM, m => { nums.push(m); return '{#}'; });
     if (nums.length) { const e2 = UI.exact.get(s2); if (e2 != null) { let i = 0; return e2.replace(/\{(\d+)\}|\{#\}/g, (m, n) => numFmt(nums[n ? +n - 1 : i++])); } }
     for (const p of UI.pats) { const m = s.match(p.re); if (m) return fill(p.tr, m.slice(1), p.kinds); }
-    if (!DONE.has(s.trim()) && /[^\W\d_]{3,}/.test(s.replace(/<[^>]+>/g, ''))) MISSING.add(s);
+    if (/[^\W\d_]{3,}/.test(s.replace(/<[^>]+>/g, ''))) MISSING.add(s);
     return s;
   }
   async function loadUI(lang) {
