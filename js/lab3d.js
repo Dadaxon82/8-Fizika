@@ -155,7 +155,7 @@
       }
       this.ctlEl.innerHTML = ''; this.buildControls();
       for (const k in this.lbl) this.lbl[k]._t = null;
-      this._st = null; this._rd = null; if (this.nogl) this.nogl.innerHTML = '';
+      this._st = null; this._rd = null; if (this.nogl) this.noGL();
       this.updTags(); this.updPlay(); this.render(); this.kick();
     }
     updTags() {
@@ -195,8 +195,8 @@
       this.scene.fog = new THREE.Fog(dark ? 0x0f1b30 : 0xeaf1f9, 6, 14);
     }
     noGL() {
-      this.stage.classList.add('nogl');
-      this.stage.appendChild(h('div', 'v3-nogl', A(`<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. ${this.sc.text || ''}`)));
+      if (!this.nogl) { this.stage.classList.add('nogl'); this.stage.appendChild(this.nogl = h('div', 'v3-nogl')); }
+      this.nogl.innerHTML = A(`<b>3D ko‘rinish ochilmadi</b> (brauzerda WebGL o‘chirilgan yoki qo‘llab-quvvatlanmaydi). Model hisoblari ishlayveradi: parametrlarni o‘zgartiring, o‘ngdagi sonlar va grafikni kuzating. ${this.sc.text || ''}`);
     }
     resize() {
       if (!this.renderer) return;
