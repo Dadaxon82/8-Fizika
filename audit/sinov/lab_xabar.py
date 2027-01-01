@@ -36,7 +36,7 @@ JS = r"""async()=>{
  // 3D ekranlari
  joy='3D ekran';for(const v of L.variant)for(const f of [.05,.4,.95]){n('[data-a=qayta]').click();oz.ornat({v:v.id});n('[data-a=bosh]').click();oz.qadam(L.tmax*f);await kadr();n('[data-a=bosh]').click()}await kadr();qayd();
  joy='xato sozlamasi';n('[data-a=xato]').click();await tk();n('[data-a=xato]').click();await tk();const cz=n('[data-a=chiz]');if(cz){cz.click();await kadr()}qayd();
- joy='shartli matn (kod bo‘yicha)';for(const m of String(L.yakun.xato).matchAll(/"((?:[^"\\]|\\.)*)"/g)){const t=m[1].replace(/([OoGg])'/g,'$1‘').replace(/'/g,'’');if(/[a-z]{3,}.*\s/i.test(t))F8I.t(t)}qayd();
+ joy='shartli matn (kod bo‘yicha)';for(const m of String(L.yakun.xato).matchAll(/"((?:[^"\\]|\\.)*)"/g)){const t=m[1].replace(/([OoGg])'/g,'$1‘').replace(/'/g,'’');if(/^\s|\s$/.test(t))continue;/* bo'lak: to'liq xabar yuqorida haqiqiy hisob bilan chaqirilgan */if(/[a-z]{3,}.*\s/i.test(t))F8I.t(t)}qayd();
  return{x:[...izoh].map(([t,j])=>[j,t]),qayd:oz.qaydlar.length,javob}}"""
 async def lab(s, m, til):
     cx = await s.kontekst(skriptlar=()); pg = await s.sahifa(cx, f'mavzu-{m}.html?lang={til}', '!!window.__lab'); r = await pg.evaluate(JS); x = [y for y in r['x'] if y[1].strip()]

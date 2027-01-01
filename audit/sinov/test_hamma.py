@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Test (10 savol) bloki hamma sahifada, haqiqiy bosish bilan: bo'sh, hammasi xato, hammasi to'g'ri, qayta urinish, ball hisobi, til almashishi, yangilash.
-Mavzu sahifalari uch tilda, qo'shimcha sahifalar o'zbekcha (tarjimasi hali yo'q). Ishlatish: python test_hamma.py [ish]"""
+Lug'ati ulangan (js/til/) sahifalar uch tilda, qolganlari o'zbekcha. Ishlatish: python test_hamma.py [ish]"""
 import glob, re, sys
 from yadro import *
 ILD = ILDIZ; KET = {'uz': 'ru', 'ru': 'en', 'en': 'uz'}
@@ -25,7 +25,7 @@ if __name__ == '__main__':
     s = Sinov('test-hamma', int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 8, ['--disable-3d-apis']); F = sys.argv[2:]
     for f in sorted(glob.glob(ILD + '/*.html')):
         b = os.path.basename(f); h = open(f, encoding='utf-8').read()
-        if 'data-tid=' not in h or (F and not any(x in b for x in F)): continue
+        if 'data-tid=' not in h or (F and not any(b.startswith(x) if x.endswith('.') else x in b for x in F)): continue
         uch = bool(re.match(r'mavzu-\d+-\d+\.html$', b)) or 'js/til/' in h
         for t in (('uz', 'ru', 'en') if uch else ('uz',)): s.qosh(bet, b, t, uch)
     s.yur()

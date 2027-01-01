@@ -18,6 +18,8 @@ s = Sinov('bank', 4)
 async def b(s, bet, til):
     cx = await s.kontekst(skriptlar=()); pg = await s.sahifa(cx, f'{bet}?lang={til}', 'window.F8&&document.readyState==="complete"'); pg.X = []; pg.on('pageerror', lambda e: pg.X.append(str(e)[:120])); await pg.wait_for_timeout(500); r = await pg.evaluate(JS); N = r['N']
     s.yoz(f'BANK-{bet[:-5]}-{til}', bet, til, 'Har blokda: bo‘sh, noto‘g‘ri, vergulli va nuqtali to‘g‘ri, ruxsat chegarasi ichi va tashi', 'bo‘sh javob urinish deb sanalmaydi, noto‘g‘ri rad etiladi, to‘g‘ri qabul qilinadi', f"{N['blok']} blok, {N['qism']} javob ({N['sonli']} sonli, {N['tanlov']} tanlov, {N['soz']} so‘z); muammo {len(r['E'])}: {r['E'][:6]}; saqlangan {r['urinish']}, urinish soni 2 emas {r['boshqaUrinish']}; istisno {pg.X[:1]}", not r['E'] and not r['boshqaUrinish'] and not pg.X, rejim='javob bloklari'); await cx.close()
+F = sys.argv[1:]  # sahifa nomi qoliplari (ixtiyoriy)
 for x in B:
-    for t in (('uz', 'ru', 'en') if x.startswith('mavzu') else ('uz',)): s.qosh(b, x, t)
+    if F and not any(re.fullmatch(f, x[:-5]) for f in F): continue
+    for t in (('uz', 'ru', 'en') if 'js/til/' in open(f'{ILD}/{x}', encoding='utf-8').read() else ('uz',)): s.qosh(b, x, t)
 s.yur(); json.dump([x[:-5] for x in B], open(CHIQISH + '/bank-sahifa.json', 'w', encoding='utf-8'))

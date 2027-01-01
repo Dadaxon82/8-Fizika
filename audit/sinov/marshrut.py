@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """136 parametrli havola (56 noyob manzil): brauzerda haqiqatan kerakli sahna/filtr ochiladimi? Oddiy va ?lang=ru bilan.
 Ishlatish: python -X utf8 marshrut.py statik.json natija.json http://127.0.0.1:8460/8-Fizika/ [port2 port3]"""
-import asyncio, json, sys, collections, time
+import os, asyncio, json, sys, collections, time
 from playwright.async_api import async_playwright
 S = json.load(open(sys.argv[1], encoding='utf-8')); OUT = sys.argv[2]; BASES = sys.argv[3:]
 U = collections.Counter((t, fr) for p, tag, v, t, fr, ok in S['frag'] if not ok)
@@ -27,7 +27,7 @@ async def main():
                 kut = dict(x.split('=', 1) for x in fr.split('&')); w1 = kut.get('sahna') or kut.get('mavzu') or {'hajm': '0'}.get(kut.get('scene'), '0'); ok = d.get('sahna') == w1 and (t != 'masalalar.html' or (d['korinadi'] > 0 and d['mavzular'] == [w1])) and d.get('canvas', True) and not er
                 R.append({'sahifa': t, 'hash': fr, 'qidiruv': q, 'havolalar': U[(t, fr)], 'kutilgan': w1, 'natija': d, 'ok': ok, 'xato': er}); await pg.close()
             await cx.close()
-        await asyncio.gather(*[w(i) for i in range(9)]); await br.close()
+        await asyncio.gather(*[w(i) for i in range(int(os.environ.get('F8_ISH') or 9))]); await br.close()
     json.dump(R, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False)
     for q in ('', '?lang=ru'):
         x = [r for r in R if r['qidiruv'] == q]; print(q or 'oddiy', 'PASS', sum(r['ok'] for r in x), 'FAIL', sum(not r['ok'] for r in x)); [print('  ', r['sahifa'], r['hash'], '->', json.dumps(r['natija'], ensure_ascii=False)[:230], r['xato'][:2]) for r in x if not r['ok']][:0]

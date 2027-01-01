@@ -54,7 +54,9 @@ def tekshir(page, lang, s):
         eqs += 1
         if abs(u - v) > .02 * max(abs(u), abs(v), 1e-30):
             r = u / v if v else 0; lg = math.log10(abs(r)) if r else 9; eqx.append((page, lang, x, parts[i + 1], y, round(u, 6), round(v, 6), '10^n' if abs(lg - round(lg)) < .01 else '', N(s)[:200]))
-for p in sorted(glob.glob(R + '*.html')):
+def sahifa(p):
+    global quiz, qx, eqs, eqx
+    quiz, qx, eqs, eqx = [], [], 0, []
     d = doc(p); pg = os.path.basename(p); L = lug(p).get('sahifa', {})
     for q in d.xpath('//*[contains(concat(" ",@class," ")," quiz ")]//*[contains(concat(" ",@class," ")," q ")]'):
         if q.get('data-a') is None: continue
@@ -74,11 +76,16 @@ for p in sorted(glob.glob(R + '*.html')):
             for k in seen: tekshir(pg, l, L.get(l, {}).get(k, ''))
     else:
         for e in d.xpath('//p|//li|//td|//th|//h1|//h2|//h3|//h4|//summary|//figcaption|//*[contains(@class,"formula")]|//*[contains(@class,"sol")]/div|//dd'): tekshir(pg, 'uz', LH.tostring(e, encoding='unicode', with_tail=False))
-json.dump({'quiz': quiz, 'qx': qx, 'eqs': eqs, 'eqx': eqx}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False)
-print('test savollari', len(quiz), 'kalit nomuvofiqligi', len(qx)); [print('  ', *x) for x in qx[:20]]
-print('sonli tenglik', eqs, 'mos emas', len(eqx)); sn = set()
-for x in eqx:
-    k = (x[0], x[2], x[4])
-    if k in sn: continue
-    sn.add(k); print('  ', *x[:8]) if len(sn) <= 70 else None
-print('noyob', len(sn))
+    return quiz, qx, eqs, eqx
+if __name__ == '__main__':
+    import multiprocessing as mp
+    with mp.Pool(4) as H: N_ = H.map(sahifa, sorted(glob.glob(R + '*.html')), chunksize=4)
+    quiz, qx, eqs, eqx = [x for n in N_ for x in n[0]], [x for n in N_ for x in n[1]], sum(n[2] for n in N_), [x for n in N_ for x in n[3]]
+    json.dump({'quiz': quiz, 'qx': qx, 'eqs': eqs, 'eqx': eqx}, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False)
+    print('test savollari', len(quiz), 'kalit nomuvofiqligi', len(qx)); [print('  ', *x) for x in qx[:20]]
+    print('sonli tenglik', eqs, 'mos emas', len(eqx)); sn = set()
+    for x in eqx:
+        k = (x[0], x[2], x[4])
+        if k in sn: continue
+        sn.add(k); print('  ', *x[:8]) if len(sn) <= 70 else None
+    print('noyob', len(sn))

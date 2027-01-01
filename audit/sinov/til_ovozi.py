@@ -14,6 +14,7 @@ def bir(a):
     m, X = a; o = []; D = {}
     for id, L in X['ovozi'].items():
         for l in ('uz', 'ru', 'en'):
+            if l not in L: continue  # yozuvi matndan uzilgan bo'lak
             f, b0, b1, _ = L[l]; D.setdefault(f, open(f'{A[0]}/{f}', 'rb').read()); x = S.dek(D[f][b0:min(b1, b0 + 80000)]); n = len(x) // 512; F = x[:n * 512].reshape(n, 512); e = (F ** 2).mean(1); F = F[e > .05 * e.max()]; P = np.abs(np.fft.rfft(F * np.hanning(512), axis=1)) ** 2; M = np.log(P @ MEL.T + 1e-7); o.append((m, id, l, np.r_[M.mean(0) - M.mean(), M.std(0)].tolist()))
     return o
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Inglizcha sahifalarda o'nli vergul qolgan ko'rinadigan yozuvlar: matn, formula, grafik (SVG) va ochilgan laboratoriya.
-Minglik ajratgich (12,500) va ruscha/o'zbekcha matn hisobga olinmaydi. Ishlatish: python vergul_en.py [ish] [sahifa nomidan bo'lak ...]"""
+Minglik ajratgich (12,500), ruscha/o'zbekcha matn va suratning asl fayl nomi (translate="no") hisobga olinmaydi. Ishlatish: python vergul_en.py [ish] [sahifa nomidan bo'lak ...]"""
 import glob, re, sys
 from yadro import *
 ILD = ILDIZ
@@ -9,7 +9,7 @@ const kor=e=>{if(!e||e.closest('script,style,noscript,template,[hidden]'))return
 const lab=document.querySelector('#lab');
 for(const k of document.querySelectorAll('.katex-html')){const t=k.textContent;if(re.test(ming(t,k))&&kor(k))X.push(['formula',t.slice(0,60)])}
 const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
-while(n=W.nextNode()){const p=n.parentElement,t=n.textContent;if(!re.test(t)||!p||p.closest('.katex')||!re.test(ming(t,p))||!kor(p))continue;X.push([lab&&lab.contains(p)?'laboratoriya':p.closest('svg')?'grafik':p.closest('table')?'jadval':'matn',t.trim().slice(0,60),p.closest('[data-i]')?1:0])}
+while(n=W.nextNode()){const p=n.parentElement,t=n.textContent;if(!re.test(t)||!p||p.closest('.katex,[translate="no"]')||!re.test(ming(t,p))||!kor(p))continue;X.push([lab&&lab.contains(p)?'laboratoriya':p.closest('svg')?'grafik':p.closest('table')?'jadval':'matn',t.trim().slice(0,60),p.closest('[data-i]')?1:0])}
 return X}"""
 OCH = r"""async()=>{const re=/\d,\d/,ming=s=>s.replace(/(?<![\d.,])[1-9]\d{0,2}(?:,\d{3})+(?![\d,])/g,''),X=[],k=()=>new Promise(r=>setTimeout(r,45));let n=0;
 for(const q of __ms.tp.M){if(!(__ms.ochiq&&__ms.ochiq.id===q.id))document.querySelector(`[data-och="${q.id}"]`).click();await k();const e=document.querySelector(`article#${CSS.escape(q.id)}`);if(!e||!e.classList.contains('och'))continue;n++;
@@ -29,5 +29,5 @@ if __name__ == '__main__':
     A = sys.argv[1:]; s = Sinov('vergul-en', int(A[0]) if A and A[0].isdigit() else 5); F = [x for x in A if not x.isdigit()]
     for f in sorted(glob.glob(ILD + '/js/til/*.js')):
         b = os.path.basename(f)[:-3] + '.html'
-        if os.path.exists(f'{ILD}/{b}') and (not F or any(x in b for x in F)): s.qosh(bet, b)
+        if os.path.exists(f'{ILD}/{b}') and (not F or any(b.startswith(x) if x.endswith('.') else x in b for x in F)): s.qosh(bet, b)
     s.yur()

@@ -27,7 +27,7 @@ def SINTEZ(tillar): return "(()=>{const V=%s.map(l=>({lang:l,name:'Sinov '+l,loc
 JORIY = contextvars.ContextVar('joriy', default=None)  # bir ishning yozuvlari: urinish uzilsa, uning chala yozuvlari hisobotga qo'shilmaydi
 class Sinov:
     def __init__(s, nom, ish=8, args=(), chiqish=None):
-        s.nom, s.ish, s.args, s.R, s.ishlar, s.sanoq = nom, ish, list(args), [], [], 0; s.out = chiqish or os.path.join(CHIQISH, nom + '.json'); os.makedirs(os.path.dirname(s.out), exist_ok=True)
+        s.nom, s.ish, s.args, s.R, s.ishlar, s.sanoq = nom, min(ish, int(os.environ.get('F8_ISH') or ish)), list(args), [], [], 0; s.out = chiqish or os.path.join(CHIQISH, nom + '.json'); os.makedirs(os.path.dirname(s.out), exist_ok=True)
     def yoz(s, id, sahifa, til, qadam, kutilgan, olingan, ok, hash='', rejim='', qurilma='1366×768', rang='light', dalil='', sharh=''):
         h = ok if isinstance(ok, str) else ('PASS' if ok else 'FAIL'); b = JORIY.get(); (s.R if b is None else b).append(dict(id=id, sahifa=sahifa, til=til, hash=hash, rejim=rejim, qurilma=qurilma, rang=rang, qadam=qadam, kutilgan=kutilgan, olingan=str(olingan)[:600], holat=h, dalil=dalil, sharh=sharh)); return h == 'PASS'
     def qosh(s, fn, *a, **k): s.ishlar.append((fn, a, k))

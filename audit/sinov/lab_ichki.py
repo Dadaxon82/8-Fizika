@@ -63,6 +63,8 @@ async def lab(s, m, til):
     x = [e for e in pg.xato if not (GL and ('WebGL' in e or 'webgl' in e))]
     S('konsol', til, 'Butun sinov davomida konsol', 'xato yo‘q', x[:3] or 'xato yo‘q', not x); await cx.close()
 s = Sinov(f'lab-ichki-{RJ}-{QO}', ISH, ['--disable-3d-apis'] if GL else [])
+F = [x for x in os.environ.get('F8_FAQAT', '').split(',') if x]
+if F: P = [m for m in P if m in F]; s.out = s.out.replace('.json', '-' + F[0] + '.json')
 for i, m in enumerate(P):
     if i % BO == QO: [s.qosh(lab, m, t) for t in ('uz', 'ru', 'en')]
 s.yur()

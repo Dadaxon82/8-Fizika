@@ -53,11 +53,11 @@ async def main():
     json.dump(R, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False); print('holat', len(R), 'vaqt', round(time.time() - t0, 1), 's'); yakun(R)
 def yakun(R):
     """Mezonlar bo'yicha hisob: nechta holatda buzilgan. Tarjimasiz yozuv - RU/EN sahifada o'zbekcha nusxadagi bilan bir xil ko'ringan, o'zbekcha so'z bor matn."""
-    Y = os.path.dirname(os.path.abspath(__file__)); f = [x for x in (Y + '/sozlar.json', Y + '/natija/sozlar.json') if os.path.exists(x)]; UZ = set(json.load(open(f[0], encoding='utf-8'))['uz']) if f else set(); W = re.compile(r"[^\W\d_]+(?:[‘’'][^\W\d_]+)*"); K = {}
+    Y = os.path.dirname(os.path.abspath(__file__)); f = [x for x in (Y + '/sozlar.json', Y + '/natija/sozlar.json') if os.path.exists(x)]; UZ = set(json.load(open(f[0], encoding='utf-8'))['uz']) if f else set(); W = re.compile(r"[^\W\d_]+(?:[‘’'][^\W\d_]+)*"); K = {}; KIM = re.compile(r'(?<![A-Za-z])(?:[A-Z][a-z]?[₀-₉]*){2,}[²³]?[⁺⁻]?(?![a-zʻ‘’])')  # kimyoviy formula uch tilda bir xil
     def tj(k, v):
         p, t = k.split('|'); u = R.get(p + '|uz')
         if t == 'uz' or not u or v.get('dl') != t or v.get('sw') != 1: return []
-        A = {x[0] for x in u['txt']}; return [x[0] for x in v['txt'] if x[0] in A and any(len(w) > 2 and w.lower() in UZ for w in W.findall(x[0])) and not re.search('Meliqo|Dadaxon|Hayot simfoniyasi|BSB|O‘zbekiston|Uzbekistan', x[0])]
+        A = {x[0] for x in u['txt']}; return [x[0] for x in v['txt'] if x[0] in A and x[2] != 'CODE' and x[0].strip() not in (('NaCl',) if t == 'ru' else ('NaCl', 'kilo', 'Solenoid')) and any(len(w) > 2 and w.lower() in UZ for w in W.findall(KIM.sub(' ', x[0]))) and not re.search('Meliqo|Dadaxon|Hayot simfoniyasi|BSB|O‘zbekiston|Uzbekistan', x[0]) and not re.fullmatch(r'(?:[\w-]+\.)+[a-z]{2,4}(?:/\S*)?', x[0].strip())]
     M = {'ochilmadi': lambda k, v: v.get('xato'), 'tanlangan til emas': lambda k, v: v.get('dl') != k.split('|')[1], 'umumiy tanlagich bitta emas': lambda k, v: v.get('sw') != 1, 'tarjimasiz yozuv bor': tj, 'konsol xatosi': lambda k, v: any(e[0] in ('error', 'pageerror') for e in v['err']),
          'yuklanmagan fayl': lambda k, v: v['req'], '1366 px da siljish': lambda k, v: (v.get('sx') or 0) > 0, '390 px da siljish': lambda k, v: (v.get('sx390') or [0])[0] > 0}
     for n, q in M.items(): b = [k for k, v in R.items() if q(k, v)]; print(f'  {n}: {len(b)} holat', ', '.join(b[:4]) + (' …' if len(b) > 4 else ''))

@@ -41,6 +41,6 @@ async def bir(s, sah, sinovda):
         c = await cx.new_cdp_session(pg); await c.send('Network.clearBrowserCache'); xato.clear(); await pg.reload(wait_until='load'); await pg.wait_for_function("document.documentElement.classList.contains('f8-ready')"); await pg.wait_for_timeout(500); z = await pg.evaluate(HOLAT)
         s.yoz(f'KESH-{sah}-muddat', sah + '.html', 'ru', 'Kesh muddati tugaydi, sahifa yana yangilanadi', 'yangi modul yuklanadi, xato 0', f"modul {'yangi' if z['yangi'] else 'eski'}, tanlagich {z['tanlagich']}, xato {len(xato)}", z['yangi'] and z['tanlagich'] == 1 and not xato, rejim='kesh: muddat tugagach')
     await cx.close()
-for p in ('index', 'bob-1', 'mavzu-1-1', 'mashq-1-1', 'masala-1-1', 'lab-3-2'): s.qosh(bir, p, True)
-for p in ('mavzu-2-1', 'masala-5-1'): s.qosh(bir, p, False)
+# o'zgargan hamma fayl ?v=6 bilan chaqiriladi, shuning uchun hamma tur sahifada yangi modul darhol yuklanishi kerak
+for p in ('index', 'bob-1', 'mavzu-1-1', 'mashq-1-1', 'masala-1-1', 'lab-3-2', 'mavzu-2-1', 'masala-5-1', 'mashq-6-7', 'bob-3', 'qoshimcha-4-1', 'lab-4-5', 'mavzu-3-2-oqituvchi', 'masalalar', 'model', 'model-zichlik', 'natijalarim', 'reja'): s.qosh(bir, p, True)
 if __name__ == '__main__': print('o‘zgargan fayllar:', len(OZ), sorted(OZ)); s.yur(); [print('  ', r['holat'], r['id'], r['olingan'][:300]) for r in s.R]

@@ -2,7 +2,7 @@
 """51 mavzu × 3 til: nazariya bayoni xatboshilari ([data-v]) matnini sahifaning o'zidan yig'adi (3D va ovoz fayllari yuklanmaydi).
 Ishlatish: python matn_yig.py <qoldiq>/<bo'luvchi> <chiqish.json>"""
 from yol import BAZA, ILDIZ, NATIJA
-import asyncio, glob, json, re, sys
+import asyncio, glob, json, os, re, sys
 from playwright.async_api import async_playwright
 QO, BO = map(int, sys.argv[1].split('/')); OUT = sys.argv[2]; B = BAZA
 FAQAT = sys.argv[3].split(',') if len(sys.argv) > 3 else None

@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""51 ichki laboratoriya: ta'rifdagi (matnlar, shartli xabarlar, funksiyalar ichidagi satrlar) va umumiy koddagi hamma yozuv RU/EN lug'atida bormi. Ekranga faqat ma'lum shartda chiqadigan xabarlar ham tekshiriladi."""
+"""51 ichki laboratoriya: ta'rifdagi (matnlar, shartli xabarlar, funksiyalar ichidagi satrlar) va umumiy koddagi hamma yozuv RU/EN lug'atida bormi. Ekranga faqat ma'lum shartda chiqadigan xabarlar ham ko'rinadi.
+Bu yordamchi ro'yxat, o'tdi/yiqildi sinovi emas: kod bo'laklari, CSS tanlagichlari va to'liq jumla ichida tarjima qilinadigan bo'laklar ham chiqadi, shuning uchun holati N/A.
+Ekrandagi tarjimani lab_xabar.py, lab_birlik.py, kanvas_matn.py va lab_ichki.py tekshiradi."""
 import sys, re, glob
 from yadro import *
 YIG = r"""(umumiy)=>{
@@ -46,10 +48,10 @@ def satrlar(k):
     return r
 async def lab(s, m, til):
     cx = await s.kontekst(skriptlar=()); pg = await cx.new_page(); await pg.goto(BAZA + f'mavzu-{m}.html?lang={til}', wait_until='domcontentloaded', timeout=45000); await pg.wait_for_function('!!window.__lab&&!!window.F8I&&F8I.lang', timeout=40000); await pg.evaluate('F8I.ready')
-    x = await pg.evaluate(YIG, s.U); s.T.append((m, til, x)); s.yoz(f'LAB-MATN-{m}-{til}', f'mavzu-{m}.html', til, 'Laboratoriyaning hamma yozuvi va shartli xabari lug‘atdan izlanadi', 'tarjimasiz satr yo‘q', f'{len(x)} ta: ' + ' | '.join(t for q, t in x)[:500], not x, rejim='ichki laboratoriya matnlari'); await cx.close()
+    x = await pg.evaluate(YIG, s.U); s.T.append((m, til, x)); s.yoz(f'LAB-MATN-{m}-{til}', f'mavzu-{m}.html', til, 'Laboratoriya kodidagi satrlardan lug‘atda alohida kalit sifatida yo‘qlari yig‘iladi', 'ro‘yxat o‘qib chiqiladi', f'{len(x)} ta: ' + ' | '.join(t for q, t in x)[:500], 'N/A', rejim='ichki laboratoriya matnlari'); await cx.close()
 F = sys.argv[1:]; s = Sinov('lab-matn' + ('-' + F[0] if F else ''), 8); s.T = []
 from collections import Counter
-C = Counter(); [C.update(set(satrlar(open(f'{ILDIZ}/js/lab/bob{b}.js', encoding='utf-8').read()))) for b in range(1, 7)]; s.U = [t for t, n in C.items() if n >= 4 and re.search(r'[a-z]{3,}', t) and ('<' in t or re.search(r"[ '‘’.?]", t) or t[:1].isupper()) and len(t) < 400]; print('umumiy satr', len(s.U))
+C = Counter(); [C.update(set(satrlar(open(ILDIZ + f'/js/lab/bob{b}.js', encoding='utf-8').read()))) for b in range(1, 7)]; s.U = [t for t, n in C.items() if n >= 4 and re.search(r'[a-z]{3,}', t) and ('<' in t or re.search(r"[ '‘’.?]", t) or t[:1].isupper()) and len(t) < 400]; print('umumiy satr', len(s.U))
 P = sorted((x.group(1) for f in glob.glob(ILDIZ + '/mavzu-*-*.html') if (x := re.search(r'mavzu-(\d+-\d+)\.html$', f))), key=lambda x: tuple(map(int, x.split('-'))))
 for m in P:
     if F and m not in F: continue

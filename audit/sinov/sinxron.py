@@ -38,6 +38,7 @@ def bir(a):
     m, X = a; out = []; D = {}; G = {q['id']: q['gap'] for t in X['top'].values() for q in t['M']}
     for id, L in X['ovozi'].items():
         for i, l in enumerate(('uz', 'ru', 'en')):
+            if l not in L: continue  # yozuvi matndan uzilgan bo'lak
             f, b0, b1, t0 = L[l]; D.setdefault(f, open(f'{R}/{f}', 'rb').read()); x = dek(D[f][b0:b1]); C = X['ovoz'][id][l]; P = pauza(x); r = dict(mavzu=m, id=id, til=l, f0=f0(x), d=round(len(x) / SR, 2)); g = G.get(id)
             if g and len(C) >= len(g) + 1:
                 n = len(g); c = C[1:-1]; r['uzoq'] = [round(float(min((max(s - t, t - e, 0) for s, e in P), default=9)), 2) for t in c]; r['pauzada'] = [bool(u <= .15) for u in r['uzoq']]; K = tanla(P, [vazn(y[i]) for y in g], C[n]); r['c'] = c; r['kutilgan'] = K and [round(t, 2) for t in K]; r['n'] = n; r['ortiqcha'] = len(C) - n - 1

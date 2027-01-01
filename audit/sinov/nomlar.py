@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Ekran o'quvchisi uchun nomlar: ko'rinadigan har bir tugma, havola, maydon, Canvas va rasm nomga egami; html[lang], sarlavha tartibi, takror id.
-Asosiy va sinov sahifalari uch tilda, qolganlari o'zbekcha. Ishlatish: python nomlar.py [ish]"""
+Lug'ati ulangan (js/til/) sahifalar uch tilda, qolganlari o'zbekcha. Ishlatish: python nomlar.py [ish]"""
 import glob, re, sys
 from yadro import *
 ILD = ILDIZ
