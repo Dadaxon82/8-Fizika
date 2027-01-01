@@ -33,11 +33,13 @@
   if (document.readyState === 'complete') renderMath(); else window.addEventListener('load', renderMath);
 
   /* ---------- Mundarija ---------- */
-  const links = $$('.toc a');
-  if (links.length && 'IntersectionObserver' in window) {
-    const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { links.forEach(l => l.classList.remove('on')); map.get(e.target.id)?.classList.add('on'); } }), { rootMargin: '-30% 0px -60% 0px' });
-    map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  const links = () => $$('.toc a'); // til almashganda havolalar qayta yaratiladi, shuning uchun har safar yangidan olinadi
+  if (links().length && 'IntersectionObserver' in window) {
+    let joriy = '';
+    const belgila = () => links().forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + joriy));
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { joriy = e.target.id; belgila(); } }), { rootMargin: '-30% 0px -60% 0px' });
+    links().forEach(a => { const el = document.getElementById(a.getAttribute('href').slice(1)); if (el) io.observe(el); });
+    window.addEventListener('f8:lang', belgila);
   }
 
   /* ---------- Nusxa olish ---------- */

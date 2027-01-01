@@ -74,6 +74,13 @@
       'Ovoz yozuvi yuklanmadi. Izoh matni ko‘rinib turadi; birozdan keyin qayta tinglang.': 'The recording did not load. The caption stays on the screen; play it again a little later.',
     },
   };
+  // Lug'atda yo'q qisqa yozuvlar («I = 0,25 A», «0–300 lx», «q, nC»): ruscha sahifada birlik ham ruscha belgilanadi
+  const BIRLIK = Object.fromEntries(('kg:кг mg:мг g:г km:км cm:см mm:мм μm:мкм nm:нм pm:пм m:м ml:мл l:л min:мин ms:мс μs:мкс s:с h:ч MWh:МВт·ч kWh:кВт·ч Wh:Вт·ч GJ:ГДж MJ:МДж kJ:кДж mJ:мДж J:Дж '
+    + 'MW:МВт kW:кВт mW:мВт W:Вт MPa:МПа kPa:кПа hPa:гПа Pa:Па kN:кН mN:мН N:Н MV:МВ kV:кВ mV:мВ V:В mAh:мА·ч Ah:А·ч kA:кА mA:мА μA:мкА A:А MΩ:МОм kΩ:кОм mΩ:мОм Ω:Ом GHz:ГГц MHz:МГц kHz:кГц Hz:Гц '
+    + 'mT:мТл μT:мкТл T:Тл mWb:мВб Wb:Вб mC:мКл μC:мкКл nC:нКл pC:пКл C:Кл lx:лк mol:моль K:К t:т').split(' ').map(x => x.split(':')));
+  const BIRK = Object.keys(BIRLIK).sort((a, b) => b.length - a.length).join('|'), BIR1 = `(?:${BIRK})[²³]?`, BIR = `(?:1/\\(?)?${BIR1}(?:[·/]\\(?(?:${BIR1}|°C)\\)?)*`;
+  const BIRS = new RegExp(`(?<=[\\d⁰-⁹²³¹)][ \u00a0\u202f])${BIR}(?=$|[\\s,.;:)!?–])|(?<=^[^,]+, )${BIR}$`, 'g'), BIRQ = new RegExp(`(?<!°)(?:${BIRK})`, 'g');
+  const birlik = s => (LANG === 'ru' && !/^[A-D](?:, [A-D])+$/.test(s) ? s.replace(BIRS, u => u.replace(BIRQ, x => BIRLIK[x])) : s);
   const MISSING = new Set();
   let DONE = new Set(); // shu tildagi tayyor matnlar: qayta tarjima qilinmaydi, «yetishmaydi» deb sanalmaydi
   function t(s) {
@@ -85,7 +92,7 @@
     if (nums.length) { const e2 = UI.exact.get(s2); if (e2 != null) { let i = 0; return e2.replace(/\{(\d+)\}|\{#\}/g, (m, n) => numFmt(nums[n ? +n - 1 : i++])); } }
     for (const p of UI.pats) { const m = s.match(p.re); if (m) return fill(p.tr, m.slice(1), p.kinds); }
     if (/[^\W\d_]{3,}/.test(s.replace(/<[^>]+>/g, ''))) MISSING.add(s);
-    return s;
+    return birlik(s);
   }
   async function loadUI(lang) {
     if (lang === 'uz') { UI = { exact: new Map(), pats: [] }; return; }

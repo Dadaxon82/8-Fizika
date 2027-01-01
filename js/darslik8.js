@@ -346,7 +346,9 @@
     if (P.get('manba')) P.set('src', P.get('manba')); K.forEach(k => { if (P.get(k)) f.elements[k].value = P.get(k); });
     const run = () => {
       const v = Object.fromEntries(K.map(k => [k, f.elements[k].value.trim()])), q = word(v.q), ref = word(v.ref || ''); let n = 0;
-      cards.forEach(c => { const d = c.dataset; const ok = (!v.bob || d.bob === v.bob) && (!v.mavzu || d.topic === v.mavzu) && (!v.src || d.src === v.src) && (!v.tur || d.tur === v.tur) && (!v.daraja || d.daraja === v.daraja) && (!v.holat || cardState(d.id, $$('.sub', c).map(band)) === v.holat) && (!ref || word(d.ref).includes(ref)) && (!q || word(d.q).includes(q) || d.id.toLowerCase().includes(q) || word(d.ref).includes(q)); c.hidden = !ok; if (ok) n++; });
+      // tarjima qilingan sahifada ekrandagi matndan ham qidiriladi (ё va е bir xil)
+      const e = x => x.replace(/ё/g, 'е'), ekran = q ? cards.map(c => e(word($$('.cond, .bq, .mh .chip', c).map(x => x.textContent).join(' ')))) : [];
+      cards.forEach((c, i) => { const d = c.dataset; const ok = (!v.bob || d.bob === v.bob) && (!v.mavzu || d.topic === v.mavzu) && (!v.src || d.src === v.src) && (!v.tur || d.tur === v.tur) && (!v.daraja || d.daraja === v.daraja) && (!v.holat || cardState(d.id, $$('.sub', c).map(band)) === v.holat) && (!ref || word(d.ref).includes(ref)) && (!q || word(d.q).includes(q) || d.id.toLowerCase().includes(q) || word(d.ref).includes(q) || ekran[i].includes(e(q))); c.hidden = !ok; if (ok) n++; });
       cnt.textContent = A(`Topildi: ${n} ta topshiriq (jami ${cards.length})`);
       const u = new URLSearchParams(); K.forEach(k => { if (v[k]) u.set(k === 'src' ? 'manba' : k, v[k]); }); const l = new URLSearchParams(location.search).get('lang'); try { history.replaceState(null, '', location.pathname + (l ? '?lang=' + l : '') + (u.toString() ? '#' + u : '')); } catch (e) { };
     };
