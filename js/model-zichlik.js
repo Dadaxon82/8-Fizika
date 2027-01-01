@@ -83,10 +83,11 @@
     const W = stage.clientWidth, H = stage.clientHeight, r = $('#side').getBoundingClientRect(), c = stage.getBoundingClientRect();
     const right = r.left > c.left + W * .4 && r.top < c.top + H * .5;
     const ox = right ? (c.right - r.left + 12) / 2 : 0, m = $('#scenes').getBoundingClientRect();
-    MENU = { l: m.left - c.left, r: m.right - c.left, b: m.bottom - c.top };
+    MENU = { l: m.left - c.left, r: m.right - c.left, b: m.bottom - c.top, w: right ? r.left - c.left - 4 : W };
+    camera.zoom = right ? Math.min(1, MENU.w / H / 1.2) : 1; // planshetda yon panel yonidagi tor joyga butun sahna sig'adi
     camera.setViewOffset(W, H, ox, right ? 0 : -MENU.b / 4, W, H); camera.updateProjectionMatrix(); // telefonda sahna tugmalari ostidan pastroq turadi
   }
-  let MENU = { l: 0, r: 0, b: 0 };
+  let MENU = { l: 0, r: 0, b: 0, w: 0 };
 
   // ---------------- orbit (inersiya bilan) ----------------
   const CAM = { t: V3(0, 0, 0), r: 40, th: .2, ph: 1, vth: 0, vph: 0, drag: false };
@@ -131,7 +132,7 @@
     if (v.z > 1) { e.style.display = 'none'; return; }
     e.style.display = 'block'; e.style.color = col; const t = AL(txt); if (e.textContent !== t) e.textContent = t;
     const W = stage.clientWidth, q = e.offsetWidth / 2 + 3, h = e.offsetHeight + 3; let x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * stage.clientHeight - 6;
-    if (x > 0 && x < W) x = clamp(x, q, W - q); // yorliq chetda kesilmasin, sahna tugmalari ostida qolmasin
+    if (x > -q && x < MENU.w + q) x = clamp(x, q, MENU.w - q); // yorliq chetda kesilmasin, yon panel va sahna tugmalari ostida qolmasin
     if (y > 0 && y < MENU.b + h && x + q > MENU.l && x - q < MENU.r) y = MENU.b + h;
     e.style.left = x + 'px'; e.style.top = y + 'px';
   }
@@ -601,7 +602,7 @@
   // zichliklar ustun diagrammasi (logarifmik)
   function bars(items) {
     const lo = Math.log10(.2), hi = Math.log10(25), w = v => clamp((Math.log10(Math.max(v, .2)) - lo) / (hi - lo) * 100, 2, 100);
-    return `<div class="card"><h4>${AL('Zichliklar, g/cm³')}</h4>${items.map(([n, v, c]) => `<div style="display:flex;align-items:center;gap:6px;margin:4px 0;font-size:12px"><span style="width:92px;color:#aeb9d0">${AL(n)}</span><span style="flex:1;height:12px;background:#0b1326;border-radius:6px;overflow:hidden"><span style="display:block;height:100%;width:${w(v)}%;background:${c};border-radius:6px"></span></span><b style="font:700 12px 'JetBrains Mono',monospace;width:42px;text-align:right">${f(v, 2)}</b></div>`).join('')}</div>`;
+    return `<div class="card"><h4>${AL('Zichliklar, g/cm³').replace(/[^ ]+$/, '<span>$&</span>')}</h4>${items.map(([n, v, c]) => `<div style="display:flex;align-items:center;gap:6px;margin:4px 0;font-size:12px"><span style="width:92px;color:#aeb9d0">${AL(n)}</span><span style="flex:1;height:12px;background:#0b1326;border-radius:6px;overflow:hidden"><span style="display:block;height:100%;width:${w(v)}%;background:${c};border-radius:6px"></span></span><b style="font:700 12px 'JetBrains Mono',monospace;width:42px;text-align:right">${f(v, 2)}</b></div>`).join('')}</div>`;
   }
   const hex = c => '#' + c.toString(16).padStart(6, '0');
   const DTAB = () => `<div class="card"><details><summary>${AL('Zichliklar jadvali')}</summary><table class="u" style="margin-top:8px">${MAT.filter(M => M[1]).map(M => `<tr><td>${AL(M[0])}</td><td>${f(M[1] * 1000, 0)} ${AL('kg/m³')}</td></tr>`).join('')}${LIQ.map(L => `<tr><td>${AL(L[0])}</td><td>${f(L[1] * 1000, 0)} ${AL('kg/m³')}</td></tr>`).join('')}</table></details></div>`;

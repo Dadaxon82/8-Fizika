@@ -80,7 +80,7 @@ table.lt td .why { display:block; font-size:.74rem; color:#fda4af; margin-top:.2
 .mfilter label { font-size:.78rem; color:var(--muted); display:flex; flex-direction:column; gap:.2rem; }
 .mfilter input, .mfilter select { min-height:44px; border-radius:10px; border:1px solid var(--line); background:#0b1424; color:#e2e8f0; padding:0 .6rem; font:inherit; }
 [data-theme="light"] .mfilter input, [data-theme="light"] .mfilter select { background:#fff; color:#0f172a; }
-@media(min-width:761px){ .mfilter label:first-child { grid-column:span 2; } }
+@media(min-width:25.85em){ .mfilter label:first-child { grid-column:span 2; } } /* ikki ustun sig'adigan enidan boshlab qidiruv maydoni keng */
 .mcard { border:1px solid var(--line); border-radius:14px; padding:.9rem 1rem; margin:.7rem 0; background:rgba(10,20,39,.6); }
 [data-theme="light"] .mcard { background:#fff; }
 .mcard .mh { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; font:600 .72rem 'JetBrains Mono',monospace; color:var(--muted); }

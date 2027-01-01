@@ -19,7 +19,7 @@
 .nl-bel { width:16px; height:16px; flex:none; vertical-align:-3px; } .nl-al { fill:#64748b; stroke:#334155; color:#64748b; } .nl-cu { fill:#c2410c; stroke:#7c2d12; } .nl-br { fill:#b7890f; stroke:#713f12; } .nl-qx { fill:#6d28d9; stroke:#4c1d95; }
 [data-theme="dark"] .nl-al { fill:#cbd5e1; } [data-theme="dark"] .nl-qx { fill:#a78bfa; }
 .nl input[type="range"] { width:100%; min-height:36px; accent-color:var(--cyan); } .nl input[type="text"], .nl select, .nl textarea { width:100%; min-height:44px; border-radius:10px; border:1px solid var(--line); background:var(--panel-2); color:var(--text); padding:.5rem .65rem; font:inherit; }
-.nl label { color:var(--text); font-size:.88rem; } .nl-faraz { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.6rem; margin:.6rem 0; }
+.nl label { color:var(--text); font-size:.88rem; } .nl-faraz input::placeholder { white-space:normal; font-size:.75em; line-height:1.2; } /* uzun namuna ikki qatorda to'liq ko'rinadi */ .nl-faraz { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.6rem; margin:.6rem 0; }
 .nl-qayd { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; } .nl-qayd button { grid-column:1/-1; min-height:44px; }
 .nl-xabar { min-height:2.6em; margin:.6rem 0 0; padding:.55rem .8rem; border-radius:10px; background:var(--panel-2); border-left:4px solid var(--cyan); color:var(--text); font-size:.92rem; } .nl-xabar.ok { border-color:#059669; } .nl-xabar.no { border-color:#d97706; }
 .nl-natija { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; margin-top:1rem; } .nl-tek .nl-natija { grid-template-columns:minmax(0,1fr); } .nl-natija h3, .nl-natija h4 { margin-top:0; }
@@ -39,7 +39,7 @@
 @media print { .nl-ish { display:none; } }
 .nl-jad th{overflow-wrap:normal;word-break:normal;hyphens:manual}
 .n-yig canvas{min-height:0}
-.pt input[type=text]{width:min(100%,17.5rem)}
+.pt input[type=text]{width:22rem}
 @media (max-width:640px){.n-yig,.n-rasm{margin-inline:0}}
 /* Masalalar va mashq daftari: 3D shart, yechim muharriri */
 .ms h3 { margin:.2rem 0 .5rem; } .ms-natija { border:1px solid var(--line); border-radius:16px; padding:1rem 1.1rem; background:var(--panel); margin-bottom:1rem; } .ms-natija p { margin:.5rem 0 0; }

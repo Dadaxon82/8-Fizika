@@ -18,7 +18,7 @@ html,body{margin:0;height:100%;background:#050a18;color:#e8ecf4;font:14px/1.45 I
 #side p{margin:.4em 0;color:#c7d0e2;font-size:13.2px}
 .fml{margin:8px 0;padding:8px 10px;border-radius:10px;background:#111c34;border:1px solid #22304d;font:600 14px 'JetBrains Mono',monospace;color:#f5c45e;text-align:center}
 .card{margin-top:12px;padding:12px;border-radius:12px;background:#0d1730;border:1px solid #22304d}
-.card h4{margin:0 0 8px;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}
+.card h4{margin:0 0 8px;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}.card h4 span{text-transform:none} /* birlik (g/cm³) o'z registrida qoladi */
 .seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
 .seg .btn{flex:1 1 auto}
 .lbl{display:flex;justify-content:space-between;font-size:12.5px;color:#aeb9d0;margin-top:8px}
@@ -41,7 +41,7 @@ table.u td{padding:3px 4px;border-bottom:1px solid #1d2944}
 table.u td:last-child{text-align:right;font-family:'JetBrains Mono',monospace;color:#fff}
 details summary{cursor:pointer;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}
 #hud{position:absolute;left:14px;bottom:14px;z-index:5;padding:10px 14px;border-radius:12px;background:#0a1326e0;border:1px solid #22304d;font:500 13px Inter,sans-serif;max-width:min(440px,calc(100% - 400px));backdrop-filter:blur(6px)}
-#hud .k{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e;margin-bottom:3px}
+#hud .k{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#f5c45e;margin-bottom:3px}
 #hud b{font-family:'JetBrains Mono',monospace;color:#5fe8ff}
 #lupa{position:absolute;left:14px;bottom:100px;width:270px;height:180px;border-radius:12px;border:2px solid #f5c45e;z-index:4;pointer-events:none;box-shadow:0 8px 30px #0008}
 #lupa span{position:absolute;left:8px;top:6px;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#f5c45e;background:#050a18cc;padding:2px 6px;border-radius:6px}
@@ -77,6 +77,6 @@ body.panelli{--p:56px}
 @media (max-width:760px){
   body.panelli{--p:84px;padding-top:var(--p)}
   .site-header{flex-wrap:wrap;align-content:center;justify-content:space-between;padding:0 10px}.site-header h1{order:3;flex:1 0 100%;font-size:14px}
-  .brand{font-size:15px;gap:7px}.brand-mark{width:28px;height:28px}.lang-switch button{min-width:36px;padding:0 7px}
+  .brand{flex:1 1 0;min-width:0;font-size:15px;gap:7px;white-space:normal;text-wrap:balance}.brand-mark{width:28px;height:28px}.lang-switch button{min-width:36px;padding:0 7px}
   .panelli #stage{top:0}.panelli #side{top:0}
 }

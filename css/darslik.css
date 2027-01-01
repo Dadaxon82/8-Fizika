@@ -36,7 +36,7 @@ body { line-height:1.6; }
 .example > .ex-b { padding:.85rem 1rem; }
 .example details summary { cursor:pointer; color:var(--green); font-weight:700; margin-top:.4rem; }
 table.t { width:100%; border-collapse:collapse; margin:.8rem 0; font-size:.86rem; }
-.tw { overflow-x:auto; }
+.tw { overflow-x:auto; position:relative; } /* ichidagi yashirin .sr yozuvi sahifani kengaytirmaydi */
 table.t th, table.t td { border:1px solid var(--line); padding:.55rem .65rem; text-align:left; vertical-align:top; color:#cbd5e1; }
 table.t th { background:#0b1a33; color:#e0f2fe; font-weight:700; }
 table.t tr:nth-child(even) td { background:#0a1427; }
@@ -239,11 +239,11 @@ body.has-player .footer { padding-bottom:6rem; }
   .nav-links a:hover { background:#64748b1a; }
   .nav-links a[aria-current="page"]::after { display:none; }
   .brand-mark { width:44px; height:44px; }
-  .brand-txt b { font-size:1.35rem; }
-  .brand-txt small { font-size:.82rem; }
+  .brand-txt b { font-size:1.35rem; white-space:normal; text-wrap:balance; } /* uzun RU va EN nomi til tugmalari ostiga kirmaydi */
+  .brand-txt small { font-size:.82rem; white-space:normal; text-wrap:balance; }
   .lang-switch button { font-size:.9rem; }
 }
-@media(max-width:640px){ .site-header .container { width:calc(100% - 1rem); } .brand { gap:.6rem; } .brand-txt { padding-left:.6rem; } .brand-txt b { font-size:1.05rem; } .brand-txt small, .hdr-sep { display:none; } .lang-switch { gap:.1rem; } .lang-switch button { padding:.35rem .45rem; font-size:.8rem; } }
+@media(max-width:640px){ .site-header .container { width:calc(100% - 1rem); } .brand { gap:.6rem; } .brand-txt { padding-left:.6rem; } .brand-txt b { font-size:1.05rem; line-height:1.15; } .brand-txt small, .hdr-sep { display:none; } .lang-switch { gap:.1rem; } .lang-switch button { padding:.35rem .45rem; font-size:.8rem; } }
 @media(max-width:400px){ .brand-mark { width:34px; height:34px; } .brand-txt { padding-left:0; border-left:0; } .brand-txt b { font-size:.92rem; white-space:normal; line-height:1.15; } .lang-switch button { padding:.3rem .32rem; } .menu-toggle { padding:.45rem .55rem; } }
 
 /* Bosh sahifa: laboratoriya surati tushirilgan banner, kirish matni va 4 ta kartochka */
