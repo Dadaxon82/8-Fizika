@@ -205,8 +205,8 @@
     });
     $$('[data-xato]', r).forEach(b => b.addEventListener('click', () => {
       const fb = $('.fbk[data-right]', panes[5]), ok = b.dataset.xato === fb.dataset.right; LS.set('xa:' + rid, ok ? 1 : 0);
-      if (ok) say(fb, 'ok', 'To‘g‘ri, bu fikr noto‘g‘ri. ' + fb.dataset.why); else say(fb, 'no', 'Tajribani qaytarib ko‘ring: boshqaruvni ikki xil holatga qo‘yib, ko‘rsatishni solishtiring. Keyin yana javob bering.');
-      if (ok && window.F8I && F8I.lang !== 'uz') fb.innerHTML = A('To‘g‘ri, bu fikr noto‘g‘ri.') + ' ' + fb.dataset.why;
+      fb._why = ok; // izoh data-why da turadi va sahifa bilan birga tarjima bo'ladi
+      if (ok) { say(fb, 'ok', 'To‘g‘ri, bu fikr noto‘g‘ri.'); fb.innerHTML += ' ' + fb.dataset.why; } else say(fb, 'no', 'Tajribani qaytarib ko‘ring: boshqaruvni ikki xil holatga qo‘yib, ko‘rsatishni solishtiring. Keyin yana javob bering.');
     }));
     $('[data-redo]', r)?.addEventListener('click', () => { go(2); if (host._v) { host._v.set(Object.assign({}, host._v.p0)); } host.scrollIntoView({ behavior: smooth(), block: 'center' }); });
     const kz = $('textarea', panes[3]); if (kz) draft(kz, 'kz:' + rid);
@@ -405,7 +405,7 @@
     const result = () => ({ date: today(), score: score(), xulosa: xul.value.trim(), tek: 'o‘qituvchi tekshiruvi kutilmoqda', rows: $$('tr', tb).map((tr, i) => Object.assign({}, rows[i], Object.fromEntries(L.cols.filter(c => c[3] !== 'set').map(c => [c[0], cell(tr, c[0]).value])))) });
     $('[data-labsave]', main).addEventListener('click', () => { const r = result(), arr = LS.json('lab:' + L.id, []); arr.push(r); LS.put('lab:' + L.id, arr.slice(-10)); say($('.lsave', main), 'ok', `Saqlandi. Avtomatik ball: ${r.score.reduce((a, b) => a + b, 0)}/8. Xulosa: o‘qituvchi tekshiruvi kutilmoqda.`); });
     $('[data-again]', main).addEventListener('click', () => { build(); say($('.lsave', main), 'info', 'Yangi variant: qator shartlari o‘zgardi. Oldin saqlangan natijalar o‘chmaydi.'); });
-    $('[data-csv]', main).addEventListener('click', () => { const r = result(); download(L.id + '.csv', [csvRow([L.id, r.date]), csvRow(['№', ...L.cols.map(c => A(c[1]) + (c[2] ? ', ' + c[2] : ''))]), ...r.rows.map((x, i) => csvRow([i + 1, ...L.cols.map(c => (c[3] === 'set' ? colVal(c, x[c[0]] ?? L.p[c[0]]) : x[c[0]]))])), csvRow([A('Avtomatik ball'), r.score.reduce((a, b) => a + b, 0) + ' / 8']), csvRow([A('Xulosa'), r.xulosa]), csvRow([A('Holat'), A(r.tek)])].join('\r\n')); });
+    $('[data-csv]', main).addEventListener('click', () => { const r = result(); download(L.id + '.csv', [csvRow([L.id, r.date]), csvRow(['№', ...L.cols.map(c => A(c[1]) + (c[2] ? ', ' + A(c[2]) : ''))]), ...r.rows.map((x, i) => csvRow([i + 1, ...L.cols.map(c => (c[3] === 'set' ? colVal(c, x[c[0]] ?? L.p[c[0]]) : x[c[0]]))])), csvRow([A('Avtomatik ball'), r.score.reduce((a, b) => a + b, 0) + ' / 8']), csvRow([A('Xulosa'), r.xulosa]), csvRow([A('Holat'), A(r.tek)])].join('\r\n')); });
     const dp = c => Math.max(0, Math.round(-Math.log10(2 * c[4]))), bir = c => (c[2] ? ' ' + c[2] : ''), of = k => L.cols.filter(c => c[3] === k);
     // namuna qator: hamma o'lchashi noldan farqli bo'lgan birinchi namoyish holati
     const nam = [1, 0, 2, 3].filter(i => L.demo[i]).map(i => { const p = Object.assign({}, L.p, L.demo[i][0]), t = truth(p), v = Object.assign({}, p); of('read').forEach(c => { v[c[0]] = +t[c[0]].toFixed(dp(c)); }); of('calc').forEach(c => { v[c[0]] = Function(...Object.keys(v), `return (${c[4]});`)(...Object.values(v)); }); return { p, v, ok: of('read').every(c => v[c[0]]) && of('calc').every(c => isFinite(v[c[0]])) }; }).find(x => x.ok);
@@ -461,7 +461,7 @@
     $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
     if (!LSOK && $('main')) { const w = document.createElement('div'); w.className = 'f8-notice'; w.setAttribute('role', 'status'); const s = () => { w.textContent = A('Brauzer xotirasi yopiq: natijalar faqat shu sahifa ochiq turganda saqlanadi.'); }; s(); addEventListener('f8:lang', s); $('main').prepend(w); }
     // til almashganda ochiq turgan izohlar ham yangilanadi
-    addEventListener('f8:lang', () => $$('.fbk').forEach(e => { if (e._uz && !e.hidden) e.innerHTML = A(e._uz); }));
+    addEventListener('f8:lang', () => $$('.fbk').forEach(e => { if (e._uz && !e.hidden) e.innerHTML = A(e._uz) + (e._why ? ' ' + e.dataset.why : ''); }));
     addEventListener('f8:lang', () => $$('.mcard').forEach(badge));
     // havola bilan ochilgan topshiriq yopiq blok ichida bo'lsa, ochiladi
     const openHash = () => { const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!t) return; let d = t.closest('details'); while (d) { d.open = true; d = d.parentElement.closest('details'); } if (t.classList.contains('mcard')) t.hidden = false; setTimeout(() => t.scrollIntoView(), 60); };
