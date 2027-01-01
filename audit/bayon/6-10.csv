@@ -76,7 +76,7 @@
 6-10|v6fa60957|uz;uz;75;Atrofimizda va texnologiyada;Avtomobil o‘rindig‘i. Kuch datchigi yo‘lovchi borligini bilib, kamar signalini yoqadi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v42468bda|uz;uz;76;Atrofimizda va texnologiyada;Issiqxona. Namlik datchigi tuproq quriganda nasosni ishga tushiradi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v4edf8892|uz;uz;77;Atrofimizda va texnologiyada;Bosim emas, yo‘nalish ham kerak;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|ve192c64b|uz;uz;78;Atrofimizda va texnologiyada;Robot stakanni ushlaganda ikki kuch bor: qisish va stakanning pastga sirg‘alishi. Oddiy datchik faqat birinchisini sezadi, robot esa sirg‘alishni sezmay stakanni tushirib yuboradi. Kembrij terisida piramida yonga egilsa, to‘rt elektrod to‘rt xil signal beradi. Ularni solishtirib, sirg‘alishni boshlanishidayoq topish mumkin. Hozirgi 200 mikrometrli piramida hali odam barmog‘idagi sezgir nuqtalar zichligiga yetmaydi, harorat va namlikni sezish esa kelajak rejasi.;59;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|ve192c64b|uz;uz;78;Atrofimizda va texnologiyada;Robot stakanni ushlaganda barmoqqa ikki kuch ta’sir qiladi: sirtga tik bosim kuchi va stakan og‘irligi tufayli sirt bo‘ylab pastga yo‘nalgan ishqalanish kuchi. Oddiy datchik faqat birinchisini sezadi, robot esa sirg‘alishni sezmay stakanni tushirib yuboradi. Kembrij terisida piramida yonga egilsa, to‘rt elektrod to‘rt xil signal beradi. Ularni solishtirib, sirg‘alishni boshlanishidayoq topish mumkin. Hozirgi 200 mikrometrli piramida hali odam barmog‘idagi sezgir nuqtalar zichligiga yetmaydi, harorat va namlikni sezish esa kelajak rejasi.;69;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v582767d1|uz;uz;79;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v3f8c571e|uz;uz;80;Atrofimizda va texnologiyada;Biologiya. Terimizda bosim, issiqlik va og‘riqni qaysi hujayralar sezadi? Signal qanday uzatiladi?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v5658e0b8|uz;uz;81;Atrofimizda va texnologiyada;Informatika. 8, 10 va 12 bitli o‘zgartirgichda nechta pog‘ona bor?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -109,7 +109,7 @@
 6-10|v2942fedd|uz;uz;108;O‘zingizni tekshiring;D) batareyani tejash;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v565b93f1|uz;uz;109;O‘zingizni tekshiring;E) ekranni yoritish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vabe1a357|uz;uz;110;O‘zingizni tekshiring;To‘g‘ri javob: A. Ma’lum yuk yoki harorat bilan bajariladi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vc5c25abd|uz;uz;111;O‘zingizni tekshiring;5. Datchik va rezistor teng qarshilikli, manba 6 V. Rezistorda?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vc5c25abd|uz;uz;111;O‘zingizni tekshiring;5. Teng qarshilikli datchik va rezistor 6 V li manbaga ketma-ket ulangan. Rezistorda qancha kuchlanish bor?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v585ae5fe|uz;uz;112;O‘zingizni tekshiring;A) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v5f508a60|uz;uz;113;O‘zingizni tekshiring;B) 2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v33ab5eb3|uz;uz;114;O‘zingizni tekshiring;D) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -205,7 +205,7 @@
 6-10|vd33c0be7|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;"Безопасность: не ходите по лестнице, глядя в экран; не высовывайте телефон из окна и с балкона.";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|ve1c7aa33|ru;ru;29;От величины до числа;3. От величины до числа;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vfd79b762|ru;ru;30;От величины до числа;Датчик это устройство, превращающее физическую величину в электрический сигнал. Цепочка всегда похожа:;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vfd79b762|ru;ru;30;От величины до числа;Датчик — это устройство, превращающее физическую величину в электрический сигнал. Цепочка всегда похожа:;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vf4589a1d|ru;ru;31;От величины до числа;Физическая величина: сила, температура, свет, давление.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v45f446e7|ru;ru;32;От величины до числа;Чувствительный элемент: меняется сопротивление, ёмкость или напряжение.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vef23dac3|ru;ru;33;От величины до числа;Цепь: изменение превращается в напряжение.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -215,14 +215,14 @@
 6-10|v00cb18f5|ru;ru;37;От величины до числа;термистор. температура. сопротивление;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|va94337a1|ru;ru;38;От величины до числа;фоторезистор. свет. сопротивление;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v1b733456|ru;ru;39;От величины до числа;тензодатчик. растяжение, сила. сопротивление фольги;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v3ea4cde9|ru;ru;40;От величины до числа;датчик Холла. магнитным полем. напряжение;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v3ea4cde9|ru;ru;40;От величины до числа;датчик Холла. магнитное поле. напряжение;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v1620e49f|ru;ru;41;От величины до числа;акселерометр. ускорение. ёмкость микроскопических пластинок;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v7e272c94|ru;ru;42;Каким бывает хороший датчик?;4. Каким бывает хороший датчик?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vcddc5f05|ru;ru;43;Каким бывает хороший датчик?;Чувствительность. Величина меняется чуть-чуть, а сигнал заметно.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v636d8a11|ru;ru;44;Каким бывает хороший датчик?;Предел измерения. Наименьшее и наибольшее значения. Кухонные весы до 5 кг, грузовые до 60 т.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vfc6688fe|ru;ru;45;Каким бывает хороший датчик?;Повторяемость. На одну и ту же величину один и тот же ответ.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v906dfa18|ru;ru;46;Каким бывает хороший датчик?;Постороннее влияние. Датчик силы не должен чувствовать температуру, но часто чувствует.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vec298eb3|ru;ru;47;Каким бывает хороший датчик?;Градуировка это измерение известных значений и составление таблицы между сигналом и величиной. Датчик без градуировки говорит просто «много» или «мало».;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vec298eb3|ru;ru;47;Каким бывает хороший датчик?;Градуировка — это измерение известных значений и составление таблицы соответствия сигнала и величины. Датчик без градуировки говорит просто «много» или «мало».;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd1a5e2f8|ru;ru;48;3D-лаборатория: датчик силы: от грамма до цифры;5. 3D-лаборатория: датчик силы: от грамма до цифры;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v2c0cab28|ru;ru;49;3D-лаборатория: датчик силы: от грамма до цифры;Собираем цепь из датчика силы и резистора, градуируем известными гирями и находим массу неизвестной коробки.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v9919a6e7|ru;ru;50;3D-лаборатория: датчик силы: от грамма до цифры;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -234,7 +234,7 @@
 6-10|v7093aedd|ru;ru;56;От непрерывного сигнала к ступеням;Серый — настоящий сигнал, синий — значения, сохранённые компьютером.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vbacf213d|ru;ru;57;От непрерывного сигнала к ступеням;У преобразователя на b бит 2ᵇ ступеней: при 3 битах 8, при 10 битах 1024. Чем больше ступеней, тем точнее значение, но если измерять редко, быстрые изменения всё равно потеряются. Акселерометр телефона измеряет сотни раз в секунду, поэтому чувствует шаг.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v68b58f86|ru;ru;58;Делитель напряжения и цифровой код;7. Делитель напряжения и цифровой код;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|veb997634|ru;ru;59;Делитель напряжения и цифровой код;"U равно U 0 числитель: R 0, знаменатель: R 0 плюс R, N равно U делить на U 0, умножить на 1023. U₀ напряжение источника (3,3 В); R сопротивление датчика; R₀ последовательный резистор; U напряжение на резисторе; N 10-битный код.";20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|veb997634|ru;ru;59;Делитель напряжения и цифровой код;"U равно U 0 числитель: R 0, знаменатель: R 0 плюс R, N равно U делить на U 0, умножить на 1023. U₀ — напряжение источника (3,3 В); R — сопротивление датчика; R₀ — последовательный резистор; U — напряжение на резисторе; N — 10-битный код.";21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vf4f3aef3|ru;ru;60;Делитель напряжения и цифровой код;Первая формула следует из последовательного соединения: ток одинаков, напряжение делится по сопротивлениям.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v437e98f1|ru;ru;61;Делитель напряжения и цифровой код;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v1a36892d|ru;ru;62;Делитель напряжения и цифровой код;Термистор в теплице имеет 12 кОм при 20 °C и 6 кОм при 35 °C. R₀ = 6 кОм, U₀ = 3,3 В. При каком коде включать вентилятор, если граница 35 °C?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -245,15 +245,15 @@
 6-10|vc7a76c1b|ru;ru;67;Верны ли эти утверждения?;1. «Датчик прямо измеряет граммы».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vcd13405e|ru;ru;68;Верны ли эти утверждения?;Он меняет сопротивление или ёмкость. Граммы программа находит по градуировочной таблице. Проверьте снова: что означает код «682» без таблицы?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v1c1fde45|ru;ru;69;Верны ли эти утверждения?;2. «Если на экране много цифр после запятой, прибор точный».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v0cceb58b|ru;ru;70;Верны ли эти утверждения?;Число цифр и точность это разные вещи. Если датчик ошибается от нагрева, экран всё равно покажет красивое число. Проверьте снова: вспомните результат нагретого датчика при 400 г.;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v0cceb58b|ru;ru;70;Верны ли эти утверждения?;Число цифр и точность — это разные вещи. Если датчик ошибается от нагрева, экран всё равно покажет красивое число. Проверьте снова: вспомните результат нагретого датчика при 400 г.;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vb81bee21|ru;ru;71;Верны ли эти утверждения?;3. «Если груз вдвое больше, то и сигнал вдвое больше».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v62ea2319|ru;ru;72;Верны ли эти утверждения?;У многих датчиков зависимость это кривая. Поэтому градуируют в нескольких точках. Проверьте снова: сравните напряжения при 200 и 400 г.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v62ea2319|ru;ru;72;Верны ли эти утверждения?;У многих датчиков зависимость — это кривая. Поэтому градуируют в нескольких точках. Проверьте снова: сравните напряжения при 200 и 400 г.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v873473ba|ru;ru;73;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v6fb1ec8a|ru;ru;74;Вокруг нас и в технике;Телефон. Акселерометр поворачивает экран, датчик света подбирает яркость, барометр чувствует этаж.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v6fa60957|ru;ru;75;Вокруг нас и в технике;Сиденье автомобиля. Датчик силы узнаёт, что есть пассажир, и включает сигнал ремня.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v42468bda|ru;ru;76;Вокруг нас и в технике;Теплица. Датчик влажности включает насос, когда почва высохла.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v4edf8892|ru;ru;77;Вокруг нас и в технике;Нужно не только давление, но и направление;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|ve192c64b|ru;ru;78;Вокруг нас и в технике;Когда робот держит стакан, есть две силы: сжатие и соскальзывание стакана вниз. Обычный датчик чувствует только первую, и робот роняет стакан, не заметив скольжения. В кембриджской коже пирамидка наклоняется вбок, и четыре электрода дают четыре разных сигнала. Сравнив их, можно заметить скольжение в самом начале. Нынешняя пирамидка в 200 микрометров пока не достигает плотности чувствительных точек человеческого пальца, а ощущение температуры и влажности это план на будущее.;42;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|ve192c64b|ru;ru;78;Вокруг нас и в технике;Когда робот держит стакан, на палец действуют две силы: сила давления перпендикулярно поверхности и направленная вниз вдоль поверхности сила трения, вызванная весом стакана. Обычный датчик чувствует только первую, и робот роняет стакан, не заметив скольжения. В кембриджской коже пирамидка наклоняется вбок, и четыре электрода дают четыре разных сигнала. Сравнив их, можно заметить скольжение в самом начале. Нынешняя пирамидка в 200 микрометров пока не достигает плотности чувствительных точек человеческого пальца, а ощущение температуры и влажности это план на будущее.;50;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v582767d1|ru;ru;79;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v3f8c571e|ru;ru;80;Вокруг нас и в технике;Биология. Какие клетки нашей кожи чувствуют давление, тепло и боль? Как передаётся сигнал?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v5658e0b8|ru;ru;81;Вокруг нас и в технике;Информатика. Сколько ступеней у преобразователей на 8, 10 и 12 бит?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -286,7 +286,7 @@
 6-10|v2942fedd|ru;ru;108;Проверьте себя;D) сберечь батарею;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v565b93f1|ru;ru;109;Проверьте себя;E) осветить экран;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vabe1a357|ru;ru;110;Проверьте себя;Верный ответ: A. Её делают с известным грузом или температурой.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vc5c25abd|ru;ru;111;Проверьте себя;5. Сопротивления датчика и резистора равны, источник 6 В. На резисторе?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vc5c25abd|ru;ru;111;Проверьте себя;5. Датчик и резистор с равными сопротивлениями соединены последовательно и подключены к источнику 6 В. Какое напряжение на резисторе?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v585ae5fe|ru;ru;112;Проверьте себя;A) 6 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v5f508a60|ru;ru;113;Проверьте себя;B) 2 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v33ab5eb3|ru;ru;114;Проверьте себя;D) 3 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -346,7 +346,7 @@
 6-10|vd973e6df|ru;ru;168;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v772a110c|ru;ru;169;Итог;Упражнение 6.10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd8d72f25|ru;ru;170;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|va47a0627|ru;ru;171;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|va47a0627|ru;ru;171;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v748d9131|ru;ru;172;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v182c8573|ru;ru;173;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd5a15e4b|ru;ru;174;Источники;Кембриджский университет: искусственная кожа с графеном, 5 марта 2026 года, Nature Materials, DOI 10.1038/s41563-026-02508-7 (числа из сообщения).;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -392,7 +392,7 @@
 6-10|v00cb18f5|en;en;37;From a quantity to a number;thermistor. temperature. resistance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|va94337a1|en;en;38;From a quantity to a number;photoresistor. light. resistance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v1b733456|en;en;39;From a quantity to a number;strain gauge. stretching, force. resistance of a foil;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v3ea4cde9|en;en;40;From a quantity to a number;Hall sensor. the magnetic field. voltage;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v3ea4cde9|en;en;40;From a quantity to a number;Hall sensor. magnetic field. voltage;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v1620e49f|en;en;41;From a quantity to a number;the accelerometer. acceleration. capacitance of microscopic plates;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v7e272c94|en;en;42;What makes a good sensor?;4. What makes a good sensor?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vcddc5f05|en;en;43;What makes a good sensor?;Sensitivity. Even a small change in the quantity changes the signal noticeably.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -406,10 +406,10 @@
 6-10|v41cf33ae|en;en;51;3D laboratory: a force sensor: from gram to digit;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v9aee3f4a|en;en;52;3D laboratory: a force sensor: from gram to digit;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v8fcdb2be|en;en;53;3D laboratory: a force sensor: from gram to digit;In a real laboratory. You need a force-sensing resistor (FSR), a 10 kΩ resistor, a 3.3 V school board and weights. An action allowed in a virtual experiment is not necessarily safe in reality.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v3d5ae5ef|en;en;54;From a smooth signal to steps;6. From a smooth signal to steps;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vefaa8e6e|en;en;55;From a smooth signal to steps;A computer divides the signal into steps. The number of steps depends on the bits, and the time gap on the number of measurements.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v7093aedd|en;en;56;From a smooth signal to steps;Grey is the real signal, blue is the values stored by the computer.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vbacf213d|en;en;57;From a smooth signal to steps;A converter with b bits has 2ᵇ steps: 8 with 3 bits, 1024 with 10 bits. More steps give a more exact value, but if there are few measurements a second, fast changes are still lost. A phone's accelerometer measures hundreds of times a second, so it feels a step.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v3d5ae5ef|en;en;54;From a continuous signal to steps;6. From a continuous signal to steps;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vefaa8e6e|en;en;55;From a continuous signal to steps;A computer divides the signal into steps. The number of steps depends on the bits, and the time gap on the number of measurements.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v7093aedd|en;en;56;From a continuous signal to steps;Grey is the real signal, blue is the values stored by the computer.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vbacf213d|en;en;57;From a continuous signal to steps;A converter with b bits has 2ᵇ steps: 8 with 3 bits, 1024 with 10 bits. More steps give a more exact value, but if there are few measurements a second, fast changes are still lost. A phone's accelerometer measures hundreds of times a second, so it feels a step.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v68b58f86|en;en;58;Voltage divider and digital code;7. Voltage divider and digital code;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|veb997634|en;en;59;Voltage divider and digital code;"U equals U 0 numerator: R 0, denominator: R 0 plus R, N equals U over U 0, times 1023. U₀ is the supply voltage (3.3 V); R is the sensor's resistance; R₀ is the series resistor; U is the voltage across the resistor; N is the 10-bit code.";21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vf4f3aef3|en;en;60;Voltage divider and digital code;The first formula follows from the series connection: the current is the same and the voltage is shared according to the resistances.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -421,8 +421,8 @@
 6-10|v8ea3b4af|en;en;66;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vc7a76c1b|en;en;67;Are these ideas right?;1. “A sensor measures grams directly”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vcd13405e|en;en;68;Are these ideas right?;It changes a resistance or capacitance. The program finds the grams from the calibration table. Check again: what does the code “682” mean without the table?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v1c1fde45|en;en;69;Are these ideas right?;2. “Many decimal places on the screen mean a precise device”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v0cceb58b|en;en;70;Are these ideas right?;The number of digits and precision are different things. If the sensor errs because it is warm, the screen still shows a neat number. Check again: recall the warm sensor's result at 400 g.;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v1c1fde45|en;en;69;Are these ideas right?;2. “Many decimal places on the screen mean an accurate device”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v0cceb58b|en;en;70;Are these ideas right?;The number of digits and accuracy are different things. If the sensor errs because it is warm, the screen still shows a neat number. Check again: recall the warm sensor's result at 400 g.;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vb81bee21|en;en;71;Are these ideas right?;3. “Twice the load gives twice the signal”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v62ea2319|en;en;72;Are these ideas right?;For many sensors the relation is a curve. That is why they are calibrated at several points. Check again: compare the voltages at 200 and 400 g.;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v873473ba|en;en;73;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -430,10 +430,10 @@
 6-10|v6fa60957|en;en;75;Around us and in technology;A car seat. A force sensor knows there is a passenger and turns on the seat-belt signal.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v42468bda|en;en;76;Around us and in technology;A greenhouse. A moisture sensor starts the pump when the soil is dry.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v4edf8892|en;en;77;Around us and in technology;Direction is needed, not only pressure;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|ve192c64b|en;en;78;Around us and in technology;When a robot holds a glass there are two forces: the squeeze and the glass slipping down. An ordinary sensor feels only the first, so the robot does not notice the slip and drops the glass. In the Cambridge skin a pyramid leans sideways and the four electrodes give four different signals. Comparing them shows the slip at its very start. Today's 200 micrometre pyramid does not yet match the density of sensitive points in a human finger, and feeling temperature and moisture is a plan for the future.;44;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|ve192c64b|en;en;78;Around us and in technology;When a robot holds a glass, two forces act on the finger: the squeeze perpendicular to the surface and friction directed down along the surface, caused by the weight of the glass. An ordinary sensor feels only the first, so the robot does not notice the slip and drops the glass. In the Cambridge skin a pyramid leans sideways and the four electrodes give four different signals. Comparing them shows the slip at its very start. Today's 200 micrometre pyramid does not yet match the density of sensitive points in a human finger, and feeling temperature and moisture is a plan for the future.;52;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v582767d1|en;en;79;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v3f8c571e|en;en;80;Around us and in technology;Biology. Which cells in our skin feel pressure, heat and pain? How is the signal passed on?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v5658e0b8|en;en;81;Around us and in technology;Computing. How many steps have 8, 10 and 12-bit converters?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v5658e0b8|en;en;81;Around us and in technology;Computing. How many steps do 8-, 10- and 12-bit converters have?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd8b62681|en;en;82;Around us and in technology;A question of responsibility. A smart watch tracks the heartbeat and sleep. Should this data be given to an insurance company? Who should decide?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v9b7f7e45|en;en;83;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v91a02326|en;en;84;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -463,7 +463,7 @@
 6-10|v2942fedd|en;en;108;Check yourself;D) to save the battery;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v565b93f1|en;en;109;Check yourself;E) to light the screen;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vabe1a357|en;en;110;Check yourself;Correct answer: A. It is done with a known load or temperature.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|vc5c25abd|en;en;111;Check yourself;5. The sensor and resistor are equal, the supply is 6 V. Across the resistor?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|vc5c25abd|en;en;111;Check yourself;5. A sensor and a resistor of equal resistance are in series with a 6 V supply. What is the voltage across the resistor?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v585ae5fe|en;en;112;Check yourself;A) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v5f508a60|en;en;113;Check yourself;B) 2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v33ab5eb3|en;en;114;Check yourself;D) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -476,11 +476,11 @@
 6-10|v9de1c98d|en;en;121;Check yourself;E) the sound goes there and back;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v4ea73c76|en;en;122;Check yourself;Correct answer: E. The measured time covers two paths.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vde4c262e|en;en;123;Check yourself;7. The screen shows many digits. What does it mean?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v5347887d|en;en;124;Check yourself;A) the device is very precise;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|v7445f0df|en;en;125;Check yourself;B) it does not yet mean precision;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v5347887d|en;en;124;Check yourself;A) the device is very accurate;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|v7445f0df|en;en;125;Check yourself;B) it does not yet mean accuracy;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v44922137|en;en;126;Check yourself;D) the device is new;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v6d109fd0|en;en;127;Check yourself;E) the battery is full;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|ve6cbdab9|en;en;128;Check yourself;Correct answer: B. Precision depends on the sensor and calibration.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|ve6cbdab9|en;en;128;Check yourself;Correct answer: B. Accuracy depends on the sensor and calibration.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd8f1876c|en;en;129;Check yourself;8. Which sensor feels the floor you are on?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vacea4d2b|en;en;130;Check yourself;A) a compass;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v04316e6b|en;en;131;Check yourself;B) the camera;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -523,7 +523,7 @@
 6-10|vd973e6df|en;en;168;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v772a110c|en;en;169;Wrap-up;Exercise 6.10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd8d72f25|en;en;170;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-10|va47a0627|en;en;171;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-10|va47a0627|en;en;171;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v748d9131|en;en;172;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|v182c8573|en;en;173;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-10|vd5a15e4b|en;en;174;Sources;University of Cambridge: graphene artificial skin, 5 March 2026, Nature Materials, DOI 10.1038/s41563-026-02508-7 (numbers from the report).;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

@@ -208,12 +208,12 @@
 6-5|vd4d7599c|ru;ru;35;Порядок сборки катушки;Если намотать половину в одну сторону, а половину в другую, поля погасят друг друга.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v56715dcc|ru;ru;36;Честный опыт;4. Честный опыт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v830dc22e|ru;ru;37;Честный опыт;Факторов три, но меняем за один раз один:;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v04f322f7|ru;ru;38;Честный опыт;Вопрос. Меняем. Ничего не изменится;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v3a366050|ru;ru;39;Честный опыт;Влияние числа витков. Н. I, сердечник, вид скрепки;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v04f322f7|ru;ru;38;Честный опыт;Вопрос. Меняем. Не меняем;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v3a366050|ru;ru;39;Честный опыт;Влияние числа витков. N. I, сердечник, вид скрепки;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vaaa50997|ru;ru;40;Честный опыт;Влияние тока. I. Н, сердечник;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vb6e077d2|ru;ru;41;Честный опыт;Влияние сердечника. сердечник. N, I;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v357bed2d|ru;ru;42;Честный опыт;Больше витков, значит, больше и сопротивление провода, и ток падает! Поэтому каждый раз заново выставляйте ток по амперметру.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|ved6a7475|ru;ru;43;Честный опыт;Считать скрепки это грубый способ: повторите каждое измерение три раза и возьмите среднее.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|ved6a7475|ru;ru;43;Честный опыт;Считать скрепки — это грубый способ: повторите каждое измерение три раза и возьмите среднее.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v52dd4bb7|ru;ru;44;3D-лаборатория: сборка и испытание электромагнита;5. 3D-лаборатория: сборка и испытание электромагнита;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|va20d6bf0|ru;ru;45;3D-лаборатория: сборка и испытание электромагнита;Меняем число витков, ток и сердечник и взвешиваем поднятые скрепки. На 4-й секунде ток выключается: запишите и сколько скрепок осталось.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v9919a6e7|ru;ru;46;3D-лаборатория: сборка и испытание электромагнита;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -225,18 +225,18 @@
 6-5|v9f0299d1|ru;ru;52;Почему сила не растёт бесконечно?;Поднятая масса, учебная модель. У настоящей катушки числа другие, а форма кривой похожа.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|ve68cf407|ru;ru;53;Почему сила не растёт бесконечно?;Сначала кривая быстро растёт: чем сильнее катушка, тем сильнее намагничивается и сама скрепка. Затем рост замедляется, потому что почти все домены в железе уже выстроились. Это насыщение. После него увеличение тока греет провод, а магнит усиливает мало. Это одна из причин, почему в рекордных магнитах нет железного сердечника.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vdbb118b4|ru;ru;54;Расчёт и таблица;7. Расчёт и таблица;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|vf64aad7b|ru;ru;55;Расчёт и таблица;"x равно N умножить на I, n равно m делить на m 1. x ампер-витки; n число скрепок; m поднятая масса; m₁ масса одной скрепки (в лаборатории 0,5 г).";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|vf64aad7b|ru;ru;55;Расчёт и таблица;"x равно N умножить на I, n равно m делить на m 1. x — ампер-витки; n — число скрепок; m — поднятая масса; m₁ — масса одной скрепки (в лаборатории 0,5 г).";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v437e98f1|ru;ru;56;Расчёт и таблица;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v71186f66|ru;ru;57;Расчёт и таблица;Катушка на 120 витков в трёх опытах подняла 9, 11 и 10 скрепок. Ток 1,5 А. Найдите N · I и среднюю массу (m₁ = 0,5 г).;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v2171aedb|ru;ru;58;Расчёт и таблица;N · I: 120 · 1,5 = 180 А·витков.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v487e77b8|ru;ru;59;Расчёт и таблица;Среднее: (9 + 11 + 10) / 3 = 10 штук, масса 5,0 г.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v3ac294bc|ru;ru;60;Расчёт и таблица;Разброс: ±1 штука, то есть 10%. Если другая катушка подняла 10,5 штуки, этого мало, чтобы назвать её «сильнее».;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v3ac294bc|ru;ru;60;Расчёт и таблица;Разброс: ±1 штука, то есть 10%. Если другая катушка подняла 10,5 штуки, этого мало, чтобы назвать её «более сильной».;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v8ea3b4af|ru;ru;61;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vc002ee28|ru;ru;62;Верны ли эти утверждения?;1. «Чем больше витков, тем магнит обязательно сильнее».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v95e36f7a|ru;ru;63;Верны ли эти утверждения?;При одной батарейке много витков это длинный провод, большое сопротивление и малый ток. Смотреть нужно на N · I. Проверьте снова: сравните в лаборатории 200 витков, 0,5 А и 100 витков, 1 А.;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v95e36f7a|ru;ru;63;Верны ли эти утверждения?;При одной батарейке много витков — это длинный провод, большое сопротивление и малый ток. Смотреть нужно на N · I. Проверьте снова: сравните в лаборатории 200 витков, 0,5 А и 100 витков, 1 А.;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v90e07000|ru;ru;64;Верны ли эти утверждения?;2. «Чем толще сердечник, тем больше ток».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v66a5704c|ru;ru;65;Верны ли эти утверждения?;Сердечник не включён в цепь и на ток не влияет. Он усиливает поле. Проверьте снова: изменился ли амперметр, когда сердечник убрали?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v93b109d8|ru;ru;66;Верны ли эти утверждения?;3. «Скрепки, оставшиеся после выключения тока, это ошибка измерения».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v66a5704c|ru;ru;65;Верны ли эти утверждения?;Сердечник не включён в цепь и на ток не влияет. Он усиливает поле. Проверьте снова: изменились ли показания амперметра, когда сердечник убрали?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v93b109d8|ru;ru;66;Верны ли эти утверждения?;3. «Скрепки, оставшиеся после выключения тока, — это ошибка измерения».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v8bfad186|ru;ru;67;Верны ли эти утверждения?;Стальной сердечник мог стать постоянным магнитом. Это результат, а не ошибка. Проверьте снова: сравните последний столбец для железа и стали.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v873473ba|ru;ru;68;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vcd4184ec|ru;ru;69;Вокруг нас и в технике;Металлургический завод. Магнитный кран поднимает металлолом и сбрасывает его при выключении тока.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -246,7 +246,7 @@
 6-5|vd0b4ea24|ru;ru;73;Вокруг нас и в технике;В катушке MagLab через каждый квадратный миллиметр идёт огромный ток. Магнитное поле выталкивает ленту с током наружу, и катушка может разорвать сама себя. В местах соединений есть медь, она греется: инженеры уменьшили это сопротивление в пять раз. А отсутствие изоляции служит защитой: если одно место перегреется, ток перейдёт в соседний виток. У вашего гвоздя те же два врага, нагрев и сила, только намного меньше.;37;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v582767d1|ru;ru;74;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vae01c2c5|ru;ru;75;Вокруг нас и в технике;Технология. Зачем может понадобиться собирать сердечник из тонких пластин?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|ve98316e3|ru;ru;76;Вокруг нас и в технике;Математика. По трём повторным измерениям найдите среднее и наибольшее отклонение.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|ve98316e3|ru;ru;76;Вокруг нас и в технике;Математика. По трём повторным измерениям найдите среднее значение и наибольшее отклонение.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v5c6f7984|ru;ru;77;Вокруг нас и в технике;Вопрос об ответственности. В вашей группе одно измерение «не легло на график». Вы его сотрёте, измерите снова или оставите с пояснением? Почему?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v9b7f7e45|ru;ru;78;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v91a02326|ru;ru;79;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -300,7 +300,7 @@
 6-5|v26d59708|ru;ru;127;Проверьте себя;D) да, вечером;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v0f855717|ru;ru;128;Проверьте себя;E) только мокрыми руками;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v3e186b21|ru;ru;129;Проверьте себя;Верный ответ: B. Берём только батарейки 1,5–4,5 В.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v5a6e2cca|ru;ru;130;Проверьте себя;9. Как включают амперметр к катушке?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v5a6e2cca|ru;ru;130;Проверьте себя;9. Как подключают амперметр к катушке?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v44ec586a|ru;ru;131;Проверьте себя;A) последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v4dc031e2|ru;ru;132;Проверьте себя;B) параллельно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v49e711d1|ru;ru;133;Проверьте себя;D) не включают;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -329,14 +329,14 @@
 6-5|vb0fca801|ru;ru;156;Карта знаний;Интерес. Рекордная катушка;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v34704004|ru;ru;157;Карта знаний;Устройство. Магнитный кран;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v922c97a1|ru;ru;158;Карта знаний;Явление. Электромагнит, насыщение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v4df161a4|ru;ru;159;Карта знаний;Mavzu. N · I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v4df161a4|ru;ru;159;Карта знаний;Тема. N · I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v2594a813|ru;ru;160;Карта знаний;Опыт. Сборка и испытание;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vb201ca69|ru;ru;161;Карта знаний;Профессия. Сварщик, инженер магнитных систем;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vfbd86031|ru;ru;162;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vd3cb06fd|ru;ru;164;Итог;Упражнение 6.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|va5b9908d|ru;ru;169;Источники;MagLab: маленький сверхпроводящий магнит, 11 сентября 2025 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -380,7 +380,7 @@
 6-5|vd4d7599c|en;en;35;How to build the coil;If you wind half one way and half the other, the fields cancel.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v56715dcc|en;en;36;A fair test;4. A fair test;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v830dc22e|en;en;37;A fair test;There are three factors, but one at a time changes:;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v04f322f7|en;en;38;A fair test;Question. We change. Nothing changes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v04f322f7|en;en;38;A fair test;Question. We change. We keep the same;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v3a366050|en;en;39;A fair test;Effect of the number of turns. N. I, core, kind of clip;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vaaa50997|en;en;40;A fair test;Effect of the current. I. N, core;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vb6e077d2|en;en;41;A fair test;Effect of the core. core. N, I;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -407,7 +407,7 @@
 6-5|vc002ee28|en;en;62;Are these ideas right?;1. “More turns always make a stronger magnet”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v95e36f7a|en;en;63;Are these ideas right?;With the same battery many turns mean a long wire, a large resistance and a small current. Look at N · I. Check again: in the lab compare 200 turns, 0.5 A with 100 turns, 1 A.;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v90e07000|en;en;64;Are these ideas right?;2. “A thicker core means a larger current”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v66a5704c|en;en;65;Are these ideas right?;The core is not in the circuit and does not affect the current. It strengthens the field. Check again: did the ammeter change when the core was taken out?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v66a5704c|en;en;65;Are these ideas right?;The core is not in the circuit and does not affect the current. It strengthens the field. Check again: did the ammeter reading change when the core was taken out?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v93b109d8|en;en;66;Are these ideas right?;3. “Clips left after the current goes off are a measurement error”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v8bfad186|en;en;67;Are these ideas right?;A steel core may have become a permanent magnet. That is a result, not an error. Check again: compare the last column for iron and steel.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v873473ba|en;en;68;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -501,14 +501,14 @@
 6-5|vb0fca801|en;en;156;Knowledge map;Interest. The record coil;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v34704004|en;en;157;Knowledge map;Device. Magnetic crane;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v922c97a1|en;en;158;Knowledge map;Phenomenon. Electromagnet, saturation;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|v4df161a4|en;en;159;Knowledge map;Mavzu. N · I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|v4df161a4|en;en;159;Knowledge map;Topic. N · I;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v2594a813|en;en;160;Knowledge map;Experiment. Building and testing;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vb201ca69|en;en;161;Knowledge map;Career. Welder, magnet systems engineer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vfbd86031|en;en;162;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vd3cb06fd|en;en;164;Wrap-up;Exercise 6.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-5|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-5|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-5|va5b9908d|en;en;169;Sources;MagLab: a small superconducting magnet, 11 September 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

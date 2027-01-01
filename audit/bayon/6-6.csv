@@ -2,8 +2,8 @@
 6-6|vc5f48ae5|uz;uz;1;;6.6. Magnit maydonning tokli o‘tkazgichga ta’siri;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v1861962b|uz;uz;2;;Elektromotor, karnay va o‘ta aniq tarozi bitta hodisaga tayanadi: magnit maydon tokli simni itaradi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v36f1fed6|uz;uz;3;Kilogrammni tok bilan tortadigan tarozi;1. Kilogrammni tok bilan tortadigan tarozi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vae0b4768|uz;uz;4;Kilogrammni tok bilan tortadigan tarozi;Kibble tarozisida yukni prujina ham, boshqa tosh ham emas, magnit maydondagi tokli g‘altak ko‘taradi. 2019-yildan beri kilogramm shunday aniq elektr o‘lchovlar orqali aniqlanadi.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vabc41dc7|uz;uz;5;Kilogrammni tok bilan tortadigan tarozi;Bunday tarozilar odatda xonadek katta. 2026-yil 26-yanvarda Xitoyning Sinxua universiteti olimlari stol ustiga sig‘adigan nusxasini tasvirlab berishdi. G‘altagida 7000 o‘ram bor, magniti 0,6 T maydon beradi. Shuning uchun 3,5 milliamper tok 4,9 N kuch hosil qiladi. Bu yarim kilogramm yukning og‘irligi! Qurilma hali to‘liq yig‘ilmagan.;43;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vae0b4768|uz;uz;4;Kilogrammni tok bilan tortadigan tarozi;Kibble tarozisida yukni prujina ham, namunaviy tosh ham emas, magnit maydondagi tokli g‘altak ko‘taradi. 2019-yildan beri kilogramm shunday aniq elektr o‘lchovlar orqali aniqlanadi.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vabc41dc7|uz;uz;5;Kilogrammni tok bilan tortadigan tarozi;Bunday tarozilar odatda xonadek katta. 2026-yil 26-yanvarda Xitoyning Sinxua universiteti olimlari stol ustiga sig‘adigan nusxasini tasvirlab berishdi. G‘altagida 7000 o‘ram bor, magniti 0,6 T maydon beradi. Shuning uchun 3,5 milliamper tok 4,9 N kuch hosil qiladi. Bu yarim kilogramm yukning og‘irligi! 1 kg yuk tortilganda og‘irlikning yarmini (4,9 N) qarshi yuk, yarmini tokli g‘altak ko‘taradi. Qurilma hali to‘liq yig‘ilmagan.;55;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v441b44ce|uz;uz;6;Kilogrammni tok bilan tortadigan tarozi;KBmini loyihasi, arXiv 2601.18054, 26.01.2026: 1400 T·m. Birinchi ustun shu sondan hisoblandi.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v5e687192|uz;uz;7;Kilogrammni tok bilan tortadigan tarozi;Muammoli savol. Motor ichidagi simni hech kim ushlab aylantirmaydi, unga hech narsa tegmaydi. Kuch qayerdan paydo bo‘ladi?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v583c99b4|uz;uz;8;Kilogrammni tok bilan tortadigan tarozi;Dars oxirida siz;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -69,7 +69,7 @@
 6-6|v54406b1a|uz;uz;68;Atrofimizda va texnologiyada;Telefon tebranishi. Kichik magnit g‘altak yonida titraydi.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v67adc8be|uz;uz;69;Atrofimizda va texnologiyada;Strelkali asbob. Tok g‘altakchani buradi, prujina qaytaradi: burchak tokni ko‘rsatadi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v41bc3cef|uz;uz;70;Atrofimizda va texnologiyada;Kibble tarozisi nimani o‘lchaydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|v1f7413af|uz;uz;71;Atrofimizda va texnologiyada;Yuk og‘irligi mg ni g‘altakdagi kuch BIL muvozanatlaydi. Tokni juda aniq o‘lchash mumkin, lekin B va L ni aniq bilish qiyin. Hiyla shundaki, xuddi shu g‘altakni ma’lum tezlikda harakatlantirib, unda paydo bo‘lgan kuchlanish o‘lchanadi: undan BL ko‘paytmasi topiladi. Natijada massa tok, kuchlanish, tezlik va vaqt orqali topiladi, hech qanday namunaviy tosh kerak bo‘lmaydi. KBmini mualliflarining maqsadi — bunday o‘lchovni stol ustiga olib chiqish.;58;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|v1f7413af|uz;uz;71;Atrofimizda va texnologiyada;Yuk og‘irligi mg ni g‘altakdagi kuch BIL muvozanatlaydi. Tokni juda aniq o‘lchash mumkin, lekin B va L ni aniq bilish qiyin. Hiyla shundaki, xuddi shu g‘altakni ma’lum tezlikda harakatlantirib, unda paydo bo‘lgan kuchlanish o‘lchanadi: undan BL ko‘paytmasi topiladi. Natijada massa tok, kuchlanish, tezlik va erkin tushish tezlanishi orqali topiladi: m = UI/(gv). Hech qanday namunaviy tosh kerak bo‘lmaydi. KBmini mualliflarining maqsadi — bunday o‘lchovni stol ustiga olib chiqish.;62;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v582767d1|uz;uz;72;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v86f1074d|uz;uz;73;Atrofimizda va texnologiyada;Musiqa. 440 Hz li nota chalinganda karnay g‘altagi sekundiga necha marta yo‘nalishini almashtiradi?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vfb6f584b|uz;uz;74;Atrofimizda va texnologiyada;Tarix. Namunaviy kilogramm 1889-yildan qayerda saqlangan va undan nega voz kechildi?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -149,7 +149,7 @@
 6-6|v1d0df2b7|uz;uz;148;Loyiha: o‘z karnayingiz;Material: qog‘oz stakan, 0,2 mm li izolyatsiyali sim, magnit, kuchaytirgichli batareyali modul;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v39328538|uz;uz;149;Loyiha: o‘z karnayingiz;Cheklov: telefonga to‘g‘ridan-to‘g‘ri ulanmaydi: qarshiligi kichik g‘altak uni buzishi mumkin;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vc44a2d64|uz;uz;150;Loyiha: o‘z karnayingiz;Mahsulot: ishlaydigan karnay va g‘altak jadvali;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|v0067b830|uz;uz;151;Loyiha: o‘z karnayingiz;Sinash: 50 va 100 o‘ramda tovush balandligini telefon dasturida o‘lchang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|v0067b830|uz;uz;151;Loyiha: o‘z karnayingiz;Sinash: 50 va 100 o‘ramda bir xil ohangning tovush qattiqligini (dB) telefon dasturida o‘lchang;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v91d45900|uz;uz;152;Loyiha: o‘z karnayingiz;Takomillashtirish: magnit va g‘altak orasini kamaytirib ko‘ring;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v00072456|uz;uz;153;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v78d5b9b4|uz;uz;154;Bilimlar xaritasi;Qiziqish. Kibble tarozisi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -174,8 +174,8 @@
 6-6|vc5f48ae5|ru;ru;1;;6.6. Действие магнитного поля на проводник с током;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v1861962b|ru;ru;2;;Электромотор, динамик и сверхточные весы опираются на одно явление: магнитное поле толкает провод с током.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v36f1fed6|ru;ru;3;Весы, взвешивающие килограмм током;1. Весы, взвешивающие килограмм током;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vae0b4768|ru;ru;4;Весы, взвешивающие килограмм током;В весах Киббла груз держит не пружина и не другая гиря, а катушка с током в магнитном поле. С 2019 года килограмм определяют через такие точные электрические измерения.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vabc41dc7|ru;ru;5;Весы, взвешивающие килограмм током;Обычно такие весы размером с комнату. 26 января 2026 года учёные китайского университета Цинхуа описали вариант, который помещается на столе. В катушке 7000 витков, магнит даёт поле 0,6 Тл. Поэтому ток 3,5 миллиампера создаёт силу 4,9 Н. Это вес груза в полкилограмма! Прибор ещё не собран полностью.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vae0b4768|ru;ru;4;Весы, взвешивающие килограмм током;В весах Киббла груз держит не пружина и не образцовая гиря, а катушка с током в магнитном поле. С 2019 года килограмм определяют через такие точные электрические измерения.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vabc41dc7|ru;ru;5;Весы, взвешивающие килограмм током;Обычно такие весы размером с комнату. 26 января 2026 года учёные китайского университета Цинхуа описали вариант, который помещается на столе. В катушке 7000 витков, магнит даёт поле 0,6 Тл. Поэтому ток 3,5 миллиампера создаёт силу 4,9 Н. Это вес груза в полкилограмма! При взвешивании 1 кг половину веса (4,9 Н) держит противовес, а половину — катушка с током. Прибор ещё не собран полностью.;35;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v441b44ce|ru;ru;6;Весы, взвешивающие килограмм током;Проект KBmini, arXiv 2601.18054, 26.01.2026: 1400 Тл·м. Первый столбец вычислен по этому числу.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v5e687192|ru;ru;7;Весы, взвешивающие килограмм током;Проблемный вопрос. Провод внутри мотора никто не держит и не вращает, его ничто не касается. Откуда берётся сила?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v583c99b4|ru;ru;8;Весы, взвешивающие килограмм током;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -223,7 +223,7 @@
 6-6|ve3955894|ru;ru;50;Почему важен угол?;Поле 100 мТл, длина провода 5 см. Сила направлена перпендикулярно плоскости рисунка.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v1fc74610|ru;ru;51;Почему важен угол?;Когда провод лежит вдоль поля, магнит на него не действует: 0°. С ростом угла сила растёт и при 90° становится наибольшей. При 30° она ровно вдвое меньше. В лаборатории угол всегда был 90°, поэтому остались только B, I и L.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v0f4c4d13|ru;ru;52;сила Ампера;7. сила Ампера;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vee3aa033|ru;ru;53;сила Ампера;"F равно B I L. F сила, Н; B магнитное поле, Тл; I ток, А; L длина провода в поле, м. Когда провод перпендикулярен полю. 1 Тл = 1 Н / (1 А · 1 м).";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vee3aa033|ru;ru;53;сила Ампера;"F равно B I L. F — сила, Н; B — магнитное поле, Тл; I — ток, А; L — длина провода в поле, м. Когда провод перпендикулярен полю. 1 Тл = 1 Н / (1 А · 1 м).";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v437e98f1|ru;ru;54;сила Ампера;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vbdde363b|ru;ru;55;сила Ампера;В катушке динамика 5 м провода находятся в поле 0,8 Тл. По ней пошёл ток 0,25 А. Какая сила действует на катушку? Каково ускорение, если масса подвижной части 10 г?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vc436d778|ru;ru;56;сила Ампера;Сила: F = 0,8 · 0,25 · 5 = 1,0 Н.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -241,7 +241,7 @@
 6-6|v54406b1a|ru;ru;68;Вокруг нас и в технике;Вибрация телефона. Маленький магнит дрожит рядом с катушкой.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v67adc8be|ru;ru;69;Вокруг нас и в технике;Стрелочный прибор. Ток поворачивает катушку, пружина возвращает: угол показывает ток.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v41bc3cef|ru;ru;70;Вокруг нас и в технике;Что измеряют весы Киббла?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|v1f7413af|ru;ru;71;Вокруг нас и в технике;Вес груза mg уравновешивает сила BIL в катушке. Ток можно измерить очень точно, а точно узнать B и L трудно. Хитрость в том, что ту же катушку двигают с известной скоростью и измеряют возникшее в ней напряжение: из него находят произведение BL. В итоге массу находят через ток, напряжение, скорость и время, и никакая образцовая гиря не нужна. Цель авторов KBmini в том, чтобы вывести такое измерение на стол.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|v1f7413af|ru;ru;71;Вокруг нас и в технике;Вес груза mg уравновешивает сила BIL в катушке. Ток можно измерить очень точно, а точно узнать B и L трудно. Хитрость в том, что ту же катушку двигают с известной скоростью и измеряют возникшее в ней напряжение: из него находят произведение BL. В итоге массу находят через ток, напряжение, скорость и ускорение свободного падения: m = UI/(gv). Никакая образцовая гиря не нужна. Цель авторов KBmini в том, чтобы такие измерения можно было проводить прямо на столе.;41;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v582767d1|ru;ru;72;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v86f1074d|ru;ru;73;Вокруг нас и в технике;Музыка. Сколько раз в секунду катушка динамика меняет направление, когда звучит нота 440 Гц?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vfb6f584b|ru;ru;74;Вокруг нас и в технике;История. Где с 1889 года хранился эталон килограмма и почему от него отказались?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -304,7 +304,7 @@
 6-6|vf047c23f|ru;ru;131;Проверьте себя;D) 1 Дж/с;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v10d4a725|ru;ru;132;Проверьте себя;E) 1 В/А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v6919b112|ru;ru;133;Проверьте себя;Верный ответ: A. Из B = F/(I·L).;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|va6427ec3|ru;ru;134;Проверьте себя;10. Магнит толкает провод. А провод магнит?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|va6427ec3|ru;ru;134;Проверьте себя;10. Магнит толкает провод. А что делает провод с магнитом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vb1c77707|ru;ru;135;Проверьте себя;A) не толкает;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vfcd6d6a6|ru;ru;136;Проверьте себя;B) толкает с равной силой обратно;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vd111cb89|ru;ru;137;Проверьте себя;D) в 2 раза слабее;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -321,7 +321,7 @@
 6-6|v1d0df2b7|ru;ru;148;Проект: ваш собственный динамик;Материалы: бумажный стакан, изолированный провод 0,2 мм, магнит, модуль усилителя на батарейках;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v39328538|ru;ru;149;Проект: ваш собственный динамик;Ограничения: не подключать прямо к телефону: катушка с малым сопротивлением может его повредить;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vc44a2d64|ru;ru;150;Проект: ваш собственный динамик;Результат: работающий динамик и таблица катушек;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|v0067b830|ru;ru;151;Проект: ваш собственный динамик;Испытание: измерьте громкость при 50 и 100 витках приложением в телефоне;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|v0067b830|ru;ru;151;Проект: ваш собственный динамик;Испытание: измерьте громкость (дБ) одного и того же тона при 50 и 100 витках приложением в телефоне;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v91d45900|ru;ru;152;Проект: ваш собственный динамик;Улучшение: попробуйте уменьшить расстояние между магнитом и катушкой;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v00072456|ru;ru;153;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v78d5b9b4|ru;ru;154;Карта знаний;Интерес. Весы Киббла;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -336,7 +336,7 @@
 6-6|vd8d72f25|ru;ru;163;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v961d7d46|ru;ru;164;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v70756044|ru;ru;165;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v9e3d3a06|ru;ru;169;Источники;KBmini: проект маленьких весов Киббла, arXiv 2601.18054, 26 января 2026 года (полный текст).;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -346,8 +346,8 @@
 6-6|vc5f48ae5|en;en;1;;6.6. The effect of a magnetic field on a current-carrying conductor;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v1861962b|en;en;2;;An electric motor, a loudspeaker and extremely precise scales rest on one thing: a magnetic field pushes a wire that carries a current.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v36f1fed6|en;en;3;Scales that weigh a kilogram with a current;1. Scales that weigh a kilogram with a current;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vae0b4768|en;en;4;Scales that weigh a kilogram with a current;In a Kibble balance the load is held not by a spring or another weight but by a coil with a current in a magnetic field. Since 2019 the kilogram has been defined through such precise electrical measurements.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|vabc41dc7|en;en;5;Scales that weigh a kilogram with a current;Such scales are usually as big as a room. On 26 January 2026 scientists at China's Tsinghua University described a version that fits on a table. Its coil has 7000 turns and the magnet gives a field of 0.6 T. So a current of 3.5 milliamperes makes a force of 4.9 N. That is the weight of half a kilogram! The device has not been fully assembled yet.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vae0b4768|en;en;4;Scales that weigh a kilogram with a current;In a Kibble balance the load is held not by a spring or a standard weight but by a coil with a current in a magnetic field. Since 2019 the kilogram has been defined through such precise electrical measurements.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|vabc41dc7|en;en;5;Scales that weigh a kilogram with a current;Such scales are usually as big as a room. On 26 January 2026 scientists at China's Tsinghua University described a version that fits on a table. Its coil has 7000 turns and the magnet gives a field of 0.6 T. So a current of 3.5 milliamperes makes a force of 4.9 N. That is the weight of half a kilogram! When 1 kg is weighed, half of the weight (4.9 N) is held by a counterweight and half by the coil with the current. The device has not been fully assembled yet.;41;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v441b44ce|en;en;6;Scales that weigh a kilogram with a current;KBmini project, arXiv 2601.18054, 26.01.2026: 1400 T·m. The first column was calculated from this number.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v5e687192|en;en;7;Scales that weigh a kilogram with a current;The big question. Nobody holds or turns the wire inside a motor and nothing touches it. Where does the force come from?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v583c99b4|en;en;8;Scales that weigh a kilogram with a current;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -413,7 +413,7 @@
 6-6|v54406b1a|en;en;68;Around us and in technology;A phone's vibration. A small magnet trembles beside a coil.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v67adc8be|en;en;69;Around us and in technology;A pointer meter. The current turns a small coil and a spring returns it: the angle shows the current.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v41bc3cef|en;en;70;Around us and in technology;What does a Kibble balance measure?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|v1f7413af|en;en;71;Around us and in technology;The load's weight mg is balanced by the force BIL on the coil. The current can be measured very precisely, but B and L are hard to know exactly. The trick is to move the same coil at a known speed and measure the voltage that appears: it gives the product BL. So mass is found from current, voltage, speed and time, and no standard weight is needed. The KBmini authors aim to bring this measurement to a tabletop.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|v1f7413af|en;en;71;Around us and in technology;The load's weight mg is balanced by the force BIL on the coil. The current can be measured very precisely, but B and L are hard to know exactly. The trick is to move the same coil at a known speed and measure the voltage that appears: it gives the product BL. So mass is found from current, voltage, speed and the acceleration of free fall: m = UI/(gv). No standard weight is needed. The KBmini authors aim to bring this measurement to a tabletop.;39;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v582767d1|en;en;72;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v86f1074d|en;en;73;Around us and in technology;Music. How many times a second does a speaker's coil change direction when a 440 Hz note plays?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vfb6f584b|en;en;74;Around us and in technology;History. Where was the standard kilogram kept from 1889 and why was it given up?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -493,7 +493,7 @@
 6-6|v1d0df2b7|en;en;148;Project: your own loudspeaker;Materials: a paper cup, 0.2 mm insulated wire, a magnet, a battery amplifier module;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v39328538|en;en;149;Project: your own loudspeaker;Limits: do not connect directly to a phone: a low-resistance coil may damage it;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|vc44a2d64|en;en;150;Project: your own loudspeaker;Product: a working speaker and a table of coils;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|v0067b830|en;en;151;Project: your own loudspeaker;Testing: measure the loudness with 50 and 100 turns using a phone app;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|v0067b830|en;en;151;Project: your own loudspeaker;Testing: measure the loudness (dB) of the same tone with 50 and 100 turns using a phone app;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v91d45900|en;en;152;Project: your own loudspeaker;Improvement: try a smaller gap between the magnet and the coil;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v00072456|en;en;153;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v78d5b9b4|en;en;154;Knowledge map;Interest. Kibble balance;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -508,7 +508,7 @@
 6-6|vd8d72f25|en;en;163;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v961d7d46|en;en;164;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v70756044|en;en;165;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-6|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-6|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-6|v9e3d3a06|en;en;169;Sources;KBmini: a small Kibble balance project, arXiv 2601.18054, 26 January 2026 (full text).;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

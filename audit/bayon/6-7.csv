@@ -173,7 +173,7 @@
 6-7|ve28573c7|ru;ru;2;;Магнитное поле толкает провод. А чтобы превратить этот толчок в непрерывное вращение, нужна одна умная деталь.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9c80cb6c|ru;ru;3;Мотор массой 12,7 килограмма, 1000 лошадиных сил;1. Мотор массой 12,7 килограмма, 1000 лошадиных сил;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v54db02ec|ru;ru;4;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Британская компания YASA на короткое время получила от электромотора массой 12,7 кг мощность 750 киловатт. Это около тысячи лошадиных сил. На каждый килограмм приходится 59 кВт. Сообщение опубликовано 22 октября 2025 года.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v864fc56a|ru;ru;5;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Важно правильно читать число. 750 кВт это пиковая мощность, её можно держать всего несколько секунд. При долгой работе мотор греется, поэтому длительную мощность компания оценивает в 350–400 кВт, её ещё не измерили.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v864fc56a|ru;ru;5;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Важно правильно читать число. 750 кВт — это пиковая мощность, её можно держать всего несколько секунд. При долгой работе мотор греется, поэтому длительную мощность компания оценивает в 350–400 кВт, её ещё не измерили.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v673e2432|ru;ru;6;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Сообщение YASA, electrive.com, 22.10.2025. Неофициальный рекорд, независимо не проверен.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v1e045e39|ru;ru;7;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Проблемный вопрос. Колесо робота крутится и вперёд, и назад. А мотор один, и внутри него ничего не меняется. Как это делают?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v583c99b4|ru;ru;8;Мотор массой 12,7 килограмма, 1000 лошадиных сил;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -184,7 +184,7 @@
 6-7|v2c820023|ru;ru;13;Мотор массой 12,7 килограмма, 1000 лошадиных сил;1. Если ток в проводе в магнитном поле обратный, что с силой?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vbc4f3b6d|ru;ru;14;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Она тоже становится обратной.;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vac1c5274|ru;ru;15;Мотор массой 12,7 килограмма, 1000 лошадиных сил;2. В двух сторонах рамки ток течёт навстречу. Куда направлены силы?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v2a6e926c|ru;ru;16;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Противоположно: одна вверх, другая вниз. Рамка поворачивается.;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v2a6e926c|ru;ru;16;Мотор массой 12,7 килограмма, 1000 лошадиных сил;В противоположные стороны: одна вверх, другая вниз. Рамка поворачивается.;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9f071c6c|ru;ru;17;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Название. Лёгкий мощный аксиальный мотор;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v5918be8e|ru;ru;18;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Дата сообщения. 22 октября 2025 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vcdf13403|ru;ru;19;Мотор массой 12,7 килограмма, 1000 лошадиных сил;Результат. 12,7 кг, пиковая мощность 750 кВт, 59 кВт/кг;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -218,11 +218,11 @@
 6-7|vc3a1375f|ru;ru;47;За один оборот;Вид спереди. Если график выше нуля, рамка поворачивается против часовой стрелки.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|va68e344c|ru;ru;48;За один оборот;Без коллектора график от 90° до 270° отрицателен: рамку крутит назад. Коллектор переворачивает эту часть, и действие всегда в одну сторону. При 90° и 270° действие равно нулю, эту «мёртвую точку» рамка проходит по инерции.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v4e8c4f9e|ru;ru;49;Мощность и полезная работа;7. Мощность и полезная работа;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v5424021c|ru;ru;50;Мощность и полезная работа;"P равно U I, эта равно P п делить на U I, умножить на 100 %, n с равно n делить на 60. P потребляемая электрическая мощность, Вт; Pf полезная мощность на валу, Вт; η коэффициент полезного действия; n частота вращения, об/мин; nₛ обороты в секунду.";22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v5424021c|ru;ru;50;Мощность и полезная работа;"P равно U I, эта равно P п делить на U I, умножить на 100 %, n с равно n делить на 60. P — потребляемая электрическая мощность, Вт; Pп — полезная мощность на валу, Вт; η — коэффициент полезного действия; n — частота вращения, об/мин; nс — обороты в секунду.";23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v437e98f1|ru;ru;51;Мощность и полезная работа;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v7ef6c8cf|ru;ru;52;Мощность и полезная работа;Мотор робота при 6 В берёт 0,8 А и поднимает груз 0,25 кг со скоростью 1,2 м в секунду. Каков КПД? g = 9,8.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9b622577|ru;ru;53;Мощность и полезная работа;Потребляется: P = 6 · 0,8 = 4,8 Вт.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|vaa515064|ru;ru;54;Мощность и полезная работа;Полезная: Pf = mgv = 0,25 · 9,8 · 1,2 = 2,94 Вт.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|vaa515064|ru;ru;54;Мощность и полезная работа;Полезная: Pп = mgv = 0,25 · 9,8 · 1,2 = 2,94 Вт.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v691d586f|ru;ru;55;Мощность и полезная работа;КПД: 2,94 / 4,8 ≈ 61%. Остальное ушло на нагрев обмотки и трение.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v8ea3b4af|ru;ru;56;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9e5f0276|ru;ru;57;Верны ли эти утверждения?;1. «Мотор вращается, потому что его толкает «поток» электричества».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -245,7 +245,7 @@
 6-7|v91a02326|ru;ru;74;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v5c6aa23e|ru;ru;75;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v5dca71fa|ru;ru;76;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v040031d3|ru;ru;77;Проверьте себя;1. Как электромотор превращает энергию?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v040031d3|ru;ru;77;Проверьте себя;1. Как электромотор преобразует энергию?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v807aea06|ru;ru;78;Проверьте себя;A) механическую в электрическую;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vc588c89e|ru;ru;79;Проверьте себя;B) световую в тепловую;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vb703b71b|ru;ru;80;Проверьте себя;D) тепловую в электрическую;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -301,10 +301,10 @@
 6-7|vf8c91102|ru;ru;130;Проверьте себя;Верный ответ: B. Направление силы зависит от тока.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v09060ddc|ru;ru;131;Проверьте себя;10. Редуктор замедлил мотор в 10 раз. Колесо?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vabdc851b|ru;ru;132;Проверьте себя;A) крутится быстрее;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v6c961484|ru;ru;133;Проверьте себя;B) крутится медленнее, но сильнее;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v6c961484|ru;ru;133;Проверьте себя;B) крутится медленнее, но с большей силой;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vc5daa53f|ru;ru;134;Проверьте себя;D) прекращается;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9a053529|ru;ru;135;Проверьте себя;E) получает больше энергии;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|ve1ab39f7|ru;ru;136;Проверьте себя;Верный ответ: B. Энергия не растёт, меняется лишь её форма.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|ve1ab39f7|ru;ru;136;Проверьте себя;Верный ответ: B. Энергия не растёт, она лишь перераспределяется.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v714a2408|ru;ru;137;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vf26a7f2b|ru;ru;138;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|va1c4e89e|ru;ru;139;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -331,7 +331,7 @@
 6-7|vd8d72f25|ru;ru;160;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v961d7d46|ru;ru;161;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v70756044|ru;ru;162;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|va47a0627|ru;ru;163;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|va47a0627|ru;ru;163;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v748d9131|ru;ru;164;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v182c8573|ru;ru;165;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v3af9626e|ru;ru;166;Источники;electrive: мотор YASA, 22 октября 2025 года.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -343,7 +343,7 @@
 6-7|ve28573c7|en;en;2;;A magnetic field pushes a wire. But one clever part is needed to turn this push into steady rotation.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9c80cb6c|en;en;3;A 12.7 kilogram motor with 1000 horsepower;1. A 12.7 kilogram motor with 1000 horsepower;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v54db02ec|en;en;4;A 12.7 kilogram motor with 1000 horsepower;The British company YASA briefly got 750 kilowatts from an electric motor with a mass of 12.7 kg. That is about a thousand horsepower, or 59 kW for every kilogram. The report was published on 22 October 2025.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v864fc56a|en;en;5;A 12.7 kilogram motor with 1000 horsepower;"It is important to read the number correctly. 750 kW is the peak power, which can be held for only a few seconds. In long running the motor heats up, so the company estimates the continuous power at 350–400 kW; it has not been measured yet.";21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v864fc56a|en;en;5;A 12.7 kilogram motor with 1000 horsepower;"It is important to read the number correctly. 750 kW is the peak power, which can be held for only a few seconds. During long use the motor heats up, so the company estimates the continuous power at 350–400 kW; it has not been measured yet.";21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v673e2432|en;en;6;A 12.7 kilogram motor with 1000 horsepower;YASA report, electrive.com, 22.10.2025. An unofficial record, not independently checked.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v1e045e39|en;en;7;A 12.7 kilogram motor with 1000 horsepower;The big question. A robot's wheel turns both forwards and backwards. But there is one motor and nothing changes inside it. How is this done?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v583c99b4|en;en;8;A 12.7 kilogram motor with 1000 horsepower;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -358,7 +358,7 @@
 6-7|v9f071c6c|en;en;17;A 12.7 kilogram motor with 1000 horsepower;Name. A light, powerful axial motor;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v5918be8e|en;en;18;A 12.7 kilogram motor with 1000 horsepower;Date announced. 22 October 2025;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vcdf13403|en;en;19;A 12.7 kilogram motor with 1000 horsepower;Result. 12.7 kg, peak power 750 kW, 59 kW/kg;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|vb1b19b5f|en;en;20;A 12.7 kilogram motor with 1000 horsepower;"Conditions. a test bench; the peak power is short-lived. The report does not give how long";8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|vb1b19b5f|en;en;20;A 12.7 kilogram motor with 1000 horsepower;"Conditions. a test bench; the peak power is short-lived. The report does not say how long it lasted";9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v2ae7296c|en;en;21;A 12.7 kilogram motor with 1000 horsepower;Status. a prototype, an “unofficial record”;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v10304502|en;en;22;A 12.7 kilogram motor with 1000 horsepower;"Source of the claim. the YASA company; no independent confirmation";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|ve911caa9|en;en;23;A 12.7 kilogram motor with 1000 horsepower;Source. electrive.com;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -388,11 +388,11 @@
 6-7|vc3a1375f|en;en;47;During one turn;Front view. Where the graph is above zero the loop turns anticlockwise.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|va68e344c|en;en;48;During one turn;"Without the commutator the graph is negative from 90° to 270°: the loop is turned back. The commutator flips this part and the effect is always one way. At 90° and 270° the effect is zero; the loop passes this “dead point” by inertia.";21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v4e8c4f9e|en;en;49;Power and useful work;7. Power and useful work;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v5424021c|en;en;50;Power and useful work;"P equals U I, eta equals P u over U I, times 100 %, n s equals n over 60. P is the electric power taken in, W; Pf is the useful power at the shaft, W; η is the efficiency; n is the rotation rate, rpm; nₛ is the turns per second.";20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v5424021c|en;en;50;Power and useful work;"P equals U I, eta equals P u over U I, times 100 %, n s equals n over 60. P is the electric power taken in, W; Pu is the useful power at the shaft, W; η is the efficiency; n is the rotation rate, rpm; ns is the turns per second.";20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v437e98f1|en;en;51;Power and useful work;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v7ef6c8cf|en;en;52;Power and useful work;A robot's motor takes 0.8 A at 6 V and lifts a 0.25 kg load at 1.2 m a second. What is its efficiency? g = 9.8.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9b622577|en;en;53;Power and useful work;Taken in: P = 6 · 0.8 = 4.8 W.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|vaa515064|en;en;54;Power and useful work;Useful: Pf = mgv = 0.25 · 9.8 · 1.2 = 2.94 W.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|vaa515064|en;en;54;Power and useful work;Useful: Pu = mgv = 0.25 · 9.8 · 1.2 = 2.94 W.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v691d586f|en;en;55;Power and useful work;Efficiency: 2.94 / 4.8 ≈ 61%. The rest went into heating the winding and friction.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v8ea3b4af|en;en;56;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9e5f0276|en;en;57;Are these ideas right?;1. “A motor turns because the “flow” of electricity pushes it”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -415,7 +415,7 @@
 6-7|v91a02326|en;en;74;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v5c6aa23e|en;en;75;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v5dca71fa|en;en;76;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|v040031d3|en;en;77;Check yourself;1. How does an electric motor change energy?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|v040031d3|en;en;77;Check yourself;1. How does an electric motor convert energy?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v807aea06|en;en;78;Check yourself;A) motion into electrical;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vc588c89e|en;en;79;Check yourself;B) light into heat;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vb703b71b|en;en;80;Check yourself;D) heat into electrical;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -474,7 +474,7 @@
 6-7|v6c961484|en;en;133;Check yourself;B) turns slower but with more force;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vc5daa53f|en;en;134;Check yourself;D) stops;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v9a053529|en;en;135;Check yourself;E) gets more energy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|ve1ab39f7|en;en;136;Check yourself;Correct answer: B. The energy does not grow.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|ve1ab39f7|en;en;136;Check yourself;Correct answer: B. The energy does not grow, it is only redistributed.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v714a2408|en;en;137;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|vf26a7f2b|en;en;138;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|va1c4e89e|en;en;139;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -501,7 +501,7 @@
 6-7|vd8d72f25|en;en;160;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v961d7d46|en;en;161;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v70756044|en;en;162;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-7|va47a0627|en;en;163;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-7|va47a0627|en;en;163;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v748d9131|en;en;164;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v182c8573|en;en;165;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-7|v3af9626e|en;en;166;Sources;electrive: the YASA motor, 22 October 2025.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

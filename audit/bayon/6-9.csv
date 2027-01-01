@@ -36,7 +36,7 @@
 6-9|v63985e5e|uz;uz;35;Ikki xil tok;Zaryadlovchingiz yozuvini o‘qing: «INPUT 100–240 V ~ 50/60 Hz, OUTPUT 5 V ⎓».;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vdf9d771a|uz;uz;36;Davr, chastota va «220 volt»;4. Davr, chastota va «220 volt»;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vb9694560|uz;uz;37;Davr, chastota va «220 volt»;Davr T — bitta to‘liq tebranish vaqti. Chastota f = 1/T — bir sekunddagi tebranishlar, birligi gers (Hz). O‘zbekistonda f = 50 Hz, T = 20 ms. Har davrda yo‘nalish ikki marta almashadi, ya’ni sekundiga 100 marta.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|v1e061c26|uz;uz;38;Davr, chastota va «220 volt»;Rozetkada kuchlanish nol va 311 volt orasida o‘zgaradi. Unda nega «220 V» deyiladi? Bu — ta’sir qiluvchi (effektiv) qiymat: 220 V li o‘zgarmas kuchlanish choynakni qanday qizdirsa, bu tok ham shunday qizdiradi. Multimetr ham shu qiymatni ko‘rsatadi.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|v1e061c26|uz;uz;38;Davr, chastota va «220 volt»;Rozetkada kuchlanish −311 volt va +311 volt orasida o‘zgaradi. Unda nega «220 V» deyiladi? Bu — ta’sir qiluvchi (effektiv) qiymat: 220 V li o‘zgarmas kuchlanish choynakni qanday qizdirsa, bu tok ham shunday qizdiradi. Multimetr ham shu qiymatni ko‘rsatadi.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vd00a1486|uz;uz;39;3D laboratoriya: ossilloskopda o‘zgarmas va o‘zgaruvchan tok;5. 3D laboratoriya: ossilloskopda o‘zgarmas va o‘zgaruvchan tok;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vcb6337ca|uz;uz;40;3D laboratoriya: ossilloskopda o‘zgarmas va o‘zgaruvchan tok;Ossilloskop kuchlanishning vaqtga bog‘liqligini chizadi. Batareya va past kuchlanishli o‘zgaruvchan manbani solishtiramiz.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v9919a6e7|uz;uz;41;3D laboratoriya: ossilloskopda o‘zgarmas va o‘zgaruvchan tok;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -112,7 +112,7 @@
 6-9|v1cf55fcc|uz;uz;111;O‘zingizni tekshiring;D) tokni saqlaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v78767996|uz;uz;112;O‘zingizni tekshiring;E) chastotani oshiradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v98ac00ff|uz;uz;113;O‘zingizni tekshiring;To‘g‘ri javob: A. Quvvat ortmaydi.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|ve1126c30|uz;uz;114;O‘zingizni tekshiring;7. O‘ramlar 100 va 300. Kuchlanish-chi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|ve1126c30|uz;uz;114;O‘zingizni tekshiring;7. Birlamchi o‘ram 100 ta, ikkilamchisi 300 ta. Chiqishdagi kuchlanish-chi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v251ecf04|uz;uz;115;O‘zingizni tekshiring;A) 3 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vccf7461c|uz;uz;116;O‘zingizni tekshiring;B) 3 marta oshadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v4197631d|uz;uz;117;O‘zingizni tekshiring;D) o‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -187,7 +187,7 @@
 6-9|v6bd0bfda|ru;ru;18;Линия постоянного тока длиной тысячу километров;Дата. 30 июня 2026 года, введена в работу;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vfda00ee5|ru;ru;19;Линия постоянного тока длиной тысячу километров;"Результат. ±800 кВ, 1055 км, 8 ГВт; план передачи больше 36 миллиардов кВт·ч в год";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v6f819368|ru;ru;20;Линия постоянного тока длиной тысячу километров;Условия. между провинциями Шэньси и Аньхой, на обоих концах преобразовательные станции;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|vb4165e59|ru;ru;21;Линия постоянного тока длиной тысячу километров;"Статус. работающая установка; годовое число это проектное значение";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|vb4165e59|ru;ru;21;Линия постоянного тока длиной тысячу километров;"Статус. работающая установка; годовое число — это проектное значение";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v52acb785|ru;ru;22;Линия постоянного тока длиной тысячу километров;Кто сообщил. Государственная электросетевая корпорация Китая, через CGTN;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vc89e1384|ru;ru;23;Линия постоянного тока длиной тысячу километров;Источник. CGTN, 30.06.2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vc4ed0a3f|ru;ru;24;Линия постоянного тока длиной тысячу километров;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -204,7 +204,7 @@
 6-9|v63985e5e|ru;ru;35;Два вида тока;Прочитайте надпись на своём зарядном устройстве: «INPUT 100–240 V ~ 50/60 Hz, OUTPUT 5 V ⎓».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vdf9d771a|ru;ru;36;Период, частота и «220 вольт»;4. Период, частота и «220 вольт»;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vb9694560|ru;ru;37;Период, частота и «220 вольт»;Период T это время одного полного колебания. Частота f = 1/T это число колебаний за секунду, единица герц (Гц). В Узбекистане f = 50 Гц, T = 20 мс. За каждый период направление меняется два раза, то есть 100 раз в секунду.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|v1e061c26|ru;ru;38;Период, частота и «220 вольт»;В розетке напряжение меняется между нулём и 311 вольтами. Почему же говорят «220 В»? Это действующее (эффективное) значение: такой ток греет чайник так же, как постоянное напряжение 220 В. Мультиметр тоже показывает это значение.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|v1e061c26|ru;ru;38;Период, частота и «220 вольт»;В розетке напряжение меняется от −311 до +311 вольт. Почему же говорят «220 В»? Это действующее (эффективное) значение: такой ток греет чайник так же, как постоянное напряжение 220 В. Мультиметр тоже показывает это значение.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vd00a1486|ru;ru;39;3D-лаборатория: постоянный и переменный ток на осциллографе;5. 3D-лаборатория: постоянный и переменный ток на осциллографе;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vcb6337ca|ru;ru;40;3D-лаборатория: постоянный и переменный ток на осциллографе;Осциллограф рисует зависимость напряжения от времени. Сравниваем батарею и переменный источник низкого напряжения.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v9919a6e7|ru;ru;41;3D-лаборатория: постоянный и переменный ток на осциллографе;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -216,7 +216,7 @@
 6-9|v1f57921f|ru;ru;47;Внутри зарядного устройства;0 — переменный вход, 1 — после диодов, 2 — после конденсатора. Небольшое падение на диодах не показано.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v4a48fe20|ru;ru;48;Внутри зарядного устройства;Диод пропускает ток в одну сторону. «Мостик» из четырёх диодов переворачивает отрицательную полуволну. А конденсатор похож на маленький бак с водой: на пике наполняется, на спаде отдаёт. Настоящее зарядное устройство ещё понижает напряжение и следит за ним.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v441e02d2|ru;ru;49;Период, частота, наибольшее напряжение;7. Период, частота, наибольшее напряжение;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|vf813dcda|ru;ru;50;Период, частота, наибольшее напряжение;"f равно 1 делить на T, U m равно квадратный корень из 2, U примерно равно 1,41 U. f частота, Гц; T период, с; Uₘ наибольшее напряжение; U действующее напряжение, В. Вторая формула для синусоиды.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|vf813dcda|ru;ru;50;Период, частота, наибольшее напряжение;"f равно 1 делить на T, U m равно квадратный корень из 2, U примерно равно 1,41 U. f — частота, Гц; T — период, с; Uₘ — наибольшее напряжение; U — действующее напряжение, В. Вторая формула для синусоиды.";18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vca862d62|ru;ru;51;Период, частота, наибольшее напряжение;Формулы P = UI и Q = I²Rt для нагревателя работают с действующими значениями так же, как раньше.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v437e98f1|ru;ru;52;Период, частота, наибольшее напряжение;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v29d6c380|ru;ru;53;Период, частота, наибольшее напряжение;На осциллографе одна волна занимает 5 клеток, каждая клетка 5 мс. Высшая точка 17 В. Найдите частоту и показание мультиметра.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -280,7 +280,7 @@
 6-9|v1cf55fcc|ru;ru;111;Проверьте себя;D) хранит ток;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v78767996|ru;ru;112;Проверьте себя;E) повышает частоту;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v98ac00ff|ru;ru;113;Проверьте себя;Верный ответ: A. Мощность не растёт.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|ve1126c30|ru;ru;114;Проверьте себя;7. Витков 100 и 300. А напряжение?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|ve1126c30|ru;ru;114;Проверьте себя;7. В первичной обмотке 100 витков, во вторичной 300. А напряжение на выходе?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v251ecf04|ru;ru;115;Проверьте себя;A) уменьшится в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vccf7461c|ru;ru;116;Проверьте себя;B) вырастет в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v4197631d|ru;ru;117;Проверьте себя;D) не меняется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -328,7 +328,7 @@
 6-9|vd973e6df|ru;ru;159;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v60ca49c4|ru;ru;160;Итог;Упражнение 6.9;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vd8d72f25|ru;ru;161;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|va47a0627|ru;ru;162;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|va47a0627|ru;ru;162;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v748d9131|ru;ru;163;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v182c8573|ru;ru;164;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v2ff4d0c9|ru;ru;165;Источники;CGTN: линия Шэньси–Аньхой, 30 июня 2026 года.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -368,11 +368,11 @@
 6-9|v80276dc7|en;en;31;Two kinds of current;Direction. always one way. changes periodically;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v43f3c753|en;en;32;Two kinds of current;Graph. a flat line. a wave (sine curve);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vf6652309|en;en;33;Two kinds of current;Source. battery, solar panel. a power plant's generator;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|v806effc2|en;en;34;Two kinds of current;"Advantage. can be stored in a battery; electronics runs on it. a transformer easily changes the voltage";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|v806effc2|en;en;34;Two kinds of current;"Advantage. can be stored in a battery; electronics run on it. a transformer easily changes the voltage";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v63985e5e|en;en;35;Two kinds of current;Read the label on your charger: “INPUT 100–240 V ~ 50/60 Hz, OUTPUT 5 V ⎓”.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vdf9d771a|en;en;36;Period, frequency and “220 volts”;4. Period, frequency and “220 volts”;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vb9694560|en;en;37;Period, frequency and “220 volts”;The period T is the time of one full oscillation. The frequency f = 1/T is the number of oscillations in a second, measured in hertz (Hz). In Uzbekistan f = 50 Hz and T = 20 ms. The direction changes twice in each period, that is 100 times a second.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|v1e061c26|en;en;38;Period, frequency and “220 volts”;In a socket the voltage varies between zero and 311 volts. Then why do we say “220 V”? This is the effective (rms) value: such a current heats a kettle just as a direct voltage of 220 V would. A multimeter shows this value too.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|v1e061c26|en;en;38;Period, frequency and “220 volts”;In a socket the voltage varies between −311 and +311 volts. Then why do we say “220 V”? This is the effective (rms) value: such a current heats a kettle just as a direct voltage of 220 V would. A multimeter shows this value too.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vd00a1486|en;en;39;3D laboratory: direct and alternating current on an oscilloscope;5. 3D laboratory: direct and alternating current on an oscilloscope;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vcb6337ca|en;en;40;3D laboratory: direct and alternating current on an oscilloscope;An oscilloscope draws the voltage against time. We compare a battery and a low-voltage alternating supply.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v9919a6e7|en;en;41;3D laboratory: direct and alternating current on an oscilloscope;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -448,7 +448,7 @@
 6-9|v1cf55fcc|en;en;111;Check yourself;D) stores current;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v78767996|en;en;112;Check yourself;E) raises the frequency;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v98ac00ff|en;en;113;Check yourself;Correct answer: A. The power does not grow.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|ve1126c30|en;en;114;Check yourself;7. Turns are 100 and 300. The voltage?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|ve1126c30|en;en;114;Check yourself;7. The primary has 100 turns and the secondary 300. What about the output voltage?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v251ecf04|en;en;115;Check yourself;A) becomes 3 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vccf7461c|en;en;116;Check yourself;B) it grows 3 times;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v4197631d|en;en;117;Check yourself;D) does not change;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -496,7 +496,7 @@
 6-9|vd973e6df|en;en;159;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v60ca49c4|en;en;160;Wrap-up;Exercise 6.9;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|vd8d72f25|en;en;161;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-9|va47a0627|en;en;162;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-9|va47a0627|en;en;162;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v748d9131|en;en;163;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v182c8573|en;en;164;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-9|v2ff4d0c9|en;en;165;Sources;CGTN: the Shaanxi–Anhui line, 30 June 2026.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

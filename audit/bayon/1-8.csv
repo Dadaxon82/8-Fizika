@@ -39,7 +39,7 @@
 1-8|v9aee3f4a|uz;uz;38;3D laboratoriya: issiq va sovuq suvni aralashtirish;Laboratoriya yuklanmoqda. U uchun JavaScript yoqilgan bo‘lishi kerak.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vcab0dc61|uz;uz;39;3D laboratoriya: issiq va sovuq suvni aralashtirish;Haqiqiy laboratoriyada. Haqiqiy tajribada suv 60 °C dan issiq bo‘lmasin. Shisha termometr bilan aralashtirmang, u sinadi. Virtual tajribada mumkin bo‘lgan amal haqiqatda ham xavfsiz degani emas.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v74acfd02|uz;uz;40;Aralashganda nima bo‘ladi?;6. Aralashganda nima bo‘ladi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v26da3615|uz;uz;41;Aralashganda nima bo‘ladi?;Kalorimetrda sovuq suv issiq suv bergan issiqlikning 89% ini, stakanda esa 74% ini oldi. Qolgani yo‘qolmadi, ichki idish va stakan devorini isitdi. Stakan og‘irroq, shuning uchun u ko‘proq oldi.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v26da3615|uz;uz;41;Aralashganda nima bo‘ladi?;Kalorimetrda sovuq suv issiq suv bergan issiqlikning 89% ini, stakanda esa 74% ini oldi. Qolgani yo‘qolmadi: kalorimetrda uni deyarli to‘liq ichki idish oldi, stakanda esa ko‘proq qismini stakan devori, qolganini havo oldi. Stakan og‘irroq va atrofdan himoyalanmagan.;34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v17e1d345|uz;uz;42;Aralashganda nima bo‘ladi?;Zarralar darajasida qaraymiz: tez zarralar sekinlari bilan to‘qnashib, energiyasining bir qismini beradi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd52605b9|uz;uz;43;Aralashganda nima bo‘ladi?;Chapda issiq, o‘ngda sovuq suv zarralari. To‘siq bir necha sekunddan keyin olinadi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v9ce890f3|uz;uz;44;Aralashma harorati;7. Aralashma harorati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -197,7 +197,7 @@
 1-8|v8c042c56|ru;ru;30;Тепловой баланс;Когда тела разной температуры соприкасаются, теплота переходит от горячего к холодному. Это длится, пока температуры не сравняются. Такое состояние называют тепловым равновесием.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v28f0f468|ru;ru;31;Тепловой баланс;Если наружу тепло не уходит, энергия сохраняется: теплота, отданная горячими телами, равна теплоте, полученной холодными. Это уравнение теплового баланса. В него нужно включить и сам сосуд: он тоже нагревается.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v870cd3fd|ru;ru;32;Калориметр;4. Калориметр;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|ve15eabeb|ru;ru;33;Калориметр;Калориметр состоит из двух сосудов, вложенных один в другой. Внутренний сделан из тонкого алюминия, его масса мала, поэтому он берёт мало тепла. Между сосудами воздух или пена, которые плохо проводят тепло. Крышка уменьшает испарение и конвекцию. Мешалка выравнивает температуру.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|ve15eabeb|ru;ru;33;Калориметр;Калориметр состоит из двух сосудов, вложенных один в другой. Внутренний сделан из тонкого алюминия, его масса мала, поэтому он берёт мало тепла. Между сосудами воздух или пенопласт, которые плохо проводят тепло. Крышка уменьшает испарение и конвекцию. Мешалка выравнивает температуру.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v223dd5fb|ru;ru;34;3D-лаборатория: смешиваем горячую и холодную воду;5. 3D-лаборатория: смешиваем горячую и холодную воду;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v442fa33d|ru;ru;35;3D-лаборатория: смешиваем горячую и холодную воду;Сначала вы рассчитаете температуру смеси, потом измерите её. Повторите с тремя разными массами или температурами. В конце замените калориметр обычным стаканом.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v9919a6e7|ru;ru;36;3D-лаборатория: смешиваем горячую и холодную воду;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -205,7 +205,7 @@
 1-8|v9aee3f4a|ru;ru;38;3D-лаборатория: смешиваем горячую и холодную воду;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vcab0dc61|ru;ru;39;3D-лаборатория: смешиваем горячую и холодную воду;В настоящей лаборатории. В настоящем опыте вода должна быть не горячее 60 °C. Не мешайте стеклянным термометром, он сломается. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v74acfd02|ru;ru;40;Что происходит при смешивании?;6. Что происходит при смешивании?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v26da3615|ru;ru;41;Что происходит при смешивании?;В калориметре холодная вода получила 89% теплоты, отданной горячей, а в стакане 74%. Остальное не исчезло, а нагрело внутренний сосуд и стенки стакана. Стакан тяжелее, поэтому взял больше.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v26da3615|ru;ru;41;Что происходит при смешивании?;В калориметре холодная вода получила 89% теплоты, отданной горячей, а в стакане 74%. Остальное не исчезло: в калориметре его почти целиком взял внутренний сосуд, а в стакане большую часть взяли стенки, остальное ушло в воздух. Стакан тяжелее и не защищён от окружающего воздуха.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v17e1d345|ru;ru;42;Что происходит при смешивании?;Посмотрим на уровне частиц: быстрые частицы сталкиваются с медленными и отдают им часть энергии.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd52605b9|ru;ru;43;Что происходит при смешивании?;Слева частицы горячей воды, справа холодной. Перегородку уберут через несколько секунд.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v9ce890f3|ru;ru;44;Температура смеси;7. Температура смеси;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -228,7 +228,7 @@
 1-8|vfc3adffc|ru;ru;61;Вокруг нас и в технике;Кухня. При закваске катыка в горячее молоко добавляют холодное, чтобы получить нужную температуру.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v16ec3019|ru;ru;62;Вокруг нас и в технике;Медицина. Ванночку для младенца проверяют термометром: рука обманывает.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vfa141015|ru;ru;63;Вокруг нас и в технике;Что измеряет калориметр?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v5aa68c4e|ru;ru;64;Вокруг нас и в технике;Надпись «250 ккал» на упаковке тоже началась с калориметра: высушенный образец сжигают в закрытом сосуде и измеряют нагрев воды. Так же на заводах проверяют, сколько тепла выделяет аккумулятор. А зептоджоульный прибор предназначен для очень слабых сигналов в квантовых компьютерах.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v5aa68c4e|ru;ru;64;Вокруг нас и в технике;Надпись «250 ккал» на упаковке тоже началась с калориметра: высушенный образец сжигают в закрытом сосуде и измеряют нагрев воды. Так же на заводах проверяют, сколько тепла выделяет аккумулятор. А зептоджоульный прибор предназначен для измерения очень слабых сигналов в квантовых компьютерах.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v582767d1|ru;ru;65;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vb9b81dfa|ru;ru;66;Вокруг нас и в технике;Биология. 1 ккал ≈ 4186 Дж. На сколько градусов энергия одного печенья может нагреть пиалу воды?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vac5c9cdb|ru;ru;67;Вокруг нас и в технике;Математика. Формула смеси — это взвешенное среднее. Так ли считают средний балл ваших оценок?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -286,14 +286,14 @@
 1-8|v044aa391|ru;ru;119;Проверьте себя;B) Сразу после вливания;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v4fc98601|ru;ru;120;Проверьте себя;D) На следующий день;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd78b272b|ru;ru;121;Проверьте себя;E) В любой момент;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v40c5d3b0|ru;ru;122;Проверьте себя;Верный ответ: A. Если рано, вода ещё не перемешалась.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v40c5d3b0|ru;ru;122;Проверьте себя;Верный ответ: A. Если снять показания рано, вода ещё не успеет равномерно перемешаться.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vf36ef25a|ru;ru;123;Проверьте себя;9. В большое количество горячей воды добавили немного холодной. Какой будет температура?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v547d360a|ru;ru;124;Проверьте себя;A) Близка к температуре холодной;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v3dc1d400|ru;ru;125;Проверьте себя;B) Точно посередине;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vefe8a930|ru;ru;126;Проверьте себя;D) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vb4a10936|ru;ru;127;Проверьте себя;E) Близка к температуре горячей воды;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|ve29b700b|ru;ru;128;Проверьте себя;Верный ответ: E. Большая масса влияет сильнее.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|va98bbbde|ru;ru;129;Проверьте себя;10. Горячая вода отдала 8 кДж, холодная получила 6 кДж. Какая доля передана?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|va98bbbde|ru;ru;129;Проверьте себя;10. Горячая вода отдала 8 кДж, холодная получила 6 кДж. Сколько процентов досталось холодной воде?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v27d252db|ru;ru;130;Проверьте себя;A) 133%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v1e94dd87|ru;ru;131;Проверьте себя;B) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v867ba70c|ru;ru;132;Проверьте себя;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -307,7 +307,7 @@
 1-8|vbc142b42|ru;ru;140;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v89f1589b|ru;ru;141;Проект: домашний калориметр;13. Проект: домашний калориметр;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v8cf59bcc|ru;ru;142;Проект: домашний калориметр;Задача. Сделайте калориметр из двух бумажных стаканчиков и измерьте его потери.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v24f4f99a|ru;ru;143;Проект: домашний калориметр;Материалы: бумажные или пенные стаканчики двух размеров, картонная крышка, вата, термометр;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v24f4f99a|ru;ru;143;Проект: домашний калориметр;Материалы: бумажные или пенопластовые стаканчики двух размеров, картонная крышка, вата, термометр;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vff59897d|ru;ru;144;Проект: домашний калориметр;Ограничения: вода не горячее 45 °C, стеклянная посуда не используется;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v7a8d6971|ru;ru;145;Проект: домашний калориметр;Результат: работающий калориметр и таблица с отношением Q₂/Q₁;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|va836ac7c|ru;ru;146;Проект: домашний калориметр;Испытание: смешайте три раза и найдите среднее отношение;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -323,7 +323,7 @@
 1-8|vd973e6df|ru;ru;156;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v0e14abd9|ru;ru;157;Итог;Упражнение 1.8;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd8d72f25|ru;ru;158;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|va47a0627|ru;ru;159;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|va47a0627|ru;ru;159;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v748d9131|ru;ru;160;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v182c8573|ru;ru;161;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v27638cbf|ru;ru;162;Источники;SciTechDaily, 14 мая 2026 года.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -371,13 +371,13 @@
 1-8|v9aee3f4a|en;en;38;3D laboratory: mixing hot and cold water;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vcab0dc61|en;en;39;3D laboratory: mixing hot and cold water;"In a real laboratory. In a real experiment the water must not be hotter than 60 °C. Do not stir with a glass thermometer; it will break. An action allowed in a virtual experiment is not necessarily safe in reality.";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v74acfd02|en;en;40;What happens during mixing?;6. What happens during mixing?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v26da3615|en;en;41;What happens during mixing?;"In the calorimeter the cold water received 89% of the heat given by the hot water, and in the glass 74%. The rest did not vanish; it warmed the inner cup and the walls of the glass. The glass is heavier, so it took more.";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v26da3615|en;en;41;What happens during mixing?;In the calorimeter the cold water received 89% of the heat given by the hot water, and in the glass 74%. The rest did not vanish: in the calorimeter the inner cup took almost all of it, while in the glass the walls took the larger part and the air took the remainder. The glass is heavier and is not shielded from the surrounding air.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v17e1d345|en;en;42;What happens during mixing?;Let us look at the particles: fast particles collide with slow ones and give them part of their energy.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd52605b9|en;en;43;What happens during mixing?;Particles of hot water are on the left and of cold water on the right. The barrier is removed after a few seconds.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v9ce890f3|en;en;44;Temperature of a mixture;7. Temperature of a mixture;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v47dfe7ea|en;en;45;Temperature of a mixture;c m 1 (t 1 minus t) equals c m 2 (t minus t 2), so, t equals numerator: m 1 t 1 plus m 2 t 2, denominator: m 1 plus m 2. 1 hot water, 2 cold water, t equilibrium temperature. The liquids are the same, so c cancels.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v4acf5448|en;en;46;Temperature of a mixture;"If the vessel is included: c m 1(t 1 minus t) equals c m 2(t minus t 2) plus C (t minus t 2) . Here C is the heat capacity of the vessel, J/°C; at the start the vessel was at the temperature of the cold water.";18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v055ba3d4|en;en;47;Temperature of a mixture;When does it work? When the liquids are the same, neither boils or freezes, and the loss to the outside is small. For different liquids write the c of each one separately.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v055ba3d4|en;en;47;Temperature of a mixture;When does it work? When the liquids are the same, neither boils nor freezes, and the loss to the outside is small. For different liquids write the c of each one separately.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v437e98f1|en;en;48;Temperature of a mixture;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v8634deeb|en;en;49;Temperature of a mixture;80 g of water at 70 °C was mixed with 120 g at 15 °C.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v259079cc|en;en;50;Temperature of a mixture;Calculation: t equals numerator: 0.08 times 70 plus 0.12 times 15, denominator: 0.20, equals 37 °C.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -394,7 +394,7 @@
 1-8|vfc3adffc|en;en;61;Around us and in technology;Kitchen. When making katyk (yoghurt), cold milk is added to hot milk to reach the right temperature.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v16ec3019|en;en;62;Around us and in technology;Medicine. A baby's bath is checked with a thermometer, because a hand can mislead.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vfa141015|en;en;63;Around us and in technology;What does a calorimeter measure?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v5aa68c4e|en;en;64;Around us and in technology;The “250 kcal” on a food packet also began with a calorimeter: a dried sample is burned in a closed vessel and the warming of water is measured. Battery factories check in the same way how much heat a battery gives off. The zeptojoule device is meant for the very weak signals in quantum computers.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v5aa68c4e|en;en;64;Around us and in technology;The “250 kcal” on a food packet also began with a calorimeter: a dried sample is burned in a closed vessel and the warming of water is measured. Battery factories check in the same way how much heat a battery gives off. The zeptojoule device is meant for measuring the very weak signals in quantum computers.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v582767d1|en;en;65;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vb9b81dfa|en;en;66;Around us and in technology;Biology. 1 kcal ≈ 4186 J. By how many degrees could the energy in one biscuit warm a cup of water?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vac5c9cdb|en;en;67;Around us and in technology;Mathematics. The mixture formula is a weighted average. Is the average of your marks worked out the same way?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -452,14 +452,14 @@
 1-8|v044aa391|en;en;119;Check yourself;B) Right after pouring;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v4fc98601|en;en;120;Check yourself;D) The next day;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd78b272b|en;en;121;Check yourself;E) At any moment;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|v40c5d3b0|en;en;122;Check yourself;Correct answer: A. If too early, the water is not yet evenly mixed.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|v40c5d3b0|en;en;122;Check yourself;Correct answer: A. If the reading is taken too early, the water is not yet evenly mixed.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vf36ef25a|en;en;123;Check yourself;9. A little cold water was added to a lot of hot water. What will the temperature be?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v547d360a|en;en;124;Check yourself;A) Close to that of the cold water;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v3dc1d400|en;en;125;Check yourself;B) Exactly in the middle;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vefe8a930|en;en;126;Check yourself;D) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vb4a10936|en;en;127;Check yourself;E) Close to that of the hot water;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|ve29b700b|en;en;128;Check yourself;Correct answer: E. The larger mass has more influence.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|va98bbbde|en;en;129;Check yourself;10. Hot water gave 8 kJ and cold water received 6 kJ. What percentage passed on?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|va98bbbde|en;en;129;Check yourself;10. Hot water gave 8 kJ and cold water received 6 kJ. What percentage was passed on to the cold water?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v27d252db|en;en;130;Check yourself;A) 133%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v1e94dd87|en;en;131;Check yourself;B) 75%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v867ba70c|en;en;132;Check yourself;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -489,7 +489,7 @@
 1-8|vd973e6df|en;en;156;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v0e14abd9|en;en;157;Wrap-up;Exercise 1.8;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|vd8d72f25|en;en;158;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-8|va47a0627|en;en;159;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-8|va47a0627|en;en;159;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v748d9131|en;en;160;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v182c8573|en;en;161;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-8|v27638cbf|en;en;162;Sources;SciTechDaily, 14 May 2026.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

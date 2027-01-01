@@ -118,12 +118,12 @@
 6-2|v2d2c045a|uz;uz;117;O‘zingizni tekshiring;D) 400°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v90807b63|uz;uz;118;O‘zingizni tekshiring;E) 85°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vc55fc959|uz;uz;119;O‘zingizni tekshiring;To‘g‘ri javob: E. 80 + 5 = 85.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v84256cfb|uz;uz;120;O‘zingizni tekshiring;8. Magnit va Yer maydonlari teng bo‘lsa, strelka necha gradusga og‘adi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v84256cfb|uz;uz;120;O‘zingizni tekshiring;8. Magnit maydoni Yer maydonining gorizontal qismiga tik va unga teng bo‘lsa, strelka necha gradusga og‘adi?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v772d372f|uz;uz;121;O‘zingizni tekshiring;A) 45°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vd3de1621|uz;uz;122;O‘zingizni tekshiring;B) 90°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v85cb3c17|uz;uz;123;O‘zingizni tekshiring;D) 0°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v31af2a87|uz;uz;124;O‘zingizni tekshiring;E) 180°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v1ae113ba|uz;uz;125;O‘zingizni tekshiring;To‘g‘ri javob: A. Maydonlar bir-biriga tik bo‘lsa, o‘rtada to‘xtaydi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v1ae113ba|uz;uz;125;O‘zingizni tekshiring;To‘g‘ri javob: A. Maydonlar teng va bir-biriga tik bo‘lsa, o‘rtada to‘xtaydi.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v495f2104|uz;uz;126;O‘zingizni tekshiring;9. Qutb yog‘dusi nimadan chiqadi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vf15ccd71|uz;uz;127;O‘zingizni tekshiring;A) muz erishidan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v036c32f4|uz;uz;128;O‘zingizni tekshiring;B) shahar chiroqlaridan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -153,7 +153,7 @@
 6-2|v1d3ed10f|uz;uz;152;Bilimlar xaritasi;Qiziqish. GPSsiz parvoz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v692f4e9a|uz;uz;153;Bilimlar xaritasi;Qurilma. Kompas va magnitometr;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v286b793b|uz;uz;154;Bilimlar xaritasi;Hodisa. Yer magnit maydoni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v49bec79c|uz;uz;155;Bilimlar xaritasi;Mavzu. tg φ = Bₘ / B_g;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v49bec79c|uz;uz;155;Bilimlar xaritasi;Mavzu. tg φ = Bₘ / Bg;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v450375a2|uz;uz;156;Bilimlar xaritasi;Tajriba. Kompas og‘ishini o‘lchash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v0c0b861a|uz;uz;157;Bilimlar xaritasi;Kasb. Uchuvchi, geofizik, xarita dasturchisi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vfbd86031|uz;uz;158;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -172,7 +172,7 @@
 6-2|v08c9236d|uz;uz;171;Manbalar;PhET: Magnit va kompas.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vd39a143c|uz;uz;172;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vf7c36fd2|ru;ru;1;;6.2. Магнитное поле Земли и компас;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v79abe57c|ru;ru;2;;Земля это огромный магнит. Компас чувствует его уже тысячу лет, а телефон измеряет несколько раз в секунду.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v79abe57c|ru;ru;2;;Земля — это огромный магнит. Компас чувствует его уже тысячу лет, а телефон измеряет несколько раз в секунду.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v933d673f|ru;ru;3;Полёт длиной 4 часа без спутников;1. Полёт длиной 4 часа без спутников;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vb9b95fb6|ru;ru;4;Полёт длиной 4 часа без спутников;Самолёт летел над Тихим океаном 4 часа 23 минуты без GPS и находил путь по магнитному полю Земли. Испытание провели компания «Honeywell» и отдел оборонных инноваций США, сообщение вышло 9 сентября 2026 года.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vd6322576|ru;ru;5;Полёт длиной 4 часа без спутников;Идея проста. Породы земной коры намагничены по-разному, поэтому поле в каждом месте чуть другое. Очень чувствительный датчик измеряет эту разницу, а компьютер сравнивает её с магнитной картой. Сигнал GPS можно заглушить или подделать, а горные породы нет.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -218,24 +218,24 @@
 6-2|v721aec62|ru;ru;45;3D-лаборатория: измеряем поле Земли компасом;В настоящей лаборатории. Нужны: компас, транспортир, маленький магнит, линейка. Стол деревянный, телефон и ключи подальше. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vda2a303d|ru;ru;46;Почему компас не работает у полюса?;6. Почему компас не работает у полюса?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v2604c01d|ru;ru;47;Почему компас не работает у полюса?;Меняйте широту. Слева Земля и её поле, справа стрелка в этом месте.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v91863ac0|ru;ru;48;Почему компас не работает у полюса?;Земля принята за простой прямой магнит. Настоящее поле немного отличается.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v91863ac0|ru;ru;48;Почему компас не работает у полюса?;Земля принята за простой полосовой магнит. Настоящее поле немного отличается.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v8340788b|ru;ru;49;Почему компас не работает у полюса?;На экваторе поле горизонтально, компас работает лучше всего. На полюсе оно вертикально: части, поворачивающей стрелку, не остаётся. Это мы видели и в лаборатории: один и тот же магнит отклонил стрелку на открытом месте на 41°, а ближе к полюсу на 70°. Магнит не усилился, ослаб его соперник, горизонтальная часть поля Земли.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v9edb33b8|ru;ru;50;Перетягивание двух полей;7. Перетягивание двух полей;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v871a7430|ru;ru;51;Перетягивание двух полей;"тангенс фи равно B м делить на B г, B г равно B м делить на тангенс фи. φ угол отклонения стрелки; Bₘ поле магнита; Bg горизонтальная часть поля Земли, мкТл. Работает, когда поле магнита перпендикулярно полю Земли.";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v6d94f4bc|ru;ru;52;Перетягивание двух полей;tg находит калькулятор: tg 45° = 1, то есть поля равны.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v437e98f1|ru;ru;53;Перетягивание двух полей;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|ve25a008c|ru;ru;54;Перетягивание двух полей;Поле магнита 22 мкТл, стрелка отклонилась на 41,5° (tg 41,5° = 0,885). Горизонтальная часть поля Земли?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|vd4f6a222|ru;ru;55;Перетягивание двух полей;Расчёт: 22 / 0,885 ≈ 25 мкТл.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v5da5e6fe|ru;ru;56;Перетягивание двух полей;Проверка: угол меньше 45°, значит, поле магнита должно быть меньше земного: 22 < 25. Верно.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v9edb33b8|ru;ru;50;Противоборство двух полей;7. Противоборство двух полей;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v871a7430|ru;ru;51;Противоборство двух полей;"тангенс фи равно B м делить на B г, B г равно B м делить на тангенс фи. φ — угол отклонения стрелки; Bм — поле магнита; Bг — горизонтальная часть поля Земли, мкТл. Работает, когда поле магнита перпендикулярно полю Земли.";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v6d94f4bc|ru;ru;52;Противоборство двух полей;tg находит калькулятор: tg 45° = 1, то есть поля равны.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v437e98f1|ru;ru;53;Противоборство двух полей;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|ve25a008c|ru;ru;54;Противоборство двух полей;Поле магнита 22 мкТл, стрелка отклонилась на 41,5° (tg 41,5° = 0,885). Горизонтальная часть поля Земли?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|vd4f6a222|ru;ru;55;Противоборство двух полей;Расчёт: 22 / 0,885 ≈ 25 мкТл.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v5da5e6fe|ru;ru;56;Противоборство двух полей;Проверка: угол меньше 45°, значит, поле магнита должно быть меньше земного: 22 < 25. Верно.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v8ea3b4af|ru;ru;57;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v8b96c1cd|ru;ru;58;Верны ли эти утверждения?;1. «Компас смотрит на Полярную звезду».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|ve63da71c|ru;ru;59;Верны ли эти утверждения?;Он стоит вдоль магнитного поля. Отличие от географического севера может быть в несколько градусов. Проверьте снова: сравните север по компасу и по солнечной тени.;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v4b50a2b7|ru;ru;60;Верны ли эти утверждения?;2. «Северный магнитный полюс это полюс N».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v4b50a2b7|ru;ru;60;Верны ли эти утверждения?;2. «Северный магнитный полюс — это полюс N».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|ve245725f|ru;ru;61;Верны ли эти утверждения?;Раз он притягивает конец N компаса, в физическом смысле это полюс S. Проверьте снова: одинаковые полюса притягиваются или отталкиваются?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v58b62fba|ru;ru;62;Верны ли эти утверждения?;3. «Есть GPS, компас не нужен».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v0b83d86c|ru;ru;63;Верны ли эти утверждения?;GPS даёт место, но не то, куда смотрит стоящий человек. В телефоне оба работают вместе. Проверьте снова: повернитесь на месте: точка на карте сместилась или только повернулась?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v873473ba|ru;ru;64;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|vc4f8496d|ru;ru;65;Вокруг нас и в технике;Карта в телефоне. Синий конус получает направление от магнитометра. При ошибке программа просит покрутить телефон «8»: датчик настраивается заново.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|vc4f8496d|ru;ru;65;Вокруг нас и в технике;Карта в телефоне. Синий конус получает направление от магнитометра. При ошибке программа просит покрутить телефон восьмёркой: датчик настраивается заново.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v4a4188b4|ru;ru;66;Вокруг нас и в технике;Аэропорт. Число на полосе означает её магнитное направление: 09 на восток, 27 на запад.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vdb0e6bce|ru;ru;67;Вокруг нас и в технике;Полярное сияние. Магнитное поле поворачивает заряженные частицы от Солнца к полюсам.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vb9aaefdc|ru;ru;68;Вокруг нас и в технике;Находим путь по горным породам;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -290,12 +290,12 @@
 6-2|v2d2c045a|ru;ru;117;Проверьте себя;D) 400°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v90807b63|ru;ru;118;Проверьте себя;E) 85°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vc55fc959|ru;ru;119;Проверьте себя;Верный ответ: E. 80 + 5 = 85.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v84256cfb|ru;ru;120;Проверьте себя;8. На сколько отклонится стрелка, если поле магнита равно полю Земли?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v84256cfb|ru;ru;120;Проверьте себя;8. На сколько градусов отклонится стрелка, если поле магнита перпендикулярно горизонтальной составляющей поля Земли и равно ей?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v772d372f|ru;ru;121;Проверьте себя;A) 45°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vd3de1621|ru;ru;122;Проверьте себя;B) 90°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v85cb3c17|ru;ru;123;Проверьте себя;D) 0°;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v31af2a87|ru;ru;124;Проверьте себя;E) 180°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v1ae113ba|ru;ru;125;Проверьте себя;Верный ответ: A. Если поля перпендикулярны, она встаёт посередине.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v1ae113ba|ru;ru;125;Проверьте себя;Верный ответ: A. Если поля равны и перпендикулярны, она встаёт посередине.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v495f2104|ru;ru;126;Проверьте себя;9. Отчего бывает полярное сияние?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vf15ccd71|ru;ru;127;Проверьте себя;A) тает лёд;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v036c32f4|ru;ru;128;Проверьте себя;B) огни городов;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -325,7 +325,7 @@
 6-2|v1d3ed10f|ru;ru;152;Карта знаний;Интерес. Полёт без GPS;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v692f4e9a|ru;ru;153;Карта знаний;Устройство. Компас и магнитометр;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v286b793b|ru;ru;154;Карта знаний;Явление. магнитное поле Земли;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v49bec79c|ru;ru;155;Карта знаний;Тема. tg φ = Bₘ / B_g;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v49bec79c|ru;ru;155;Карта знаний;Тема. tg φ = Bₘ / Bг;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v450375a2|ru;ru;156;Карта знаний;Опыт. Измерение отклонения компаса;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v0c0b861a|ru;ru;157;Карта знаний;Профессия. Лётчик, геофизик, разработчик карт;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vfbd86031|ru;ru;158;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -334,7 +334,7 @@
 6-2|vd8d72f25|ru;ru;161;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v961d7d46|ru;ru;162;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v70756044|ru;ru;163;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|va47a0627|ru;ru;164;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|va47a0627|ru;ru;164;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v748d9131|ru;ru;165;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v182c8573|ru;ru;166;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v6284aad3|ru;ru;167;Источники;Leeham News: испытание магнитной навигации, 9 сентября 2026 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -407,7 +407,7 @@
 6-2|v58b62fba|en;en;62;Are these ideas right?;3. “With GPS a compass is not needed”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v0b83d86c|en;en;63;Are these ideas right?;GPS gives the place, not which way a standing person faces. In a phone both work together. Check again: turn round on the spot: did the dot on the map move or only turn?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v873473ba|en;en;64;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|vc4f8496d|en;en;65;Around us and in technology;A phone's map. The blue cone gets its direction from the magnetometer. If it goes wrong, the app asks you to move the phone in a figure “8”: the sensor is reset.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|vc4f8496d|en;en;65;Around us and in technology;A phone's map. The blue cone gets its direction from the magnetometer. If it goes wrong, the app asks you to move the phone in a figure “8”: the sensor is recalibrated.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v4a4188b4|en;en;66;Around us and in technology;An airport. The number on a runway gives its magnetic direction: 09 is east, 27 is west.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vdb0e6bce|en;en;67;Around us and in technology;The aurora. The magnetic field steers charged particles from the Sun towards the poles.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vb9aaefdc|en;en;68;Around us and in technology;Finding the way by rocks;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -462,12 +462,12 @@
 6-2|v2d2c045a|en;en;117;Check yourself;D) 400°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v90807b63|en;en;118;Check yourself;E) 85°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vc55fc959|en;en;119;Check yourself;Correct answer: E. 80 + 5 = 85.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v84256cfb|en;en;120;Check yourself;8. How far does the needle turn if the magnet's field equals the Earth's?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v84256cfb|en;en;120;Check yourself;8. How many degrees does the needle turn if the magnet's field is perpendicular to the horizontal component of the Earth's field and equal to it?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v772d372f|en;en;121;Check yourself;A) 45°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vd3de1621|en;en;122;Check yourself;B) 90°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v85cb3c17|en;en;123;Check yourself;D) 0°;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v31af2a87|en;en;124;Check yourself;E) 180°;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v1ae113ba|en;en;125;Check yourself;Correct answer: A. With perpendicular fields it stops halfway.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v1ae113ba|en;en;125;Check yourself;Correct answer: A. With equal perpendicular fields it stops halfway.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v495f2104|en;en;126;Check yourself;9. What causes an aurora?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vf15ccd71|en;en;127;Check yourself;A) ice melts;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v036c32f4|en;en;128;Check yourself;B) city lights;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -497,7 +497,7 @@
 6-2|v1d3ed10f|en;en;152;Knowledge map;Interest. A flight without GPS;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v692f4e9a|en;en;153;Knowledge map;Device. Compass and magnetometer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v286b793b|en;en;154;Knowledge map;Phenomenon. the Earth's magnetic field;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|v49bec79c|en;en;155;Knowledge map;Topic. tan φ = Bₘ / B_g;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|v49bec79c|en;en;155;Knowledge map;Topic. tan φ = Bₘ / Bg;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v450375a2|en;en;156;Knowledge map;Experiment. Measuring a compass's deflection;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v0c0b861a|en;en;157;Knowledge map;Career. Pilot, geophysicist, map software developer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|vfbd86031|en;en;158;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -506,7 +506,7 @@
 6-2|vd8d72f25|en;en;161;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v961d7d46|en;en;162;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v70756044|en;en;163;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-2|va47a0627|en;en;164;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-2|va47a0627|en;en;164;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v748d9131|en;en;165;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v182c8573|en;en;166;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-2|v6284aad3|en;en;167;Sources;Leeham News: magnetic navigation test, 9 September 2026.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

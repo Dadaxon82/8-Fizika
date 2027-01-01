@@ -174,7 +174,7 @@
 5-2|vd0eaf8b3|ru;ru;2;;Светодиод 8 ватт и обычная лампочка 60 ватт освещают комнату почти одинаково. Что же тогда измеряет ватт?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v66aafcc5|ru;ru;3;37 частиц света на 100 электронов;1. 37 частиц света на 100 электронов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v471deb13|ru;ru;4;37 частиц света на 100 электронов;14 октября 2026 года химики Университета Эмори в США сообщили, что повысили эффективность светодиода из нового материала с 30 до 37 процентов. Процент здесь считают так: на каждые 100 электронов, вошедших в светодиод, наружу вышло 37 частиц света (фотонов).;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v79d9b066|ru;ru;5;37 частиц света на 100 электронов;Секрет оказался простым: раствор нужно греть ровно 20 минут. При перегреве растёт количество вредного вещества. Получить нужный свет при меньшей мощности это главная задача современных светильников.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v79d9b066|ru;ru;5;37 частиц света на 100 электронов;Секрет оказался простым: раствор нужно греть ровно 20 минут. При перегреве растёт количество вредного вещества. Получить нужный свет при меньшей мощности это главная задача современной светотехники.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v107361ca|ru;ru;6;37 частиц света на 100 электронов;"Сообщение Университета Эмори, 14.10.2026; статья в журнале Nature. Срок службы в сообщении не указан.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v821d2222|ru;ru;7;37 частиц света на 100 электронов;Проблемный вопрос. Лампы «220 В, 40 Вт» и «220 В, 100 Вт» включили последовательно. Какая горит ярче?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v583c99b4|ru;ru;8;37 частиц света на 100 электронов;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -196,12 +196,12 @@
 5-2|vc4ed0a3f|ru;ru;24;37 частиц света на 100 электронов;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v3718f9d7|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;Прочитайте надписи на 5 домашних приборах (только этикетку, не вскрывая): напряжение и мощность. Расположите их по мощности. Где оказались нагревательные приборы?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|vbd07fc67|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: прибор должен быть выключен и вынут из розетки.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|vbd07fc67|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: прибор должен быть выключен и отключён от сети.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v85096222|ru;ru;29;Мощность это скорость работы;3. Мощность это скорость работы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v971b1451|ru;ru;30;Мощность это скорость работы;Электрическая мощность это работа тока за одну секунду: P = A/t. Так как A = UIt, то P = UI. Единица ватт: 1 Вт = 1 Дж/с.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v8bc601d4|ru;ru;31;Мощность это скорость работы;Надпись «220 В, 2000 Вт» читается так: при 220 В прибор каждую секунду берёт 2000 Дж энергии. Из неё находят ещё два числа: ток I = P/U ≈ 9,1 А и сопротивление R = U²/P ≈ 24 Ом. При другом напряжении и мощность будет другой.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v157a8c4f|ru;ru;32;Мощность это скорость работы;Ватт не измеряет яркость. Свет лампы записывают в люменах (лм).;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v85096222|ru;ru;29;Мощность — это скорость работы;3. Мощность — это скорость работы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v971b1451|ru;ru;30;Мощность — это скорость работы;Электрическая мощность — это работа тока за одну секунду: P = A/t. Так как A = UIt, то P = UI. Единица ватт: 1 Вт = 1 Дж/с.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v8bc601d4|ru;ru;31;Мощность — это скорость работы;Надпись «220 В, 2000 Вт» читается так: при 220 В прибор каждую секунду берёт 2000 Дж энергии. Из неё находят ещё два числа: ток I = P/U ≈ 9,1 А и сопротивление R = U²/P ≈ 24 Ом. При другом напряжении и мощность будет другой.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v157a8c4f|ru;ru;32;Мощность — это скорость работы;Ватт не измеряет яркость. Свет лампы записывают в люменах (лм).;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v56bc5726|ru;ru;33;Мощность приборов и кВт·ч;4. Мощность приборов и кВт·ч;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vb9ecd74c|ru;ru;34;Мощность приборов и кВт·ч;Прибор. Примерная мощность, Вт;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v38f9fc0e|ru;ru;35;Мощность приборов и кВт·ч;Светодиодная лампа. 5–15;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -209,7 +209,7 @@
 5-2|vd83893b5|ru;ru;37;Мощность приборов и кВт·ч;телевизор. 50–200;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v20c68a8d|ru;ru;38;Мощность приборов и кВт·ч;кондиционер. 700–2000;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v72d948a4|ru;ru;39;Мощность приборов и кВт·ч;утюг, чайник. 1000–2400;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v6313a8e8|ru;ru;40;Мощность приборов и кВт·ч;Киловатт это мощность: как быстро прибор берёт энергию. Киловатт-час это энергия: сколько он взял всего. 1 кВт·ч = 1000 Вт · 3600 с = 3,6 МДж. Платят не за киловатты, а за киловатт-часы.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v6313a8e8|ru;ru;40;Мощность приборов и кВт·ч;Киловатт — это мощность: как быстро прибор берёт энергию. Киловатт-час — это энергия: сколько он взял всего. 1 кВт·ч = 1000 Вт · 3600 с = 3,6 МДж. Платят не за киловатты, а за киловатт-часы.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|ve446e2f4|ru;ru;41;3D-лаборатория: мощность по надписи и на деле;5. 3D-лаборатория: мощность по надписи и на деле;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v6923dfdf|ru;ru;42;3D-лаборатория: мощность по надписи и на деле;Измерим мощность трёх ламп на 12 В и сравним с надписью. Люксметр показывает освещённость на расстоянии 30 см.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v9919a6e7|ru;ru;43;3D-лаборатория: мощность по надписи и на деле;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -223,27 +223,27 @@
 5-2|v4bf1c5e5|ru;ru;51;Электрическая мощность;7. Электрическая мощность;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v0f8cd3a7|ru;ru;52;Электрическая мощность;"P равно A делить на t равно U I, P равно I в квадрате R, P равно U в квадрате делить на R, W равно P t. P — мощность, Вт; W — энергия, Дж (P в ваттах, t в секундах) или кВт·ч (P в киловаттах, t в часах).";18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v437e98f1|ru;ru;53;Электрическая мощность;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v952ba206|ru;ru;54;Электрическая мощность;Чайник 2 кВт работал 10 минут, светодиод 8 Вт 10 часов. Кто взял больше энергии?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v952ba206|ru;ru;54;Электрическая мощность;Чайник 2 кВт работал 10 минут, светодиод 8 Вт 10 часов. Какой прибор взял больше энергии?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v938461dd|ru;ru;55;Электрическая мощность;Чайник: 2 умножить на 1 делить на 6 примерно равно 0,33 кВт·ч.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vc439013f|ru;ru;56;Электрическая мощность;Светодиод: 0,008 · 10 = 0,08 кВт·ч.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|vd2a012ac|ru;ru;57;Электрическая мощность;Вывод: чайник примерно в 4 раза больше. Короткое время не полностью перекрыло большую мощность.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|vd2a012ac|ru;ru;57;Электрическая мощность;Вывод: чайник взял энергии примерно в 4 раза больше. Короткое время не полностью перекрыло большую мощность.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v8ea3b4af|ru;ru;58;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v3c9ff9c7|ru;ru;59;Верны ли эти утверждения?;1. «Лампа с большим числом ватт всегда ярче».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v8b93445e|ru;ru;60;Верны ли эти утверждения?;Это верно для ламп одного вида при указанном напряжении. Светодиод и лампу накаливания по ваттам не сравнивают. Проверьте снова: почему в лаборатории светодиод 1,5 Вт оказался ярче лампы 10 Вт?;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|veb589ac5|ru;ru;61;Верны ли эти утверждения?;2. «Киловатт и киловатт-час одно и то же».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v473ee387|ru;ru;62;Верны ли эти утверждения?;Первое это скорость, второе количество. Как км/ч и километр. Проверьте снова: что неверно в записи «чайник 2 кВт·ч»?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v473ee387|ru;ru;62;Верны ли эти утверждения?;Первое — это скорость, второе — количество. Как км/ч и километр. Проверьте снова: что неверно в записи «чайник 2 кВт·ч»?;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v66bc490f|ru;ru;63;Верны ли эти утверждения?;3. «Мощность прибора растёт, если он долго работает».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|vd6b87739|ru;ru;64;Верны ли эти утверждения?;Мощность не меняется, растёт взятая энергия. Проверьте снова: холодильник 100 Вт за 1 час и за 10 часов: что выросло в 10 раз?;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|vd6b87739|ru;ru;64;Верны ли эти утверждения?;Мощность не меняется, растёт потреблённая энергия. Проверьте снова: холодильник 100 Вт за 1 час и за 10 часов: что выросло в 10 раз?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v873473ba|ru;ru;65;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v40175df3|ru;ru;66;Вокруг нас и в технике;Удлинитель. На нём пишут «не более 2200 Вт». Утюг и чайник вместе больше.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v40175df3|ru;ru;66;Вокруг нас и в технике;Удлинитель. На нём пишут «не более 2200 Вт». Утюг и чайник вместе превышают этот предел.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vef3116a0|ru;ru;67;Вокруг нас и в технике;Зарядное устройство. 5 В · 2 А = 10 Вт, 9 В · 3 А = 27 Вт: тот же телефон заряжается быстрее.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v94e3b201|ru;ru;68;Вокруг нас и в технике;Коробка светодиодной лампы. Надпись «8 Вт = 60 Вт» говорит о равной яркости, а не мощности.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vdf1a74bf|ru;ru;69;Вокруг нас и в технике;Считаем фотоны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|vce49e9c3|ru;ru;70;Вокруг нас и в технике;Лампа накаливания превращает в видимый свет лишь несколько процентов электроэнергии, остальное теплота. В светодиоде свет рождается иначе: электрон в полупроводнике отдаёт энергию прямо фотону. Но не все фотоны выходят наружу, часть поглощается внутри. Группа из Эмори получила 37 фотонов на 100 электронов. У обычных светодиодов из магазина этот показатель намного выше. Новый материал интересен тем, что его наносят из дешёвого раствора, но сколько часов он прослужит, пока неясно. Заметьте: доля электронов и доля энергии это разные числа.;48;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|vce49e9c3|ru;ru;70;Вокруг нас и в технике;Лампа накаливания превращает в видимый свет лишь несколько процентов электроэнергии, остальное теплота. В светодиоде свет рождается иначе: электрон в полупроводнике отдаёт энергию прямо фотону. Но не все фотоны выходят наружу, часть поглощается внутри. Группа из Эмори получила 37 фотонов на 100 электронов. У обычных светодиодов из магазина этот показатель намного выше. Новый материал интересен тем, что его наносят из дешёвого раствора, но сколько часов он прослужит, пока неясно. Заметьте: доля электронов и доля энергии — это разные числа.;48;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v582767d1|ru;ru;71;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v254a3a2a|ru;ru;72;Вокруг нас и в технике;Химия. Почему результат ухудшается, если греть дольше 20 минут? Приведите другой пример.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vf76b61dd|ru;ru;73;Вокруг нас и в технике;Математика. P = U²/R: на сколько процентов упадёт мощность, если напряжение снизится на 10%?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|vf58181d0|ru;ru;74;Вокруг нас и в технике;"Вопрос об ответственности. В магазине два светодиода: один дешёвый, люмены не указаны; другой дороже, написано 800 лм и 8 Вт. Какой вы возьмёте и почему?";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|vf58181d0|ru;ru;74;Вокруг нас и в технике;"Вопрос об ответственности. В магазине две светодиодные лампы: одна дешёвая, люмены не указаны; другая дороже, написано 800 лм и 8 Вт. Какую вы возьмёте и почему?";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v9b7f7e45|ru;ru;75;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v91a02326|ru;ru;76;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v5c6aa23e|ru;ru;77;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -289,7 +289,7 @@
 5-2|v2ce9bb26|ru;ru;117;Проверьте себя;B) люмен;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vd9d8145a|ru;ru;118;Проверьте себя;D) вольт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v6d3c3f22|ru;ru;119;Проверьте себя;E) джоуль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v4d64e1f6|ru;ru;120;Проверьте себя;Верный ответ: B. Ватты показывают взятую мощность.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v4d64e1f6|ru;ru;120;Проверьте себя;Верный ответ: B. Ватты показывают потребляемую мощность.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v0e3d59c3|ru;ru;121;Проверьте себя;8. Какой из двух последовательных резисторов берёт большую мощность?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vd8919f4a|ru;ru;122;Проверьте себя;A) с меньшим сопротивлением;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vdca0973a|ru;ru;123;Проверьте себя;B) ближний к источнику;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -334,7 +334,7 @@
 5-2|vd8d72f25|ru;ru;162;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v961d7d46|ru;ru;163;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v70756044|ru;ru;164;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|va47a0627|ru;ru;165;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|va47a0627|ru;ru;165;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v748d9131|ru;ru;166;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v182c8573|ru;ru;167;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v2a390354|ru;ru;168;Источники;"Университет Эмори: эффективность гибридного светодиода, 14 октября 2026 года; статья в журнале Nature (числа из сообщения университета).";12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -344,7 +344,7 @@
 5-2|v7006cc78|en;en;1;;5.2. Electrical power;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|vd0eaf8b3|en;en;2;;An 8 watt LED and an ordinary 60 watt bulb light a room almost equally. Then what does a watt measure?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v66aafcc5|en;en;3;37 particles of light for 100 electrons;1. 37 particles of light for 100 electrons;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|v471deb13|en;en;4;37 particles of light for 100 electrons;On 14 October 2026 chemists at Emory University in the USA announced that they had raised the efficiency of an LED made of a new material from 30 to 37 per cent. The per cent is counted like this: for every 100 electrons that entered the LED, 37 particles of light (photons) came out.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|v471deb13|en;en;4;37 particles of light for 100 electrons;On 14 October 2026 chemists at Emory University in the USA announced that they had raised the efficiency of an LED made of a new material from 30 to 37 per cent. The percentage is counted like this: for every 100 electrons that entered the LED, 37 particles of light (photons) came out.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v79d9b066|en;en;5;37 particles of light for 100 electrons;The secret was simple: the solution must be heated for exactly 20 minutes. If it is heated longer, more of a harmful substance forms. Getting the light we need with less power is the main task of lamp makers today.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v107361ca|en;en;6;37 particles of light for 100 electrons;"News from Emory University, 14.10.2026; paper in Nature. The working life is not given in the news.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v821d2222|en;en;7;37 particles of light for 100 electrons;The big question. Lamps marked “220 V, 40 W” and “220 V, 100 W” were joined in series. Which one is brighter?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -505,7 +505,7 @@
 5-2|vd8d72f25|en;en;162;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v961d7d46|en;en;163;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v70756044|en;en;164;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-2|va47a0627|en;en;165;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-2|va47a0627|en;en;165;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v748d9131|en;en;166;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v182c8573|en;en;167;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-2|v2a390354|en;en;168;Sources;"Emory University: hybrid LED efficiency, 14 October 2026; paper in Nature (numbers from the university's news).";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

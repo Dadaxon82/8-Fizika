@@ -172,7 +172,7 @@
 5-4|v6f368127|ru;ru;2;;Надпись на лампочке стёрлась. Сможете восстановить её с помощью двух приборов?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v7ec7f5fd|ru;ru;3;Кто и как измеряет рекорд?;1. Кто и как измеряет рекорд?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v9055b5fc|ru;ru;4;Кто и как измеряет рекорд?;В ноябре 2025 года в журнале Nature вышла статья о новом двухслойном светодиоде: его эффективность выше 45 процентов. В сообщении Китайской академии наук это названо рекордом для светодиодов такого типа. Два слоя, положенные друг на друга, повторно используют свет друг друга.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|v0d8c68cc|ru;ru;5;Кто и как измеряет рекорд?;За каждым таким рекордом стоит простая работа: измерить напряжение, измерить ток, вычислить мощность и сравнить с вышедшим светом. Сегодня вы сделаете первую половину этой работы: найдёте мощность, которую берёт лампочка.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|v0d8c68cc|ru;ru;5;Кто и как измеряет рекорд?;За каждым таким рекордом стоит простая работа: измерить напряжение, измерить ток, вычислить мощность и сравнить с излучаемым светом. Сегодня вы сделаете первую половину этой работы: найдёте мощность, которую берёт лампочка.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v840653de|ru;ru;6;Кто и как измеряет рекорд?;"Сообщение Китайской академии наук, 13.11.2025; Университет Эмори, 14.10.2026. Два устройства измеряли в разных лабораториях, поэтому сравнение приблизительное.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v1ba73e0e|ru;ru;7;Кто и как измеряет рекорд?;Проблемный вопрос. Напряжение на лампочке уменьшили в 2 раза. Мощность упадёт в 2 раза, в 4 раза или как-то иначе?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v583c99b4|ru;ru;8;Кто и как измеряет рекорд?;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -189,7 +189,7 @@
 5-4|v546b7f3f|ru;ru;19;Кто и как измеряет рекорд?;Результат. внешняя квантовая эффективность выше 45%;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v7f474716|ru;ru;20;Кто и как измеряет рекорд?;Условия. условия испытания в сообщении не указаны;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v3dcca277|ru;ru;21;Кто и как измеряет рекорд?;Статус. рецензируемое исследование, лабораторный образец;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|ved2cddda|ru;ru;22;Кто и как измеряет рекорд?;"Кто сообщил. авторы и академия; «мировой рекорд» это их оценка, независимого подтверждения мы не нашли";9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|ved2cddda|ru;ru;22;Кто и как измеряет рекорд?;"Кто сообщил. авторы и академия; «мировой рекорд» — это их оценка, независимого подтверждения мы не нашли";9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v1ce12cb9|ru;ru;23;Кто и как измеряет рекорд?;Источник. Китайская академия наук;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vc4ed0a3f|ru;ru;24;Кто и как измеряет рекорд?;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -200,12 +200,12 @@
 5-4|v9964b3b8|ru;ru;30;План работы;Цель: определить мощность лампочки при разных напряжениях и проверить её надпись.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v620064b8|ru;ru;31;План работы;Приборы: источник с регулировкой до 6 В, лампочка на 6 В, амперметр, вольтметр, ключ, провода.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v9757cbe4|ru;ru;32;План работы;Порядок сборки:;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|v7ecfdacc|ru;ru;33;План работы;Ключ открыт. Соедините источник, ключ, амперметр и лампочку последовательно в одно кольцо.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|v7ecfdacc|ru;ru;33;План работы;Ключ разомкнут. Соедините источник, ключ, амперметр и лампочку последовательно в одно кольцо.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v374fe14c|ru;ru;34;План работы;Подключите вольтметр к двум выводам лампочки.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v72890f64|ru;ru;35;План работы;Когда учитель проверит схему, замкните ключ.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v1d8875f9|ru;ru;36;План работы;Начните с 1–2 В и повышайте, не больше 6 В.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v539159c9|ru;ru;37;Насколько надёжен результат?;4. Насколько надёжен результат?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|v0c67652d|ru;ru;38;Насколько надёжен результат?;У каждого прибора есть погрешность. Мощность это произведение двух чисел, поэтому относительные погрешности складываются:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|v0c67652d|ru;ru;38;Насколько надёжен результат?;У каждого прибора есть погрешность. Мощность — это произведение двух чисел, поэтому относительные погрешности складываются:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v6103c2ed|ru;ru;39;Насколько надёжен результат?;Вольтметр: 0,02 В / 6 В ≈ 0,3%. Амперметр: 0,002 А / 0,5 А = 0,4%. Всего примерно 0,7%: P = 3,00 ± 0,02 Вт.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v32d1f18f|ru;ru;40;Насколько надёжен результат?;Если отличие от надписи больше этой погрешности, причина в самой лампочке: при производстве разница в несколько процентов обычна.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v05dc5565|ru;ru;41;3D-лаборатория: определение электрической мощности лампочки;5. 3D-лаборатория: определение электрической мощности лампочки;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -216,7 +216,7 @@
 5-4|vbb4e3b7d|ru;ru;46;3D-лаборатория: определение электрической мощности лампочки;В настоящей лаборатории. В настоящей работе тоже только до 6 В. Если лампочка горит дольше 1 минуты, её колба обжигает. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v6453d9a6|ru;ru;47;Почему не в 4 раза?;6. Почему не в 4 раза?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v7cdc0fdb|ru;ru;48;Почему не в 4 раза?;Передвиньте красную точку с 6 В на 3 В.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|v6480140e|ru;ru;49;Почему не в 4 раза?;Сплошная линия это лампочка, штриховая это резистор 12 Ом с постоянным сопротивлением.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|v6480140e|ru;ru;49;Почему не в 4 раза?;Сплошная линия — это лампочка, штриховая — это резистор 12 Ом с постоянным сопротивлением.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v929f1c8b|ru;ru;50;Почему не в 4 раза?;При постоянном сопротивлении мощность по P = U²/R упала бы в 4 раза: до 0,75 Вт. А у лампочки 1,02 Вт. При меньшем напряжении нить остывает, её сопротивление падает с 12 Ом до 8,8 Ом, и ток больше ожидаемого. А P = UI верно всегда: в ней нет предположений о сопротивлении.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vb84e5644|ru;ru;51;Мощность и её погрешность;7. Мощность и её погрешность;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|va4a26002|ru;ru;52;Мощность и её погрешность;"P равно U I, эпсилон P примерно равно эпсилон U плюс эпсилон I. U — напряжение на лампочке, В; I — ток в ней, А; ε — относительная погрешность, %.";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -229,7 +229,7 @@
 5-4|v62780314|ru;ru;59;Верны ли эти утверждения?;1. «У лампочки одна-единственная мощность».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v038f226a|ru;ru;60;Верны ли эти утверждения?;Надпись верна только для указанного напряжения. При другом напряжении мощность другая. Проверьте снова: сколько ватт при 2 В в вашей таблице?;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v91dbdfee|ru;ru;61;Верны ли эти утверждения?;2. «Чем больше цифр показывает прибор, тем точнее результат».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|va7c34364|ru;ru;62;Верны ли эти утверждения?;Число цифр и точность это разные вещи. Погрешность указана в паспорте прибора. Проверьте снова: амперметр показывает 0,500 А с погрешностью ±0,002 А: в каких пределах настоящее значение?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|va7c34364|ru;ru;62;Верны ли эти утверждения?;Число цифр и точность — это разные вещи. Погрешность указана в паспорте прибора. Проверьте снова: амперметр показывает 0,500 А с погрешностью ±0,002 А: в каких пределах настоящее значение?;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vf1c1ac1b|ru;ru;63;Верны ли эти утверждения?;3. «Вольтметр можно подключить и к источнику, разницы нет».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v683b1dc8|ru;ru;64;Верны ли эти утверждения?;На амперметре и проводах тоже падает напряжение. Измеряют на самих выводах лампочки. Проверьте снова: вырастет ли разница, если провода длинные и тонкие?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v873473ba|ru;ru;65;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -264,7 +264,7 @@
 5-4|v7d099650|ru;ru;94;Проверьте себя;D) 2 Вт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v417073e6|ru;ru;95;Проверьте себя;E) 0,125 Вт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v38e22c83|ru;ru;96;Проверьте себя;Верный ответ: D. 4 · 0,5 = 2.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|va5edaa16|ru;ru;97;Проверьте себя;4. Надпись 10 Вт, измерено 9,5 Вт. Сколько процентов разница?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|va5edaa16|ru;ru;97;Проверьте себя;4. Надпись 10 Вт, измерено 9,5 Вт. Сколько процентов составляет разница?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v773ca8e7|ru;ru;98;Проверьте себя;A) 0,5%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vb2e154f1|ru;ru;99;Проверьте себя;B) 9,5%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v5669a1e7|ru;ru;100;Проверьте себя;D) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -330,7 +330,7 @@
 5-4|vd973e6df|ru;ru;160;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v6c1baaa5|ru;ru;161;Итог;Упражнение 5.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vd8d72f25|ru;ru;162;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|va47a0627|ru;ru;163;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|va47a0627|ru;ru;163;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v748d9131|ru;ru;164;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v182c8573|ru;ru;165;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vc36f5c5d|ru;ru;166;Источники;Китайская академия наук: двухслойный перовскитный светодиод, 13 ноября 2025 года, статья в журнале Nature.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -406,7 +406,7 @@
 5-4|v89be2fee|en;en;67;Around us and in technology;Repair. A technician compares the measured power with the marking and finds the fault.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v0cf3d9e2|en;en;68;Around us and in technology;USB tester. It shows how many watts a charger really gives.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vcc49ca39|en;en;69;Around us and in technology;What do two layers give?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|vd00326e4|en;en;70;Around us and in technology;In an ordinary LED an electron passes the light-giving layer once. In a two-layer LED the layers are in series: the same electron works twice and may give a second photon. In return the voltage doubles too, because of the series connection. So “45 photons for 100 electrons” does not directly mean a saving in power: P = UI must also be known. That is why serious papers give lm/W along with the quantum efficiency.;37;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|vd00326e4|en;en;70;Around us and in technology;In an ordinary LED an electron passes through the light-emitting layer once. In a two-layer LED the layers are in series: the same electron works twice and may give a second photon. In return the voltage doubles too, because of the series connection. So “45 photons for 100 electrons” does not directly mean a saving in power: P = UI must also be known. That is why serious papers give lm/W along with the quantum efficiency.;37;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v582767d1|en;en;71;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|va1fb37c2|en;en;72;Around us and in technology;Mathematics. Plot the P(U) points on graph paper. Is it a parabola?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vc4212ba6|en;en;73;Around us and in technology;Technology. Can a Grade 6 student build the circuit from your instructions? Try it.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -433,7 +433,7 @@
 5-4|v7d099650|en;en;94;Check yourself;D) 2 W;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v417073e6|en;en;95;Check yourself;E) 0.125 W;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v38e22c83|en;en;96;Check yourself;Correct answer: D. 4 · 0.5 = 2.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|va5edaa16|en;en;97;Check yourself;4. Rated 10 W, measured 9.5 W. What is the difference?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|va5edaa16|en;en;97;Check yourself;4. Rated 10 W, measured 9.5 W. What is the difference in per cent?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v773ca8e7|en;en;98;Check yourself;A) 0.5%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vb2e154f1|en;en;99;Check yourself;B) 9.5%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v5669a1e7|en;en;100;Check yourself;D) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -465,7 +465,7 @@
 5-4|vb2e5f69f|en;en;126;Check yourself;Correct answer: E. Hot metal resists electrons more.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vd920580b|en;en;127;Check yourself;9. Why is a measurement repeated?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v19c99a04|en;en;128;Check yourself;A) to heat the bulb;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|v1f6eec52|en;en;129;Check yourself;B) to see chance errors;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|v1f6eec52|en;en;129;Check yourself;B) to see random errors;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v7a91778b|en;en;130;Check yourself;D) to pass the time;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v9db6e94e|en;en;131;Check yourself;E) to change the unit;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v7fa6a603|en;en;132;Check yourself;Correct answer: B. The spread shows how reliable it is.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -499,7 +499,7 @@
 5-4|vd973e6df|en;en;160;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v6c1baaa5|en;en;161;Wrap-up;Exercise 5.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vd8d72f25|en;en;162;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-4|va47a0627|en;en;163;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-4|va47a0627|en;en;163;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v748d9131|en;en;164;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|v182c8573|en;en;165;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-4|vc36f5c5d|en;en;166;Sources;Chinese Academy of Sciences: two-layer perovskite LED, 13 November 2025, paper in Nature.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

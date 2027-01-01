@@ -63,7 +63,7 @@
 1-4|v7c2f1038|uz;uz;62;Har sekundda qancha issiqlik?;8. Har sekundda qancha issiqlik?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v69d7c691|uz;uz;63;Har sekundda qancha issiqlik?;Devor yoki plastina orqali bir sekundda o‘tgan issiqlik yuza va haroratlar farqi ortsa ko‘payadi, qalinlik ortsa kamayadi:;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v4b32a2b5|uz;uz;64;Har sekundda qancha issiqlik?;"P teng Q bo‘lingan t teng surati: k S (T 1 minus T 2), maxraji: d. P issiqlik oqimi, W; k koeffitsiyent, W/(m·K); S yuza, m²; T₁ − T₂ ikki tomon haroratlari farqi, °C yoki K; d qalinlik, m.";24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v66de1180|uz;uz;65;Har sekundda qancha issiqlik?;Qachon ishlaydi? Ikki tomon harorati o‘zgarmay turgan, plastina tekis va bir xil moddadan bo‘lganda. Laboratoriyada blok isib borgani uchun oqim vaqt o‘tishi bilan kamayadi: blokni 60 va 120 sekunddagi isishi shuning uchun ikki marta farq qilmaydi.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v66de1180|uz;uz;65;Har sekundda qancha issiqlik?;Qachon ishlaydi? Ikki tomon harorati o‘zgarmay turgan, plastina tekis va bir xil moddadan bo‘lganda. Laboratoriyada blok isib borgani uchun oqim vaqt o‘tishi bilan kamayadi: blokning 60 va 120 sekunddagi isishi shuning uchun ikki marta farq qilmaydi.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v437e98f1|uz;uz;66;Har sekundda qancha issiqlik?;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v9dfd9d83|uz;uz;67;Har sekundda qancha issiqlik?;Diametri 10 mm, uzunligi 10 sm mis sterjenning uchlari 80 °C va 20 °C. Undan har sekundda qancha issiqlik o‘tadi?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v3734fb4f|uz;uz;68;Har sekundda qancha issiqlik?;Yuza: S teng pi r kvadrat teng 3,14 ko‘paytirilgan 0,005 kvadrat teng 7,85 ko‘paytirilgan 10 ning minus 5-darajasi m².;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -79,7 +79,7 @@
 1-4|vd2220abc|uz;uz;78;Atrofimizda va texnologiyada;10. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v4ec72961|uz;uz;79;Atrofimizda va texnologiyada;Oshxona. Qozon metalldan, dastasi yog‘och yoki plastmassadan.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v0fafbb96|uz;uz;80;Atrofimizda va texnologiyada;Termos. Qo‘sh devori orasida havo deyarli yo‘q: o‘tkazuvchanlik va konveksiya kamayadi. Yaltiroq sirt nurlanishni qaytaradi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd0b334fa|uz;uz;81;Atrofimizda va texnologiyada;Uy. Radiator qovurg‘alari yuzani kattalashtiradi: formuladagi S ortadi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd0b334fa|uz;uz;81;Atrofimizda va texnologiyada;Uy. Radiator qovurg‘alari havoga tegadigan yuzani kattalashtiradi: konveksiya va nurlanish bilan havoga ko‘proq issiqlik o‘tadi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vd890416b|uz;uz;82;Atrofimizda va texnologiyada;Maktab. Kompyuter ichidagi protsessor ustida aluminiy yoki mis qovurg‘alar bor. O‘chirilgan kompyuterda ularni toping.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v3323d992|uz;uz;83;Atrofimizda va texnologiyada;Protsessorni sovitish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v1b838f22|uz;uz;84;Atrofimizda va texnologiyada;Mikrosxemada issiqlik tirnoqdek yuzada paydo bo‘ladi. U avval metall plastinaga, keyin keng qovurg‘alarga, oxirida havoga o‘tadi. Zanjirning eng yomon o‘tkazadigan bo‘lagi butun oqimni cheklaydi, xuddi tor joyda tirbandlik bo‘lgani kabi. Bor arsenidi yarimo‘tkazgich ham bo‘lgani uchun olimlar uni mikrosxemaning o‘ziga yaqin joyda ishlatishga umid qilmoqda. Hozircha bu maqsad, tayyor qurilma emas.;51;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -88,106 +88,110 @@
 1-4|vf9aad7b1|uz;uz;87;Atrofimizda va texnologiyada;Matematika. P va d teskari proporsional. Qalinlik 3 marta ortsa, oqim necha marta kamayadi?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vbe1e9ac4|uz;uz;88;Atrofimizda va texnologiyada;Mas’uliyat savoli. Bor arsenidi tarkibida zaharli arsen bor. Yangi mikrosxemalar chiqindisi bilan nima qilish kerakligini kim, qachon o‘ylashi lozim?;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v10601353|uz;uz;89;Haqiqiy suratlarda;11. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v91a02326|uz;uz;90;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcc569d46|uz;uz;91;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5dca71fa|uz;uz;92;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1c403953|uz;uz;93;O‘zingizni tekshiring;1. Issiqlik o‘tkazuvchanlikda nima ko‘chadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3b4e91f6|uz;uz;94;O‘zingizni tekshiring;A) Modda va energiya birga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v36c27953|uz;uz;95;O‘zingizni tekshiring;B) Energiya, modda ko‘chmaydi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5c2fddfb|uz;uz;96;O‘zingizni tekshiring;D) Faqat modda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va7b0e90c|uz;uz;97;O‘zingizni tekshiring;E) Sovuqlik;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5a680b8f|uz;uz;98;O‘zingizni tekshiring;To‘g‘ri javob: B. Zarralar o‘z joyida titrab, energiyani qo‘shnisiga beradi.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v39c3367e|uz;uz;99;O‘zingizni tekshiring;2. Bo‘shliqda issiqlik qanday uzatiladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdbf41524|uz;uz;100;O‘zingizni tekshiring;A) Konveksiya bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v88c5f498|uz;uz;101;O‘zingizni tekshiring;B) O‘tkazuvchanlik bilan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve59efe12|uz;uz;102;O‘zingizni tekshiring;D) Faqat nurlanish bilan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcda76503|uz;uz;103;O‘zingizni tekshiring;E) Umuman uzatilmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4dc87163|uz;uz;104;O‘zingizni tekshiring;To‘g‘ri javob: D. Nurlanishga modda kerak emas.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb0305f4d|uz;uz;105;O‘zingizni tekshiring;3. Konveksiya qayerda bo‘lmaydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve75a8f3e|uz;uz;106;O‘zingizni tekshiring;A) Qattiq jismda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb5070ebc|uz;uz;107;O‘zingizni tekshiring;B) Suvda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8f5df7ad|uz;uz;108;O‘zingizni tekshiring;D) Havoda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdc7dffbe|uz;uz;109;O‘zingizni tekshiring;E) Moyda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vfccbc24b|uz;uz;110;O‘zingizni tekshiring;To‘g‘ri javob: A. Qattiq jismda modda oqmaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v87269ff3|uz;uz;111;O‘zingizni tekshiring;4. Metallar issiqlikni nega yaxshi o‘tkazadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va1395f86|uz;uz;112;O‘zingizni tekshiring;A) Ular og‘ir;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v76e24f6c|uz;uz;113;O‘zingizni tekshiring;B) Erkin elektronlar energiyani tez tashiydi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v9f29548f|uz;uz;114;O‘zingizni tekshiring;D) Ular yaltiroq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf30db49f|uz;uz;115;O‘zingizni tekshiring;E) Ularda havo ko‘p;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v78022cd8|uz;uz;116;O‘zingizni tekshiring;To‘g‘ri javob: B. Elektronlar butun kristall bo‘ylab harakatlanadi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5babf41c|uz;uz;117;O‘zingizni tekshiring;5. Devor qalinligi 3 marta oshirilsa, oqim …;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v894111b4|uz;uz;118;O‘zingizni tekshiring;A) 3 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v519bd5b1|uz;uz;119;O‘zingizni tekshiring;B) 9 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4197631d|uz;uz;120;O‘zingizni tekshiring;D) o‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v06166d00|uz;uz;121;O‘zingizni tekshiring;E) 3 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8f17f860|uz;uz;122;O‘zingizni tekshiring;To‘g‘ri javob: E. P qalinlikka teskari proporsional.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vac7e3466|uz;uz;123;O‘zingizni tekshiring;6. Qaysi modda eng yaxshi izolyator?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v73e38397|uz;uz;124;O‘zingizni tekshiring;A) Tinch havo;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v58e710c5|uz;uz;125;O‘zingizni tekshiring;B) Suv;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd08890aa|uz;uz;126;O‘zingizni tekshiring;D) Shisha;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v98ad88b1|uz;uz;127;O‘zingizni tekshiring;E) Po‘lat;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vccf1ab44|uz;uz;128;O‘zingizni tekshiring;To‘g‘ri javob: A. Havoning k si 0,024 W/(m·K).;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v420c9127|uz;uz;129;O‘zingizni tekshiring;7. Isitish batareyasi nega deraza ostiga qo‘yiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v9c3eb5b3|uz;uz;130;O‘zingizni tekshiring;A) Shunda u kamroq joy oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v590bd205|uz;uz;131;O‘zingizni tekshiring;B) Oyna uni isitadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v2556a150|uz;uz;132;O‘zingizni tekshiring;D) Ko‘tarilgan iliq havo derazadan keladigan sovuq havoni to‘sadi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf900b3a1|uz;uz;133;O‘zingizni tekshiring;E) Nurlanish yo‘qoladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v00a26dc0|uz;uz;134;O‘zingizni tekshiring;To‘g‘ri javob: D. Xonada aylanma konveksiya hosil bo‘ladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcc1b4e78|uz;uz;135;O‘zingizni tekshiring;8. Termos ichi nega yaltiroq?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v46d6ee3c|uz;uz;136;O‘zingizni tekshiring;A) Konveksiyani kuchaytirish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v89d15600|uz;uz;137;O‘zingizni tekshiring;B) Chiroyli bo‘lishi uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v7692a4d2|uz;uz;138;O‘zingizni tekshiring;D) Choyni isitish uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf07ba057|uz;uz;139;O‘zingizni tekshiring;E) Nurlanishni qaytarish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1a7b986c|uz;uz;140;O‘zingizni tekshiring;To‘g‘ri javob: E. Yaltiroq sirt issiqlik nurlarini kam yutadi va kam chiqaradi.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb37b1376|uz;uz;141;O‘zingizni tekshiring;9. P = k·S·ΔT/d da P ning birligi qaysi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v55d205c0|uz;uz;142;O‘zingizni tekshiring;A) joul;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2925ae9|uz;uz;143;O‘zingizni tekshiring;B) vatt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v411fc265|uz;uz;144;O‘zingizni tekshiring;D) gradus;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v2398fc37|uz;uz;145;O‘zingizni tekshiring;E) metr;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve0a6f10a|uz;uz;146;O‘zingizni tekshiring;To‘g‘ri javob: B. Oqim har sekundda o‘tgan joullarni bildiradi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3cae1829|uz;uz;147;O‘zingizni tekshiring;10. Bir xonadagi metall va yog‘ochga tegdik. Metall sovuqroq tuyuldi, chunki …;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v72dee168|uz;uz;148;O‘zingizni tekshiring;A) uning harorati pastroq;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v7c4e2cf8|uz;uz;149;O‘zingizni tekshiring;B) u sovuqlik chiqaradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v49007632|uz;uz;150;O‘zingizni tekshiring;D) u qo‘ldan issiqlikni tezroq oladi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v544e11a6|uz;uz;151;O‘zingizni tekshiring;E) yog‘och o‘zi isiydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3e02cfbe|uz;uz;152;O‘zingizni tekshiring;To‘g‘ri javob: D. Ikkalasi ham xona haroratida.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2b3bfa6|uz;uz;153;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf26a7f2b|uz;uz;154;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va1c4e89e|uz;uz;155;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v354dc9af|uz;uz;156;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6802cb46|uz;uz;157;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vbc142b42|uz;uz;158;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5ddd15b3|uz;uz;159;Loyiha: sovitish qovurg‘asi;14. Loyiha: sovitish qovurg‘asi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vde6c6cf0|uz;uz;160;Loyiha: sovitish qovurg‘asi;Vazifa. Issiq suvli banka uchun alyuminiy folgadan sovitgich yasang va u sovishni qanchalik tezlatganini o‘lchang.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vda002a4f|uz;uz;161;Loyiha: sovitish qovurg‘asi;Material: ikkita bir xil metall banka, folga, termometr, iliq suv;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6ee8df7c|uz;uz;162;Loyiha: sovitish qovurg‘asi;Cheklov: suv 45 °C dan oshmaydi, folga chetlari o‘tkir bo‘lishi mumkin, qirqqan joyni buklang;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v790ab5be|uz;uz;163;Loyiha: sovitish qovurg‘asi;Mahsulot: qovurg‘ali va qovurg‘asiz bankaning 20 minutlik sovish grafigi;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdd308f18|uz;uz;164;Loyiha: sovitish qovurg‘asi;Sinash: suv massasi va boshlang‘ich harorat bir xil, har 4 minutda o‘lchov;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf6e13084|uz;uz;165;Loyiha: sovitish qovurg‘asi;Takomillashtirish: qovurg‘alar sonini o‘zgartirib, qaysi biri foydaliroqligini toping;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1416d823|uz;uz;166;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v0d3e9005|uz;uz;167;Bilimlar xaritasi;Qiziqish. Misdan yaxshi kristall;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8e1bbda0|uz;uz;168;Bilimlar xaritasi;Qurilma. Protsessor sovitgichi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2d18061|uz;uz;169;Bilimlar xaritasi;Hodisa. Issiqlik o‘tkazuvchanlik;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vfcf9d78c|uz;uz;170;Bilimlar xaritasi;Mavzu. P = kSΔT/d;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2b7d77d|uz;uz;171;Bilimlar xaritasi;Tajriba. Besh sterjen;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va5461f8e|uz;uz;172;Bilimlar xaritasi;Kasb. Materialshunos, elektronika muhandisi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf75c0f15|uz;uz;173;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd973e6df|uz;uz;174;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4f66cfa3|uz;uz;175;Yakun;1.4-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd8d72f25|uz;uz;176;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va47a0627|uz;uz;177;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v748d9131|uz;uz;178;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va9541a2d|uz;uz;179;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd93922be|uz;uz;180;Manbalar;Xyuston universiteti xabari, EurekAlert, 2025-yil 21-oktabr.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ved13f86c|uz;uz;181;Manbalar;HyperPhysics, issiqlik o‘tkazuvchanlik jadvali.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v29af6c09|uz;uz;182;Manbalar;OpenStax, College Physics for AP Courses, 14.5.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vc6cb979e|uz;uz;183;Manbalar;Philip Harris: issiqlik izolyatorlari amaliy ishi.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6067ee70|uz;uz;184;Manbalar;Zanglamaydigan po‘lat uchun 14 W/(m·K) taxminiy qiymat, faqat topshiriq uchun olingan.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd39a143c|uz;uz;185;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc3ba5dd9|uz;uz;90;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vbf6e3e61|uz;uz;91;Haqiqiy suratlarda;Qizigan havo shamlar ustidan tik ko‘tarilyapti: bu konveksiya. Ko‘zga ko‘rinmaydigan oqimni shliren usuli ko‘rsatgan, ranglar shartli va haroratni bildirmaydi. Kosmik stansiyada bunday ustunlar nega paydo bo‘lmaydi?;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v072774e3|uz;uz;92;Haqiqiy suratlarda;Kesilgan, kichraytirilgan.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vafd0a27b|uz;uz;93;Haqiqiy suratlarda;Kompyuter protsessori ustidagi radiator. Issiqlik protsessordan mis naychalar orqali 45 ta yupqa aluminiy qovurg‘aga, ulardan havoga o‘tadi. Masalan, tomoni 10 cm bo‘lgan 45 ta kvadrat qovurg‘aning ikki tomoni birga 0,9 m² yuza beradi.;30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcab5975d|uz;uz;94;Haqiqiy suratlarda;Kichraytirilgan.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcc569d46|uz;uz;95;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5dca71fa|uz;uz;96;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1c403953|uz;uz;97;O‘zingizni tekshiring;1. Issiqlik o‘tkazuvchanlikda nima ko‘chadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3b4e91f6|uz;uz;98;O‘zingizni tekshiring;A) Modda va energiya birga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v36c27953|uz;uz;99;O‘zingizni tekshiring;B) Energiya, modda ko‘chmaydi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5c2fddfb|uz;uz;100;O‘zingizni tekshiring;D) Faqat modda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va7b0e90c|uz;uz;101;O‘zingizni tekshiring;E) Sovuqlik;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5a680b8f|uz;uz;102;O‘zingizni tekshiring;To‘g‘ri javob: B. Zarralar o‘z joyida titrab, energiyani qo‘shnisiga beradi.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v39c3367e|uz;uz;103;O‘zingizni tekshiring;2. Bo‘shliqda issiqlik qanday uzatiladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdbf41524|uz;uz;104;O‘zingizni tekshiring;A) Konveksiya bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v88c5f498|uz;uz;105;O‘zingizni tekshiring;B) O‘tkazuvchanlik bilan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve59efe12|uz;uz;106;O‘zingizni tekshiring;D) Faqat nurlanish bilan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcda76503|uz;uz;107;O‘zingizni tekshiring;E) Umuman uzatilmaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4dc87163|uz;uz;108;O‘zingizni tekshiring;To‘g‘ri javob: D. Nurlanishga modda kerak emas.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb0305f4d|uz;uz;109;O‘zingizni tekshiring;3. Konveksiya qayerda bo‘lmaydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve75a8f3e|uz;uz;110;O‘zingizni tekshiring;A) Qattiq jismda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb5070ebc|uz;uz;111;O‘zingizni tekshiring;B) Suvda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8f5df7ad|uz;uz;112;O‘zingizni tekshiring;D) Havoda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdc7dffbe|uz;uz;113;O‘zingizni tekshiring;E) Moyda;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vfccbc24b|uz;uz;114;O‘zingizni tekshiring;To‘g‘ri javob: A. Qattiq jismda modda oqmaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v87269ff3|uz;uz;115;O‘zingizni tekshiring;4. Metallar issiqlikni nega yaxshi o‘tkazadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va1395f86|uz;uz;116;O‘zingizni tekshiring;A) Ular og‘ir;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v76e24f6c|uz;uz;117;O‘zingizni tekshiring;B) Erkin elektronlar energiyani tez tashiydi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v9f29548f|uz;uz;118;O‘zingizni tekshiring;D) Ular yaltiroq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf30db49f|uz;uz;119;O‘zingizni tekshiring;E) Ularda havo ko‘p;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v78022cd8|uz;uz;120;O‘zingizni tekshiring;To‘g‘ri javob: B. Elektronlar butun kristall bo‘ylab harakatlanadi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5babf41c|uz;uz;121;O‘zingizni tekshiring;5. Devor qalinligi 3 marta oshirilsa, oqim …;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v894111b4|uz;uz;122;O‘zingizni tekshiring;A) 3 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v519bd5b1|uz;uz;123;O‘zingizni tekshiring;B) 9 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4197631d|uz;uz;124;O‘zingizni tekshiring;D) o‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v06166d00|uz;uz;125;O‘zingizni tekshiring;E) 3 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8f17f860|uz;uz;126;O‘zingizni tekshiring;To‘g‘ri javob: E. P qalinlikka teskari proporsional.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vac7e3466|uz;uz;127;O‘zingizni tekshiring;6. Qaysi modda eng yaxshi izolyator?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v73e38397|uz;uz;128;O‘zingizni tekshiring;A) Tinch havo;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v58e710c5|uz;uz;129;O‘zingizni tekshiring;B) Suv;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd08890aa|uz;uz;130;O‘zingizni tekshiring;D) Shisha;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v98ad88b1|uz;uz;131;O‘zingizni tekshiring;E) Po‘lat;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vccf1ab44|uz;uz;132;O‘zingizni tekshiring;To‘g‘ri javob: A. Havoning k si 0,024 W/(m·K).;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v420c9127|uz;uz;133;O‘zingizni tekshiring;7. Isitish batareyasi nega deraza ostiga qo‘yiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v9c3eb5b3|uz;uz;134;O‘zingizni tekshiring;A) Shunda u kamroq joy oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v590bd205|uz;uz;135;O‘zingizni tekshiring;B) Oyna uni isitadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v2556a150|uz;uz;136;O‘zingizni tekshiring;D) Ko‘tarilgan iliq havo derazadan keladigan sovuq havoni to‘sadi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf900b3a1|uz;uz;137;O‘zingizni tekshiring;E) Nurlanish yo‘qoladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v00a26dc0|uz;uz;138;O‘zingizni tekshiring;To‘g‘ri javob: D. Xonada aylanma konveksiya hosil bo‘ladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcc1b4e78|uz;uz;139;O‘zingizni tekshiring;8. Termos ichi nega yaltiroq?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v46d6ee3c|uz;uz;140;O‘zingizni tekshiring;A) Konveksiyani kuchaytirish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v89d15600|uz;uz;141;O‘zingizni tekshiring;B) Chiroyli bo‘lishi uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v7692a4d2|uz;uz;142;O‘zingizni tekshiring;D) Choyni isitish uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf07ba057|uz;uz;143;O‘zingizni tekshiring;E) Nurlanishni qaytarish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1a7b986c|uz;uz;144;O‘zingizni tekshiring;To‘g‘ri javob: E. Yaltiroq sirt issiqlik nurlarini kam yutadi va kam chiqaradi.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb37b1376|uz;uz;145;O‘zingizni tekshiring;9. P = k·S·ΔT/d da P ning birligi qaysi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v55d205c0|uz;uz;146;O‘zingizni tekshiring;A) joul;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2925ae9|uz;uz;147;O‘zingizni tekshiring;B) vatt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v411fc265|uz;uz;148;O‘zingizni tekshiring;D) gradus;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v2398fc37|uz;uz;149;O‘zingizni tekshiring;E) metr;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve0a6f10a|uz;uz;150;O‘zingizni tekshiring;To‘g‘ri javob: B. Oqim har sekundda o‘tgan joullarni bildiradi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3cae1829|uz;uz;151;O‘zingizni tekshiring;10. Bir xonadagi metall va yog‘ochga tegdik. Metall sovuqroq tuyuldi, chunki …;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v72dee168|uz;uz;152;O‘zingizni tekshiring;A) uning harorati pastroq;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v7c4e2cf8|uz;uz;153;O‘zingizni tekshiring;B) u sovuqlik chiqaradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v49007632|uz;uz;154;O‘zingizni tekshiring;D) u qo‘ldan issiqlikni tezroq oladi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v544e11a6|uz;uz;155;O‘zingizni tekshiring;E) yog‘och o‘zi isiydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3e02cfbe|uz;uz;156;O‘zingizni tekshiring;To‘g‘ri javob: D. Ikkalasi ham xona haroratida.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2b3bfa6|uz;uz;157;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf26a7f2b|uz;uz;158;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va1c4e89e|uz;uz;159;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v354dc9af|uz;uz;160;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6802cb46|uz;uz;161;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vbc142b42|uz;uz;162;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5ddd15b3|uz;uz;163;Loyiha: sovitish qovurg‘asi;14. Loyiha: sovitish qovurg‘asi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vde6c6cf0|uz;uz;164;Loyiha: sovitish qovurg‘asi;Vazifa. Issiq suvli banka uchun alyuminiy folgadan sovitgich yasang va u sovishni qanchalik tezlatganini o‘lchang.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vda002a4f|uz;uz;165;Loyiha: sovitish qovurg‘asi;Material: ikkita bir xil metall banka, folga, termometr, iliq suv;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6ee8df7c|uz;uz;166;Loyiha: sovitish qovurg‘asi;Cheklov: suv 45 °C dan oshmaydi, folga chetlari o‘tkir bo‘lishi mumkin, qirqqan joyni buklang;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v790ab5be|uz;uz;167;Loyiha: sovitish qovurg‘asi;Mahsulot: qovurg‘ali va qovurg‘asiz bankaning 20 minutlik sovish grafigi;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdd308f18|uz;uz;168;Loyiha: sovitish qovurg‘asi;Sinash: suv massasi va boshlang‘ich harorat bir xil, har 4 minutda o‘lchov;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf6e13084|uz;uz;169;Loyiha: sovitish qovurg‘asi;Takomillashtirish: qovurg‘alar sonini o‘zgartirib, qaysi biri foydaliroqligini toping;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1416d823|uz;uz;170;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v0d3e9005|uz;uz;171;Bilimlar xaritasi;Qiziqish. Misdan yaxshi kristall;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8e1bbda0|uz;uz;172;Bilimlar xaritasi;Qurilma. Protsessor sovitgichi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2d18061|uz;uz;173;Bilimlar xaritasi;Hodisa. Issiqlik o‘tkazuvchanlik;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vfcf9d78c|uz;uz;174;Bilimlar xaritasi;Mavzu. P = kSΔT/d;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2b7d77d|uz;uz;175;Bilimlar xaritasi;Tajriba. Besh sterjen;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va5461f8e|uz;uz;176;Bilimlar xaritasi;Kasb. Materialshunos, elektronika muhandisi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf75c0f15|uz;uz;177;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd973e6df|uz;uz;178;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4f66cfa3|uz;uz;179;Yakun;1.4-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd8d72f25|uz;uz;180;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va47a0627|uz;uz;181;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v748d9131|uz;uz;182;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va9541a2d|uz;uz;183;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd93922be|uz;uz;184;Manbalar;Xyuston universiteti xabari, EurekAlert, 2025-yil 21-oktabr.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ved13f86c|uz;uz;185;Manbalar;HyperPhysics, issiqlik o‘tkazuvchanlik jadvali.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v29af6c09|uz;uz;186;Manbalar;OpenStax, College Physics for AP Courses, 14.5.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc6cb979e|uz;uz;187;Manbalar;Philip Harris: issiqlik izolyatorlari amaliy ishi.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6067ee70|uz;uz;188;Manbalar;Zanglamaydigan po‘lat uchun 14 W/(m·K) taxminiy qiymat, faqat topshiriq uchun olingan.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd39a143c|uz;uz;189;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v8854aa89|ru;ru;1;;1.4. Теплопередача: теплопроводность, конвекция и излучение;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v16caf3fb|ru;ru;2;;Металлическая ложка, тёплый воздух и солнечный луч: энергия приходит к нам тремя путями. Какой когда работает?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v6e3401dd|ru;ru;3;В пять раз лучше меди;1. В пять раз лучше меди;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3b0b444a|ru;ru;4;В пять раз лучше меди;В октябре 2025 года учёные Хьюстонского университета сообщили о кристалле, который проводит тепло более чем в пять раз лучше меди. Это арсенид бора. Теплопроводность его очень чистых кристаллов превысила 2100 Вт/(м·K), у меди это число около 385.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3b0b444a|ru;ru;4;В пять раз лучше меди;В октябре 2025 года учёные Хьюстонского университета сообщили о кристалле, который проводит тепло более чем в пять раз лучше меди. Это арсенид бора. Теплопроводность его очень чистых кристаллов превысила 2100 Вт/(м·К), у меди это число около 385.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vf7838802|ru;ru;5;В пять раз лучше меди;Прежние расчёты говорили, что для этого вещества больше 1360 быть не может. Когда учёные лучше очистили мышьяк и уменьшили число дефектов кристалла, опыт превзошёл теорию. Теперь теорию придётся исправлять.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v46727b2a|ru;ru;6;В пять раз лучше меди;Значения для меди, алюминия и стали из таблицы HyperPhysics, для арсенида бора из сообщения Хьюстонского университета.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v4348a5a7|ru;ru;7;В пять раз лучше меди;Проблемный вопрос. Процессор телефона мал, но быстро нагревается. Из какого вещества и каких размеров должна быть пластина, которая выводит из него тепло?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -202,7 +206,7 @@
 1-4|v33349e9b|ru;ru;16;В пять раз лучше меди;Движутся быстрее, а в твёрдом теле сильнее колеблются. Это знакомо по темам 1.1 и 1.3.;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v3c3cae98|ru;ru;17;В пять раз лучше меди;Название. Новая теплопроводность в кристаллах арсенида бора (BAs);6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v2eb733be|ru;ru;18;В пять раз лучше меди;Дата сообщения. статья 10 октября 2025 года, сообщение 21 октября;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v33856d34|ru;ru;19;В пять раз лучше меди;Результат. выше 2100 Вт/(м·K);3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v33856d34|ru;ru;19;В пять раз лучше меди;Результат. выше 2100 Вт/(м·К);3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v0a42ab94|ru;ru;20;В пять раз лучше меди;Условия. комнатная температура, лабораторные кристаллы высокой чистоты;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vf9ca528a|ru;ru;21;В пять раз лучше меди;Статус. научный опыт, журнал Materials Today. Не массовый продукт;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v27cbd2aa|ru;ru;22;В пять раз лучше меди;Кто сообщил. Хьюстонский университет (группа Zhifeng Ren). Фраза «может быть лучше алмаза» высказана как возможность;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -217,7 +221,7 @@
 1-4|vdb1b54b5|ru;ru;31;Теплопроводность;При теплопроводности энергия переходит от горячей части тела к холодной, а вещество не переносится. Частицы у горячего конца сильнее колеблются и толкают соседей, а те следующих. В металлах есть ещё свободные электроны. Они быстро движутся по кристаллу и уносят энергию гораздо дальше. Поэтому металл проводит хорошо.;28;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v16e8c4eb|ru;ru;32;Хорошие и плохие проводники тепла;4. Хорошие и плохие проводники тепла;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vc313c264|ru;ru;33;Хорошие и плохие проводники тепла;Это свойство вещества задаёт коэффициент теплопроводности k. Чем он больше, тем быстрее проходит тепло.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v05cfbed3|ru;ru;34;Хорошие и плохие проводники тепла;Вещество. k, Вт/(м·K). Где это полезно;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v05cfbed3|ru;ru;34;Хорошие и плохие проводники тепла;Вещество. k, Вт/(м·К). Где это полезно;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v84c66a11|ru;ru;35;Хорошие и плохие проводники тепла;медь. 385. охлаждающая пластина, трубка нагревателя;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v74fbdc19|ru;ru;36;Хорошие и плохие проводники тепла;алюминий. 205. котёл, радиатор;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v77a527c2|ru;ru;37;Хорошие и плохие проводники тепла;латунь. 109. кран, арматура;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -240,14 +244,14 @@
 1-4|v9919a6e7|ru;ru;54;3D-лаборатория: какой стержень проводит быстрее?;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v41cf33ae|ru;ru;55;3D-лаборатория: какой стержень проводит быстрее?;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v9aee3f4a|ru;ru;56;3D-лаборатория: какой стержень проводит быстрее?;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v77fa1e07|ru;ru;57;3D-лаборатория: какой стержень проводит быстрее?;В настоящей лаборатории. Вода при 80 °C обжигает. Ванну наполняет учитель, стержень соединяют в перчатках. Стеклянный стержень может сломаться, на него не давят. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v77fa1e07|ru;ru;57;3D-лаборатория: какой стержень проводит быстрее?;В настоящей лаборатории. Вода при 80 °C обжигает. Ванну наполняет учитель, стержень устанавливают в перчатках. Стеклянный стержень может сломаться, на него не давят. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v2b80a982|ru;ru;58;От частицы к частице;7. От частицы к частице;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vc76db811|ru;ru;59;От частицы к частице;Горячий конец каждого стержня был при 80 °C, но блоки нагрелись по-разному. Разница только в веществе. На модели ниже увеличьте проводимость и посмотрите, как быстро энергия доходит до холодного конца.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc76db811|ru;ru;59;От частицы к частице;Горячий конец каждого стержня был при 80 °C, но блоки нагрелись по-разному. Разница только в веществе. На модели ниже увеличьте теплопроводность и посмотрите, как быстро энергия доходит до холодного конца.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v1ec95a2b|ru;ru;60;От частицы к частице;"Цепочка частиц. Размах колебаний показывает, насколько высока температура; размеры увеличены.";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v23a5510c|ru;ru;61;От частицы к частице;В стекле нет свободных электронов, энергия идёт только через колебания соседних частиц. В воздухе частицы далеко друг от друга и редко сталкиваются, поэтому он проводит очень плохо. В этом секрет пуха, шерсти и пены: внутри много неподвижного воздуха.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v7c2f1038|ru;ru;62;Сколько теплоты за каждую секунду?;8. Сколько теплоты за каждую секунду?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v69d7c691|ru;ru;63;Сколько теплоты за каждую секунду?;Теплота, проходящая через стену или пластину за секунду, растёт с площадью и разностью температур и уменьшается с толщиной:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4b32a2b5|ru;ru;64;Сколько теплоты за каждую секунду?;"P равно Q делить на t равно числитель: k S (T 1 минус T 2), знаменатель: d. P тепловой поток, Вт; k коэффициент, Вт/(м·K); S площадь, м²; T₁ − T₂ разность температур сторон, °C или K; d толщина, м.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4b32a2b5|ru;ru;64;Сколько теплоты за каждую секунду?;"P равно Q делить на t равно числитель: k S (T 1 минус T 2), знаменатель: d. P — тепловой поток, Вт; k — коэффициент, Вт/(м·К); S — площадь, м²; T₁ − T₂ — разность температур сторон, °C или К; d — толщина, м.";18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v66de1180|ru;ru;65;Сколько теплоты за каждую секунду?;Когда работает? Когда температуры сторон постоянны, а пластина плоская и однородная. В лаборатории блок постепенно нагревается, и поток со временем уменьшается: поэтому нагрев за 60 и 120 секунд различается не вдвое.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v437e98f1|ru;ru;66;Сколько теплоты за каждую секунду?;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v9dfd9d83|ru;ru;67;Сколько теплоты за каждую секунду?;Концы медного стержня диаметром 10 мм и длиной 10 см имеют температуры 80 °C и 20 °C. Сколько теплоты проходит по нему за секунду?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -264,7 +268,7 @@
 1-4|vd2220abc|ru;ru;78;Вокруг нас и в технике;10. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v4ec72961|ru;ru;79;Вокруг нас и в технике;Кухня. Котёл металлический, а ручка деревянная или пластмассовая.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v0fafbb96|ru;ru;80;Вокруг нас и в технике;Термос. Между двойными стенками почти нет воздуха: теплопроводность и конвекция уменьшаются. Блестящая поверхность отражает излучение.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd0b334fa|ru;ru;81;Вокруг нас и в технике;Дом. Рёбра радиатора увеличивают площадь: в формуле растёт S.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd0b334fa|ru;ru;81;Вокруг нас и в технике;Дом. Рёбра радиатора увеличивают площадь, соприкасающуюся с воздухом: конвекцией и излучением воздух получает больше теплоты.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vd890416b|ru;ru;82;Вокруг нас и в технике;Школа. На процессоре внутри компьютера есть алюминиевые или медные рёбра. Найдите их в выключенном компьютере.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v3323d992|ru;ru;83;Вокруг нас и в технике;Охлаждение процессора;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v1b838f22|ru;ru;84;Вокруг нас и в технике;В микросхеме тепло возникает на площади с ноготь. Сначала оно идёт в металлическую пластину, потом в широкие рёбра и наконец в воздух. Худшее звено цепочки ограничивает весь поток, как узкое место на дороге создаёт пробку. Арсенид бора ещё и полупроводник, поэтому учёные надеются применить его близко к самой микросхеме. Пока это цель, а не готовое устройство.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -273,102 +277,106 @@
 1-4|vf9aad7b1|ru;ru;87;Вокруг нас и в технике;Математика. P и d обратно пропорциональны. Во сколько раз уменьшится поток, если толщина вырастет в 3 раза?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vbe1e9ac4|ru;ru;88;Вокруг нас и в технике;Вопрос об ответственности. В арсениде бора есть ядовитый мышьяк. Кто и когда должен подумать, что делать с отходами новых микросхем?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v10601353|ru;ru;89;На настоящих фотографиях;11. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v91a02326|ru;ru;90;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcc569d46|ru;ru;91;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5dca71fa|ru;ru;92;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1c403953|ru;ru;93;Проверьте себя;1. Что переносится при теплопроводности?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3b4e91f6|ru;ru;94;Проверьте себя;A) Вещество вместе с энергией;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v36c27953|ru;ru;95;Проверьте себя;B) Энергия, а вещество не переносится;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5c2fddfb|ru;ru;96;Проверьте себя;D) Только вещество;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va7b0e90c|ru;ru;97;Проверьте себя;E) Холод;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5a680b8f|ru;ru;98;Проверьте себя;Верный ответ: B. Частицы колеблются на местах и передают энергию соседям.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v39c3367e|ru;ru;99;Проверьте себя;2. Как передаётся теплота в пустоте?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdbf41524|ru;ru;100;Проверьте себя;A) Конвекцией;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v88c5f498|ru;ru;101;Проверьте себя;B) Теплопроводностью;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve59efe12|ru;ru;102;Проверьте себя;D) Только излучением;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcda76503|ru;ru;103;Проверьте себя;E) Никак;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4dc87163|ru;ru;104;Проверьте себя;Верный ответ: D. Излучению вещество не нужно.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb0305f4d|ru;ru;105;Проверьте себя;3. Где не бывает конвекции?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve75a8f3e|ru;ru;106;Проверьте себя;A) В твёрдом теле;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb5070ebc|ru;ru;107;Проверьте себя;B) В воде;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8f5df7ad|ru;ru;108;Проверьте себя;D) В воздухе;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdc7dffbe|ru;ru;109;Проверьте себя;E) В масле;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vfccbc24b|ru;ru;110;Проверьте себя;Верный ответ: A. В твёрдом теле вещество не течёт.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v87269ff3|ru;ru;111;Проверьте себя;4. Почему металлы хорошо проводят тепло?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va1395f86|ru;ru;112;Проверьте себя;A) Они тяжёлые;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v76e24f6c|ru;ru;113;Проверьте себя;B) Свободные электроны быстро переносят энергию;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v9f29548f|ru;ru;114;Проверьте себя;D) Они блестящие;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf30db49f|ru;ru;115;Проверьте себя;E) В них много воздуха;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v78022cd8|ru;ru;116;Проверьте себя;Верный ответ: B. Электроны движутся по всему кристаллу.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5babf41c|ru;ru;117;Проверьте себя;5. Если стену сделать в 3 раза толще, поток …;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v894111b4|ru;ru;118;Проверьте себя;A) вырастет в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v519bd5b1|ru;ru;119;Проверьте себя;B) уменьшится в 9 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4197631d|ru;ru;120;Проверьте себя;D) не меняется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v06166d00|ru;ru;121;Проверьте себя;E) уменьшится в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8f17f860|ru;ru;122;Проверьте себя;Верный ответ: E. P обратно пропорционален толщине.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vac7e3466|ru;ru;123;Проверьте себя;6. Какое вещество лучше всего изолирует?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v73e38397|ru;ru;124;Проверьте себя;A) Неподвижный воздух;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v58e710c5|ru;ru;125;Проверьте себя;B) Вода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd08890aa|ru;ru;126;Проверьте себя;D) Стекло;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v98ad88b1|ru;ru;127;Проверьте себя;E) Сталь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vccf1ab44|ru;ru;128;Проверьте себя;Верный ответ: A. У воздуха k = 0,024 Вт/(м·K).;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v420c9127|ru;ru;129;Проверьте себя;7. Почему батарею ставят под окном?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v9c3eb5b3|ru;ru;130;Проверьте себя;A) Так она занимает меньше места;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v590bd205|ru;ru;131;Проверьте себя;B) Её греет стекло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v2556a150|ru;ru;132;Проверьте себя;D) Поднимающийся тёплый воздух перекрывает холодный поток от окна;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf900b3a1|ru;ru;133;Проверьте себя;E) Исчезает излучение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v00a26dc0|ru;ru;134;Проверьте себя;Верный ответ: D. В комнате возникает круговая конвекция.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcc1b4e78|ru;ru;135;Проверьте себя;8. Почему термос внутри блестящий?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v46d6ee3c|ru;ru;136;Проверьте себя;A) Чтобы усилить конвекцию;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v89d15600|ru;ru;137;Проверьте себя;B) Для красоты;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v7692a4d2|ru;ru;138;Проверьте себя;D) Чтобы греть чай;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf07ba057|ru;ru;139;Проверьте себя;E) Чтобы отражать излучение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1a7b986c|ru;ru;140;Проверьте себя;Верный ответ: E. Блестящая поверхность мало поглощает и мало излучает.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb37b1376|ru;ru;141;Проверьте себя;9. В чём измеряется P в формуле P = k·S·ΔT/d?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v55d205c0|ru;ru;142;Проверьте себя;A) джоуль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2925ae9|ru;ru;143;Проверьте себя;B) ватт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v411fc265|ru;ru;144;Проверьте себя;D) градус;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v2398fc37|ru;ru;145;Проверьте себя;E) метр;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve0a6f10a|ru;ru;146;Проверьте себя;Верный ответ: B. Поток показывает, сколько джоулей проходит за секунду.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3cae1829|ru;ru;147;Проверьте себя;10. Мы коснулись металла и дерева в одной комнате. Металл кажется холоднее, потому что …;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v72dee168|ru;ru;148;Проверьте себя;A) его температура ниже;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v7c4e2cf8|ru;ru;149;Проверьте себя;B) он выделяет холод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v49007632|ru;ru;150;Проверьте себя;D) он быстрее отводит тепло от руки;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v544e11a6|ru;ru;151;Проверьте себя;E) дерево нагревается само;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3e02cfbe|ru;ru;152;Проверьте себя;Верный ответ: D. Оба при комнатной температуре.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2b3bfa6|ru;ru;153;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf26a7f2b|ru;ru;154;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va1c4e89e|ru;ru;155;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v354dc9af|ru;ru;156;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6802cb46|ru;ru;157;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vbc142b42|ru;ru;158;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5ddd15b3|ru;ru;159;Проект: охлаждающие рёбра;14. Проект: охлаждающие рёбра;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vde6c6cf0|ru;ru;160;Проект: охлаждающие рёбра;Задача. Сделайте из алюминиевой фольги радиатор для банки с тёплой водой и измерьте, насколько он ускорил остывание.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vda002a4f|ru;ru;161;Проект: охлаждающие рёбра;Материалы: две одинаковые металлические банки, фольга, термометр, тёплая вода;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6ee8df7c|ru;ru;162;Проект: охлаждающие рёбра;Ограничения: вода не горячее 45 °C, края фольги могут быть острыми, загните место разреза;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v790ab5be|ru;ru;163;Проект: охлаждающие рёбра;Результат: график остывания банки с рёбрами и без них за 20 минут;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdd308f18|ru;ru;164;Проект: охлаждающие рёбра;Испытание: масса воды и начальная температура одинаковы, измерение каждые 4 минуты;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf6e13084|ru;ru;165;Проект: охлаждающие рёбра;Улучшение: измените число рёбер и найдите, какой вариант полезнее;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1416d823|ru;ru;166;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v0d3e9005|ru;ru;167;Карта знаний;Интерес. Кристалл лучше меди;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8e1bbda0|ru;ru;168;Карта знаний;Устройство. Охлаждение процессора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2d18061|ru;ru;169;Карта знаний;Явление. Теплопроводность;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vfcf9d78c|ru;ru;170;Карта знаний;Тема. P = kSΔT/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2b7d77d|ru;ru;171;Карта знаний;Опыт. Пять стержней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va5461f8e|ru;ru;172;Карта знаний;Профессия. Материаловед, инженер-электронщик;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf75c0f15|ru;ru;173;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd973e6df|ru;ru;174;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4f66cfa3|ru;ru;175;Итог;Упражнение 1.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd8d72f25|ru;ru;176;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va47a0627|ru;ru;177;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v748d9131|ru;ru;178;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va9541a2d|ru;ru;179;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd93922be|ru;ru;180;Источники;Сообщение Хьюстонского университета, EurekAlert, 21 октября 2025 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ved13f86c|ru;ru;181;Источники;HyperPhysics, таблица теплопроводности.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v29af6c09|ru;ru;182;Источники;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vc6cb979e|ru;ru;183;Источники;Philip Harris: практическая работа по теплоизоляторам.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6067ee70|ru;ru;184;Источники;Для нержавеющей стали 14 Вт/(м·K) — приближённое значение, взято только для задания.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd39a143c|ru;ru;185;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc3ba5dd9|ru;ru;90;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vbf6e3e61|ru;ru;91;На настоящих фотографиях;Нагретый воздух поднимается над свечами прямо вверх: это конвекция. Невидимый глазу поток показал шлирен-метод, цвета условные и не означают температуру. Почему на космической станции таких столбов не бывает?;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v072774e3|ru;ru;92;На настоящих фотографиях;Кадрировано, уменьшено.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vafd0a27b|ru;ru;93;На настоящих фотографиях;Радиатор на процессоре компьютера. Тепло от процессора по медным трубкам переходит к 45 тонким алюминиевым рёбрам, а от них к воздуху. Например, у 45 квадратных рёбер со стороной 10 см обе стороны вместе дают площадь 0,9 м².;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcab5975d|ru;ru;94;На настоящих фотографиях;Уменьшено.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcc569d46|ru;ru;95;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5dca71fa|ru;ru;96;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1c403953|ru;ru;97;Проверьте себя;1. Что переносится при теплопроводности?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3b4e91f6|ru;ru;98;Проверьте себя;A) Вещество вместе с энергией;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v36c27953|ru;ru;99;Проверьте себя;B) Энергия, а вещество не переносится;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5c2fddfb|ru;ru;100;Проверьте себя;D) Только вещество;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va7b0e90c|ru;ru;101;Проверьте себя;E) Холод;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5a680b8f|ru;ru;102;Проверьте себя;Верный ответ: B. Частицы колеблются на местах и передают энергию соседям.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v39c3367e|ru;ru;103;Проверьте себя;2. Как передаётся теплота в пустоте?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdbf41524|ru;ru;104;Проверьте себя;A) Конвекцией;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v88c5f498|ru;ru;105;Проверьте себя;B) Теплопроводностью;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve59efe12|ru;ru;106;Проверьте себя;D) Только излучением;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcda76503|ru;ru;107;Проверьте себя;E) Никак;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4dc87163|ru;ru;108;Проверьте себя;Верный ответ: D. Излучению вещество не нужно.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb0305f4d|ru;ru;109;Проверьте себя;3. Где не бывает конвекции?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve75a8f3e|ru;ru;110;Проверьте себя;A) В твёрдом теле;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb5070ebc|ru;ru;111;Проверьте себя;B) В воде;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8f5df7ad|ru;ru;112;Проверьте себя;D) В воздухе;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdc7dffbe|ru;ru;113;Проверьте себя;E) В масле;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vfccbc24b|ru;ru;114;Проверьте себя;Верный ответ: A. В твёрдом теле вещество не течёт.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v87269ff3|ru;ru;115;Проверьте себя;4. Почему металлы хорошо проводят тепло?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va1395f86|ru;ru;116;Проверьте себя;A) Они тяжёлые;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v76e24f6c|ru;ru;117;Проверьте себя;B) Свободные электроны быстро переносят энергию;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v9f29548f|ru;ru;118;Проверьте себя;D) Они блестящие;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf30db49f|ru;ru;119;Проверьте себя;E) В них много воздуха;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v78022cd8|ru;ru;120;Проверьте себя;Верный ответ: B. Электроны движутся по всему кристаллу.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5babf41c|ru;ru;121;Проверьте себя;5. Если стену сделать в 3 раза толще, поток …;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v894111b4|ru;ru;122;Проверьте себя;A) вырастет в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v519bd5b1|ru;ru;123;Проверьте себя;B) уменьшится в 9 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4197631d|ru;ru;124;Проверьте себя;D) не меняется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v06166d00|ru;ru;125;Проверьте себя;E) уменьшится в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8f17f860|ru;ru;126;Проверьте себя;Верный ответ: E. P обратно пропорционален толщине.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vac7e3466|ru;ru;127;Проверьте себя;6. Какое вещество лучше всего изолирует?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v73e38397|ru;ru;128;Проверьте себя;A) Неподвижный воздух;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v58e710c5|ru;ru;129;Проверьте себя;B) Вода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd08890aa|ru;ru;130;Проверьте себя;D) Стекло;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v98ad88b1|ru;ru;131;Проверьте себя;E) Сталь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vccf1ab44|ru;ru;132;Проверьте себя;Верный ответ: A. У воздуха k = 0,024 Вт/(м·К).;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v420c9127|ru;ru;133;Проверьте себя;7. Почему батарею ставят под окном?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v9c3eb5b3|ru;ru;134;Проверьте себя;A) Так она занимает меньше места;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v590bd205|ru;ru;135;Проверьте себя;B) Её греет стекло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v2556a150|ru;ru;136;Проверьте себя;D) Поднимающийся тёплый воздух перекрывает холодный поток от окна;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf900b3a1|ru;ru;137;Проверьте себя;E) Исчезает излучение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v00a26dc0|ru;ru;138;Проверьте себя;Верный ответ: D. В комнате возникает круговая конвекция.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcc1b4e78|ru;ru;139;Проверьте себя;8. Почему термос внутри блестящий?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v46d6ee3c|ru;ru;140;Проверьте себя;A) Чтобы усилить конвекцию;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v89d15600|ru;ru;141;Проверьте себя;B) Для красоты;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v7692a4d2|ru;ru;142;Проверьте себя;D) Чтобы греть чай;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf07ba057|ru;ru;143;Проверьте себя;E) Чтобы отражать излучение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1a7b986c|ru;ru;144;Проверьте себя;Верный ответ: E. Блестящая поверхность мало поглощает и мало излучает.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb37b1376|ru;ru;145;Проверьте себя;9. В чём измеряется P в формуле P = k·S·ΔT/d?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v55d205c0|ru;ru;146;Проверьте себя;A) джоуль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2925ae9|ru;ru;147;Проверьте себя;B) ватт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v411fc265|ru;ru;148;Проверьте себя;D) градус;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v2398fc37|ru;ru;149;Проверьте себя;E) метр;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve0a6f10a|ru;ru;150;Проверьте себя;Верный ответ: B. Поток показывает, сколько джоулей проходит за секунду.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3cae1829|ru;ru;151;Проверьте себя;10. Мы коснулись металла и дерева в одной комнате. Металл кажется холоднее, потому что …;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v72dee168|ru;ru;152;Проверьте себя;A) его температура ниже;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v7c4e2cf8|ru;ru;153;Проверьте себя;B) он выделяет холод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v49007632|ru;ru;154;Проверьте себя;D) он быстрее отводит тепло от руки;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v544e11a6|ru;ru;155;Проверьте себя;E) дерево нагревается само;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3e02cfbe|ru;ru;156;Проверьте себя;Верный ответ: D. Оба при комнатной температуре.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2b3bfa6|ru;ru;157;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf26a7f2b|ru;ru;158;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va1c4e89e|ru;ru;159;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v354dc9af|ru;ru;160;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6802cb46|ru;ru;161;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vbc142b42|ru;ru;162;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5ddd15b3|ru;ru;163;Проект: охлаждающие рёбра;14. Проект: охлаждающие рёбра;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vde6c6cf0|ru;ru;164;Проект: охлаждающие рёбра;Задача. Сделайте из алюминиевой фольги радиатор для банки с тёплой водой и измерьте, насколько он ускорил остывание.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vda002a4f|ru;ru;165;Проект: охлаждающие рёбра;Материалы: две одинаковые металлические банки, фольга, термометр, тёплая вода;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6ee8df7c|ru;ru;166;Проект: охлаждающие рёбра;Ограничения: вода не горячее 45 °C, края фольги могут быть острыми, загните место разреза;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v790ab5be|ru;ru;167;Проект: охлаждающие рёбра;Результат: график остывания банки с рёбрами и без них за 20 минут;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdd308f18|ru;ru;168;Проект: охлаждающие рёбра;Испытание: масса воды и начальная температура одинаковы, измерение каждые 4 минуты;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf6e13084|ru;ru;169;Проект: охлаждающие рёбра;Улучшение: измените число рёбер и найдите, какой вариант полезнее;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1416d823|ru;ru;170;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v0d3e9005|ru;ru;171;Карта знаний;Интерес. Кристалл лучше меди;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8e1bbda0|ru;ru;172;Карта знаний;Устройство. Радиатор процессора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2d18061|ru;ru;173;Карта знаний;Явление. Теплопроводность;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vfcf9d78c|ru;ru;174;Карта знаний;Тема. P = kSΔT/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2b7d77d|ru;ru;175;Карта знаний;Опыт. Пять стержней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va5461f8e|ru;ru;176;Карта знаний;Профессия. Материаловед, инженер-электронщик;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf75c0f15|ru;ru;177;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd973e6df|ru;ru;178;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4f66cfa3|ru;ru;179;Итог;Упражнение 1.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd8d72f25|ru;ru;180;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va47a0627|ru;ru;181;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v748d9131|ru;ru;182;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va9541a2d|ru;ru;183;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd93922be|ru;ru;184;Источники;Сообщение Хьюстонского университета, EurekAlert, 21 октября 2025 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ved13f86c|ru;ru;185;Источники;HyperPhysics, таблица теплопроводности.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v29af6c09|ru;ru;186;Источники;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc6cb979e|ru;ru;187;Источники;Philip Harris: практическая работа по теплоизоляторам.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6067ee70|ru;ru;188;Источники;Для нержавеющей стали 14 Вт/(м·К) — приближённое значение, взято только для задания.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd39a143c|ru;ru;189;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v8854aa89|en;en;1;;1.4. Heat transfer: conduction, convection and radiation;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v16caf3fb|en;en;2;;A metal spoon, warm air and a ray of sunlight: energy reaches us in three ways. Which one works when?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v6e3401dd|en;en;3;Five times better than copper;1. Five times better than copper;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -406,11 +414,11 @@
 1-4|v84c66a11|en;en;35;Good and poor conductors of heat;copper. 385. cooling plate, heater tube;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v74fbdc19|en;en;36;Good and poor conductors of heat;aluminium. 205. pot, radiator;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v77a527c2|en;en;37;Good and poor conductors of heat;brass. 109. tap, fittings;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve40c722f|en;en;38;Good and poor conductors of heat;steel. 50,2. pan with a long handle;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v282b456d|en;en;39;Good and poor conductors of heat;glass. 0,8. window, glass;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdaed267d|en;en;40;Good and poor conductors of heat;water. 0,6. —;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v38424da8|en;en;41;Good and poor conductors of heat;wood. 0,04–0,12. spoon, handle;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v44423b82|en;en;42;Good and poor conductors of heat;air. 0,024. down quilt, double glazing;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve40c722f|en;en;38;Good and poor conductors of heat;steel. 50.2. pan with a long handle;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v282b456d|en;en;39;Good and poor conductors of heat;glass. 0.8. window, glass;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdaed267d|en;en;40;Good and poor conductors of heat;water. 0.6. —;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v38424da8|en;en;41;Good and poor conductors of heat;wood. 0.04–0.12. spoon, handle;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v44423b82|en;en;42;Good and poor conductors of heat;air. 0.024. down quilt, double glazing;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v5bafb17f|en;en;43;Good and poor conductors of heat;Values from the HyperPhysics table. They vary slightly with the composition of the substance.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v235c8de6|en;en;44;Convection and radiation;5. Convection and radiation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v498dd330|en;en;45;Convection and radiation;Convection. When a liquid or gas warms up, it expands and its density decreases. The lighter part rises and colder stuff sinks into its place. Energy travels together with the substance. That is why a radiator is put under a window and an air conditioner near the ceiling. There is no convection in a solid, and in the weightlessness of a space station warm air does not rise by itself, so fans are used there.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -449,7 +457,7 @@
 1-4|vd2220abc|en;en;78;Around us and in technology;10. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v4ec72961|en;en;79;Around us and in technology;Kitchen. The pot is metal, while its handle is wooden or plastic.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v0fafbb96|en;en;80;Around us and in technology;Flask. There is almost no air between its double walls, so conduction and convection are reduced. The shiny surface reflects radiation.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd0b334fa|en;en;81;Around us and in technology;Home. The fins of a radiator increase the area: S in the formula grows.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd0b334fa|en;en;81;Around us and in technology;Home. The fins of a radiator increase the area in contact with air: convection and radiation carry more heat to the air.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vd890416b|en;en;82;Around us and in technology;School. Inside a computer there are aluminium or copper fins on the processor. Find them in a computer that is switched off.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v3323d992|en;en;83;Around us and in technology;Cooling a processor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v1b838f22|en;en;84;Around us and in technology;In a chip heat appears in an area the size of a fingernail. It first passes into a metal plate, then into wide fins and finally into the air. The worst-conducting link limits the whole flow, just as a narrow spot on a road causes a jam. Boron arsenide is also a semiconductor, so scientists hope to use it close to the chip itself. For now this is a goal, not a finished device.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -458,99 +466,103 @@
 1-4|vf9aad7b1|en;en;87;Around us and in technology;Mathematics. P and d are inversely proportional. How many times smaller is the flow if the thickness becomes 3 times larger?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|vbe1e9ac4|en;en;88;Around us and in technology;A question of responsibility. Boron arsenide contains poisonous arsenic. Who should think about what to do with the waste from new chips, and when?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-4|v10601353|en;en;89;In real photographs;11. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v91a02326|en;en;90;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcc569d46|en;en;91;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5dca71fa|en;en;92;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1c403953|en;en;93;Check yourself;1. What is carried in conduction?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3b4e91f6|en;en;94;Check yourself;A) The substance together with energy;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v36c27953|en;en;95;Check yourself;B) Energy, while the substance does not move along;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5c2fddfb|en;en;96;Check yourself;D) Only the substance;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va7b0e90c|en;en;97;Check yourself;E) Cold;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5a680b8f|en;en;98;Check yourself;Correct answer: B. Particles vibrate in place and pass energy to their neighbours.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v39c3367e|en;en;99;Check yourself;2. How is heat transferred through empty space?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdbf41524|en;en;100;Check yourself;A) By convection;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v88c5f498|en;en;101;Check yourself;B) By conduction;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve59efe12|en;en;102;Check yourself;D) Only by radiation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcda76503|en;en;103;Check yourself;E) It is not transferred at all;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4dc87163|en;en;104;Check yourself;Correct answer: D. Radiation needs no substance.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb0305f4d|en;en;105;Check yourself;3. Where does convection not happen?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve75a8f3e|en;en;106;Check yourself;A) In a solid;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb5070ebc|en;en;107;Check yourself;B) In water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8f5df7ad|en;en;108;Check yourself;D) In air;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdc7dffbe|en;en;109;Check yourself;E) In oil;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vfccbc24b|en;en;110;Check yourself;Correct answer: A. In a solid the substance does not flow.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v87269ff3|en;en;111;Check yourself;4. Why do metals conduct heat well?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va1395f86|en;en;112;Check yourself;A) They are heavy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v76e24f6c|en;en;113;Check yourself;B) Free electrons carry energy quickly;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v9f29548f|en;en;114;Check yourself;D) They are shiny;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf30db49f|en;en;115;Check yourself;E) They contain a lot of air;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v78022cd8|en;en;116;Check yourself;Correct answer: B. Electrons move through the whole crystal.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5babf41c|en;en;117;Check yourself;5. If a wall is made 3 times thicker, the heat flow …;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v894111b4|en;en;118;Check yourself;A) becomes 3 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v519bd5b1|en;en;119;Check yourself;B) becomes 9 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4197631d|en;en;120;Check yourself;D) does not change;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v06166d00|en;en;121;Check yourself;E) becomes 3 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8f17f860|en;en;122;Check yourself;Correct answer: E. P is inversely proportional to the thickness.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vac7e3466|en;en;123;Check yourself;6. Which substance is the best insulator?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v73e38397|en;en;124;Check yourself;A) Still air;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v58e710c5|en;en;125;Check yourself;B) Water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd08890aa|en;en;126;Check yourself;D) Glass;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v98ad88b1|en;en;127;Check yourself;E) Steel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vccf1ab44|en;en;128;Check yourself;Correct answer: A. The k of air is 0.024 W/(m·K).;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v420c9127|en;en;129;Check yourself;7. Why is a radiator placed under a window?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v9c3eb5b3|en;en;130;Check yourself;A) It takes less space there;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v590bd205|en;en;131;Check yourself;B) The glass heats it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v2556a150|en;en;132;Check yourself;D) The rising warm air blocks the cold air from the window;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf900b3a1|en;en;133;Check yourself;E) Radiation disappears;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v00a26dc0|en;en;134;Check yourself;Correct answer: D. A circular convection current forms in the room.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vcc1b4e78|en;en;135;Check yourself;8. Why is a flask shiny inside?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v46d6ee3c|en;en;136;Check yourself;A) To increase convection;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v89d15600|en;en;137;Check yourself;B) To look nice;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v7692a4d2|en;en;138;Check yourself;D) To heat the tea;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf07ba057|en;en;139;Check yourself;E) To reflect radiation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1a7b986c|en;en;140;Check yourself;Correct answer: E. A shiny surface absorbs little radiation and emits little.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vb37b1376|en;en;141;Check yourself;9. What is the unit of P in P = k·S·ΔT/d?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v55d205c0|en;en;142;Check yourself;A) joule;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2925ae9|en;en;143;Check yourself;B) watt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v411fc265|en;en;144;Check yourself;D) degree;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v2398fc37|en;en;145;Check yourself;E) metre;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ve0a6f10a|en;en;146;Check yourself;Correct answer: B. The flow tells how many joules pass each second.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3cae1829|en;en;147;Check yourself;10. We touched metal and wood in the same room. The metal feels colder because …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v72dee168|en;en;148;Check yourself;A) its temperature is lower;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v7c4e2cf8|en;en;149;Check yourself;B) it gives off cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v49007632|en;en;150;Check yourself;D) it takes heat from the hand faster;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v544e11a6|en;en;151;Check yourself;E) the wood heats itself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v3e02cfbe|en;en;152;Check yourself;Correct answer: D. Both are at room temperature.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2b3bfa6|en;en;153;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf26a7f2b|en;en;154;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va1c4e89e|en;en;155;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v354dc9af|en;en;156;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6802cb46|en;en;157;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vbc142b42|en;en;158;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v5ddd15b3|en;en;159;Project: cooling fins;14. Project: cooling fins;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vde6c6cf0|en;en;160;Project: cooling fins;Task. Make a heat sink of aluminium foil for a can of warm water and measure how much it speeds up cooling.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vda002a4f|en;en;161;Project: cooling fins;Materials: two identical metal cans, foil, a thermometer, warm water;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6ee8df7c|en;en;162;Project: cooling fins;"Limits: water no hotter than 45 °C; foil edges may be sharp, so fold the cut edges";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v790ab5be|en;en;163;Project: cooling fins;Product: a 20-minute cooling graph for the can with fins and the can without;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vdd308f18|en;en;164;Project: cooling fins;Testing: the same mass of water and starting temperature, a measurement every 4 minutes;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf6e13084|en;en;165;Project: cooling fins;Improvement: change the number of fins and find which works best;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v1416d823|en;en;166;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v0d3e9005|en;en;167;Knowledge map;Interest. A crystal better than copper;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v8e1bbda0|en;en;168;Knowledge map;Device. Processor heat sink;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2d18061|en;en;169;Knowledge map;Phenomenon. Conduction;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vfcf9d78c|en;en;170;Knowledge map;Topic. P = kSΔT/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va2b7d77d|en;en;171;Knowledge map;Experiment. Five rods;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va5461f8e|en;en;172;Knowledge map;Career. Materials scientist, electronics engineer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vf75c0f15|en;en;173;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd973e6df|en;en;174;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v4f66cfa3|en;en;175;Wrap-up;Exercise 1.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd8d72f25|en;en;176;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va47a0627|en;en;177;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v748d9131|en;en;178;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|va9541a2d|en;en;179;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd93922be|en;en;180;Sources;University of Houston release, EurekAlert, 21 October 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|ved13f86c|en;en;181;Sources;HyperPhysics, thermal conductivity table.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v29af6c09|en;en;182;Sources;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vc6cb979e|en;en;183;Sources;Philip Harris: a practical on heat insulators.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|v6067ee70|en;en;184;Sources;For stainless steel 14 W/(m·K) is an approximate value used only for the exercise.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-4|vd39a143c|en;en;185;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc3ba5dd9|en;en;90;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vbf6e3e61|en;en;91;In real photographs;"Heated air rises straight up above the candles: this is convection. The flow is invisible to the eye; the schlieren method makes it visible, and the colours are artificial and do not show temperature. Why do such columns not form on a space station?";22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v072774e3|en;en;92;In real photographs;Cropped and reduced.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vafd0a27b|en;en;93;In real photographs;A heat sink on a computer processor. Heat passes from the processor through copper tubes to 45 thin aluminium fins, and from them to the air. For example, both sides of 45 square fins measuring 10 cm by 10 cm add up to 0.9 m².;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcab5975d|en;en;94;In real photographs;Reduced in size.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcc569d46|en;en;95;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5dca71fa|en;en;96;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1c403953|en;en;97;Check yourself;1. What is carried in conduction?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3b4e91f6|en;en;98;Check yourself;A) The substance together with energy;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v36c27953|en;en;99;Check yourself;B) Energy, while the substance does not move along;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5c2fddfb|en;en;100;Check yourself;D) Only the substance;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va7b0e90c|en;en;101;Check yourself;E) Cold;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5a680b8f|en;en;102;Check yourself;Correct answer: B. Particles vibrate in place and pass energy to their neighbours.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v39c3367e|en;en;103;Check yourself;2. How is heat transferred through empty space?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdbf41524|en;en;104;Check yourself;A) By convection;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v88c5f498|en;en;105;Check yourself;B) By conduction;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve59efe12|en;en;106;Check yourself;D) Only by radiation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcda76503|en;en;107;Check yourself;E) It is not transferred at all;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4dc87163|en;en;108;Check yourself;Correct answer: D. Radiation needs no substance.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb0305f4d|en;en;109;Check yourself;3. Where does convection not happen?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve75a8f3e|en;en;110;Check yourself;A) In a solid;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb5070ebc|en;en;111;Check yourself;B) In water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8f5df7ad|en;en;112;Check yourself;D) In air;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdc7dffbe|en;en;113;Check yourself;E) In oil;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vfccbc24b|en;en;114;Check yourself;Correct answer: A. In a solid the substance does not flow.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v87269ff3|en;en;115;Check yourself;4. Why do metals conduct heat well?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va1395f86|en;en;116;Check yourself;A) They are heavy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v76e24f6c|en;en;117;Check yourself;B) Free electrons carry energy quickly;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v9f29548f|en;en;118;Check yourself;D) They are shiny;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf30db49f|en;en;119;Check yourself;E) They contain a lot of air;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v78022cd8|en;en;120;Check yourself;Correct answer: B. Electrons move through the whole crystal.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5babf41c|en;en;121;Check yourself;5. If a wall is made 3 times thicker, the heat flow …;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v894111b4|en;en;122;Check yourself;A) becomes 3 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v519bd5b1|en;en;123;Check yourself;B) becomes 9 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4197631d|en;en;124;Check yourself;D) does not change;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v06166d00|en;en;125;Check yourself;E) becomes 3 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8f17f860|en;en;126;Check yourself;Correct answer: E. P is inversely proportional to the thickness.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vac7e3466|en;en;127;Check yourself;6. Which substance is the best insulator?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v73e38397|en;en;128;Check yourself;A) Still air;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v58e710c5|en;en;129;Check yourself;B) Water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd08890aa|en;en;130;Check yourself;D) Glass;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v98ad88b1|en;en;131;Check yourself;E) Steel;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vccf1ab44|en;en;132;Check yourself;Correct answer: A. The k of air is 0.024 W/(m·K).;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v420c9127|en;en;133;Check yourself;7. Why is a radiator placed under a window?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v9c3eb5b3|en;en;134;Check yourself;A) It takes less space there;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v590bd205|en;en;135;Check yourself;B) The glass heats it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v2556a150|en;en;136;Check yourself;D) The rising warm air blocks the cold air from the window;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf900b3a1|en;en;137;Check yourself;E) Radiation disappears;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v00a26dc0|en;en;138;Check yourself;Correct answer: D. A circular convection current forms in the room.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vcc1b4e78|en;en;139;Check yourself;8. Why is a flask shiny inside?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v46d6ee3c|en;en;140;Check yourself;A) To increase convection;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v89d15600|en;en;141;Check yourself;B) To look nice;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v7692a4d2|en;en;142;Check yourself;D) To heat the tea;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf07ba057|en;en;143;Check yourself;E) To reflect radiation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1a7b986c|en;en;144;Check yourself;Correct answer: E. A shiny surface absorbs little radiation and emits little.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vb37b1376|en;en;145;Check yourself;9. What is the unit of P in P = k·S·ΔT/d?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v55d205c0|en;en;146;Check yourself;A) joule;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2925ae9|en;en;147;Check yourself;B) watt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v411fc265|en;en;148;Check yourself;D) degree;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v2398fc37|en;en;149;Check yourself;E) metre;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ve0a6f10a|en;en;150;Check yourself;Correct answer: B. The flow tells how many joules pass each second.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3cae1829|en;en;151;Check yourself;10. We touched metal and wood in the same room. The metal feels colder because …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v72dee168|en;en;152;Check yourself;A) its temperature is lower;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v7c4e2cf8|en;en;153;Check yourself;B) it gives off cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v49007632|en;en;154;Check yourself;D) it takes heat from the hand faster;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v544e11a6|en;en;155;Check yourself;E) the wood heats itself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v3e02cfbe|en;en;156;Check yourself;Correct answer: D. Both are at room temperature.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2b3bfa6|en;en;157;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf26a7f2b|en;en;158;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va1c4e89e|en;en;159;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v354dc9af|en;en;160;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6802cb46|en;en;161;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vbc142b42|en;en;162;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v5ddd15b3|en;en;163;Project: cooling fins;14. Project: cooling fins;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vde6c6cf0|en;en;164;Project: cooling fins;Task. Make a heat sink of aluminium foil for a can of warm water and measure how much it speeds up cooling.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vda002a4f|en;en;165;Project: cooling fins;Materials: two identical metal cans, foil, a thermometer, warm water;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6ee8df7c|en;en;166;Project: cooling fins;"Limits: water no hotter than 45 °C; foil edges may be sharp, so fold the cut edges";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v790ab5be|en;en;167;Project: cooling fins;Product: a 20-minute cooling graph for the can with fins and the can without;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vdd308f18|en;en;168;Project: cooling fins;Testing: the same mass of water and starting temperature, a measurement every 4 minutes;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf6e13084|en;en;169;Project: cooling fins;Improvement: change the number of fins and find which works best;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v1416d823|en;en;170;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v0d3e9005|en;en;171;Knowledge map;Interest. A crystal better than copper;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v8e1bbda0|en;en;172;Knowledge map;Device. Processor heat sink;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2d18061|en;en;173;Knowledge map;Phenomenon. Conduction;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vfcf9d78c|en;en;174;Knowledge map;Topic. P = kSΔT/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va2b7d77d|en;en;175;Knowledge map;Experiment. Five rods;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va5461f8e|en;en;176;Knowledge map;Career. Materials scientist, electronics engineer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vf75c0f15|en;en;177;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd973e6df|en;en;178;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v4f66cfa3|en;en;179;Wrap-up;Exercise 1.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd8d72f25|en;en;180;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va47a0627|en;en;181;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v748d9131|en;en;182;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|va9541a2d|en;en;183;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd93922be|en;en;184;Sources;University of Houston release, EurekAlert, 21 October 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|ved13f86c|en;en;185;Sources;HyperPhysics, thermal conductivity table.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v29af6c09|en;en;186;Sources;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vc6cb979e|en;en;187;Sources;Philip Harris: a practical on heat insulators.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|v6067ee70|en;en;188;Sources;For stainless steel 14 W/(m·K) is an approximate value used only for the exercise.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-4|vd39a143c|en;en;189;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

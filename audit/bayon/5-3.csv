@@ -176,13 +176,13 @@
 5-3|v0e0f4623|ru;ru;2;;Сколько электричества тратит искусственный интеллект на один ответ? А чайник? Сравним их в одних единицах.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v34e377a5|ru;ru;3;Один вопрос искусственному интеллекту: сколько джоулей?;1. Один вопрос искусственному интеллекту: сколько джоулей?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v4a7f19c5|ru;ru;4;Один вопрос искусственному интеллекту: сколько джоулей?;На простой текстовый вопрос искусственный интеллект тратит примерно 0,24–0,34 Вт·ч электроэнергии. Эти числа 20 июля 2026 года собрал «Our World in Data». Телевизор берёт столько за 10 секунд. А очень сложное задание может потребовать до 50 Вт·ч.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|vef30073c|ru;ru;5;Один вопрос искусственному интеллекту: сколько джоулей?;Один вопрос это мелочь. Но центры обработки данных всего мира в 2025 году взяли примерно 485 тераватт-часов, это 1,5 процента мирового потребления. Джоуль, ватт-час, киловатт-час, тераватт-час: не умея переводить единицы, такую новость не проверить.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vef30073c|ru;ru;5;Один вопрос искусственному интеллекту: сколько джоулей?;Один вопрос — это мелочь. Но центры обработки данных всего мира в 2025 году взяли примерно 485 тераватт-часов, это 1,5 процента мирового потребления. Джоуль, ватт-час, киловатт-час, тераватт-час: не умея переводить единицы, такую новость не проверить.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v15514600|ru;ru;6;Один вопрос искусственному интеллекту: сколько джоулей?;Our World in Data, 20.07.2026 (по оценкам Google, OpenAI, Epoch AI, IEA). Энергия вашего собственного устройства не входит.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v2814ad09|ru;ru;7;Один вопрос искусственному интеллекту: сколько джоулей?;Проблемный вопрос. Роутер 12 ватт, включённый весь день, и чайник 1800 ватт, который справляется за 10 минут: кто за день берёт больше электроэнергии?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2814ad09|ru;ru;7;Один вопрос искусственному интеллекту: сколько джоулей?;Проблемный вопрос. Роутер 12 ватт, включённый весь день, и чайник 1800 ватт, который справляется за 10 минут: какой прибор за день берёт больше электроэнергии?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v583c99b4|ru;ru;8;Один вопрос искусственному интеллекту: сколько джоулей?;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v15cab03c|ru;ru;9;Один вопрос искусственному интеллекту: сколько джоулей?;"переводить друг в друга Дж, Вт·ч, кВт·ч и МДж;";4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v39d8a2a1|ru;ru;10;Один вопрос искусственному интеллекту: сколько джоулей?;"находить по счётчику расход и оплату;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v167258f4|ru;ru;11;Один вопрос искусственному интеллекту: сколько джоулей?;проверять число энергии в новости.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v167258f4|ru;ru;11;Один вопрос искусственному интеллекту: сколько джоулей?;проверять значение энергии, приведённое в новости.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v112c874f|ru;ru;12;Один вопрос искусственному интеллекту: сколько джоулей?;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v71be930d|ru;ru;13;Один вопрос искусственному интеллекту: сколько джоулей?;1. Сколько джоулей в 1 кВт·ч?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v8feb9f4e|ru;ru;14;Один вопрос искусственному интеллекту: сколько джоулей?;1000 Вт · 3600 с = 3,6 МДж.;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -200,14 +200,14 @@
 5-3|v384da4eb|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;С разрешения взрослых посмотрите на экран домашнего счётчика и запишите число. Через 24 часа посмотрите снова. Сколько кВт·ч составляет разность? Сколько это мегаджоулей?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v0e77ed3e|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: на счётчик только смотрят: коробку не открывают, проводов не касаются. Если он высоко, на лестницу не поднимаются.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|vabb99171|ru;ru;29;Джоуль это очень маленькая единица;3. Джоуль это очень маленькая единица;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|va5141361|ru;ru;30;Джоуль это очень маленькая единица;1 Дж это работа, чтобы поднять яблоко на 1 м. А электричество семьи за один день это десятки миллионов джоулей. Поэтому в энергетике берут другую единицу.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|ve3a26be4|ru;ru;31;Джоуль это очень маленькая единица;Единица. В джоулях. Чему соответствует;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v3f18fd91|ru;ru;32;Джоуль это очень маленькая единица;1 Вт·ч. 3600 Дж. полминуты телевизора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|va17fc2be|ru;ru;33;Джоуль это очень маленькая единица;1 кВт·ч. 3,6 МДж. полчаса чайника;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|vf71a731d|ru;ru;34;Джоуль это очень маленькая единица;1 МВт·ч. 3,6 GJ. несколько месяцев большой семьи;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|vd70460e9|ru;ru;35;Джоуль это очень маленькая единица;1 ТВт·ч. 3,6 PJ. год целого города;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v12dca2f6|ru;ru;36;Джоуль это очень маленькая единица;В каждой строке единица в 1000 раз больше (в последней в миллион раз).;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vabb99171|ru;ru;29;Джоуль — это очень маленькая единица;3. Джоуль — это очень маленькая единица;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va5141361|ru;ru;30;Джоуль — это очень маленькая единица;1 Дж — это работа по подъёму яблока на 1 м. А электричество семьи за один день — это десятки миллионов джоулей. Поэтому в энергетике берут другую единицу.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|ve3a26be4|ru;ru;31;Джоуль — это очень маленькая единица;Единица. В джоулях. Чему соответствует;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v3f18fd91|ru;ru;32;Джоуль — это очень маленькая единица;1 Вт·ч. 3600 Дж. полминуты телевизора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va17fc2be|ru;ru;33;Джоуль — это очень маленькая единица;1 кВт·ч. 3,6 МДж. полчаса чайника;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vf71a731d|ru;ru;34;Джоуль — это очень маленькая единица;1 МВт·ч. 3,6 GJ. несколько месяцев большой семьи;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd70460e9|ru;ru;35;Джоуль — это очень маленькая единица;1 ТВт·ч. 3,6 PJ. год целого города;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v12dca2f6|ru;ru;36;Джоуль — это очень маленькая единица;В каждой строке единица в 1000 раз больше (в последней в миллион раз).;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vdb913d92|ru;ru;37;Порядок решения задачи;4. Порядок решения задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vbc98c6e3|ru;ru;38;Порядок решения задачи;Записывайте мощность в киловаттах, а время в часах: ответ сразу в кВт·ч. Или обе величины в СИ: ватты и секунды, ответ в джоулях.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v5992db8e|ru;ru;39;Порядок решения задачи;Не смешивайте: кВт · с или Вт · ч в конце придётся переводить.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -224,7 +224,7 @@
 5-3|va87040f9|ru;ru;50;Кто берёт больше: мощный или терпеливый?;6. Кто берёт больше: мощный или терпеливый?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vfde3480d|ru;ru;51;Кто берёт больше: мощный или терпеливый?;Меняйте время чайника и кондиционера и следите за дневным расходом.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|ved3b4c78|ru;ru;52;Кто берёт больше: мощный или терпеливый?;Чайник 1800 Вт, светодиоды 5 × 9 Вт, роутер 12 Вт, холодильник в среднем 50 Вт, кондиционер 900 Вт.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v4cb723ab|ru;ru;53;Кто берёт больше: мощный или терпеливый?;Роутер взял за день 0,29 кВт·ч, чайник за 10 минут 0,30 кВт·ч: почти поровну! Энергия это произведение мощности на время, то есть площадь под графиком P–t. Высокий узкий прямоугольник может быть равен низкому и длинному.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v4cb723ab|ru;ru;53;Кто берёт больше: мощный или терпеливый?;Роутер взял за день 0,29 кВт·ч, чайник за 10 минут 0,30 кВт·ч: почти поровну! Энергия — это произведение мощности на время, то есть площадь под графиком P–t. Высокий узкий прямоугольник может быть равен низкому и длинному.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vd91f8a3b|ru;ru;54;Расход и оплата;7. Расход и оплата;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v77def7db|ru;ru;55;Расход и оплата;"W равно P t, 1 кВт·ч равно 3,6 умножить на 10 в степени 6 Дж, W равно N 2 минус N 1. W — израсходованная электроэнергия; N₁, N₂ — прежнее и новое показания счётчика, кВт·ч.";15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v437e98f1|ru;ru;56;Расход и оплата;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -233,9 +233,9 @@
 5-3|vf7baeb86|ru;ru;59;Расход и оплата;За день: 0,70 кВт·ч. За 30 дней: 21 кВт·ч ≈ 76 МДж.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v5313b994|ru;ru;60;Расход и оплата;Проверка: 21 · 3,6 = 75,6. Наибольшая доля у чайника, 64%.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v8ea3b4af|ru;ru;61;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|vd98af0ad|ru;ru;62;Верны ли эти утверждения?;1. «кВт·ч это киловатт, делённый на час».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vd98af0ad|ru;ru;62;Верны ли эти утверждения?;1. «кВт·ч — это киловатт, делённый на час».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v6ce4a3ef|ru;ru;63;Верны ли эти утверждения?;Это произведение: киловатт · час. Частное «кВт/ч» было бы скоростью изменения мощности. Проверьте снова: прибор 3 кВт работал 2 часа: получится 6 или 1,5?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|vfdf25d23|ru;ru;64;Верны ли эти утверждения?;2. «Число на счётчике это расход за месяц».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|vfdf25d23|ru;ru;64;Верны ли эти утверждения?;2. «Число на счётчике — это расход за месяц».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v4c620c4c|ru;ru;65;Верны ли эти утверждения?;Это весь расход с момента установки. Месячный расход равен разности двух чисел. Проверьте снова: в лаборатории начальное число было 200. Разве столько взял телевизор?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vc71f78d0|ru;ru;66;Верны ли эти утверждения?;3. «Прибор в режиме ожидания не берёт электричества».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vafc3f9b3|ru;ru;67;Верны ли эти утверждения?;Берёт, хоть и мало, и за 24 часа накапливается. Проверьте снова: сколько кВт·ч в год берёт режим ожидания 2 Вт?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -244,7 +244,7 @@
 5-3|v07af4078|ru;ru;70;Вокруг нас и в технике;Батарея телефона. Около 15 Вт·ч: зарядка берёт 0,02 кВт·ч, а за год примерно 7 кВт·ч.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v18e6cd0c|ru;ru;71;Вокруг нас и в технике;Электромобиль. Его батарея 60 кВт·ч равна электричеству обычной семьи за несколько дней.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v87333b7e|ru;ru;72;Вокруг нас и в технике;От одного вопроса до тераватт-часов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v2db10bbe|ru;ru;73;Вокруг нас и в технике;Вопрос на 0,3 Вт·ч это 1080 Дж: столько нужно, чтобы нагреть 1 стакан воды на 1,3 градуса. Миллиард вопросов в день даёт 300 МВт·ч. Сложные задания доходят до 50 Вт·ч, поэтому сумма зависит не столько от числа вопросов, сколько от их вида. По данным IEA, расход на одно задание быстро падает, но пользуются ими всё больше: в 2025 году центры данных взяли на 17 процентов больше. Эти числа оценки. Организации называют 485 и 790 ТВт·ч, потому что по-разному выбрали, что считать.;42;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v2db10bbe|ru;ru;73;Вокруг нас и в технике;Вопрос на 0,3 Вт·ч это 1080 Дж: столько нужно, чтобы нагреть 1 стакан воды на 1,3 градуса. Миллиард вопросов в день даёт 300 МВт·ч. Сложные задания доходят до 50 Вт·ч, поэтому сумма зависит не столько от числа вопросов, сколько от их вида. По данным IEA, расход на одно задание быстро падает, но использование растёт ещё быстрее: в 2025 году центры данных потребили на 17 процентов больше электроэнергии. Эти числа оценки. Организации называют 485 и 790 ТВт·ч, потому что по-разному выбрали, что считать.;44;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v582767d1|ru;ru;74;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v2113f082|ru;ru;75;Вокруг нас и в технике;Математика. Площадь какой фигуры на графике P–t даёт энергию?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v9d7bd5f7|ru;ru;76;Вокруг нас и в технике;Информатика. Напишите в электронной таблице формулу для месячного расхода и оплаты.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -271,7 +271,7 @@
 5-3|vbaf95127|ru;ru;97;Проверьте себя;D) 12 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v488c8a27|ru;ru;98;Проверьте себя;E) 12 кВт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v7464de7a|ru;ru;99;Проверьте себя;Верный ответ: D. 3 · 4 = 12.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v48bd769f|ru;ru;100;Проверьте себя;4. Счётчик изменился с 200 до 260 кВт·ч. Каков расход?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v48bd769f|ru;ru;100;Проверьте себя;4. Показания счётчика изменились с 200 до 260 кВт·ч. Каков расход?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v2b77e0fa|ru;ru;101;Проверьте себя;A) 60 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v660f06d5|ru;ru;102;Проверьте себя;B) 260 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vb7b740ea|ru;ru;103;Проверьте себя;D) 460 кВт·ч;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -337,7 +337,7 @@
 5-3|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v702651ec|ru;ru;164;Итог;Упражнение 5.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vdecce834|ru;ru;169;Источники;Our World in Data: центры данных и искусственный интеллект, 20 июля 2026 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -497,7 +497,7 @@
 5-3|v2bca2c44|en;en;150;Project: a week's energy diary;Materials: the meter's screen, a notebook or a spreadsheet;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v5b8c84b5|en;en;151;Project: a week's energy diary;"Limits: do not touch the meter, only read it; adults know about it";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v277fb182|en;en;152;Project: a week's energy diary;Product: a 7-day graph and a table of devices;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|v0a47d394|en;en;153;Project: a week's energy diary;Testing: by what percentage does the sum for the devices differ from the meter's difference?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|v0a47d394|en;en;153;Project: a week's energy diary;Testing: by what percentage does the sum for the devices differ from the difference between the meter readings?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v23427dbb|en;en;154;Project: a week's energy diary;Improvement: which device's time would you record more exactly to make the difference smaller?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v00072456|en;en;155;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v7b089e67|en;en;156;Knowledge map;Interest. What artificial intelligence uses;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -510,7 +510,7 @@
 5-3|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v702651ec|en;en;164;Wrap-up;Exercise 5.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-3|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-3|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-3|vdecce834|en;en;169;Sources;Our World in Data: data centres and artificial intelligence, 20 July 2026.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

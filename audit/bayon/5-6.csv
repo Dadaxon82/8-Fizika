@@ -175,7 +175,7 @@
 5-6|v7b36ffc3|ru;ru;2;;Чайник, утюг и обогреватель по отдельности работают нормально. Включили вместе, и в доме темно. Кто выключил?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v7bd78a39|ru;ru;3;Электрощит, который думает сам;1. Электрощит, который думает сам;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|veb22bf7d|ru;ru;4;Электрощит, который думает сам;Лаборатория Калифорнийского университета (Дэвис, США) испытала три вида «умных» электрощитов. Такой щит всё время измеряет ток каждой комнаты. Если общая нагрузка приближается к пределу, он временно отключает не весь дом, а только прибор, который может подождать, например водонагреватель.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|vbca472d1|ru;ru;5;Электрощит, который думает сам;Все три системы удержали нагрузку ниже опасного предела. Маленький дополнительный щит отвечал примерно за 4 секунды, но каждую минуту снова включал и выключал прибор и этим мешал. А умные автоматы защищали, только если человек правильно их настроил.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|vbca472d1|ru;ru;5;Электрощит, который думает сам;Все три системы удержали нагрузку ниже опасного предела. Маленький дополнительный щит реагировал примерно за 4 секунды, но каждую минуту снова включал и выключал прибор и этим мешал. А умные автоматы защищали, только если человек правильно их настроил.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vd0865a5b|ru;ru;6;Электрощит, который думает сам;"Отчёт ET24SWE0039, годы проекта 2024–2025. Лабораторное испытание; названия изделий не указаны.";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v792cea21|ru;ru;7;Электрощит, который думает сам;Проблемный вопрос. В стиральной машине фазный провод коснулся металлического корпуса. Автомат на 16 А не отключился. Он неисправен?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v583c99b4|ru;ru;8;Электрощит, который думает сам;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -200,7 +200,7 @@
 5-6|vac3f34e5|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: щит не открывают, рычажков и проводов не касаются. Дома с электросетью никаких опытов не проводят.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v5c0bb77a|ru;ru;29;Как устроена домашняя цепь?;3. Как устроена домашняя цепь?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|v002f51e3|ru;ru;30;Как устроена домашняя цепь?;В квартиру приходят два основных провода: фаза (220 В относительно земли) и ноль (нейтраль). Третий, жёлто-зелёный провод это защитное заземление.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|v002f51e3|ru;ru;30;Как устроена домашняя цепь?;В квартиру приходят два основных провода: фаза (220 В относительно земли) и ноль (нейтраль). Третий, жёлто-зелёный провод — это защитное заземление.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vd8a774e1|ru;ru;31;Как устроена домашняя цепь?;Приборы включают между фазой и нулём параллельно. Общий ток равен сумме токов.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v23d2f6dc|ru;ru;32;Как устроена домашняя цепь?;Автомат (или плавкий предохранитель) стоит в фазном проводе. Он бережёт провод от слишком большого тока.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|va933b8ad|ru;ru;33;Как устроена домашняя цепь?;Выключатель лампы тоже ставят в фазный провод, чтобы в выключенном патроне не оставалось напряжения.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -276,7 +276,7 @@
 5-6|vba81300a|ru;ru;103;Проверьте себя;5. Загорелась проводка. Что сделать первым?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|ve3ee5cf1|ru;ru;104;Проверьте себя;A) лить воду;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v2939341d|ru;ru;105;Проверьте себя;B) открыть окно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|v80df2b0b|ru;ru;106;Проверьте себя;D) отключить ток и позвонить 101;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|v80df2b0b|ru;ru;106;Проверьте себя;D) отключить ток и позвонить по номеру 101;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v15d6fa10|ru;ru;107;Проверьте себя;E) тянуть провод;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vfd62d14f|ru;ru;108;Проверьте себя;Верный ответ: D. Прибор под напряжением водой не тушат.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v521613f6|ru;ru;109;Проверьте себя;6. Для чего жёлто-зелёный провод?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -335,7 +335,7 @@
 5-6|vd8d72f25|ru;ru;162;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v961d7d46|ru;ru;163;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v70756044|ru;ru;164;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|va47a0627|ru;ru;165;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|va47a0627|ru;ru;165;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v748d9131|ru;ru;166;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v182c8573|ru;ru;167;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v87c3e9ff|ru;ru;168;Источники;ETCC: испытание умных щитов для дома, ET24SWE0039, проект 2024–2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -347,7 +347,7 @@
 5-6|v7b36ffc3|en;en;2;;A kettle, an iron and a heater work fine one at a time. Switch them on together and the house goes dark. Who switched it off?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v7bd78a39|en;en;3;An electrical panel that thinks for itself;1. An electrical panel that thinks for itself;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|veb22bf7d|en;en;4;An electrical panel that thinks for itself;A laboratory of the University of California (Davis, USA) tested three kinds of “smart” electrical panel. Such a panel keeps measuring the current of every room. When the total load comes close to the limit, it does not cut off the whole house but only a device that can wait, for example a water heater.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|vbca472d1|en;en;5;An electrical panel that thinks for itself;All three systems kept the load below the dangerous limit. A small add-on panel answered in about 4 seconds but switched the device on and off again every minute, which was a nuisance. The smart breakers protected only when a person had set them up correctly.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|vbca472d1|en;en;5;An electrical panel that thinks for itself;All three systems kept the load below the dangerous limit. A small add-on panel responded in about 4 seconds but switched the device on and off again every minute, which was a nuisance. The smart breakers protected only when a person had set them up correctly.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vd0865a5b|en;en;6;An electrical panel that thinks for itself;"Report ET24SWE0039, project years 2024–2025. A laboratory test; the product names are not given.";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v792cea21|en;en;7;An electrical panel that thinks for itself;The big question. In a washing machine the live wire touched the metal body. The 16 A breaker did not switch off. Is it faulty?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v583c99b4|en;en;8;An electrical panel that thinks for itself;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -379,24 +379,24 @@
 5-6|v2652771f|en;en;34;Three protections, three jobs;4. Three protections, three jobs;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v711b6523|en;en;35;Three protections, three jobs;Protection. What does it sense? Whom does it protect?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v8411b8c6|en;en;36;Three protections, three jobs;Breaker, fuse. a large current (10, 16 A). the wire, the house from fire;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|vd5f9c10c|en;en;37;Three protections, three jobs;Earthing. leads the live voltage from the body to the earth, and the breaker trips. people;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|vd5f9c10c|en;en;37;Three protections, three jobs;Earthing. carries the current from the metal case to earth, and the breaker trips. people;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v5cf81baf|en;en;38;Three protections, three jobs;RCD (residual current device). the difference between the live and neutral currents (30 mA). people;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vcbab6cf9|en;en;39;Three protections, three jobs;"OpenStax data: a current up to 5 mA is usually taken as harmless; above that the muscles cramp and the hand cannot let go. A 16 A breaker trips only at a current thousands of times larger.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|ved094858|en;en;40;3D laboratory: if the live wire touches the body;5. 3D laboratory: if the live wire touches the body;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|va63bce84|en;en;41;3D laboratory: if the live wire touches the body;On a virtual model we switch on a sound and a faulty machine in four states and measure the live and neutral currents and the voltage on the body.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|v9919a6e7|en;en;42;3D laboratory: if the live wire touches the body;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|v41cf33ae|en;en;43;3D laboratory: if the live wire touches the body;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|v9aee3f4a|en;en;44;3D laboratory: if the live wire touches the body;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|va3747a22|en;en;45;3D laboratory: if the live wire touches the body;In a real laboratory. This work is only a simulation. Repeating it at home, at school or on a real device is a danger to life. An action allowed in a virtual experiment is not necessarily safe in reality.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|ved094858|en;en;40;3D laboratory: if the live wire touches the metal case;5. 3D laboratory: if the live wire touches the metal case;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|va63bce84|en;en;41;3D laboratory: if the live wire touches the metal case;On a virtual model we switch on a sound and a faulty machine in four states and measure the live and neutral currents and the voltage on the metal case.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|v9919a6e7|en;en;42;3D laboratory: if the live wire touches the metal case;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|v41cf33ae|en;en;43;3D laboratory: if the live wire touches the metal case;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|v9aee3f4a|en;en;44;3D laboratory: if the live wire touches the metal case;The laboratory is loading. It needs JavaScript.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|va3747a22|en;en;45;3D laboratory: if the live wire touches the metal case;In a real laboratory. This work is only a simulation. Repeating it at home, at school or on a real device is a danger to life. An action allowed in a virtual experiment is not necessarily safe in reality.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v916f91e4|en;en;46;The sum of the loads and the limit;6. The sum of the loads and the limit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vbea41a43|en;en;47;The sum of the loads and the limit;1 is on, 0 is off. Which two devices must not be on together?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vb0e3998d|en;en;48;The sum of the loads and the limit;A group of sockets on one 16 A breaker, 220 V.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|vd9447398|en;en;49;The sum of the loads and the limit;At 16.1 A the breaker does not trip at once: the larger the extra current, the faster it opens. So “it did not trip” does not mean “it is allowed”. In the faulty machine it is something else: 110 mA pass through a person touching the body, and the breaker does not notice such an addition. Only the RCD senses this difference.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|vd9447398|en;en;49;The sum of the loads and the limit;At 16.1 A the breaker does not trip at once: the larger the extra current, the faster it opens. So “it did not trip” does not mean “it is allowed”. In the faulty machine it is something else: 110 mA pass through a person touching the metal case, and the breaker does not notice such an addition. Only the RCD senses this difference.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vb1dfcb90|en;en;50;Calculating the load;7. Calculating the load;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vd1a06302|en;en;51;Calculating the load;"P equals P 1 plus P 2 plus and so on, I equals P over U is less than or equal to I br, delta I equals I live minus I neutral. P — power of the devices working together, W; Ibr — current written on the breaker, A; ΔI — leakage current: zero in a sound circuit.";23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v69beee3d|en;en;52;Calculating the load;"Exact for heating devices; in devices with a motor the starting current is several times larger for a moment.";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v437e98f1|en;en;53;Calculating the load;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|ve1f52552|en;en;54;Calculating the load;A 2 kW kettle, a 900 W microwave oven and a 1.1 kW toaster are on together in a 16 A group. Is this allowed?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|ve1f52552|en;en;54;Calculating the load;A 2 kW kettle, a 900 W microwave oven and a 1.1 kW toaster are on together on a 16 A circuit. Is this allowed?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vc76d8d3b|en;en;55;Calculating the load;Power: 2000 + 900 + 1100 = 4000 W.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v71eed8fc|en;en;56;Calculating the load;Current: 4000 / 220 ≈ 18.2 A.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|vcf6c8196|en;en;57;Calculating the load;Conclusion: 18.2 A is more than 16 A: not allowed. The breaker may stay on for tens of minutes while the wire keeps heating. One of the devices must wait.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -404,7 +404,7 @@
 5-6|v237933c9|en;en;59;Are these ideas right?;1. “The breaker protects a person from electric shock”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v98bc254a|en;en;60;Are these ideas right?;It works with amperes, while milliamperes are dangerous for a person. Earthing and the RCD protect people. Check again: what percentage of 16 A is 110 mA?;14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v891f0f0b|en;en;61;Are these ideas right?;2. “If the breaker trips often, fit a bigger one”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|v7c9c7fcd|en;en;62;Are these ideas right?;The breaker is chosen for the thickness of the wire. With a 25 A one the wire in the wall may overheat and start a fire. Reduce the load or call an electrician. Check again: how hot did the unprotected wire get in work 4.3?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|v7c9c7fcd|en;en;62;Are these ideas right?;The breaker is chosen for the thickness of the wire. With a 25 A one the wire in the wall may overheat and start a fire. Reduce the load or call an electrician. Check again: how hot did the unprotected wire get in laboratory 4.3?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|va5de6438|en;en;63;Are these ideas right?;3. “If the switch is off, it is safe to touch the lamp holder”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v0c25b965|en;en;64;Are these ideas right?;If the switch is in the neutral wire, the holder stays live. To change a lamp, the breaker is switched off, and adults do this. Check again: which wire must the switch be in?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v873473ba|en;en;65;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -507,7 +507,7 @@
 5-6|vd8d72f25|en;en;162;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v961d7d46|en;en;163;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v70756044|en;en;164;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-6|va47a0627|en;en;165;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-6|va47a0627|en;en;165;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v748d9131|en;en;166;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v182c8573|en;en;167;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-6|v87c3e9ff|en;en;168;Sources;ETCC: test of smart panels for homes, ET24SWE0039, project 2024–2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

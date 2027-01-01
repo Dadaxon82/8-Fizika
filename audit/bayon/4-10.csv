@@ -35,8 +35,8 @@
 4-10|vde1c9a41|uz;uz;34;Tekshirish rejasi;Har qatorda R = U/I.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v57739c08|uz;uz;35;Tekshirish rejasi;O‘rtacha, eng katta va eng kichik qiymat.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v4d0be42d|uz;uz;36;Natija qanday yoziladi?;4. Natija qanday yoziladi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf6c054a8|uz;uz;37;Natija qanday yoziladi?;Asboblar xatosi: voltmetr ±0,8%, ampermetr ±1,8%. R ularning nisbati bo‘lgani uchun eng yomon holda xatolar qo‘shiladi: 2,6% atrofida.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v798d442d|uz;uz;38;Natija qanday yoziladi?;33 Ω uchun bu ±0,9 Ω. Yozamiz: R = (33,0 ± 0,9) Ω. Agar boshqa guruhning natijasi shu oraliqqa tushsa, natijalar mos deyiladi. «33,1627 Ω» deb yozish ma’nosiz: asbob bunchalik aniq emas.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf6c054a8|uz;uz;37;Natija qanday yoziladi?;Asboblar xatosi: voltmetr ±0,8%, ampermetr ±1,8%. R ularning nisbati bo‘lgani uchun eng yomon holda xatolar qo‘shiladi: 2,6% atrofida. Kichik tokda bunga yaxlitlash xatosi ham qo‘shiladi: 14 mA da ±0,5 mA yana 3,6% beradi.;28;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v798d442d|uz;uz;38;Natija qanday yoziladi?;33 Ω uchun bu ±0,9 Ω. Yozamiz: R = (33,0 ± 0,9) Ω. Agar ikki guruhning oraliqlari kesishsa, ya’ni umumiy qismi bo‘lsa, natijalar mos deyiladi. «33,1627 Ω» deb yozish ma’nosiz: asbob bunchalik aniq emas.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vaed570a8|uz;uz;39;3D laboratoriya: Om qonunini tekshirish;5. 3D laboratoriya: Om qonunini tekshirish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v21bec106|uz;uz;40;3D laboratoriya: Om qonunini tekshirish;Uchta yopiq qutidan birini ulaymiz, kuchlanishni 1 dan 10 V gacha o‘zgartiramiz. Asboblar haqiqiydagidek biroz xato ko‘rsatadi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9919a6e7|uz;uz;41;3D laboratoriya: Om qonunini tekshirish;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -73,105 +73,109 @@
 4-10|vc679f233|uz;uz;72;Atrofimizda va texnologiyada;Informatika. Jadvaldagi R ustunidan o‘rtachani avtomatik hisoblang.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v1c242304|uz;uz;73;Atrofimizda va texnologiyada;Mas’uliyat savoli. Laborant kutilgan 33 Ω chiqmagani uchun bitta qaydni o‘zgartirdi. Bu kimga zarar yetkazishi mumkin? Tibbiy asbob misolida o‘ylang.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9b7f7e45|uz;uz;74;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v91a02326|uz;uz;75;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5c6aa23e|uz;uz;76;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5dca71fa|uz;uz;77;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v66a79f8a|uz;uz;78;O‘zingizni tekshiring;1. Om qonunini tekshirishda nimani o‘zimiz o‘zgartiramiz?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v9da32840|uz;uz;79;O‘zingizni tekshiring;A) Tokni o‘lchagich bilan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v564de085|uz;uz;80;O‘zingizni tekshiring;B) Kuchlanishni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v12221d38|uz;uz;81;O‘zingizni tekshiring;D) Haroratni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v20c339ee|uz;uz;82;O‘zingizni tekshiring;E) Rezistor rangini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8065b2df|uz;uz;83;O‘zingizni tekshiring;To‘g‘ri javob: B. Tok shunga javoban o‘zgaradi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcb7154f2|uz;uz;84;O‘zingizni tekshiring;2. U/I har o‘lchovda deyarli bir xil. Bu nimani bildiradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v12dfc70c|uz;uz;85;O‘zingizni tekshiring;A) Tok o‘zgarmas;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|ve7b0dc42|uz;uz;86;O‘zingizni tekshiring;B) Kuchlanish o‘zgarmas;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8a06492e|uz;uz;87;O‘zingizni tekshiring;D) Qarshilik o‘zgarmas;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v02e8e2bf|uz;uz;88;O‘zingizni tekshiring;E) Asbob buzuq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v00a795ab|uz;uz;89;O‘zingizni tekshiring;To‘g‘ri javob: D. Bu Om qonunining belgisi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v852587ba|uz;uz;90;O‘zingizni tekshiring;3. Kamida nechta har xil kuchlanishda o‘lchash ma’qul?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd53695cf|uz;uz;91;O‘zingizni tekshiring;A) 4–5 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v87290c63|uz;uz;92;O‘zingizni tekshiring;B) 1 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|veb1fd3f5|uz;uz;93;O‘zingizni tekshiring;D) 2 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v21b78204|uz;uz;94;O‘zingizni tekshiring;E) Nol;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd8bbd4ac|uz;uz;95;O‘zingizni tekshiring;To‘g‘ri javob: A. Chiziq shaklini ko‘rish uchun.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v001b2a58|uz;uz;96;O‘zingizni tekshiring;4. R = (50 ± 3) Ω va (54 ± 2) Ω. Natijalar mosmi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc7ffde53|uz;uz;97;O‘zingizni tekshiring;A) Yo‘q, sonlar har xil;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vaf033278|uz;uz;98;O‘zingizni tekshiring;B) Ha, 52–53 umumiy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v2d22bd8c|uz;uz;99;O‘zingizni tekshiring;D) Bilib bo‘lmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v4b6731b7|uz;uz;100;O‘zingizni tekshiring;E) Yo‘q, birinchisi xato;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc5850cc4|uz;uz;101;O‘zingizni tekshiring;To‘g‘ri javob: B. Oraliqlar 47–53 va 52–56.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf6017e09|uz;uz;102;O‘zingizni tekshiring;5. O‘lchashlar orasida kalit nega ochiladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|veca2e829|uz;uz;103;O‘zingizni tekshiring;A) Zaryad to‘planishi uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v983392a5|uz;uz;104;O‘zingizni tekshiring;B) Asbob dam olishi uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6798331d|uz;uz;105;O‘zingizni tekshiring;D) Tok teskari bo‘lishi uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v63147e0c|uz;uz;106;O‘zingizni tekshiring;E) Rezistor qizib ketmasligi uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v071cea50|uz;uz;107;O‘zingizni tekshiring;To‘g‘ri javob: E. Harorat qarshilikni o‘zgartiradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v663b9311|uz;uz;108;O‘zingizni tekshiring;6. Voltmetr xatosi 1%, ampermetrniki 1%. R ning xatosi eng ko‘pi bilan?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v54003087|uz;uz;109;O‘zingizni tekshiring;A) 2%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v7fffb6f0|uz;uz;110;O‘zingizni tekshiring;B) 1%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc7d88998|uz;uz;111;O‘zingizni tekshiring;D) 0%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc709b4a1|uz;uz;112;O‘zingizni tekshiring;E) 0,01%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcb4ddeee|uz;uz;113;O‘zingizni tekshiring;To‘g‘ri javob: A. Nisbiy xatolar qo‘shiladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v533348dd|uz;uz;114;O‘zingizni tekshiring;7. Kalkulyator 33,1627 chiqardi, xato 1 Ω. Qanday yozamiz?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va895c353|uz;uz;115;O‘zingizni tekshiring;A) 33,1627 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v66c9934a|uz;uz;116;O‘zingizni tekshiring;B) 30 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v89af3750|uz;uz;117;O‘zingizni tekshiring;D) (33 ± 1) Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vce69e8b6|uz;uz;118;O‘zingizni tekshiring;E) 33,2 ± 0,0001;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vae9376e3|uz;uz;119;O‘zingizni tekshiring;To‘g‘ri javob: D. Ortiqcha raqamlar aniqlik bermaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5178407b|uz;uz;120;O‘zingizni tekshiring;8. Grafik noldan o‘tmadi. Birinchi navbatda nimani tekshirasiz?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcee68035|uz;uz;121;O‘zingizni tekshiring;A) Xona rangini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc85024de|uz;uz;122;O‘zingizni tekshiring;B) Stol balandligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8b65a4f4|uz;uz;123;O‘zingizni tekshiring;D) Kalit og‘irligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd90a32d8|uz;uz;124;O‘zingizni tekshiring;E) Asbob nolini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v54c9cece|uz;uz;125;O‘zingizni tekshiring;To‘g‘ri javob: E. Nol xatosi chiziqni siljitadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v958477d8|uz;uz;126;O‘zingizni tekshiring;9. Bitta natija boshqalardan keskin farq qildi. Nima qilasiz?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0db78d6c|uz;uz;127;O‘zingizni tekshiring;A) O‘chirib tashlayman;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf8155b5a|uz;uz;128;O‘zingizni tekshiring;B) Qayta o‘lchab, izoh yozaman;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0a88fa8f|uz;uz;129;O‘zingizni tekshiring;D) Hammasini shunga moslayman;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v473e0e85|uz;uz;130;O‘zingizni tekshiring;E) Tajribani yashiraman;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v3e05f408|uz;uz;131;O‘zingizni tekshiring;To‘g‘ri javob: B. Halol yozuv fanning asosi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8f4e110a|uz;uz;132;O‘zingizni tekshiring;10. Tajriba 1–10 V da o‘tkazildi. Qaysi xulosa to‘g‘ri?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf45b7185|uz;uz;133;O‘zingizni tekshiring;A) 1000 V da ham albatta bajariladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v605876e3|uz;uz;134;O‘zingizni tekshiring;B) Qonun faqat 5 V da to‘g‘ri;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v1bd9cd78|uz;uz;135;O‘zingizni tekshiring;D) Shu oraliqda qonun bajarildi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf3d16010|uz;uz;136;O‘zingizni tekshiring;E) Qonun umuman noto‘g‘ri;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v2f284ddd|uz;uz;137;O‘zingizni tekshiring;To‘g‘ri javob: D. Tekshirilmagan joy haqida kafolat yo‘q.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v714a2408|uz;uz;138;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf26a7f2b|uz;uz;139;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va1c4e89e|uz;uz;140;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v354dc9af|uz;uz;141;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6802cb46|uz;uz;142;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vbc142b42|uz;uz;143;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v52a95d6b|uz;uz;144;Loyiha: sinf «ommetri» pasporti;13. Loyiha: sinf «ommetri» pasporti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vdb428ec2|uz;uz;145;Loyiha: sinf «ommetri» pasporti;Vazifa. Sinfdagi 5 ta rezistorni o‘lchab, har biriga qiymati va xatosi yozilgan «pasport» tuzing.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6ee4fcda|uz;uz;146;Loyiha: sinf «ommetri» pasporti;Material: 5 ta har xil rezistor, batareyalar yoki 6 V manba, ampermetr, voltmetr;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v825e762c|uz;uz;147;Loyiha: sinf «ommetri» pasporti;"Cheklov: tok 0,2 A dan oshmasin; har o‘lchovdan keyin kalit ochiladi";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v7d859857|uz;uz;148;Loyiha: sinf «ommetri» pasporti;Mahsulot: 5 ta pasport kartochkasi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0421ecee|uz;uz;149;Loyiha: sinf «ommetri» pasporti;Sinash: har rezistor to‘rt kuchlanishda, ikki o‘quvchi alohida;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v06884c06|uz;uz;150;Loyiha: sinf «ommetri» pasporti;Takomillashtirish: eng katta farq chiqqan rezistor uchun usulni o‘zgartirib, xatoni kamaytiring;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v00072456|uz;uz;151;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v68dd0897|uz;uz;152;Bilimlar xaritasi;Qiziqish. Barqaror memristor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vdc1fffc4|uz;uz;153;Bilimlar xaritasi;Qurilma. Rezistor pasporti;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd9f7ead4|uz;uz;154;Bilimlar xaritasi;Hodisa. Tok va kuchlanish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v3bc250ef|uz;uz;155;Bilimlar xaritasi;Mavzu. R = U/I, o‘rtacha, xato;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vb5d40eba|uz;uz;156;Bilimlar xaritasi;Tajriba. Uch yopiq quti;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v9432d3ad|uz;uz;157;Bilimlar xaritasi;Kasb. Metrolog, laborant, ma’lumot tahlilchisi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vfbd86031|uz;uz;158;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd973e6df|uz;uz;159;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd4919d39|uz;uz;160;Yakun;4.10-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd8d72f25|uz;uz;161;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va47a0627|uz;uz;162;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v748d9131|uz;uz;163;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v182c8573|uz;uz;164;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6a099362|uz;uz;165;Manbalar;Michigan Engineering News: memristorli analog neyron tarmoq, 2026-yil 24-mart.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va8614d3b|uz;uz;166;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v21abc490|uz;uz;167;Manbalar;PhET: zanjirlar varaqasi, o‘lchash bo‘yicha maslahatlar.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd39a143c|uz;uz;168;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc3ba5dd9|uz;uz;75;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vfd51a02d|uz;uz;76;Haqiqiy suratlarda;Pallali tarozining 50 g li toshi, undagi qalqonchalar tekshiruv tamg‘alaridir. Son tekshiruv qaysi yilgacha kuchda ekanini bildiradi: 14 soni 1914-yil, 32 soni 1932-yil. Massasi aniq tosh tarozining sistematik xatosini topishga yordam beradi. Masalan, tarozi doim 5% ortiq ko‘rsatsa, shu tosh qo‘yilganda necha gramm chiqadi?;42;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2322e89b|uz;uz;77;Haqiqiy suratlarda;O‘zgartirishlar: kichraytirildi.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|ved22119c|uz;uz;78;Haqiqiy suratlarda;Taxminan 1900-yilda maktabda ishlatilgan qarshiliklar qutisi, simi manganindan: harorat o‘zgarsa ham, uning qarshiligi deyarli o‘zgarmaydi. Oraliqqa metall tiqin qo‘yilsa, tok u yerdagi qarshilikni chetlab o‘tadi (tiqinlar suratda yo‘q). Old qatorda 2000, 1000, 1000, 500, 200, 100, 100, 50, 20 va 10 Ω bor. 350 Ω olish uchun qaysi oraliqlarni ochiq qoldirasiz?;46;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v39304d00|uz;uz;79;Haqiqiy suratlarda;O‘zgartirishlar: kesildi, kichraytirildi.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5c6aa23e|uz;uz;80;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5dca71fa|uz;uz;81;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v66a79f8a|uz;uz;82;O‘zingizni tekshiring;1. Om qonunini tekshirishda nimani o‘zimiz o‘zgartiramiz?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v9da32840|uz;uz;83;O‘zingizni tekshiring;A) Tokni o‘lchagich bilan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v564de085|uz;uz;84;O‘zingizni tekshiring;B) Kuchlanishni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v12221d38|uz;uz;85;O‘zingizni tekshiring;D) Haroratni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v20c339ee|uz;uz;86;O‘zingizni tekshiring;E) Rezistor rangini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8065b2df|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: B. Tok shunga javoban o‘zgaradi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcb7154f2|uz;uz;88;O‘zingizni tekshiring;2. U/I har o‘lchovda deyarli bir xil. Bu nimani bildiradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v12dfc70c|uz;uz;89;O‘zingizni tekshiring;A) Tok o‘zgarmas;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|ve7b0dc42|uz;uz;90;O‘zingizni tekshiring;B) Kuchlanish o‘zgarmas;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8a06492e|uz;uz;91;O‘zingizni tekshiring;D) Qarshilik o‘zgarmas;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v02e8e2bf|uz;uz;92;O‘zingizni tekshiring;E) Asbob buzuq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v00a795ab|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: D. Bu Om qonunining belgisi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v852587ba|uz;uz;94;O‘zingizni tekshiring;3. Kamida nechta har xil kuchlanishda o‘lchash ma’qul?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd53695cf|uz;uz;95;O‘zingizni tekshiring;A) 4–5 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v87290c63|uz;uz;96;O‘zingizni tekshiring;B) 1 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|veb1fd3f5|uz;uz;97;O‘zingizni tekshiring;D) 2 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v21b78204|uz;uz;98;O‘zingizni tekshiring;E) Nol;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd8bbd4ac|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: A. Chiziq shaklini ko‘rish uchun.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v001b2a58|uz;uz;100;O‘zingizni tekshiring;4. R = (50 ± 3) Ω va (54 ± 2) Ω. Natijalar mosmi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc7ffde53|uz;uz;101;O‘zingizni tekshiring;A) Yo‘q, sonlar har xil;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vaf033278|uz;uz;102;O‘zingizni tekshiring;B) Ha, 52–53 umumiy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2d22bd8c|uz;uz;103;O‘zingizni tekshiring;D) Bilib bo‘lmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v4b6731b7|uz;uz;104;O‘zingizni tekshiring;E) Yo‘q, birinchisi xato;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc5850cc4|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: B. Oraliqlar 47–53 va 52–56.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf6017e09|uz;uz;106;O‘zingizni tekshiring;5. O‘lchashlar orasida kalit nega ochiladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|veca2e829|uz;uz;107;O‘zingizni tekshiring;A) Zaryad to‘planishi uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v983392a5|uz;uz;108;O‘zingizni tekshiring;B) Asbob dam olishi uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6798331d|uz;uz;109;O‘zingizni tekshiring;D) Tok teskari bo‘lishi uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v63147e0c|uz;uz;110;O‘zingizni tekshiring;E) Rezistor qizib ketmasligi uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v071cea50|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: E. Harorat qarshilikni o‘zgartiradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v663b9311|uz;uz;112;O‘zingizni tekshiring;6. Voltmetr xatosi 1%, ampermetrniki 1%. R ning xatosi eng ko‘pi bilan?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v54003087|uz;uz;113;O‘zingizni tekshiring;A) 2%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v7fffb6f0|uz;uz;114;O‘zingizni tekshiring;B) 1%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc7d88998|uz;uz;115;O‘zingizni tekshiring;D) 0%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc709b4a1|uz;uz;116;O‘zingizni tekshiring;E) 0,01%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcb4ddeee|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: A. Nisbiy xatolar qo‘shiladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v533348dd|uz;uz;118;O‘zingizni tekshiring;7. Kalkulyator 33,1627 chiqardi, xato 1 Ω. Qanday yozamiz?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va895c353|uz;uz;119;O‘zingizni tekshiring;A) 33,1627 Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v66c9934a|uz;uz;120;O‘zingizni tekshiring;B) 30 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v89af3750|uz;uz;121;O‘zingizni tekshiring;D) (33 ± 1) Ω;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vce69e8b6|uz;uz;122;O‘zingizni tekshiring;E) 33,2 ± 0,0001;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vae9376e3|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: D. Ortiqcha raqamlar aniqlik bermaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5178407b|uz;uz;124;O‘zingizni tekshiring;8. Grafik noldan o‘tmadi. Birinchi navbatda nimani tekshirasiz?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcee68035|uz;uz;125;O‘zingizni tekshiring;A) Xona rangini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc85024de|uz;uz;126;O‘zingizni tekshiring;B) Stol balandligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8b65a4f4|uz;uz;127;O‘zingizni tekshiring;D) Kalit og‘irligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd90a32d8|uz;uz;128;O‘zingizni tekshiring;E) Asbob nolini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v54c9cece|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: E. Nol xatosi chiziqni siljitadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v958477d8|uz;uz;130;O‘zingizni tekshiring;9. Bitta natija boshqalardan keskin farq qildi. Nima qilasiz?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0db78d6c|uz;uz;131;O‘zingizni tekshiring;A) O‘chirib tashlayman;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf8155b5a|uz;uz;132;O‘zingizni tekshiring;B) Qayta o‘lchab, izoh yozaman;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0a88fa8f|uz;uz;133;O‘zingizni tekshiring;D) Hammasini shunga moslayman;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v473e0e85|uz;uz;134;O‘zingizni tekshiring;E) Tajribani yashiraman;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v3e05f408|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: B. Halol yozuv fanning asosi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8f4e110a|uz;uz;136;O‘zingizni tekshiring;10. Tajriba 1–10 V da o‘tkazildi. Qaysi xulosa to‘g‘ri?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf45b7185|uz;uz;137;O‘zingizni tekshiring;A) 1000 V da ham albatta bajariladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v605876e3|uz;uz;138;O‘zingizni tekshiring;B) Qonun faqat 5 V da to‘g‘ri;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v1bd9cd78|uz;uz;139;O‘zingizni tekshiring;D) Shu oraliqda qonun bajarildi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf3d16010|uz;uz;140;O‘zingizni tekshiring;E) Qonun umuman noto‘g‘ri;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2f284ddd|uz;uz;141;O‘zingizni tekshiring;To‘g‘ri javob: D. Tekshirilmagan joy haqida kafolat yo‘q.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v714a2408|uz;uz;142;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf26a7f2b|uz;uz;143;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va1c4e89e|uz;uz;144;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v354dc9af|uz;uz;145;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6802cb46|uz;uz;146;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vbc142b42|uz;uz;147;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v52a95d6b|uz;uz;148;Loyiha: sinf «ommetri» pasporti;13. Loyiha: sinf «ommetri» pasporti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vdb428ec2|uz;uz;149;Loyiha: sinf «ommetri» pasporti;Vazifa. Sinfdagi 5 ta rezistorni o‘lchab, har biriga qiymati va xatosi yozilgan «pasport» tuzing.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6ee4fcda|uz;uz;150;Loyiha: sinf «ommetri» pasporti;Material: 5 ta har xil rezistor, batareyalar yoki 6 V manba, ampermetr, voltmetr;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v825e762c|uz;uz;151;Loyiha: sinf «ommetri» pasporti;"Cheklov: tok 0,2 A dan oshmasin; har o‘lchovdan keyin kalit ochiladi";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v7d859857|uz;uz;152;Loyiha: sinf «ommetri» pasporti;Mahsulot: 5 ta pasport kartochkasi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0421ecee|uz;uz;153;Loyiha: sinf «ommetri» pasporti;Sinash: har rezistor to‘rt kuchlanishda, ikki o‘quvchi alohida;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v06884c06|uz;uz;154;Loyiha: sinf «ommetri» pasporti;Takomillashtirish: eng katta farq chiqqan rezistor uchun usulni o‘zgartirib, xatoni kamaytiring;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v00072456|uz;uz;155;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v68dd0897|uz;uz;156;Bilimlar xaritasi;Qiziqish. Barqaror memristor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vdc1fffc4|uz;uz;157;Bilimlar xaritasi;Qurilma. Rezistor pasporti;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd9f7ead4|uz;uz;158;Bilimlar xaritasi;Hodisa. Tok va kuchlanish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v3bc250ef|uz;uz;159;Bilimlar xaritasi;Mavzu. R = U/I, o‘rtacha, xato;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vb5d40eba|uz;uz;160;Bilimlar xaritasi;Tajriba. Uch yopiq quti;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v9432d3ad|uz;uz;161;Bilimlar xaritasi;Kasb. Metrolog, laborant, ma’lumot tahlilchisi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vfbd86031|uz;uz;162;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd973e6df|uz;uz;163;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd4919d39|uz;uz;164;Yakun;4.10-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd8d72f25|uz;uz;165;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v182c8573|uz;uz;168;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6a099362|uz;uz;169;Manbalar;Michigan Engineering News: memristorli analog neyron tarmoq, 2026-yil 24-mart.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va8614d3b|uz;uz;170;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v21abc490|uz;uz;171;Manbalar;PhET: zanjirlar varaqasi, o‘lchash bo‘yicha maslahatlar.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd39a143c|uz;uz;172;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v5d63533f|ru;ru;1;;4.10. Лабораторная работа: проверка закона Ома;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v92bc07ae|ru;ru;2;;В закрытой коробке резистор. Не открывая, найдите двумя приборами его сопротивление и скажите, насколько вы уверены.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v92bc07ae|ru;ru;2;;В закрытой коробке резистор. Не открывая, найдите только двумя приборами его сопротивление и скажите, насколько вы уверены.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v61ba1b56|ru;ru;3;Сопротивление, изменившееся меньше чем на процент;1. Сопротивление, изменившееся меньше чем на процент;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v7f5ca360|ru;ru;4;Сопротивление, изменившееся меньше чем на процент;В марте 2026 года учёные Мичиганского университета в США показали, как простая «нейронная сеть» из мемристоров удерживает рычаг в равновесии. Управляющая часть потребляла около 7 мкВт. Для сравнения, комнатная светодиодная лампа берёт 8–12 Вт, то есть в миллион с лишним раз больше.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vac3fd4c7|ru;ru;5;Сопротивление, изменившееся меньше чем на процент;Чтобы такой чип работал, проводимость каждого элемента должна держаться на заданном значении. Учёные следили за ней 10 000 с и записали, что изменение меньше 1 процента. Значит, половина результата это элемент, а половина это тщательное измерение.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vac3fd4c7|ru;ru;5;Сопротивление, изменившееся меньше чем на процент;Чтобы такой чип работал, проводимость каждого элемента должна держаться на заданном значении. Учёные следили за ней 10 000 с и записали, что изменение меньше 1 процента. Значит, половина результата — это элемент, а половина — это тщательное измерение.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v1b0fb1ae|ru;ru;6;Сопротивление, изменившееся меньше чем на процент;"Мичиганский университет, 24 марта 2026 года; наручные часы: обычный порядок величины для сравнения.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v61f60caf|ru;ru;7;Сопротивление, изменившееся меньше чем на процент;Проблемный вопрос. Вы измерили дважды: 33,2 и 32,6 Ом. Изменился резистор в коробке или измерение?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v583c99b4|ru;ru;8;Сопротивление, изменившееся меньше чем на процент;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -203,8 +207,8 @@
 4-10|vde1c9a41|ru;ru;34;План проверки;В каждой строке R = U/I.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v57739c08|ru;ru;35;План проверки;Среднее, наибольшее и наименьшее значения.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v4d0be42d|ru;ru;36;Как записывают результат?;4. Как записывают результат?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf6c054a8|ru;ru;37;Как записывают результат?;Погрешности приборов: вольтметр ±0,8%, амперметр ±1,8%. R это их отношение, поэтому в худшем случае погрешности складываются: около 2,6%.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v798d442d|ru;ru;38;Как записывают результат?;Для 33 Ом это ±0,9 Ом. Пишем: R = (33,0 ± 0,9) Ом. Если результат другой группы попал в этот промежуток, говорят, что результаты согласуются. Писать «33,1627 Ом» бессмысленно: прибор не настолько точен.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf6c054a8|ru;ru;37;Как записывают результат?;Погрешности приборов: вольтметр ±0,8%, амперметр ±1,8%. R — это их отношение, поэтому в худшем случае погрешности складываются: около 2,6%. При малом токе к этому прибавляется погрешность округления: при 14 мА ±0,5 мА дают ещё 3,6%.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v798d442d|ru;ru;38;Как записывают результат?;Для 33 Ом это ±0,9 Ом. Пишем: R = (33,0 ± 0,9) Ом. Если промежутки двух групп пересекаются, то есть имеют общую часть, говорят, что результаты согласуются. Писать «33,1627 Ом» бессмысленно: прибор не настолько точен.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vaed570a8|ru;ru;39;3D-лаборатория: проверка закона Ома;5. 3D-лаборатория: проверка закона Ома;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v21bec106|ru;ru;40;3D-лаборатория: проверка закона Ома;Подключаем одну из трёх закрытых коробок и меняем напряжение от 1 до 10 В. Приборы, как настоящие, показывают с небольшой погрешностью.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9919a6e7|ru;ru;41;3D-лаборатория: проверка закона Ома;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -241,109 +245,113 @@
 4-10|vc679f233|ru;ru;72;Вокруг нас и в технике;Информатика. Автоматически вычислите среднее по столбцу R таблицы.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v1c242304|ru;ru;73;Вокруг нас и в технике;Вопрос об ответственности. Лаборант изменил одну запись, потому что не вышли ожидаемые 33 Ом. Кому это может навредить? Подумайте на примере медицинского прибора.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9b7f7e45|ru;ru;74;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v91a02326|ru;ru;75;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5c6aa23e|ru;ru;76;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5dca71fa|ru;ru;77;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v66a79f8a|ru;ru;78;Проверьте себя;1. Что мы меняем сами при проверке закона Ома?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v9da32840|ru;ru;79;Проверьте себя;A) Ток амперметром;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v564de085|ru;ru;80;Проверьте себя;B) Напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v12221d38|ru;ru;81;Проверьте себя;D) Температуру;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v20c339ee|ru;ru;82;Проверьте себя;E) Цвет резистора;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8065b2df|ru;ru;83;Проверьте себя;Верный ответ: B. Ток меняется в ответ.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcb7154f2|ru;ru;84;Проверьте себя;2. U/I почти одинаково в каждом измерении. Что это значит?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v12dfc70c|ru;ru;85;Проверьте себя;A) Ток постоянен;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|ve7b0dc42|ru;ru;86;Проверьте себя;B) Напряжение постоянно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8a06492e|ru;ru;87;Проверьте себя;D) Сопротивление постоянно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v02e8e2bf|ru;ru;88;Проверьте себя;E) Прибор сломан;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v00a795ab|ru;ru;89;Проверьте себя;Верный ответ: D. Это признак закона Ома.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v852587ba|ru;ru;90;Проверьте себя;3. При скольких разных напряжениях лучше измерять, не меньше?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd53695cf|ru;ru;91;Проверьте себя;A) 4–5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v87290c63|ru;ru;92;Проверьте себя;B) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|veb1fd3f5|ru;ru;93;Проверьте себя;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v21b78204|ru;ru;94;Проверьте себя;E) Нулевой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd8bbd4ac|ru;ru;95;Проверьте себя;Верный ответ: A. Чтобы увидеть форму линии.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v001b2a58|ru;ru;96;Проверьте себя;4. R = (50 ± 3) Ом и (54 ± 2) Ом. Согласуются ли?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc7ffde53|ru;ru;97;Проверьте себя;A) Нет, числа разные;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vaf033278|ru;ru;98;Проверьте себя;B) Да, 52–53 общие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v2d22bd8c|ru;ru;99;Проверьте себя;D) Неизвестно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v4b6731b7|ru;ru;100;Проверьте себя;E) Нет, первый неверен;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc5850cc4|ru;ru;101;Проверьте себя;Верный ответ: B. Интервалы 47–53 и 52–56.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf6017e09|ru;ru;102;Проверьте себя;5. Зачем размыкают ключ между измерениями?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|veca2e829|ru;ru;103;Проверьте себя;A) Чтобы накопить заряд;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v983392a5|ru;ru;104;Проверьте себя;B) Чтобы прибор отдохнул;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6798331d|ru;ru;105;Проверьте себя;D) Чтобы ток сменил направление;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v63147e0c|ru;ru;106;Проверьте себя;E) Чтобы резистор не перегрелся;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v071cea50|ru;ru;107;Проверьте себя;Верный ответ: E. Температура меняет сопротивление.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v663b9311|ru;ru;108;Проверьте себя;6. Погрешность вольтметра 1%, амперметра 1%. Наибольшая погрешность R?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v54003087|ru;ru;109;Проверьте себя;A) 2%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v7fffb6f0|ru;ru;110;Проверьте себя;B) 1%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc7d88998|ru;ru;111;Проверьте себя;D) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc709b4a1|ru;ru;112;Проверьте себя;E) 0,01%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcb4ddeee|ru;ru;113;Проверьте себя;Верный ответ: A. Относительные погрешности складываются.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v533348dd|ru;ru;114;Проверьте себя;7. Калькулятор дал 33,1627, погрешность 1 Ом. Как записать?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va895c353|ru;ru;115;Проверьте себя;A) 33,1627 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v66c9934a|ru;ru;116;Проверьте себя;B) 30 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v89af3750|ru;ru;117;Проверьте себя;D) (33 ± 1) Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vce69e8b6|ru;ru;118;Проверьте себя;E) 33,2 ± 0,0001;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vae9376e3|ru;ru;119;Проверьте себя;Верный ответ: D. Лишние цифры точности не добавляют.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5178407b|ru;ru;120;Проверьте себя;8. График не проходит через ноль. Что проверить сначала?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcee68035|ru;ru;121;Проверьте себя;A) Цвет комнаты;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc85024de|ru;ru;122;Проверьте себя;B) Высоту стола;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8b65a4f4|ru;ru;123;Проверьте себя;D) Вес ключа;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd90a32d8|ru;ru;124;Проверьте себя;E) Ноль прибора;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v54c9cece|ru;ru;125;Проверьте себя;Верный ответ: E. Сдвиг нуля сдвигает прямую.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v958477d8|ru;ru;126;Проверьте себя;9. Один результат резко отличается. Что делать?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0db78d6c|ru;ru;127;Проверьте себя;A) Сотру его;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf8155b5a|ru;ru;128;Проверьте себя;B) Измерю снова и напишу пояснение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0a88fa8f|ru;ru;129;Проверьте себя;D) Подгоню остальные;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v473e0e85|ru;ru;130;Проверьте себя;E) Скрою опыт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v3e05f408|ru;ru;131;Проверьте себя;Верный ответ: B. Честная запись основа науки.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8f4e110a|ru;ru;132;Проверьте себя;10. Опыт провели при 1–10 В. Какой вывод верен?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf45b7185|ru;ru;133;Проверьте себя;A) И при 1000 В закон точно верен;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v605876e3|ru;ru;134;Проверьте себя;B) Закон верен только при 5 В;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v1bd9cd78|ru;ru;135;Проверьте себя;D) В этом диапазоне закон выполнен;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf3d16010|ru;ru;136;Проверьте себя;E) Закон вообще неверен;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v2f284ddd|ru;ru;137;Проверьте себя;Верный ответ: D. О непроверенном гарантий нет.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v714a2408|ru;ru;138;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf26a7f2b|ru;ru;139;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va1c4e89e|ru;ru;140;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v354dc9af|ru;ru;141;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6802cb46|ru;ru;142;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vbc142b42|ru;ru;143;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v52a95d6b|ru;ru;144;Проект: паспорт школьного «омметра»;13. Проект: паспорт школьного «омметра»;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vdb428ec2|ru;ru;145;Проект: паспорт школьного «омметра»;Задача. Измерьте 5 резисторов класса и составьте для каждого «паспорт» со значением и погрешностью.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6ee4fcda|ru;ru;146;Проект: паспорт школьного «омметра»;Материалы: 5 разных резисторов, батарейки или источник 6 В, амперметр, вольтметр;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v825e762c|ru;ru;147;Проект: паспорт школьного «омметра»;"Ограничения: ток не больше 0,2 А; после каждого измерения ключ размыкают";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v7d859857|ru;ru;148;Проект: паспорт школьного «омметра»;Результат: 5 карточек-паспортов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0421ecee|ru;ru;149;Проект: паспорт школьного «омметра»;Испытание: каждый резистор при четырёх напряжениях, два ученика отдельно;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v06884c06|ru;ru;150;Проект: паспорт школьного «омметра»;Улучшение: для резистора с наибольшей разницей измените способ и уменьшите погрешность;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v00072456|ru;ru;151;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v68dd0897|ru;ru;152;Карта знаний;Интерес. Устойчивый мемристор;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vdc1fffc4|ru;ru;153;Карта знаний;Устройство. Паспорт резистора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd9f7ead4|ru;ru;154;Карта знаний;Явление. Ток и напряжение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v3bc250ef|ru;ru;155;Карта знаний;Тема. R = U/I, среднее, погрешность;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vb5d40eba|ru;ru;156;Карта знаний;Опыт. Три закрытые коробки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v9432d3ad|ru;ru;157;Карта знаний;Профессия. Метролог, лаборант, аналитик данных;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vfbd86031|ru;ru;158;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd973e6df|ru;ru;159;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd4919d39|ru;ru;160;Итог;Упражнение 4.10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd8d72f25|ru;ru;161;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va47a0627|ru;ru;162;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v748d9131|ru;ru;163;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v182c8573|ru;ru;164;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6a099362|ru;ru;165;Источники;Michigan Engineering News: аналоговая нейронная сеть на мемристорах, 24 марта 2026 года.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va8614d3b|ru;ru;166;Источники;OpenStax, University Physics 2, раздел 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v21abc490|ru;ru;167;Источники;PhET: лист по цепям, советы по измерениям.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd39a143c|ru;ru;168;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc3ba5dd9|ru;ru;75;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vfd51a02d|ru;ru;76;На настоящих фотографиях;Гирька 50 г для чашечных весов, щитки на ней — клейма поверки. Число показывает, до какого года действует поверка: 14 — это 1914 год, 32 — это 1932 год. Гирька с точно известной массой помогает найти систематическую погрешность весов. Например, если весы всегда завышают на 5%, сколько граммов они покажут с этой гирькой?;28;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2322e89b|ru;ru;77;На настоящих фотографиях;Изменения: уменьшен размер.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|ved22119c|ru;ru;78;На настоящих фотографиях;Школьный магазин сопротивлений примерно 1900 года, провод в нём из манганина: его сопротивление почти не меняется с температурой. Если вставить в промежуток металлический штекер, ток пойдёт в обход этого сопротивления (штекеров на снимке нет). В переднем ряду 2000, 1000, 1000, 500, 200, 100, 100, 50, 20 и 10 Ом. Какие промежутки оставить открытыми, чтобы получить 350 Ом?;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v39304d00|ru;ru;79;На настоящих фотографиях;Изменения: кадрировано, уменьшен размер.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5c6aa23e|ru;ru;80;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5dca71fa|ru;ru;81;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v66a79f8a|ru;ru;82;Проверьте себя;1. Что мы меняем сами при проверке закона Ома?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v9da32840|ru;ru;83;Проверьте себя;A) Ток амперметром;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v564de085|ru;ru;84;Проверьте себя;B) Напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v12221d38|ru;ru;85;Проверьте себя;D) Температуру;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v20c339ee|ru;ru;86;Проверьте себя;E) Цвет резистора;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8065b2df|ru;ru;87;Проверьте себя;Верный ответ: B. Ток меняется в ответ.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcb7154f2|ru;ru;88;Проверьте себя;2. U/I почти одинаково в каждом измерении. Что это значит?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v12dfc70c|ru;ru;89;Проверьте себя;A) Ток постоянен;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|ve7b0dc42|ru;ru;90;Проверьте себя;B) Напряжение постоянно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8a06492e|ru;ru;91;Проверьте себя;D) Сопротивление постоянно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v02e8e2bf|ru;ru;92;Проверьте себя;E) Прибор сломан;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v00a795ab|ru;ru;93;Проверьте себя;Верный ответ: D. Это признак закона Ома.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v852587ba|ru;ru;94;Проверьте себя;3. При каком наименьшем числе разных напряжений лучше измерять?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd53695cf|ru;ru;95;Проверьте себя;A) 4–5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v87290c63|ru;ru;96;Проверьте себя;B) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|veb1fd3f5|ru;ru;97;Проверьте себя;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v21b78204|ru;ru;98;Проверьте себя;E) Нулевой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd8bbd4ac|ru;ru;99;Проверьте себя;Верный ответ: A. Чтобы увидеть форму линии.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v001b2a58|ru;ru;100;Проверьте себя;4. R = (50 ± 3) Ом и (54 ± 2) Ом. Согласуются ли?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc7ffde53|ru;ru;101;Проверьте себя;A) Нет, числа разные;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vaf033278|ru;ru;102;Проверьте себя;B) Да, 52–53 общие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2d22bd8c|ru;ru;103;Проверьте себя;D) Неизвестно;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v4b6731b7|ru;ru;104;Проверьте себя;E) Нет, первый неверен;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc5850cc4|ru;ru;105;Проверьте себя;Верный ответ: B. Интервалы 47–53 и 52–56.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf6017e09|ru;ru;106;Проверьте себя;5. Зачем размыкают ключ между измерениями?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|veca2e829|ru;ru;107;Проверьте себя;A) Чтобы накопить заряд;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v983392a5|ru;ru;108;Проверьте себя;B) Чтобы прибор отдохнул;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6798331d|ru;ru;109;Проверьте себя;D) Чтобы ток сменил направление;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v63147e0c|ru;ru;110;Проверьте себя;E) Чтобы резистор не перегрелся;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v071cea50|ru;ru;111;Проверьте себя;Верный ответ: E. Температура меняет сопротивление.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v663b9311|ru;ru;112;Проверьте себя;6. Погрешность вольтметра 1%, амперметра 1%. Наибольшая погрешность R?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v54003087|ru;ru;113;Проверьте себя;A) 2%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v7fffb6f0|ru;ru;114;Проверьте себя;B) 1%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc7d88998|ru;ru;115;Проверьте себя;D) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc709b4a1|ru;ru;116;Проверьте себя;E) 0,01%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcb4ddeee|ru;ru;117;Проверьте себя;Верный ответ: A. Относительные погрешности складываются.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v533348dd|ru;ru;118;Проверьте себя;7. Калькулятор дал 33,1627, погрешность 1 Ом. Как записать?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va895c353|ru;ru;119;Проверьте себя;A) 33,1627 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v66c9934a|ru;ru;120;Проверьте себя;B) 30 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v89af3750|ru;ru;121;Проверьте себя;D) (33 ± 1) Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vce69e8b6|ru;ru;122;Проверьте себя;E) 33,2 ± 0,0001;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vae9376e3|ru;ru;123;Проверьте себя;Верный ответ: D. Лишние цифры точности не добавляют.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5178407b|ru;ru;124;Проверьте себя;8. График не проходит через ноль. Что проверить сначала?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcee68035|ru;ru;125;Проверьте себя;A) Цвет комнаты;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc85024de|ru;ru;126;Проверьте себя;B) Высоту стола;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8b65a4f4|ru;ru;127;Проверьте себя;D) Вес ключа;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd90a32d8|ru;ru;128;Проверьте себя;E) Ноль прибора;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v54c9cece|ru;ru;129;Проверьте себя;Верный ответ: E. Сдвиг нуля сдвигает прямую.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v958477d8|ru;ru;130;Проверьте себя;9. Один результат резко отличается. Что делать?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0db78d6c|ru;ru;131;Проверьте себя;A) Сотру его;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf8155b5a|ru;ru;132;Проверьте себя;B) Измерю снова и напишу пояснение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0a88fa8f|ru;ru;133;Проверьте себя;D) Подгоню остальные;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v473e0e85|ru;ru;134;Проверьте себя;E) Скрою опыт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v3e05f408|ru;ru;135;Проверьте себя;Верный ответ: B. Честная запись основа науки.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8f4e110a|ru;ru;136;Проверьте себя;10. Опыт провели при 1–10 В. Какой вывод верен?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf45b7185|ru;ru;137;Проверьте себя;A) И при 1000 В закон точно верен;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v605876e3|ru;ru;138;Проверьте себя;B) Закон верен только при 5 В;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v1bd9cd78|ru;ru;139;Проверьте себя;D) В этом диапазоне закон выполнен;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf3d16010|ru;ru;140;Проверьте себя;E) Закон вообще неверен;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2f284ddd|ru;ru;141;Проверьте себя;Верный ответ: D. О непроверенном гарантий нет.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v714a2408|ru;ru;142;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf26a7f2b|ru;ru;143;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va1c4e89e|ru;ru;144;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v354dc9af|ru;ru;145;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6802cb46|ru;ru;146;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vbc142b42|ru;ru;147;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v52a95d6b|ru;ru;148;Проект: паспорт школьного «омметра»;13. Проект: паспорт школьного «омметра»;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vdb428ec2|ru;ru;149;Проект: паспорт школьного «омметра»;Задача. Измерьте 5 резисторов класса и составьте для каждого «паспорт» со значением и погрешностью.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6ee4fcda|ru;ru;150;Проект: паспорт школьного «омметра»;Материалы: 5 разных резисторов, батарейки или источник 6 В, амперметр, вольтметр;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v825e762c|ru;ru;151;Проект: паспорт школьного «омметра»;"Ограничения: ток не больше 0,2 А; после каждого измерения ключ размыкают";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v7d859857|ru;ru;152;Проект: паспорт школьного «омметра»;Результат: 5 карточек-паспортов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0421ecee|ru;ru;153;Проект: паспорт школьного «омметра»;Испытание: каждый резистор при четырёх напряжениях, два ученика отдельно;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v06884c06|ru;ru;154;Проект: паспорт школьного «омметра»;Улучшение: для резистора с наибольшей разницей измените способ и уменьшите погрешность;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v00072456|ru;ru;155;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v68dd0897|ru;ru;156;Карта знаний;Интерес. Устойчивый мемристор;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vdc1fffc4|ru;ru;157;Карта знаний;Устройство. Паспорт резистора;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd9f7ead4|ru;ru;158;Карта знаний;Явление. Ток и напряжение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v3bc250ef|ru;ru;159;Карта знаний;Тема. R = U/I, среднее, погрешность;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vb5d40eba|ru;ru;160;Карта знаний;Опыт. Три закрытые коробки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v9432d3ad|ru;ru;161;Карта знаний;Профессия. Метролог, лаборант, аналитик данных;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vfbd86031|ru;ru;162;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd4919d39|ru;ru;164;Итог;Упражнение 4.10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6a099362|ru;ru;169;Источники;Michigan Engineering News: аналоговая нейронная сеть на мемристорах, 24 марта 2026 года.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va8614d3b|ru;ru;170;Источники;OpenStax, University Physics 2, раздел 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v21abc490|ru;ru;171;Источники;PhET: лист по цепям, советы по измерениям.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd39a143c|ru;ru;172;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v5d63533f|en;en;1;;4.10. Laboratory: testing Ohm's law;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v92bc07ae|en;en;2;;There is a resistor in a closed box. Without opening it, find its resistance with two meters and say how sure you are.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v92bc07ae|en;en;2;;There is a resistor in a closed box. Without opening it, find its resistance with only two meters and say how sure you are.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v61ba1b56|en;en;3;A resistance that changed by less than one per cent;1. A resistance that changed by less than one per cent;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v7f5ca360|en;en;4;A resistance that changed by less than one per cent;In March 2026 scientists at the University of Michigan in the USA showed a simple “neural network” of memristors keeping a lever balanced. The control part used about 7 μW. For comparison, a room's LED lamp takes 8–12 W, over a million times more.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vac3fd4c7|en;en;5;A resistance that changed by less than one per cent;For such a chip to work, the conductance of each element must stay at the set value. The scientists watched it for 10 000 s and recorded a change of less than 1 per cent. So half of the result is the element and half is careful measurement.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v1b0fb1ae|en;en;6;A resistance that changed by less than one per cent;"University of Michigan, 24 March 2026; the wristwatch is a typical order of size for comparison.";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v1b0fb1ae|en;en;6;A resistance that changed by less than one per cent;"University of Michigan, 24 March 2026; the wristwatch is a typical order of magnitude for comparison.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v61f60caf|en;en;7;A resistance that changed by less than one per cent;The big question. You measured twice: 33.2 and 32.6 Ω. Did the resistor in the box change, or was it the measurement?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v583c99b4|en;en;8;A resistance that changed by less than one per cent;By the end of the lesson you will;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v78411fba|en;en;9;A resistance that changed by less than one per cent;"test Ohm's law with its error;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v78411fba|en;en;9;A resistance that changed by less than one per cent;"test Ohm's law, taking the measurement error into account;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v28e91e28|en;en;10;A resistance that changed by less than one per cent;"find an unknown resistance from a graph and an average;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vb1508d09|en;en;11;A resistance that changed by less than one per cent;write a result as “number ± error”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v112c874f|en;en;12;A resistance that changed by less than one per cent;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -365,14 +373,14 @@
 4-10|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v7c841309|en;en;29;Test plan;3. Test plan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v4694c350|en;en;30;Test plan;One measurement is not enough to “prove” a law. The plan:;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v97a63655|en;en;31;Test plan;Hypothesis: “If the voltage is raised n times, the current also grows n times, because the resistance does not change”.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v97a63655|en;en;31;Test plan;Hypothesis: “If the voltage is made n times larger, the current also becomes n times larger, because the resistance does not change”.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v86bce209|en;en;32;Test plan;The independent variable is U, the dependent one is I. The box and the temperature stay the same.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9400a0a8|en;en;33;Test plan;At least four different voltages, spread evenly over the range.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vde1c9a41|en;en;34;Test plan;In every row R = U/I.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v57739c08|en;en;35;Test plan;The average, the largest and the smallest value.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v4d0be42d|en;en;36;How is a result written?;4. How is a result written?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf6c054a8|en;en;37;How is a result written?;The meters' errors: voltmeter ±0.8%, ammeter ±1.8%. R is their ratio, so in the worst case the errors add up: about 2.6%.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v798d442d|en;en;38;How is a result written?;For 33 Ω this is ±0.9 Ω. We write R = (33.0 ± 0.9) Ω. If another group's result falls in this range, the results are said to agree. Writing “33.1627 Ω” makes no sense: the meter is not that accurate.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf6c054a8|en;en;37;How is a result written?;The meters' errors: voltmeter ±0.8%, ammeter ±1.8%. R is their ratio, so in the worst case the errors add up: about 2.6%. At small currents the rounding error adds to this: at 14 mA, ±0.5 mA gives another 3.6%.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v798d442d|en;en;38;How is a result written?;For 33 Ω this is ±0.9 Ω. We write R = (33.0 ± 0.9) Ω. If the ranges of the two groups overlap, the results are said to agree. Writing “33.1627 Ω” makes no sense: the meter is not that accurate.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vaed570a8|en;en;39;3D laboratory: testing Ohm's law;5. 3D laboratory: testing Ohm's law;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v21bec106|en;en;40;3D laboratory: testing Ohm's law;We connect one of three closed boxes and change the voltage from 1 to 10 V. Like real ones, the meters read with a small error.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9919a6e7|en;en;41;3D laboratory: testing Ohm's law;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -405,101 +413,105 @@
 4-10|v40cc6823|en;en;68;Around us and in technology;Why do 10 000 seconds matter?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vda7ddc8b|en;en;69;Around us and in technology;"If a memristor's value drifts, the chip forgets what it “remembered”. The scientists measured the resistance of each element again and again over time. 10 000 s is 2 hours 47 minutes. That is enough for a demonstration; whether it is enough for a device that works for years is not known yet. Before calling it ready, it must be tested at other temperatures and with more elements.";34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v582767d1|en;en;70;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd036ae31|en;en;71;Around us and in technology;Mathematics. Find the average and the median of five numbers. Which does an “odd” number affect more?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd036ae31|en;en;71;Around us and in technology;Mathematics. Find the average and the median of five numbers. Which does an outlier affect more?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|vc679f233|en;en;72;Around us and in technology;Computing. Work out the average of the table's R column automatically.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v1c242304|en;en;73;Around us and in technology;A question of responsibility. A laboratory assistant changed one record because it was not the expected 33 Ω. Whom could this harm? Think of a medical device.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-10|v9b7f7e45|en;en;74;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v91a02326|en;en;75;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5c6aa23e|en;en;76;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5dca71fa|en;en;77;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v66a79f8a|en;en;78;Check yourself;1. What do we change ourselves when testing Ohm's law?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v9da32840|en;en;79;Check yourself;A) The current with the ammeter;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v564de085|en;en;80;Check yourself;B) The voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v12221d38|en;en;81;Check yourself;D) The temperature;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v20c339ee|en;en;82;Check yourself;E) The resistor's colour;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8065b2df|en;en;83;Check yourself;Correct answer: B. The current changes in response.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcb7154f2|en;en;84;Check yourself;2. U/I is almost the same in every measurement. What does it mean?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v12dfc70c|en;en;85;Check yourself;A) The current is constant;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|ve7b0dc42|en;en;86;Check yourself;B) The voltage is constant;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8a06492e|en;en;87;Check yourself;D) The resistance is constant;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v02e8e2bf|en;en;88;Check yourself;E) The meter is broken;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v00a795ab|en;en;89;Check yourself;Correct answer: D. This is the sign of Ohm's law.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v852587ba|en;en;90;Check yourself;3. At least how many different voltages are best?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd53695cf|en;en;91;Check yourself;A) 4–5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v87290c63|en;en;92;Check yourself;B) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|veb1fd3f5|en;en;93;Check yourself;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v21b78204|en;en;94;Check yourself;E) Zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd8bbd4ac|en;en;95;Check yourself;Correct answer: A. To see the shape of the line.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v001b2a58|en;en;96;Check yourself;4. R = (50 ± 3) Ω and (54 ± 2) Ω. Do they agree?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc7ffde53|en;en;97;Check yourself;A) No, the numbers differ;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vaf033278|en;en;98;Check yourself;B) Yes, 52–53 is shared;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v2d22bd8c|en;en;99;Check yourself;D) It is unknown;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v4b6731b7|en;en;100;Check yourself;E) No, the first is wrong;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc5850cc4|en;en;101;Check yourself;Correct answer: B. The ranges are 47–53 and 52–56.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf6017e09|en;en;102;Check yourself;5. Why is the switch opened between measurements?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|veca2e829|en;en;103;Check yourself;A) To store charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v983392a5|en;en;104;Check yourself;B) To rest the meter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6798331d|en;en;105;Check yourself;D) To reverse the current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v63147e0c|en;en;106;Check yourself;E) So that the resistor does not overheat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v071cea50|en;en;107;Check yourself;Correct answer: E. Temperature changes the resistance.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v663b9311|en;en;108;Check yourself;6. The voltmeter's error is 1%, the ammeter's 1%. The largest error of R?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v54003087|en;en;109;Check yourself;A) 2%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v7fffb6f0|en;en;110;Check yourself;B) 1%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc7d88998|en;en;111;Check yourself;D) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc709b4a1|en;en;112;Check yourself;E) 0.01%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcb4ddeee|en;en;113;Check yourself;Correct answer: A. Relative errors add up.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v533348dd|en;en;114;Check yourself;7. The calculator gives 33.1627 and the error is 1 Ω. How do we write it?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va895c353|en;en;115;Check yourself;A) 33.1627 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v66c9934a|en;en;116;Check yourself;B) 30 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v89af3750|en;en;117;Check yourself;D) (33 ± 1) Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vce69e8b6|en;en;118;Check yourself;E) 33.2 ± 0.0001;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vae9376e3|en;en;119;Check yourself;Correct answer: D. Extra digits add no accuracy.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v5178407b|en;en;120;Check yourself;8. The graph misses zero. What do you check first?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vcee68035|en;en;121;Check yourself;A) The room's colour;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vc85024de|en;en;122;Check yourself;B) The table's height;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8b65a4f4|en;en;123;Check yourself;D) The switch's weight;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd90a32d8|en;en;124;Check yourself;E) The meter's zero;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v54c9cece|en;en;125;Check yourself;Correct answer: E. A zero error shifts the line.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v958477d8|en;en;126;Check yourself;9. One result differs sharply. What do you do?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0db78d6c|en;en;127;Check yourself;A) Delete it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf8155b5a|en;en;128;Check yourself;B) Measure again and write a note;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0a88fa8f|en;en;129;Check yourself;D) Adjust the others to it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v473e0e85|en;en;130;Check yourself;E) Hide the experiment;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v3e05f408|en;en;131;Check yourself;Correct answer: B. An honest record is the basis of science.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v8f4e110a|en;en;132;Check yourself;10. The experiment covered 1–10 V. Which conclusion is right?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf45b7185|en;en;133;Check yourself;A) It surely holds at 1000 V too;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v605876e3|en;en;134;Check yourself;B) The law is true only at 5 V;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v1bd9cd78|en;en;135;Check yourself;D) The law held in this range;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf3d16010|en;en;136;Check yourself;E) The law is wrong;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v2f284ddd|en;en;137;Check yourself;Correct answer: D. There is no guarantee outside what was tested.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v714a2408|en;en;138;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vf26a7f2b|en;en;139;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va1c4e89e|en;en;140;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v354dc9af|en;en;141;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6802cb46|en;en;142;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vbc142b42|en;en;143;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v52a95d6b|en;en;144;Project: a class “ohmmeter” data sheet;13. Project: a class “ohmmeter” data sheet;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vdb428ec2|en;en;145;Project: a class “ohmmeter” data sheet;Task. Measure 5 resistors from your class and make a “data sheet” for each with its value and error.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6ee4fcda|en;en;146;Project: a class “ohmmeter” data sheet;Materials: 5 different resistors, cells or a 6 V source, an ammeter, a voltmeter;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v825e762c|en;en;147;Project: a class “ohmmeter” data sheet;"Limits: no more than 0.2 A; open the switch after every measurement";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v7d859857|en;en;148;Project: a class “ohmmeter” data sheet;Product: 5 data cards;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v0421ecee|en;en;149;Project: a class “ohmmeter” data sheet;Testing: each resistor at four voltages, two students separately;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v06884c06|en;en;150;Project: a class “ohmmeter” data sheet;Improvement: for the resistor with the largest difference change the method and reduce the error;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v00072456|en;en;151;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v68dd0897|en;en;152;Knowledge map;Interest. A stable memristor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vdc1fffc4|en;en;153;Knowledge map;Device. Resistor data sheet;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd9f7ead4|en;en;154;Knowledge map;Phenomenon. Current and voltage;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v3bc250ef|en;en;155;Knowledge map;Topic. R = U/I, average, error;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vb5d40eba|en;en;156;Knowledge map;Experiment. Three closed boxes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v9432d3ad|en;en;157;Knowledge map;Career. Metrologist, laboratory assistant, data analyst;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vfbd86031|en;en;158;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd973e6df|en;en;159;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd4919d39|en;en;160;Wrap-up;Exercise 4.10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd8d72f25|en;en;161;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va47a0627|en;en;162;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v748d9131|en;en;163;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v182c8573|en;en;164;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v6a099362|en;en;165;Sources;Michigan Engineering News: analogue memristor neural network, 24 March 2026.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|va8614d3b|en;en;166;Sources;OpenStax, University Physics 2, section 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|v21abc490|en;en;167;Sources;PhET: a sheet on circuits, tips on measuring.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-10|vd39a143c|en;en;168;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc3ba5dd9|en;en;75;In real photographs;These are real photographs. Other images in this lesson are drawings and 3D models.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vfd51a02d|en;en;76;In real photographs;"A 50 g weight for a pan balance; the small shields on it are inspection stamps. The number shows the year until which the inspection is valid: 14 is 1914 and 32 is 1932. A weight whose mass is known exactly helps to find the systematic error of scales. For example, if scales always read 5% too high, how many grams will they show with this weight?";31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2322e89b|en;en;77;In real photographs;Changes: resized.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|ved22119c|en;en;78;In real photographs;A school resistance box from around 1900 with manganin wire inside: its resistance hardly changes with temperature. If a metal plug is put into a gap, the current bypasses the resistance there (the plugs are not in the photo). The front row has 2000, 1000, 1000, 500, 200, 100, 100, 50, 20 and 10 Ω. Which gaps would you leave open to get 350 Ω?;30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v39304d00|en;en;79;In real photographs;Changes: cropped, resized.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5c6aa23e|en;en;80;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5dca71fa|en;en;81;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v66a79f8a|en;en;82;Check yourself;1. What do we change ourselves when testing Ohm's law?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v9da32840|en;en;83;Check yourself;A) The current with the ammeter;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v564de085|en;en;84;Check yourself;B) The voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v12221d38|en;en;85;Check yourself;D) The temperature;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v20c339ee|en;en;86;Check yourself;E) The resistor's colour;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8065b2df|en;en;87;Check yourself;Correct answer: B. The current changes in response.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcb7154f2|en;en;88;Check yourself;2. U/I is almost the same in every measurement. What does it mean?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v12dfc70c|en;en;89;Check yourself;A) The current is constant;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|ve7b0dc42|en;en;90;Check yourself;B) The voltage is constant;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8a06492e|en;en;91;Check yourself;D) The resistance is constant;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v02e8e2bf|en;en;92;Check yourself;E) The meter is broken;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v00a795ab|en;en;93;Check yourself;Correct answer: D. This is the sign of Ohm's law.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v852587ba|en;en;94;Check yourself;3. What is the minimum recommended number of different voltages?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd53695cf|en;en;95;Check yourself;A) 4–5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v87290c63|en;en;96;Check yourself;B) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|veb1fd3f5|en;en;97;Check yourself;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v21b78204|en;en;98;Check yourself;E) Zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd8bbd4ac|en;en;99;Check yourself;Correct answer: A. To see the shape of the line.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v001b2a58|en;en;100;Check yourself;4. R = (50 ± 3) Ω and (54 ± 2) Ω. Do they agree?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc7ffde53|en;en;101;Check yourself;A) No, the numbers differ;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vaf033278|en;en;102;Check yourself;B) Yes, 52–53 is shared;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2d22bd8c|en;en;103;Check yourself;D) It is unknown;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v4b6731b7|en;en;104;Check yourself;E) No, the first is wrong;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc5850cc4|en;en;105;Check yourself;Correct answer: B. The ranges are 47–53 and 52–56.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf6017e09|en;en;106;Check yourself;5. Why is the switch opened between measurements?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|veca2e829|en;en;107;Check yourself;A) To store charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v983392a5|en;en;108;Check yourself;B) To rest the meter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6798331d|en;en;109;Check yourself;D) To reverse the current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v63147e0c|en;en;110;Check yourself;E) So that the resistor does not overheat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v071cea50|en;en;111;Check yourself;Correct answer: E. Temperature changes the resistance.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v663b9311|en;en;112;Check yourself;6. The voltmeter's error is 1%, the ammeter's 1%. The largest error of R?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v54003087|en;en;113;Check yourself;A) 2%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v7fffb6f0|en;en;114;Check yourself;B) 1%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc7d88998|en;en;115;Check yourself;D) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc709b4a1|en;en;116;Check yourself;E) 0.01%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcb4ddeee|en;en;117;Check yourself;Correct answer: A. Relative errors add up.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v533348dd|en;en;118;Check yourself;7. The calculator gives 33.1627 and the error is 1 Ω. How do we write it?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va895c353|en;en;119;Check yourself;A) 33.1627 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v66c9934a|en;en;120;Check yourself;B) 30 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v89af3750|en;en;121;Check yourself;D) (33 ± 1) Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vce69e8b6|en;en;122;Check yourself;E) 33.2 ± 0.0001;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vae9376e3|en;en;123;Check yourself;Correct answer: D. Extra digits add no accuracy.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v5178407b|en;en;124;Check yourself;8. The graph misses zero. What do you check first?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vcee68035|en;en;125;Check yourself;A) The room's colour;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vc85024de|en;en;126;Check yourself;B) The table's height;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8b65a4f4|en;en;127;Check yourself;D) The switch's weight;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd90a32d8|en;en;128;Check yourself;E) The meter's zero;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v54c9cece|en;en;129;Check yourself;Correct answer: E. A zero error shifts the line.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v958477d8|en;en;130;Check yourself;9. One result differs sharply. What do you do?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0db78d6c|en;en;131;Check yourself;A) Delete it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf8155b5a|en;en;132;Check yourself;B) Measure again and write a note;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0a88fa8f|en;en;133;Check yourself;D) Adjust the others to it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v473e0e85|en;en;134;Check yourself;E) Hide the experiment;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v3e05f408|en;en;135;Check yourself;Correct answer: B. An honest record is the basis of science.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v8f4e110a|en;en;136;Check yourself;10. The experiment covered 1–10 V. Which conclusion is right?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf45b7185|en;en;137;Check yourself;A) It surely holds at 1000 V too;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v605876e3|en;en;138;Check yourself;B) The law is true only at 5 V;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v1bd9cd78|en;en;139;Check yourself;D) The law held in this range;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf3d16010|en;en;140;Check yourself;E) The law is wrong;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v2f284ddd|en;en;141;Check yourself;Correct answer: D. There is no guarantee outside what was tested.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v714a2408|en;en;142;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vf26a7f2b|en;en;143;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va1c4e89e|en;en;144;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v354dc9af|en;en;145;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6802cb46|en;en;146;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vbc142b42|en;en;147;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v52a95d6b|en;en;148;Project: a class “ohmmeter” data sheet;13. Project: a class “ohmmeter” data sheet;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vdb428ec2|en;en;149;Project: a class “ohmmeter” data sheet;Task. Measure 5 resistors from your class and make a “data sheet” for each with its value and error.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6ee4fcda|en;en;150;Project: a class “ohmmeter” data sheet;Materials: 5 different resistors, cells or a 6 V source, an ammeter, a voltmeter;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v825e762c|en;en;151;Project: a class “ohmmeter” data sheet;"Limits: no more than 0.2 A; open the switch after every measurement";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v7d859857|en;en;152;Project: a class “ohmmeter” data sheet;Product: 5 data cards;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v0421ecee|en;en;153;Project: a class “ohmmeter” data sheet;Testing: each resistor at four voltages, two students separately;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v06884c06|en;en;154;Project: a class “ohmmeter” data sheet;Improvement: for the resistor with the largest difference change the method and reduce the error;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v00072456|en;en;155;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v68dd0897|en;en;156;Knowledge map;Interest. A stable memristor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vdc1fffc4|en;en;157;Knowledge map;Device. Resistor data sheet;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd9f7ead4|en;en;158;Knowledge map;Phenomenon. Current and voltage;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v3bc250ef|en;en;159;Knowledge map;Topic. R = U/I, average, error;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vb5d40eba|en;en;160;Knowledge map;Experiment. Three closed boxes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v9432d3ad|en;en;161;Knowledge map;Career. Metrologist, laboratory assistant, data analyst;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vfbd86031|en;en;162;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd4919d39|en;en;164;Wrap-up;Exercise 4.10;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v6a099362|en;en;169;Sources;Michigan Engineering News: analogue memristor neural network, 24 March 2026.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|va8614d3b|en;en;170;Sources;OpenStax, University Physics 2, section 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|v21abc490|en;en;171;Sources;PhET: a sheet on circuits, tips on measuring.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-10|vd39a143c|en;en;172;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

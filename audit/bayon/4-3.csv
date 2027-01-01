@@ -43,7 +43,7 @@
 4-3|v67291ce5|uz;uz;42;Tok urganda birinchi yordam;Uzib bo‘lmasa, quruq yog‘och yoki plastik buyum bilan simni nari suring. O‘zingiz quruq joyda turing.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vd4e6b587|uz;uz;43;Tok urganda birinchi yordam;103 ga qo‘ng‘iroq qiling va kattalarni chaqiring.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v8fcfc590|uz;uz;44;Tok urganda birinchi yordam;Nafas yo‘q bo‘lsa, o‘qitilgan odam yurak-o‘pka jonlantirishini boshlaydi, navbatchi telefonda yo‘l-yo‘riq beradi.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v04297539|uz;uz;45;Tok urganda birinchi yordam;Uzilib yerga tushgan yuqori kuchlanishli simga 8 metrdan yaqin bormang: yer ham zaryadlangan bo‘lishi mumkin.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v04297539|uz;uz;45;Tok urganda birinchi yordam;Uzilib yerga tushgan yuqori kuchlanishli simga 8 metrdan yaqin bormang: tok yerga tarqaladi va yer sirti ham kuchlanish ostida bo‘lishi mumkin.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v733f5543|uz;uz;46;3D laboratoriya: himoya avtomati simni qanday asraydi?;6. 3D laboratoriya: himoya avtomati simni qanday asraydi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|ve5f75d4f|uz;uz;47;3D laboratoriya: himoya avtomati simni qanday asraydi?;Virtual uyda asboblarni birma-bir ulab, tok va sim haroratini kuzatamiz. Vaqt 60 marta tezlashtirilgan.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v9919a6e7|uz;uz;48;3D laboratoriya: himoya avtomati simni qanday asraydi?;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -80,102 +80,106 @@
 4-3|v0db04bb5|uz;uz;79;Atrofimizda va texnologiyada;Texnologiya. Qo‘shni xonadagi avtomatlar nega alohida guruhlarga bo‘linadi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vcf4dade7|uz;uz;80;Atrofimizda va texnologiyada;Mas’uliyat savoli. Qo‘shningiz avtomat tez-tez o‘chgani uchun uni sim bilan «aylanib o‘tib» ulab qo‘ydi. Unga qanday tushuntirasiz va kimga murojaat qilishni maslahat berasiz?;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v10601353|uz;uz;81;Haqiqiy suratlarda;11. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v91a02326|uz;uz;82;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vcc569d46|uz;uz;83;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5dca71fa|uz;uz;84;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v52a0174c|uz;uz;85;O‘zingizni tekshiring;1. Odam uchun xavfni nima belgilaydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vb52af6be|uz;uz;86;O‘zingizni tekshiring;A) Sim rangi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6cf8900b|uz;uz;87;O‘zingizni tekshiring;B) Asbob narxi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfe9d2bd4|uz;uz;88;O‘zingizni tekshiring;D) Tanadan o‘tgan tok va vaqt;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v863ac9b9|uz;uz;89;O‘zingizni tekshiring;E) Xona kattaligi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vafe6ded5|uz;uz;90;O‘zingizni tekshiring;To‘g‘ri javob: D. 30 mA ham xavfli.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v59507b54|uz;uz;91;O‘zingizni tekshiring;2. Qisqa tutashuv nima?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vcc6e1bff|uz;uz;92;O‘zingizni tekshiring;A) Sim kaltaligi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfa6468cc|uz;uz;93;O‘zingizni tekshiring;B) Kalit ochiqligi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7637e87f|uz;uz;94;O‘zingizni tekshiring;D) Tok iste’molchini chetlab o‘tishi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve72e5f56|uz;uz;95;O‘zingizni tekshiring;E) Batareya bo‘shashi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2d14ab69|uz;uz;96;O‘zingizni tekshiring;To‘g‘ri javob: D. Tok bir zumda juda kattalashadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1384f9bd|uz;uz;97;O‘zingizni tekshiring;3. 2200 W li asbob 220 V da qancha tok oladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve602b479|uz;uz;98;O‘zingizni tekshiring;A) 100 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vb4eb389f|uz;uz;99;O‘zingizni tekshiring;B) 0,1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v80e2a2b3|uz;uz;100;O‘zingizni tekshiring;D) 22 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v470ace44|uz;uz;101;O‘zingizni tekshiring;E) 10 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v616c8604|uz;uz;102;O‘zingizni tekshiring;To‘g‘ri javob: E. 2200 / 220 = 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1409bbb2|uz;uz;103;O‘zingizni tekshiring;4. Avtomat birinchi navbatda nimani asraydi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v937cadfc|uz;uz;104;O‘zingizni tekshiring;A) Odamni kuchsiz tokdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va54f344c|uz;uz;105;O‘zingizni tekshiring;B) Chiroqni changdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v545b97ab|uz;uz;106;O‘zingizni tekshiring;D) Batareyani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve59341b0|uz;uz;107;O‘zingizni tekshiring;E) Simni qizishdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9b3d62d4|uz;uz;108;O‘zingizni tekshiring;To‘g‘ri javob: E. Odamni UZO asraydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v78cf7009|uz;uz;109;O‘zingizni tekshiring;5. Tok urgan odamga birinchi yordam nimadan boshlanadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|veb6f9aa1|uz;uz;110;O‘zingizni tekshiring;A) Suv ichirishdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf885047d|uz;uz;111;O‘zingizni tekshiring;B) Qo‘lidan tortishdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vbd2b245e|uz;uz;112;O‘zingizni tekshiring;D) Tokni uzishdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v14d22f5e|uz;uz;113;O‘zingizni tekshiring;E) Massajdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v86ed5682|uz;uz;114;O‘zingizni tekshiring;To‘g‘ri javob: D. Yordam beruvchi ham xavfsiz bo‘lishi kerak.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4f6672d1|uz;uz;115;O‘zingizni tekshiring;6. Ho‘l qo‘l bilan asbobga tegish nega xavfliroq?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfeccb062|uz;uz;116;O‘zingizni tekshiring;A) Terining qarshiligi kamayadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf70e7b5e|uz;uz;117;O‘zingizni tekshiring;B) Suv tokni yaratadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9678e64a|uz;uz;118;O‘zingizni tekshiring;D) Qo‘l soviydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va2e75780|uz;uz;119;O‘zingizni tekshiring;E) Kuchlanish ortadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v0824b87a|uz;uz;120;O‘zingizni tekshiring;To‘g‘ri javob: A. Tanadan kattaroq tok o‘tadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7c315763|uz;uz;121;O‘zingizni tekshiring;7. UZO nimani solishtiradi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfef07d01|uz;uz;122;O‘zingizni tekshiring;A) Ikki kuchlanishni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4c953fbd|uz;uz;123;O‘zingizni tekshiring;B) Simlar uzunligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf5091365|uz;uz;124;O‘zingizni tekshiring;D) Kunduz va tungi sarfni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7351be36|uz;uz;125;O‘zingizni tekshiring;E) Ketgan va qaytgan tokni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve4020bf4|uz;uz;126;O‘zingizni tekshiring;To‘g‘ri javob: E. Farq bo‘lsa, tok sizib ketyapti.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v23c7dd95|uz;uz;127;O‘zingizni tekshiring;8. Bir simga juda ko‘p asbob ulansa, nima bo‘ladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf7dd2cd8|uz;uz;128;O‘zingizni tekshiring;A) Tok kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4f95f190|uz;uz;129;O‘zingizni tekshiring;B) Sim qizib ketadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v802970e2|uz;uz;130;O‘zingizni tekshiring;D) Kuchlanish ikki marta ortadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5ad107f8|uz;uz;131;O‘zingizni tekshiring;E) Sim uzayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2e8f8cd5|uz;uz;132;O‘zingizni tekshiring;To‘g‘ri javob: B. Bu ortiqcha yuk.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v95d56c3b|uz;uz;133;O‘zingizni tekshiring;9. Uzilib tushgan simga qanday munosabatda bo‘linadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve92df374|uz;uz;134;O‘zingizni tekshiring;A) Uzoqda turib, xabar berish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6416fef1|uz;uz;135;O‘zingizni tekshiring;B) Tayoq bilan surish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v34612840|uz;uz;136;O‘zingizni tekshiring;D) Suv sepish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7a277d71|uz;uz;137;O‘zingizni tekshiring;E) Yaqindan suratga olish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v03b51545|uz;uz;138;O‘zingizni tekshiring;To‘g‘ri javob: A. Yer ham kuchlanish ostida bo‘ladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2b55392e|uz;uz;139;O‘zingizni tekshiring;10. Avtomat tez-tez o‘chsa, nima to‘g‘ri?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd7f74c07|uz;uz;140;O‘zingizni tekshiring;A) Yukni kamaytirib, elektrikka ko‘rsatish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve72c21bb|uz;uz;141;O‘zingizni tekshiring;B) Kattarog‘ini qo‘yish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v8820bbdb|uz;uz;142;O‘zingizni tekshiring;D) Uni sim bilan chetlab o‘tish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v8e1c3beb|uz;uz;143;O‘zingizni tekshiring;E) Yelim bilan mahkamlash;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9c2e1203|uz;uz;144;O‘zingizni tekshiring;To‘g‘ri javob: A. Avtomat simni himoya qilyapti.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va2b3bfa6|uz;uz;145;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf26a7f2b|uz;uz;146;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va1c4e89e|uz;uz;147;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v354dc9af|uz;uz;148;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6802cb46|uz;uz;149;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vbc142b42|uz;uz;150;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9b6aba7a|uz;uz;151;Loyiha: uyning xavfsiz yuk rejasi;14. Loyiha: uyning xavfsiz yuk rejasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v22ec1430|uz;uz;152;Loyiha: uyning xavfsiz yuk rejasi;Vazifa. Oshxonadagi asboblar yorliqlaridan foydalanib, qaysi biri bilan qaysi birini birga yoqish mumkinligini ko‘rsatadigan jadval tuzing.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf617d374|uz;uz;153;Loyiha: uyning xavfsiz yuk rejasi;Material: asboblar yorlig‘i, qog‘oz, ruchka, kattalar yordami;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v76255623|uz;uz;154;Loyiha: uyning xavfsiz yuk rejasi;"Cheklov: faqat yozuvlarni o‘qish; hech narsa ulanmaydi, ochilmaydi, uzilmaydi";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc47d46be|uz;uz;155;Loyiha: uyning xavfsiz yuk rejasi;Mahsulot: muzlatkichga yopishtiriladigan rangli jadval;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v032760ad|uz;uz;156;Loyiha: uyning xavfsiz yuk rejasi;Sinash: hisobni ikki kishi alohida bajaradi va solishtiradi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc2c03f93|uz;uz;157;Loyiha: uyning xavfsiz yuk rejasi;Takomillashtirish: eng band vaqtda (kechqurun) tok qancha kamayishini hisoblang;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1416d823|uz;uz;158;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1f530f64|uz;uz;159;Bilimlar xaritasi;Qiziqish. Tez uzgich;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v98c4b9ba|uz;uz;160;Bilimlar xaritasi;Qurilma. Himoya avtomati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vaac179ec|uz;uz;161;Bilimlar xaritasi;Hodisa. Tokning issiqlik va biologik ta’siri;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v94b8c1a9|uz;uz;162;Bilimlar xaritasi;Mavzu. I = P/U, xavfsiz chegara;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v06cbe666|uz;uz;163;Bilimlar xaritasi;Tajriba. Virtual uy: yuk va sim harorati;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v82053751|uz;uz;164;Bilimlar xaritasi;Kasb. Elektrik, qutqaruvchi, energetik;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf75c0f15|uz;uz;165;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd973e6df|uz;uz;166;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6f419333|uz;uz;167;Yakun;4.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd8d72f25|uz;uz;168;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v961d7d46|uz;uz;169;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v70756044|uz;uz;170;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va47a0627|uz;uz;171;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v748d9131|uz;uz;172;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va9541a2d|uz;uz;173;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1887ee56|uz;uz;174;Manbalar;Ok-Rij milliy laboratoriyasi: o‘rta kuchlanishli uzgich, 2025-yil 4-avgust.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc6272bbc|uz;uz;175;Manbalar;Minnesota Dulut universiteti: tokning odamga ta’siri jadvali.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5712bcb4|uz;uz;176;Manbalar;PhET: zanjirlar varaqasi, yong‘in modeli.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd39a143c|uz;uz;177;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc3ba5dd9|uz;uz;82;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1f03bd3d|uz;uz;83;Haqiqiy suratlarda;Ortiqcha yukdan kuygan rozetka: bir teshigi ko‘mirdek qoraygan, plastmassasi yorilgan. Juda ko‘p asbob birga yoqilsa, tok oshadi va rozetkaning kontaktlari qiziydi. Masalan, 2200 W choynak bilan 1600 W isitkich birga I = 3800/220 ≈ 17,3 A oladi, bunday rozetka esa ko‘pi bilan 16 A ga mo‘ljallangan. Rozetka qizisa yoki kuygan hid kelsa, undan foydalanmang va kattalarga ayting.;48;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v39304d00|uz;uz;84;Haqiqiy suratlarda;O‘zgartirishlar: kesildi, kichraytirildi.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v53c9c5f4|uz;uz;85;Haqiqiy suratlarda;Motorni himoya qiladigan avtomatning ichki qismi, ikki tomondan ko‘rinishi. Qizil g‘altak elektromagnit bo‘lib, qisqa tutashuvda zanjirni darhol uzadi. To‘qima g‘ilofdagi uzun plastinka ikki qatlamli: ortiqcha yukda asta qizib egiladi va zanjirni uzadi. Choynak, dazmol va isitkich birga yoqilsa, qaysi biri ishga tushadi?;41;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v39304d00|uz;uz;86;Haqiqiy suratlarda;O‘zgartirishlar: kesildi, kichraytirildi.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vcc569d46|uz;uz;87;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5dca71fa|uz;uz;88;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v52a0174c|uz;uz;89;O‘zingizni tekshiring;1. Odam uchun xavfni nima belgilaydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vb52af6be|uz;uz;90;O‘zingizni tekshiring;A) Sim rangi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6cf8900b|uz;uz;91;O‘zingizni tekshiring;B) Asbob narxi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfe9d2bd4|uz;uz;92;O‘zingizni tekshiring;D) Tanadan o‘tgan tok va vaqt;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v863ac9b9|uz;uz;93;O‘zingizni tekshiring;E) Xona kattaligi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vafe6ded5|uz;uz;94;O‘zingizni tekshiring;To‘g‘ri javob: D. 30 mA ham xavfli.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v59507b54|uz;uz;95;O‘zingizni tekshiring;2. Qisqa tutashuv nima?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vcc6e1bff|uz;uz;96;O‘zingizni tekshiring;A) Sim kaltaligi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfa6468cc|uz;uz;97;O‘zingizni tekshiring;B) Kalit ochiqligi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7637e87f|uz;uz;98;O‘zingizni tekshiring;D) Tok iste’molchini chetlab o‘tishi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve72e5f56|uz;uz;99;O‘zingizni tekshiring;E) Batareya bo‘shashi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2d14ab69|uz;uz;100;O‘zingizni tekshiring;To‘g‘ri javob: D. Tok bir zumda juda kattalashadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1384f9bd|uz;uz;101;O‘zingizni tekshiring;3. 2200 W li asbob 220 V da qancha tok oladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve602b479|uz;uz;102;O‘zingizni tekshiring;A) 100 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vb4eb389f|uz;uz;103;O‘zingizni tekshiring;B) 0,1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v80e2a2b3|uz;uz;104;O‘zingizni tekshiring;D) 22 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v470ace44|uz;uz;105;O‘zingizni tekshiring;E) 10 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v616c8604|uz;uz;106;O‘zingizni tekshiring;To‘g‘ri javob: E. 2200 / 220 = 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1409bbb2|uz;uz;107;O‘zingizni tekshiring;4. Avtomat birinchi navbatda nimani asraydi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v937cadfc|uz;uz;108;O‘zingizni tekshiring;A) Odamni kuchsiz tokdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va54f344c|uz;uz;109;O‘zingizni tekshiring;B) Chiroqni changdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v545b97ab|uz;uz;110;O‘zingizni tekshiring;D) Batareyani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve59341b0|uz;uz;111;O‘zingizni tekshiring;E) Simni qizishdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9b3d62d4|uz;uz;112;O‘zingizni tekshiring;To‘g‘ri javob: E. Odamni UZO asraydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v78cf7009|uz;uz;113;O‘zingizni tekshiring;5. Tok urgan odamga birinchi yordam nimadan boshlanadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|veb6f9aa1|uz;uz;114;O‘zingizni tekshiring;A) Suv ichirishdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf885047d|uz;uz;115;O‘zingizni tekshiring;B) Qo‘lidan tortishdan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vbd2b245e|uz;uz;116;O‘zingizni tekshiring;D) Tokni uzishdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v14d22f5e|uz;uz;117;O‘zingizni tekshiring;E) Massajdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v86ed5682|uz;uz;118;O‘zingizni tekshiring;To‘g‘ri javob: D. Yordam beruvchi ham xavfsiz bo‘lishi kerak.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4f6672d1|uz;uz;119;O‘zingizni tekshiring;6. Ho‘l qo‘l bilan asbobga tegish nega xavfliroq?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfeccb062|uz;uz;120;O‘zingizni tekshiring;A) Terining qarshiligi kamayadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf70e7b5e|uz;uz;121;O‘zingizni tekshiring;B) Suv tokni yaratadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9678e64a|uz;uz;122;O‘zingizni tekshiring;D) Qo‘l soviydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va2e75780|uz;uz;123;O‘zingizni tekshiring;E) Kuchlanish ortadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v0824b87a|uz;uz;124;O‘zingizni tekshiring;To‘g‘ri javob: A. Tanadan kattaroq tok o‘tadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7c315763|uz;uz;125;O‘zingizni tekshiring;7. UZO nimani solishtiradi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfef07d01|uz;uz;126;O‘zingizni tekshiring;A) Ikki kuchlanishni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4c953fbd|uz;uz;127;O‘zingizni tekshiring;B) Simlar uzunligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf5091365|uz;uz;128;O‘zingizni tekshiring;D) Kunduz va tungi sarfni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7351be36|uz;uz;129;O‘zingizni tekshiring;E) Ketgan va qaytgan tokni;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve4020bf4|uz;uz;130;O‘zingizni tekshiring;To‘g‘ri javob: E. Farq bo‘lsa, tok sizib ketyapti.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v23c7dd95|uz;uz;131;O‘zingizni tekshiring;8. Bir simga juda ko‘p asbob ulansa, nima bo‘ladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf7dd2cd8|uz;uz;132;O‘zingizni tekshiring;A) Tok kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4f95f190|uz;uz;133;O‘zingizni tekshiring;B) Sim qizib ketadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v802970e2|uz;uz;134;O‘zingizni tekshiring;D) Kuchlanish ikki marta ortadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5ad107f8|uz;uz;135;O‘zingizni tekshiring;E) Sim uzayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2e8f8cd5|uz;uz;136;O‘zingizni tekshiring;To‘g‘ri javob: B. Bu ortiqcha yuk.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v95d56c3b|uz;uz;137;O‘zingizni tekshiring;9. Uzilib tushgan simga qanday munosabatda bo‘linadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve92df374|uz;uz;138;O‘zingizni tekshiring;A) Uzoqda turib, xabar berish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6416fef1|uz;uz;139;O‘zingizni tekshiring;B) Tayoq bilan surish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v34612840|uz;uz;140;O‘zingizni tekshiring;D) Suv sepish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7a277d71|uz;uz;141;O‘zingizni tekshiring;E) Yaqindan suratga olish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v03b51545|uz;uz;142;O‘zingizni tekshiring;To‘g‘ri javob: A. Yer ham kuchlanish ostida bo‘ladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2b55392e|uz;uz;143;O‘zingizni tekshiring;10. Avtomat tez-tez o‘chsa, nima to‘g‘ri?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd7f74c07|uz;uz;144;O‘zingizni tekshiring;A) Yukni kamaytirib, elektrikka ko‘rsatish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve72c21bb|uz;uz;145;O‘zingizni tekshiring;B) Kattarog‘ini qo‘yish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v8820bbdb|uz;uz;146;O‘zingizni tekshiring;D) Uni sim bilan chetlab o‘tish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v8e1c3beb|uz;uz;147;O‘zingizni tekshiring;E) Yelim bilan mahkamlash;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9c2e1203|uz;uz;148;O‘zingizni tekshiring;To‘g‘ri javob: A. Avtomat simni himoya qilyapti.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va2b3bfa6|uz;uz;149;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf26a7f2b|uz;uz;150;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va1c4e89e|uz;uz;151;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v354dc9af|uz;uz;152;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6802cb46|uz;uz;153;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vbc142b42|uz;uz;154;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9b6aba7a|uz;uz;155;Loyiha: uyning xavfsiz yuk rejasi;14. Loyiha: uyning xavfsiz yuk rejasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v22ec1430|uz;uz;156;Loyiha: uyning xavfsiz yuk rejasi;Vazifa. Oshxonadagi asboblar yorliqlaridan foydalanib, qaysi biri bilan qaysi birini birga yoqish mumkinligini ko‘rsatadigan jadval tuzing.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf617d374|uz;uz;157;Loyiha: uyning xavfsiz yuk rejasi;Material: asboblar yorlig‘i, qog‘oz, ruchka, kattalar yordami;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v76255623|uz;uz;158;Loyiha: uyning xavfsiz yuk rejasi;"Cheklov: faqat yozuvlarni o‘qish; hech narsa ulanmaydi, ochilmaydi, uzilmaydi";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc47d46be|uz;uz;159;Loyiha: uyning xavfsiz yuk rejasi;Mahsulot: muzlatkichga yopishtiriladigan rangli jadval;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v032760ad|uz;uz;160;Loyiha: uyning xavfsiz yuk rejasi;Sinash: hisobni ikki kishi alohida bajaradi va solishtiradi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc2c03f93|uz;uz;161;Loyiha: uyning xavfsiz yuk rejasi;Takomillashtirish: eng band vaqtda (kechqurun) tok qancha kamayishini hisoblang;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1416d823|uz;uz;162;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1f530f64|uz;uz;163;Bilimlar xaritasi;Qiziqish. Tez uzgich;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v98c4b9ba|uz;uz;164;Bilimlar xaritasi;Qurilma. Himoya avtomati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vaac179ec|uz;uz;165;Bilimlar xaritasi;Hodisa. Tokning issiqlik va biologik ta’siri;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v94b8c1a9|uz;uz;166;Bilimlar xaritasi;Mavzu. I = P/U, xavfsiz chegara;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v06cbe666|uz;uz;167;Bilimlar xaritasi;Tajriba. Virtual uy: yuk va sim harorati;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v82053751|uz;uz;168;Bilimlar xaritasi;Kasb. Elektrik, qutqaruvchi, energetik;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf75c0f15|uz;uz;169;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd973e6df|uz;uz;170;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6f419333|uz;uz;171;Yakun;4.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd8d72f25|uz;uz;172;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v961d7d46|uz;uz;173;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v70756044|uz;uz;174;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va47a0627|uz;uz;175;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v748d9131|uz;uz;176;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va9541a2d|uz;uz;177;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1887ee56|uz;uz;178;Manbalar;Ok-Rij milliy laboratoriyasi: o‘rta kuchlanishli uzgich, 2025-yil 4-avgust.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc6272bbc|uz;uz;179;Manbalar;Minnesota Dulut universiteti: tokning odamga ta’siri jadvali.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5712bcb4|uz;uz;180;Manbalar;PhET: zanjirlar varaqasi, yong‘in modeli.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd39a143c|uz;uz;181;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vbc137782|ru;ru;1;;4.3. Правила электробезопасности;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vc3c2cd90|ru;ru;2;;Чайник, утюг и обогреватель включены в один удлинитель. Вдруг всё отключилось. Что нас уберегло?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vc06bb55f|ru;ru;3;Одна двадцатитысячная секунды;1. Одна двадцатитысячная секунды;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -220,7 +224,7 @@
 4-3|v67291ce5|ru;ru;42;Первая помощь при ударе током;Если отключить нельзя, отодвиньте провод сухим деревянным или пластиковым предметом. Сами стойте на сухом месте.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vd4e6b587|ru;ru;43;Первая помощь при ударе током;Позвоните 103 и позовите взрослых.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v8fcfc590|ru;ru;44;Первая помощь при ударе током;Если дыхания нет, обученный человек начинает сердечно-лёгочную реанимацию, диспетчер подсказывает по телефону.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v04297539|ru;ru;45;Первая помощь при ударе током;Не подходите ближе 8 метров к упавшему высоковольтному проводу: земля тоже может быть под напряжением.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v04297539|ru;ru;45;Первая помощь при ударе током;Не подходите ближе 8 метров к упавшему высоковольтному проводу: ток растекается по земле, и она тоже может быть под напряжением.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v733f5543|ru;ru;46;3D-лаборатория: как автомат бережёт провод?;6. 3D-лаборатория: как автомат бережёт провод?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|ve5f75d4f|ru;ru;47;3D-лаборатория: как автомат бережёт провод?;В виртуальном доме включаем приборы по одному и следим за током и температурой провода. Время ускорено в 60 раз.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v9919a6e7|ru;ru;48;3D-лаборатория: как автомат бережёт провод?;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -233,7 +237,7 @@
 4-3|v21f681c1|ru;ru;55;Почему мокрые руки опасны?;При 220 В даже через сухую кожу идёт около 11 мА, то есть руку можно не разжать. При мокрой коже ток достигает 220 мА. Поэтому «у меня были сухие руки» не защита. А от батарейки 1,5 В ток не больше 1–2 мА.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vdb7c9b1b|ru;ru;56;Какую нагрузку выдержит автомат?;8. Какую нагрузку выдержит автомат?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v0020207a|ru;ru;57;Какую нагрузку выдержит автомат?;"I равно P делить на U. I — сила тока, А; P — общая мощность всех приборов, Вт; U — напряжение сети, 220 В.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd1a5ee35|ru;ru;58;Какую нагрузку выдержит автомат?;Из 7 класса вы знаете, что мощность это энергия, расходуемая за секунду. Формула точна для обогревателя, чайника, утюга и приблизительна для приборов с мотором.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd1a5ee35|ru;ru;58;Какую нагрузку выдержит автомат?;Из 7 класса вы знаете, что мощность — это энергия, расходуемая за секунду. Формула точна для обогревателя, чайника, утюга и приблизительна для приборов с мотором.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v437e98f1|ru;ru;59;Какую нагрузку выдержит автомат?;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v8c64cc28|ru;ru;60;Какую нагрузку выдержит автомат?;К автомату 16 А подключили чайник 2,0 кВт и утюг 1,8 кВт. Выдержит ли автомат?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vc3ac2b8f|ru;ru;61;Какую нагрузку выдержит автомат?;Дано: P = 3800 Вт, U = 220 В, предел 16 А.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -254,105 +258,109 @@
 4-3|vc669bef2|ru;ru;76;Вокруг нас и в технике;Переменный ток в розетке 100 раз в секунду падает до нуля, и дуга при размыкании может погаснуть в этот миг. У постоянного тока таких пауз нет. На солнечных станциях, в зарядках электромобилей и вычислительных центрах постоянного тока всё больше. В полупроводниковом выключателе нет размыкаемых контактов, поэтому нет и дуги, и он срабатывает очень быстро.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v582767d1|ru;ru;77;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v2e5055df|ru;ru;78;Вокруг нас и в технике;Биология. Сердце тоже бьётся по электрическому сигналу. Дефибриллятор восстанавливает ритм электрическим разрядом. Как одно явление бывает и опасностью, и лечением?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v0db04bb5|ru;ru;79;Вокруг нас и в технике;Технология. Почему автоматы в соседней квартире разделены на отдельные группы?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v0db04bb5|ru;ru;79;Вокруг нас и в технике;Технология. Почему автоматы в соседней комнате разделены на отдельные группы?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vcf4dade7|ru;ru;80;Вокруг нас и в технике;Вопрос об ответственности. У соседа автомат часто отключался, и он поставил проволочную перемычку «в обход». Как вы ему это объясните и к кому посоветуете обратиться?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v10601353|ru;ru;81;На настоящих фотографиях;11. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v91a02326|ru;ru;82;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vcc569d46|ru;ru;83;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5dca71fa|ru;ru;84;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v52a0174c|ru;ru;85;Проверьте себя;1. Что определяет опасность для человека?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vb52af6be|ru;ru;86;Проверьте себя;A) Цвет провода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6cf8900b|ru;ru;87;Проверьте себя;B) Цена прибора;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfe9d2bd4|ru;ru;88;Проверьте себя;D) Ток через тело и время;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v863ac9b9|ru;ru;89;Проверьте себя;E) Размер комнаты;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vafe6ded5|ru;ru;90;Проверьте себя;Верный ответ: D. Опасны уже 30 мА.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v59507b54|ru;ru;91;Проверьте себя;2. Что такое короткое замыкание?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vcc6e1bff|ru;ru;92;Проверьте себя;A) Короткий провод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfa6468cc|ru;ru;93;Проверьте себя;B) Разомкнутый ключ;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7637e87f|ru;ru;94;Проверьте себя;D) Ток идёт в обход потребителя;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve72e5f56|ru;ru;95;Проверьте себя;E) Разряд батарейки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2d14ab69|ru;ru;96;Проверьте себя;Верный ответ: D. Ток мгновенно вырастает.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1384f9bd|ru;ru;97;Проверьте себя;3. Какой ток берёт прибор 2200 Вт при 220 В?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve602b479|ru;ru;98;Проверьте себя;A) 100 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vb4eb389f|ru;ru;99;Проверьте себя;B) 0,1 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v80e2a2b3|ru;ru;100;Проверьте себя;D) 22 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v470ace44|ru;ru;101;Проверьте себя;E) 10 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v616c8604|ru;ru;102;Проверьте себя;Верный ответ: E. 2200 / 220 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1409bbb2|ru;ru;103;Проверьте себя;4. Что в первую очередь защищает автомат?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v937cadfc|ru;ru;104;Проверьте себя;A) Человека от слабого тока;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va54f344c|ru;ru;105;Проверьте себя;B) Лампу от пыли;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v545b97ab|ru;ru;106;Проверьте себя;D) Батарею;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve59341b0|ru;ru;107;Проверьте себя;E) Провод от перегрева;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9b3d62d4|ru;ru;108;Проверьте себя;Верный ответ: E. Человека защищает УЗО.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v78cf7009|ru;ru;109;Проверьте себя;5. С чего начинается первая помощь при ударе током?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|veb6f9aa1|ru;ru;110;Проверьте себя;A) С воды;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf885047d|ru;ru;111;Проверьте себя;B) С того, что тянут за руку;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vbd2b245e|ru;ru;112;Проверьте себя;D) С отключения тока;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v14d22f5e|ru;ru;113;Проверьте себя;E) С массажа;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v86ed5682|ru;ru;114;Проверьте себя;Верный ответ: D. Помогающий тоже должен быть в безопасности.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4f6672d1|ru;ru;115;Проверьте себя;6. Почему опаснее касаться приборов мокрыми руками?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfeccb062|ru;ru;116;Проверьте себя;A) Сопротивление кожи падает;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf70e7b5e|ru;ru;117;Проверьте себя;B) Вода создаёт ток;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9678e64a|ru;ru;118;Проверьте себя;D) Рука охлаждается;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va2e75780|ru;ru;119;Проверьте себя;E) Растёт напряжение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v0824b87a|ru;ru;120;Проверьте себя;Верный ответ: A. Через тело идёт больший ток.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7c315763|ru;ru;121;Проверьте себя;7. Что сравнивает УЗО?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfef07d01|ru;ru;122;Проверьте себя;A) Два напряжения;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4c953fbd|ru;ru;123;Проверьте себя;B) Длину проводов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf5091365|ru;ru;124;Проверьте себя;D) Дневной и ночной расход;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7351be36|ru;ru;125;Проверьте себя;E) Ток туда и обратно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve4020bf4|ru;ru;126;Проверьте себя;Верный ответ: E. Разница означает утечку.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v23c7dd95|ru;ru;127;Проверьте себя;8. Что будет, если включить в один провод слишком много приборов?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf7dd2cd8|ru;ru;128;Проверьте себя;A) Ток уменьшится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4f95f190|ru;ru;129;Проверьте себя;B) Провод перегреется;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v802970e2|ru;ru;130;Проверьте себя;D) Напряжение удвоится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5ad107f8|ru;ru;131;Проверьте себя;E) Провод станет вдвое длиннее;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2e8f8cd5|ru;ru;132;Проверьте себя;Верный ответ: B. Это перегрузка.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v95d56c3b|ru;ru;133;Проверьте себя;9. Как поступить с упавшим проводом?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve92df374|ru;ru;134;Проверьте себя;A) Держаться подальше и сообщить;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6416fef1|ru;ru;135;Проверьте себя;B) Отодвинуть палкой;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v34612840|ru;ru;136;Проверьте себя;D) Полить водой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7a277d71|ru;ru;137;Проверьте себя;E) Снять вблизи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v03b51545|ru;ru;138;Проверьте себя;Верный ответ: A. Земля тоже под напряжением.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2b55392e|ru;ru;139;Проверьте себя;10. Что верно, если автомат часто отключается?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd7f74c07|ru;ru;140;Проверьте себя;A) Снизить нагрузку и вызвать электрика;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve72c21bb|ru;ru;141;Проверьте себя;B) Поставить побольше;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v8820bbdb|ru;ru;142;Проверьте себя;D) Обойти его проводом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v8e1c3beb|ru;ru;143;Проверьте себя;E) Закрепить клеем;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9c2e1203|ru;ru;144;Проверьте себя;Верный ответ: A. Автомат защищает провод.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va2b3bfa6|ru;ru;145;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf26a7f2b|ru;ru;146;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va1c4e89e|ru;ru;147;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v354dc9af|ru;ru;148;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6802cb46|ru;ru;149;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vbc142b42|ru;ru;150;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9b6aba7a|ru;ru;151;Проект: план безопасной нагрузки дома;14. Проект: план безопасной нагрузки дома;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v22ec1430|ru;ru;152;Проект: план безопасной нагрузки дома;Задача. По этикеткам кухонных приборов составьте таблицу: что с чем можно включать вместе.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf617d374|ru;ru;153;Проект: план безопасной нагрузки дома;Материалы: этикетки приборов, бумага, ручка, помощь взрослых;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v76255623|ru;ru;154;Проект: план безопасной нагрузки дома;"Ограничения: только чтение надписей; ничего не включать, не открывать, не отсоединять";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc47d46be|ru;ru;155;Проект: план безопасной нагрузки дома;Результат: цветная таблица на холодильник;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v032760ad|ru;ru;156;Проект: план безопасной нагрузки дома;Испытание: двое считают отдельно и сравнивают;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc2c03f93|ru;ru;157;Проект: план безопасной нагрузки дома;Улучшение: посчитайте, на сколько можно снизить ток в самое загруженное время (вечером);8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1416d823|ru;ru;158;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1f530f64|ru;ru;159;Карта знаний;Интерес. Быстрый выключатель;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v98c4b9ba|ru;ru;160;Карта знаний;Устройство. Защитный автомат;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vaac179ec|ru;ru;161;Карта знаний;Явление. Тепловое и биологическое действие тока;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v94b8c1a9|ru;ru;162;Карта знаний;Тема. I = P/U, безопасный предел;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v06cbe666|ru;ru;163;Карта знаний;Опыт. Виртуальный дом: нагрузка и температура провода;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v82053751|ru;ru;164;Карта знаний;Профессия. Электрик, спасатель, энергетик;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf75c0f15|ru;ru;165;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd973e6df|ru;ru;166;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6f419333|ru;ru;167;Итог;Упражнение 4.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd8d72f25|ru;ru;168;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v961d7d46|ru;ru;169;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v70756044|ru;ru;170;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va47a0627|ru;ru;171;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v748d9131|ru;ru;172;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va9541a2d|ru;ru;173;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1887ee56|ru;ru;174;Источники;Ок-Риджская национальная лаборатория: выключатель среднего напряжения, 4 августа 2025 года.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc6272bbc|ru;ru;175;Источники;Университет Миннесоты в Дулуте: таблица действия тока на человека.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5712bcb4|ru;ru;176;Источники;PhET: лист по цепям, модель пожара.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd39a143c|ru;ru;177;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc3ba5dd9|ru;ru;82;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1f03bd3d|ru;ru;83;На настоящих фотографиях;Розетка, сгоревшая от перегрузки: одно гнездо обуглилось, пластмасса треснула. Если включить слишком много приборов сразу, ток растёт и контакты розетки нагреваются. Например, чайник 2200 Вт и обогреватель 1600 Вт вместе берут I = 3800/220 ≈ 17,3 А, а такая розетка рассчитана не больше чем на 16 А. Если розетка греется или пахнет гарью, не пользуйтесь ею и скажите взрослым.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v39304d00|ru;ru;84;На настоящих фотографиях;Изменения: кадрировано, уменьшен размер.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v53c9c5f4|ru;ru;85;На настоящих фотографиях;Внутренняя часть автомата для защиты мотора, вид с двух сторон. Красная катушка — электромагнит, при коротком замыкании он разрывает цепь сразу. Длинная пластинка в тканой оболочке двухслойная: при перегрузке она постепенно нагревается, изгибается и разрывает цепь. Что сработает, если включить вместе чайник, утюг и обогреватель?;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v39304d00|ru;ru;86;На настоящих фотографиях;Изменения: кадрировано, уменьшен размер.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vcc569d46|ru;ru;87;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5dca71fa|ru;ru;88;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v52a0174c|ru;ru;89;Проверьте себя;1. Что определяет опасность для человека?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vb52af6be|ru;ru;90;Проверьте себя;A) Цвет провода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6cf8900b|ru;ru;91;Проверьте себя;B) Цена прибора;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfe9d2bd4|ru;ru;92;Проверьте себя;D) Ток через тело и время;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v863ac9b9|ru;ru;93;Проверьте себя;E) Размер комнаты;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vafe6ded5|ru;ru;94;Проверьте себя;Верный ответ: D. Опасны уже 30 мА.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v59507b54|ru;ru;95;Проверьте себя;2. Что такое короткое замыкание?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vcc6e1bff|ru;ru;96;Проверьте себя;A) Короткий провод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfa6468cc|ru;ru;97;Проверьте себя;B) Разомкнутый ключ;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7637e87f|ru;ru;98;Проверьте себя;D) Ток идёт в обход потребителя;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve72e5f56|ru;ru;99;Проверьте себя;E) Разряд батарейки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2d14ab69|ru;ru;100;Проверьте себя;Верный ответ: D. Ток мгновенно вырастает.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1384f9bd|ru;ru;101;Проверьте себя;3. Какой ток берёт прибор 2200 Вт при 220 В?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve602b479|ru;ru;102;Проверьте себя;A) 100 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vb4eb389f|ru;ru;103;Проверьте себя;B) 0,1 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v80e2a2b3|ru;ru;104;Проверьте себя;D) 22 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v470ace44|ru;ru;105;Проверьте себя;E) 10 А;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v616c8604|ru;ru;106;Проверьте себя;Верный ответ: E. 2200 / 220 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1409bbb2|ru;ru;107;Проверьте себя;4. Что в первую очередь защищает автомат?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v937cadfc|ru;ru;108;Проверьте себя;A) Человека от слабого тока;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va54f344c|ru;ru;109;Проверьте себя;B) Лампу от пыли;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v545b97ab|ru;ru;110;Проверьте себя;D) Батарею;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve59341b0|ru;ru;111;Проверьте себя;E) Провод от перегрева;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9b3d62d4|ru;ru;112;Проверьте себя;Верный ответ: E. Человека защищает УЗО.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v78cf7009|ru;ru;113;Проверьте себя;5. С чего начинается первая помощь при ударе током?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|veb6f9aa1|ru;ru;114;Проверьте себя;A) С воды;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf885047d|ru;ru;115;Проверьте себя;B) С того, что тянут за руку;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vbd2b245e|ru;ru;116;Проверьте себя;D) С отключения тока;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v14d22f5e|ru;ru;117;Проверьте себя;E) С массажа;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v86ed5682|ru;ru;118;Проверьте себя;Верный ответ: D. Помогающий тоже должен быть в безопасности.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4f6672d1|ru;ru;119;Проверьте себя;6. Почему опаснее касаться приборов мокрыми руками?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfeccb062|ru;ru;120;Проверьте себя;A) Сопротивление кожи падает;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf70e7b5e|ru;ru;121;Проверьте себя;B) Вода создаёт ток;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9678e64a|ru;ru;122;Проверьте себя;D) Рука охлаждается;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va2e75780|ru;ru;123;Проверьте себя;E) Растёт напряжение;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v0824b87a|ru;ru;124;Проверьте себя;Верный ответ: A. Через тело идёт больший ток.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7c315763|ru;ru;125;Проверьте себя;7. Что сравнивает УЗО?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfef07d01|ru;ru;126;Проверьте себя;A) Два напряжения;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4c953fbd|ru;ru;127;Проверьте себя;B) Длину проводов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf5091365|ru;ru;128;Проверьте себя;D) Дневной и ночной расход;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7351be36|ru;ru;129;Проверьте себя;E) Ток туда и обратно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve4020bf4|ru;ru;130;Проверьте себя;Верный ответ: E. Разница означает утечку.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v23c7dd95|ru;ru;131;Проверьте себя;8. Что будет, если включить в один провод слишком много приборов?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf7dd2cd8|ru;ru;132;Проверьте себя;A) Ток уменьшится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4f95f190|ru;ru;133;Проверьте себя;B) Провод перегреется;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v802970e2|ru;ru;134;Проверьте себя;D) Напряжение удвоится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5ad107f8|ru;ru;135;Проверьте себя;E) Провод станет вдвое длиннее;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2e8f8cd5|ru;ru;136;Проверьте себя;Верный ответ: B. Это перегрузка.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v95d56c3b|ru;ru;137;Проверьте себя;9. Как поступить с упавшим проводом?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve92df374|ru;ru;138;Проверьте себя;A) Держаться подальше и сообщить;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6416fef1|ru;ru;139;Проверьте себя;B) Отодвинуть палкой;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v34612840|ru;ru;140;Проверьте себя;D) Полить водой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7a277d71|ru;ru;141;Проверьте себя;E) Сфотографировать вблизи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v03b51545|ru;ru;142;Проверьте себя;Верный ответ: A. Земля тоже под напряжением.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2b55392e|ru;ru;143;Проверьте себя;10. Что верно, если автомат часто отключается?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd7f74c07|ru;ru;144;Проверьте себя;A) Снизить нагрузку и вызвать электрика;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve72c21bb|ru;ru;145;Проверьте себя;B) Поставить побольше;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v8820bbdb|ru;ru;146;Проверьте себя;D) Обойти его проводом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v8e1c3beb|ru;ru;147;Проверьте себя;E) Закрепить клеем;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9c2e1203|ru;ru;148;Проверьте себя;Верный ответ: A. Автомат защищает провод.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va2b3bfa6|ru;ru;149;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf26a7f2b|ru;ru;150;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va1c4e89e|ru;ru;151;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v354dc9af|ru;ru;152;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6802cb46|ru;ru;153;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vbc142b42|ru;ru;154;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9b6aba7a|ru;ru;155;Проект: план безопасной нагрузки дома;14. Проект: план безопасной нагрузки дома;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v22ec1430|ru;ru;156;Проект: план безопасной нагрузки дома;Задача. По этикеткам кухонных приборов составьте таблицу: что с чем можно включать вместе.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf617d374|ru;ru;157;Проект: план безопасной нагрузки дома;Материалы: этикетки приборов, бумага, ручка, помощь взрослых;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v76255623|ru;ru;158;Проект: план безопасной нагрузки дома;"Ограничения: только чтение надписей; ничего не включать, не открывать, не отсоединять";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc47d46be|ru;ru;159;Проект: план безопасной нагрузки дома;Результат: цветная таблица на холодильник;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v032760ad|ru;ru;160;Проект: план безопасной нагрузки дома;Испытание: двое считают отдельно и сравнивают;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc2c03f93|ru;ru;161;Проект: план безопасной нагрузки дома;Улучшение: посчитайте, на сколько можно снизить ток в самое загруженное время (вечером);8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1416d823|ru;ru;162;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1f530f64|ru;ru;163;Карта знаний;Интерес. Быстрый выключатель;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v98c4b9ba|ru;ru;164;Карта знаний;Устройство. Защитный автомат;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vaac179ec|ru;ru;165;Карта знаний;Явление. Тепловое и биологическое действие тока;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v94b8c1a9|ru;ru;166;Карта знаний;Тема. I = P/U, безопасный предел;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v06cbe666|ru;ru;167;Карта знаний;Опыт. Виртуальный дом: нагрузка и температура провода;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v82053751|ru;ru;168;Карта знаний;Профессия. Электрик, спасатель, энергетик;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf75c0f15|ru;ru;169;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd973e6df|ru;ru;170;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6f419333|ru;ru;171;Итог;Упражнение 4.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd8d72f25|ru;ru;172;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v961d7d46|ru;ru;173;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v70756044|ru;ru;174;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va47a0627|ru;ru;175;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v748d9131|ru;ru;176;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va9541a2d|ru;ru;177;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1887ee56|ru;ru;178;Источники;Ок-Риджская национальная лаборатория: выключатель среднего напряжения, 4 августа 2025 года.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc6272bbc|ru;ru;179;Источники;Университет Миннесоты в Дулуте: таблица действия тока на человека.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5712bcb4|ru;ru;180;Источники;PhET: лист по цепям, модель пожара.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd39a143c|ru;ru;181;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vbc137782|en;en;1;;4.3. Electrical safety rules;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vc3c2cd90|en;en;2;;A kettle, an iron and a heater are on one extension lead. Suddenly everything goes off. What has protected us?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vc06bb55f|en;en;3;One twenty-thousandth of a second;1. One twenty-thousandth of a second;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -397,7 +405,7 @@
 4-3|v67291ce5|en;en;42;First aid for an electric shock;If you cannot cut it, push the wire away with a dry wooden or plastic object. Stand on a dry spot yourself.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vd4e6b587|en;en;43;First aid for an electric shock;Call 103 and fetch adults.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v8fcfc590|en;en;44;First aid for an electric shock;If there is no breathing, a trained person starts resuscitation and the operator gives guidance by phone.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v04297539|en;en;45;First aid for an electric shock;Keep at least 8 metres from a fallen high-voltage wire: the ground may be live too.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v04297539|en;en;45;First aid for an electric shock;Keep at least 8 metres from a fallen high-voltage wire: the current spreads into the ground, so the ground may be live too.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v733f5543|en;en;46;3D laboratory: how does a breaker protect the wire?;6. 3D laboratory: how does a breaker protect the wire?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|ve5f75d4f|en;en;47;3D laboratory: how does a breaker protect the wire?;In a virtual house we switch devices on one by one and watch the current and the wire's temperature. Time runs 60 times faster.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v9919a6e7|en;en;48;3D laboratory: how does a breaker protect the wire?;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -431,102 +439,106 @@
 4-3|vc669bef2|en;en;76;Around us and in technology;The alternating current in a socket falls to zero 100 times a second, and the arc can go out at such a moment. Direct current has no such pauses. Solar stations, car chargers and data centres use more and more direct current. A semiconductor breaker has no contacts to open, so no arc forms and it works very fast.;28;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v582767d1|en;en;77;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v2e5055df|en;en;78;Around us and in technology;Biology. The heart also beats by an electric signal. A defibrillator restores the rhythm with an electric shock. How can one phenomenon be both a danger and a cure?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v0db04bb5|en;en;79;Around us and in technology;Technology. Why are the breakers in the flat next door split into separate groups?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v0db04bb5|en;en;79;Around us and in technology;Technology. Why are the breakers in the next room split into separate groups?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|vcf4dade7|en;en;80;Around us and in technology;A question of responsibility. A neighbour's breaker kept tripping, so they “bypassed” it with a wire. How would you explain the danger, and whom should they turn to?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-3|v10601353|en;en;81;In real photographs;11. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v91a02326|en;en;82;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vcc569d46|en;en;83;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5dca71fa|en;en;84;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v52a0174c|en;en;85;Check yourself;1. What decides the danger to a person?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vb52af6be|en;en;86;Check yourself;A) The colour of the wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6cf8900b|en;en;87;Check yourself;B) The price of the device;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfe9d2bd4|en;en;88;Check yourself;D) The current through the body and the time;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v863ac9b9|en;en;89;Check yourself;E) The size of the room;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vafe6ded5|en;en;90;Check yourself;Correct answer: D. Even 30 mA is dangerous.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v59507b54|en;en;91;Check yourself;2. What is a short circuit?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vcc6e1bff|en;en;92;Check yourself;A) A short wire;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfa6468cc|en;en;93;Check yourself;B) An open switch;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7637e87f|en;en;94;Check yourself;D) Current bypassing the device;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve72e5f56|en;en;95;Check yourself;E) A flat battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2d14ab69|en;en;96;Check yourself;Correct answer: D. The current grows at once.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1384f9bd|en;en;97;Check yourself;3. What current does a 2200 W device take at 220 V?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve602b479|en;en;98;Check yourself;A) 100 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vb4eb389f|en;en;99;Check yourself;B) 0.1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v80e2a2b3|en;en;100;Check yourself;D) 22 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v470ace44|en;en;101;Check yourself;E) 10 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v616c8604|en;en;102;Check yourself;Correct answer: E. 2200 / 220 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1409bbb2|en;en;103;Check yourself;4. What does a circuit breaker mainly protect?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v937cadfc|en;en;104;Check yourself;A) A person from a small current;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va54f344c|en;en;105;Check yourself;B) A lamp from dust;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v545b97ab|en;en;106;Check yourself;D) A battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve59341b0|en;en;107;Check yourself;E) The wire from overheating;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9b3d62d4|en;en;108;Check yourself;Correct answer: E. People are protected by a residual current device.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v78cf7009|en;en;109;Check yourself;5. How does first aid for an electric shock begin?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|veb6f9aa1|en;en;110;Check yourself;A) By giving water;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf885047d|en;en;111;Check yourself;B) By pulling the hand;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vbd2b245e|en;en;112;Check yourself;D) By switching off the current;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v14d22f5e|en;en;113;Check yourself;E) By massage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v86ed5682|en;en;114;Check yourself;Correct answer: D. The helper must be safe too.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4f6672d1|en;en;115;Check yourself;6. Why is it more dangerous to touch devices with wet hands?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfeccb062|en;en;116;Check yourself;A) The resistance of the skin falls;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf70e7b5e|en;en;117;Check yourself;B) Water creates current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9678e64a|en;en;118;Check yourself;D) The hand gets cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va2e75780|en;en;119;Check yourself;E) The voltage rises;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v0824b87a|en;en;120;Check yourself;Correct answer: A. A larger current passes through the body.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7c315763|en;en;121;Check yourself;7. What does a residual current device compare?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vfef07d01|en;en;122;Check yourself;A) Two voltages;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4c953fbd|en;en;123;Check yourself;B) The lengths of the wires;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf5091365|en;en;124;Check yourself;D) Day and night use;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7351be36|en;en;125;Check yourself;E) The outgoing and returning current;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve4020bf4|en;en;126;Check yourself;Correct answer: E. A difference means a leak.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v23c7dd95|en;en;127;Check yourself;8. What happens if too many devices are on one wire?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf7dd2cd8|en;en;128;Check yourself;A) The current falls;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v4f95f190|en;en;129;Check yourself;B) The wire overheats;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v802970e2|en;en;130;Check yourself;D) The voltage doubles;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5ad107f8|en;en;131;Check yourself;E) The wire doubles in length;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2e8f8cd5|en;en;132;Check yourself;Correct answer: B. This is an overload.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v95d56c3b|en;en;133;Check yourself;9. What do you do about a fallen wire?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve92df374|en;en;134;Check yourself;A) Keep away and report it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6416fef1|en;en;135;Check yourself;B) Push it with a stick;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v34612840|en;en;136;Check yourself;D) Pour water on it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v7a277d71|en;en;137;Check yourself;E) Photograph it up close;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v03b51545|en;en;138;Check yourself;Correct answer: A. The ground is live as well.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v2b55392e|en;en;139;Check yourself;10. What is right if a breaker trips often?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd7f74c07|en;en;140;Check yourself;A) Reduce the load and ask an electrician;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|ve72c21bb|en;en;141;Check yourself;B) Fit a larger one;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v8820bbdb|en;en;142;Check yourself;D) Bypass it with a wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v8e1c3beb|en;en;143;Check yourself;E) Fix it with glue;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9c2e1203|en;en;144;Check yourself;Correct answer: A. The breaker is protecting the wire.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va2b3bfa6|en;en;145;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf26a7f2b|en;en;146;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va1c4e89e|en;en;147;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v354dc9af|en;en;148;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6802cb46|en;en;149;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vbc142b42|en;en;150;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v9b6aba7a|en;en;151;Project: a safe load plan for your home;14. Project: a safe load plan for your home;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v22ec1430|en;en;152;Project: a safe load plan for your home;Task. From the labels of kitchen appliances make a table showing which can be used together.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf617d374|en;en;153;Project: a safe load plan for your home;Materials: appliance labels, paper, a pen, an adult's help;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v76255623|en;en;154;Project: a safe load plan for your home;"Limits: only read labels; do not plug in, open or disconnect anything";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc47d46be|en;en;155;Project: a safe load plan for your home;Product: a coloured table to stick on the fridge;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v032760ad|en;en;156;Project: a safe load plan for your home;Testing: two people do the sums separately and compare;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc2c03f93|en;en;157;Project: a safe load plan for your home;Improvement: work out how far the current can be lowered at the busiest time (the evening);8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1416d823|en;en;158;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1f530f64|en;en;159;Knowledge map;Interest. The fast breaker;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v98c4b9ba|en;en;160;Knowledge map;Device. Circuit breaker;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vaac179ec|en;en;161;Knowledge map;Phenomenon. Heating and biological effects of a current;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v94b8c1a9|en;en;162;Knowledge map;Topic. I = P/U, the safe limit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v06cbe666|en;en;163;Knowledge map;Experiment. Virtual house: load and wire temperature;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v82053751|en;en;164;Knowledge map;Career. Electrician, rescuer, power engineer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vf75c0f15|en;en;165;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd973e6df|en;en;166;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v6f419333|en;en;167;Wrap-up;Exercise 4.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd8d72f25|en;en;168;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v961d7d46|en;en;169;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v70756044|en;en;170;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va47a0627|en;en;171;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v748d9131|en;en;172;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|va9541a2d|en;en;173;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v1887ee56|en;en;174;Sources;Oak Ridge National Laboratory: a medium-voltage breaker, 4 August 2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vc6272bbc|en;en;175;Sources;University of Minnesota Duluth: table of the effects of current on people.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|v5712bcb4|en;en;176;Sources;PhET: a sheet on circuits, the fire model.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-3|vd39a143c|en;en;177;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc3ba5dd9|en;en;82;In real photographs;These are real photographs. Other images in this lesson are drawings and 3D models.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1f03bd3d|en;en;83;In real photographs;A socket burnt by an overload: one hole is charred black and the plastic has cracked. When too many devices run at once, the current rises and the contacts in the socket heat up. For example, a 2200 W kettle and a 1600 W heater together take I = 3800/220 ≈ 17.3 A, while a socket like this is made for no more than 16 A. If a socket gets hot or smells of burning, stop using it and tell an adult.;35;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v39304d00|en;en;84;In real photographs;Changes: cropped, resized.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v53c9c5f4|en;en;85;In real photographs;The inner part of a circuit breaker that protects a motor, seen from two sides. The red coil is an electromagnet that cuts the circuit at once in a short circuit. The long strip in the woven sleeve has two layers: in an overload it slowly heats up, bends and cuts the circuit. Which one acts if a kettle, an iron and a heater are switched on together?;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v39304d00|en;en;86;In real photographs;Changes: cropped, resized.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vcc569d46|en;en;87;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5dca71fa|en;en;88;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v52a0174c|en;en;89;Check yourself;1. What decides the danger to a person?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vb52af6be|en;en;90;Check yourself;A) The colour of the wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6cf8900b|en;en;91;Check yourself;B) The price of the device;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfe9d2bd4|en;en;92;Check yourself;D) The current through the body and the time;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v863ac9b9|en;en;93;Check yourself;E) The size of the room;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vafe6ded5|en;en;94;Check yourself;Correct answer: D. Even 30 mA is dangerous.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v59507b54|en;en;95;Check yourself;2. What is a short circuit?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vcc6e1bff|en;en;96;Check yourself;A) A short wire;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfa6468cc|en;en;97;Check yourself;B) An open switch;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7637e87f|en;en;98;Check yourself;D) Current bypassing the device;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve72e5f56|en;en;99;Check yourself;E) A flat battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2d14ab69|en;en;100;Check yourself;Correct answer: D. The current grows at once.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1384f9bd|en;en;101;Check yourself;3. What current does a 2200 W device take at 220 V?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve602b479|en;en;102;Check yourself;A) 100 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vb4eb389f|en;en;103;Check yourself;B) 0.1 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v80e2a2b3|en;en;104;Check yourself;D) 22 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v470ace44|en;en;105;Check yourself;E) 10 A;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v616c8604|en;en;106;Check yourself;Correct answer: E. 2200 / 220 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1409bbb2|en;en;107;Check yourself;4. What does a circuit breaker mainly protect?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v937cadfc|en;en;108;Check yourself;A) A person from a small current;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va54f344c|en;en;109;Check yourself;B) A lamp from dust;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v545b97ab|en;en;110;Check yourself;D) A battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve59341b0|en;en;111;Check yourself;E) The wire from overheating;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9b3d62d4|en;en;112;Check yourself;Correct answer: E. People are protected by a residual current device.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v78cf7009|en;en;113;Check yourself;5. How does first aid for an electric shock begin?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|veb6f9aa1|en;en;114;Check yourself;A) By giving water;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf885047d|en;en;115;Check yourself;B) By pulling the hand;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vbd2b245e|en;en;116;Check yourself;D) By switching off the current;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v14d22f5e|en;en;117;Check yourself;E) By massage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v86ed5682|en;en;118;Check yourself;Correct answer: D. The helper must be safe too.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4f6672d1|en;en;119;Check yourself;6. Why is it more dangerous to touch devices with wet hands?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfeccb062|en;en;120;Check yourself;A) The resistance of the skin falls;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf70e7b5e|en;en;121;Check yourself;B) Water creates current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9678e64a|en;en;122;Check yourself;D) The hand gets cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va2e75780|en;en;123;Check yourself;E) The voltage rises;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v0824b87a|en;en;124;Check yourself;Correct answer: A. A larger current passes through the body.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7c315763|en;en;125;Check yourself;7. What does a residual current device compare?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vfef07d01|en;en;126;Check yourself;A) Two voltages;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4c953fbd|en;en;127;Check yourself;B) The lengths of the wires;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf5091365|en;en;128;Check yourself;D) Day and night use;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7351be36|en;en;129;Check yourself;E) The outgoing and returning current;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve4020bf4|en;en;130;Check yourself;Correct answer: E. A difference means a leak.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v23c7dd95|en;en;131;Check yourself;8. What happens if too many devices are on one wire?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf7dd2cd8|en;en;132;Check yourself;A) The current falls;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v4f95f190|en;en;133;Check yourself;B) The wire overheats;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v802970e2|en;en;134;Check yourself;D) The voltage doubles;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5ad107f8|en;en;135;Check yourself;E) The wire doubles in length;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2e8f8cd5|en;en;136;Check yourself;Correct answer: B. This is an overload.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v95d56c3b|en;en;137;Check yourself;9. What do you do about a fallen wire?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve92df374|en;en;138;Check yourself;A) Keep away and report it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6416fef1|en;en;139;Check yourself;B) Push it with a stick;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v34612840|en;en;140;Check yourself;D) Pour water on it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v7a277d71|en;en;141;Check yourself;E) Photograph it up close;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v03b51545|en;en;142;Check yourself;Correct answer: A. The ground is live as well.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v2b55392e|en;en;143;Check yourself;10. What is right if a breaker trips often?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd7f74c07|en;en;144;Check yourself;A) Reduce the load and ask an electrician;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|ve72c21bb|en;en;145;Check yourself;B) Fit a larger one;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v8820bbdb|en;en;146;Check yourself;D) Bypass it with a wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v8e1c3beb|en;en;147;Check yourself;E) Fix it with glue;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9c2e1203|en;en;148;Check yourself;Correct answer: A. The breaker is protecting the wire.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va2b3bfa6|en;en;149;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf26a7f2b|en;en;150;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va1c4e89e|en;en;151;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v354dc9af|en;en;152;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6802cb46|en;en;153;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vbc142b42|en;en;154;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v9b6aba7a|en;en;155;Project: a safe load plan for your home;14. Project: a safe load plan for your home;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v22ec1430|en;en;156;Project: a safe load plan for your home;Task. From the labels of kitchen appliances make a table showing which can be used together.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf617d374|en;en;157;Project: a safe load plan for your home;Materials: appliance labels, paper, a pen, an adult's help;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v76255623|en;en;158;Project: a safe load plan for your home;"Limits: only read labels; do not plug in, open or disconnect anything";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc47d46be|en;en;159;Project: a safe load plan for your home;Product: a coloured table to stick on the fridge;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v032760ad|en;en;160;Project: a safe load plan for your home;Testing: two people do the sums separately and compare;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc2c03f93|en;en;161;Project: a safe load plan for your home;Improvement: work out how far the current can be lowered at the busiest time (the evening);8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1416d823|en;en;162;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1f530f64|en;en;163;Knowledge map;Interest. The fast breaker;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v98c4b9ba|en;en;164;Knowledge map;Device. Circuit breaker;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vaac179ec|en;en;165;Knowledge map;Phenomenon. Heating and biological effects of a current;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v94b8c1a9|en;en;166;Knowledge map;Topic. I = P/U, the safe limit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v06cbe666|en;en;167;Knowledge map;Experiment. Virtual house: load and wire temperature;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v82053751|en;en;168;Knowledge map;Career. Electrician, rescuer, power engineer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vf75c0f15|en;en;169;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd973e6df|en;en;170;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v6f419333|en;en;171;Wrap-up;Exercise 4.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd8d72f25|en;en;172;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v961d7d46|en;en;173;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v70756044|en;en;174;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va47a0627|en;en;175;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v748d9131|en;en;176;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|va9541a2d|en;en;177;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v1887ee56|en;en;178;Sources;Oak Ridge National Laboratory: a medium-voltage breaker, 4 August 2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vc6272bbc|en;en;179;Sources;University of Minnesota Duluth: table of the effects of current on people.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|v5712bcb4|en;en;180;Sources;PhET: a sheet on circuits, the fire model.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-3|vd39a143c|en;en;181;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

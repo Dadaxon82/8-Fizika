@@ -59,7 +59,7 @@
 2-4|va5394fbd|uz;uz;58;Bulut asosini baholash;Havo 26 °C, metall stakan 11,4 °C da xiralashdi. Bulut asosi va u yerdagi harorat qancha?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vaa3ebc86|uz;uz;59;Bulut asosini baholash;Balandlik: h teng 125 ko‘paytirilgan (26 minus 11,4) taxminan 1825 m.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v81a2004d|uz;uz;60;Bulut asosini baholash;Harorat: 26 minus 9,8 ko‘paytirilgan 1,825 taxminan 8,1 °C.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|veb942696|uz;uz;61;Bulut asosini baholash;Tekshirish: bu harorat shudring nuqtasidan (11,4 °C) past chiqdi. To‘g‘ri: yuqorida bosim kam, shudring nuqtasi ham 1,8 · 1,8 ≈ 3,3 °C ga pasaygan, 11,4 − 3,3 = 8,1 °C.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|veb942696|uz;uz;61;Bulut asosini baholash;Tekshirish: bu harorat shudring nuqtasidan (11,4 °C) past chiqdi. To‘g‘ri: yuqorida bosim kam, shudring nuqtasi ham 1,8 · 1,825 ≈ 3,3 °C ga pasaygan, 11,4 − 3,3 = 8,1 °C.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v86d75e40|uz;uz;62;Shu fikrlar to‘g‘rimi?;9. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vc138e107|uz;uz;63;Shu fikrlar to‘g‘rimi?;1. «Bulut — suv bug‘i».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0001957c|uz;uz;64;Shu fikrlar to‘g‘rimi?;Bug‘ ko‘rinmaydi. Bulut — mayda tomchi va muz kristallari. Qayta tekshiring: samolyot ortidagi oq iz nimadan iborat?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -78,101 +78,105 @@
 2-4|vc804a436|uz;uz;77;Atrofimizda va texnologiyada;Matematika. h va t − tsh grafigi qanday chiziq? Qiyaligi nimaga teng?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v25297943|uz;uz;78;Atrofimizda va texnologiyada;Mas’uliyat savoli. Kuchli bo‘ron haqida ogohlantirish 30% ehtimol bilan berildi va bo‘ron bo‘lmadi. Ogohlantirish xato bo‘lganmi?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v10601353|uz;uz;79;Haqiqiy suratlarda;11. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v91a02326|uz;uz;80;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vcc569d46|uz;uz;81;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v5dca71fa|uz;uz;82;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4016eeff|uz;uz;83;O‘zingizni tekshiring;1. Balandlik ortsa, atmosfera bosimi qanday o‘zgaradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf21eb2e2|uz;uz;84;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vaf85de21|uz;uz;85;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6ac8d2b5|uz;uz;86;O‘zingizni tekshiring;D) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v42eb698a|uz;uz;87;O‘zingizni tekshiring;E) Avval kamayib, keyin ortadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v155bc778|uz;uz;88;O‘zingizni tekshiring;To‘g‘ri javob: D. Ustimizdagi havo kamayadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v29e76adc|uz;uz;89;O‘zingizni tekshiring;2. Ko‘tarilgan havo nega soviydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1a2b4da9|uz;uz;90;O‘zingizni tekshiring;A) Kengayib, ish bajaradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf174429f|uz;uz;91;O‘zingizni tekshiring;B) Quyoshdan uzoqlashadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1f2e8038|uz;uz;92;O‘zingizni tekshiring;D) Bulutga tegadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v2960269d|uz;uz;93;O‘zingizni tekshiring;E) Siqiladi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v98e5998d|uz;uz;94;O‘zingizni tekshiring;To‘g‘ri javob: A. Ichki energiyasi kamayadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v8a64bf9e|uz;uz;95;O‘zingizni tekshiring;3. Bulut nimadan iborat?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v555047e6|uz;uz;96;O‘zingizni tekshiring;A) Suv bug‘idan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v64bddeb0|uz;uz;97;O‘zingizni tekshiring;B) Tutundan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf06c88c1|uz;uz;98;O‘zingizni tekshiring;D) Issiq havodan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc07cf502|uz;uz;99;O‘zingizni tekshiring;E) Mayda tomchi va muz kristallaridan;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vfddeee9a|uz;uz;100;O‘zingizni tekshiring;To‘g‘ri javob: E. Bug‘ning o‘zi ko‘rinmaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vb627ea58|uz;uz;101;O‘zingizni tekshiring;4. Yerda 18 °C, shudring nuqtasi 14 °C. h ≈ 125·(18 − 14) qancha?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v66061122|uz;uz;102;O‘zingizni tekshiring;A) 125 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd696ca57|uz;uz;103;O‘zingizni tekshiring;B) 500 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve9f63c20|uz;uz;104;O‘zingizni tekshiring;D) 2250 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va59c165a|uz;uz;105;O‘zingizni tekshiring;E) 4000 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc83766cd|uz;uz;106;O‘zingizni tekshiring;To‘g‘ri javob: B. 125 · 4 = 500.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v84985c18|uz;uz;107;O‘zingizni tekshiring;5. Kondensatsiya yadrosi nima?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v93904159|uz;uz;108;O‘zingizni tekshiring;A) Bug‘ tomchiga aylanadigan mayda zarra;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v38749567|uz;uz;109;O‘zingizni tekshiring;B) Atom yadrosi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v04c2fd88|uz;uz;110;O‘zingizni tekshiring;D) Bulut markazi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v09a33d5b|uz;uz;111;O‘zingizni tekshiring;E) Yomg‘ir tomchisi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7bd3f013|uz;uz;112;O‘zingizni tekshiring;To‘g‘ri javob: A. Chang, tutun va tuz zarralari shunday bo‘ladi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7573c1ec|uz;uz;113;O‘zingizni tekshiring;6. Shudring qaysi tunda ko‘proq tushadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v283f52c6|uz;uz;114;O‘zingizni tekshiring;A) Bulutsiz va shamolsiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v742d9c57|uz;uz;115;O‘zingizni tekshiring;B) Bulutli va shamolli;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v481c2944|uz;uz;116;O‘zingizni tekshiring;D) Yomg‘irli;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v89a69a6c|uz;uz;117;O‘zingizni tekshiring;E) Juda quruq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v190e9a62|uz;uz;118;O‘zingizni tekshiring;To‘g‘ri javob: A. Yer issiqligini nur bilan tez yo‘qotadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v21195309|uz;uz;119;O‘zingizni tekshiring;7. Qirov qachon hosil bo‘ladi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v5a968dca|uz;uz;120;O‘zingizni tekshiring;A) Yomg‘ir muzlaganda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vee0bb628|uz;uz;121;O‘zingizni tekshiring;B) Sirt 0 °C dan sovuq bo‘lganda;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd440cdc3|uz;uz;122;O‘zingizni tekshiring;D) Qor eriganda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v67785031|uz;uz;123;O‘zingizni tekshiring;E) Havo isiganda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vb8103a5e|uz;uz;124;O‘zingizni tekshiring;To‘g‘ri javob: B. Bug‘ darhol muz kristaliga aylanadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vdcb0e429|uz;uz;125;O‘zingizni tekshiring;8. Bulut tagi nega ko‘pincha tekis?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v83b80f61|uz;uz;126;O‘zingizni tekshiring;A) Shamol uni kesadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4f8528de|uz;uz;127;O‘zingizni tekshiring;B) Havo bir balandlikda shudring nuqtasiga yetadi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v74f6ffef|uz;uz;128;O‘zingizni tekshiring;D) Yer uni itaradi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbd099589|uz;uz;129;O‘zingizni tekshiring;E) Tomchilar muzlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v3467058f|uz;uz;130;O‘zingizni tekshiring;To‘g‘ri javob: B. Bir joydagi havoning harorati va namligi deyarli bir xil.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1cc52c51|uz;uz;131;O‘zingizni tekshiring;9. Bulut ichida havo nega sekinroq soviydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbaaef823|uz;uz;132;O‘zingizni tekshiring;A) Bulut quyoshni to‘sadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v2c67e864|uz;uz;133;O‘zingizni tekshiring;B) U yerda bosim katta;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1aee9ad8|uz;uz;134;O‘zingizni tekshiring;D) Kondensatsiya issiqligi ajraladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v173e11b6|uz;uz;135;O‘zingizni tekshiring;E) Shamol yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4ac5e548|uz;uz;136;O‘zingizni tekshiring;To‘g‘ri javob: D. Bug‘ tomchiga aylanib, energiya beradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v9488d63c|uz;uz;137;O‘zingizni tekshiring;10. 1 hPa necha paskal?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v498b3940|uz;uz;138;O‘zingizni tekshiring;A) 10 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf40eb496|uz;uz;139;O‘zingizni tekshiring;B) 1000 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vfbeb040f|uz;uz;140;O‘zingizni tekshiring;D) 100 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve1338dff|uz;uz;141;O‘zingizni tekshiring;E) 0,1 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v0b900791|uz;uz;142;O‘zingizni tekshiring;To‘g‘ri javob: D. Gekto yuz degani.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va2b3bfa6|uz;uz;143;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf26a7f2b|uz;uz;144;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va1c4e89e|uz;uz;145;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v354dc9af|uz;uz;146;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6802cb46|uz;uz;147;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbc142b42|uz;uz;148;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd52a77ee|uz;uz;149;Loyiha: maktab meteostansiyasi;14. Loyiha: maktab meteostansiyasi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v33b35c94|uz;uz;150;Loyiha: maktab meteostansiyasi;Vazifa. Ikki hafta davomida bulut asosini hisoblab, kuzatish bilan solishtiring.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd4a733c3|uz;uz;151;Loyiha: maktab meteostansiyasi;Material: termometr, metall stakan, muz, kuzatuv daftari;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v9197a77a|uz;uz;152;Loyiha: maktab meteostansiyasi;Cheklov: o‘lchov har kuni soat 13:00 da, soyada;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vad1602c1|uz;uz;153;Loyiha: maktab meteostansiyasi;Mahsulot: jadval, h grafigi va bulut turi rasmlari;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v075c9c3b|uz;uz;154;Loyiha: maktab meteostansiyasi;Sinash: har kuni uch marta o‘lchangan shudring nuqtasi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc02c7ac8|uz;uz;155;Loyiha: maktab meteostansiyasi;Takomillashtirish: aeroport yoki ob-havo xizmati bergan bulut balandligi bilan solishtirib, farq sababini yozing;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1416d823|uz;uz;156;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6c6c27da|uz;uz;157;Bilimlar xaritasi;Qiziqish. Bulut ichini ko‘rgan radar;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v52d0f769|uz;uz;158;Bilimlar xaritasi;Qurilma. EarthCARE yo‘ldoshi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd6da4a23|uz;uz;159;Bilimlar xaritasi;Hodisa. Kondensatsiya, kengayib sovish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v89731d4b|uz;uz;160;Bilimlar xaritasi;Mavzu. Bosim, namlik, shudring nuqtasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7dfca306|uz;uz;161;Bilimlar xaritasi;Tajriba. Muzli stakan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd99a1e80|uz;uz;162;Bilimlar xaritasi;Kasb. Sinoptik, uchuvchi, agrometeorolog;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf75c0f15|uz;uz;163;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd973e6df|uz;uz;164;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v40dc6596|uz;uz;165;Yakun;2.4-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd8d72f25|uz;uz;166;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va47a0627|uz;uz;167;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v748d9131|uz;uz;168;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va9541a2d|uz;uz;169;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v268ca932|uz;uz;170;Manbalar;ECMWF: EarthCARE radari prognozda, 2026-yil 25-iyun.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v496907db|uz;uz;171;Manbalar;British Columbia universiteti: bulut asosi formulasi.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4d179273|uz;uz;172;Manbalar;NOAA: idishdagi bulut tajribasi.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve2e6d5c4|uz;uz;173;Manbalar;NASA JPL: bankadagi bulut.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd39a143c|uz;uz;174;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc3ba5dd9|uz;uz;80;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v30e29288|uz;uz;81;Haqiqiy suratlarda;To‘p-to‘p bulutlarning tagi qoramtir va deyarli tekis. Ko‘tarilgan havo hamma joyda deyarli bir xil balandlikda shudring nuqtasiga yetadi va bulut o‘sha yerdan boshlanadi. Masalan, yerda havo 24 °C, shudring nuqtasi 12 °C bo‘lsa, h ≈ 125 · (24 − 12) = 1500 m.;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v072774e3|uz;uz;82;Haqiqiy suratlarda;Kesilgan, kichraytirilgan.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfc697985|uz;uz;83;Haqiqiy suratlarda;Chimyondagi kanat yo‘li tuman ichiga kirib ketgan. Tuman ham bulut kabi mayda suv tomchilaridan iborat. Pastdan qaragan odam tog‘ yonbag‘rida bulut ko‘radi, uning ichidagi odam esa tuman. Tuman ichida nisbiy namlik necha foizga yaqin bo‘ladi?;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v072774e3|uz;uz;84;Haqiqiy suratlarda;Kesilgan, kichraytirilgan.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vcc569d46|uz;uz;85;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v5dca71fa|uz;uz;86;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4016eeff|uz;uz;87;O‘zingizni tekshiring;1. Balandlik ortsa, atmosfera bosimi qanday o‘zgaradi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf21eb2e2|uz;uz;88;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vaf85de21|uz;uz;89;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6ac8d2b5|uz;uz;90;O‘zingizni tekshiring;D) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v42eb698a|uz;uz;91;O‘zingizni tekshiring;E) Avval kamayib, keyin ortadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v155bc778|uz;uz;92;O‘zingizni tekshiring;To‘g‘ri javob: D. Ustimizdagi havo kamayadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v29e76adc|uz;uz;93;O‘zingizni tekshiring;2. Ko‘tarilgan havo nega soviydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1a2b4da9|uz;uz;94;O‘zingizni tekshiring;A) Kengayib, ish bajaradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf174429f|uz;uz;95;O‘zingizni tekshiring;B) Quyoshdan uzoqlashadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1f2e8038|uz;uz;96;O‘zingizni tekshiring;D) Bulutga tegadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v2960269d|uz;uz;97;O‘zingizni tekshiring;E) Siqiladi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v98e5998d|uz;uz;98;O‘zingizni tekshiring;To‘g‘ri javob: A. Ichki energiyasi kamayadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v8a64bf9e|uz;uz;99;O‘zingizni tekshiring;3. Bulut nimadan iborat?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v555047e6|uz;uz;100;O‘zingizni tekshiring;A) Suv bug‘idan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v64bddeb0|uz;uz;101;O‘zingizni tekshiring;B) Tutundan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf06c88c1|uz;uz;102;O‘zingizni tekshiring;D) Issiq havodan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc07cf502|uz;uz;103;O‘zingizni tekshiring;E) Mayda tomchi va muz kristallaridan;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfddeee9a|uz;uz;104;O‘zingizni tekshiring;To‘g‘ri javob: E. Bug‘ning o‘zi ko‘rinmaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vb627ea58|uz;uz;105;O‘zingizni tekshiring;4. Yerda 18 °C, shudring nuqtasi 14 °C. h ≈ 125·(18 − 14) qancha?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v66061122|uz;uz;106;O‘zingizni tekshiring;A) 125 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd696ca57|uz;uz;107;O‘zingizni tekshiring;B) 500 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve9f63c20|uz;uz;108;O‘zingizni tekshiring;D) 2250 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va59c165a|uz;uz;109;O‘zingizni tekshiring;E) 4000 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc83766cd|uz;uz;110;O‘zingizni tekshiring;To‘g‘ri javob: B. 125 · 4 = 500.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v84985c18|uz;uz;111;O‘zingizni tekshiring;5. Kondensatsiya yadrosi nima?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v93904159|uz;uz;112;O‘zingizni tekshiring;A) Bug‘ tomchiga aylanadigan mayda zarra;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v38749567|uz;uz;113;O‘zingizni tekshiring;B) Atom yadrosi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v04c2fd88|uz;uz;114;O‘zingizni tekshiring;D) Bulut markazi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v09a33d5b|uz;uz;115;O‘zingizni tekshiring;E) Yomg‘ir tomchisi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7bd3f013|uz;uz;116;O‘zingizni tekshiring;To‘g‘ri javob: A. Chang, tutun va tuz zarralari shunday bo‘ladi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7573c1ec|uz;uz;117;O‘zingizni tekshiring;6. Shudring qaysi tunda ko‘proq tushadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v283f52c6|uz;uz;118;O‘zingizni tekshiring;A) Bulutsiz va shamolsiz;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v742d9c57|uz;uz;119;O‘zingizni tekshiring;B) Bulutli va shamolli;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v481c2944|uz;uz;120;O‘zingizni tekshiring;D) Yomg‘irli;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v89a69a6c|uz;uz;121;O‘zingizni tekshiring;E) Juda quruq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v190e9a62|uz;uz;122;O‘zingizni tekshiring;To‘g‘ri javob: A. Yer issiqligini nur bilan tez yo‘qotadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v21195309|uz;uz;123;O‘zingizni tekshiring;7. Qirov qachon hosil bo‘ladi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v5a968dca|uz;uz;124;O‘zingizni tekshiring;A) Yomg‘ir muzlaganda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vee0bb628|uz;uz;125;O‘zingizni tekshiring;B) Sirt 0 °C dan sovuq bo‘lganda;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd440cdc3|uz;uz;126;O‘zingizni tekshiring;D) Qor eriganda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v67785031|uz;uz;127;O‘zingizni tekshiring;E) Havo isiganda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vb8103a5e|uz;uz;128;O‘zingizni tekshiring;To‘g‘ri javob: B. Bug‘ darhol muz kristaliga aylanadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vdcb0e429|uz;uz;129;O‘zingizni tekshiring;8. Bulut tagi nega ko‘pincha tekis?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v83b80f61|uz;uz;130;O‘zingizni tekshiring;A) Shamol uni kesadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4f8528de|uz;uz;131;O‘zingizni tekshiring;B) Havo bir balandlikda shudring nuqtasiga yetadi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v74f6ffef|uz;uz;132;O‘zingizni tekshiring;D) Yer uni itaradi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbd099589|uz;uz;133;O‘zingizni tekshiring;E) Tomchilar muzlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v3467058f|uz;uz;134;O‘zingizni tekshiring;To‘g‘ri javob: B. Bir joydagi havoning harorati va namligi deyarli bir xil.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1cc52c51|uz;uz;135;O‘zingizni tekshiring;9. Bulut ichida havo nega sekinroq soviydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbaaef823|uz;uz;136;O‘zingizni tekshiring;A) Bulut quyoshni to‘sadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v2c67e864|uz;uz;137;O‘zingizni tekshiring;B) U yerda bosim katta;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1aee9ad8|uz;uz;138;O‘zingizni tekshiring;D) Kondensatsiya issiqligi ajraladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v173e11b6|uz;uz;139;O‘zingizni tekshiring;E) Shamol yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4ac5e548|uz;uz;140;O‘zingizni tekshiring;To‘g‘ri javob: D. Bug‘ tomchiga aylanib, energiya beradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v9488d63c|uz;uz;141;O‘zingizni tekshiring;10. 1 hPa necha paskal?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v498b3940|uz;uz;142;O‘zingizni tekshiring;A) 10 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf40eb496|uz;uz;143;O‘zingizni tekshiring;B) 1000 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfbeb040f|uz;uz;144;O‘zingizni tekshiring;D) 100 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve1338dff|uz;uz;145;O‘zingizni tekshiring;E) 0,1 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v0b900791|uz;uz;146;O‘zingizni tekshiring;To‘g‘ri javob: D. Gekto yuz degani.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va2b3bfa6|uz;uz;147;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf26a7f2b|uz;uz;148;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va1c4e89e|uz;uz;149;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v354dc9af|uz;uz;150;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6802cb46|uz;uz;151;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbc142b42|uz;uz;152;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd52a77ee|uz;uz;153;Loyiha: maktab meteostansiyasi;14. Loyiha: maktab meteostansiyasi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v33b35c94|uz;uz;154;Loyiha: maktab meteostansiyasi;Vazifa. Ikki hafta davomida bulut asosini hisoblab, kuzatish bilan solishtiring.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd4a733c3|uz;uz;155;Loyiha: maktab meteostansiyasi;Material: termometr, metall stakan, muz, kuzatuv daftari;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v9197a77a|uz;uz;156;Loyiha: maktab meteostansiyasi;Cheklov: o‘lchov har kuni soat 13:00 da, soyada;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vad1602c1|uz;uz;157;Loyiha: maktab meteostansiyasi;Mahsulot: jadval, h grafigi va bulut turi rasmlari;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v075c9c3b|uz;uz;158;Loyiha: maktab meteostansiyasi;Sinash: har kuni uch marta o‘lchangan shudring nuqtasi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc02c7ac8|uz;uz;159;Loyiha: maktab meteostansiyasi;Takomillashtirish: aeroport yoki ob-havo xizmati bergan bulut balandligi bilan solishtirib, farq sababini yozing;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1416d823|uz;uz;160;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6c6c27da|uz;uz;161;Bilimlar xaritasi;Qiziqish. Bulut ichini ko‘rgan radar;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v52d0f769|uz;uz;162;Bilimlar xaritasi;Qurilma. EarthCARE yo‘ldoshi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd6da4a23|uz;uz;163;Bilimlar xaritasi;Hodisa. Kondensatsiya, kengayib sovish;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v89731d4b|uz;uz;164;Bilimlar xaritasi;Mavzu. Bosim, namlik, shudring nuqtasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7dfca306|uz;uz;165;Bilimlar xaritasi;Tajriba. Muzli stakan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd99a1e80|uz;uz;166;Bilimlar xaritasi;Kasb. Sinoptik, uchuvchi, agrometeorolog;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf75c0f15|uz;uz;167;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd973e6df|uz;uz;168;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v40dc6596|uz;uz;169;Yakun;2.4-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd8d72f25|uz;uz;170;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va47a0627|uz;uz;171;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v748d9131|uz;uz;172;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va9541a2d|uz;uz;173;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v268ca932|uz;uz;174;Manbalar;ECMWF: EarthCARE radari prognozda, 2026-yil 25-iyun.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v496907db|uz;uz;175;Manbalar;British Columbia universiteti: bulut asosi formulasi.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4d179273|uz;uz;176;Manbalar;NOAA: idishdagi bulut tajribasi.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve2e6d5c4|uz;uz;177;Manbalar;NASA JPL: bankadagi bulut.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd39a143c|uz;uz;178;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0e6173be|ru;ru;1;;2.4. Явления в атмосфере: давление, температура, влажность и облака;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vdbb0d9bb|ru;ru;2;;На какой высоте начинается облако? Мы оценим это с земли с помощью стакана, льда и термометра.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v3a2b0968|ru;ru;3;Радар, который видит облако изнутри из космоса;1. Радар, который видит облако изнутри из космоса;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -223,22 +227,22 @@
 2-4|v07dab8ea|ru;ru;48;3D-лаборатория: точка росы и высота облака;В настоящей лаборатории. Кладите лёд ложкой. Края металлического стакана не должны быть острыми. Не дышите на стакан: пар из дыхания испортит результат. Действие, возможное в виртуальном опыте, не обязательно безопасно в реальности.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v201854c8|ru;ru;49;Почему низ облака ровный?;7. Почему низ облака ровный?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|va70c3f37|ru;ru;50;Почему низ облака ровный?;Температура и влажность воздуха в одном месте почти одинаковы. Поэтому весь поднимающийся воздух достигает точки росы на одной высоте. Низ облака и очерчивает эту высоту.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbe7c0021|ru;ru;51;Почему низ облака ровный?;В лаборатории во влажный день разность t − tsh была маленькой, и облако получилось низким.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbe7c0021|ru;ru;51;Почему низ облака ровный?;В лаборатории во влажный день разность t − tр была маленькой, и облако получилось низким.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v7b3a468f|ru;ru;52;Почему низ облака ровный?;Поднимающийся объём воздуха: жёлтый — пар не виден, синий — есть капли. Высота в масштабе, форма облака условная.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v9c837ef7|ru;ru;53;Оценка основания облака;8. Оценка основания облака;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v978b4409|ru;ru;54;Оценка основания облака;h примерно равно 125 (t минус t sh). h — высота основания облака (м), t — температура у земли, tsh — точка росы (°C). Единица числа 125 — м/°C.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v978b4409|ru;ru;54;Оценка основания облака;h примерно равно 125 (t минус t р). h — высота основания облака (м), t — температура у земли, tр — точка росы (°C). Единица числа 125 — м/°C.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|veb569db7|ru;ru;55;Оценка основания облака;Откуда 125? Поднимающийся воздух остывает на 9,8 °C каждые 1000 м. Точка росы тоже падает примерно на 1,8 °C каждые 1000 м. За 1000 м они сближаются на 8 °C: 1000 / 8 = 125 м/°C.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v1af86323|ru;ru;56;Оценка основания облака;Граница применения. Формула подходит для кучевых облаков из воздуха, поднявшегося от нагретой солнцем земли. Для сплошных слоистых облаков она не годится.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v437e98f1|ru;ru;57;Оценка основания облака;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|va5394fbd|ru;ru;58;Оценка основания облака;Воздух 26 °C, металлический стакан запотел при 11,4 °C. Каковы высота основания облака и температура там?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vaa3ebc86|ru;ru;59;Оценка основания облака;Высота: h равно 125 умножить на (26 минус 11,4) примерно равно 1825 м.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v81a2004d|ru;ru;60;Оценка основания облака;Температура: 26 минус 9,8 умножить на 1,825 примерно равно 8,1 °C.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|veb942696|ru;ru;61;Оценка основания облака;Проверка: эта температура ниже точки росы у земли (11,4 °C). Всё верно: наверху давление меньше, и точка росы тоже упала на 1,8 · 1,8 ≈ 3,3 °C, 11,4 − 3,3 = 8,1 °C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|veb942696|ru;ru;61;Оценка основания облака;Проверка: эта температура ниже точки росы у земли (11,4 °C). Всё верно: наверху давление меньше, и точка росы тоже упала на 1,8 · 1,825 ≈ 3,3 °C, 11,4 − 3,3 = 8,1 °C.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v86d75e40|ru;ru;62;Верны ли эти утверждения?;9. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vc138e107|ru;ru;63;Верны ли эти утверждения?;1. «Облако — это водяной пар».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0001957c|ru;ru;64;Верны ли эти утверждения?;Пар невидим. Облако — это мелкие капли и кристаллы льда. Проверьте себя: из чего состоит белый след за самолётом?;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vb21b1795|ru;ru;65;Верны ли эти утверждения?;2. «Облако не падает, потому что капли лёгкие».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v80589f66|ru;ru;66;Верны ли эти утверждения?;Капля в 800 раз плотнее воздуха и падает, но очень медленно, а восходящий воздух её удерживает. Когда капли укрупняются, идёт дождь. Проверьте себя: почему мелкая капля, вышедшая из-под облака, становится невидимой?;19;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v80589f66|ru;ru;66;Верны ли эти утверждения?;Капля в 800 раз плотнее воздуха и падает, но очень медленно, а восходящий воздух её удерживает. Когда капли укрупняются, идёт дождь. Проверьте себя: почему мелкая капля, опустившаяся ниже основания облака, становится невидимой?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v072968b2|ru;ru;67;Верны ли эти утверждения?;3. «Вершина горы ближе к Солнцу, поэтому там должно быть теплее».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vd8b53757|ru;ru;68;Верны ли эти утверждения?;3 км — ничто по сравнению с 150 млн км до Солнца. Воздух нагревается от земли, а поднимаясь, расширяется и остывает. Проверьте себя: почему летом в Чимгане прохладнее, чем в Ташкенте?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vd2220abc|ru;ru;69;Вокруг нас и в технике;10. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -249,104 +253,108 @@
 2-4|v86629f05|ru;ru;74;Вокруг нас и в технике;Радар посылает короткий радиосигнал и ждёт эхо. Сигнал идёт туда и обратно со скоростью света (3·10⁸ м/с), поэтому расстояние s = ct/2. Разность времён сигналов от верха и низа облака даёт его толщину. Например, разность 20 микросекунд означает толщину 3 км. Если капля движется, меняется и частота вернувшейся волны, по ней находят скорость падения.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v582767d1|ru;ru;75;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0cbabb76|ru;ru;76;Вокруг нас и в технике;География. Ферганская долина окружена горами. На какой склон выпадают осадки, когда влажный воздух переваливает через горы?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc804a436|ru;ru;77;Вокруг нас и в технике;Математика. Какой линией будет график h от t − tsh? Чему равен её наклон?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc804a436|ru;ru;77;Вокруг нас и в технике;Математика. Какой линией будет график h от t − tр? Чему равен её наклон?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v25297943|ru;ru;78;Вокруг нас и в технике;Вопрос об ответственности. Предупреждение о сильной буре дали с вероятностью 30%, и буря не пришла. Было ли предупреждение ошибкой?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v10601353|ru;ru;79;На настоящих фотографиях;11. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v91a02326|ru;ru;80;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vcc569d46|ru;ru;81;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v5dca71fa|ru;ru;82;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4016eeff|ru;ru;83;Проверьте себя;1. Как меняется атмосферное давление с высотой?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf21eb2e2|ru;ru;84;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vaf85de21|ru;ru;85;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6ac8d2b5|ru;ru;86;Проверьте себя;D) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v42eb698a|ru;ru;87;Проверьте себя;E) Сначала падает, потом растёт;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v155bc778|ru;ru;88;Проверьте себя;Верный ответ: D. Над нами становится меньше воздуха.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v29e76adc|ru;ru;89;Проверьте себя;2. Почему поднимающийся воздух остывает?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1a2b4da9|ru;ru;90;Проверьте себя;A) Расширяется и совершает работу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf174429f|ru;ru;91;Проверьте себя;B) Удаляется от Солнца;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1f2e8038|ru;ru;92;Проверьте себя;D) Касается облака;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v2960269d|ru;ru;93;Проверьте себя;E) Сжимается;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v98e5998d|ru;ru;94;Проверьте себя;Верный ответ: A. Его внутренняя энергия уменьшается.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v8a64bf9e|ru;ru;95;Проверьте себя;3. Из чего состоит облако?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v555047e6|ru;ru;96;Проверьте себя;A) Из водяного пара;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v64bddeb0|ru;ru;97;Проверьте себя;B) Из дыма;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf06c88c1|ru;ru;98;Проверьте себя;D) Из тёплого воздуха;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc07cf502|ru;ru;99;Проверьте себя;E) Из мелких капель и кристаллов льда;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vfddeee9a|ru;ru;100;Проверьте себя;Верный ответ: E. Сам пар невидим.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vb627ea58|ru;ru;101;Проверьте себя;4. У земли 18 °C, точка росы 14 °C. Чему равно h ≈ 125·(18 − 14)?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v66061122|ru;ru;102;Проверьте себя;A) 125 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd696ca57|ru;ru;103;Проверьте себя;B) 500 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve9f63c20|ru;ru;104;Проверьте себя;D) 2250 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va59c165a|ru;ru;105;Проверьте себя;E) 4000 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc83766cd|ru;ru;106;Проверьте себя;Верный ответ: B. 125 · 4 = 500.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v84985c18|ru;ru;107;Проверьте себя;5. Что такое ядро конденсации?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v93904159|ru;ru;108;Проверьте себя;A) Мелкая частица, на которой пар становится каплей;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v38749567|ru;ru;109;Проверьте себя;B) Ядро атома;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v04c2fd88|ru;ru;110;Проверьте себя;D) Центр облака;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v09a33d5b|ru;ru;111;Проверьте себя;E) Капля дождя;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7bd3f013|ru;ru;112;Проверьте себя;Верный ответ: A. Это частицы пыли, дыма и соли.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7573c1ec|ru;ru;113;Проверьте себя;6. В какую ночь росы больше?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v283f52c6|ru;ru;114;Проверьте себя;A) Ясную и тихую;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v742d9c57|ru;ru;115;Проверьте себя;B) Облачную и ветреную;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v481c2944|ru;ru;116;Проверьте себя;D) Дождливую;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v89a69a6c|ru;ru;117;Проверьте себя;E) Очень сухую;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v190e9a62|ru;ru;118;Проверьте себя;Верный ответ: A. Земля быстро теряет теплоту излучением.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v21195309|ru;ru;119;Проверьте себя;7. Когда образуется иней?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v5a968dca|ru;ru;120;Проверьте себя;A) Когда замерзает дождь;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vee0bb628|ru;ru;121;Проверьте себя;B) Когда поверхность холоднее 0 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd440cdc3|ru;ru;122;Проверьте себя;D) Когда тает снег;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v67785031|ru;ru;123;Проверьте себя;E) Когда воздух теплеет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vb8103a5e|ru;ru;124;Проверьте себя;Верный ответ: B. Пар сразу становится кристаллами льда.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vdcb0e429|ru;ru;125;Проверьте себя;8. Почему низ облака часто ровный?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v83b80f61|ru;ru;126;Проверьте себя;A) Его срезает ветер;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4f8528de|ru;ru;127;Проверьте себя;B) Воздух достигает точки росы на одной высоте;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v74f6ffef|ru;ru;128;Проверьте себя;D) Его отталкивает земля;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbd099589|ru;ru;129;Проверьте себя;E) Капли замерзают;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v3467058f|ru;ru;130;Проверьте себя;Верный ответ: B. Температура и влажность воздуха в одном месте почти одинаковы.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1cc52c51|ru;ru;131;Проверьте себя;9. Почему внутри облака воздух остывает медленнее?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbaaef823|ru;ru;132;Проверьте себя;A) Облако закрывает солнце;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v2c67e864|ru;ru;133;Проверьте себя;B) Там большое давление;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1aee9ad8|ru;ru;134;Проверьте себя;D) Выделяется теплота конденсации;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v173e11b6|ru;ru;135;Проверьте себя;E) Нет ветра;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4ac5e548|ru;ru;136;Проверьте себя;Верный ответ: D. Пар, становясь каплями, отдаёт энергию.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v9488d63c|ru;ru;137;Проверьте себя;10. Сколько паскалей в 1 гПа?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v498b3940|ru;ru;138;Проверьте себя;A) 10 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf40eb496|ru;ru;139;Проверьте себя;B) 1000 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vfbeb040f|ru;ru;140;Проверьте себя;D) 100 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve1338dff|ru;ru;141;Проверьте себя;E) 0,1 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v0b900791|ru;ru;142;Проверьте себя;Верный ответ: D. Гекто означает сто.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va2b3bfa6|ru;ru;143;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf26a7f2b|ru;ru;144;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va1c4e89e|ru;ru;145;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v354dc9af|ru;ru;146;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6802cb46|ru;ru;147;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbc142b42|ru;ru;148;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd52a77ee|ru;ru;149;Проект: школьная метеостанция;14. Проект: школьная метеостанция;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v33b35c94|ru;ru;150;Проект: школьная метеостанция;Задача. Две недели рассчитывайте основание облаков и сравнивайте с наблюдением.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd4a733c3|ru;ru;151;Проект: школьная метеостанция;Материалы: термометр, металлический стакан, лёд, дневник наблюдений;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v9197a77a|ru;ru;152;Проект: школьная метеостанция;Ограничения: измерение каждый день в 13:00, в тени;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vad1602c1|ru;ru;153;Проект: школьная метеостанция;Результат: таблица, график h и рисунки видов облаков;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v075c9c3b|ru;ru;154;Проект: школьная метеостанция;Испытание: точка росы, измеренная три раза каждый день;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc02c7ac8|ru;ru;155;Проект: школьная метеостанция;Улучшение: сравните с высотой облаков от аэропорта или метеослужбы и запишите причину различия;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1416d823|ru;ru;156;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6c6c27da|ru;ru;157;Карта знаний;Интерес. Радар, увидевший облако изнутри;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v52d0f769|ru;ru;158;Карта знаний;Устройство. Спутник EarthCARE;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd6da4a23|ru;ru;159;Карта знаний;Явление. Конденсация, охлаждение при расширении;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v89731d4b|ru;ru;160;Карта знаний;Тема. Давление, влажность, точка росы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7dfca306|ru;ru;161;Карта знаний;Опыт. Стакан со льдом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd99a1e80|ru;ru;162;Карта знаний;Профессия. Синоптик, пилот, агрометеоролог;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf75c0f15|ru;ru;163;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd973e6df|ru;ru;164;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v40dc6596|ru;ru;165;Итог;Упражнение 2.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd8d72f25|ru;ru;166;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va47a0627|ru;ru;167;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v748d9131|ru;ru;168;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va9541a2d|ru;ru;169;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v268ca932|ru;ru;170;Источники;ECMWF: радар EarthCARE в прогнозе, 25 июня 2026 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v496907db|ru;ru;171;Источники;Университет Британской Колумбии: формула основания облаков.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4d179273|ru;ru;172;Источники;NOAA: опыт «облако в бутылке».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve2e6d5c4|ru;ru;173;Источники;NASA JPL: облако в банке.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd39a143c|ru;ru;174;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc3ba5dd9|ru;ru;80;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v30e29288|ru;ru;81;На настоящих фотографиях;Основания кучевых облаков тёмные и почти плоские. Поднимающийся воздух везде достигает точки росы почти на одной высоте, и облако начинается оттуда. Например, если у земли воздух имеет температуру 24 °C, а точка росы 12 °C, то h ≈ 125 · (24 − 12) = 1500 м.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v072774e3|ru;ru;82;На настоящих фотографиях;Кадрировано, уменьшено.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfc697985|ru;ru;83;На настоящих фотографиях;Канатная дорога в Чимгане уходит в туман. Туман, как и облако, состоит из мелких капель воды. Тот, кто смотрит снизу, видит на склоне облако, а тот, кто внутри, — туман. Чему примерно равна относительная влажность в тумане?;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v072774e3|ru;ru;84;На настоящих фотографиях;Кадрировано, уменьшено.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vcc569d46|ru;ru;85;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v5dca71fa|ru;ru;86;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4016eeff|ru;ru;87;Проверьте себя;1. Как меняется атмосферное давление с высотой?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf21eb2e2|ru;ru;88;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vaf85de21|ru;ru;89;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6ac8d2b5|ru;ru;90;Проверьте себя;D) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v42eb698a|ru;ru;91;Проверьте себя;E) Сначала падает, потом растёт;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v155bc778|ru;ru;92;Проверьте себя;Верный ответ: D. Над нами становится меньше воздуха.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v29e76adc|ru;ru;93;Проверьте себя;2. Почему поднимающийся воздух остывает?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1a2b4da9|ru;ru;94;Проверьте себя;A) Расширяется и совершает работу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf174429f|ru;ru;95;Проверьте себя;B) Удаляется от Солнца;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1f2e8038|ru;ru;96;Проверьте себя;D) Касается облака;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v2960269d|ru;ru;97;Проверьте себя;E) Сжимается;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v98e5998d|ru;ru;98;Проверьте себя;Верный ответ: A. Его внутренняя энергия уменьшается.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v8a64bf9e|ru;ru;99;Проверьте себя;3. Из чего состоит облако?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v555047e6|ru;ru;100;Проверьте себя;A) Из водяного пара;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v64bddeb0|ru;ru;101;Проверьте себя;B) Из дыма;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf06c88c1|ru;ru;102;Проверьте себя;D) Из тёплого воздуха;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc07cf502|ru;ru;103;Проверьте себя;E) Из мелких капель и кристаллов льда;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfddeee9a|ru;ru;104;Проверьте себя;Верный ответ: E. Сам пар невидим.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vb627ea58|ru;ru;105;Проверьте себя;4. У земли 18 °C, точка росы 14 °C. Чему равно h ≈ 125·(18 − 14)?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v66061122|ru;ru;106;Проверьте себя;A) 125 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd696ca57|ru;ru;107;Проверьте себя;B) 500 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve9f63c20|ru;ru;108;Проверьте себя;D) 2250 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va59c165a|ru;ru;109;Проверьте себя;E) 4000 м;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc83766cd|ru;ru;110;Проверьте себя;Верный ответ: B. 125 · 4 = 500.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v84985c18|ru;ru;111;Проверьте себя;5. Что такое ядро конденсации?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v93904159|ru;ru;112;Проверьте себя;A) Мелкая частица, на которой пар становится каплей;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v38749567|ru;ru;113;Проверьте себя;B) Ядро атома;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v04c2fd88|ru;ru;114;Проверьте себя;D) Центр облака;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v09a33d5b|ru;ru;115;Проверьте себя;E) Капля дождя;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7bd3f013|ru;ru;116;Проверьте себя;Верный ответ: A. Это частицы пыли, дыма и соли.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7573c1ec|ru;ru;117;Проверьте себя;6. В какую ночь росы больше?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v283f52c6|ru;ru;118;Проверьте себя;A) Ясную и тихую;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v742d9c57|ru;ru;119;Проверьте себя;B) Облачную и ветреную;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v481c2944|ru;ru;120;Проверьте себя;D) Дождливую;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v89a69a6c|ru;ru;121;Проверьте себя;E) Очень сухую;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v190e9a62|ru;ru;122;Проверьте себя;Верный ответ: A. Земля быстро теряет теплоту излучением.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v21195309|ru;ru;123;Проверьте себя;7. Когда образуется иней?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v5a968dca|ru;ru;124;Проверьте себя;A) Когда замерзает дождь;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vee0bb628|ru;ru;125;Проверьте себя;B) Когда поверхность холоднее 0 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd440cdc3|ru;ru;126;Проверьте себя;D) Когда тает снег;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v67785031|ru;ru;127;Проверьте себя;E) Когда воздух теплеет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vb8103a5e|ru;ru;128;Проверьте себя;Верный ответ: B. Пар сразу становится кристаллами льда.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vdcb0e429|ru;ru;129;Проверьте себя;8. Почему низ облака часто ровный?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v83b80f61|ru;ru;130;Проверьте себя;A) Его срезает ветер;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4f8528de|ru;ru;131;Проверьте себя;B) Воздух достигает точки росы на одной высоте;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v74f6ffef|ru;ru;132;Проверьте себя;D) Его отталкивает земля;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbd099589|ru;ru;133;Проверьте себя;E) Капли замерзают;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v3467058f|ru;ru;134;Проверьте себя;Верный ответ: B. Температура и влажность воздуха в одном месте почти одинаковы.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1cc52c51|ru;ru;135;Проверьте себя;9. Почему внутри облака воздух остывает медленнее?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbaaef823|ru;ru;136;Проверьте себя;A) Облако закрывает солнце;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v2c67e864|ru;ru;137;Проверьте себя;B) Там большое давление;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1aee9ad8|ru;ru;138;Проверьте себя;D) Выделяется теплота конденсации;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v173e11b6|ru;ru;139;Проверьте себя;E) Нет ветра;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4ac5e548|ru;ru;140;Проверьте себя;Верный ответ: D. Пар, становясь каплями, отдаёт энергию.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v9488d63c|ru;ru;141;Проверьте себя;10. Сколько паскалей в 1 гПа?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v498b3940|ru;ru;142;Проверьте себя;A) 10 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf40eb496|ru;ru;143;Проверьте себя;B) 1000 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfbeb040f|ru;ru;144;Проверьте себя;D) 100 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve1338dff|ru;ru;145;Проверьте себя;E) 0,1 Па;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v0b900791|ru;ru;146;Проверьте себя;Верный ответ: D. Гекто означает сто.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va2b3bfa6|ru;ru;147;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf26a7f2b|ru;ru;148;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va1c4e89e|ru;ru;149;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v354dc9af|ru;ru;150;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6802cb46|ru;ru;151;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbc142b42|ru;ru;152;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd52a77ee|ru;ru;153;Проект: школьная метеостанция;14. Проект: школьная метеостанция;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v33b35c94|ru;ru;154;Проект: школьная метеостанция;Задача. Две недели рассчитывайте основание облаков и сравнивайте с наблюдением.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd4a733c3|ru;ru;155;Проект: школьная метеостанция;Материалы: термометр, металлический стакан, лёд, дневник наблюдений;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v9197a77a|ru;ru;156;Проект: школьная метеостанция;Ограничения: измерение каждый день в 13:00, в тени;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vad1602c1|ru;ru;157;Проект: школьная метеостанция;Результат: таблица, график h и рисунки видов облаков;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v075c9c3b|ru;ru;158;Проект: школьная метеостанция;Испытание: точка росы, измеренная три раза каждый день;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc02c7ac8|ru;ru;159;Проект: школьная метеостанция;Улучшение: сравните с высотой облаков от аэропорта или метеослужбы и запишите причину различия;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1416d823|ru;ru;160;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6c6c27da|ru;ru;161;Карта знаний;Интерес. Радар, увидевший облако изнутри;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v52d0f769|ru;ru;162;Карта знаний;Устройство. Спутник EarthCARE;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd6da4a23|ru;ru;163;Карта знаний;Явление. Конденсация, охлаждение при расширении;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v89731d4b|ru;ru;164;Карта знаний;Тема. Давление, влажность, точка росы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7dfca306|ru;ru;165;Карта знаний;Опыт. Стакан со льдом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd99a1e80|ru;ru;166;Карта знаний;Профессия. Синоптик, пилот, агрометеоролог;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf75c0f15|ru;ru;167;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd973e6df|ru;ru;168;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v40dc6596|ru;ru;169;Итог;Упражнение 2.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd8d72f25|ru;ru;170;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va47a0627|ru;ru;171;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v748d9131|ru;ru;172;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va9541a2d|ru;ru;173;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v268ca932|ru;ru;174;Источники;ECMWF: радар EarthCARE в прогнозе, 25 июня 2026 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v496907db|ru;ru;175;Источники;Университет Британской Колумбии: формула основания облаков.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4d179273|ru;ru;176;Источники;NOAA: опыт «облако в бутылке».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve2e6d5c4|ru;ru;177;Источники;NASA JPL: облако в банке.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd39a143c|ru;ru;178;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0e6173be|en;en;1;;2.4. Phenomena in the atmosphere: pressure, temperature, humidity and clouds;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vdbb0d9bb|en;en;2;;How high does a cloud begin? We will estimate it from the ground with a cup, ice and a thermometer.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v3a2b0968|en;en;3;A radar that sees inside clouds from space;1. A radar that sees inside clouds from space;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -361,7 +369,7 @@
 2-4|v112c874f|en;en;12;A radar that sees inside clouds from space;What you already know;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v99ad3cd3|en;en;13;A radar that sees inside clouds from space;1. How does relative humidity change when air cools?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vbfe8de73|en;en;14;A radar that sees inside clouds from space;It rises because the capacity falls. If you answered otherwise, go back to the model in topic 2.3.;9;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf4f5f6ef|en;en;15;A radar that sees inside clouds from space;2. Why does a bicycle pump warm up when squeezed quickly?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf4f5f6ef|en;en;15;A radar that sees inside clouds from space;2. Why does a bicycle pump warm up when you pump it quickly?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v6406c738|en;en;16;A radar that sees inside clouds from space;Work is done on the air and its internal energy rises. The reverse is true too: expanding air cools (topic 1.3).;10;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|va8193cf8|en;en;17;A radar that sees inside clouds from space;Name. EarthCARE cloud radar in the operational forecast;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v50e7ef65|en;en;18;A radar that sees inside clouds from space;Date. started on 10 June 2026, news 25 June 2026;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -397,17 +405,17 @@
 2-4|v07dab8ea|en;en;48;3D laboratory: dew point and cloud height;In a real laboratory. Add the ice with a spoon. The cup must not have sharp edges. Do not breathe on the cup: the vapour in your breath spoils the result. An action allowed in a virtual experiment is not necessarily safe in reality.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v201854c8|en;en;49;Why is the base of a cloud flat?;7. Why is the base of a cloud flat?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|va70c3f37|en;en;50;Why is the base of a cloud flat?;The temperature and humidity of the air in one place are almost the same. So all the rising air reaches its dew point at one height. The base of the cloud marks this height.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbe7c0021|en;en;51;Why is the base of a cloud flat?;In the laboratory the difference t − tsh was small on a damp day and the cloud came out low.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbe7c0021|en;en;51;Why is the base of a cloud flat?;In the laboratory the difference t − td was small on a damp day and the cloud came out low.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v7b3a468f|en;en;52;Why is the base of a cloud flat?;"A rising parcel of air: yellow means the vapour is invisible, blue means there are drops. The height is to scale; the cloud shape is illustrative.";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v9c837ef7|en;en;53;Estimating the cloud base;8. Estimating the cloud base;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v978b4409|en;en;54;Estimating the cloud base;h is approximately 125 (t minus t sh). h is the height of the cloud base (m), t the temperature near the ground, tsh the dew point (°C). The unit of 125 is m/°C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v978b4409|en;en;54;Estimating the cloud base;h is approximately 125 (t minus t d). h is the height of the cloud base (m), t the temperature near the ground, td the dew point (°C). The unit of 125 is m/°C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|veb569db7|en;en;55;Estimating the cloud base;Where does 125 come from? Rising air cools by 9.8 °C every 1000 m. The dew point also falls by about 1.8 °C every 1000 m. Over 1000 m they come 8 °C closer: 1000 / 8 = 125 m/°C.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v1af86323|en;en;56;Estimating the cloud base;Limits. The formula works for heaped clouds made by air rising from sun-warmed ground. It is not for layer clouds that cover the whole sky.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v437e98f1|en;en;57;Estimating the cloud base;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|va5394fbd|en;en;58;Estimating the cloud base;The air is at 26 °C and the metal cup fogged at 11.4 °C. What are the height of the cloud base and the temperature there?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vaa3ebc86|en;en;59;Estimating the cloud base;Height: h equals 125 times (26 minus 11,4) is approximately 1825 m.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v81a2004d|en;en;60;Estimating the cloud base;Temperature: 26 minus 9,8 times 1,825 is approximately 8,1 °C.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|veb942696|en;en;61;Estimating the cloud base;Check: this temperature is below the dew point at the ground (11.4 °C). That is right: the pressure is lower up there and the dew point has also fallen by 1.8 · 1.8 ≈ 3.3 °C, 11.4 − 3.3 = 8.1 °C.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vaa3ebc86|en;en;59;Estimating the cloud base;Height: h equals 125 times (26 minus 11.4) is approximately 1825 m.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v81a2004d|en;en;60;Estimating the cloud base;Temperature: 26 minus 9.8 times 1.825 is approximately 8.1 °C.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|veb942696|en;en;61;Estimating the cloud base;Check: this temperature is below the dew point at the ground (11.4 °C). That is right: the pressure is lower up there and the dew point has also fallen by 1.8 · 1.825 ≈ 3.3 °C, 11.4 − 3.3 = 8.1 °C.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v86d75e40|en;en;62;Are these ideas right?;9. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|vc138e107|en;en;63;Are these ideas right?;1. “A cloud is water vapour”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0001957c|en;en;64;Are these ideas right?;Vapour is invisible. A cloud is tiny drops and ice crystals. Check yourself: what is the white trail behind an aeroplane made of?;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -423,101 +431,105 @@
 2-4|v86629f05|en;en;74;Around us and in technology;A radar sends a short radio signal and waits for the echo. The signal travels there and back at the speed of light (3·10⁸ m/s), so the distance is s = ct/2. The time difference between the echoes from the top and the base gives the thickness of the cloud. For example, 20 microseconds means a thickness of 3 km. If a drop is moving, the frequency of the returned wave changes too, and this gives its falling speed.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v582767d1|en;en;75;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v0cbabb76|en;en;76;Around us and in technology;Geography. The Fergana Valley is surrounded by mountains. On which slope does rain fall when damp air crosses them?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc804a436|en;en;77;Around us and in technology;Mathematics. What line is the graph of h against t − tsh? What is its slope?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc804a436|en;en;77;Around us and in technology;Mathematics. What line is the graph of h against t − td? What is its slope?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v25297943|en;en;78;Around us and in technology;A question of responsibility. A severe storm warning was given with a 30% chance and no storm came. Was the warning wrong?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-4|v10601353|en;en;79;In real photographs;11. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v91a02326|en;en;80;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vcc569d46|en;en;81;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v5dca71fa|en;en;82;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4016eeff|en;en;83;Check yourself;1. How does atmospheric pressure change with height?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf21eb2e2|en;en;84;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vaf85de21|en;en;85;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6ac8d2b5|en;en;86;Check yourself;D) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v42eb698a|en;en;87;Check yourself;E) It falls and then rises;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v155bc778|en;en;88;Check yourself;Correct answer: D. There is less air above us.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v29e76adc|en;en;89;Check yourself;2. Why does rising air cool?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1a2b4da9|en;en;90;Check yourself;A) It expands and does work;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf174429f|en;en;91;Check yourself;B) It moves away from the Sun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1f2e8038|en;en;92;Check yourself;D) It touches a cloud;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v2960269d|en;en;93;Check yourself;E) It is compressed;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v98e5998d|en;en;94;Check yourself;Correct answer: A. Its internal energy decreases.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v8a64bf9e|en;en;95;Check yourself;3. What is a cloud made of?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v555047e6|en;en;96;Check yourself;A) Water vapour;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v64bddeb0|en;en;97;Check yourself;B) Smoke;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf06c88c1|en;en;98;Check yourself;D) Warm air;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc07cf502|en;en;99;Check yourself;E) Tiny drops and ice crystals;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vfddeee9a|en;en;100;Check yourself;Correct answer: E. Vapour itself is invisible.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vb627ea58|en;en;101;Check yourself;4. Near the ground it is 18 °C, the dew point is 14 °C. What is h ≈ 125·(18 − 14)?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v66061122|en;en;102;Check yourself;A) 125 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd696ca57|en;en;103;Check yourself;B) 500 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve9f63c20|en;en;104;Check yourself;D) 2250 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va59c165a|en;en;105;Check yourself;E) 4000 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc83766cd|en;en;106;Check yourself;Correct answer: B. 125 · 4 = 500.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v84985c18|en;en;107;Check yourself;5. What is a condensation nucleus?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v93904159|en;en;108;Check yourself;A) A tiny particle on which vapour turns into a drop;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v38749567|en;en;109;Check yourself;B) The nucleus of an atom;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v04c2fd88|en;en;110;Check yourself;D) The centre of a cloud;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v09a33d5b|en;en;111;Check yourself;E) A raindrop;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7bd3f013|en;en;112;Check yourself;Correct answer: A. Dust, smoke and salt particles do this.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7573c1ec|en;en;113;Check yourself;6. On which night does more dew form?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v283f52c6|en;en;114;Check yourself;A) Clear and calm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v742d9c57|en;en;115;Check yourself;B) Cloudy and windy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v481c2944|en;en;116;Check yourself;D) Rainy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v89a69a6c|en;en;117;Check yourself;E) Very dry;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v190e9a62|en;en;118;Check yourself;Correct answer: A. The ground quickly loses heat by radiation.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v21195309|en;en;119;Check yourself;7. When does frost form?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v5a968dca|en;en;120;Check yourself;A) When rain freezes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vee0bb628|en;en;121;Check yourself;B) When the surface is colder than 0 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd440cdc3|en;en;122;Check yourself;D) When snow melts;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v67785031|en;en;123;Check yourself;E) When the air warms;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vb8103a5e|en;en;124;Check yourself;Correct answer: B. Vapour turns straight into ice crystals.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vdcb0e429|en;en;125;Check yourself;8. Why is the base of a cloud often flat?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v83b80f61|en;en;126;Check yourself;A) The wind cuts it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4f8528de|en;en;127;Check yourself;B) The air reaches its dew point at one height;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v74f6ffef|en;en;128;Check yourself;D) The ground pushes it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbd099589|en;en;129;Check yourself;E) The drops freeze;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v3467058f|en;en;130;Check yourself;Correct answer: B. Air in one place has almost the same temperature and humidity.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1cc52c51|en;en;131;Check yourself;9. Why does air cool more slowly inside a cloud?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbaaef823|en;en;132;Check yourself;A) The cloud blocks the sun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v2c67e864|en;en;133;Check yourself;B) The pressure is high there;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1aee9ad8|en;en;134;Check yourself;D) Heat of condensation is released;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v173e11b6|en;en;135;Check yourself;E) There is no wind;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4ac5e548|en;en;136;Check yourself;Correct answer: D. Vapour gives out energy as it turns to drops.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v9488d63c|en;en;137;Check yourself;10. How many pascals are in 1 hPa?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v498b3940|en;en;138;Check yourself;A) 10 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf40eb496|en;en;139;Check yourself;B) 1000 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vfbeb040f|en;en;140;Check yourself;D) 100 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve1338dff|en;en;141;Check yourself;E) 0.1 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v0b900791|en;en;142;Check yourself;Correct answer: D. Hecto means one hundred.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va2b3bfa6|en;en;143;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf26a7f2b|en;en;144;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va1c4e89e|en;en;145;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v354dc9af|en;en;146;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6802cb46|en;en;147;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vbc142b42|en;en;148;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd52a77ee|en;en;149;Project: school weather station;14. Project: school weather station;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v33b35c94|en;en;150;Project: school weather station;Task. For two weeks calculate the cloud base and compare it with what you see.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd4a733c3|en;en;151;Project: school weather station;Materials: thermometer, metal cup, ice, observation notebook;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v9197a77a|en;en;152;Project: school weather station;Limits: measure every day at 13:00 in the shade;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vad1602c1|en;en;153;Project: school weather station;Product: a table, a graph of h and drawings of cloud types;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v075c9c3b|en;en;154;Project: school weather station;Testing: the dew point measured three times each day;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vc02c7ac8|en;en;155;Project: school weather station;Improvement: compare with the cloud height given by an airport or weather service and write down the reason for any difference;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v1416d823|en;en;156;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v6c6c27da|en;en;157;Knowledge map;Interest. A radar that saw inside a cloud;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v52d0f769|en;en;158;Knowledge map;Device. EarthCARE satellite;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd6da4a23|en;en;159;Knowledge map;Phenomenon. Condensation, cooling by expansion;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v89731d4b|en;en;160;Knowledge map;Topic. Pressure, humidity, dew point;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v7dfca306|en;en;161;Knowledge map;Experiment. Cup with ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd99a1e80|en;en;162;Knowledge map;Career. Weather forecaster, pilot, agricultural meteorologist;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vf75c0f15|en;en;163;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd973e6df|en;en;164;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v40dc6596|en;en;165;Wrap-up;Exercise 2.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd8d72f25|en;en;166;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va47a0627|en;en;167;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v748d9131|en;en;168;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|va9541a2d|en;en;169;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v268ca932|en;en;170;Sources;ECMWF: EarthCARE radar in forecasts, 25 June 2026.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v496907db|en;en;171;Sources;University of British Columbia: cloud base formula.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|v4d179273|en;en;172;Sources;NOAA: cloud in a bottle experiment.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|ve2e6d5c4|en;en;173;Sources;NASA JPL: cloud in a jar.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-4|vd39a143c|en;en;174;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc3ba5dd9|en;en;80;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v30e29288|en;en;81;In real photographs;The bases of these heaped (cumulus) clouds are dark and almost flat. Rising air reaches its dew point at nearly the same height everywhere, and that is where the cloud starts. For example, if the air near the ground is at 24 °C and its dew point is 12 °C, then h ≈ 125 · (24 − 12) = 1500 m.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v072774e3|en;en;82;In real photographs;Cropped and reduced.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfc697985|en;en;83;In real photographs;The chairlift at Chimgan disappears into fog. Fog, like a cloud, is made of tiny drops of water. Someone looking up from below sees a cloud on the slope, while someone inside it sees fog. Roughly what percentage is the relative humidity inside fog?;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v072774e3|en;en;84;In real photographs;Cropped and reduced.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vcc569d46|en;en;85;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v5dca71fa|en;en;86;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4016eeff|en;en;87;Check yourself;1. How does atmospheric pressure change with height?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf21eb2e2|en;en;88;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vaf85de21|en;en;89;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6ac8d2b5|en;en;90;Check yourself;D) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v42eb698a|en;en;91;Check yourself;E) It falls and then rises;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v155bc778|en;en;92;Check yourself;Correct answer: D. There is less air above us.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v29e76adc|en;en;93;Check yourself;2. Why does rising air cool?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1a2b4da9|en;en;94;Check yourself;A) It expands and does work;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf174429f|en;en;95;Check yourself;B) It moves away from the Sun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1f2e8038|en;en;96;Check yourself;D) It touches a cloud;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v2960269d|en;en;97;Check yourself;E) It is compressed;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v98e5998d|en;en;98;Check yourself;Correct answer: A. Its internal energy decreases.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v8a64bf9e|en;en;99;Check yourself;3. What is a cloud made of?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v555047e6|en;en;100;Check yourself;A) Water vapour;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v64bddeb0|en;en;101;Check yourself;B) Smoke;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf06c88c1|en;en;102;Check yourself;D) Warm air;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc07cf502|en;en;103;Check yourself;E) Tiny drops and ice crystals;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfddeee9a|en;en;104;Check yourself;Correct answer: E. Vapour itself is invisible.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vb627ea58|en;en;105;Check yourself;4. Near the ground it is 18 °C, the dew point is 14 °C. What is h ≈ 125·(18 − 14)?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v66061122|en;en;106;Check yourself;A) 125 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd696ca57|en;en;107;Check yourself;B) 500 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve9f63c20|en;en;108;Check yourself;D) 2250 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va59c165a|en;en;109;Check yourself;E) 4000 m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc83766cd|en;en;110;Check yourself;Correct answer: B. 125 · 4 = 500.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v84985c18|en;en;111;Check yourself;5. What is a condensation nucleus?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v93904159|en;en;112;Check yourself;A) A tiny particle on which vapour turns into a drop;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v38749567|en;en;113;Check yourself;B) The nucleus of an atom;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v04c2fd88|en;en;114;Check yourself;D) The centre of a cloud;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v09a33d5b|en;en;115;Check yourself;E) A raindrop;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7bd3f013|en;en;116;Check yourself;Correct answer: A. Dust, smoke and salt particles do this.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7573c1ec|en;en;117;Check yourself;6. On which night does more dew form?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v283f52c6|en;en;118;Check yourself;A) Clear and calm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v742d9c57|en;en;119;Check yourself;B) Cloudy and windy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v481c2944|en;en;120;Check yourself;D) Rainy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v89a69a6c|en;en;121;Check yourself;E) Very dry;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v190e9a62|en;en;122;Check yourself;Correct answer: A. The ground quickly loses heat by radiation.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v21195309|en;en;123;Check yourself;7. When does frost form?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v5a968dca|en;en;124;Check yourself;A) When rain freezes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vee0bb628|en;en;125;Check yourself;B) When the surface is colder than 0 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd440cdc3|en;en;126;Check yourself;D) When snow melts;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v67785031|en;en;127;Check yourself;E) When the air warms;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vb8103a5e|en;en;128;Check yourself;Correct answer: B. Vapour turns straight into ice crystals.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vdcb0e429|en;en;129;Check yourself;8. Why is the base of a cloud often flat?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v83b80f61|en;en;130;Check yourself;A) The wind cuts it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4f8528de|en;en;131;Check yourself;B) The air reaches its dew point at one height;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v74f6ffef|en;en;132;Check yourself;D) The ground pushes it;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbd099589|en;en;133;Check yourself;E) The drops freeze;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v3467058f|en;en;134;Check yourself;Correct answer: B. Air in one place has almost the same temperature and humidity.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1cc52c51|en;en;135;Check yourself;9. Why does air cool more slowly inside a cloud?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbaaef823|en;en;136;Check yourself;A) The cloud blocks the sun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v2c67e864|en;en;137;Check yourself;B) The pressure is high there;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1aee9ad8|en;en;138;Check yourself;D) Heat of condensation is released;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v173e11b6|en;en;139;Check yourself;E) There is no wind;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4ac5e548|en;en;140;Check yourself;Correct answer: D. Vapour gives out energy as it turns to drops.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v9488d63c|en;en;141;Check yourself;10. How many pascals are in 1 hPa?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v498b3940|en;en;142;Check yourself;A) 10 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf40eb496|en;en;143;Check yourself;B) 1000 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vfbeb040f|en;en;144;Check yourself;D) 100 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve1338dff|en;en;145;Check yourself;E) 0.1 Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v0b900791|en;en;146;Check yourself;Correct answer: D. Hecto means one hundred.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va2b3bfa6|en;en;147;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf26a7f2b|en;en;148;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va1c4e89e|en;en;149;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v354dc9af|en;en;150;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6802cb46|en;en;151;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vbc142b42|en;en;152;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd52a77ee|en;en;153;Project: school weather station;14. Project: school weather station;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v33b35c94|en;en;154;Project: school weather station;Task. For two weeks calculate the cloud base and compare it with what you see.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd4a733c3|en;en;155;Project: school weather station;Materials: thermometer, metal cup, ice, observation notebook;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v9197a77a|en;en;156;Project: school weather station;Limits: measure every day at 13:00 in the shade;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vad1602c1|en;en;157;Project: school weather station;Product: a table, a graph of h and drawings of cloud types;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v075c9c3b|en;en;158;Project: school weather station;Testing: the dew point measured three times each day;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vc02c7ac8|en;en;159;Project: school weather station;Improvement: compare with the cloud height given by an airport or weather service and write down the reason for any difference;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v1416d823|en;en;160;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v6c6c27da|en;en;161;Knowledge map;Interest. A radar that saw inside a cloud;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v52d0f769|en;en;162;Knowledge map;Device. EarthCARE satellite;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd6da4a23|en;en;163;Knowledge map;Phenomenon. Condensation, cooling by expansion;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v89731d4b|en;en;164;Knowledge map;Topic. Pressure, humidity, dew point;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v7dfca306|en;en;165;Knowledge map;Experiment. Cup with ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd99a1e80|en;en;166;Knowledge map;Career. Weather forecaster, pilot, agricultural meteorologist;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vf75c0f15|en;en;167;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd973e6df|en;en;168;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v40dc6596|en;en;169;Wrap-up;Exercise 2.4;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd8d72f25|en;en;170;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va47a0627|en;en;171;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v748d9131|en;en;172;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|va9541a2d|en;en;173;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v268ca932|en;en;174;Sources;ECMWF: EarthCARE radar in forecasts, 25 June 2026.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v496907db|en;en;175;Sources;University of British Columbia: cloud base formula.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|v4d179273|en;en;176;Sources;NOAA: cloud in a bottle experiment.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|ve2e6d5c4|en;en;177;Sources;NASA JPL: cloud in a jar.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-4|vd39a143c|en;en;178;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

@@ -34,7 +34,7 @@
 4-11|vd2a9f703|uz;uz;33;Uch qoida;Qarshiliklar qo‘shiladi: R teng R 1 plyus R 2 .;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9c947651|uz;uz;34;Uch qoida;Tok bir xil bo‘lgani uchun qarshiligi katta qism ko‘proq kuchlanish oladi: U 1 bo‘lingan U 2 teng R 1 bo‘lingan R 2 .;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|vdc0e57e5|uz;uz;35;Bitta uzilish hammasini to‘xtatadi;4. Bitta uzilish hammasini to‘xtatadi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf06527b7|uz;uz;36;Bitta uzilish hammasini to‘xtatadi;Bitta lampochka tolasi uzilsa, yo‘l ochiladi va hammasi o‘chadi. Shu xossa ba’zan zarar, ba’zan foyda: kalit va saqlagich aynan shuning uchun ketma-ket qo‘yiladi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf06527b7|uz;uz;36;Bitta uzilish hammasini to‘xtatadi;Bitta lampochka tolasi uzilsa, yagona yo‘l uziladi va hammasi o‘chadi. Shu xossa ba’zan zarar, ba’zan foyda: kalit va saqlagich aynan shuning uchun ketma-ket qo‘yiladi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|vb72cf743|uz;uz;37;Bitta uzilish hammasini to‘xtatadi;Uzilgan joyni topish. Tok nol, demak, butun lampochkalarda kuchlanish ham nol. Manbaning hamma kuchlanishi uzilgan joyning ikki tomonida qoladi. Batareyali zanjirda voltmetr aynan o‘sha lampochkada to‘liq kuchlanishni ko‘rsatadi.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v0653642f|uz;uz;38;3D laboratoriya: ketma-ket ulangan lampochkalar;5. 3D laboratoriya: ketma-ket ulangan lampochkalar;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v1ffba1cd|uz;uz;39;3D laboratoriya: ketma-ket ulangan lampochkalar;Ikki lampochkani bitta yo‘lga ulaymiz va uchta asbobdan foydalanamiz. Keyin ikkinchisini «kuygani» bilan almashtiramiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -71,102 +71,106 @@
 4-11|v8cfd6dc4|uz;uz;70;Atrofimizda va texnologiyada;Informatika. Ketma-ket ikki kalit qaysi mantiqiy amalga mos: VA yoki YOKI?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|ve804ae8f|uz;uz;71;Atrofimizda va texnologiyada;Mas’uliyat savoli. Arzon archa chirog‘ida saqlagich yo‘q. Uni bolalar xonasiga osishdan oldin nimalarni tekshirasiz?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9b7f7e45|uz;uz;72;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v91a02326|uz;uz;73;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5c6aa23e|uz;uz;74;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5dca71fa|uz;uz;75;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6a31b30|uz;uz;76;O‘zingizni tekshiring;1. Ketma-ket ulashda nima hamma joyda bir xil?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6864b9f9|uz;uz;77;O‘zingizni tekshiring;A) Tok kuchi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7476e557|uz;uz;78;O‘zingizni tekshiring;B) Kuchlanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vab93eb40|uz;uz;79;O‘zingizni tekshiring;D) Qarshilik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vebb86146|uz;uz;80;O‘zingizni tekshiring;E) Energiya;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd0769a26|uz;uz;81;O‘zingizni tekshiring;To‘g‘ri javob: A. Yo‘l bitta.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v20ccfcff|uz;uz;82;O‘zingizni tekshiring;2. 7 Ω, 8 Ω va 10 Ω ketma-ket. Umumiy qarshilik?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4142591f|uz;uz;83;O‘zingizni tekshiring;A) 25 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6841103|uz;uz;84;O‘zingizni tekshiring;B) 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6eaebdfc|uz;uz;85;O‘zingizni tekshiring;D) 8,3 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6c783e1a|uz;uz;86;O‘zingizni tekshiring;E) 560 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5dcd48a3|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: A. 7 + 8 + 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3ae728f4|uz;uz;88;O‘zingizni tekshiring;3. Bitta lampochka kuysa, ketma-ket qatorda nima bo‘ladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf49e0651|uz;uz;89;O‘zingizni tekshiring;A) Faqat o‘shasi o‘chadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v089911a1|uz;uz;90;O‘zingizni tekshiring;B) Hammasi o‘chadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1b9fbedc|uz;uz;91;O‘zingizni tekshiring;D) Qolganlari yorug‘roq yonadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v041fd7a3|uz;uz;92;O‘zingizni tekshiring;E) Hech narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v83d722fd|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: B. Zanjir uziladi.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v0c6e2eec|uz;uz;94;O‘zingizni tekshiring;4. 10 V li manbaga ikkita bir xil rezistor ketma-ket. Har birida?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1e521389|uz;uz;95;O‘zingizni tekshiring;A) 10 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vb1f8d959|uz;uz;96;O‘zingizni tekshiring;B) 5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7b957371|uz;uz;97;O‘zingizni tekshiring;D) 20 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf25cc094|uz;uz;98;O‘zingizni tekshiring;E) 0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v49ab4cab|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: B. Kuchlanish teng bo‘linadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v68ee756c|uz;uz;100;O‘zingizni tekshiring;5. Zanjirga ketma-ket rezistor qo‘shilsa, tok qanday o‘zgaradi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf21eb2e2|uz;uz;101;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vaf85de21|uz;uz;102;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6ac8d2b5|uz;uz;103;O‘zingizni tekshiring;D) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3203fbd7|uz;uz;104;O‘zingizni tekshiring;E) Teskari oqadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v82cd6f7a|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: D. Umumiy qarshilik ortadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v07d840bd|uz;uz;106;O‘zingizni tekshiring;6. R₁ = 4 Ω da 2 V. Ketma-ket R₂ = 12 Ω da qancha?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vde1c0181|uz;uz;107;O‘zingizni tekshiring;A) 2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9f52e397|uz;uz;108;O‘zingizni tekshiring;B) 0,7 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va6bbd34c|uz;uz;109;O‘zingizni tekshiring;D) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vdad5ebe9|uz;uz;110;O‘zingizni tekshiring;E) 12 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v08b0fe51|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: D. Qarshilik 3 marta katta.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v99b71e0b|uz;uz;112;O‘zingizni tekshiring;7. Ampermetr zanjirga qanday ulanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8651bc61|uz;uz;113;O‘zingizni tekshiring;A) Manbaga parallel;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6fe5b48|uz;uz;114;O‘zingizni tekshiring;B) Simsiz;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8565c8f7|uz;uz;115;O‘zingizni tekshiring;D) Farqi yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5fdc9438|uz;uz;116;O‘zingizni tekshiring;E) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd67e235c|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: E. O‘lchanadigan tok u orqali o‘tishi kerak.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v90cbdecc|uz;uz;118;O‘zingizni tekshiring;8. Uzilgan joyda voltmetr nimani ko‘rsatadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9e08b7e9|uz;uz;119;O‘zingizni tekshiring;A) Nolni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc796aeda|uz;uz;120;O‘zingizni tekshiring;B) Yarmini;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1792afc0|uz;uz;121;O‘zingizni tekshiring;D) Manfiy tokni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v34fdd447|uz;uz;122;O‘zingizni tekshiring;E) Manbaning to‘liq kuchlanishini;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4ab7107f|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: E. Qolgan qismlarda tok yo‘q, U = 0.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd113377f|uz;uz;124;O‘zingizni tekshiring;9. Uchta 1,5 V li batareya ketma-ket. Kuchlanish?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3f3d5763|uz;uz;125;O‘zingizni tekshiring;A) 1,5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vebddb073|uz;uz;126;O‘zingizni tekshiring;B) 0,5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vbd4886c9|uz;uz;127;O‘zingizni tekshiring;D) 4,5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf19fc950|uz;uz;128;O‘zingizni tekshiring;E) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vafbede26|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: D. Kuchlanishlar qo‘shiladi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v246ea360|uz;uz;130;O‘zingizni tekshiring;10. Uydagi chiroqlar nega ketma-ket ulanmaydi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3760bb62|uz;uz;131;O‘zingizni tekshiring;A) Biri o‘chsa, hammasi o‘chadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v29ad54d0|uz;uz;132;O‘zingizni tekshiring;B) Sim yetmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v2a3a47a9|uz;uz;133;O‘zingizni tekshiring;D) Tok juda katta bo‘ladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7a4c36eb|uz;uz;134;O‘zingizni tekshiring;E) Taqiqlangan rang bo‘ladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v0c809630|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: A. Har biriga to‘liq kuchlanish ham yetmaydi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v714a2408|uz;uz;136;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf26a7f2b|uz;uz;137;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va1c4e89e|uz;uz;138;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v354dc9af|uz;uz;139;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6802cb46|uz;uz;140;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vbc142b42|uz;uz;141;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8dcad23a|uz;uz;142;Loyiha: uch LED li indikator;13. Loyiha: uch LED li indikator;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va653fd30|uz;uz;143;Loyiha: uch LED li indikator;Vazifa. Batareya bilan ishlaydigan, uch LED ketma-ket yonadigan bezak yoki belgi yasang.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v645a5696|uz;uz;144;Loyiha: uch LED li indikator;Material: 9 V batareya, 3 ta qizil LED (2 V), rezistorlar to‘plami, simlar;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd63d9e31|uz;uz;145;Loyiha: uch LED li indikator;Cheklov: 9 V dan oshmaydi, tok 15 mA dan oshmaydi, rezistor hisoblanmasdan ulanmaydi;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd31b54ec|uz;uz;146;Loyiha: uch LED li indikator;Mahsulot: ishlaydigan belgi va hisob varag‘i;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4f572a5a|uz;uz;147;Loyiha: uch LED li indikator;Sinash: har LED dagi kuchlanishni va tokni o‘lchab, hisob bilan solishtiring;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v22d37872|uz;uz;148;Loyiha: uch LED li indikator;Takomillashtirish: bitta LED uzilsa, qaysi biri ekanini ko‘rsatadigan tekshirish usulini qo‘shing;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v00072456|uz;uz;149;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v11f86fef|uz;uz;150;Bilimlar xaritasi;Qiziqish. Nano LED;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v18054674|uz;uz;151;Bilimlar xaritasi;Qurilma. Archa chirog‘i;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7b9d4a94|uz;uz;152;Bilimlar xaritasi;Hodisa. Bitta yo‘ldagi tok;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9e4a1db5|uz;uz;153;Bilimlar xaritasi;Mavzu. R = R₁ + R₂;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v08b8101b|uz;uz;154;Bilimlar xaritasi;Tajriba. Uch asbobli zanjir;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vac972808|uz;uz;155;Bilimlar xaritasi;Kasb. Yorug‘lik muhandisi, elektrik;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vfbd86031|uz;uz;156;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd973e6df|uz;uz;157;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v48445538|uz;uz;158;Yakun;4.11-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd8d72f25|uz;uz;159;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v961d7d46|uz;uz;160;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v70756044|uz;uz;161;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va47a0627|uz;uz;162;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v748d9131|uz;uz;163;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v182c8573|uz;uz;164;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5ff6673f|uz;uz;165;Manbalar;Chjeszyan universiteti: mikro va nano perovskit LED, 2025-yil 20-mart.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va8614d3b|uz;uz;166;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va3d34a2b|uz;uz;167;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd39a143c|uz;uz;168;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc3ba5dd9|uz;uz;73;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v76ffc6dc|uz;uz;74;Haqiqiy suratlarda;Nyu-York metrosidagi ish chiroqlari: beshta oddiy 120 V li lampochka ketma-ket ulangan. Bir xil lampochkalarga kuchlanish teng bo‘linadi, shuning uchun bu qatorni 5 · 120 = 600 V li metro liniyasiga ulash mumkin. Bitta lampochkaning tolasi uzilsa, qolgan to‘rttasiga nima bo‘ladi?;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7f93d3bf|uz;uz;75;Haqiqiy suratlarda;O‘zgartirishlar: kesildi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5f377b45|uz;uz;76;Haqiqiy suratlarda;Yonib turgan LED lampaning ichi: har bir tayoqchada o‘nlab mayda LED nuqta bo‘lib ko‘rinadi. Ular odatda ketma-ket ulanadi, shunda kuchlanishlar qo‘shiladi. Masalan, har biriga 3 V dan kerak bo‘lsa, 30 ta LED ga 30 · 3 = 90 V kerak. Bitta 1,5 V li batareya bunday qatorni yoqa oladimi?;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v39304d00|uz;uz;77;Haqiqiy suratlarda;O‘zgartirishlar: kesildi, kichraytirildi.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5c6aa23e|uz;uz;78;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5dca71fa|uz;uz;79;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6a31b30|uz;uz;80;O‘zingizni tekshiring;1. Ketma-ket ulashda nima hamma joyda bir xil?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6864b9f9|uz;uz;81;O‘zingizni tekshiring;A) Tok kuchi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7476e557|uz;uz;82;O‘zingizni tekshiring;B) Kuchlanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vab93eb40|uz;uz;83;O‘zingizni tekshiring;D) Qarshilik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vebb86146|uz;uz;84;O‘zingizni tekshiring;E) Energiya;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd0769a26|uz;uz;85;O‘zingizni tekshiring;To‘g‘ri javob: A. Yo‘l bitta.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v20ccfcff|uz;uz;86;O‘zingizni tekshiring;2. 7 Ω, 8 Ω va 10 Ω ketma-ket. Umumiy qarshilik?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4142591f|uz;uz;87;O‘zingizni tekshiring;A) 25 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6841103|uz;uz;88;O‘zingizni tekshiring;B) 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6eaebdfc|uz;uz;89;O‘zingizni tekshiring;D) 8,3 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6c783e1a|uz;uz;90;O‘zingizni tekshiring;E) 560 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5dcd48a3|uz;uz;91;O‘zingizni tekshiring;To‘g‘ri javob: A. 7 + 8 + 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3ae728f4|uz;uz;92;O‘zingizni tekshiring;3. Bitta lampochka kuysa, ketma-ket qatorda nima bo‘ladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf49e0651|uz;uz;93;O‘zingizni tekshiring;A) Faqat o‘shasi o‘chadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v089911a1|uz;uz;94;O‘zingizni tekshiring;B) Hammasi o‘chadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1b9fbedc|uz;uz;95;O‘zingizni tekshiring;D) Qolganlari yorug‘roq yonadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v041fd7a3|uz;uz;96;O‘zingizni tekshiring;E) Hech narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v83d722fd|uz;uz;97;O‘zingizni tekshiring;To‘g‘ri javob: B. Zanjir uziladi.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v0c6e2eec|uz;uz;98;O‘zingizni tekshiring;4. 10 V li manbaga ikkita bir xil rezistor ketma-ket. Har birida?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1e521389|uz;uz;99;O‘zingizni tekshiring;A) 10 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vb1f8d959|uz;uz;100;O‘zingizni tekshiring;B) 5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7b957371|uz;uz;101;O‘zingizni tekshiring;D) 20 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf25cc094|uz;uz;102;O‘zingizni tekshiring;E) 0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v49ab4cab|uz;uz;103;O‘zingizni tekshiring;To‘g‘ri javob: B. Kuchlanish teng bo‘linadi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v68ee756c|uz;uz;104;O‘zingizni tekshiring;5. Zanjirga ketma-ket rezistor qo‘shilsa, tok qanday o‘zgaradi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf21eb2e2|uz;uz;105;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vaf85de21|uz;uz;106;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6ac8d2b5|uz;uz;107;O‘zingizni tekshiring;D) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3203fbd7|uz;uz;108;O‘zingizni tekshiring;E) Teskari oqadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v82cd6f7a|uz;uz;109;O‘zingizni tekshiring;To‘g‘ri javob: D. Umumiy qarshilik ortadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v07d840bd|uz;uz;110;O‘zingizni tekshiring;6. R₁ = 4 Ω da 2 V. Ketma-ket R₂ = 12 Ω da qancha?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vde1c0181|uz;uz;111;O‘zingizni tekshiring;A) 2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9f52e397|uz;uz;112;O‘zingizni tekshiring;B) 0,7 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va6bbd34c|uz;uz;113;O‘zingizni tekshiring;D) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vdad5ebe9|uz;uz;114;O‘zingizni tekshiring;E) 12 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v08b0fe51|uz;uz;115;O‘zingizni tekshiring;To‘g‘ri javob: D. Qarshilik 3 marta katta.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v99b71e0b|uz;uz;116;O‘zingizni tekshiring;7. Ampermetr zanjirga qanday ulanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8651bc61|uz;uz;117;O‘zingizni tekshiring;A) Manbaga parallel;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6fe5b48|uz;uz;118;O‘zingizni tekshiring;B) Simsiz;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8565c8f7|uz;uz;119;O‘zingizni tekshiring;D) Farqi yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5fdc9438|uz;uz;120;O‘zingizni tekshiring;E) Ketma-ket;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd67e235c|uz;uz;121;O‘zingizni tekshiring;To‘g‘ri javob: E. O‘lchanadigan tok u orqali o‘tishi kerak.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v90cbdecc|uz;uz;122;O‘zingizni tekshiring;8. Uzilgan joyda voltmetr nimani ko‘rsatadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9e08b7e9|uz;uz;123;O‘zingizni tekshiring;A) Nolni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc796aeda|uz;uz;124;O‘zingizni tekshiring;B) Yarmini;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1792afc0|uz;uz;125;O‘zingizni tekshiring;D) Manfiy tokni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v34fdd447|uz;uz;126;O‘zingizni tekshiring;E) Manbaning to‘liq kuchlanishini;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4ab7107f|uz;uz;127;O‘zingizni tekshiring;To‘g‘ri javob: E. Qolgan qismlarda tok yo‘q, U = 0.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd113377f|uz;uz;128;O‘zingizni tekshiring;9. Uchta 1,5 V li batareya ketma-ket. Kuchlanish?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3f3d5763|uz;uz;129;O‘zingizni tekshiring;A) 1,5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vebddb073|uz;uz;130;O‘zingizni tekshiring;B) 0,5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vbd4886c9|uz;uz;131;O‘zingizni tekshiring;D) 4,5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf19fc950|uz;uz;132;O‘zingizni tekshiring;E) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vafbede26|uz;uz;133;O‘zingizni tekshiring;To‘g‘ri javob: D. Kuchlanishlar qo‘shiladi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v246ea360|uz;uz;134;O‘zingizni tekshiring;10. Uydagi chiroqlar nega ketma-ket ulanmaydi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3760bb62|uz;uz;135;O‘zingizni tekshiring;A) Biri o‘chsa, hammasi o‘chadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v29ad54d0|uz;uz;136;O‘zingizni tekshiring;B) Sim yetmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v2a3a47a9|uz;uz;137;O‘zingizni tekshiring;D) Tok juda katta bo‘ladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7a4c36eb|uz;uz;138;O‘zingizni tekshiring;E) Taqiqlangan rang bo‘ladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v0c809630|uz;uz;139;O‘zingizni tekshiring;To‘g‘ri javob: A. Har biriga to‘liq kuchlanish ham yetmaydi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v714a2408|uz;uz;140;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf26a7f2b|uz;uz;141;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va1c4e89e|uz;uz;142;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v354dc9af|uz;uz;143;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6802cb46|uz;uz;144;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vbc142b42|uz;uz;145;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8dcad23a|uz;uz;146;Loyiha: uch LED li indikator;13. Loyiha: uch LED li indikator;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va653fd30|uz;uz;147;Loyiha: uch LED li indikator;Vazifa. Batareya bilan ishlaydigan, uch LED ketma-ket yonadigan bezak yoki belgi yasang.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v645a5696|uz;uz;148;Loyiha: uch LED li indikator;Material: 9 V batareya, 3 ta qizil LED (2 V), rezistorlar to‘plami, simlar;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd63d9e31|uz;uz;149;Loyiha: uch LED li indikator;Cheklov: 9 V dan oshmaydi, tok 15 mA dan oshmaydi, rezistor hisoblanmasdan ulanmaydi;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd31b54ec|uz;uz;150;Loyiha: uch LED li indikator;Mahsulot: ishlaydigan belgi va hisob varag‘i;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4f572a5a|uz;uz;151;Loyiha: uch LED li indikator;Sinash: har LED dagi kuchlanishni va tokni o‘lchab, hisob bilan solishtiring;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v22d37872|uz;uz;152;Loyiha: uch LED li indikator;Takomillashtirish: bitta LED uzilsa, qaysi biri ekanini ko‘rsatadigan tekshirish usulini qo‘shing;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v00072456|uz;uz;153;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v11f86fef|uz;uz;154;Bilimlar xaritasi;Qiziqish. Nano LED;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v18054674|uz;uz;155;Bilimlar xaritasi;Qurilma. Archa chirog‘i;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7b9d4a94|uz;uz;156;Bilimlar xaritasi;Hodisa. Bitta yo‘ldagi tok;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9e4a1db5|uz;uz;157;Bilimlar xaritasi;Mavzu. R = R₁ + R₂;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v08b8101b|uz;uz;158;Bilimlar xaritasi;Tajriba. Uch asbobli zanjir;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vac972808|uz;uz;159;Bilimlar xaritasi;Kasb. Yorug‘lik muhandisi, elektrik;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vfbd86031|uz;uz;160;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd973e6df|uz;uz;161;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v48445538|uz;uz;162;Yakun;4.11-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd8d72f25|uz;uz;163;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v961d7d46|uz;uz;164;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v70756044|uz;uz;165;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v182c8573|uz;uz;168;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5ff6673f|uz;uz;169;Manbalar;Chjeszyan universiteti: mikro va nano perovskit LED, 2025-yil 20-mart.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va8614d3b|uz;uz;170;Manbalar;OpenStax, University Physics 2, 10.2-bo‘lim.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va3d34a2b|uz;uz;171;Manbalar;PhET: zanjirlar varaqasi.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd39a143c|uz;uz;172;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v992ae448|ru;ru;1;;4.11. Последовательное соединение потребителей;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v1cf77b2c|ru;ru;2;;В гирлянде сгорела одна лампочка, и погас весь ряд. Как найти виновницу?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|ve05a39bc|ru;ru;3;Свет размером с вирус;1. Свет размером с вирус;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -203,9 +207,9 @@
 4-11|v9c947651|ru;ru;34;Три правила;Раз ток одинаков, участок с большим сопротивлением получает большее напряжение: U 1 делить на U 2 равно R 1 делить на R 2 .;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|vdc0e57e5|ru;ru;35;Один обрыв останавливает всё;4. Один обрыв останавливает всё;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|vf06527b7|ru;ru;36;Один обрыв останавливает всё;Если порвётся нить одной лампочки, путь разомкнётся и погаснут все. Это свойство бывает и вредным, и полезным: ключ и предохранитель именно поэтому ставят последовательно.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vb72cf743|ru;ru;37;Один обрыв останавливает всё;Поиск обрыва. Ток равен нулю, значит, и на целых лампочках напряжение ноль. Всё напряжение источника остаётся по обе стороны обрыва. В цепи с батарейкой вольтметр покажет полное напряжение именно на той лампочке.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vb72cf743|ru;ru;37;Один обрыв останавливает всё;Поиск обрыва. Ток равен нулю, значит, и на целых лампочках напряжение ноль. Всё напряжение источника остаётся между концами обрыва. В цепи с батарейкой вольтметр покажет полное напряжение именно на той лампочке.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v0653642f|ru;ru;38;3D-лаборатория: последовательно соединённые лампочки;5. 3D-лаборатория: последовательно соединённые лампочки;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1ffba1cd|ru;ru;39;3D-лаборатория: последовательно соединённые лампочки;Соединяем две лампочки одним путём и берём три прибора. Затем заменяем вторую «сгоревшей».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1ffba1cd|ru;ru;39;3D-лаборатория: последовательно соединённые лампочки;Соединяем две лампочки в одну неразветвлённую цепь и берём три прибора. Затем заменяем вторую «сгоревшей».;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9919a6e7|ru;ru;40;3D-лаборатория: последовательно соединённые лампочки;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v41cf33ae|ru;ru;41;3D-лаборатория: последовательно соединённые лампочки;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9aee3f4a|ru;ru;42;3D-лаборатория: последовательно соединённые лампочки;Лаборатория загружается. Для неё нужен включённый JavaScript.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -220,7 +224,7 @@
 4-11|v437e98f1|ru;ru;51;Вычисление;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v2a7659b8|ru;ru;52;Вычисление;К источнику 12 В последовательно подключены резисторы 15, 25 и 20 Ом. Найдите ток и напряжение на резисторе 25 Ом.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v5ec520ec|ru;ru;53;Вычисление;"Расчёт: R = 15 + 25 + 20 = 60 Ом; I равно 12 делить на 60 равно 0,2 А; U 2 равно 0,2 умножить на 25 равно 5 В.";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v26228d96|ru;ru;54;Вычисление;Tekshirish: 3 + 5 + 4 = 12 V.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v26228d96|ru;ru;54;Вычисление;Проверка: 3 + 5 + 4 = 12 В.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v8ea3b4af|ru;ru;55;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|vbeaaae69|ru;ru;56;Верны ли эти утверждения?;1. «Лампочка ближе к источнику горит ярче».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9b2d0baf|ru;ru;57;Верны ли эти утверждения?;Ток везде одинаков. Яркость определяет сопротивление: при последовательном соединении ярче лампочка с большим сопротивлением. Проверьте снова: а если поменять лампочки местами?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -239,102 +243,106 @@
 4-11|v8cfd6dc4|ru;ru;70;Вокруг нас и в технике;Информатика. Какой логической операции соответствуют два ключа последовательно: И или ИЛИ?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|ve804ae8f|ru;ru;71;Вокруг нас и в технике;Вопрос об ответственности. В дешёвой гирлянде нет предохранителя. Что вы проверите, прежде чем вешать её в детской?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9b7f7e45|ru;ru;72;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v91a02326|ru;ru;73;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5c6aa23e|ru;ru;74;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5dca71fa|ru;ru;75;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6a31b30|ru;ru;76;Проверьте себя;1. Что одинаково всюду при последовательном соединении?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6864b9f9|ru;ru;77;Проверьте себя;A) Силы тока;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7476e557|ru;ru;78;Проверьте себя;B) Напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vab93eb40|ru;ru;79;Проверьте себя;D) Сопротивление;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vebb86146|ru;ru;80;Проверьте себя;E) Энергия;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd0769a26|ru;ru;81;Проверьте себя;Верный ответ: A. Путь один.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v20ccfcff|ru;ru;82;Проверьте себя;2. 7 Ом, 8 Ом и 10 Ом последовательно. Общее сопротивление?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4142591f|ru;ru;83;Проверьте себя;A) 25 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6841103|ru;ru;84;Проверьте себя;B) 10 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6eaebdfc|ru;ru;85;Проверьте себя;D) 8,3 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6c783e1a|ru;ru;86;Проверьте себя;E) 560 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5dcd48a3|ru;ru;87;Проверьте себя;Верный ответ: A. 7 + 8 + 10.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3ae728f4|ru;ru;88;Проверьте себя;3. Что будет в последовательной цепи, если сгорит одна лампочка?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf49e0651|ru;ru;89;Проверьте себя;A) Погаснет только она;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v089911a1|ru;ru;90;Проверьте себя;B) Погаснут все;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1b9fbedc|ru;ru;91;Проверьте себя;D) Остальные станут ярче;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v041fd7a3|ru;ru;92;Проверьте себя;E) Ничего;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v83d722fd|ru;ru;93;Проверьте себя;Верный ответ: B. Цепь разрывается.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v0c6e2eec|ru;ru;94;Проверьте себя;4. Два одинаковых резистора последовательно к 10 В. На каждом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1e521389|ru;ru;95;Проверьте себя;A) 10 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vb1f8d959|ru;ru;96;Проверьте себя;B) 5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7b957371|ru;ru;97;Проверьте себя;D) 20 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf25cc094|ru;ru;98;Проверьте себя;E) 0 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v49ab4cab|ru;ru;99;Проверьте себя;Верный ответ: B. Напряжение делится поровну.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v68ee756c|ru;ru;100;Проверьте себя;5. Как изменится ток, если последовательно добавить резистор?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf21eb2e2|ru;ru;101;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vaf85de21|ru;ru;102;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6ac8d2b5|ru;ru;103;Проверьте себя;D) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3203fbd7|ru;ru;104;Проверьте себя;E) Потечёт обратно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v82cd6f7a|ru;ru;105;Проверьте себя;Верный ответ: D. Общее сопротивление растёт.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v07d840bd|ru;ru;106;Проверьте себя;6. На R₁ = 4 Ом 2 В. Сколько на последовательном R₂ = 12 Ом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vde1c0181|ru;ru;107;Проверьте себя;A) 2 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9f52e397|ru;ru;108;Проверьте себя;B) 0,7 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va6bbd34c|ru;ru;109;Проверьте себя;D) 6 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vdad5ebe9|ru;ru;110;Проверьте себя;E) 12 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v08b0fe51|ru;ru;111;Проверьте себя;Верный ответ: D. Сопротивление в 3 раза больше.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v99b71e0b|ru;ru;112;Проверьте себя;7. Как включают амперметр?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8651bc61|ru;ru;113;Проверьте себя;A) Параллельно источнику;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6fe5b48|ru;ru;114;Проверьте себя;B) Без проводов;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8565c8f7|ru;ru;115;Проверьте себя;D) Разницы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5fdc9438|ru;ru;116;Проверьте себя;E) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd67e235c|ru;ru;117;Проверьте себя;Верный ответ: E. Измеряемый ток должен идти через него.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v90cbdecc|ru;ru;118;Проверьте себя;8. Что покажет вольтметр на месте разрыва?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9e08b7e9|ru;ru;119;Проверьте себя;A) Ноль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc796aeda|ru;ru;120;Проверьте себя;B) Половину;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1792afc0|ru;ru;121;Проверьте себя;D) Отрицательный ток;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v34fdd447|ru;ru;122;Проверьте себя;E) Полное напряжение источника;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4ab7107f|ru;ru;123;Проверьте себя;Верный ответ: E. На остальных тока нет, U = 0.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd113377f|ru;ru;124;Проверьте себя;9. Три батарейки по 1,5 В последовательно. Напряжение?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3f3d5763|ru;ru;125;Проверьте себя;A) 1,5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vebddb073|ru;ru;126;Проверьте себя;B) 0,5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vbd4886c9|ru;ru;127;Проверьте себя;D) 4,5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf19fc950|ru;ru;128;Проверьте себя;E) 3 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vafbede26|ru;ru;129;Проверьте себя;Верный ответ: D. Напряжения складываются.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v246ea360|ru;ru;130;Проверьте себя;10. Почему лампы дома не включают последовательно?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3760bb62|ru;ru;131;Проверьте себя;A) Одна погаснет, погаснут все;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v29ad54d0|ru;ru;132;Проверьте себя;B) Не хватит провода;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v2a3a47a9|ru;ru;133;Проверьте себя;D) Ток станет слишком большим;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7a4c36eb|ru;ru;134;Проверьте себя;E) Будет запрещённый цвет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v0c809630|ru;ru;135;Проверьте себя;Верный ответ: A. К тому же каждой не хватит напряжения.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v714a2408|ru;ru;136;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf26a7f2b|ru;ru;137;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va1c4e89e|ru;ru;138;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v354dc9af|ru;ru;139;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6802cb46|ru;ru;140;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vbc142b42|ru;ru;141;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8dcad23a|ru;ru;142;Проект: индикатор на трёх светодиодах;13. Проект: индикатор на трёх светодиодах;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va653fd30|ru;ru;143;Проект: индикатор на трёх светодиодах;Задача. Сделайте украшение или знак на батарейке, где последовательно горят три светодиода.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v645a5696|ru;ru;144;Проект: индикатор на трёх светодиодах;Материалы: батарея 9 В, 3 красных светодиода (2 В), набор резисторов, провода;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd63d9e31|ru;ru;145;Проект: индикатор на трёх светодиодах;Ограничения: не выше 9 В, ток не больше 15 мА, резистор не подключают без расчёта;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd31b54ec|ru;ru;146;Проект: индикатор на трёх светодиодах;Результат: работающий знак и лист с расчётом;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4f572a5a|ru;ru;147;Проект: индикатор на трёх светодиодах;Испытание: измерьте напряжение на каждом светодиоде и ток, сравните с расчётом;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v22d37872|ru;ru;148;Проект: индикатор на трёх светодиодах;Улучшение: добавьте способ проверки, который показывает, какой светодиод оборвался;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v00072456|ru;ru;149;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v11f86fef|ru;ru;150;Карта знаний;Интерес. Наносветодиод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v18054674|ru;ru;151;Карта знаний;Устройство. Гирлянда;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7b9d4a94|ru;ru;152;Карта знаний;Явление. Ток по одному пути;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9e4a1db5|ru;ru;153;Карта знаний;Тема. R = R₁ + R₂;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v08b8101b|ru;ru;154;Карта знаний;Опыт. Цепь с тремя приборами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vac972808|ru;ru;155;Карта знаний;Профессия. Инженер по свету, электрик;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vfbd86031|ru;ru;156;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd973e6df|ru;ru;157;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v48445538|ru;ru;158;Итог;Упражнение 4.11;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd8d72f25|ru;ru;159;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v961d7d46|ru;ru;160;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v70756044|ru;ru;161;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va47a0627|ru;ru;162;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v748d9131|ru;ru;163;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v182c8573|ru;ru;164;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5ff6673f|ru;ru;165;Источники;Чжэцзянский университет: микро- и наносветодиоды из перовскита, 20 марта 2025 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va8614d3b|ru;ru;166;Источники;OpenStax, University Physics 2, раздел 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va3d34a2b|ru;ru;167;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd39a143c|ru;ru;168;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc3ba5dd9|ru;ru;73;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v76ffc6dc|ru;ru;74;На настоящих фотографиях;Рабочие лампы в метро Нью-Йорка: пять обычных лампочек на 120 В соединены последовательно. Между одинаковыми лампочками напряжение делится поровну, поэтому такой ряд можно включить в линию метро с напряжением 5 · 120 = 600 В. Что будет с остальными четырьмя, если у одной лампочки порвётся нить?;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7f93d3bf|ru;ru;75;На настоящих фотографиях;Изменения: кадрировано.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5f377b45|ru;ru;76;На настоящих фотографиях;Внутри горящей светодиодной лампы: в каждом стержне десятки маленьких светодиодов, они видны как точки. Обычно их соединяют последовательно, тогда напряжения складываются. Например, если каждому нужно по 3 В, то 30 светодиодам нужно 30 · 3 = 90 В. Сможет ли одна батарейка 1,5 В зажечь такой ряд?;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v39304d00|ru;ru;77;На настоящих фотографиях;Изменения: кадрировано, уменьшен размер.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5c6aa23e|ru;ru;78;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5dca71fa|ru;ru;79;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6a31b30|ru;ru;80;Проверьте себя;1. Что одинаково всюду при последовательном соединении?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6864b9f9|ru;ru;81;Проверьте себя;A) Сила тока;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7476e557|ru;ru;82;Проверьте себя;B) Напряжение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vab93eb40|ru;ru;83;Проверьте себя;D) Сопротивление;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vebb86146|ru;ru;84;Проверьте себя;E) Энергия;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd0769a26|ru;ru;85;Проверьте себя;Верный ответ: A. Путь один.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v20ccfcff|ru;ru;86;Проверьте себя;2. 7 Ом, 8 Ом и 10 Ом последовательно. Общее сопротивление?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4142591f|ru;ru;87;Проверьте себя;A) 25 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6841103|ru;ru;88;Проверьте себя;B) 10 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6eaebdfc|ru;ru;89;Проверьте себя;D) 8,3 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6c783e1a|ru;ru;90;Проверьте себя;E) 560 Ом;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5dcd48a3|ru;ru;91;Проверьте себя;Верный ответ: A. 7 + 8 + 10.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3ae728f4|ru;ru;92;Проверьте себя;3. Что будет в последовательной цепи, если сгорит одна лампочка?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf49e0651|ru;ru;93;Проверьте себя;A) Погаснет только она;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v089911a1|ru;ru;94;Проверьте себя;B) Погаснут все;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1b9fbedc|ru;ru;95;Проверьте себя;D) Остальные станут ярче;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v041fd7a3|ru;ru;96;Проверьте себя;E) Ничего;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v83d722fd|ru;ru;97;Проверьте себя;Верный ответ: B. Цепь разрывается.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v0c6e2eec|ru;ru;98;Проверьте себя;4. Два одинаковых резистора последовательно к 10 В. На каждом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1e521389|ru;ru;99;Проверьте себя;A) 10 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vb1f8d959|ru;ru;100;Проверьте себя;B) 5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7b957371|ru;ru;101;Проверьте себя;D) 20 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf25cc094|ru;ru;102;Проверьте себя;E) 0 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v49ab4cab|ru;ru;103;Проверьте себя;Верный ответ: B. Напряжение делится поровну.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v68ee756c|ru;ru;104;Проверьте себя;5. Как изменится ток, если последовательно добавить резистор?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf21eb2e2|ru;ru;105;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vaf85de21|ru;ru;106;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6ac8d2b5|ru;ru;107;Проверьте себя;D) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3203fbd7|ru;ru;108;Проверьте себя;E) Потечёт обратно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v82cd6f7a|ru;ru;109;Проверьте себя;Верный ответ: D. Общее сопротивление растёт.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v07d840bd|ru;ru;110;Проверьте себя;6. На R₁ = 4 Ом 2 В. Сколько на последовательном R₂ = 12 Ом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vde1c0181|ru;ru;111;Проверьте себя;A) 2 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9f52e397|ru;ru;112;Проверьте себя;B) 0,7 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va6bbd34c|ru;ru;113;Проверьте себя;D) 6 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vdad5ebe9|ru;ru;114;Проверьте себя;E) 12 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v08b0fe51|ru;ru;115;Проверьте себя;Верный ответ: D. Сопротивление в 3 раза больше.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v99b71e0b|ru;ru;116;Проверьте себя;7. Как включают амперметр?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8651bc61|ru;ru;117;Проверьте себя;A) Параллельно источнику;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6fe5b48|ru;ru;118;Проверьте себя;B) Без проводов;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8565c8f7|ru;ru;119;Проверьте себя;D) Разницы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5fdc9438|ru;ru;120;Проверьте себя;E) Последовательно;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd67e235c|ru;ru;121;Проверьте себя;Верный ответ: E. Измеряемый ток должен идти через него.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v90cbdecc|ru;ru;122;Проверьте себя;8. Что покажет вольтметр на месте разрыва?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9e08b7e9|ru;ru;123;Проверьте себя;A) Ноль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc796aeda|ru;ru;124;Проверьте себя;B) Половину;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1792afc0|ru;ru;125;Проверьте себя;D) Отрицательный ток;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v34fdd447|ru;ru;126;Проверьте себя;E) Полное напряжение источника;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4ab7107f|ru;ru;127;Проверьте себя;Верный ответ: E. На остальных тока нет, U = 0.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd113377f|ru;ru;128;Проверьте себя;9. Три батарейки по 1,5 В последовательно. Напряжение?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3f3d5763|ru;ru;129;Проверьте себя;A) 1,5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vebddb073|ru;ru;130;Проверьте себя;B) 0,5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vbd4886c9|ru;ru;131;Проверьте себя;D) 4,5 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf19fc950|ru;ru;132;Проверьте себя;E) 3 В;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vafbede26|ru;ru;133;Проверьте себя;Верный ответ: D. Напряжения складываются.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v246ea360|ru;ru;134;Проверьте себя;10. Почему лампы дома не включают последовательно?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3760bb62|ru;ru;135;Проверьте себя;A) Одна погаснет, погаснут все;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v29ad54d0|ru;ru;136;Проверьте себя;B) Не хватит провода;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v2a3a47a9|ru;ru;137;Проверьте себя;D) Ток станет слишком большим;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7a4c36eb|ru;ru;138;Проверьте себя;E) Будет запрещённый цвет;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v0c809630|ru;ru;139;Проверьте себя;Верный ответ: A. К тому же каждой не хватит напряжения.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v714a2408|ru;ru;140;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf26a7f2b|ru;ru;141;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va1c4e89e|ru;ru;142;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v354dc9af|ru;ru;143;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6802cb46|ru;ru;144;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vbc142b42|ru;ru;145;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8dcad23a|ru;ru;146;Проект: индикатор на трёх светодиодах;13. Проект: индикатор на трёх светодиодах;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va653fd30|ru;ru;147;Проект: индикатор на трёх светодиодах;Задача. Сделайте украшение или знак на батарейке, с тремя последовательно соединёнными светодиодами.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v645a5696|ru;ru;148;Проект: индикатор на трёх светодиодах;Материалы: батарея 9 В, 3 красных светодиода (2 В), набор резисторов, провода;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd63d9e31|ru;ru;149;Проект: индикатор на трёх светодиодах;Ограничения: не выше 9 В, ток не больше 15 мА, резистор не подключают без расчёта;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd31b54ec|ru;ru;150;Проект: индикатор на трёх светодиодах;Результат: работающий знак и лист с расчётом;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4f572a5a|ru;ru;151;Проект: индикатор на трёх светодиодах;Испытание: измерьте напряжение на каждом светодиоде и ток, сравните с расчётом;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v22d37872|ru;ru;152;Проект: индикатор на трёх светодиодах;Улучшение: добавьте способ проверки, который показывает, какой светодиод оборвался;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v00072456|ru;ru;153;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v11f86fef|ru;ru;154;Карта знаний;Интерес. Наносветодиод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v18054674|ru;ru;155;Карта знаний;Устройство. Гирлянда;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7b9d4a94|ru;ru;156;Карта знаний;Явление. Ток по одному пути;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9e4a1db5|ru;ru;157;Карта знаний;Тема. R = R₁ + R₂;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v08b8101b|ru;ru;158;Карта знаний;Опыт. Цепь с тремя приборами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vac972808|ru;ru;159;Карта знаний;Профессия. Инженер по свету, электрик;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vfbd86031|ru;ru;160;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd973e6df|ru;ru;161;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v48445538|ru;ru;162;Итог;Упражнение 4.11;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd8d72f25|ru;ru;163;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v961d7d46|ru;ru;164;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v70756044|ru;ru;165;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5ff6673f|ru;ru;169;Источники;Чжэцзянский университет: микро- и наносветодиоды из перовскита, 20 марта 2025 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va8614d3b|ru;ru;170;Источники;OpenStax, University Physics 2, раздел 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va3d34a2b|ru;ru;171;Источники;PhET: лист по цепям.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd39a143c|ru;ru;172;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v992ae448|en;en;1;;4.11. Loads connected in series;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v1cf77b2c|en;en;2;;One bulb in a string of lights has burnt out and the whole row went dark. How do you find the culprit?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|ve05a39bc|en;en;3;A light as small as a virus;1. A light as small as a virus;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -388,7 +396,7 @@
 4-11|v437e98f1|en;en;51;Calculation;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v2a7659b8|en;en;52;Calculation;Resistors of 15, 25 and 20 Ω are in series with a 12 V source. Find the current and the voltage across the 25 Ω resistor.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v5ec520ec|en;en;53;Calculation;"Calculation: R = 15 + 25 + 20 = 60 Ω; I equals 12 over 60 equals 0.2 A; U 2 equals 0.2 times 25 equals 5 V.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v26228d96|en;en;54;Calculation;Tekshirish: 3 + 5 + 4 = 12 V.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v26228d96|en;en;54;Calculation;Check: 3 + 5 + 4 = 12 V.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v8ea3b4af|en;en;55;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|vbeaaae69|en;en;56;Are these ideas right?;1. “The bulb nearer the source is brighter”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9b2d0baf|en;en;57;Are these ideas right?;The current is the same everywhere. Resistance sets the brightness: in series the bulb with the larger resistance is brighter. Check again: what if the bulbs swap places?;15;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -407,99 +415,103 @@
 4-11|v8cfd6dc4|en;en;70;Around us and in technology;Computing. Which logical operation do two switches in series match: AND or OR?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|ve804ae8f|en;en;71;Around us and in technology;A question of responsibility. A cheap string of lights has no fuse. What will you check before hanging it in a child's room?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-11|v9b7f7e45|en;en;72;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v91a02326|en;en;73;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5c6aa23e|en;en;74;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5dca71fa|en;en;75;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6a31b30|en;en;76;Check yourself;1. What is the same everywhere in series?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6864b9f9|en;en;77;Check yourself;A) Current;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7476e557|en;en;78;Check yourself;B) A voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vab93eb40|en;en;79;Check yourself;D) Resistance;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vebb86146|en;en;80;Check yourself;E) Energy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd0769a26|en;en;81;Check yourself;Correct answer: A. There is one path.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v20ccfcff|en;en;82;Check yourself;2. 7 Ω, 8 Ω and 10 Ω in series. The total resistance?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4142591f|en;en;83;Check yourself;A) 25 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6841103|en;en;84;Check yourself;B) 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6eaebdfc|en;en;85;Check yourself;D) 8.3 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6c783e1a|en;en;86;Check yourself;E) 560 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5dcd48a3|en;en;87;Check yourself;Correct answer: A. 7 + 8 + 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3ae728f4|en;en;88;Check yourself;3. What happens in a series string when one bulb burns out?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf49e0651|en;en;89;Check yourself;A) Only that one goes out;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v089911a1|en;en;90;Check yourself;B) All go out;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1b9fbedc|en;en;91;Check yourself;D) The others glow brighter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v041fd7a3|en;en;92;Check yourself;E) Nothing;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v83d722fd|en;en;93;Check yourself;Correct answer: B. The circuit is broken.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v0c6e2eec|en;en;94;Check yourself;4. Two equal resistors in series at 10 V. Across each?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1e521389|en;en;95;Check yourself;A) 10 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vb1f8d959|en;en;96;Check yourself;B) 5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7b957371|en;en;97;Check yourself;D) 20 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf25cc094|en;en;98;Check yourself;E) 0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v49ab4cab|en;en;99;Check yourself;Correct answer: B. The voltage is shared equally.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v68ee756c|en;en;100;Check yourself;5. How does the current change when a resistor is added in series?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf21eb2e2|en;en;101;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vaf85de21|en;en;102;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6ac8d2b5|en;en;103;Check yourself;D) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3203fbd7|en;en;104;Check yourself;E) It reverses;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v82cd6f7a|en;en;105;Check yourself;Correct answer: D. The total resistance grows.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v07d840bd|en;en;106;Check yourself;6. R₁ = 4 Ω has 2 V. How much is on R₂ = 12 Ω in series?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vde1c0181|en;en;107;Check yourself;A) 2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9f52e397|en;en;108;Check yourself;B) 0.7 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va6bbd34c|en;en;109;Check yourself;D) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vdad5ebe9|en;en;110;Check yourself;E) 12 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v08b0fe51|en;en;111;Check yourself;Correct answer: D. The resistance is 3 times larger.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v99b71e0b|en;en;112;Check yourself;7. How is an ammeter connected?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8651bc61|en;en;113;Check yourself;A) Across the source;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc6fe5b48|en;en;114;Check yourself;B) Without wires;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8565c8f7|en;en;115;Check yourself;D) It makes no difference;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5fdc9438|en;en;116;Check yourself;E) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd67e235c|en;en;117;Check yourself;Correct answer: E. The current being measured must pass through it.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v90cbdecc|en;en;118;Check yourself;8. What does a voltmeter read across the break?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9e08b7e9|en;en;119;Check yourself;A) Zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vc796aeda|en;en;120;Check yourself;B) Half of it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v1792afc0|en;en;121;Check yourself;D) A negative current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v34fdd447|en;en;122;Check yourself;E) The full source voltage;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4ab7107f|en;en;123;Check yourself;Correct answer: E. There is no current in the other parts, so U = 0.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd113377f|en;en;124;Check yourself;9. Three 1.5 V cells in series. The voltage?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3f3d5763|en;en;125;Check yourself;A) 1.5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vebddb073|en;en;126;Check yourself;B) 0.5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vbd4886c9|en;en;127;Check yourself;D) 4.5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf19fc950|en;en;128;Check yourself;E) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vafbede26|en;en;129;Check yourself;Correct answer: D. The voltages add up.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v246ea360|en;en;130;Check yourself;10. Why are home lamps not in series?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v3760bb62|en;en;131;Check yourself;A) If one goes off, all go off;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v29ad54d0|en;en;132;Check yourself;B) There is not enough wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v2a3a47a9|en;en;133;Check yourself;D) The current gets too large;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7a4c36eb|en;en;134;Check yourself;E) The colour is forbidden;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v0c809630|en;en;135;Check yourself;Correct answer: A. Each would also get too little voltage.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v714a2408|en;en;136;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vf26a7f2b|en;en;137;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va1c4e89e|en;en;138;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v354dc9af|en;en;139;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v6802cb46|en;en;140;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vbc142b42|en;en;141;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v8dcad23a|en;en;142;Project: an indicator with three LEDs;13. Project: an indicator with three LEDs;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va653fd30|en;en;143;Project: an indicator with three LEDs;Task. Make a battery-powered decoration or sign with three LEDs lit in series.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v645a5696|en;en;144;Project: an indicator with three LEDs;Materials: a 9 V battery, 3 red LEDs (2 V), a set of resistors, wires;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd63d9e31|en;en;145;Project: an indicator with three LEDs;"Limits: no more than 9 V and 15 mA; do not connect a resistor without calculating it";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd31b54ec|en;en;146;Project: an indicator with three LEDs;Product: a working sign and a sheet with the calculation;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v4f572a5a|en;en;147;Project: an indicator with three LEDs;Testing: measure the voltage across each LED and the current, and compare with the calculation;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v22d37872|en;en;148;Project: an indicator with three LEDs;Improvement: add a test that shows which LED has failed;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v00072456|en;en;149;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v11f86fef|en;en;150;Knowledge map;Interest. Nano LED;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v18054674|en;en;151;Knowledge map;Device. String of lights;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v7b9d4a94|en;en;152;Knowledge map;Phenomenon. Current along one path;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v9e4a1db5|en;en;153;Knowledge map;Topic. R = R₁ + R₂;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v08b8101b|en;en;154;Knowledge map;Experiment. Circuit with three meters;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vac972808|en;en;155;Knowledge map;Career. Lighting engineer, electrician;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vfbd86031|en;en;156;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd973e6df|en;en;157;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v48445538|en;en;158;Wrap-up;Exercise 4.11;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd8d72f25|en;en;159;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v961d7d46|en;en;160;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v70756044|en;en;161;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va47a0627|en;en;162;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v748d9131|en;en;163;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v182c8573|en;en;164;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|v5ff6673f|en;en;165;Sources;Zhejiang University: micro- and nano-perovskite LEDs, 20 March 2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va8614d3b|en;en;166;Sources;OpenStax, University Physics 2, section 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|va3d34a2b|en;en;167;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-11|vd39a143c|en;en;168;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc3ba5dd9|en;en;73;In real photographs;These are real photographs. Other images in this lesson are drawings and 3D models.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v76ffc6dc|en;en;74;In real photographs;Work lights in the New York subway: five ordinary 120 V bulbs are connected in series. Identical bulbs share the voltage equally, so such a row can run from the 5 · 120 = 600 V subway line. What happens to the other four if the filament of one bulb breaks?;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7f93d3bf|en;en;75;In real photographs;Changes: cropped.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5f377b45|en;en;76;In real photographs;Inside a lit LED lamp: each rod holds dozens of small LEDs, which you can see as dots. They are usually connected in series, so their voltages add up. For example, if each needs 3 V, then 30 LEDs need 30 · 3 = 90 V. Could a single 1.5 V cell light such a row?;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v39304d00|en;en;77;In real photographs;Changes: cropped, resized.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5c6aa23e|en;en;78;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5dca71fa|en;en;79;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6a31b30|en;en;80;Check yourself;1. What is the same everywhere in series?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6864b9f9|en;en;81;Check yourself;A) Current;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7476e557|en;en;82;Check yourself;B) A voltage;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vab93eb40|en;en;83;Check yourself;D) Resistance;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vebb86146|en;en;84;Check yourself;E) Energy;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd0769a26|en;en;85;Check yourself;Correct answer: A. There is one path.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v20ccfcff|en;en;86;Check yourself;2. 7 Ω, 8 Ω and 10 Ω in series. The total resistance?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4142591f|en;en;87;Check yourself;A) 25 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6841103|en;en;88;Check yourself;B) 10 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6eaebdfc|en;en;89;Check yourself;D) 8.3 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6c783e1a|en;en;90;Check yourself;E) 560 Ω;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5dcd48a3|en;en;91;Check yourself;Correct answer: A. 7 + 8 + 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3ae728f4|en;en;92;Check yourself;3. What happens in a series string when one bulb burns out?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf49e0651|en;en;93;Check yourself;A) Only that one goes out;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v089911a1|en;en;94;Check yourself;B) All go out;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1b9fbedc|en;en;95;Check yourself;D) The others glow brighter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v041fd7a3|en;en;96;Check yourself;E) Nothing;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v83d722fd|en;en;97;Check yourself;Correct answer: B. The circuit is broken.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v0c6e2eec|en;en;98;Check yourself;4. Two equal resistors in series at 10 V. Across each?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1e521389|en;en;99;Check yourself;A) 10 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vb1f8d959|en;en;100;Check yourself;B) 5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7b957371|en;en;101;Check yourself;D) 20 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf25cc094|en;en;102;Check yourself;E) 0 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v49ab4cab|en;en;103;Check yourself;Correct answer: B. The voltage is shared equally.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v68ee756c|en;en;104;Check yourself;5. How does the current change when a resistor is added in series?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf21eb2e2|en;en;105;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vaf85de21|en;en;106;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6ac8d2b5|en;en;107;Check yourself;D) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3203fbd7|en;en;108;Check yourself;E) It reverses;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v82cd6f7a|en;en;109;Check yourself;Correct answer: D. The total resistance grows.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v07d840bd|en;en;110;Check yourself;6. R₁ = 4 Ω has 2 V. How much is on R₂ = 12 Ω in series?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vde1c0181|en;en;111;Check yourself;A) 2 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9f52e397|en;en;112;Check yourself;B) 0.7 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va6bbd34c|en;en;113;Check yourself;D) 6 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vdad5ebe9|en;en;114;Check yourself;E) 12 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v08b0fe51|en;en;115;Check yourself;Correct answer: D. The resistance is 3 times larger.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v99b71e0b|en;en;116;Check yourself;7. How is an ammeter connected?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8651bc61|en;en;117;Check yourself;A) Across the source;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc6fe5b48|en;en;118;Check yourself;B) Without wires;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8565c8f7|en;en;119;Check yourself;D) It makes no difference;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5fdc9438|en;en;120;Check yourself;E) In series;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd67e235c|en;en;121;Check yourself;Correct answer: E. The current being measured must pass through it.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v90cbdecc|en;en;122;Check yourself;8. What does a voltmeter read across the break?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9e08b7e9|en;en;123;Check yourself;A) Zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vc796aeda|en;en;124;Check yourself;B) Half of it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v1792afc0|en;en;125;Check yourself;D) A negative current;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v34fdd447|en;en;126;Check yourself;E) The full source voltage;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4ab7107f|en;en;127;Check yourself;Correct answer: E. There is no current in the other parts, so U = 0.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd113377f|en;en;128;Check yourself;9. Three 1.5 V cells in series. The voltage?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3f3d5763|en;en;129;Check yourself;A) 1.5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vebddb073|en;en;130;Check yourself;B) 0.5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vbd4886c9|en;en;131;Check yourself;D) 4.5 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf19fc950|en;en;132;Check yourself;E) 3 V;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vafbede26|en;en;133;Check yourself;Correct answer: D. The voltages add up.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v246ea360|en;en;134;Check yourself;10. Why are home lamps not in series?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v3760bb62|en;en;135;Check yourself;A) If one goes off, all go off;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v29ad54d0|en;en;136;Check yourself;B) There is not enough wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v2a3a47a9|en;en;137;Check yourself;D) The current gets too large;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7a4c36eb|en;en;138;Check yourself;E) The colour is forbidden;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v0c809630|en;en;139;Check yourself;Correct answer: A. Each would also get too little voltage.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v714a2408|en;en;140;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vf26a7f2b|en;en;141;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va1c4e89e|en;en;142;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v354dc9af|en;en;143;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v6802cb46|en;en;144;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vbc142b42|en;en;145;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v8dcad23a|en;en;146;Project: an indicator with three LEDs;13. Project: an indicator with three LEDs;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va653fd30|en;en;147;Project: an indicator with three LEDs;Task. Make a battery-powered decoration or sign with three LEDs lit in series.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v645a5696|en;en;148;Project: an indicator with three LEDs;Materials: a 9 V battery, 3 red LEDs (2 V), a set of resistors, wires;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd63d9e31|en;en;149;Project: an indicator with three LEDs;"Limits: no more than 9 V and 15 mA; do not connect a resistor without calculating it";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd31b54ec|en;en;150;Project: an indicator with three LEDs;Product: a working sign and a sheet with the calculation;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v4f572a5a|en;en;151;Project: an indicator with three LEDs;Testing: measure the voltage across each LED and the current, and compare with the calculation;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v22d37872|en;en;152;Project: an indicator with three LEDs;Improvement: add a test that shows which LED has failed;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v00072456|en;en;153;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v11f86fef|en;en;154;Knowledge map;Interest. Nano LED;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v18054674|en;en;155;Knowledge map;Device. String of lights;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v7b9d4a94|en;en;156;Knowledge map;Phenomenon. Current along one path;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v9e4a1db5|en;en;157;Knowledge map;Topic. R = R₁ + R₂;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v08b8101b|en;en;158;Knowledge map;Experiment. Circuit with three meters;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vac972808|en;en;159;Knowledge map;Career. Lighting engineer, electrician;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vfbd86031|en;en;160;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd973e6df|en;en;161;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v48445538|en;en;162;Wrap-up;Exercise 4.11;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd8d72f25|en;en;163;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v961d7d46|en;en;164;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v70756044|en;en;165;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|v5ff6673f|en;en;169;Sources;Zhejiang University: micro- and nano-perovskite LEDs, 20 March 2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va8614d3b|en;en;170;Sources;OpenStax, University Physics 2, section 10.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|va3d34a2b|en;en;171;Sources;PhET: a sheet on circuits.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-11|vd39a143c|en;en;172;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

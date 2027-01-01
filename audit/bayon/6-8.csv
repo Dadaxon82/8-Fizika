@@ -178,7 +178,7 @@
 6-8|v6fb45d6c|ru;ru;10;Тормозящий трамвай возвращает электричество;"измерять, от чего зависит напряжение;";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vfa7b21eb|ru;ru;11;Тормозящий трамвай возвращает электричество;вычислять, откуда берётся энергия в генераторе.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v112c874f|ru;ru;12;Тормозящий трамвай возвращает электричество;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|vac72e222|ru;ru;13;Тормозящий трамвай возвращает электричество;1. Из какого вида в какой мотор превращает энергию?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|vac72e222|ru;ru;13;Тормозящий трамвай возвращает электричество;1. Из какого вида в какой превращает энергию мотор?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vdce11a7e|ru;ru;14;Тормозящий трамвай возвращает электричество;Из электрической в механическую (и в тепло).;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v5cef5859|ru;ru;15;Тормозящий трамвай возвращает электричество;2. Автобус 5 т едет со скоростью 10 м/с. Его кинетическая энергия?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v52b2e9a8|ru;ru;16;Тормозящий трамвай возвращает электричество;mv²/2 = 250 кДж.;1;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -186,7 +186,7 @@
 6-8|v8a5ab1f0|ru;ru;18;Тормозящий трамвай возвращает электричество;"Дата. 13 октября 2026 года (препринт); журнальная версия: Energies, 2026";6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|va2e48311|ru;ru;19;Тормозящий трамвай возвращает электричество;Результат. за 5000 с вернулось 12,75 кВт·ч: в двух выпрямителях 3,41% и 9,44%;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|ved555961|ru;ru;20;Тормозящий трамвай возвращает электричество;Условия. Турин, одна подстанция постоянного тока, настоящее измерение;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|v212899bd|ru;ru;21;Тормозящий трамвай возвращает электричество;Статус. измерение выполнено. А передача электромобилю это в основном компьютерный расчёт;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|v212899bd|ru;ru;21;Тормозящий трамвай возвращает электричество;Статус. измерение выполнено. А передача электромобилю — это в основном компьютерный расчёт;8;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v77c91ea5|ru;ru;22;Тормозящий трамвай возвращает электричество;"Кто сообщил. учёные Турина; потери в расчёте не учтены, об этом они пишут сами";7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v9d03dc22|ru;ru;23;Тормозящий трамвай возвращает электричество;Источник. Preprints 202610.1189;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vc4ed0a3f|ru;ru;24;Тормозящий трамвай возвращает электричество;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -200,10 +200,10 @@
 6-8|vc0486776|ru;ru;32;Открытие Фарадея;поле меняется быстрее,;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v33e16bbf|ru;ru;33;Открытие Фарадея;магнит сильнее,;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vdd020f98|ru;ru;34;Открытие Фарадея;витков больше.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|vefb2cd81|ru;ru;35;Генератор это мотор наоборот;4. Генератор это мотор наоборот;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|vc5ad385e|ru;ru;36;Генератор это мотор наоборот;В генераторе магнит или катушку вращает внешняя сила: вода, пар, ветер или рука. Поле в катушке всё время меняется, и возникает напряжение.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|v6cf2a02b|ru;ru;37;Генератор это мотор наоборот;Полюса N и S магнита приближаются по очереди, поэтому и напряжение меняет направление: получается переменный ток.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|vc7549712|ru;ru;38;Генератор это мотор наоборот;Генератор не создаёт энергию из ничего. Если подключить лампу, по катушке идёт ток, и его поле сопротивляется вращению. Рука преодолевает это сопротивление и отдаёт энергию.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|vefb2cd81|ru;ru;35;Генератор — это мотор наоборот;4. Генератор — это мотор наоборот;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|vc5ad385e|ru;ru;36;Генератор — это мотор наоборот;В генераторе магнит или катушку вращает внешняя сила: вода, пар, ветер или рука. Поле в катушке всё время меняется, и возникает напряжение.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|v6cf2a02b|ru;ru;37;Генератор — это мотор наоборот;Полюса N и S магнита приближаются по очереди, поэтому и напряжение меняет направление: получается переменный ток.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|vc7549712|ru;ru;38;Генератор — это мотор наоборот;Генератор не создаёт энергию из ничего. Если подключить лампу, по катушке идёт ток, и его поле сопротивляется вращению. Рука преодолевает это сопротивление и отдаёт энергию.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v9b647ecd|ru;ru;39;3D-лаборатория: ручной генератор: ток из движения;5. 3D-лаборатория: ручной генератор: ток из движения;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v9d8ac4b4|ru;ru;40;3D-лаборатория: ручной генератор: ток из движения;Вращаем ручку с разной скоростью, измеряем напряжение и силу руки. Затем подключаем лампу.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v9919a6e7|ru;ru;41;3D-лаборатория: ручной генератор: ток из движения;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -213,9 +213,9 @@
 6-8|v3026b1a4|ru;ru;45;Сколько киловатт-часов в одной остановке?;6. Сколько киловатт-часов в одной остановке?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vd621ec20|ru;ru;46;Сколько киловатт-часов в одной остановке?;Куда уходит энергия движения при торможении? Выберите массу, скорость и долю возврата.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v2d17dafc|ru;ru;47;Сколько киловатт-часов в одной остановке?;Энергия движения mv²/2. Доля это число, которое выбрали вы, а не измерение.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|v4aa7aeab|ru;ru;48;Сколько киловатт-часов в одной остановке?;Энергия зависит от квадрата скорости: рекуперативное торможение выгодно тяжёлому транспорту, который часто останавливается в городе. А машине, ровно едущей по трассе, пользы почти нет, потому что тормозят редко. Потяжелевшая ручка в лаборатории это тот же самый тормоз.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|v4aa7aeab|ru;ru;48;Сколько киловатт-часов в одной остановке?;Энергия зависит от квадрата скорости: рекуперативное торможение выгодно тяжёлому транспорту, который часто останавливается в городе. А машине, ровно едущей по трассе, пользы почти нет, потому что тормозят редко. Потяжелевшая ручка в лаборатории — это тот же самый тормоз.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vb50bff40|ru;ru;49;Расчёт энергии;7. Расчёт энергии;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|vb08eef5a|ru;ru;50;Расчёт энергии;"E равно m v в квадрате делить на 2, W в равно эта E, 1 кВт·ч равно 3,6 МДж. E энергия движения до остановки, Дж; v скорость, м/с; η доля возврата; Wq возвращённая электрическая энергия.";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|vb08eef5a|ru;ru;50;Расчёт энергии;"E равно m v в квадрате делить на 2, W в равно эта E, 1 кВт·ч равно 3,6 МДж. E — энергия движения до остановки, Дж; v — скорость, м/с; η — доля возврата; Wв — возвращённая электрическая энергия.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v437e98f1|ru;ru;51;Расчёт энергии;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v762e976e|ru;ru;52;Расчёт энергии;Электробус массой 18 т останавливается со скорости 36 км/ч. В батарею возвращается 60% энергии. Сколько кВт·ч вернётся за день при 200 остановках?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v14908d46|ru;ru;53;Расчёт энергии;Скорость: 36 км/ч = 10 м/с.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -326,7 +326,7 @@
 6-8|vd973e6df|ru;ru;158;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vc65dcc25|ru;ru;159;Итог;Упражнение 6.8;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vd8d72f25|ru;ru;160;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|va47a0627|ru;ru;161;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|va47a0627|ru;ru;161;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v748d9131|ru;ru;162;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v182c8573|ru;ru;163;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vcfe6ee10|ru;ru;164;Источники;A. Khan, P. Guglielmi, E. Pons: измерения на трамвайной подстанции Caio Mario, 13 октября 2026 года.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -382,7 +382,7 @@
 6-8|v2d17dafc|en;en;47;How many kilowatt-hours in one stop?;The energy of motion is mv²/2. The share is a number you choose, not a measurement.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v4aa7aeab|en;en;48;How many kilowatt-hours in one stop?;The energy depends on the square of the speed: regenerative braking pays off for heavy vehicles that stop often in a city. A car cruising on a highway gains almost nothing because it seldom brakes. The handle that got heavier in the lab is this very brake.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vb50bff40|en;en;49;Energy accounting;7. Energy accounting;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|vb08eef5a|en;en;50;Energy accounting;"E equals m v squared over 2, W r equals eta E, 1 kWh equals 3.6 MJ. E is the energy of motion before stopping, J; v is the speed, m/s; η is the share returned; Wq is the electrical energy returned.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|vb08eef5a|en;en;50;Energy accounting;"E equals m v squared over 2, W r equals eta E, 1 kWh equals 3.6 MJ. E is the energy of motion before stopping, J; v is the speed, m/s; η is the share returned; Wr is the electrical energy returned.";17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v437e98f1|en;en;51;Energy accounting;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v762e976e|en;en;52;Energy accounting;An 18 t electric bus stops from 36 km/h. 60% of the energy returns to the battery. How many kWh return in a day with 200 stops?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v14908d46|en;en;53;Energy accounting;Speed: 36 km/h = 10 m/s.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -493,7 +493,7 @@
 6-8|vd973e6df|en;en;158;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vc65dcc25|en;en;159;Wrap-up;Exercise 6.8;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vd8d72f25|en;en;160;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-6-8|va47a0627|en;en;161;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+6-8|va47a0627|en;en;161;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v748d9131|en;en;162;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|v182c8573|en;en;163;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 6-8|vcfe6ee10|en;en;164;Sources;A. Khan, P. Guglielmi, E. Pons: measurements at the Caio Mario tram substation, 13 October 2026.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

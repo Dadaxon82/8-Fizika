@@ -25,7 +25,7 @@
 3-3|vc4ed0a3f|uz;uz;24;Tegmasdan sezadigan teri;Tekshirildi. 2026-yil 25-dekabr;4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v7e125e74|uz;uz;25;Kuzating va faraz qiling;2. Kuzating va faraz qiling;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v3b22af1a|uz;uz;26;Kuzating va faraz qiling;Ikki havo sharini puflab, iplarda yonma-yon osing. Ikkalasini jun yoki sochga ishqalang. Ular orasidagi masofani o‘lchang. Keyin orasiga qog‘oz varag‘ini, so‘ng qo‘lingizni kiriting. Nima o‘zgardi?;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va5151b78|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: shar yorilishidan ko‘zni saqlang. Lateks allergiyasi bo‘lsa, folga shar ishlating.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va5151b78|uz;uz;27;Kuzating va faraz qiling;Xavfsizlik: shar yorilishidan ko‘zni saqlang. Lateks allergiyasi bo‘lsa, shar o‘rniga ikkita yengil polietilen paket ishlating.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v6285535d|uz;uz;28;Kuzating va faraz qiling;Taxminingizni tekshirsa bo‘ladigan qilib yozing: «Agar … bo‘lsa, … bo‘ladi, chunki …». Uni laboratoriyada to‘ldirasiz.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v6473689b|uz;uz;29;Elektr maydon;3. Elektr maydon;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|vd08fc343|uz;uz;30;Elektr maydon;Zaryad atrofidagi fazoda elektr maydon hosil bo‘ladi. Boshqa zaryadga aynan shu maydon ta’sir qiladi. Shuning uchun ta’sir tegmasdan, hatto havosiz fazoda ham seziladi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -78,103 +78,107 @@
 3-3|v32ee38c9|uz;uz;77;Atrofimizda va texnologiyada;Biologiya. Akula o‘ljasining elektr maydonini qorong‘i suvda sezadi. Bu sho‘r suvda nega oson?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v64d5fa88|uz;uz;78;Atrofimizda va texnologiyada;Mas’uliyat savoli. Tegmasdan sezadigan sirt odamning harakatini u bilmagan holda ham yozib olishi mumkin. Jamoat joyida bunday datchik haqida ogohlantirish shartmi?;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v9b7f7e45|uz;uz;79;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v91a02326|uz;uz;80;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5c6aa23e|uz;uz;81;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5dca71fa|uz;uz;82;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v35cf693c|uz;uz;83;O‘zingizni tekshiring;1. Maydon kuchlanganligi qaysi formula bilan topiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vba832c11|uz;uz;84;O‘zingizni tekshiring;A) E = F/q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v63dc0c31|uz;uz;85;O‘zingizni tekshiring;B) E = Fq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v148873a7|uz;uz;86;O‘zingizni tekshiring;D) E = q/F;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6ec7ac2d|uz;uz;87;O‘zingizni tekshiring;E) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vb6eaca45|uz;uz;88;O‘zingizni tekshiring;To‘g‘ri javob: A. Kuch zaryadga bo‘linadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8b91305|uz;uz;89;O‘zingizni tekshiring;2. Maydon kuchlanganligining birligi qaysi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v0cdc4049|uz;uz;90;O‘zingizni tekshiring;A) N/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v963b3f2e|uz;uz;91;O‘zingizni tekshiring;B) N·C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v9dbbb30d|uz;uz;92;O‘zingizni tekshiring;D) C/N;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8cdd97e9|uz;uz;93;O‘zingizni tekshiring;E) J/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vb3334b1a|uz;uz;94;O‘zingizni tekshiring;To‘g‘ri javob: A. Nyuton kulonga bo‘linadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve2977255|uz;uz;95;O‘zingizni tekshiring;3. Kuch chiziqlari qayerdan boshlanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v60e0252c|uz;uz;96;O‘zingizni tekshiring;A) Manfiy zaryaddan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7f573216|uz;uz;97;O‘zingizni tekshiring;B) Musbat zaryaddan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v243edd4c|uz;uz;98;O‘zingizni tekshiring;D) Yerdan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8ca0b2d3|uz;uz;99;O‘zingizni tekshiring;E) Neytral atomdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vc5306475|uz;uz;100;O‘zingizni tekshiring;To‘g‘ri javob: B. Manfiy zaryadda tugaydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v972e9bb6|uz;uz;101;O‘zingizni tekshiring;4. Masofa 4 marta ortsa, kichik zaryadning maydoni necha marta kamayadi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5be24ff7|uz;uz;102;O‘zingizni tekshiring;A) 4 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbab00f11|uz;uz;103;O‘zingizni tekshiring;B) 16 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v49a4b718|uz;uz;104;O‘zingizni tekshiring;D) 8 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v048d40bc|uz;uz;105;O‘zingizni tekshiring;E) 2 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf2add48c|uz;uz;106;O‘zingizni tekshiring;To‘g‘ri javob: B. 4 · 4 = 16.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v87c1c6a6|uz;uz;107;O‘zingizni tekshiring;5. 2 nC zaryadga 0,1 mN kuch ta’sir qildi. E qancha?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v9302abbd|uz;uz;108;O‘zingizni tekshiring;A) 5 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve85fb390|uz;uz;109;O‘zingizni tekshiring;B) 20 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6aa44f85|uz;uz;110;O‘zingizni tekshiring;D) 50 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6846f580|uz;uz;111;O‘zingizni tekshiring;E) 0,2 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdc3aee41|uz;uz;112;O‘zingizni tekshiring;To‘g‘ri javob: D. 10⁻⁴ N ni 2·10⁻⁹ C ga bo‘lamiz.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1887db8e|uz;uz;113;O‘zingizni tekshiring;6. Elektronga maydonda kuch qayoqqa yo‘nalgan?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v30c601bb|uz;uz;114;O‘zingizni tekshiring;A) Maydon bo‘ylab;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v571dbc43|uz;uz;115;O‘zingizni tekshiring;B) Maydonga tik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v76e74caa|uz;uz;116;O‘zingizni tekshiring;D) Maydonga qarshi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve3c98246|uz;uz;117;O‘zingizni tekshiring;E) Kuch yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v809edf88|uz;uz;118;O‘zingizni tekshiring;To‘g‘ri javob: D. Elektron manfiy zaryadli.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v106c7ead|uz;uz;119;O‘zingizni tekshiring;7. Bir jinsli maydon qayerda bo‘ladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8cc7bc0|uz;uz;120;O‘zingizni tekshiring;A) Kichik shar atrofida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf0e3d2ac|uz;uz;121;O‘zingizni tekshiring;B) O‘tkir uch yonida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7c72fd87|uz;uz;122;O‘zingizni tekshiring;D) Bitta elektron yonida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbb4db5ce|uz;uz;123;O‘zingizni tekshiring;E) Ikki parallel plastinka orasida;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v00053679|uz;uz;124;O‘zingizni tekshiring;To‘g‘ri javob: E. U yerda chiziqlar parallel va bir tekis.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v862e82eb|uz;uz;125;O‘zingizni tekshiring;8. Sinov zaryadi 5 marta oshirildi. Shu nuqtadagi E qanday o‘zgaradi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v78ec817e|uz;uz;126;O‘zingizni tekshiring;A) 5 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v51d14ccd|uz;uz;127;O‘zingizni tekshiring;B) 5 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8235c117|uz;uz;128;O‘zingizni tekshiring;D) 25 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v4535577b|uz;uz;129;O‘zingizni tekshiring;E) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdb910923|uz;uz;130;O‘zingizni tekshiring;To‘g‘ri javob: E. Kuch ham 5 marta ortadi, nisbat o‘sha.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v779ed1a1|uz;uz;131;O‘zingizni tekshiring;9. Zaryadli tomchi maydonda muallaq tursa, qaysi tenglik to‘g‘ri?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v44e5b8f1|uz;uz;132;O‘zingizni tekshiring;A) qE = 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v61b3da14|uz;uz;133;O‘zingizni tekshiring;B) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v90369717|uz;uz;134;O‘zingizni tekshiring;D) qE = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v43b9f51d|uz;uz;135;O‘zingizni tekshiring;E) q = m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v91e32980|uz;uz;136;O‘zingizni tekshiring;To‘g‘ri javob: D. Elektr kuch og‘irlikni muvozanatlaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v21e2c202|uz;uz;137;O‘zingizni tekshiring;10. Kuch chiziqlari zich joyda maydon qanday?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v309dc2fd|uz;uz;138;O‘zingizni tekshiring;A) Kuchli;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v709113dd|uz;uz;139;O‘zingizni tekshiring;B) Kuchsiz;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v954c9227|uz;uz;140;O‘zingizni tekshiring;D) Nol;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5d433e5b|uz;uz;141;O‘zingizni tekshiring;E) Teskari yo‘nalgan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdfc12598|uz;uz;142;O‘zingizni tekshiring;To‘g‘ri javob: A. Chiziqlar zichligi maydon kattaligini ko‘rsatadi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v714a2408|uz;uz;143;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf26a7f2b|uz;uz;144;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va1c4e89e|uz;uz;145;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v354dc9af|uz;uz;146;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6802cb46|uz;uz;147;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbc142b42|uz;uz;148;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbce2b0c5|uz;uz;149;Loyiha: maydon xaritasi;13. Loyiha: maydon xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v86fd15f9|uz;uz;150;Loyiha: maydon xaritasi;Vazifa. Zaryadlangan havo shari atrofidagi maydon yo‘nalishini yengil ip bilan tekshirib, xaritasini chizing.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v69e8cc6f|uz;uz;151;Loyiha: maydon xaritasi;Material: havo shari, jun mato, 3 sm li ingichka ip, plastik tayoqcha, katta qog‘oz;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vfd4d1930|uz;uz;152;Loyiha: maydon xaritasi;Cheklov: faqat ishqalash bilan zaryadlanadi, tarmoqqa ulanmaydi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v2d1f7961|uz;uz;153;Loyiha: maydon xaritasi;Mahsulot: ip yo‘nalishlari chizilgan xarita;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7b7b8483|uz;uz;154;Loyiha: maydon xaritasi;Sinash: har nuqtada uch marta, shardan 5, 10 va 20 sm da;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v618be87d|uz;uz;155;Loyiha: maydon xaritasi;Takomillashtirish: ikkinchi sharni qo‘yib, ikki zaryad xaritasini kompyuter modeli bilan solishtiring;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v00072456|uz;uz;156;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7b286294|uz;uz;157;Bilimlar xaritasi;Qiziqish. Tegmasdan sezadigan datchik;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve38a645c|uz;uz;158;Bilimlar xaritasi;Qurilma. Sensorli ekran;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v51ae8d11|uz;uz;159;Bilimlar xaritasi;Hodisa. Elektr maydon;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v625a73e7|uz;uz;160;Bilimlar xaritasi;Mavzu. E = F/q, masofa kvadrati;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6881b2e7|uz;uz;161;Bilimlar xaritasi;Tajriba. Sinov zaryadi va kuch datchigi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v364ef3d0|uz;uz;162;Bilimlar xaritasi;Kasb. Elektronika muhandisi, robot ustasi, dizayner;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vfbd86031|uz;uz;163;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd973e6df|uz;uz;164;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1aff5f56|uz;uz;165;Yakun;3.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8d72f25|uz;uz;166;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v961d7d46|uz;uz;167;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v70756044|uz;uz;168;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va47a0627|uz;uz;169;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v748d9131|uz;uz;170;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v182c8573|uz;uz;171;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v22d7310a|uz;uz;172;Manbalar;Asia Research News: tegmasdan sezadigan datchik.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6414178a|uz;uz;173;Manbalar;Li va boshqalar, Science and Technology of Advanced Materials, 2024-yil, DOI 10.1080/14686996.2024.2311635.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v54868594|uz;uz;174;Manbalar;OpenStax, University Physics 2, 5.1-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vecbb895d|uz;uz;175;Manbalar;UCLA: elektrostatika laboratoriyasi, masofa kvadrati qonunini tekshirish.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd39a143c|uz;uz;176;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vc3ba5dd9|uz;uz;80;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb97211ff|uz;uz;81;Haqiqiy suratlarda;Moyga sepilgan mayda yorma (manka) donalari ko‘rinmas elektr maydonni ko‘rsatib turibdi. Maydonda har bir donaning ikki uchi qarama-qarshi zaryadlanadi va donalar kuch chiziqlari bo‘ylab zanjir bo‘lib teriladi. Zanjirlar elektrodlar yonida zichlashadi: u yerda maydon kuchliroq. Tajribaga bir necha ming volt kerak, uni faqat o‘qituvchi ko‘rsatadi.;45;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vcab5975d|uz;uz;82;Haqiqiy suratlarda;Kichraytirilgan.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve7146260|uz;uz;83;Haqiqiy suratlarda;Bu suratda telefon ekranidagi shaffof o‘tkazgichlar to‘ri ko‘rinib turibdi. Odatda u ko‘zga tashlanmaydi. Barmoq ham o‘tkazgich: u yaqinlashganda maydonning bir qismi unga burilib ketadi va telefon tegilgan joyni topadi. Ekran quruq yog‘och qalamni ham shunday sezadimi?;35;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vcabaa8c8|uz;uz;84;Haqiqiy suratlarda;Kesilgan.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5c6aa23e|uz;uz;85;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5dca71fa|uz;uz;86;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v35cf693c|uz;uz;87;O‘zingizni tekshiring;1. Maydon kuchlanganligi qaysi formula bilan topiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vba832c11|uz;uz;88;O‘zingizni tekshiring;A) E = F/q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v63dc0c31|uz;uz;89;O‘zingizni tekshiring;B) E = Fq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v148873a7|uz;uz;90;O‘zingizni tekshiring;D) E = q/F;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6ec7ac2d|uz;uz;91;O‘zingizni tekshiring;E) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb6eaca45|uz;uz;92;O‘zingizni tekshiring;To‘g‘ri javob: A. Kuch zaryadga bo‘linadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8b91305|uz;uz;93;O‘zingizni tekshiring;2. Maydon kuchlanganligining birligi qaysi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v0cdc4049|uz;uz;94;O‘zingizni tekshiring;A) N/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v963b3f2e|uz;uz;95;O‘zingizni tekshiring;B) N·C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v9dbbb30d|uz;uz;96;O‘zingizni tekshiring;D) C/N;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8cdd97e9|uz;uz;97;O‘zingizni tekshiring;E) J/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb3334b1a|uz;uz;98;O‘zingizni tekshiring;To‘g‘ri javob: A. Nyuton kulonga bo‘linadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve2977255|uz;uz;99;O‘zingizni tekshiring;3. Kuch chiziqlari qayerdan boshlanadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v60e0252c|uz;uz;100;O‘zingizni tekshiring;A) Manfiy zaryaddan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7f573216|uz;uz;101;O‘zingizni tekshiring;B) Musbat zaryaddan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v243edd4c|uz;uz;102;O‘zingizni tekshiring;D) Yerdan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8ca0b2d3|uz;uz;103;O‘zingizni tekshiring;E) Neytral atomdan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vc5306475|uz;uz;104;O‘zingizni tekshiring;To‘g‘ri javob: B. Manfiy zaryadda tugaydi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v972e9bb6|uz;uz;105;O‘zingizni tekshiring;4. Masofa 4 marta ortsa, kichik zaryadning maydoni necha marta kamayadi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5be24ff7|uz;uz;106;O‘zingizni tekshiring;A) 4 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbab00f11|uz;uz;107;O‘zingizni tekshiring;B) 16 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v49a4b718|uz;uz;108;O‘zingizni tekshiring;D) 8 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v048d40bc|uz;uz;109;O‘zingizni tekshiring;E) 2 marta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf2add48c|uz;uz;110;O‘zingizni tekshiring;To‘g‘ri javob: B. 4 · 4 = 16.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v87c1c6a6|uz;uz;111;O‘zingizni tekshiring;5. 2 nC zaryadga 0,1 mN kuch ta’sir qildi. E qancha?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v9302abbd|uz;uz;112;O‘zingizni tekshiring;A) 5 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve85fb390|uz;uz;113;O‘zingizni tekshiring;B) 20 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6aa44f85|uz;uz;114;O‘zingizni tekshiring;D) 50 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6846f580|uz;uz;115;O‘zingizni tekshiring;E) 0,2 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdc3aee41|uz;uz;116;O‘zingizni tekshiring;To‘g‘ri javob: D. 10⁻⁴ N ni 2·10⁻⁹ C ga bo‘lamiz.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1887db8e|uz;uz;117;O‘zingizni tekshiring;6. Elektronga maydonda kuch qayoqqa yo‘nalgan?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v30c601bb|uz;uz;118;O‘zingizni tekshiring;A) Maydon bo‘ylab;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v571dbc43|uz;uz;119;O‘zingizni tekshiring;B) Maydonga tik;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v76e74caa|uz;uz;120;O‘zingizni tekshiring;D) Maydonga qarshi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve3c98246|uz;uz;121;O‘zingizni tekshiring;E) Kuch yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v809edf88|uz;uz;122;O‘zingizni tekshiring;To‘g‘ri javob: D. Elektron manfiy zaryadli.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v106c7ead|uz;uz;123;O‘zingizni tekshiring;7. Bir jinsli maydon qayerda bo‘ladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8cc7bc0|uz;uz;124;O‘zingizni tekshiring;A) Kichik shar atrofida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf0e3d2ac|uz;uz;125;O‘zingizni tekshiring;B) O‘tkir uch yonida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7c72fd87|uz;uz;126;O‘zingizni tekshiring;D) Bitta elektron yonida;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbb4db5ce|uz;uz;127;O‘zingizni tekshiring;E) Ikki parallel plastinka orasida;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v00053679|uz;uz;128;O‘zingizni tekshiring;To‘g‘ri javob: E. U yerda chiziqlar parallel va bir tekis.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v862e82eb|uz;uz;129;O‘zingizni tekshiring;8. Sinov zaryadi 5 marta oshirildi. Shu nuqtadagi E qanday o‘zgaradi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v78ec817e|uz;uz;130;O‘zingizni tekshiring;A) 5 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v51d14ccd|uz;uz;131;O‘zingizni tekshiring;B) 5 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8235c117|uz;uz;132;O‘zingizni tekshiring;D) 25 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v4535577b|uz;uz;133;O‘zingizni tekshiring;E) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdb910923|uz;uz;134;O‘zingizni tekshiring;To‘g‘ri javob: E. Kuch ham 5 marta ortadi, nisbat o‘sha.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v779ed1a1|uz;uz;135;O‘zingizni tekshiring;9. Zaryadli tomchi maydonda muallaq tursa, qaysi tenglik to‘g‘ri?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v44e5b8f1|uz;uz;136;O‘zingizni tekshiring;A) qE = 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v61b3da14|uz;uz;137;O‘zingizni tekshiring;B) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v90369717|uz;uz;138;O‘zingizni tekshiring;D) qE = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v43b9f51d|uz;uz;139;O‘zingizni tekshiring;E) q = m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v91e32980|uz;uz;140;O‘zingizni tekshiring;To‘g‘ri javob: D. Elektr kuch og‘irlikni muvozanatlaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v21e2c202|uz;uz;141;O‘zingizni tekshiring;10. Kuch chiziqlari zich joyda maydon qanday?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v309dc2fd|uz;uz;142;O‘zingizni tekshiring;A) Kuchli;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v709113dd|uz;uz;143;O‘zingizni tekshiring;B) Kuchsiz;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v954c9227|uz;uz;144;O‘zingizni tekshiring;D) Nol;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5d433e5b|uz;uz;145;O‘zingizni tekshiring;E) Teskari yo‘nalgan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdfc12598|uz;uz;146;O‘zingizni tekshiring;To‘g‘ri javob: A. Chiziqlar zichligi maydon kattaligini ko‘rsatadi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v714a2408|uz;uz;147;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf26a7f2b|uz;uz;148;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va1c4e89e|uz;uz;149;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v354dc9af|uz;uz;150;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6802cb46|uz;uz;151;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbc142b42|uz;uz;152;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbce2b0c5|uz;uz;153;Loyiha: maydon xaritasi;13. Loyiha: maydon xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v86fd15f9|uz;uz;154;Loyiha: maydon xaritasi;Vazifa. Zaryadlangan havo shari atrofidagi maydon yo‘nalishini yengil ip bilan tekshirib, xaritasini chizing.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v69e8cc6f|uz;uz;155;Loyiha: maydon xaritasi;Material: havo shari, jun mato, 3 sm li ingichka ip, plastik tayoqcha, katta qog‘oz;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vfd4d1930|uz;uz;156;Loyiha: maydon xaritasi;Cheklov: faqat ishqalash bilan zaryadlanadi, tarmoqqa ulanmaydi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v2d1f7961|uz;uz;157;Loyiha: maydon xaritasi;Mahsulot: ip yo‘nalishlari chizilgan xarita;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7b7b8483|uz;uz;158;Loyiha: maydon xaritasi;Sinash: har nuqtada uch marta, shardan 5, 10 va 20 sm da;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v618be87d|uz;uz;159;Loyiha: maydon xaritasi;Takomillashtirish: ikkinchi sharni qo‘yib, ikki zaryad xaritasini kompyuter modeli bilan solishtiring;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v00072456|uz;uz;160;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7b286294|uz;uz;161;Bilimlar xaritasi;Qiziqish. Tegmasdan sezadigan datchik;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve38a645c|uz;uz;162;Bilimlar xaritasi;Qurilma. Sensorli ekran;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v51ae8d11|uz;uz;163;Bilimlar xaritasi;Hodisa. Elektr maydon;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v625a73e7|uz;uz;164;Bilimlar xaritasi;Mavzu. E = F/q, masofa kvadrati;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6881b2e7|uz;uz;165;Bilimlar xaritasi;Tajriba. Sinov zaryadi va kuch datchigi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v364ef3d0|uz;uz;166;Bilimlar xaritasi;Kasb. Elektronika muhandisi, robot ustasi, dizayner;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vfbd86031|uz;uz;167;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd973e6df|uz;uz;168;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1aff5f56|uz;uz;169;Yakun;3.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8d72f25|uz;uz;170;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v961d7d46|uz;uz;171;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v70756044|uz;uz;172;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va47a0627|uz;uz;173;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v748d9131|uz;uz;174;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v182c8573|uz;uz;175;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v22d7310a|uz;uz;176;Manbalar;Asia Research News: tegmasdan sezadigan datchik.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6414178a|uz;uz;177;Manbalar;Li va boshqalar, Science and Technology of Advanced Materials, 2024-yil, DOI 10.1080/14686996.2024.2311635.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v54868594|uz;uz;178;Manbalar;OpenStax, University Physics 2, 5.1-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vecbb895d|uz;uz;179;Manbalar;UCLA: elektrostatika laboratoriyasi, masofa kvadrati qonunini tekshirish.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd39a143c|uz;uz;180;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v22f68983|ru;ru;1;;3.3. Взаимодействие зарядов. Электрическое поле;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v941f9330|ru;ru;2;;Датчик чувствует палец с 10 см, без касания. Что именно он чувствует?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v51ec8c69|ru;ru;3;Кожа, чувствующая без касания;1. Кожа, чувствующая без касания;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -201,7 +205,7 @@
 3-3|vc4ed0a3f|ru;ru;24;Кожа, чувствующая без касания;Проверено. 25 декабря 2026 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v7e125e74|ru;ru;25;Понаблюдайте и выдвиньте гипотезу;2. Понаблюдайте и выдвиньте гипотезу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v3b22af1a|ru;ru;26;Понаблюдайте и выдвиньте гипотезу;Надуйте два шарика и подвесьте их рядом на нитках. Оба потрите шерстью или волосами. Измерьте расстояние между ними. Затем внесите между ними лист бумаги, потом руку. Что изменилось?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va5151b78|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: берегите глаза: шарик может лопнуть. При аллергии на латекс возьмите шарик из фольги.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va5151b78|ru;ru;27;Понаблюдайте и выдвиньте гипотезу;Безопасность: берегите глаза: шарик может лопнуть. При аллергии на латекс возьмите вместо шарика два лёгких полиэтиленовых пакета.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v6285535d|ru;ru;28;Понаблюдайте и выдвиньте гипотезу;Запишите гипотезу так, чтобы её можно было проверить: «Если …, то …, потому что …». Вы заполните её в лаборатории.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v6473689b|ru;ru;29;Электрическое поле;3. Электрическое поле;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|vd08fc343|ru;ru;30;Электрическое поле;В пространстве вокруг заряда возникает электрическое поле. На другой заряд действует именно это поле. Поэтому действие ощущается без касания, даже в безвоздушном пространстве.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -254,103 +258,107 @@
 3-3|v32ee38c9|ru;ru;77;Вокруг нас и в технике;Биология. Акула чувствует электрическое поле добычи в тёмной воде. Почему это легче в солёной воде?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v64d5fa88|ru;ru;78;Вокруг нас и в технике;Вопрос об ответственности. Поверхность, чувствующая без касания, может записывать движения человека без его ведома. Нужно ли предупреждать о таком датчике в общественном месте?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v9b7f7e45|ru;ru;79;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v91a02326|ru;ru;80;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5c6aa23e|ru;ru;81;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5dca71fa|ru;ru;82;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v35cf693c|ru;ru;83;Проверьте себя;1. По какой формуле находят напряжённость поля?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vba832c11|ru;ru;84;Проверьте себя;A) E = F/q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v63dc0c31|ru;ru;85;Проверьте себя;B) E = Fq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v148873a7|ru;ru;86;Проверьте себя;D) E = q/F;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6ec7ac2d|ru;ru;87;Проверьте себя;E) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vb6eaca45|ru;ru;88;Проверьте себя;Верный ответ: A. Силу делят на заряд.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8b91305|ru;ru;89;Проверьте себя;2. Какова единица напряжённости поля?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v0cdc4049|ru;ru;90;Проверьте себя;A) Н/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v963b3f2e|ru;ru;91;Проверьте себя;B) Н·Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v9dbbb30d|ru;ru;92;Проверьте себя;D) Кл/Н;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8cdd97e9|ru;ru;93;Проверьте себя;E) Дж/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vb3334b1a|ru;ru;94;Проверьте себя;Верный ответ: A. Ньютон делят на кулон.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve2977255|ru;ru;95;Проверьте себя;3. Где начинаются силовые линии?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v60e0252c|ru;ru;96;Проверьте себя;A) На отрицательном заряде;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7f573216|ru;ru;97;Проверьте себя;B) На положительном заряде;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v243edd4c|ru;ru;98;Проверьте себя;D) На земле;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8ca0b2d3|ru;ru;99;Проверьте себя;E) На нейтральном атоме;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vc5306475|ru;ru;100;Проверьте себя;Верный ответ: B. Кончаются на отрицательном.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v972e9bb6|ru;ru;101;Проверьте себя;4. Во сколько раз ослабнет поле малого заряда, если расстояние вырастет в 4 раза?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5be24ff7|ru;ru;102;Проверьте себя;A) в 4 раза;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbab00f11|ru;ru;103;Проверьте себя;B) в 16 раз;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v49a4b718|ru;ru;104;Проверьте себя;D) в 8 раз;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v048d40bc|ru;ru;105;Проверьте себя;E) в 2 раза;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf2add48c|ru;ru;106;Проверьте себя;Верный ответ: B. 4 · 4 = 16.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v87c1c6a6|ru;ru;107;Проверьте себя;5. На заряд 2 нКл действует сила 0,1 мН. Чему равна E?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v9302abbd|ru;ru;108;Проверьте себя;A) 5 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve85fb390|ru;ru;109;Проверьте себя;B) 20 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6aa44f85|ru;ru;110;Проверьте себя;D) 50 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6846f580|ru;ru;111;Проверьте себя;E) 0,2 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdc3aee41|ru;ru;112;Проверьте себя;Верный ответ: D. Делим 10⁻⁴ Н на 2·10⁻⁹ Кл.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1887db8e|ru;ru;113;Проверьте себя;6. Куда направлена сила на электрон в поле?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v30c601bb|ru;ru;114;Проверьте себя;A) По полю;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v571dbc43|ru;ru;115;Проверьте себя;B) Перпендикулярно полю;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v76e74caa|ru;ru;116;Проверьте себя;D) Против поля;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve3c98246|ru;ru;117;Проверьте себя;E) Силы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v809edf88|ru;ru;118;Проверьте себя;Верный ответ: D. Электрон заряжен отрицательно.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v106c7ead|ru;ru;119;Проверьте себя;7. Где поле однородное?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8cc7bc0|ru;ru;120;Проверьте себя;A) Вокруг маленького шара;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf0e3d2ac|ru;ru;121;Проверьте себя;B) Около острия;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7c72fd87|ru;ru;122;Проверьте себя;D) Около одного электрона;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbb4db5ce|ru;ru;123;Проверьте себя;E) Между двумя параллельными пластинами;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v00053679|ru;ru;124;Проверьте себя;Верный ответ: E. Там линии параллельны и равномерны.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v862e82eb|ru;ru;125;Проверьте себя;8. Пробный заряд увеличили в 5 раз. Как изменится E в этой точке?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v78ec817e|ru;ru;126;Проверьте себя;A) Вырастет в 5 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v51d14ccd|ru;ru;127;Проверьте себя;B) Уменьшится в 5 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8235c117|ru;ru;128;Проверьте себя;D) Вырастет в 25 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v4535577b|ru;ru;129;Проверьте себя;E) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdb910923|ru;ru;130;Проверьте себя;Верный ответ: E. Сила тоже вырастет в 5 раз, отношение то же.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v779ed1a1|ru;ru;131;Проверьте себя;9. Капля висит в поле неподвижно. Какое равенство верно?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v44e5b8f1|ru;ru;132;Проверьте себя;A) qE = 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v61b3da14|ru;ru;133;Проверьте себя;B) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v90369717|ru;ru;134;Проверьте себя;D) qE = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v43b9f51d|ru;ru;135;Проверьте себя;E) q = m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v91e32980|ru;ru;136;Проверьте себя;Верный ответ: D. Электрическая сила уравновешивает вес.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v21e2c202|ru;ru;137;Проверьте себя;10. Каково поле там, где силовые линии гуще?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v309dc2fd|ru;ru;138;Проверьте себя;A) Сильное;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v709113dd|ru;ru;139;Проверьте себя;B) Слабое;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v954c9227|ru;ru;140;Проверьте себя;D) Нулевой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5d433e5b|ru;ru;141;Проверьте себя;E) Обратное;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdfc12598|ru;ru;142;Проверьте себя;Верный ответ: A. Густота линий показывает величину поля.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v714a2408|ru;ru;143;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf26a7f2b|ru;ru;144;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va1c4e89e|ru;ru;145;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v354dc9af|ru;ru;146;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6802cb46|ru;ru;147;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbc142b42|ru;ru;148;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbce2b0c5|ru;ru;149;Проект: карта поля;13. Проект: карта поля;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v86fd15f9|ru;ru;150;Проект: карта поля;Задача. Проверьте лёгкой ниткой направление поля вокруг заряженного воздушного шарика и нарисуйте его карту.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v69e8cc6f|ru;ru;151;Проект: карта поля;Материалы: воздушный шарик, шерстяная ткань, тонкая нитка длиной 3 см, пластиковая палочка, большой лист бумаги;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vfd4d1930|ru;ru;152;Проект: карта поля;Ограничения: заряжают только трением, к сети не подключают;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v2d1f7961|ru;ru;153;Проект: карта поля;Результат: карта с нарисованными направлениями нитки;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7b7b8483|ru;ru;154;Проект: карта поля;Испытание: три раза в каждой точке, на 5, 10 и 20 см от шарика;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v618be87d|ru;ru;155;Проект: карта поля;Улучшение: поставьте второй шарик и сравните карту двух зарядов с компьютерной моделью;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v00072456|ru;ru;156;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7b286294|ru;ru;157;Карта знаний;Интерес. Датчик, чувствующий без касания;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve38a645c|ru;ru;158;Карта знаний;Устройство. Сенсорный экран;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v51ae8d11|ru;ru;159;Карта знаний;Явление. Электрическое поле;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v625a73e7|ru;ru;160;Карта знаний;Тема. E = F/q, квадрат расстояния;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6881b2e7|ru;ru;161;Карта знаний;Опыт. Пробный заряд и датчик силы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v364ef3d0|ru;ru;162;Карта знаний;Профессия. Инженер-электронщик, робототехник, дизайнер;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vfbd86031|ru;ru;163;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd973e6df|ru;ru;164;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1aff5f56|ru;ru;165;Итог;Упражнение 3.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8d72f25|ru;ru;166;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v961d7d46|ru;ru;167;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v70756044|ru;ru;168;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va47a0627|ru;ru;169;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v748d9131|ru;ru;170;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v182c8573|ru;ru;171;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v22d7310a|ru;ru;172;Источники;Asia Research News: датчик, чувствующий без касания.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6414178a|ru;ru;173;Источники;Ли и др., Science and Technology of Advanced Materials, 2024 год, DOI 10.1080/14686996.2024.2311635.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v54868594|ru;ru;174;Источники;OpenStax, University Physics 2, раздел 5.1.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vecbb895d|ru;ru;175;Источники;UCLA: лаборатория электростатики, проверка закона квадрата расстояния.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd39a143c|ru;ru;176;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vc3ba5dd9|ru;ru;80;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb97211ff|ru;ru;81;На настоящих фотографиях;Крупинки манной крупы в масле показывают невидимое электрическое поле. В поле концы каждой крупинки заряжаются противоположно, и крупинки выстраиваются цепочками вдоль силовых линий. У электродов цепочки гуще: там поле сильнее. Для опыта нужно несколько тысяч вольт, его показывает только учитель.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vcab5975d|ru;ru;82;На настоящих фотографиях;Уменьшено.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve7146260|ru;ru;83;На настоящих фотографиях;На этом снимке видна сетка прозрачных проводников в экране телефона. Обычно она незаметна. Палец тоже проводник: когда он приближается, часть поля отклоняется к нему, и телефон находит место касания. Почувствует ли экран так же сухой деревянный карандаш?;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vcabaa8c8|ru;ru;84;На настоящих фотографиях;Кадрировано.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5c6aa23e|ru;ru;85;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5dca71fa|ru;ru;86;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v35cf693c|ru;ru;87;Проверьте себя;1. По какой формуле находят напряжённость поля?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vba832c11|ru;ru;88;Проверьте себя;A) E = F/q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v63dc0c31|ru;ru;89;Проверьте себя;B) E = Fq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v148873a7|ru;ru;90;Проверьте себя;D) E = q/F;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6ec7ac2d|ru;ru;91;Проверьте себя;E) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb6eaca45|ru;ru;92;Проверьте себя;Верный ответ: A. Силу делят на заряд.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8b91305|ru;ru;93;Проверьте себя;2. Какова единица напряжённости поля?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v0cdc4049|ru;ru;94;Проверьте себя;A) Н/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v963b3f2e|ru;ru;95;Проверьте себя;B) Н·Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v9dbbb30d|ru;ru;96;Проверьте себя;D) Кл/Н;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8cdd97e9|ru;ru;97;Проверьте себя;E) Дж/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb3334b1a|ru;ru;98;Проверьте себя;Верный ответ: A. Ньютон делят на кулон.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve2977255|ru;ru;99;Проверьте себя;3. Где начинаются силовые линии?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v60e0252c|ru;ru;100;Проверьте себя;A) На отрицательном заряде;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7f573216|ru;ru;101;Проверьте себя;B) На положительном заряде;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v243edd4c|ru;ru;102;Проверьте себя;D) На земле;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8ca0b2d3|ru;ru;103;Проверьте себя;E) На нейтральном атоме;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vc5306475|ru;ru;104;Проверьте себя;Верный ответ: B. Кончаются на отрицательном.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v972e9bb6|ru;ru;105;Проверьте себя;4. Во сколько раз ослабнет поле малого заряда, если расстояние вырастет в 4 раза?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5be24ff7|ru;ru;106;Проверьте себя;A) в 4 раза;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbab00f11|ru;ru;107;Проверьте себя;B) в 16 раз;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v49a4b718|ru;ru;108;Проверьте себя;D) в 8 раз;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v048d40bc|ru;ru;109;Проверьте себя;E) в 2 раза;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf2add48c|ru;ru;110;Проверьте себя;Верный ответ: B. 4 · 4 = 16.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v87c1c6a6|ru;ru;111;Проверьте себя;5. На заряд 2 нКл действует сила 0,1 мН. Чему равна E?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v9302abbd|ru;ru;112;Проверьте себя;A) 5 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve85fb390|ru;ru;113;Проверьте себя;B) 20 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6aa44f85|ru;ru;114;Проверьте себя;D) 50 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6846f580|ru;ru;115;Проверьте себя;E) 0,2 кН/Кл;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdc3aee41|ru;ru;116;Проверьте себя;Верный ответ: D. Делим 10⁻⁴ Н на 2·10⁻⁹ Кл.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1887db8e|ru;ru;117;Проверьте себя;6. Куда направлена сила на электрон в поле?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v30c601bb|ru;ru;118;Проверьте себя;A) По полю;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v571dbc43|ru;ru;119;Проверьте себя;B) Перпендикулярно полю;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v76e74caa|ru;ru;120;Проверьте себя;D) Против поля;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve3c98246|ru;ru;121;Проверьте себя;E) Силы нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v809edf88|ru;ru;122;Проверьте себя;Верный ответ: D. Электрон заряжен отрицательно.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v106c7ead|ru;ru;123;Проверьте себя;7. Где поле однородное?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8cc7bc0|ru;ru;124;Проверьте себя;A) Вокруг маленького шара;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf0e3d2ac|ru;ru;125;Проверьте себя;B) Около острия;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7c72fd87|ru;ru;126;Проверьте себя;D) Около одного электрона;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbb4db5ce|ru;ru;127;Проверьте себя;E) Между двумя параллельными пластинами;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v00053679|ru;ru;128;Проверьте себя;Верный ответ: E. Там линии параллельны и равномерны.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v862e82eb|ru;ru;129;Проверьте себя;8. Пробный заряд увеличили в 5 раз. Как изменится E в этой точке?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v78ec817e|ru;ru;130;Проверьте себя;A) Вырастет в 5 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v51d14ccd|ru;ru;131;Проверьте себя;B) Уменьшится в 5 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8235c117|ru;ru;132;Проверьте себя;D) Вырастет в 25 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v4535577b|ru;ru;133;Проверьте себя;E) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdb910923|ru;ru;134;Проверьте себя;Верный ответ: E. Сила тоже вырастет в 5 раз, отношение то же.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v779ed1a1|ru;ru;135;Проверьте себя;9. Заряженная капля висит в поле неподвижно. Какое равенство верно?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v44e5b8f1|ru;ru;136;Проверьте себя;A) qE = 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v61b3da14|ru;ru;137;Проверьте себя;B) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v90369717|ru;ru;138;Проверьте себя;D) qE = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v43b9f51d|ru;ru;139;Проверьте себя;E) q = m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v91e32980|ru;ru;140;Проверьте себя;Верный ответ: D. Электрическая сила уравновешивает вес.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v21e2c202|ru;ru;141;Проверьте себя;10. Каково поле там, где силовые линии гуще?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v309dc2fd|ru;ru;142;Проверьте себя;A) Сильное;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v709113dd|ru;ru;143;Проверьте себя;B) Слабое;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v954c9227|ru;ru;144;Проверьте себя;D) Нулевой;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5d433e5b|ru;ru;145;Проверьте себя;E) Обратное;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdfc12598|ru;ru;146;Проверьте себя;Верный ответ: A. Густота линий показывает величину поля.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v714a2408|ru;ru;147;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf26a7f2b|ru;ru;148;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va1c4e89e|ru;ru;149;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v354dc9af|ru;ru;150;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6802cb46|ru;ru;151;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbc142b42|ru;ru;152;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbce2b0c5|ru;ru;153;Проект: карта поля;13. Проект: карта поля;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v86fd15f9|ru;ru;154;Проект: карта поля;Задача. Проверьте лёгкой ниткой направление поля вокруг заряженного воздушного шарика и нарисуйте его карту.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v69e8cc6f|ru;ru;155;Проект: карта поля;Материалы: воздушный шарик, шерстяная ткань, тонкая нитка длиной 3 см, пластиковая палочка, большой лист бумаги;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vfd4d1930|ru;ru;156;Проект: карта поля;Ограничения: заряжают только трением, к сети не подключают;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v2d1f7961|ru;ru;157;Проект: карта поля;Результат: карта с нарисованными направлениями нитки;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7b7b8483|ru;ru;158;Проект: карта поля;Испытание: три раза в каждой точке, на 5, 10 и 20 см от шарика;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v618be87d|ru;ru;159;Проект: карта поля;Улучшение: поставьте второй шарик и сравните карту двух зарядов с компьютерной моделью;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v00072456|ru;ru;160;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7b286294|ru;ru;161;Карта знаний;Интерес. Датчик, чувствующий без касания;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve38a645c|ru;ru;162;Карта знаний;Устройство. Сенсорный экран;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v51ae8d11|ru;ru;163;Карта знаний;Явление. Электрическое поле;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v625a73e7|ru;ru;164;Карта знаний;Тема. E = F/q, квадрат расстояния;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6881b2e7|ru;ru;165;Карта знаний;Опыт. Пробный заряд и датчик силы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v364ef3d0|ru;ru;166;Карта знаний;Профессия. Инженер-электронщик, робототехник, дизайнер;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vfbd86031|ru;ru;167;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd973e6df|ru;ru;168;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1aff5f56|ru;ru;169;Итог;Упражнение 3.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8d72f25|ru;ru;170;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v961d7d46|ru;ru;171;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v70756044|ru;ru;172;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va47a0627|ru;ru;173;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v748d9131|ru;ru;174;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v182c8573|ru;ru;175;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v22d7310a|ru;ru;176;Источники;Asia Research News: датчик, чувствующий без касания.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6414178a|ru;ru;177;Источники;Ли и др., Science and Technology of Advanced Materials, 2024 год, DOI 10.1080/14686996.2024.2311635.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v54868594|ru;ru;178;Источники;OpenStax, University Physics 2, раздел 5.1.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vecbb895d|ru;ru;179;Источники;UCLA: лаборатория электростатики, проверка закона квадрата расстояния.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd39a143c|ru;ru;180;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v22f68983|en;en;1;;3.3. How charges interact. The electric field;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v941f9330|en;en;2;;A sensor detects a finger from 10 cm away, without touching. What is it sensing?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v51ec8c69|en;en;3;Skin that senses without touch;1. Skin that senses without touch;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -377,7 +385,7 @@
 3-3|vc4ed0a3f|en;en;24;Skin that senses without touch;Checked. 25 December 2026;2;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v7e125e74|en;en;25;Observe and make a hypothesis;2. Observe and make a hypothesis;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v3b22af1a|en;en;26;Observe and make a hypothesis;Blow up two balloons and hang them side by side on threads. Rub both with wool or hair. Measure the distance between them. Then put a sheet of paper between them, and then your hand. What changed?;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va5151b78|en;en;27;Observe and make a hypothesis;Safety: protect your eyes in case a balloon bursts. If you are allergic to latex, use a foil balloon.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va5151b78|en;en;27;Observe and make a hypothesis;Safety: protect your eyes in case a balloon bursts. If you are allergic to latex, use two light polythene bags instead of a balloon.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v6473689b|en;en;29;The electric field;3. The electric field;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|vd08fc343|en;en;30;The electric field;In the space around a charge there is an electric field. It is this field that acts on another charge. That is why the effect is felt without touching, even in a vacuum.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -389,7 +397,7 @@
 3-3|vae8c9b4f|en;en;36;What does the force depend on?;4. What does the force depend on?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v22227ff3|en;en;37;What does the force depend on?;Experiments show three things:;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v32041be8|en;en;38;What does the force depend on?;"the force grows as many times as the product of the charges;";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1e5f9d5e|en;en;39;What does the force depend on?;"when the distance grows 2 times the force becomes 4 times smaller, and 3 times gives 9 times smaller;";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1e5f9d5e|en;en;39;What does the force depend on?;"when the distance grows 2 times the force becomes 4 times smaller, and when it grows 3 times, 9 times smaller;";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|vbfffc59b|en;en;40;What does the force depend on?;the force acts along the line joining the two charges and is equal on both, even if the charges differ (Newton's third law).;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|vf5e020b2|en;en;41;What does the force depend on?;"Inside an insulator such as oil or water the force is weaker than in air. You will learn the full formula in a higher grade; for now ratios are enough.";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|va57e856e|en;en;42;3D laboratory: measuring the electric field;5. 3D laboratory: measuring the electric field;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -430,100 +438,104 @@
 3-3|v32ee38c9|en;en;77;Around us and in technology;Biology. A shark senses the electric field of its prey in dark water. Why is this easier in salt water?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v64d5fa88|en;en;78;Around us and in technology;A question of responsibility. A surface that senses without touch can record a person's movements without their knowing. Should there be a warning about such a sensor in a public place?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 3-3|v9b7f7e45|en;en;79;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v91a02326|en;en;80;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5c6aa23e|en;en;81;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5dca71fa|en;en;82;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v35cf693c|en;en;83;Check yourself;1. Which formula gives the field strength?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vba832c11|en;en;84;Check yourself;A) E = F/q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v63dc0c31|en;en;85;Check yourself;B) E = Fq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v148873a7|en;en;86;Check yourself;D) E = q/F;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6ec7ac2d|en;en;87;Check yourself;E) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vb6eaca45|en;en;88;Check yourself;Correct answer: A. The force is divided by the charge.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8b91305|en;en;89;Check yourself;2. What is the unit of field strength?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v0cdc4049|en;en;90;Check yourself;A) N/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v963b3f2e|en;en;91;Check yourself;B) N·C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v9dbbb30d|en;en;92;Check yourself;D) C/N;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8cdd97e9|en;en;93;Check yourself;E) J/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vb3334b1a|en;en;94;Check yourself;Correct answer: A. Newtons are divided by coulombs.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve2977255|en;en;95;Check yourself;3. Where do field lines start?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v60e0252c|en;en;96;Check yourself;A) On a negative charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7f573216|en;en;97;Check yourself;B) On a positive charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v243edd4c|en;en;98;Check yourself;D) On the ground;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8ca0b2d3|en;en;99;Check yourself;E) On a neutral atom;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vc5306475|en;en;100;Check yourself;Correct answer: B. They end on a negative one.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v972e9bb6|en;en;101;Check yourself;4. How many times weaker is the field of a small charge at 4 times the distance?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5be24ff7|en;en;102;Check yourself;A) 4 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbab00f11|en;en;103;Check yourself;B) 16 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v49a4b718|en;en;104;Check yourself;D) 8 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v048d40bc|en;en;105;Check yourself;E) 2 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf2add48c|en;en;106;Check yourself;Correct answer: B. 4 · 4 = 16.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v87c1c6a6|en;en;107;Check yourself;5. A force of 0.1 mN acts on a 2 nC charge. What is E?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v9302abbd|en;en;108;Check yourself;A) 5 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve85fb390|en;en;109;Check yourself;B) 20 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6aa44f85|en;en;110;Check yourself;D) 50 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6846f580|en;en;111;Check yourself;E) 0.2 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdc3aee41|en;en;112;Check yourself;Correct answer: D. Divide 10⁻⁴ N by 2·10⁻⁹ C.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1887db8e|en;en;113;Check yourself;6. Which way is the force on an electron in a field?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v30c601bb|en;en;114;Check yourself;A) Along the field;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v571dbc43|en;en;115;Check yourself;B) At right angles to the field;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v76e74caa|en;en;116;Check yourself;D) Against the field;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve3c98246|en;en;117;Check yourself;E) There is no force;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v809edf88|en;en;118;Check yourself;Correct answer: D. An electron is negative.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v106c7ead|en;en;119;Check yourself;7. Where is the field uniform?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8cc7bc0|en;en;120;Check yourself;A) Around a small sphere;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf0e3d2ac|en;en;121;Check yourself;B) Near a sharp tip;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7c72fd87|en;en;122;Check yourself;D) Near a single electron;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbb4db5ce|en;en;123;Check yourself;E) Between two parallel plates;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v00053679|en;en;124;Check yourself;Correct answer: E. The lines are parallel and evenly spaced there.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v862e82eb|en;en;125;Check yourself;8. The test charge was made 5 times larger. How does E at that point change?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v78ec817e|en;en;126;Check yourself;A) It becomes 5 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v51d14ccd|en;en;127;Check yourself;B) It becomes 5 times smaller;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v8235c117|en;en;128;Check yourself;D) It becomes 25 times larger;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v4535577b|en;en;129;Check yourself;E) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdb910923|en;en;130;Check yourself;"Correct answer: E. The force also grows 5 times; the ratio is the same.";6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v779ed1a1|en;en;131;Check yourself;9. A charged drop hangs still in a field. Which equation is right?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v44e5b8f1|en;en;132;Check yourself;A) qE = 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v61b3da14|en;en;133;Check yourself;B) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v90369717|en;en;134;Check yourself;D) qE = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v43b9f51d|en;en;135;Check yourself;E) q = m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v91e32980|en;en;136;Check yourself;Correct answer: D. The electric force balances the weight.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v21e2c202|en;en;137;Check yourself;10. What is the field like where the lines are dense?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v309dc2fd|en;en;138;Check yourself;A) Strong;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v709113dd|en;en;139;Check yourself;B) Weak;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v954c9227|en;en;140;Check yourself;D) Zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v5d433e5b|en;en;141;Check yourself;E) Reversed;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vdfc12598|en;en;142;Check yourself;Correct answer: A. The density of the lines shows the size of the field.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v714a2408|en;en;143;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vf26a7f2b|en;en;144;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va1c4e89e|en;en;145;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v354dc9af|en;en;146;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6802cb46|en;en;147;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbc142b42|en;en;148;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vbce2b0c5|en;en;149;Project: a field map;13. Project: a field map;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v86fd15f9|en;en;150;Project: a field map;Task. Use a light thread to test the direction of the field around a charged balloon and draw its map.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v69e8cc6f|en;en;151;Project: a field map;Materials: a balloon, a wool cloth, a thin thread 3 cm long, a plastic stick, a large sheet of paper;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vfd4d1930|en;en;152;Project: a field map;"Limits: charge only by rubbing; do not connect to the mains";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v2d1f7961|en;en;153;Project: a field map;Product: a map with the thread directions drawn;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7b7b8483|en;en;154;Project: a field map;Testing: three times at each point, 5, 10 and 20 cm from the balloon;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v618be87d|en;en;155;Project: a field map;Improvement: add a second balloon and compare the map of two charges with the computer model;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v00072456|en;en;156;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v7b286294|en;en;157;Knowledge map;Interest. A sensor that works without touch;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|ve38a645c|en;en;158;Knowledge map;Device. Touch screen;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v51ae8d11|en;en;159;Knowledge map;Phenomenon. The electric field;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v625a73e7|en;en;160;Knowledge map;Topic. E = F/q, distance squared;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6881b2e7|en;en;161;Knowledge map;Experiment. Test charge and force sensor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v364ef3d0|en;en;162;Knowledge map;Career. Electronics engineer, robot builder, designer;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vfbd86031|en;en;163;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd973e6df|en;en;164;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v1aff5f56|en;en;165;Wrap-up;Exercise 3.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd8d72f25|en;en;166;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v961d7d46|en;en;167;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v70756044|en;en;168;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|va47a0627|en;en;169;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v748d9131|en;en;170;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v182c8573|en;en;171;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v22d7310a|en;en;172;Sources;Asia Research News: a sensor that works without touch.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v6414178a|en;en;173;Sources;Li et al., Science and Technology of Advanced Materials, 2024, DOI 10.1080/14686996.2024.2311635.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|v54868594|en;en;174;Sources;OpenStax, University Physics 2, section 5.1.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vecbb895d|en;en;175;Sources;UCLA: electrostatics laboratory, testing the inverse square law.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-3-3|vd39a143c|en;en;176;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vc3ba5dd9|en;en;80;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb97211ff|en;en;81;In real photographs;Grains of semolina in oil reveal an invisible electric field. In the field, the two ends of each grain become oppositely charged, and the grains line up in chains along the field lines. The chains crowd together near the electrodes, where the field is stronger. The experiment needs several thousand volts, so only a teacher should show it.;30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vcab5975d|en;en;82;In real photographs;Reduced in size.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve7146260|en;en;83;In real photographs;This photo shows the grid of transparent conductors in a phone screen. Usually it goes unnoticed. A finger is a conductor too: as it comes near, part of the field bends towards it, and the phone finds the point of touch. Would the screen sense a dry wooden pencil in the same way?;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vcabaa8c8|en;en;84;In real photographs;Cropped.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5c6aa23e|en;en;85;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5dca71fa|en;en;86;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v35cf693c|en;en;87;Check yourself;1. Which formula gives the field strength?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vba832c11|en;en;88;Check yourself;A) E = F/q;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v63dc0c31|en;en;89;Check yourself;B) E = Fq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v148873a7|en;en;90;Check yourself;D) E = q/F;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6ec7ac2d|en;en;91;Check yourself;E) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb6eaca45|en;en;92;Check yourself;Correct answer: A. The force is divided by the charge.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8b91305|en;en;93;Check yourself;2. What is the unit of field strength?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v0cdc4049|en;en;94;Check yourself;A) N/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v963b3f2e|en;en;95;Check yourself;B) N·C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v9dbbb30d|en;en;96;Check yourself;D) C/N;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8cdd97e9|en;en;97;Check yourself;E) J/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vb3334b1a|en;en;98;Check yourself;Correct answer: A. Newtons are divided by coulombs.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve2977255|en;en;99;Check yourself;3. Where do field lines start?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v60e0252c|en;en;100;Check yourself;A) On a negative charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7f573216|en;en;101;Check yourself;B) On a positive charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v243edd4c|en;en;102;Check yourself;D) On the ground;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8ca0b2d3|en;en;103;Check yourself;E) On a neutral atom;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vc5306475|en;en;104;Check yourself;Correct answer: B. They end on a negative one.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v972e9bb6|en;en;105;Check yourself;4. How many times weaker is the field of a small charge at 4 times the distance?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5be24ff7|en;en;106;Check yourself;A) 4 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbab00f11|en;en;107;Check yourself;B) 16 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v49a4b718|en;en;108;Check yourself;D) 8 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v048d40bc|en;en;109;Check yourself;E) 2 times;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf2add48c|en;en;110;Check yourself;Correct answer: B. 4 · 4 = 16.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v87c1c6a6|en;en;111;Check yourself;5. A force of 0.1 mN acts on a 2 nC charge. What is E?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v9302abbd|en;en;112;Check yourself;A) 5 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve85fb390|en;en;113;Check yourself;B) 20 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6aa44f85|en;en;114;Check yourself;D) 50 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6846f580|en;en;115;Check yourself;E) 0.2 kN/C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdc3aee41|en;en;116;Check yourself;Correct answer: D. Divide 10⁻⁴ N by 2·10⁻⁹ C.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1887db8e|en;en;117;Check yourself;6. Which way is the force on an electron in a field?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v30c601bb|en;en;118;Check yourself;A) Along the field;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v571dbc43|en;en;119;Check yourself;B) At right angles to the field;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v76e74caa|en;en;120;Check yourself;D) Against the field;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve3c98246|en;en;121;Check yourself;E) There is no force;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v809edf88|en;en;122;Check yourself;Correct answer: D. An electron is negative.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v106c7ead|en;en;123;Check yourself;7. Where is the field uniform?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8cc7bc0|en;en;124;Check yourself;A) Around a small sphere;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf0e3d2ac|en;en;125;Check yourself;B) Near a sharp tip;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7c72fd87|en;en;126;Check yourself;D) Near a single electron;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbb4db5ce|en;en;127;Check yourself;E) Between two parallel plates;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v00053679|en;en;128;Check yourself;Correct answer: E. The lines are parallel and evenly spaced there.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v862e82eb|en;en;129;Check yourself;8. The test charge was made 5 times larger. How does E at that point change?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v78ec817e|en;en;130;Check yourself;A) It becomes 5 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v51d14ccd|en;en;131;Check yourself;B) It becomes 5 times smaller;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v8235c117|en;en;132;Check yourself;D) It becomes 25 times larger;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v4535577b|en;en;133;Check yourself;E) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdb910923|en;en;134;Check yourself;"Correct answer: E. The force also grows 5 times; the ratio is the same.";6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v779ed1a1|en;en;135;Check yourself;9. A charged drop hangs still in a field. Which equation is right?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v44e5b8f1|en;en;136;Check yourself;A) qE = 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v61b3da14|en;en;137;Check yourself;B) E = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v90369717|en;en;138;Check yourself;D) qE = mg;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v43b9f51d|en;en;139;Check yourself;E) q = m;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v91e32980|en;en;140;Check yourself;Correct answer: D. The electric force balances the weight.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v21e2c202|en;en;141;Check yourself;10. What is the field like where the lines are dense?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v309dc2fd|en;en;142;Check yourself;A) Strong;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v709113dd|en;en;143;Check yourself;B) Weak;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v954c9227|en;en;144;Check yourself;D) Zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v5d433e5b|en;en;145;Check yourself;E) Reversed;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vdfc12598|en;en;146;Check yourself;Correct answer: A. The density of the lines shows the size of the field.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v714a2408|en;en;147;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vf26a7f2b|en;en;148;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va1c4e89e|en;en;149;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v354dc9af|en;en;150;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6802cb46|en;en;151;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbc142b42|en;en;152;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vbce2b0c5|en;en;153;Project: a field map;13. Project: a field map;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v86fd15f9|en;en;154;Project: a field map;Task. Use a light thread to test the direction of the field around a charged balloon and draw its map.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v69e8cc6f|en;en;155;Project: a field map;Materials: a balloon, a wool cloth, a thin thread 3 cm long, a plastic stick, a large sheet of paper;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vfd4d1930|en;en;156;Project: a field map;"Limits: charge only by rubbing; do not connect to the mains";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v2d1f7961|en;en;157;Project: a field map;Product: a map with the thread directions drawn;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7b7b8483|en;en;158;Project: a field map;Testing: three times at each point, 5, 10 and 20 cm from the balloon;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v618be87d|en;en;159;Project: a field map;Improvement: add a second balloon and compare the map of two charges with the computer model;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v00072456|en;en;160;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v7b286294|en;en;161;Knowledge map;Interest. A sensor that works without touch;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|ve38a645c|en;en;162;Knowledge map;Device. Touch screen;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v51ae8d11|en;en;163;Knowledge map;Phenomenon. The electric field;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v625a73e7|en;en;164;Knowledge map;Topic. E = F/q, distance squared;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6881b2e7|en;en;165;Knowledge map;Experiment. Test charge and force sensor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v364ef3d0|en;en;166;Knowledge map;Career. Electronics engineer, robot builder, designer;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vfbd86031|en;en;167;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd973e6df|en;en;168;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v1aff5f56|en;en;169;Wrap-up;Exercise 3.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd8d72f25|en;en;170;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v961d7d46|en;en;171;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v70756044|en;en;172;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|va47a0627|en;en;173;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v748d9131|en;en;174;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v182c8573|en;en;175;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v22d7310a|en;en;176;Sources;Asia Research News: a sensor that works without touch.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v6414178a|en;en;177;Sources;Li et al., Science and Technology of Advanced Materials, 2024, DOI 10.1080/14686996.2024.2311635.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|v54868594|en;en;178;Sources;OpenStax, University Physics 2, section 5.1.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vecbb895d|en;en;179;Sources;UCLA: electrostatics laboratory, testing the inverse square law.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+3-3|vd39a143c|en;en;180;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

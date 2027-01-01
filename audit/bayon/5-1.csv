@@ -175,7 +175,7 @@
 5-1|vd9dc670a|ru;ru;2;;Ток зажигает лампу, греет чайник, поднимает лифт. Можно ли сравнить эти работы одной мерой?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vf305b66c|ru;ru;3;Искусственная мышца подняла груз в 250 раз тяжелее себя;1. Искусственная мышца подняла груз в 250 раз тяжелее себя;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v7e5f48aa|ru;ru;4;Искусственная мышца подняла груз в 250 раз тяжелее себя;5 декабря 2025 года учёные Шанхайского университета Цзяотун опубликовали статью о мягкой искусственной мышце, которая сокращается от электричества. Мышца массой всего 1,2 г поднимала и опускала груз 300 г. В ней нет ни мотора, ни шестерён.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|v4ea18897|ru;ru;5;Искусственная мышца подняла груз в 250 раз тяжелее себя;Исследователи сравнивают такие материалы не по тому, «сколько граммов подняли», а по тому, сколько джоулей работы может совершить один килограмм: у этого материала 375 Дж. Общая мера для электрических устройств это совершённая работа.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|v4ea18897|ru;ru;5;Искусственная мышца подняла груз в 250 раз тяжелее себя;Исследователи сравнивают такие материалы не по тому, «сколько граммов подняли», а по тому, сколько джоулей работы может совершить один килограмм: у этого материала 375 Дж. Общая мера для электрических устройств — это совершённая работа.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v0d3d9581|ru;ru;6;Искусственная мышца подняла груз в 250 раз тяжелее себя;"Сообщение Национального фонда естественных наук Китая (NSFC); статья в журнале Science, 05.12.2025. Лабораторный образец.";11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v9d298d37|ru;ru;7;Искусственная мышца подняла груз в 250 раз тяжелее себя;Проблемный вопрос. Два мотора подняли одинаковый груз на одинаковую высоту. Первый быстро, второй медленно. В каком случае ток совершил больше работы? Или поровну?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v583c99b4|ru;ru;8;Искусственная мышца подняла груз в 250 раз тяжелее себя;К концу урока вы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -233,7 +233,7 @@
 5-1|v174cdc3d|ru;ru;60;Верны ли эти утверждения?;1. «Время можно подставить в минутах».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|va96dca80|ru;ru;61;Верны ли эти утверждения?;Чтобы получить джоули, время берут в секундах. С минутами результат выйдет в 60 раз меньше. Проверьте снова: 2 А, 220 В, 5 минут: не 2200 Дж, а 132 000 Дж. Сравните это с чайником.;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vb9735b12|ru;ru;62;Верны ли эти утверждения?;2. «Медленный мотор совершает меньше работы».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|v8036861c|ru;ru;63;Верны ли эти утверждения?;Ток может быть малым, но время долгим. Работа это произведение U, I и t. Проверьте снова: сравните в своей таблице строки 4,5 В и 9 В.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|v8036861c|ru;ru;63;Верны ли эти утверждения?;Ток может быть малым, но время долгим. Работа — это произведение U, I и t. Проверьте снова: сравните в своей таблице строки 4,5 В и 9 В.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v1c9d86ed|ru;ru;64;Верны ли эти утверждения?;3. «Вся работа тока становится полезной».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vea0e572d|ru;ru;65;Верны ли эти утверждения?;Греются и мотор, и провод. Ни у одного мотора полезная доля не равна 100%. Проверьте снова: почему в лаборатории доли для 100 г и 500 г разные?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v873473ba|ru;ru;66;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -272,7 +272,7 @@
 5-1|v7ef75a68|ru;ru;99;Проверьте себя;A) 6,25 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vd729cc6a|ru;ru;100;Проверьте себя;B) 29 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v9d118c9f|ru;ru;101;Проверьте себя;D) 0,16 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|vf93c72e1|ru;ru;102;Проверьте себя;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|vf93c72e1|ru;ru;102;Проверьте себя;E) 100 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vb2e3f3cf|ru;ru;103;Проверьте себя;Верный ответ: E. 25 · 4 = 100.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vd6941d88|ru;ru;104;Проверьте себя;5. Для какого прибора полностью подходит A = U²·t/R?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v99c95ae6|ru;ru;105;Проверьте себя;A) для вращающегося мотора;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -336,7 +336,7 @@
 5-1|vd8d72f25|ru;ru;163;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v961d7d46|ru;ru;164;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v70756044|ru;ru;165;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v4fe1ce0c|ru;ru;169;Источники;NSFC: искусственная мышца на электричестве, статья от 5 декабря 2025 года, Science, DOI 10.1126/science.adr3521 (числа взяты из сообщения).;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -409,7 +409,7 @@
 5-1|v1c9d86ed|en;en;64;Are these ideas right?;3. “All the work of the current becomes useful”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vea0e572d|en;en;65;Are these ideas right?;Both the motor and the wire heat up. No motor has a useful share of 100%. Check again: why are the shares for 100 g and 500 g different in the lab?;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v873473ba|en;en;66;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|v6852ffce|en;en;67;Around us and in technology;Lift. Even an empty lift takes current: to move the cabin and the cable and against friction.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|v6852ffce|en;en;67;Around us and in technology;Lift. Even an empty lift takes current: to move the cabin and the cable and to overcome friction.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v31634412|en;en;68;Around us and in technology;Water pump. The deeper the well, the more joules each bucket needs.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vb29b81b6|en;en;69;Around us and in technology;Electric scooter. The battery runs down faster uphill than on a flat road.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v939212fe|en;en;70;Around us and in technology;Lifting without a motor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -470,7 +470,7 @@
 5-1|v6788d949|en;en;125;Check yourself;D) 20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v87c4c646|en;en;126;Check yourself;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vfca45949|en;en;127;Check yourself;Correct answer: B. 400 : 500 = 0.8.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|vd1aaebd6|en;en;128;Check yourself;9. What number stands for 2 minutes to get joules?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|vd1aaebd6|en;en;128;Check yourself;9. What number do you put in for 2 minutes to get joules?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|vaac10948|en;en;129;Check yourself;A) 120;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v100da8a6|en;en;130;Check yourself;B) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v58e546ff|en;en;131;Check yourself;D) 0.03;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -508,7 +508,7 @@
 5-1|vd8d72f25|en;en;163;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v961d7d46|en;en;164;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v70756044|en;en;165;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-1|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-1|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-1|v4fe1ce0c|en;en;169;Sources;NSFC: an electrically driven artificial muscle, paper of 5 December 2025, Science, DOI 10.1126/science.adr3521 (numbers taken from the news).;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

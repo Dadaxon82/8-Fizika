@@ -54,7 +54,7 @@
 4-1|v3b24b763|uz;uz;53;Elektronlar sekin, chiroq nega darrov yonadi?;Siljish tezligi sekundiga millimetrning ulushi, xolos. Lekin elektronlar simda oldindan bor. Kalit ulanganda elektr maydon butun zanjir bo‘ylab juda tez, yorug‘lik tezligiga yaqin tezlikda tarqaladi va hamma joydagi elektronlar deyarli birga qo‘zg‘aladi. Suv to‘la shlangda ham shunday: jo‘mrak ochilishi bilan narigi uchidan suv chiqadi, garchi jo‘mrakdagi suv hali yetib bormagan bo‘lsa ham.;50;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v1a6a3e80|uz;uz;54;Birinchi baho: elektron qancha yo‘l bosadi?;7. Birinchi baho: elektron qancha yo‘l bosadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v496ed87f|uz;uz;55;Birinchi baho: elektron qancha yo‘l bosadi?;"s teng v t. s — siljish, m; v — elektronlarning tartibli siljish tezligi, m/s; t — vaqt, s.";12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbb3ea09c|uz;uz;56;Birinchi baho: elektron qancha yo‘l bosadi?;Bu yerda v elektronning betartib harakat tezligi emas (u ming marta-ming marta katta), balki butun «olomon»ning siljish tezligi. Formula tok o‘zgarmas bo‘lganda ishlaydi.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbb3ea09c|uz;uz;56;Birinchi baho: elektron qancha yo‘l bosadi?;Bu yerda v elektronning betartib harakat tezligi emas (u milliardlab marta katta), balki butun «olomon»ning siljish tezligi. Formula tok o‘zgarmas bo‘lganda ishlaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v437e98f1|uz;uz;57;Birinchi baho: elektron qancha yo‘l bosadi?;Yechim namunasi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|vc6fe6d99|uz;uz;58;Birinchi baho: elektron qancha yo‘l bosadi?;1 mm² mis simda 1 A tokda siljish tezligi 0,074 mm/s. Kalitdan chiroqgacha 5 m. Bitta elektron bu yo‘lni qancha vaqtda bosadi?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v6ef25e68|uz;uz;59;Birinchi baho: elektron qancha yo‘l bosadi?;Berilgan: s = 5 m = 5000 mm, v = 0,074 mm/s.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -78,102 +78,106 @@
 4-1|v79bcfaca|uz;uz;77;Atrofimizda va texnologiyada;Informatika. Kalitning ikki holati 1 va 0 ga mos. Ikkita kalit ketma-ket tursa, qaysi mantiqiy amal chiqadi?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v43e065ea|uz;uz;78;Atrofimizda va texnologiyada;Mas’uliyat savoli. Eskirgan telefonda mis, oltin va zaharli moddalar bor. Uni axlatga tashlash, sotish yoki maxsus joyga topshirishdan qaysi birini tanlaysiz va nega?;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v9b7f7e45|uz;uz;79;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v91a02326|uz;uz;80;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5c6aa23e|uz;uz;81;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5dca71fa|uz;uz;82;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc97e3a30|uz;uz;83;O‘zingizni tekshiring;1. Elektr toki deb nimaga aytiladi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7c07349b|uz;uz;84;O‘zingizni tekshiring;A) Atomlarning tebranishiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va9444bef|uz;uz;85;O‘zingizni tekshiring;B) Zaryadli zarralarning tartibli harakatiga;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v26b53102|uz;uz;86;O‘zingizni tekshiring;D) Zaryadning to‘planishiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc1637713|uz;uz;87;O‘zingizni tekshiring;E) Yorug‘lik tarqalishiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8fd7ce2b|uz;uz;88;O‘zingizni tekshiring;To‘g‘ri javob: B. Tartibsiz harakat tok bermaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve7f12b22|uz;uz;89;O‘zingizni tekshiring;2. Metallda tokni qaysi zarralar tashiydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v2cf129c6|uz;uz;90;O‘zingizni tekshiring;A) Protonlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va3b2a859|uz;uz;91;O‘zingizni tekshiring;B) Erkin elektronlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v57327628|uz;uz;92;O‘zingizni tekshiring;D) Musbat ionlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vad0267c4|uz;uz;93;O‘zingizni tekshiring;E) Neytronlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vaa9a60b7|uz;uz;94;O‘zingizni tekshiring;To‘g‘ri javob: B. Ionlar joyida tebranadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8b56bc7f|uz;uz;95;O‘zingizni tekshiring;3. Tok yo‘nalishi qaysi tomonga olinadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v96ab6e4a|uz;uz;96;O‘zingizni tekshiring;A) − qutbdan + qutbga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8eadf3fe|uz;uz;97;O‘zingizni tekshiring;B) Doim chapga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7ba30e63|uz;uz;98;O‘zingizni tekshiring;D) Manbaning + qutbidan − qutbiga;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc5519f4f|uz;uz;99;O‘zingizni tekshiring;E) Yuqoridan pastga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve466751b|uz;uz;100;O‘zingizni tekshiring;To‘g‘ri javob: D. Musbat zaryad yo‘nalishi olingan.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vda265973|uz;uz;101;O‘zingizni tekshiring;4. Kalit ochilsa, lampochkada nima bo‘ladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc4b88df2|uz;uz;102;O‘zingizni tekshiring;A) Xiralashadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vaf85de21|uz;uz;103;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd14fb0b7|uz;uz;104;O‘zingizni tekshiring;D) O‘chadi, zanjir uziladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd1baf445|uz;uz;105;O‘zingizni tekshiring;E) Yorqinroq yonadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6d1be29a|uz;uz;106;O‘zingizni tekshiring;To‘g‘ri javob: D. Tok uchun berk yo‘l kerak.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v0c331c5f|uz;uz;107;O‘zingizni tekshiring;5. Doira ichidagi × belgisi nimani bildiradi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v76b8b1eb|uz;uz;108;O‘zingizni tekshiring;A) Batareyani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vea133f3f|uz;uz;109;O‘zingizni tekshiring;B) Kalitni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve1fd75b6|uz;uz;110;O‘zingizni tekshiring;D) Ampermetrni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5ab96deb|uz;uz;111;O‘zingizni tekshiring;E) Lampochkani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vb2d1dac4|uz;uz;112;O‘zingizni tekshiring;To‘g‘ri javob: E. Ampermetr A harfi bilan belgilanadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v4959488f|uz;uz;113;O‘zingizni tekshiring;6. Kalit yopilgach chiroq nega darrov yonadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v63932c06|uz;uz;114;O‘zingizni tekshiring;A) Elektronlar yorug‘lik tezligida yuradi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vec0bb579|uz;uz;115;O‘zingizni tekshiring;B) Sim juda qisqa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vca36edba|uz;uz;116;O‘zingizni tekshiring;D) Lampochka oldindan qizigan;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5a975d78|uz;uz;117;O‘zingizni tekshiring;E) Maydon butun simga tez tarqaladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve7388dea|uz;uz;118;O‘zingizni tekshiring;To‘g‘ri javob: E. Elektronlarning o‘zi juda sekin siljiydi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v59236bfa|uz;uz;119;O‘zingizni tekshiring;7. Tuzli suvda tokni nima tashiydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vedb4fd05|uz;uz;120;O‘zingizni tekshiring;A) Faqat elektronlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v034b7117|uz;uz;121;O‘zingizni tekshiring;B) Suv molekulalari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v102ccb3e|uz;uz;122;O‘zingizni tekshiring;D) Musbat va manfiy ionlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v041fd7a3|uz;uz;123;O‘zingizni tekshiring;E) Hech narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8ba9290d|uz;uz;124;O‘zingizni tekshiring;To‘g‘ri javob: D. Tuz suvda ionlarga ajraladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd923512a|uz;uz;125;O‘zingizni tekshiring;8. Siljish tezligi 0,5 mm/s. 20 s da elektron qancha siljiydi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf3acdd02|uz;uz;126;O‘zingizni tekshiring;A) 10 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v02af5a4c|uz;uz;127;O‘zingizni tekshiring;B) 40 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc8543976|uz;uz;128;O‘zingizni tekshiring;D) 0,025 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vcc03081f|uz;uz;129;O‘zingizni tekshiring;E) 100 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbe10a5c6|uz;uz;130;O‘zingizni tekshiring;To‘g‘ri javob: A. 0,5 · 20 = 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9fe13f43|uz;uz;131;O‘zingizni tekshiring;9. Batareya zanjirda qanday vazifa bajaradi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc7836e53|uz;uz;132;O‘zingizni tekshiring;A) Elektronlarni yaratadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vff07f83c|uz;uz;133;O‘zingizni tekshiring;B) Elektronlarni yo‘q qiladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vb202cc7a|uz;uz;134;O‘zingizni tekshiring;D) Simni sovitadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vef7856f0|uz;uz;135;O‘zingizni tekshiring;E) Elektronlarni harakatga keltiradi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v05711a53|uz;uz;136;O‘zingizni tekshiring;To‘g‘ri javob: E. Elektronlar simning o‘zida bor.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9d08c4c8|uz;uz;137;O‘zingizni tekshiring;10. Plastik nega tok o‘tkazmaydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve0806234|uz;uz;138;O‘zingizni tekshiring;A) Atomlari yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v53a29fcb|uz;uz;139;O‘zingizni tekshiring;B) Erkin zaryad tashuvchilari juda kam;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve21953ae|uz;uz;140;O‘zingizni tekshiring;D) U yengil;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v41d20aa2|uz;uz;141;O‘zingizni tekshiring;E) Unda elektron yo‘q;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7c4bfb5e|uz;uz;142;O‘zingizni tekshiring;To‘g‘ri javob: B. Elektronlari atomlarga bog‘langan.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v714a2408|uz;uz;143;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf26a7f2b|uz;uz;144;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va1c4e89e|uz;uz;145;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v354dc9af|uz;uz;146;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6802cb46|uz;uz;147;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbc142b42|uz;uz;148;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6fee1bea|uz;uz;149;Loyiha: ogohlantiruvchi zanjir;13. Loyiha: ogohlantiruvchi zanjir;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd3696e7d|uz;uz;150;Loyiha: ogohlantiruvchi zanjir;Vazifa. Eshik yoki quti ochilganda LED yonadigan zanjirni sxemadan boshlab yasang.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v826f45d0|uz;uz;151;Loyiha: ogohlantiruvchi zanjir;Material: 2 ta AA batareya, tayyor rezistorli LED, folga, karton, yopishqoq lenta;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vdbde81c5|uz;uz;152;Loyiha: ogohlantiruvchi zanjir;"Cheklov: faqat 3 V gacha; batareya qutblari to‘g‘ridan-to‘g‘ri ulanmaydi, litiyli batareya ishlatilmaydi";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v495b9949|uz;uz;153;Loyiha: ogohlantiruvchi zanjir;Mahsulot: ishlaydigan maket va uning sxemasi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v03b26a66|uz;uz;154;Loyiha: ogohlantiruvchi zanjir;Sinash: 20 marta ochib-yopib, necha marta to‘g‘ri ishlaganini sanang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6255c042|uz;uz;155;Loyiha: ogohlantiruvchi zanjir;Takomillashtirish: folga kontaktini kengaytirib, xato ishlashlar sonini kamaytiring;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v00072456|uz;uz;156;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v35a41264|uz;uz;157;Bilimlar xaritasi;Qiziqish. Tirnab chiziladigan zanjir;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v25a0111b|uz;uz;158;Bilimlar xaritasi;Qurilma. USB chiroq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7efca49e|uz;uz;159;Bilimlar xaritasi;Hodisa. Zaryadlarning tartibli harakati;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v3decf6e5|uz;uz;160;Bilimlar xaritasi;Mavzu. Berk zanjir sharti;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v02b7fb07|uz;uz;161;Bilimlar xaritasi;Tajriba. To‘rt namuna va lyuksmetr;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9dc4b319|uz;uz;162;Bilimlar xaritasi;Kasb. Elektrik, elektronika muhandisi, qayta ishlash ustasi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vfbd86031|uz;uz;163;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd973e6df|uz;uz;164;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5613d0c1|uz;uz;165;Yakun;4.1-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd8d72f25|uz;uz;166;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v961d7d46|uz;uz;167;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v70756044|uz;uz;168;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va47a0627|uz;uz;169;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v748d9131|uz;uz;170;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v182c8573|uz;uz;171;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v4387190a|uz;uz;172;Manbalar;Vashington universiteti: suyuq metallli qayta ishlanadigan elektronika, 2025-yil 22-oktyabr.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6a148162|uz;uz;173;Manbalar;OpenStax, University Physics 2, 9.3-bo‘lim, o‘tkazgichlar jadvali.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf71e0a07|uz;uz;174;Manbalar;PhET: o‘zgarmas tok zanjirlari, o‘qituvchi uchun varaqa.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd39a143c|uz;uz;175;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc3ba5dd9|uz;uz;80;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c795ae9|uz;uz;81;Haqiqiy suratlarda;Samarqand tramvayi: tepasida bitta sim, ostida ikkita rels. Tok simdan tomdagi tok qabul qilgich orqali motorga boradi va relslar bo‘ylab qaytadi, shuning uchun yo‘l yopiq. Trolleybus esa relssiz yuradi. Unga nechta sim kerak?;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2322e89b|uz;uz;82;Haqiqiy suratlarda;O‘zgartirishlar: kichraytirildi.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2ee7aa10|uz;uz;83;Haqiqiy suratlarda;USB kabelning ko‘ndalang kesimi, pastdagi chizg‘ichda chiziqlar orasi 1 mm. Qizil qobiqli yo‘g‘on simdan (+5 V) tok keladi, qora qobiqlisidan qaytadi. Ingichka oq va yashil simlar ma’lumot uzatadi. Qizil sim uzilsa, USB chiroq yonadimi?;30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v39304d00|uz;uz;84;Haqiqiy suratlarda;O‘zgartirishlar: kesildi, kichraytirildi.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5c6aa23e|uz;uz;85;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5dca71fa|uz;uz;86;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc97e3a30|uz;uz;87;O‘zingizni tekshiring;1. Elektr toki deb nimaga aytiladi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c07349b|uz;uz;88;O‘zingizni tekshiring;A) Atomlarning tebranishiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va9444bef|uz;uz;89;O‘zingizni tekshiring;B) Zaryadli zarralarning tartibli harakatiga;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v26b53102|uz;uz;90;O‘zingizni tekshiring;D) Zaryadning to‘planishiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc1637713|uz;uz;91;O‘zingizni tekshiring;E) Yorug‘lik tarqalishiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8fd7ce2b|uz;uz;92;O‘zingizni tekshiring;To‘g‘ri javob: B. Tartibsiz harakat tok bermaydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve7f12b22|uz;uz;93;O‘zingizni tekshiring;2. Metallda tokni qaysi zarralar tashiydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2cf129c6|uz;uz;94;O‘zingizni tekshiring;A) Protonlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va3b2a859|uz;uz;95;O‘zingizni tekshiring;B) Erkin elektronlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v57327628|uz;uz;96;O‘zingizni tekshiring;D) Musbat ionlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vad0267c4|uz;uz;97;O‘zingizni tekshiring;E) Neytronlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vaa9a60b7|uz;uz;98;O‘zingizni tekshiring;To‘g‘ri javob: B. Ionlar joyida tebranadi.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8b56bc7f|uz;uz;99;O‘zingizni tekshiring;3. Tok yo‘nalishi qaysi tomonga olinadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v96ab6e4a|uz;uz;100;O‘zingizni tekshiring;A) − qutbdan + qutbga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8eadf3fe|uz;uz;101;O‘zingizni tekshiring;B) Doim chapga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7ba30e63|uz;uz;102;O‘zingizni tekshiring;D) Manbaning + qutbidan − qutbiga;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc5519f4f|uz;uz;103;O‘zingizni tekshiring;E) Yuqoridan pastga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve466751b|uz;uz;104;O‘zingizni tekshiring;To‘g‘ri javob: D. Musbat zaryad yo‘nalishi olingan.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vda265973|uz;uz;105;O‘zingizni tekshiring;4. Kalit ochilsa, lampochkada nima bo‘ladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc4b88df2|uz;uz;106;O‘zingizni tekshiring;A) Xiralashadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vaf85de21|uz;uz;107;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd14fb0b7|uz;uz;108;O‘zingizni tekshiring;D) O‘chadi, zanjir uziladi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd1baf445|uz;uz;109;O‘zingizni tekshiring;E) Yorqinroq yonadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6d1be29a|uz;uz;110;O‘zingizni tekshiring;To‘g‘ri javob: D. Tok uchun berk yo‘l kerak.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v0c331c5f|uz;uz;111;O‘zingizni tekshiring;5. Doira ichidagi × belgisi nimani bildiradi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v76b8b1eb|uz;uz;112;O‘zingizni tekshiring;A) Batareyani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vea133f3f|uz;uz;113;O‘zingizni tekshiring;B) Kalitni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve1fd75b6|uz;uz;114;O‘zingizni tekshiring;D) Ampermetrni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5ab96deb|uz;uz;115;O‘zingizni tekshiring;E) Lampochkani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vb2d1dac4|uz;uz;116;O‘zingizni tekshiring;To‘g‘ri javob: E. Ampermetr A harfi bilan belgilanadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v4959488f|uz;uz;117;O‘zingizni tekshiring;6. Kalit yopilgach chiroq nega darrov yonadi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v63932c06|uz;uz;118;O‘zingizni tekshiring;A) Elektronlar yorug‘lik tezligida yuradi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vec0bb579|uz;uz;119;O‘zingizni tekshiring;B) Sim juda qisqa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vca36edba|uz;uz;120;O‘zingizni tekshiring;D) Lampochka oldindan qizigan;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5a975d78|uz;uz;121;O‘zingizni tekshiring;E) Maydon butun simga tez tarqaladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve7388dea|uz;uz;122;O‘zingizni tekshiring;To‘g‘ri javob: E. Elektronlarning o‘zi juda sekin siljiydi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v59236bfa|uz;uz;123;O‘zingizni tekshiring;7. Tuzli suvda tokni nima tashiydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vedb4fd05|uz;uz;124;O‘zingizni tekshiring;A) Faqat elektronlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v034b7117|uz;uz;125;O‘zingizni tekshiring;B) Suv molekulalari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v102ccb3e|uz;uz;126;O‘zingizni tekshiring;D) Musbat va manfiy ionlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v041fd7a3|uz;uz;127;O‘zingizni tekshiring;E) Hech narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8ba9290d|uz;uz;128;O‘zingizni tekshiring;To‘g‘ri javob: D. Tuz suvda ionlarga ajraladi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd923512a|uz;uz;129;O‘zingizni tekshiring;8. Siljish tezligi 0,5 mm/s. 20 s da elektron qancha siljiydi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf3acdd02|uz;uz;130;O‘zingizni tekshiring;A) 10 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v02af5a4c|uz;uz;131;O‘zingizni tekshiring;B) 40 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc8543976|uz;uz;132;O‘zingizni tekshiring;D) 0,025 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vcc03081f|uz;uz;133;O‘zingizni tekshiring;E) 100 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbe10a5c6|uz;uz;134;O‘zingizni tekshiring;To‘g‘ri javob: A. 0,5 · 20 = 10.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9fe13f43|uz;uz;135;O‘zingizni tekshiring;9. Batareya zanjirda qanday vazifa bajaradi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc7836e53|uz;uz;136;O‘zingizni tekshiring;A) Elektronlarni yaratadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vff07f83c|uz;uz;137;O‘zingizni tekshiring;B) Elektronlarni yo‘q qiladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vb202cc7a|uz;uz;138;O‘zingizni tekshiring;D) Simni sovitadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vef7856f0|uz;uz;139;O‘zingizni tekshiring;E) Elektronlarni harakatga keltiradi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v05711a53|uz;uz;140;O‘zingizni tekshiring;To‘g‘ri javob: E. Elektronlar simning o‘zida bor.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9d08c4c8|uz;uz;141;O‘zingizni tekshiring;10. Plastik nega tok o‘tkazmaydi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve0806234|uz;uz;142;O‘zingizni tekshiring;A) Atomlari yo‘q;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v53a29fcb|uz;uz;143;O‘zingizni tekshiring;B) Erkin zaryad tashuvchilari juda kam;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve21953ae|uz;uz;144;O‘zingizni tekshiring;D) U yengil;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v41d20aa2|uz;uz;145;O‘zingizni tekshiring;E) Unda elektron yo‘q;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c4bfb5e|uz;uz;146;O‘zingizni tekshiring;To‘g‘ri javob: B. Elektronlari atomlarga bog‘langan.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v714a2408|uz;uz;147;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf26a7f2b|uz;uz;148;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va1c4e89e|uz;uz;149;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v354dc9af|uz;uz;150;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6802cb46|uz;uz;151;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbc142b42|uz;uz;152;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6fee1bea|uz;uz;153;Loyiha: ogohlantiruvchi zanjir;13. Loyiha: ogohlantiruvchi zanjir;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd3696e7d|uz;uz;154;Loyiha: ogohlantiruvchi zanjir;Vazifa. Eshik yoki quti ochilganda LED yonadigan zanjirni sxemadan boshlab yasang.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v826f45d0|uz;uz;155;Loyiha: ogohlantiruvchi zanjir;Material: 2 ta AA batareya, tayyor rezistorli LED, folga, karton, yopishqoq lenta;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vdbde81c5|uz;uz;156;Loyiha: ogohlantiruvchi zanjir;"Cheklov: faqat 3 V gacha; batareya qutblari to‘g‘ridan-to‘g‘ri ulanmaydi, litiyli batareya ishlatilmaydi";13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v495b9949|uz;uz;157;Loyiha: ogohlantiruvchi zanjir;Mahsulot: ishlaydigan maket va uning sxemasi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v03b26a66|uz;uz;158;Loyiha: ogohlantiruvchi zanjir;Sinash: 20 marta ochib-yopib, necha marta to‘g‘ri ishlaganini sanang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6255c042|uz;uz;159;Loyiha: ogohlantiruvchi zanjir;Takomillashtirish: folga kontaktini kengaytirib, xato ishlashlar sonini kamaytiring;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v00072456|uz;uz;160;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v35a41264|uz;uz;161;Bilimlar xaritasi;Qiziqish. Tirnab chiziladigan zanjir;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v25a0111b|uz;uz;162;Bilimlar xaritasi;Qurilma. USB chiroq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7efca49e|uz;uz;163;Bilimlar xaritasi;Hodisa. Zaryadlarning tartibli harakati;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v3decf6e5|uz;uz;164;Bilimlar xaritasi;Mavzu. Berk zanjir sharti;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v02b7fb07|uz;uz;165;Bilimlar xaritasi;Tajriba. To‘rt namuna va lyuksmetr;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9dc4b319|uz;uz;166;Bilimlar xaritasi;Kasb. Elektrik, elektronika muhandisi, qayta ishlash ustasi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vfbd86031|uz;uz;167;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd973e6df|uz;uz;168;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5613d0c1|uz;uz;169;Yakun;4.1-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd8d72f25|uz;uz;170;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v961d7d46|uz;uz;171;Yakun;Test va reja bandlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v70756044|uz;uz;172;Yakun;Avvalgi sahifadagi 10 savollik test;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va47a0627|uz;uz;173;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v748d9131|uz;uz;174;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v182c8573|uz;uz;175;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v4387190a|uz;uz;176;Manbalar;Vashington universiteti: suyuq metallli qayta ishlanadigan elektronika, 2025-yil 22-oktyabr.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6a148162|uz;uz;177;Manbalar;OpenStax, University Physics 2, 9.3-bo‘lim, o‘tkazgichlar jadvali.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf71e0a07|uz;uz;178;Manbalar;PhET: o‘zgarmas tok zanjirlari, o‘qituvchi uchun varaqa.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd39a143c|uz;uz;179;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v845aafb1|ru;ru;1;;4.1. Электрический ток. Цепь и её схема;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v29a3dbf7|ru;ru;2;;Подключите USB-лампу, и она светит. Оборвите один провод, и она гаснет. Почему путь обязательно должен быть замкнут?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v0f0032a3|ru;ru;3;Цепь, которую рисуют царапиной;1. Цепь, которую рисуют царапиной;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -229,7 +233,7 @@
 4-1|v3b24b763|ru;ru;53;Электроны медленные, почему же лампа загорается сразу?;Скорость дрейфа всего доли миллиметра в секунду. Но электроны уже есть в проводе. При замыкании ключа поле распространяется по всей цепи почти со скоростью света, и электроны повсюду трогаются почти одновременно. Так и в шланге, полном воды: откроешь кран, и вода сразу льётся с другого конца, хотя вода от крана туда ещё не дошла.;29;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v1a6a3e80|ru;ru;54;Первая оценка: какой путь пройдёт электрон?;7. Первая оценка: какой путь пройдёт электрон?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v496ed87f|ru;ru;55;Первая оценка: какой путь пройдёт электрон?;"s равно v t. s — смещение, м; v — скорость упорядоченного движения электронов, м/с; t — время, с.";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbb3ea09c|ru;ru;56;Первая оценка: какой путь пройдёт электрон?;Здесь v не скорость беспорядочного движения электрона (она в миллионы раз больше), а скорость смещения всей «толпы». Формула верна при постоянном токе.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbb3ea09c|ru;ru;56;Первая оценка: какой путь пройдёт электрон?;Здесь v не скорость беспорядочного движения электрона (она в миллиарды раз больше), а скорость смещения всей «толпы». Формула верна при постоянном токе.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v437e98f1|ru;ru;57;Первая оценка: какой путь пройдёт электрон?;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|vc6fe6d99|ru;ru;58;Первая оценка: какой путь пройдёт электрон?;В медном проводе 1 мм² при токе 1 А скорость дрейфа 0,074 мм/с. От выключателя до лампы 5 м. За какое время электрон пройдёт этот путь?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v6ef25e68|ru;ru;59;Первая оценка: какой путь пройдёт электрон?;Дано: s = 5 м = 5000 мм, v = 0,074 мм/с.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -250,105 +254,109 @@
 4-1|v52062796|ru;ru;74;Вокруг нас и в технике;Между каплями находится полимер-изолятор. Под нажимом капли лопаются и сливаются с соседними. Вдоль линии появляется сплошной металлический путь, а вокруг остаётся изолятор. Один материал служит и проводом, и его оболочкой. Возможность вернуть металл из старого устройства помогает уменьшить электронные отходы.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v582767d1|ru;ru;75;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v9c1261cc|ru;ru;76;Вокруг нас и в технике;Биология. В нервном сигнале тоже движутся заряженные частицы. Это электроны или ионы?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v79bcfaca|ru;ru;77;Вокруг нас и в технике;Информатика. Два состояния ключа соответствуют 1 и 0. Какая логическая операция получится у двух ключей подряд?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v79bcfaca|ru;ru;77;Вокруг нас и в технике;Информатика. Два состояния ключа соответствуют 1 и 0. Какая логическая операция получится у двух последовательно соединённых ключей?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v43e065ea|ru;ru;78;Вокруг нас и в технике;Вопрос об ответственности. В старом телефоне есть медь, золото и ядовитые вещества. Выбросить, продать или сдать в особый пункт: что вы выберете и почему?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v9b7f7e45|ru;ru;79;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v91a02326|ru;ru;80;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5c6aa23e|ru;ru;81;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5dca71fa|ru;ru;82;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc97e3a30|ru;ru;83;Проверьте себя;1. Что называют электрическим током?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7c07349b|ru;ru;84;Проверьте себя;A) Колебания атомов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va9444bef|ru;ru;85;Проверьте себя;B) Упорядоченное движение заряженных частиц;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v26b53102|ru;ru;86;Проверьте себя;D) Накопление заряда;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc1637713|ru;ru;87;Проверьте себя;E) Распространение света;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8fd7ce2b|ru;ru;88;Проверьте себя;Верный ответ: B. Беспорядочное движение тока не даёт.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve7f12b22|ru;ru;89;Проверьте себя;2. Какие частицы переносят ток в металле?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v2cf129c6|ru;ru;90;Проверьте себя;A) Протоны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va3b2a859|ru;ru;91;Проверьте себя;B) Свободные электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v57327628|ru;ru;92;Проверьте себя;D) Положительные ионы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vad0267c4|ru;ru;93;Проверьте себя;E) Нейтроны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vaa9a60b7|ru;ru;94;Проверьте себя;Верный ответ: B. Ионы колеблются на месте.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8b56bc7f|ru;ru;95;Проверьте себя;3. Куда направлен ток по соглашению?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v96ab6e4a|ru;ru;96;Проверьте себя;A) От «−» к «+»;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8eadf3fe|ru;ru;97;Проверьте себя;B) Всегда влево;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7ba30e63|ru;ru;98;Проверьте себя;D) От «+» источника к «−»;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc5519f4f|ru;ru;99;Проверьте себя;E) Сверху вниз;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve466751b|ru;ru;100;Проверьте себя;Верный ответ: D. Берут направление положительного заряда.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vda265973|ru;ru;101;Проверьте себя;4. Что будет с лампочкой, если разомкнуть ключ?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc4b88df2|ru;ru;102;Проверьте себя;A) Потускнеет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vaf85de21|ru;ru;103;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd14fb0b7|ru;ru;104;Проверьте себя;D) Погаснет, цепь разорвана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd1baf445|ru;ru;105;Проверьте себя;E) Загорится ярче;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6d1be29a|ru;ru;106;Проверьте себя;Верный ответ: D. Току нужен замкнутый путь.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v0c331c5f|ru;ru;107;Проверьте себя;5. Что обозначает крест в круге?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v76b8b1eb|ru;ru;108;Проверьте себя;A) Батарею;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vea133f3f|ru;ru;109;Проверьте себя;B) Ключ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve1fd75b6|ru;ru;110;Проверьте себя;D) Амперметр;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5ab96deb|ru;ru;111;Проверьте себя;E) Лампочку;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vb2d1dac4|ru;ru;112;Проверьте себя;Верный ответ: E. Амперметр обозначают буквой A.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v4959488f|ru;ru;113;Проверьте себя;6. Почему лампа загорается сразу после замыкания ключа?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v63932c06|ru;ru;114;Проверьте себя;A) Электроны движутся со скоростью света;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vec0bb579|ru;ru;115;Проверьте себя;B) Провод очень короткий;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vca36edba|ru;ru;116;Проверьте себя;D) Лампочка заранее нагрета;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5a975d78|ru;ru;117;Проверьте себя;E) Поле быстро охватывает весь провод;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve7388dea|ru;ru;118;Проверьте себя;Верный ответ: E. Сами электроны дрейфуют очень медленно.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v59236bfa|ru;ru;119;Проверьте себя;7. Что переносит ток в солёной воде?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vedb4fd05|ru;ru;120;Проверьте себя;A) Только электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v034b7117|ru;ru;121;Проверьте себя;B) Молекулы воды;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v102ccb3e|ru;ru;122;Проверьте себя;D) Положительные и отрицательные ионы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v041fd7a3|ru;ru;123;Проверьте себя;E) Ничего;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8ba9290d|ru;ru;124;Проверьте себя;Верный ответ: D. Соль в воде распадается на ионы.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd923512a|ru;ru;125;Проверьте себя;8. Скорость дрейфа 0,5 мм/с. На сколько сместится электрон за 20 с?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf3acdd02|ru;ru;126;Проверьте себя;A) 10 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v02af5a4c|ru;ru;127;Проверьте себя;B) 40 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc8543976|ru;ru;128;Проверьте себя;D) 0,025 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vcc03081f|ru;ru;129;Проверьте себя;E) 100 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbe10a5c6|ru;ru;130;Проверьте себя;Верный ответ: A. 0,5 · 20 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9fe13f43|ru;ru;131;Проверьте себя;9. Какова роль батарейки в цепи?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc7836e53|ru;ru;132;Проверьте себя;A) Создаёт электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vff07f83c|ru;ru;133;Проверьте себя;B) Уничтожает электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vb202cc7a|ru;ru;134;Проверьте себя;D) Охлаждает провод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vef7856f0|ru;ru;135;Проверьте себя;E) Приводит электроны в движение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v05711a53|ru;ru;136;Проверьте себя;Верный ответ: E. Электроны уже есть в проводе.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9d08c4c8|ru;ru;137;Проверьте себя;10. Почему пластик не проводит ток?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve0806234|ru;ru;138;Проверьте себя;A) В нём нет атомов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v53a29fcb|ru;ru;139;Проверьте себя;B) В нём очень мало свободных носителей;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve21953ae|ru;ru;140;Проверьте себя;D) Она лёгкая;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v41d20aa2|ru;ru;141;Проверьте себя;E) В нём нет электронов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7c4bfb5e|ru;ru;142;Проверьте себя;Верный ответ: B. Его электроны связаны с атомами.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v714a2408|ru;ru;143;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf26a7f2b|ru;ru;144;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va1c4e89e|ru;ru;145;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v354dc9af|ru;ru;146;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6802cb46|ru;ru;147;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbc142b42|ru;ru;148;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6fee1bea|ru;ru;149;Проект: сигнальная цепь;13. Проект: сигнальная цепь;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd3696e7d|ru;ru;150;Проект: сигнальная цепь;Задача. Начав со схемы, соберите цепь, в которой светодиод загорается при открытии двери или коробки.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v826f45d0|ru;ru;151;Проект: сигнальная цепь;Материалы: 2 батарейки AA, светодиод с готовым резистором, фольга, картон, клейкая лента;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vdbde81c5|ru;ru;152;Проект: сигнальная цепь;"Ограничения: только до 3 В; полюса батареек не соединять напрямую, литиевые аккумуляторы не использовать";9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v495b9949|ru;ru;153;Проект: сигнальная цепь;Результат: работающий макет и его схема;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v03b26a66|ru;ru;154;Проект: сигнальная цепь;Испытание: откройте и закройте 20 раз и сосчитайте верные срабатывания;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6255c042|ru;ru;155;Проект: сигнальная цепь;Улучшение: расширьте контакт из фольги и уменьшите число сбоев;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v00072456|ru;ru;156;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v35a41264|ru;ru;157;Карта знаний;Интерес. Цепь, рисуемая царапиной;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v25a0111b|ru;ru;158;Карта знаний;Устройство. USB-лампа;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7efca49e|ru;ru;159;Карта знаний;Явление. Упорядоченное движение зарядов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v3decf6e5|ru;ru;160;Карта знаний;Тема. Условие замкнутой цепи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v02b7fb07|ru;ru;161;Карта знаний;Опыт. Четыре образца и люксметр;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9dc4b319|ru;ru;162;Карта знаний;Профессия. Электрик, инженер-электронщик, специалист по переработке;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vfbd86031|ru;ru;163;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd973e6df|ru;ru;164;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5613d0c1|ru;ru;165;Итог;Упражнение 4.1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd8d72f25|ru;ru;166;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v961d7d46|ru;ru;167;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v70756044|ru;ru;168;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va47a0627|ru;ru;169;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v748d9131|ru;ru;170;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v182c8573|ru;ru;171;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v4387190a|ru;ru;172;Источники;Вашингтонский университет: перерабатываемая электроника с жидким металлом, 22 октября 2025 года.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6a148162|ru;ru;173;Источники;OpenStax, University Physics 2, раздел 9.3, таблица проводников.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf71e0a07|ru;ru;174;Источники;PhET: цепи постоянного тока, лист для учителя.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd39a143c|ru;ru;175;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc3ba5dd9|ru;ru;80;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c795ae9|ru;ru;81;На настоящих фотографиях;Трамвай в Самарканде: сверху один провод, снизу два рельса. Ток с провода через токоприёмник на крыше идёт к мотору и возвращается по рельсам, поэтому путь замкнут. А троллейбус ездит без рельсов. Сколько проводов нужно ему?;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2322e89b|ru;ru;82;На настоящих фотографиях;Изменения: уменьшен размер.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2ee7aa10|ru;ru;83;На настоящих фотографиях;Поперечный срез USB-кабеля, на линейке внизу между штрихами 1 мм. По толстому проводу в красной оболочке (+5 В) ток приходит, по проводу в чёрной возвращается. Тонкие белый и зелёный провода передают данные. Загорится ли USB-лампа, если красный провод оборвётся?;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v39304d00|ru;ru;84;На настоящих фотографиях;Изменения: кадрировано, уменьшен размер.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5c6aa23e|ru;ru;85;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5dca71fa|ru;ru;86;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc97e3a30|ru;ru;87;Проверьте себя;1. Что называют электрическим током?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c07349b|ru;ru;88;Проверьте себя;A) Колебания атомов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va9444bef|ru;ru;89;Проверьте себя;B) Упорядоченное движение заряженных частиц;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v26b53102|ru;ru;90;Проверьте себя;D) Накопление заряда;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc1637713|ru;ru;91;Проверьте себя;E) Распространение света;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8fd7ce2b|ru;ru;92;Проверьте себя;Верный ответ: B. Беспорядочное движение тока не даёт.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve7f12b22|ru;ru;93;Проверьте себя;2. Какие частицы переносят ток в металле?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2cf129c6|ru;ru;94;Проверьте себя;A) Протоны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va3b2a859|ru;ru;95;Проверьте себя;B) Свободные электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v57327628|ru;ru;96;Проверьте себя;D) Положительные ионы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vad0267c4|ru;ru;97;Проверьте себя;E) Нейтроны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vaa9a60b7|ru;ru;98;Проверьте себя;Верный ответ: B. Ионы колеблются на месте.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8b56bc7f|ru;ru;99;Проверьте себя;3. Куда направлен ток по соглашению?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v96ab6e4a|ru;ru;100;Проверьте себя;A) От «−» к «+»;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8eadf3fe|ru;ru;101;Проверьте себя;B) Всегда влево;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7ba30e63|ru;ru;102;Проверьте себя;D) От «+» источника к «−»;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc5519f4f|ru;ru;103;Проверьте себя;E) Сверху вниз;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve466751b|ru;ru;104;Проверьте себя;Верный ответ: D. Берут направление положительного заряда.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vda265973|ru;ru;105;Проверьте себя;4. Что будет с лампочкой, если разомкнуть ключ?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc4b88df2|ru;ru;106;Проверьте себя;A) Потускнеет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vaf85de21|ru;ru;107;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd14fb0b7|ru;ru;108;Проверьте себя;D) Погаснет, цепь разорвана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd1baf445|ru;ru;109;Проверьте себя;E) Загорится ярче;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6d1be29a|ru;ru;110;Проверьте себя;Верный ответ: D. Току нужен замкнутый путь.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v0c331c5f|ru;ru;111;Проверьте себя;5. Что обозначает крест в круге?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v76b8b1eb|ru;ru;112;Проверьте себя;A) Батарею;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vea133f3f|ru;ru;113;Проверьте себя;B) Ключ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve1fd75b6|ru;ru;114;Проверьте себя;D) Амперметр;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5ab96deb|ru;ru;115;Проверьте себя;E) Лампочку;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vb2d1dac4|ru;ru;116;Проверьте себя;Верный ответ: E. Амперметр обозначают буквой A.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v4959488f|ru;ru;117;Проверьте себя;6. Почему лампа загорается сразу после замыкания ключа?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v63932c06|ru;ru;118;Проверьте себя;A) Электроны движутся со скоростью света;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vec0bb579|ru;ru;119;Проверьте себя;B) Провод очень короткий;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vca36edba|ru;ru;120;Проверьте себя;D) Лампочка заранее нагрета;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5a975d78|ru;ru;121;Проверьте себя;E) Поле быстро охватывает весь провод;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve7388dea|ru;ru;122;Проверьте себя;Верный ответ: E. Сами электроны дрейфуют очень медленно.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v59236bfa|ru;ru;123;Проверьте себя;7. Что переносит ток в солёной воде?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vedb4fd05|ru;ru;124;Проверьте себя;A) Только электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v034b7117|ru;ru;125;Проверьте себя;B) Молекулы воды;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v102ccb3e|ru;ru;126;Проверьте себя;D) Положительные и отрицательные ионы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v041fd7a3|ru;ru;127;Проверьте себя;E) Ничего;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8ba9290d|ru;ru;128;Проверьте себя;Верный ответ: D. Соль в воде распадается на ионы.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd923512a|ru;ru;129;Проверьте себя;8. Скорость дрейфа 0,5 мм/с. На сколько сместится электрон за 20 с?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf3acdd02|ru;ru;130;Проверьте себя;A) 10 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v02af5a4c|ru;ru;131;Проверьте себя;B) 40 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc8543976|ru;ru;132;Проверьте себя;D) 0,025 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vcc03081f|ru;ru;133;Проверьте себя;E) 100 мм;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbe10a5c6|ru;ru;134;Проверьте себя;Верный ответ: A. 0,5 · 20 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9fe13f43|ru;ru;135;Проверьте себя;9. Какова роль батарейки в цепи?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc7836e53|ru;ru;136;Проверьте себя;A) Создаёт электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vff07f83c|ru;ru;137;Проверьте себя;B) Уничтожает электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vb202cc7a|ru;ru;138;Проверьте себя;D) Охлаждает провод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vef7856f0|ru;ru;139;Проверьте себя;E) Приводит электроны в движение;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v05711a53|ru;ru;140;Проверьте себя;Верный ответ: E. Электроны уже есть в проводе.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9d08c4c8|ru;ru;141;Проверьте себя;10. Почему пластик не проводит ток?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve0806234|ru;ru;142;Проверьте себя;A) В нём нет атомов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v53a29fcb|ru;ru;143;Проверьте себя;B) В нём очень мало свободных носителей;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve21953ae|ru;ru;144;Проверьте себя;D) Она лёгкая;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v41d20aa2|ru;ru;145;Проверьте себя;E) В нём нет электронов;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c4bfb5e|ru;ru;146;Проверьте себя;Верный ответ: B. Его электроны связаны с атомами.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v714a2408|ru;ru;147;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf26a7f2b|ru;ru;148;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va1c4e89e|ru;ru;149;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v354dc9af|ru;ru;150;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6802cb46|ru;ru;151;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbc142b42|ru;ru;152;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6fee1bea|ru;ru;153;Проект: сигнальная цепь;13. Проект: сигнальная цепь;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd3696e7d|ru;ru;154;Проект: сигнальная цепь;Задача. Начав со схемы, соберите цепь, в которой светодиод загорается при открытии двери или коробки.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v826f45d0|ru;ru;155;Проект: сигнальная цепь;Материалы: 2 батарейки AA, светодиод с готовым резистором, фольга, картон, клейкая лента;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vdbde81c5|ru;ru;156;Проект: сигнальная цепь;"Ограничения: только до 3 В; полюса батареек не соединять напрямую, литиевые батарейки и аккумуляторы не использовать";10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v495b9949|ru;ru;157;Проект: сигнальная цепь;Результат: работающий макет и его схема;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v03b26a66|ru;ru;158;Проект: сигнальная цепь;Испытание: откройте и закройте 20 раз и сосчитайте верные срабатывания;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6255c042|ru;ru;159;Проект: сигнальная цепь;Улучшение: расширьте контакт из фольги и уменьшите число сбоев;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v00072456|ru;ru;160;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v35a41264|ru;ru;161;Карта знаний;Интерес. Цепь, рисуемая царапиной;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v25a0111b|ru;ru;162;Карта знаний;Устройство. USB-лампа;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7efca49e|ru;ru;163;Карта знаний;Явление. Упорядоченное движение зарядов;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v3decf6e5|ru;ru;164;Карта знаний;Тема. Условие замкнутой цепи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v02b7fb07|ru;ru;165;Карта знаний;Опыт. Четыре образца и люксметр;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9dc4b319|ru;ru;166;Карта знаний;Профессия. Электрик, инженер-электронщик, специалист по переработке;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vfbd86031|ru;ru;167;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd973e6df|ru;ru;168;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5613d0c1|ru;ru;169;Итог;Упражнение 4.1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd8d72f25|ru;ru;170;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v961d7d46|ru;ru;171;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v70756044|ru;ru;172;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va47a0627|ru;ru;173;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v748d9131|ru;ru;174;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v182c8573|ru;ru;175;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v4387190a|ru;ru;176;Источники;Вашингтонский университет: перерабатываемая электроника с жидким металлом, 22 октября 2025 года.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6a148162|ru;ru;177;Источники;OpenStax, University Physics 2, раздел 9.3, таблица проводников.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf71e0a07|ru;ru;178;Источники;PhET: цепи постоянного тока, лист для учителя.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd39a143c|ru;ru;179;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v845aafb1|en;en;1;;4.1. Electric current. The circuit and its diagram;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v29a3dbf7|en;en;2;;Plug in a USB lamp and it lights. Break one wire and it goes out. Why must the path be closed?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v0f0032a3|en;en;3;A circuit drawn by scratching;1. A circuit drawn by scratching;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -404,7 +412,7 @@
 4-1|v3b24b763|en;en;53;Electrons are slow, so why does the lamp light at once?;The drift speed is only a fraction of a millimetre per second. But the electrons are already there in the wire. When the switch closes, the electric field spreads along the circuit at nearly the speed of light, and electrons everywhere start moving almost together. A hose full of water is the same: open the tap and water leaves the far end at once, though the water from the tap has not got there yet.;36;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v1a6a3e80|en;en;54;First estimate: how far does an electron go?;7. First estimate: how far does an electron go?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v496ed87f|en;en;55;First estimate: how far does an electron go?;"s equals v t. s — drift distance, m; v — drift speed of the electrons, m/s; t — time, s.";8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbb3ea09c|en;en;56;First estimate: how far does an electron go?;Here v is not the speed of an electron's random motion (which is millions of times larger) but the drift speed of the whole “crowd”. The formula holds when the current is constant.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbb3ea09c|en;en;56;First estimate: how far does an electron go?;Here v is not the speed of an electron's random motion (which is billions of times larger) but the drift speed of the whole “crowd”. The formula holds when the current is constant.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v437e98f1|en;en;57;First estimate: how far does an electron go?;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|vc6fe6d99|en;en;58;First estimate: how far does an electron go?;In a 1 mm² copper wire with a current of 1 A the drift speed is 0.074 mm/s. It is 5 m from the switch to the lamp. How long does one electron take?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v6ef25e68|en;en;59;First estimate: how far does an electron go?;Given: s = 5 m = 5000 mm, v = 0.074 mm/s.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -425,102 +433,106 @@
 4-1|v52062796|en;en;74;Around us and in technology;The drops are separated by an insulating polymer. Under pressure the drops burst and join their neighbours. A continuous metal path forms along the line, while the rest stays an insulator. So one material is both the wire and its coating. Getting the metal back from an old device helps to cut electronic waste.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v582767d1|en;en;75;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v9c1261cc|en;en;76;Around us and in technology;Biology. Charged particles move in a nerve signal too. Are they electrons or ions?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v79bcfaca|en;en;77;Around us and in technology;Computing. The two states of a switch match 1 and 0. Which logic operation do two switches in a row give?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v79bcfaca|en;en;77;Around us and in technology;Computing. The two states of a switch match 1 and 0. Which logic operation do two switches in series give?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v43e065ea|en;en;78;Around us and in technology;A question of responsibility. An old phone contains copper, gold and toxic substances. Throw it away, sell it or take it to a collection point: which do you choose and why?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 4-1|v9b7f7e45|en;en;79;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v91a02326|en;en;80;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5c6aa23e|en;en;81;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5dca71fa|en;en;82;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc97e3a30|en;en;83;Check yourself;1. What is electric current?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7c07349b|en;en;84;Check yourself;A) Vibration of atoms;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va9444bef|en;en;85;Check yourself;B) The ordered motion of charged particles;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v26b53102|en;en;86;Check yourself;D) Build-up of charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc1637713|en;en;87;Check yourself;E) Spreading of light;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8fd7ce2b|en;en;88;Check yourself;Correct answer: B. Random motion gives no current.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve7f12b22|en;en;89;Check yourself;2. Which particles carry current in a metal?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v2cf129c6|en;en;90;Check yourself;A) Protons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va3b2a859|en;en;91;Check yourself;B) Free electrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v57327628|en;en;92;Check yourself;D) Positive ions;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vad0267c4|en;en;93;Check yourself;E) Neutrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vaa9a60b7|en;en;94;Check yourself;Correct answer: B. The ions vibrate in place.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8b56bc7f|en;en;95;Check yourself;3. Which way is current taken to flow?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v96ab6e4a|en;en;96;Check yourself;A) From − to +;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8eadf3fe|en;en;97;Check yourself;B) Always to the left;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7ba30e63|en;en;98;Check yourself;D) From the + of the source to the −;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc5519f4f|en;en;99;Check yourself;E) From top to bottom;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve466751b|en;en;100;Check yourself;Correct answer: D. The direction of positive charge is used.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vda265973|en;en;101;Check yourself;4. What happens to the lamp when the switch is opened?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc4b88df2|en;en;102;Check yourself;A) It gets dimmer;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vaf85de21|en;en;103;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd14fb0b7|en;en;104;Check yourself;"D) It goes out; the circuit is broken";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd1baf445|en;en;105;Check yourself;E) It gets brighter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6d1be29a|en;en;106;Check yourself;Correct answer: D. Current needs a closed path.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v0c331c5f|en;en;107;Check yourself;5. What does a cross in a circle mean?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v76b8b1eb|en;en;108;Check yourself;A) A battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vea133f3f|en;en;109;Check yourself;B) A switch;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve1fd75b6|en;en;110;Check yourself;D) An ammeter;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5ab96deb|en;en;111;Check yourself;E) A lamp;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vb2d1dac4|en;en;112;Check yourself;Correct answer: E. An ammeter is marked with the letter A.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v4959488f|en;en;113;Check yourself;6. Why does the lamp light as soon as the switch closes?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v63932c06|en;en;114;Check yourself;A) Electrons move at the speed of light;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vec0bb579|en;en;115;Check yourself;B) The wire is very short;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vca36edba|en;en;116;Check yourself;D) The lamp was already hot;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5a975d78|en;en;117;Check yourself;E) The field spreads quickly along the whole wire;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve7388dea|en;en;118;Check yourself;Correct answer: E. The electrons themselves drift very slowly.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v59236bfa|en;en;119;Check yourself;7. What carries current in salt water?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vedb4fd05|en;en;120;Check yourself;A) Only electrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v034b7117|en;en;121;Check yourself;B) Water molecules;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v102ccb3e|en;en;122;Check yourself;D) Positive and negative ions;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v041fd7a3|en;en;123;Check yourself;E) Nothing;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v8ba9290d|en;en;124;Check yourself;Correct answer: D. Salt splits into ions in water.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd923512a|en;en;125;Check yourself;8. The drift speed is 0.5 mm/s. How far does an electron move in 20 s?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf3acdd02|en;en;126;Check yourself;A) 10 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v02af5a4c|en;en;127;Check yourself;B) 40 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc8543976|en;en;128;Check yourself;D) 0.025 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vcc03081f|en;en;129;Check yourself;E) 100 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbe10a5c6|en;en;130;Check yourself;Correct answer: A. 0.5 · 20 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9fe13f43|en;en;131;Check yourself;9. What does the battery do in a circuit?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vc7836e53|en;en;132;Check yourself;A) It creates electrons;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vff07f83c|en;en;133;Check yourself;B) It destroys electrons;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vb202cc7a|en;en;134;Check yourself;D) It cools the wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vef7856f0|en;en;135;Check yourself;E) It makes the electrons move;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v05711a53|en;en;136;Check yourself;Correct answer: E. The electrons are already in the wire.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9d08c4c8|en;en;137;Check yourself;10. Why does plastic not conduct?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve0806234|en;en;138;Check yourself;A) It has no atoms;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v53a29fcb|en;en;139;Check yourself;B) It has very few free carriers;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|ve21953ae|en;en;140;Check yourself;D) It is light;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v41d20aa2|en;en;141;Check yourself;E) It has no electrons;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7c4bfb5e|en;en;142;Check yourself;Correct answer: B. Its electrons are bound to atoms.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v714a2408|en;en;143;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf26a7f2b|en;en;144;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va1c4e89e|en;en;145;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v354dc9af|en;en;146;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6802cb46|en;en;147;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vbc142b42|en;en;148;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6fee1bea|en;en;149;Project: a warning circuit;13. Project: a warning circuit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd3696e7d|en;en;150;Project: a warning circuit;Task. Starting from a diagram, build a circuit whose LED lights when a door or a box is opened.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v826f45d0|en;en;151;Project: a warning circuit;Materials: 2 AA cells, an LED with a ready-fitted resistor, foil, card, sticky tape;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vdbde81c5|en;en;152;Project: a warning circuit;"Limits: up to 3 V only; never join the battery's poles directly; no lithium cells";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v495b9949|en;en;153;Project: a warning circuit;Product: a working model and its diagram;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v03b26a66|en;en;154;Project: a warning circuit;Testing: open and close it 20 times and count how often it works;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6255c042|en;en;155;Project: a warning circuit;Improvement: widen the foil contact and reduce the number of failures;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v00072456|en;en;156;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v35a41264|en;en;157;Knowledge map;Interest. A scratch-drawn circuit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v25a0111b|en;en;158;Knowledge map;Device. USB lamp;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v7efca49e|en;en;159;Knowledge map;Phenomenon. Ordered motion of charges;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v3decf6e5|en;en;160;Knowledge map;Topic. The closed-circuit condition;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v02b7fb07|en;en;161;Knowledge map;Experiment. Four samples and a light meter;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v9dc4b319|en;en;162;Knowledge map;Career. Electrician, electronics engineer, recycling specialist;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vfbd86031|en;en;163;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd973e6df|en;en;164;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v5613d0c1|en;en;165;Wrap-up;Exercise 4.1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd8d72f25|en;en;166;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v961d7d46|en;en;167;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v70756044|en;en;168;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|va47a0627|en;en;169;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v748d9131|en;en;170;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v182c8573|en;en;171;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v4387190a|en;en;172;Sources;University of Washington: recyclable electronics with liquid metal, 22 October 2025.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|v6a148162|en;en;173;Sources;OpenStax, University Physics 2, section 9.3, table of conductors.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vf71e0a07|en;en;174;Sources;PhET: DC circuits, a teacher's sheet.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-4-1|vd39a143c|en;en;175;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc3ba5dd9|en;en;80;In real photographs;These are real photographs. Other images in this lesson are drawings and 3D models.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c795ae9|en;en;81;In real photographs;A tram in Samarkand: one wire above, two rails below. The current flows from the wire through the current collector on the roof to the motor and returns along the rails, so the path is closed. A trolleybus runs without rails. How many wires does it need?;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2322e89b|en;en;82;In real photographs;Changes: resized.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2ee7aa10|en;en;83;In real photographs;"A cross-section of a USB cable; the marks on the ruler below are 1 mm apart. The current comes in along the thick wire with the red coating (+5 V) and returns along the one with the black coating. The thin white and green wires carry data. Will a USB lamp light if the red wire breaks?";25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v39304d00|en;en;84;In real photographs;Changes: cropped, resized.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5c6aa23e|en;en;85;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5dca71fa|en;en;86;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc97e3a30|en;en;87;Check yourself;1. What is electric current?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c07349b|en;en;88;Check yourself;A) Vibration of atoms;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va9444bef|en;en;89;Check yourself;B) The ordered motion of charged particles;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v26b53102|en;en;90;Check yourself;D) Build-up of charge;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc1637713|en;en;91;Check yourself;E) Spreading of light;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8fd7ce2b|en;en;92;Check yourself;Correct answer: B. Random motion gives no current.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve7f12b22|en;en;93;Check yourself;2. Which particles carry current in a metal?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v2cf129c6|en;en;94;Check yourself;A) Protons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va3b2a859|en;en;95;Check yourself;B) Free electrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v57327628|en;en;96;Check yourself;D) Positive ions;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vad0267c4|en;en;97;Check yourself;E) Neutrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vaa9a60b7|en;en;98;Check yourself;Correct answer: B. The ions vibrate in place.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8b56bc7f|en;en;99;Check yourself;3. Which way is current taken to flow?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v96ab6e4a|en;en;100;Check yourself;A) From − to +;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8eadf3fe|en;en;101;Check yourself;B) Always to the left;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7ba30e63|en;en;102;Check yourself;D) From the + of the source to the −;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc5519f4f|en;en;103;Check yourself;E) From top to bottom;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve466751b|en;en;104;Check yourself;Correct answer: D. The direction of positive charge is used.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vda265973|en;en;105;Check yourself;4. What happens to the lamp when the switch is opened?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc4b88df2|en;en;106;Check yourself;A) It gets dimmer;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vaf85de21|en;en;107;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd14fb0b7|en;en;108;Check yourself;"D) It goes out; the circuit is broken";3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd1baf445|en;en;109;Check yourself;E) It gets brighter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6d1be29a|en;en;110;Check yourself;Correct answer: D. Current needs a closed path.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v0c331c5f|en;en;111;Check yourself;5. What does a cross in a circle mean?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v76b8b1eb|en;en;112;Check yourself;A) A battery;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vea133f3f|en;en;113;Check yourself;B) A switch;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve1fd75b6|en;en;114;Check yourself;D) An ammeter;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5ab96deb|en;en;115;Check yourself;E) A lamp;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vb2d1dac4|en;en;116;Check yourself;Correct answer: E. An ammeter is marked with the letter A.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v4959488f|en;en;117;Check yourself;6. Why does the lamp light as soon as the switch closes?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v63932c06|en;en;118;Check yourself;A) Electrons move at the speed of light;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vec0bb579|en;en;119;Check yourself;B) The wire is very short;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vca36edba|en;en;120;Check yourself;D) The lamp was already hot;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5a975d78|en;en;121;Check yourself;E) The field spreads quickly along the whole wire;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve7388dea|en;en;122;Check yourself;Correct answer: E. The electrons themselves drift very slowly.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v59236bfa|en;en;123;Check yourself;7. What carries current in salt water?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vedb4fd05|en;en;124;Check yourself;A) Only electrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v034b7117|en;en;125;Check yourself;B) Water molecules;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v102ccb3e|en;en;126;Check yourself;D) Positive and negative ions;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v041fd7a3|en;en;127;Check yourself;E) Nothing;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v8ba9290d|en;en;128;Check yourself;Correct answer: D. Salt splits into ions in water.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd923512a|en;en;129;Check yourself;8. The drift speed is 0.5 mm/s. How far does an electron move in 20 s?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf3acdd02|en;en;130;Check yourself;A) 10 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v02af5a4c|en;en;131;Check yourself;B) 40 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc8543976|en;en;132;Check yourself;D) 0.025 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vcc03081f|en;en;133;Check yourself;E) 100 mm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbe10a5c6|en;en;134;Check yourself;Correct answer: A. 0.5 · 20 = 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9fe13f43|en;en;135;Check yourself;9. What does the battery do in a circuit?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vc7836e53|en;en;136;Check yourself;A) It creates electrons;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vff07f83c|en;en;137;Check yourself;B) It destroys electrons;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vb202cc7a|en;en;138;Check yourself;D) It cools the wire;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vef7856f0|en;en;139;Check yourself;E) It makes the electrons move;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v05711a53|en;en;140;Check yourself;Correct answer: E. The electrons are already in the wire.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9d08c4c8|en;en;141;Check yourself;10. Why does plastic not conduct?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve0806234|en;en;142;Check yourself;A) It has no atoms;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v53a29fcb|en;en;143;Check yourself;B) It has very few free carriers;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|ve21953ae|en;en;144;Check yourself;D) It is light;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v41d20aa2|en;en;145;Check yourself;E) It has no electrons;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7c4bfb5e|en;en;146;Check yourself;Correct answer: B. Its electrons are bound to atoms.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v714a2408|en;en;147;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf26a7f2b|en;en;148;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va1c4e89e|en;en;149;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v354dc9af|en;en;150;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6802cb46|en;en;151;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vbc142b42|en;en;152;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6fee1bea|en;en;153;Project: a warning circuit;13. Project: a warning circuit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd3696e7d|en;en;154;Project: a warning circuit;Task. Starting from a diagram, build a circuit whose LED lights when a door or a box is opened.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v826f45d0|en;en;155;Project: a warning circuit;Materials: 2 AA cells, an LED with a ready-fitted resistor, foil, card, sticky tape;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vdbde81c5|en;en;156;Project: a warning circuit;"Limits: up to 3 V only; never join the battery's poles directly; no lithium cells";7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v495b9949|en;en;157;Project: a warning circuit;Product: a working model and its diagram;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v03b26a66|en;en;158;Project: a warning circuit;Testing: open and close it 20 times and count how often it works;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6255c042|en;en;159;Project: a warning circuit;Improvement: widen the foil contact and reduce the number of failures;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v00072456|en;en;160;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v35a41264|en;en;161;Knowledge map;Interest. A scratch-drawn circuit;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v25a0111b|en;en;162;Knowledge map;Device. USB lamp;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v7efca49e|en;en;163;Knowledge map;Phenomenon. Ordered motion of charges;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v3decf6e5|en;en;164;Knowledge map;Topic. The closed-circuit condition;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v02b7fb07|en;en;165;Knowledge map;Experiment. Four samples and a light meter;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v9dc4b319|en;en;166;Knowledge map;Career. Electrician, electronics engineer, recycling specialist;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vfbd86031|en;en;167;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd973e6df|en;en;168;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v5613d0c1|en;en;169;Wrap-up;Exercise 4.1;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd8d72f25|en;en;170;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v961d7d46|en;en;171;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v70756044|en;en;172;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|va47a0627|en;en;173;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v748d9131|en;en;174;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v182c8573|en;en;175;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v4387190a|en;en;176;Sources;University of Washington: recyclable electronics with liquid metal, 22 October 2025.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|v6a148162|en;en;177;Sources;OpenStax, University Physics 2, section 9.3, table of conductors.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vf71e0a07|en;en;178;Sources;PhET: DC circuits, a teacher's sheet.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+4-1|vd39a143c|en;en;179;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

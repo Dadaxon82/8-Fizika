@@ -222,7 +222,7 @@
 1-7|v37ece3da|ru;ru;49;Где остальная энергия?;Нужная полезная теплота. Потери здесь не учтены.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v68b149e7|ru;ru;50;Где остальная энергия?;В обоих случаях энергия одинакова, но более горячая вода быстрее отдаёт тепло вокруг. Поэтому экономно греть только до нужной температуры.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v67596205|ru;ru;51;Три вида одной формулы;7. Три вида одной формулы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-7|v1ac245be|ru;ru;52;Три вида одной формулы;"Q равно c m дельта t, m равно Q делить на c дельта t, дельта t равно Q делить на c m. Для источника энергии: E равно P умножить на тау , P мощность, Вт; τ время, с. КПД: эта равно Q делить на E, умножить на 100 % .";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-7|v1ac245be|ru;ru;52;Три вида одной формулы;"Q равно c m дельта t, m равно Q делить на c дельта t, дельта t равно Q делить на c m. Для источника энергии: E равно P умножить на тау , P — мощность, Вт; τ — время, с. КПД: эта равно Q делить на E, умножить на 100 % .";19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v31fc8b1c|ru;ru;53;Три вида одной формулы;Когда работает? Если вода не кипит и c почти не меняется. У воды при 140 °C c немного больше, поэтому расчёт для Varanto приближённый.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|vb785d063|ru;ru;54;Три вида одной формулы;Пример решения: проверяем новость;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v124a155d|ru;ru;55;Три вида одной формулы;На сколько градусов должна остыть вода, чтобы Varanto хранило 90 ГВт·ч?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -243,7 +243,7 @@
 1-7|v4250b537|ru;ru;70;Вокруг нас и в технике;Почему под землёй?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v0e27c449|ru;ru;71;Вокруг нас и в технике;С ростом хранилища объём воды растёт быстрее, чем поверхность. А тепло уходит через поверхность. Поэтому огромное хранилище держит тепло месяцами, а чай в термосе остывает уже к завтрашнему дню. Скала вокруг тоже прогревается и служит дополнительной изоляцией.;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v582767d1|ru;ru;72;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-7|v21c1b8fd|ru;ru;73;Вокруг нас и в технике;Математика. Найдите отношение поверхность / объём для куба с ребром 1 м и 10 м. Какой остывает медленнее?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-7|v21c1b8fd|ru;ru;73;Вокруг нас и в технике;Математика. Найдите отношение поверхность / объём для кубов с рёбрами 1 м и 10 м. Какой остывает медленнее?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v58727450|ru;ru;74;Вокруг нас и в технике;Экономика. Varanto требует около 300 млн евро. Сколько евро приходится на 1 МВт·ч запаса?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v420ad7c1|ru;ru;75;Вокруг нас и в технике;Вопрос об ответственности. 300 млн евро можно вложить в большое хранилище или в утепление домов. Какие числа нужны для выбора?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v9b7f7e45|ru;ru;76;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -324,7 +324,7 @@
 1-7|vc93cae55|ru;ru;151;Проект: паспорт горячей воды дома;Ограничения: электроприборы не открывать, кипяток не измерять, только тёплая вода из крана, рядом взрослые;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v3a5c9ddb|ru;ru;152;Проект: паспорт горячей воды дома;Результат: таблица за день, расчёт Q, план экономии;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v16995814|ru;ru;153;Проект: паспорт горячей воды дома;Испытание: измерьте два дня и объясните разницу;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-7|v1f2931fa|ru;ru;154;Проект: паспорт горячей воды дома;Улучшение: проверьте один совет неделю и запишите новое число;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-7|v1f2931fa|ru;ru;154;Проект: паспорт горячей воды дома;Улучшение: в течение недели проверяйте один совет и запишите новое число;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v00072456|ru;ru;155;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|va2de923d|ru;ru;156;Карта знаний;Интерес. Подземное хранилище;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v15e6d434|ru;ru;157;Карта знаний;Устройство. Тепловая сеть;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -336,7 +336,7 @@
 1-7|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v8b453ad8|ru;ru;164;Итог;Упражнение 1.7;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-7|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-7|va47a0627|ru;ru;166;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|vdabb234a|ru;ru;169;Источники;Vantaan Energia, проект Varanto.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -508,7 +508,7 @@
 1-7|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v8b453ad8|en;en;164;Wrap-up;Exercise 1.7;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-7|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-7|va47a0627|en;en;166;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-7|vdabb234a|en;en;169;Sources;Vantaan Energia, Varanto project.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

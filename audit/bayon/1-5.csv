@@ -63,7 +63,7 @@
 1-5|v38a036c0|uz;uz;62;Shu fikrlar to‘g‘rimi?;1. «Izolyatsiya uyni isitadi».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v55d2ed39|uz;uz;63;Shu fikrlar to‘g‘rimi?;U issiqlik ishlab chiqarmaydi, faqat chiqib ketishini sekinlatadi. Yozda esa ko‘cha issig‘ini ichkariga kam kiritadi. Qayta tekshiring: termosga muz solsangiz, u tez eriydimi?;22;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v3a7f8df4|uz;uz;64;Shu fikrlar to‘g‘rimi?;2. «Qalinlikni 2 marta oshirsam, yo‘qotish 2 marta kamayadi».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v11efd4ef|uz;uz;65;Shu fikrlar to‘g‘rimi?;Faqat izolyatsiya qatlami yakka bo‘lsa. G‘isht, havo qatlami va qopqoqdan ketadigan issiqlik o‘zgarmaydi. Qayta tekshiring: laboratoriyada 10 va 20 mm namatni solishtiring: yo‘qotish necha marta kamaydi?;26;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v11efd4ef|uz;uz;65;Shu fikrlar to‘g‘rimi?;Faqat izolyatsiya qatlami yakka bo‘lsa. G‘isht va havo qatlamining qarshiligi o‘zgarmaydi, shuning uchun umumiy qarshilik 2 martadan kam ortadi. Qopqoqdan ketadigan issiqlik ham o‘zgarmaydi. Qayta tekshiring: laboratoriyada 10 va 20 mm namatni solishtiring: yo‘qotish necha marta kamaydi?;37;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v68cf72c4|uz;uz;66;Shu fikrlar to‘g‘rimi?;3. «Qalin g‘isht devor har qanday yupqa materialdan yaxshi».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v2964b823|uz;uz;67;Shu fikrlar to‘g‘rimi?;250 mm g‘ishtning qarshiligi taxminan 14 mm penoplastnikiga teng. Qayta tekshiring: hisoblab ko‘ring: 0,25/0,6 va 0,014/0,033.;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v873473ba|uz;uz;68;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -77,101 +77,105 @@
 1-5|v38348faa|uz;uz;76;Atrofimizda va texnologiyada;Biologiya. Qushlar sovuqda patini hurpaytiradi. Bu qaysi qatlamni qalinlashtiradi?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|va6982421|uz;uz;77;Atrofimizda va texnologiyada;Mas’uliyat savoli. Arzon penoplast yonuvchan. Maktab binosi uchun narx va xavfsizlik ziddiyatida qanday qaror chiqarasiz?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v9b7f7e45|uz;uz;78;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v91a02326|uz;uz;79;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5c6aa23e|uz;uz;80;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5dca71fa|uz;uz;81;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v2481c2f2|uz;uz;82;O‘zingizni tekshiring;1. Izolyatsiya nima qiladi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v68e5e382|uz;uz;83;O‘zingizni tekshiring;A) Issiqlik o‘tishini sekinlatadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v35ffb545|uz;uz;84;O‘zingizni tekshiring;B) Issiqlik ishlab chiqaradi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va23b0a9c|uz;uz;85;O‘zingizni tekshiring;D) Sovuqni yutadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v00f92c9b|uz;uz;86;O‘zingizni tekshiring;E) Havoni quritadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3680106c|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: A. U energiya manbai emas, faqat to‘siq.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v71b580e1|uz;uz;88;O‘zingizni tekshiring;2. Yaxshi izolyatsiya ichida nima bor?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v4217bd5d|uz;uz;89;O‘zingizni tekshiring;A) Mayda bo‘shliqlarga qamalgan havo;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd4955833|uz;uz;90;O‘zingizni tekshiring;B) Metall simlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vabe30cf8|uz;uz;91;O‘zingizni tekshiring;D) Suv;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd9d9326d|uz;uz;92;O‘zingizni tekshiring;E) Erkin elektronlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va768ba77|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: A. Qimirlamaydigan havo issiqlikni yomon o‘tkazadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc1bbf70f|uz;uz;94;O‘zingizni tekshiring;3. Issiqlik qarshiligi qaysi formula bilan topiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v84955800|uz;uz;95;O‘zingizni tekshiring;A) R = k/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v638bdbd9|uz;uz;96;O‘zingizni tekshiring;B) R = d/k;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v7fdead73|uz;uz;97;O‘zingizni tekshiring;D) R = k·d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v4786568c|uz;uz;98;O‘zingizni tekshiring;E) R = k + d;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v57416309|uz;uz;99;O‘zingizni tekshiring;"To‘g‘ri javob: B. Qalinlik oshsa, qarshilik ortadi; k oshsa, kamayadi.";9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v46e78333|uz;uz;100;O‘zingizni tekshiring;4. Ikki qatlam ketma-ket tursa, nima qo‘shiladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v83208637|uz;uz;101;O‘zingizni tekshiring;A) Issiqlik oqimlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v46b32254|uz;uz;102;O‘zingizni tekshiring;B) Qarshiliklar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v288bfac4|uz;uz;103;O‘zingizni tekshiring;D) k koeffitsiyentlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vee840c2f|uz;uz;104;O‘zingizni tekshiring;E) Yuzalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbf3c960a|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: B. Ikkala qatlamdan bir xil oqim o‘tadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v028566a5|uz;uz;106;O‘zingizni tekshiring;5. Izolyatsiya namlansa, nima bo‘ladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vdb4cc3c5|uz;uz;107;O‘zingizni tekshiring;A) Yaxshiroq saqlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vaf85de21|uz;uz;108;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcd263c7d|uz;uz;109;O‘zingizni tekshiring;D) Yomonroq saqlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v2ef46507|uz;uz;110;O‘zingizni tekshiring;E) O‘zi isiy boshlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v666bcafd|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: D. Suv havodan ancha yaxshi o‘tkazadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcc28c8ca|uz;uz;112;O‘zingizni tekshiring;6. Devorda harorat eng ko‘p qaysi qatlamda tushadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v61b4e3c9|uz;uz;113;O‘zingizni tekshiring;A) Eng og‘ir qatlamda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v785054a9|uz;uz;114;O‘zingizni tekshiring;B) Ichki qatlamda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ve0086dd2|uz;uz;115;O‘zingizni tekshiring;D) Qarshiligi eng katta qatlamda;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v65dd68cf|uz;uz;116;O‘zingizni tekshiring;E) Hammasida birdek;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0f09ac5c|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: D. Oqim bir xil, shuning uchun farq qarshilikka proporsional.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v31134659|uz;uz;118;O‘zingizni tekshiring;7. Yozda izolyatsiya uyga foyda beradimi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf5d1c9e1|uz;uz;119;O‘zingizni tekshiring;A) Yo‘q, u uyni isitadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc067c60c|uz;uz;120;O‘zingizni tekshiring;B) Faqat tunda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd077b9e5|uz;uz;121;O‘zingizni tekshiring;D) Faqat qishda ishlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va1613b79|uz;uz;122;O‘zingizni tekshiring;E) Ha, tashqi issiqlik kam kiradi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v633001a5|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: E. Issiqlik oqimi ikkala tomonga ham sekinlashadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v222a0f70|uz;uz;124;O‘zingizni tekshiring;8. Devor qarshiligi 2 marta ortsa, undan yo‘qotish qanday o‘zgaradi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va9e2033b|uz;uz;125;O‘zingizni tekshiring;A) 2 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf410e624|uz;uz;126;O‘zingizni tekshiring;B) 4 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v58dc486d|uz;uz;127;O‘zingizni tekshiring;D) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va117cfcb|uz;uz;128;O‘zingizni tekshiring;E) 2 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v919f0ac1|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: E. P = S·ΔT/R, oqim qarshilikka teskari proporsional.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbfde9292|uz;uz;130;O‘zingizni tekshiring;9. Ikki qobiqni adolatli solishtirish uchun nima o‘zgartiriladi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcb19a28e|uz;uz;131;O‘zingizni tekshiring;A) Qobiq va suv massasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc005b0cf|uz;uz;132;O‘zingizni tekshiring;B) Hamma narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va509cd3b|uz;uz;133;O‘zingizni tekshiring;D) Faqat qobiq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0e15d097|uz;uz;134;O‘zingizni tekshiring;E) Qobiq va boshlang‘ich harorat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd79398d7|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: D. Bitta narsa o‘zgarsa, sabab aniq bo‘ladi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5f710a23|uz;uz;136;O‘zingizni tekshiring;10. Gaz isitgichi bor xonada nimani yopib bo‘lmaydi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v696a31c4|uz;uz;137;O‘zingizni tekshiring;A) Ventilyatsiyani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v689fa59c|uz;uz;138;O‘zingizni tekshiring;B) Kitob javonini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v94bc234d|uz;uz;139;O‘zingizni tekshiring;D) Pardani;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ve463f7e6|uz;uz;140;O‘zingizni tekshiring;E) Stolni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v8b07f522|uz;uz;141;O‘zingizni tekshiring;To‘g‘ri javob: A. Is gazi to‘planib, hayotga xavf soladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v714a2408|uz;uz;142;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf26a7f2b|uz;uz;143;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va1c4e89e|uz;uz;144;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v354dc9af|uz;uz;145;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v6802cb46|uz;uz;146;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbc142b42|uz;uz;147;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3048265a|uz;uz;148;Loyiha: issiq uy maketi;13. Loyiha: issiq uy maketi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0b22334d|uz;uz;149;Loyiha: issiq uy maketi;Vazifa. Karton uy maketini shunday izolyatsiya qilingki, ichidagi iliq suvli stakan 30 minutda eng kam sovisin.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v17d2f14e|uz;uz;150;Loyiha: issiq uy maketi;Material: karton quti, mato, gazeta, penoplast bo‘lagi, folga, yelim lenta, termometr;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3b463e1c|uz;uz;151;Loyiha: issiq uy maketi;Cheklov: umumiy material massasi 300 g dan oshmaydi, eshik va bitta «oyna» bo‘lishi shart, suv 45 °C dan issiq emas, isitgich va olov ishlatilmaydi;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v627f1117|uz;uz;152;Loyiha: issiq uy maketi;Mahsulot: maket, chizma, xarajat jadvali va sovish grafigi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5fdf439b|uz;uz;153;Loyiha: issiq uy maketi;Sinash: xuddi shunday izolyatsiyasiz maket bilan yonma-yon, uch marta o‘lchov;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v72876878|uz;uz;154;Loyiha: issiq uy maketi;Takomillashtirish: eng ko‘p sovigan joyni toping, bitta qismini o‘zgartirib qayta sinang;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v00072456|uz;uz;155;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v40a82206|uz;uz;156;Bilimlar xaritasi;Qiziqish. Havodan yaxshi izolyator;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v13b650cf|uz;uz;157;Bilimlar xaritasi;Qurilma. Uy devori;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v11fdc847|uz;uz;158;Bilimlar xaritasi;Hodisa. Issiqlik yo‘qotish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v706ee7cc|uz;uz;159;Bilimlar xaritasi;Mavzu. R = d/k, qarshiliklar qo‘shiladi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v21f9fc74|uz;uz;160;Bilimlar xaritasi;Tajriba. Qobiqli stakan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf0d18033|uz;uz;161;Bilimlar xaritasi;Kasb. Quruvchi, arxitektor, energiya auditori;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vfbd86031|uz;uz;162;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd973e6df|uz;uz;163;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vacc978b4|uz;uz;164;Yakun;1.5-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd8d72f25|uz;uz;165;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v182c8573|uz;uz;168;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v6f7c629b|uz;uz;169;Manbalar;Xefey instituti xabari, EurekAlert, 2025-yil 13-mart.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ved13f86c|uz;uz;170;Manbalar;HyperPhysics, issiqlik o‘tkazuvchanlik jadvali.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v29af6c09|uz;uz;171;Manbalar;OpenStax, College Physics for AP Courses, 14.5.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc6cb979e|uz;uz;172;Manbalar;Philip Harris: issiqlik izolyatorlari amaliy ishi.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd39a143c|uz;uz;173;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc3ba5dd9|uz;uz;79;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v57f2c624|uz;uz;80;Haqiqiy suratlarda;Tom chetidagi muz uydan issiqlik chiqayotganini bildirishi mumkin. Chordoqqa o‘tgan issiqlik qorni ostidan eritadi, suv sovuq chetga oqib borib, yana muzlaydi. Quyosh ham qorni eritadi, shuning uchun qo‘shni tomlarni solishtiring: qaysi birida qor tezroq yo‘qoladi?;34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcab5975d|uz;uz;81;Haqiqiy suratlarda;Kichraytirilgan.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v9c9f763f|uz;uz;82;Haqiqiy suratlarda;Gul gaz alangasi ustida yotibdi, lekin kuymayapti. Orasidagi ko‘kish parcha aerogel: u issiqlikni juda yomon o‘tkazadi. Masalan, darsdagi aerogel (k ≈ 0,018) issiqlikni shunday qalinlikdagi g‘ishtdan (k = 0,6) 33 marta kam o‘tkazadi.;30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v072774e3|uz;uz;83;Haqiqiy suratlarda;Kesilgan, kichraytirilgan.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5c6aa23e|uz;uz;84;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5dca71fa|uz;uz;85;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v2481c2f2|uz;uz;86;O‘zingizni tekshiring;1. Izolyatsiya nima qiladi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v68e5e382|uz;uz;87;O‘zingizni tekshiring;A) Issiqlik o‘tishini sekinlatadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v35ffb545|uz;uz;88;O‘zingizni tekshiring;B) Issiqlik ishlab chiqaradi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va23b0a9c|uz;uz;89;O‘zingizni tekshiring;D) Sovuqni yutadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v00f92c9b|uz;uz;90;O‘zingizni tekshiring;E) Havoni quritadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3680106c|uz;uz;91;O‘zingizni tekshiring;To‘g‘ri javob: A. U energiya manbai emas, faqat to‘siq.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v71b580e1|uz;uz;92;O‘zingizni tekshiring;2. Yaxshi izolyatsiya ichida nima bor?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v4217bd5d|uz;uz;93;O‘zingizni tekshiring;A) Mayda bo‘shliqlarga qamalgan havo;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd4955833|uz;uz;94;O‘zingizni tekshiring;B) Metall simlar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vabe30cf8|uz;uz;95;O‘zingizni tekshiring;D) Suv;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd9d9326d|uz;uz;96;O‘zingizni tekshiring;E) Erkin elektronlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va768ba77|uz;uz;97;O‘zingizni tekshiring;To‘g‘ri javob: A. Qimirlamaydigan havo issiqlikni yomon o‘tkazadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc1bbf70f|uz;uz;98;O‘zingizni tekshiring;3. Issiqlik qarshiligi qaysi formula bilan topiladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v84955800|uz;uz;99;O‘zingizni tekshiring;A) R = k/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v638bdbd9|uz;uz;100;O‘zingizni tekshiring;B) R = d/k;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v7fdead73|uz;uz;101;O‘zingizni tekshiring;D) R = k·d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v4786568c|uz;uz;102;O‘zingizni tekshiring;E) R = k + d;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v57416309|uz;uz;103;O‘zingizni tekshiring;"To‘g‘ri javob: B. Qalinlik oshsa, qarshilik ortadi; k oshsa, kamayadi.";9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v46e78333|uz;uz;104;O‘zingizni tekshiring;4. Ikki qatlam ketma-ket tursa, nima qo‘shiladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v83208637|uz;uz;105;O‘zingizni tekshiring;A) Issiqlik oqimlari;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v46b32254|uz;uz;106;O‘zingizni tekshiring;B) Qarshiliklar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v288bfac4|uz;uz;107;O‘zingizni tekshiring;D) k koeffitsiyentlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vee840c2f|uz;uz;108;O‘zingizni tekshiring;E) Yuzalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbf3c960a|uz;uz;109;O‘zingizni tekshiring;To‘g‘ri javob: B. Ikkala qatlamdan bir xil oqim o‘tadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v028566a5|uz;uz;110;O‘zingizni tekshiring;5. Izolyatsiya namlansa, nima bo‘ladi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vdb4cc3c5|uz;uz;111;O‘zingizni tekshiring;A) Yaxshiroq saqlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vaf85de21|uz;uz;112;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcd263c7d|uz;uz;113;O‘zingizni tekshiring;D) Yomonroq saqlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v2ef46507|uz;uz;114;O‘zingizni tekshiring;E) O‘zi isiy boshlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v666bcafd|uz;uz;115;O‘zingizni tekshiring;To‘g‘ri javob: D. Suv havodan ancha yaxshi o‘tkazadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcc28c8ca|uz;uz;116;O‘zingizni tekshiring;6. Devorda harorat eng ko‘p qaysi qatlamda tushadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v61b4e3c9|uz;uz;117;O‘zingizni tekshiring;A) Eng og‘ir qatlamda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v785054a9|uz;uz;118;O‘zingizni tekshiring;B) Ichki qatlamda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ve0086dd2|uz;uz;119;O‘zingizni tekshiring;D) Qarshiligi eng katta qatlamda;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v65dd68cf|uz;uz;120;O‘zingizni tekshiring;E) Hammasida birdek;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0f09ac5c|uz;uz;121;O‘zingizni tekshiring;To‘g‘ri javob: D. Oqim bir xil, shuning uchun farq qarshilikka proporsional.;10;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v31134659|uz;uz;122;O‘zingizni tekshiring;7. Yozda izolyatsiya uyga foyda beradimi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf5d1c9e1|uz;uz;123;O‘zingizni tekshiring;A) Yo‘q, u uyni isitadi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc067c60c|uz;uz;124;O‘zingizni tekshiring;B) Faqat tunda;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd077b9e5|uz;uz;125;O‘zingizni tekshiring;D) Faqat qishda ishlaydi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va1613b79|uz;uz;126;O‘zingizni tekshiring;E) Ha, tashqi issiqlik kam kiradi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v633001a5|uz;uz;127;O‘zingizni tekshiring;To‘g‘ri javob: E. Issiqlik oqimi ikkala tomonga ham sekinlashadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v222a0f70|uz;uz;128;O‘zingizni tekshiring;8. Devor qarshiligi 2 marta ortsa, undan yo‘qotish qanday o‘zgaradi?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va9e2033b|uz;uz;129;O‘zingizni tekshiring;A) 2 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf410e624|uz;uz;130;O‘zingizni tekshiring;B) 4 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v58dc486d|uz;uz;131;O‘zingizni tekshiring;D) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va117cfcb|uz;uz;132;O‘zingizni tekshiring;E) 2 marta kamayadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v919f0ac1|uz;uz;133;O‘zingizni tekshiring;To‘g‘ri javob: E. P = S·ΔT/R, oqim qarshilikka teskari proporsional.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbfde9292|uz;uz;134;O‘zingizni tekshiring;9. Ikki qobiqni adolatli solishtirish uchun nima o‘zgartiriladi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcb19a28e|uz;uz;135;O‘zingizni tekshiring;A) Qobiq va suv massasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc005b0cf|uz;uz;136;O‘zingizni tekshiring;B) Hamma narsa;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va509cd3b|uz;uz;137;O‘zingizni tekshiring;D) Faqat qobiq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0e15d097|uz;uz;138;O‘zingizni tekshiring;E) Qobiq va boshlang‘ich harorat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd79398d7|uz;uz;139;O‘zingizni tekshiring;To‘g‘ri javob: D. Bitta narsa o‘zgarsa, sabab aniq bo‘ladi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5f710a23|uz;uz;140;O‘zingizni tekshiring;10. Gaz isitgichi bor xonada nimani yopib bo‘lmaydi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v696a31c4|uz;uz;141;O‘zingizni tekshiring;A) Ventilyatsiyani;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v689fa59c|uz;uz;142;O‘zingizni tekshiring;B) Kitob javonini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v94bc234d|uz;uz;143;O‘zingizni tekshiring;D) Pardani;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ve463f7e6|uz;uz;144;O‘zingizni tekshiring;E) Stolni;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v8b07f522|uz;uz;145;O‘zingizni tekshiring;To‘g‘ri javob: A. Is gazi to‘planib, hayotga xavf soladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v714a2408|uz;uz;146;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf26a7f2b|uz;uz;147;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va1c4e89e|uz;uz;148;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v354dc9af|uz;uz;149;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v6802cb46|uz;uz;150;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbc142b42|uz;uz;151;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3048265a|uz;uz;152;Loyiha: issiq uy maketi;13. Loyiha: issiq uy maketi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0b22334d|uz;uz;153;Loyiha: issiq uy maketi;Vazifa. Karton uy maketini shunday izolyatsiya qilingki, ichidagi iliq suvli stakan 30 minutda eng kam sovisin.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v17d2f14e|uz;uz;154;Loyiha: issiq uy maketi;Material: karton quti, mato, gazeta, penoplast bo‘lagi, folga, yelim lenta, termometr;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3b463e1c|uz;uz;155;Loyiha: issiq uy maketi;Cheklov: umumiy material massasi 300 g dan oshmaydi, eshik va bitta «oyna» bo‘lishi shart, suv 45 °C dan issiq emas, isitgich va olov ishlatilmaydi;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v627f1117|uz;uz;156;Loyiha: issiq uy maketi;Mahsulot: maket, chizma, xarajat jadvali va sovish grafigi;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5fdf439b|uz;uz;157;Loyiha: issiq uy maketi;Sinash: xuddi shunday izolyatsiyasiz maket bilan yonma-yon, uch marta o‘lchov;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v72876878|uz;uz;158;Loyiha: issiq uy maketi;Takomillashtirish: eng ko‘p sovigan joyni toping, bitta qismini o‘zgartirib qayta sinang;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v00072456|uz;uz;159;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v40a82206|uz;uz;160;Bilimlar xaritasi;Qiziqish. Havodan yaxshi izolyator;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v13b650cf|uz;uz;161;Bilimlar xaritasi;Qurilma. Uy devori;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v11fdc847|uz;uz;162;Bilimlar xaritasi;Hodisa. Issiqlik yo‘qotish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v706ee7cc|uz;uz;163;Bilimlar xaritasi;Mavzu. R = d/k, qarshiliklar qo‘shiladi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v21f9fc74|uz;uz;164;Bilimlar xaritasi;Tajriba. Qobiqli stakan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf0d18033|uz;uz;165;Bilimlar xaritasi;Kasb. Quruvchi, arxitektor, energiya auditori;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vfbd86031|uz;uz;166;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd973e6df|uz;uz;167;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vacc978b4|uz;uz;168;Yakun;1.5-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd8d72f25|uz;uz;169;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va47a0627|uz;uz;170;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v748d9131|uz;uz;171;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v182c8573|uz;uz;172;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v6f7c629b|uz;uz;173;Manbalar;Xefey instituti xabari, EurekAlert, 2025-yil 13-mart.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ved13f86c|uz;uz;174;Manbalar;HyperPhysics, issiqlik o‘tkazuvchanlik jadvali.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v29af6c09|uz;uz;175;Manbalar;OpenStax, College Physics for AP Courses, 14.5.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc6cb979e|uz;uz;176;Manbalar;Philip Harris: issiqlik izolyatorlari amaliy ishi.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd39a143c|uz;uz;177;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vfe5f29e2|ru;ru;1;;1.5. Проект: теплоизоляция дома;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v3e1dfcd0|ru;ru;2;;Материал, который больше чем наполовину состоит из воздуха, выдерживает 1300 градусов. Чему он учит нас в отоплении дома?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vb6bd3129|ru;ru;3;Стена почти из одного воздуха;1. Стена почти из одного воздуха;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -190,7 +194,7 @@
 1-5|vf291272e|ru;ru;16;Стена почти из одного воздуха;Уменьшится в два раза (тема 1.4). В настоящем доме сопротивляется ещё и слой воздуха у поверхности стены, поэтому результат немного другой.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v74b67811|ru;ru;17;Стена почти из одного воздуха;Название. Изоляция из волокнистого аэрогеля SiC@SiO₂;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vbb3a5e1a|ru;ru;18;Стена почти из одного воздуха;Дата сообщения. 13 марта 2025 года;3;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v069737c0|ru;ru;19;Стена почти из одного воздуха;Результат. теплопроводность около 0,018 Вт/(м·K);4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v069737c0|ru;ru;19;Стена почти из одного воздуха;Результат. теплопроводность около 0,018 Вт/(м·К);4;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v5e1fe501|ru;ru;20;Стена почти из одного воздуха;Условия. испытана стойкость от −196 до 1300 °C, лабораторный образец;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vce45294a|ru;ru;21;Стена почти из одного воздуха;Статус. научный опыт, журнал Advanced Science. В строительных магазинах его нет;7;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vcf583234|ru;ru;22;Стена почти из одного воздуха;Кто сообщил. Китайская академия наук, Хэфэйские институты физических наук;6;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -220,27 +224,27 @@
 1-5|v90ac52a4|ru;ru;46;Как падает температура внутри стены?;6. Как падает температура внутри стены?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v052eecc5|ru;ru;47;Как падает температура внутри стены?;В лаборатории войлок и пенопласт толщиной 10 мм уменьшили потери больше чем вдвое, а 30 мм оказались лишь чуть лучше. Значит, полезнее всего первые сантиметры.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vece3aacf|ru;ru;48;Как падает температура внутри стены?;Добавьте изоляцию к кирпичной стене на модели. Красная линия показывает температуру. В каком слое она падает резко?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbd2822f9|ru;ru;49;Как падает температура внутри стены?;Кирпичная стена 250 мм. Для изоляции k = 0,04 Вт/(м·K), значение между пенопластом и ватой.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbd2822f9|ru;ru;49;Как падает температура внутри стены?;Кирпичная стена 250 мм. Для изоляции k = 0,04 Вт/(м·К), значение между пенопластом и ватой.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v3ac24344|ru;ru;50;Как падает температура внутри стены?;Слой, где температура падает больше всего, сильнее всего сопротивляется теплу. Хотя кирпич толстый, тонкая изоляция удерживает больше.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v8766302e|ru;ru;51;Многослойная стена;7. Многослойная стена;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v2324e226|ru;ru;52;Многослойная стена;Тепловое сопротивление каждого слоя R равно d делить на k . Если слои идут друг за другом, сопротивления складываются:;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v1f45066c|ru;ru;53;Многослойная стена;"P равно числитель: S (T 1 минус T 2), знаменатель: R 1 плюс R 2 плюс и так далее, R равно d делить на k. R сопротивление, м²·K/Вт; d толщина, м; k коэффициент, Вт/(м·K); S площадь, м²; T₁ внутри, T₂ снаружи; P потери, Вт.";20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v1eefcacc|ru;ru;54;Многослойная стена;Слои воздуха внутри и снаружи тоже дают сопротивление, вместе около 0,17 м²·K/Вт. Это приближённое число часто берут в проектных расчётах.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v1f45066c|ru;ru;53;Многослойная стена;"P равно числитель: S (T 1 минус T 2), знаменатель: R 1 плюс R 2 плюс и так далее, R равно d делить на k. R — сопротивление, м²·К/Вт; d — толщина, м; k — коэффициент, Вт/(м·К); S — площадь, м²; T₁ внутри, T₂ снаружи; P — потери, Вт.";20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v1eefcacc|ru;ru;54;Многослойная стена;Слои воздуха внутри и снаружи тоже дают сопротивление, вместе около 0,17 м²·К/Вт. Это приближённое число часто берут в проектных расчётах.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|ve08e28ea|ru;ru;55;Многослойная стена;Когда работает? Когда температуры не меняются, а стена сухая и без щелей. Влажная изоляция сохраняет тепло гораздо хуже, ведь вода проводит в 25 раз лучше воздуха.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v437e98f1|ru;ru;56;Многослойная стена;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vcb520ebb|ru;ru;57;Многослойная стена;Сколько тепла уходит через 10 м² кирпичной стены (250 мм, k = 0,6)? Внутри 20 °C, снаружи −5 °C.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v04ba634d|ru;ru;58;Многослойная стена;Сопротивление: R равно 0,25 делить на 0,6 плюс 0,17 примерно равно 0,59 м²·K/Вт.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v04ba634d|ru;ru;58;Многослойная стена;Сопротивление: R равно 0,25 делить на 0,6 плюс 0,17 примерно равно 0,59 м²·К/Вт.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vf0898df8|ru;ru;59;Многослойная стена;Потери: P равно 10 умножить на 25 делить на 0,59 примерно равно 426 Вт.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v65be18a3|ru;ru;60;Многослойная стена;С изоляцией 50 мм: R равно 0,59 плюс 0,05 делить на 0,04 равно 1,84 , P примерно равно 136 Вт, то есть втрое меньше.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v8ea3b4af|ru;ru;61;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v38a036c0|ru;ru;62;Верны ли эти утверждения?;1. «Изоляция греет дом».;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v55d2ed39|ru;ru;63;Верны ли эти утверждения?;Она не вырабатывает тепло, а только замедляет его уход. Летом же она меньше пропускает внутрь уличную жару. Проверьте ещё раз: быстро ли растает лёд, если положить его в термос?;16;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v3a7f8df4|ru;ru;64;Верны ли эти утверждения?;2. «Если сделать слой в 2 раза толще, потери уменьшатся в 2 раза».;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v11efd4ef|ru;ru;65;Верны ли эти утверждения?;Только если слой изоляции единственный. Тепло, уходящее через кирпич, слой воздуха и крышку, не меняется. Проверьте ещё раз: сравните в лаборатории 10 и 20 мм войлока: во сколько раз уменьшились потери?;18;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v11efd4ef|ru;ru;65;Верны ли эти утверждения?;Только если слой изоляции единственный. Сопротивление кирпича и слоя воздуха не меняется, поэтому общее сопротивление растёт меньше чем в 2 раза. Не меняется и тепло, уходящее через крышку. Проверьте ещё раз: сравните в лаборатории 10 и 20 мм войлока: во сколько раз уменьшились потери?;25;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v68cf72c4|ru;ru;66;Верны ли эти утверждения?;3. «Толстая кирпичная стена лучше любого тонкого материала».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v2964b823|ru;ru;67;Верны ли эти утверждения?;Сопротивление 250 мм кирпича примерно равно сопротивлению 14 мм пенопласта. Проверьте ещё раз: посчитайте 0,25/0,6 и 0,014/0,033.;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v873473ba|ru;ru;68;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf553b567|ru;ru;69;Вокруг нас и в технике;Дом. Ватные одеяла-курпача, плотные шторы и валик под дверью удерживают воздух.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf553b567|ru;ru;69;Вокруг нас и в технике;Дом. Ватные одеяла-курпачи, плотные шторы и валик под дверью удерживают воздух.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vac4835e2|ru;ru;70;Вокруг нас и в технике;Махалля. Толстая глинобитная стена днём медленно нагревается, а ночью медленно остывает. Это не только изоляция, но и накопление тепла.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v2e8f2986|ru;ru;71;Вокруг нас и в технике;Магазин. Мороженое возят в пенопластовом ящике, чтобы уличное тепло не попало внутрь.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v6f52ee7d|ru;ru;72;Вокруг нас и в технике;Один материал не подходит для всего;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -250,101 +254,105 @@
 1-5|v38348faa|ru;ru;76;Вокруг нас и в технике;Биология. Птицы в холод распушают перья. Какой слой становится толще?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|va6982421|ru;ru;77;Вокруг нас и в технике;Вопрос об ответственности. Дешёвый пенопласт горюч. Как вы решите спор между ценой и безопасностью для здания школы?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v9b7f7e45|ru;ru;78;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v91a02326|ru;ru;79;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5c6aa23e|ru;ru;80;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5dca71fa|ru;ru;81;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v2481c2f2|ru;ru;82;Проверьте себя;1. Что делает изоляция?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v68e5e382|ru;ru;83;Проверьте себя;A) Замедляет прохождение тепла;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v35ffb545|ru;ru;84;Проверьте себя;B) Вырабатывает тепло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va23b0a9c|ru;ru;85;Проверьте себя;D) Поглощает холод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v00f92c9b|ru;ru;86;Проверьте себя;E) Сушит воздух;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3680106c|ru;ru;87;Проверьте себя;Верный ответ: A. Это не источник энергии, а только преграда.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v71b580e1|ru;ru;88;Проверьте себя;2. Что находится внутри хорошей изоляции?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v4217bd5d|ru;ru;89;Проверьте себя;A) Воздух, запертый в мелких порах;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd4955833|ru;ru;90;Проверьте себя;B) Металлические провода;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vabe30cf8|ru;ru;91;Проверьте себя;D) Вода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd9d9326d|ru;ru;92;Проверьте себя;E) Свободные электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va768ba77|ru;ru;93;Проверьте себя;Верный ответ: A. Неподвижный воздух плохо проводит тепло.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc1bbf70f|ru;ru;94;Проверьте себя;3. По какой формуле находят тепловое сопротивление?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v84955800|ru;ru;95;Проверьте себя;A) R = k/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v638bdbd9|ru;ru;96;Проверьте себя;B) R = d/k;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v7fdead73|ru;ru;97;Проверьте себя;D) R = k·d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v4786568c|ru;ru;98;Проверьте себя;E) R = k + d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v57416309|ru;ru;99;Проверьте себя;Верный ответ: B. С ростом толщины сопротивление растёт, с ростом k уменьшается.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v46e78333|ru;ru;100;Проверьте себя;4. Что складывается, если два слоя идут друг за другом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v83208637|ru;ru;101;Проверьте себя;A) Тепловые потоки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v46b32254|ru;ru;102;Проверьте себя;B) Сопротивления;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v288bfac4|ru;ru;103;Проверьте себя;D) Коэффициенты k;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vee840c2f|ru;ru;104;Проверьте себя;E) Площади;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbf3c960a|ru;ru;105;Проверьте себя;Верный ответ: B. Через оба слоя идёт одинаковый поток.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v028566a5|ru;ru;106;Проверьте себя;5. Что будет, если изоляция намокнет?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vdb4cc3c5|ru;ru;107;Проверьте себя;A) Будет лучше держать тепло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vaf85de21|ru;ru;108;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcd263c7d|ru;ru;109;Проверьте себя;D) Будет хуже держать тепло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v2ef46507|ru;ru;110;Проверьте себя;E) Начнёт нагреваться сама;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v666bcafd|ru;ru;111;Проверьте себя;Верный ответ: D. Вода проводит тепло гораздо лучше воздуха.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcc28c8ca|ru;ru;112;Проверьте себя;6. В каком слое стены температура падает сильнее всего?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v61b4e3c9|ru;ru;113;Проверьте себя;A) В самом тяжёлом слое;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v785054a9|ru;ru;114;Проверьте себя;B) Во внутреннем слое;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ve0086dd2|ru;ru;115;Проверьте себя;D) В слое с наибольшим сопротивлением;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v65dd68cf|ru;ru;116;Проверьте себя;E) Везде одинаково;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0f09ac5c|ru;ru;117;Проверьте себя;Верный ответ: D. Поток одинаков, поэтому разность пропорциональна сопротивлению.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v31134659|ru;ru;118;Проверьте себя;7. Полезна ли изоляция летом?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf5d1c9e1|ru;ru;119;Проверьте себя;A) Нет, она греет дом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc067c60c|ru;ru;120;Проверьте себя;B) Только ночью;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd077b9e5|ru;ru;121;Проверьте себя;D) Работает только зимой;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va1613b79|ru;ru;122;Проверьте себя;E) Да, снаружи поступает меньше тепла;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v633001a5|ru;ru;123;Проверьте себя;Верный ответ: E. Тепловой поток замедляется в обе стороны.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v222a0f70|ru;ru;124;Проверьте себя;8. Как изменятся потери через стену, если её сопротивление вырастет в 2 раза?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va9e2033b|ru;ru;125;Проверьте себя;A) вырастет в 2 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf410e624|ru;ru;126;Проверьте себя;B) Уменьшатся в 4 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v58dc486d|ru;ru;127;Проверьте себя;D) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va117cfcb|ru;ru;128;Проверьте себя;E) уменьшится в 2 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v919f0ac1|ru;ru;129;Проверьте себя;Верный ответ: E. P = S·ΔT/R, поток обратно пропорционален сопротивлению.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbfde9292|ru;ru;130;Проверьте себя;9. Что меняют, чтобы честно сравнить две оболочки?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcb19a28e|ru;ru;131;Проверьте себя;A) Оболочку и массу воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc005b0cf|ru;ru;132;Проверьте себя;B) Всё;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va509cd3b|ru;ru;133;Проверьте себя;D) Только оболочку;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0e15d097|ru;ru;134;Проверьте себя;E) Оболочку и начальную температуру;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd79398d7|ru;ru;135;Проверьте себя;Верный ответ: D. Если меняется одно, причина ясна.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5f710a23|ru;ru;136;Проверьте себя;10. Что нельзя закрывать в комнате с газовым обогревателем?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v696a31c4|ru;ru;137;Проверьте себя;A) Вентиляцию;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v689fa59c|ru;ru;138;Проверьте себя;B) Книжный шкаф;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v94bc234d|ru;ru;139;Проверьте себя;D) Штору;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ve463f7e6|ru;ru;140;Проверьте себя;E) Стол;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v8b07f522|ru;ru;141;Проверьте себя;Верный ответ: A. Может накопиться угарный газ, опасный для жизни.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v714a2408|ru;ru;142;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf26a7f2b|ru;ru;143;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va1c4e89e|ru;ru;144;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v354dc9af|ru;ru;145;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v6802cb46|ru;ru;146;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbc142b42|ru;ru;147;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3048265a|ru;ru;148;Проект: макет тёплого дома;13. Проект: макет тёплого дома;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0b22334d|ru;ru;149;Проект: макет тёплого дома;Задача. Утеплите картонный макет дома так, чтобы стакан тёплой воды внутри меньше всего остыл за 30 минут.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v17d2f14e|ru;ru;150;Проект: макет тёплого дома;Материалы: картонная коробка, ткань, газета, кусок пенопласта, фольга, клейкая лента, термометр;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3b463e1c|ru;ru;151;Проект: макет тёплого дома;Ограничения: общая масса материалов не больше 300 г, обязательны дверь и одно «окно», вода не горячее 45 °C, обогреватель и огонь не используются;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v627f1117|ru;ru;152;Проект: макет тёплого дома;Результат: макет, чертёж, таблица расходов и график остывания;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5fdf439b|ru;ru;153;Проект: макет тёплого дома;Испытание: рядом с таким же макетом без изоляции, три измерения;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v72876878|ru;ru;154;Проект: макет тёплого дома;Улучшение: найдите место, где потери больше всего, измените одну деталь и испытайте снова;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v00072456|ru;ru;155;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v40a82206|ru;ru;156;Карта знаний;Интерес. Изолятор лучше воздуха;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v13b650cf|ru;ru;157;Карта знаний;Устройство. Стена дома;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v11fdc847|ru;ru;158;Карта знаний;Явление. Потери тепла;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v706ee7cc|ru;ru;159;Карта знаний;Тема. R = d/k, сопротивления складываются;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v21f9fc74|ru;ru;160;Карта знаний;Опыт. Стакан в оболочке;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf0d18033|ru;ru;161;Карта знаний;Профессия. Строитель, архитектор, энергоаудитор;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vfbd86031|ru;ru;162;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vacc978b4|ru;ru;164;Итог;Упражнение 1.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v6f7c629b|ru;ru;169;Источники;Сообщение института в Хэфэе, EurekAlert, 13 марта 2025 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ved13f86c|ru;ru;170;Источники;HyperPhysics, таблица теплопроводности.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v29af6c09|ru;ru;171;Источники;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc6cb979e|ru;ru;172;Источники;Philip Harris: практическая работа по теплоизоляторам.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd39a143c|ru;ru;173;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc3ba5dd9|ru;ru;79;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v57f2c624|ru;ru;80;На настоящих фотографиях;Лёд на краю крыши может означать, что дом теряет тепло. Тепло, прошедшее на чердак, плавит снег снизу, вода стекает к холодному краю и снова замерзает. Солнце тоже топит снег, поэтому сравните соседние крыши: на какой снег исчезает быстрее?;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcab5975d|ru;ru;81;На настоящих фотографиях;Уменьшено.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v9c9f763f|ru;ru;82;На настоящих фотографиях;Цветок лежит над газовым пламенем, но не горит. Голубоватая пластина между ними сделана из аэрогеля: он очень плохо проводит тепло. Например, аэрогель из урока (k ≈ 0,018) пропускает в 33 раза меньше тепла, чем кирпич такой же толщины (k = 0,6).;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v072774e3|ru;ru;83;На настоящих фотографиях;Кадрировано, уменьшено.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5c6aa23e|ru;ru;84;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5dca71fa|ru;ru;85;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v2481c2f2|ru;ru;86;Проверьте себя;1. Что делает изоляция?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v68e5e382|ru;ru;87;Проверьте себя;A) Замедляет прохождение тепла;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v35ffb545|ru;ru;88;Проверьте себя;B) Вырабатывает тепло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va23b0a9c|ru;ru;89;Проверьте себя;D) Поглощает холод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v00f92c9b|ru;ru;90;Проверьте себя;E) Сушит воздух;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3680106c|ru;ru;91;Проверьте себя;Верный ответ: A. Это не источник энергии, а только преграда.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v71b580e1|ru;ru;92;Проверьте себя;2. Что находится внутри хорошей изоляции?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v4217bd5d|ru;ru;93;Проверьте себя;A) Воздух, запертый в мелких порах;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd4955833|ru;ru;94;Проверьте себя;B) Металлические провода;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vabe30cf8|ru;ru;95;Проверьте себя;D) Вода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd9d9326d|ru;ru;96;Проверьте себя;E) Свободные электроны;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va768ba77|ru;ru;97;Проверьте себя;Верный ответ: A. Неподвижный воздух плохо проводит тепло.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc1bbf70f|ru;ru;98;Проверьте себя;3. По какой формуле находят тепловое сопротивление?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v84955800|ru;ru;99;Проверьте себя;A) R = k/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v638bdbd9|ru;ru;100;Проверьте себя;B) R = d/k;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v7fdead73|ru;ru;101;Проверьте себя;D) R = k·d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v4786568c|ru;ru;102;Проверьте себя;E) R = k + d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v57416309|ru;ru;103;Проверьте себя;Верный ответ: B. С ростом толщины сопротивление растёт, с ростом k уменьшается.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v46e78333|ru;ru;104;Проверьте себя;4. Что складывается, если два слоя идут друг за другом?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v83208637|ru;ru;105;Проверьте себя;A) Тепловые потоки;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v46b32254|ru;ru;106;Проверьте себя;B) Сопротивления;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v288bfac4|ru;ru;107;Проверьте себя;D) Коэффициенты k;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vee840c2f|ru;ru;108;Проверьте себя;E) Площади;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbf3c960a|ru;ru;109;Проверьте себя;Верный ответ: B. Через оба слоя идёт одинаковый поток.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v028566a5|ru;ru;110;Проверьте себя;5. Что будет, если изоляция намокнет?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vdb4cc3c5|ru;ru;111;Проверьте себя;A) Будет лучше держать тепло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vaf85de21|ru;ru;112;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcd263c7d|ru;ru;113;Проверьте себя;D) Будет хуже держать тепло;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v2ef46507|ru;ru;114;Проверьте себя;E) Начнёт нагреваться сама;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v666bcafd|ru;ru;115;Проверьте себя;Верный ответ: D. Вода проводит тепло гораздо лучше воздуха.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcc28c8ca|ru;ru;116;Проверьте себя;6. В каком слое стены температура падает сильнее всего?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v61b4e3c9|ru;ru;117;Проверьте себя;A) В самом тяжёлом слое;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v785054a9|ru;ru;118;Проверьте себя;B) Во внутреннем слое;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ve0086dd2|ru;ru;119;Проверьте себя;D) В слое с наибольшим сопротивлением;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v65dd68cf|ru;ru;120;Проверьте себя;E) Везде одинаково;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0f09ac5c|ru;ru;121;Проверьте себя;Верный ответ: D. Поток одинаков, поэтому разность пропорциональна сопротивлению.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v31134659|ru;ru;122;Проверьте себя;7. Полезна ли изоляция летом?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf5d1c9e1|ru;ru;123;Проверьте себя;A) Нет, она греет дом;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc067c60c|ru;ru;124;Проверьте себя;B) Только ночью;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd077b9e5|ru;ru;125;Проверьте себя;D) Работает только зимой;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va1613b79|ru;ru;126;Проверьте себя;E) Да, снаружи поступает меньше тепла;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v633001a5|ru;ru;127;Проверьте себя;Верный ответ: E. Тепловой поток замедляется в обе стороны.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v222a0f70|ru;ru;128;Проверьте себя;8. Как изменятся потери через стену, если её сопротивление вырастет в 2 раза?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va9e2033b|ru;ru;129;Проверьте себя;A) вырастет в 2 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf410e624|ru;ru;130;Проверьте себя;B) Уменьшатся в 4 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v58dc486d|ru;ru;131;Проверьте себя;D) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va117cfcb|ru;ru;132;Проверьте себя;E) уменьшится в 2 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v919f0ac1|ru;ru;133;Проверьте себя;Верный ответ: E. P = S·ΔT/R, поток обратно пропорционален сопротивлению.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbfde9292|ru;ru;134;Проверьте себя;9. Что меняют, чтобы честно сравнить две оболочки?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcb19a28e|ru;ru;135;Проверьте себя;A) Оболочку и массу воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc005b0cf|ru;ru;136;Проверьте себя;B) Всё;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va509cd3b|ru;ru;137;Проверьте себя;D) Только оболочку;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0e15d097|ru;ru;138;Проверьте себя;E) Оболочку и начальную температуру;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd79398d7|ru;ru;139;Проверьте себя;Верный ответ: D. Если меняется одно, причина ясна.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5f710a23|ru;ru;140;Проверьте себя;10. Что нельзя закрывать в комнате с газовым обогревателем?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v696a31c4|ru;ru;141;Проверьте себя;A) Вентиляцию;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v689fa59c|ru;ru;142;Проверьте себя;B) Книжный шкаф;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v94bc234d|ru;ru;143;Проверьте себя;D) Штору;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ve463f7e6|ru;ru;144;Проверьте себя;E) Стол;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v8b07f522|ru;ru;145;Проверьте себя;Верный ответ: A. Может накопиться угарный газ, опасный для жизни.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v714a2408|ru;ru;146;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf26a7f2b|ru;ru;147;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va1c4e89e|ru;ru;148;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v354dc9af|ru;ru;149;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v6802cb46|ru;ru;150;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbc142b42|ru;ru;151;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3048265a|ru;ru;152;Проект: макет тёплого дома;13. Проект: макет тёплого дома;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0b22334d|ru;ru;153;Проект: макет тёплого дома;Задача. Утеплите картонный макет дома так, чтобы стакан тёплой воды внутри меньше всего остыл за 30 минут.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v17d2f14e|ru;ru;154;Проект: макет тёплого дома;Материалы: картонная коробка, ткань, газета, кусок пенопласта, фольга, клейкая лента, термометр;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3b463e1c|ru;ru;155;Проект: макет тёплого дома;Ограничения: общая масса материалов не больше 300 г, обязательны дверь и одно «окно», вода не горячее 45 °C, обогреватель и огонь не используются;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v627f1117|ru;ru;156;Проект: макет тёплого дома;Результат: макет, чертёж, таблица расходов и график остывания;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5fdf439b|ru;ru;157;Проект: макет тёплого дома;Испытание: рядом с таким же макетом без изоляции, три измерения;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v72876878|ru;ru;158;Проект: макет тёплого дома;Улучшение: найдите место, где потери больше всего, измените одну деталь и испытайте снова;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v00072456|ru;ru;159;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v40a82206|ru;ru;160;Карта знаний;Интерес. Изолятор лучше воздуха;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v13b650cf|ru;ru;161;Карта знаний;Устройство. Стена дома;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v11fdc847|ru;ru;162;Карта знаний;Явление. Потери тепла;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v706ee7cc|ru;ru;163;Карта знаний;Тема. R = d/k, сопротивления складываются;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v21f9fc74|ru;ru;164;Карта знаний;Опыт. Стакан в оболочке;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf0d18033|ru;ru;165;Карта знаний;Профессия. Строитель, архитектор, энергоаудитор;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vfbd86031|ru;ru;166;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd973e6df|ru;ru;167;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vacc978b4|ru;ru;168;Итог;Упражнение 1.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd8d72f25|ru;ru;169;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va47a0627|ru;ru;170;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v748d9131|ru;ru;171;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v182c8573|ru;ru;172;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v6f7c629b|ru;ru;173;Источники;Сообщение института в Хэфэе, EurekAlert, 13 марта 2025 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ved13f86c|ru;ru;174;Источники;HyperPhysics, таблица теплопроводности.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v29af6c09|ru;ru;175;Источники;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc6cb979e|ru;ru;176;Источники;Philip Harris: практическая работа по теплоизоляторам.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd39a143c|ru;ru;177;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vfe5f29e2|en;en;1;;1.5. Project: insulating a house;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v3e1dfcd0|en;en;2;;A material that is more than half air withstands 1300 degrees. What can it teach us about heating a house?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|vb6bd3129|en;en;3;A wall made almost entirely of air;1. A wall made almost entirely of air;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -409,7 +417,7 @@
 1-5|v38a036c0|en;en;62;Are these ideas right?;1. “Insulation heats the house”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v55d2ed39|en;en;63;Are these ideas right?;"It does not produce heat; it only slows its escape. In summer it lets in less heat from the street. Check again: if you put ice in a flask, will it melt quickly?";14;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v3a7f8df4|en;en;64;Are these ideas right?;2. “If I make it 2 times thicker, the loss becomes 2 times smaller”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v11efd4ef|en;en;65;Are these ideas right?;Only if the insulating layer is the only one. The heat passing through the brick, the air layer and the lid does not change. Check again: compare 10 and 20 mm of felt in the laboratory: how many times smaller did the loss become?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v11efd4ef|en;en;65;Are these ideas right?;Only if the insulating layer is the only one. The resistance of the brick and the air layer does not change, so the total resistance grows less than twofold. The heat lost through the lid does not change either. Check again: compare 10 and 20 mm of felt in the laboratory: how many times smaller did the loss become?;28;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v68cf72c4|en;en;66;Are these ideas right?;3. “A thick brick wall is better than any thin material”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v2964b823|en;en;67;Are these ideas right?;The resistance of 250 mm of brick is about equal to that of 14 mm of foam. Check again: work out 0.25/0.6 and 0.014/0.033.;11;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v873473ba|en;en;68;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -423,98 +431,102 @@
 1-5|v38348faa|en;en;76;Around us and in technology;Biology. Birds fluff up their feathers in the cold. Which layer does this make thicker?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|va6982421|en;en;77;Around us and in technology;A question of responsibility. Cheap foam is flammable. How would you settle the conflict between price and safety for a school building?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-5|v9b7f7e45|en;en;78;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v91a02326|en;en;79;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5c6aa23e|en;en;80;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5dca71fa|en;en;81;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v2481c2f2|en;en;82;Check yourself;1. What does insulation do?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v68e5e382|en;en;83;Check yourself;A) It slows the passage of heat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v35ffb545|en;en;84;Check yourself;B) It produces heat;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va23b0a9c|en;en;85;Check yourself;D) It absorbs cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v00f92c9b|en;en;86;Check yourself;E) It dries the air;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3680106c|en;en;87;Check yourself;Correct answer: A. It is not a source of energy, only a barrier.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v71b580e1|en;en;88;Check yourself;2. What is inside good insulation?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v4217bd5d|en;en;89;Check yourself;A) Air trapped in tiny pores;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd4955833|en;en;90;Check yourself;B) Metal wires;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vabe30cf8|en;en;91;Check yourself;D) Water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd9d9326d|en;en;92;Check yourself;E) Free electrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va768ba77|en;en;93;Check yourself;Correct answer: A. Still air conducts heat poorly.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc1bbf70f|en;en;94;Check yourself;3. Which formula gives the thermal resistance?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v84955800|en;en;95;Check yourself;A) R = k/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v638bdbd9|en;en;96;Check yourself;B) R = d/k;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v7fdead73|en;en;97;Check yourself;D) R = k·d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v4786568c|en;en;98;Check yourself;E) R = k + d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v57416309|en;en;99;Check yourself;Correct answer: B. The resistance grows with thickness and falls as k grows.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v46e78333|en;en;100;Check yourself;4. What is added when two layers follow each other?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v83208637|en;en;101;Check yourself;A) Heat flows;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v46b32254|en;en;102;Check yourself;B) Resistances;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v288bfac4|en;en;103;Check yourself;D) The conductivities k;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vee840c2f|en;en;104;Check yourself;E) Areas;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbf3c960a|en;en;105;Check yourself;Correct answer: B. The same flow passes through both layers.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v028566a5|en;en;106;Check yourself;5. What happens if insulation gets wet?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vdb4cc3c5|en;en;107;Check yourself;A) It keeps heat better;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vaf85de21|en;en;108;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcd263c7d|en;en;109;Check yourself;D) It keeps heat worse;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v2ef46507|en;en;110;Check yourself;E) It starts to heat up by itself;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v666bcafd|en;en;111;Check yourself;Correct answer: D. Water conducts heat much better than air.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcc28c8ca|en;en;112;Check yourself;6. In which layer of a wall does the temperature fall most?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v61b4e3c9|en;en;113;Check yourself;A) In the heaviest layer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v785054a9|en;en;114;Check yourself;B) In the inner layer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ve0086dd2|en;en;115;Check yourself;D) In the layer with the largest resistance;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v65dd68cf|en;en;116;Check yourself;E) The same everywhere;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0f09ac5c|en;en;117;Check yourself;Correct answer: D. The flow is the same, so the drop is proportional to the resistance.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v31134659|en;en;118;Check yourself;7. Is insulation useful in summer?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf5d1c9e1|en;en;119;Check yourself;A) No, it heats the house;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc067c60c|en;en;120;Check yourself;B) Only at night;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd077b9e5|en;en;121;Check yourself;D) It works only in winter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va1613b79|en;en;122;Check yourself;E) Yes, less heat comes in from outside;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v633001a5|en;en;123;Check yourself;Correct answer: E. The heat flow is slowed in both directions.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v222a0f70|en;en;124;Check yourself;8. How does the loss through a wall change if its resistance becomes 2 times larger?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va9e2033b|en;en;125;Check yourself;A) becomes 2 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf410e624|en;en;126;Check yourself;B) It becomes 4 times smaller;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v58dc486d|en;en;127;Check yourself;D) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va117cfcb|en;en;128;Check yourself;E) becomes 2 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v919f0ac1|en;en;129;Check yourself;Correct answer: E. P = S·ΔT/R, so the flow is inversely proportional to the resistance.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbfde9292|en;en;130;Check yourself;9. What do you change to compare two wraps fairly?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vcb19a28e|en;en;131;Check yourself;A) The wrap and the mass of water;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc005b0cf|en;en;132;Check yourself;B) Everything;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va509cd3b|en;en;133;Check yourself;D) Only the wrap;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0e15d097|en;en;134;Check yourself;E) The wrap and the starting temperature;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd79398d7|en;en;135;Check yourself;Correct answer: D. If only one thing changes, the cause is clear.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5f710a23|en;en;136;Check yourself;10. What must not be blocked in a room with a gas heater?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v696a31c4|en;en;137;Check yourself;A) The ventilation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v689fa59c|en;en;138;Check yourself;B) The bookcase;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v94bc234d|en;en;139;Check yourself;D) The curtain;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ve463f7e6|en;en;140;Check yourself;E) The table;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v8b07f522|en;en;141;Check yourself;Correct answer: A. Carbon monoxide can build up and endanger life.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v714a2408|en;en;142;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf26a7f2b|en;en;143;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va1c4e89e|en;en;144;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v354dc9af|en;en;145;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v6802cb46|en;en;146;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vbc142b42|en;en;147;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3048265a|en;en;148;Project: a model of a warm house;13. Project: a model of a warm house;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v0b22334d|en;en;149;Project: a model of a warm house;Task. Insulate a cardboard model house so that a glass of warm water inside cools as little as possible in 30 minutes.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v17d2f14e|en;en;150;Project: a model of a warm house;Materials: a cardboard box, cloth, newspaper, a piece of foam, foil, sticky tape, a thermometer;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v3b463e1c|en;en;151;Project: a model of a warm house;Limits: total mass of materials no more than 300 g, a door and one “window” are required, water no hotter than 45 °C, no heater or flame;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v627f1117|en;en;152;Project: a model of a warm house;Product: the model, a drawing, a cost table and a cooling graph;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v5fdf439b|en;en;153;Project: a model of a warm house;Testing: side by side with the same model without insulation, measured three times;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v72876878|en;en;154;Project: a model of a warm house;Improvement: find the place that loses most heat, change one part and test again;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v00072456|en;en;155;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v40a82206|en;en;156;Knowledge map;Interest. An insulator better than air;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v13b650cf|en;en;157;Knowledge map;Device. House wall;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v11fdc847|en;en;158;Knowledge map;Phenomenon. Heat loss;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v706ee7cc|en;en;159;Knowledge map;Topic. R = d/k, resistances add up;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v21f9fc74|en;en;160;Knowledge map;Experiment. A wrapped glass;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vf0d18033|en;en;161;Knowledge map;Career. Builder, architect, energy auditor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vfbd86031|en;en;162;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vacc978b4|en;en;164;Wrap-up;Exercise 1.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v6f7c629b|en;en;169;Sources;Hefei institutes release, EurekAlert, 13 March 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|ved13f86c|en;en;170;Sources;HyperPhysics, thermal conductivity table.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|v29af6c09|en;en;171;Sources;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vc6cb979e|en;en;172;Sources;Philip Harris: a practical on heat insulators.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-5|vd39a143c|en;en;173;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc3ba5dd9|en;en;79;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v57f2c624|en;en;80;In real photographs;"Ice along the edge of a roof can be a sign that the house is losing heat. Heat that reaches the attic melts the snow from below; the water runs down to the cold edge and freezes again. The sun melts snow too, so compare neighbouring roofs: on which one does the snow disappear faster?";25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcab5975d|en;en;81;In real photographs;Reduced in size.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v9c9f763f|en;en;82;In real photographs;The flower lies above a gas flame but does not burn. The bluish slab between them is aerogel, a very poor conductor of heat. For example, the aerogel from the lesson (k ≈ 0.018) lets through 33 times less heat than brick of the same thickness (k = 0.6).;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v072774e3|en;en;83;In real photographs;Cropped and reduced.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5c6aa23e|en;en;84;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5dca71fa|en;en;85;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v2481c2f2|en;en;86;Check yourself;1. What does insulation do?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v68e5e382|en;en;87;Check yourself;A) It slows the passage of heat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v35ffb545|en;en;88;Check yourself;B) It produces heat;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va23b0a9c|en;en;89;Check yourself;D) It absorbs cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v00f92c9b|en;en;90;Check yourself;E) It dries the air;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3680106c|en;en;91;Check yourself;Correct answer: A. It is not a source of energy, only a barrier.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v71b580e1|en;en;92;Check yourself;2. What is inside good insulation?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v4217bd5d|en;en;93;Check yourself;A) Air trapped in tiny pores;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd4955833|en;en;94;Check yourself;B) Metal wires;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vabe30cf8|en;en;95;Check yourself;D) Water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd9d9326d|en;en;96;Check yourself;E) Free electrons;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va768ba77|en;en;97;Check yourself;Correct answer: A. Still air conducts heat poorly.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc1bbf70f|en;en;98;Check yourself;3. Which formula gives the thermal resistance?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v84955800|en;en;99;Check yourself;A) R = k/d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v638bdbd9|en;en;100;Check yourself;B) R = d/k;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v7fdead73|en;en;101;Check yourself;D) R = k·d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v4786568c|en;en;102;Check yourself;E) R = k + d;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v57416309|en;en;103;Check yourself;Correct answer: B. The resistance grows with thickness and falls as k grows.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v46e78333|en;en;104;Check yourself;4. What is added when two layers follow each other?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v83208637|en;en;105;Check yourself;A) Heat flows;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v46b32254|en;en;106;Check yourself;B) Resistances;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v288bfac4|en;en;107;Check yourself;D) The conductivities k;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vee840c2f|en;en;108;Check yourself;E) Areas;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbf3c960a|en;en;109;Check yourself;Correct answer: B. The same flow passes through both layers.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v028566a5|en;en;110;Check yourself;5. What happens if insulation gets wet?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vdb4cc3c5|en;en;111;Check yourself;A) It keeps heat better;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vaf85de21|en;en;112;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcd263c7d|en;en;113;Check yourself;D) It keeps heat worse;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v2ef46507|en;en;114;Check yourself;E) It starts to heat up by itself;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v666bcafd|en;en;115;Check yourself;Correct answer: D. Water conducts heat much better than air.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcc28c8ca|en;en;116;Check yourself;6. In which layer of a wall does the temperature fall most?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v61b4e3c9|en;en;117;Check yourself;A) In the heaviest layer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v785054a9|en;en;118;Check yourself;B) In the inner layer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ve0086dd2|en;en;119;Check yourself;D) In the layer with the largest resistance;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v65dd68cf|en;en;120;Check yourself;E) The same everywhere;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0f09ac5c|en;en;121;Check yourself;Correct answer: D. The flow is the same, so the drop is proportional to the resistance.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v31134659|en;en;122;Check yourself;7. Is insulation useful in summer?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf5d1c9e1|en;en;123;Check yourself;A) No, it heats the house;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc067c60c|en;en;124;Check yourself;B) Only at night;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd077b9e5|en;en;125;Check yourself;D) It works only in winter;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va1613b79|en;en;126;Check yourself;E) Yes, less heat comes in from outside;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v633001a5|en;en;127;Check yourself;Correct answer: E. The heat flow is slowed in both directions.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v222a0f70|en;en;128;Check yourself;8. How does the loss through a wall change if its resistance becomes 2 times larger?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va9e2033b|en;en;129;Check yourself;A) becomes 2 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf410e624|en;en;130;Check yourself;B) It becomes 4 times smaller;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v58dc486d|en;en;131;Check yourself;D) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va117cfcb|en;en;132;Check yourself;E) becomes 2 times smaller;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v919f0ac1|en;en;133;Check yourself;Correct answer: E. P = S·ΔT/R, so the flow is inversely proportional to the resistance.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbfde9292|en;en;134;Check yourself;9. What do you change to compare two wraps fairly?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vcb19a28e|en;en;135;Check yourself;A) The wrap and the mass of water;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc005b0cf|en;en;136;Check yourself;B) Everything;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va509cd3b|en;en;137;Check yourself;D) Only the wrap;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0e15d097|en;en;138;Check yourself;E) The wrap and the starting temperature;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd79398d7|en;en;139;Check yourself;Correct answer: D. If only one thing changes, the cause is clear.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5f710a23|en;en;140;Check yourself;10. What must not be blocked in a room with a gas heater?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v696a31c4|en;en;141;Check yourself;A) The ventilation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v689fa59c|en;en;142;Check yourself;B) The bookcase;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v94bc234d|en;en;143;Check yourself;D) The curtain;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ve463f7e6|en;en;144;Check yourself;E) The table;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v8b07f522|en;en;145;Check yourself;Correct answer: A. Carbon monoxide can build up and endanger life.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v714a2408|en;en;146;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf26a7f2b|en;en;147;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va1c4e89e|en;en;148;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v354dc9af|en;en;149;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v6802cb46|en;en;150;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vbc142b42|en;en;151;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3048265a|en;en;152;Project: a model of a warm house;13. Project: a model of a warm house;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v0b22334d|en;en;153;Project: a model of a warm house;Task. Insulate a cardboard model house so that a glass of warm water inside cools as little as possible in 30 minutes.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v17d2f14e|en;en;154;Project: a model of a warm house;Materials: a cardboard box, cloth, newspaper, a piece of foam, foil, sticky tape, a thermometer;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v3b463e1c|en;en;155;Project: a model of a warm house;Limits: total mass of materials no more than 300 g, a door and one “window” are required, water no hotter than 45 °C, no heater or flame;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v627f1117|en;en;156;Project: a model of a warm house;Product: the model, a drawing, a cost table and a cooling graph;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v5fdf439b|en;en;157;Project: a model of a warm house;Testing: side by side with the same model without insulation, measured three times;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v72876878|en;en;158;Project: a model of a warm house;Improvement: find the place that loses most heat, change one part and test again;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v00072456|en;en;159;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v40a82206|en;en;160;Knowledge map;Interest. An insulator better than air;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v13b650cf|en;en;161;Knowledge map;Device. House wall;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v11fdc847|en;en;162;Knowledge map;Phenomenon. Heat loss;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v706ee7cc|en;en;163;Knowledge map;Topic. R = d/k, resistances add up;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v21f9fc74|en;en;164;Knowledge map;Experiment. A wrapped glass;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vf0d18033|en;en;165;Knowledge map;Career. Builder, architect, energy auditor;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vfbd86031|en;en;166;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd973e6df|en;en;167;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vacc978b4|en;en;168;Wrap-up;Exercise 1.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd8d72f25|en;en;169;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|va47a0627|en;en;170;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v748d9131|en;en;171;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v182c8573|en;en;172;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v6f7c629b|en;en;173;Sources;Hefei institutes release, EurekAlert, 13 March 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|ved13f86c|en;en;174;Sources;HyperPhysics, thermal conductivity table.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|v29af6c09|en;en;175;Sources;OpenStax, College Physics for AP Courses, 14.5.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vc6cb979e|en;en;176;Sources;Philip Harris: a practical on heat insulators.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-5|vd39a143c|en;en;177;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

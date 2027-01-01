@@ -61,7 +61,7 @@
 5-5|veb3f6890|uz;uz;60;Shu fikrlar to‘g‘rimi?;3. «Qarshilik katta bo‘lsa, doim ko‘p issiqlik chiqadi».;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve4f323d1|uz;uz;61;Shu fikrlar to‘g‘rimi?;Tok bir xil bo‘lsa, ha. Kuchlanish bir xil bo‘lsa (rozetka), qarshiligi kichik asbob kuchliroq isitadi: Q = U²t/R. Qayta tekshiring: 1000 W va 2000 W li choynakdan qaysi birining qarshiligi katta?;25;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v873473ba|uz;uz;62;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v12c482d5|uz;uz;63;Atrofimizda va texnologiyada;Elektr uzatish. Kuchlanish 100 marta oshirilsa, tok 100 marta, simdagi isish 10 000 marta kamayadi.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v12c482d5|uz;uz;63;Atrofimizda va texnologiyada;Elektr uzatish. Bir xil quvvat uzatilganda kuchlanish 100 marta oshirilsa, tok 100 marta, simdagi isish 10 000 marta kamayadi.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v50b1169d|uz;uz;64;Atrofimizda va texnologiyada;Bo‘sh kontakt. Yomon qisilgan vilkada qarshilik ortadi va u eriydi. Yong‘inlarning ko‘p uchraydigan sababi.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v6ea5d759|uz;uz;65;Atrofimizda va texnologiyada;Avtomobil orqa oynasi. Ingichka chiziqlar 12 V da qizib, muzni eritadi.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5282fc2d|uz;uz;66;Atrofimizda va texnologiyada;Millisekundda minglab gradus;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -202,7 +202,7 @@
 5-5|v5d210cb9|ru;ru;33;Почему ток нагревает?;Если ток вырастет в 3 раза, тепла станет в 9 раз больше. Поэтому слишком большой ток опасен для провода.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vaacb1edb|ru;ru;34;Нагреватель и коэффициент полезного действия;4. Нагреватель и коэффициент полезного действия;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vf51be2a0|ru;ru;35;Нагреватель и коэффициент полезного действия;Элемент нагревательных приборов делают из сплава с большим удельным сопротивлением, который выдерживает высокую температуру (чаще всего из нихрома). Биметаллическая пластинка в утюге при нагреве изгибается, размыкает цепь и поддерживает температуру.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|va3934b2d|ru;ru;36;Нагреватель и коэффициент полезного действия;Тепло, полученное водой: Q = cmΔt. Его отношение к энергии, которую дал ток, это коэффициент полезного действия (КПД): у чайника примерно 80–90%. Остальное нагревает корпус и воздух. КПД никогда не бывает больше 100%.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|va3934b2d|ru;ru;36;Нагреватель и коэффициент полезного действия;Тепло, полученное водой: Q = cmΔt. Его отношение к энергии, которую дал ток, — это коэффициент полезного действия (КПД): у чайника примерно 80–90%. Остальное нагревает корпус и воздух. КПД никогда не бывает больше 100%.;19;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vabcb89f6|ru;ru;37;3D-лаборатория: Проверка закона Джоуля–Ленца;5. 3D-лаборатория: Проверка закона Джоуля–Ленца;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v1fb1f74e|ru;ru;38;3D-лаборатория: Проверка закона Джоуля–Ленца;В калориметре 100 г воды, в неё опущена спираль. Повышаем ток от 1 до 3 А и измеряем нагрев за 300 секунд.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v9919a6e7|ru;ru;39;3D-лаборатория: Проверка закона Джоуля–Ленца;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -219,7 +219,7 @@
 5-5|v41c5ab18|ru;ru;50;Закон Джоуля–Ленца и КПД;В чайнике мощностью 2 кВт 1,5 литра воды с 20 °C закипели за 5 минут. Каков КПД?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v9b817513|ru;ru;51;Закон Джоуля–Ленца и КПД;Полезная: Q = 4200 · 1,5 · 80 = 504 000 Дж.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vbbb8c6d9|ru;ru;52;Закон Джоуля–Ленца и КПД;Полная: A = 2000 · 300 = 600 000 Дж.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v218183c3|ru;ru;53;Закон Джоуля–Ленца и КПД;FIK: 504 / 600 = 84%.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v218183c3|ru;ru;53;Закон Джоуля–Ленца и КПД;КПД: 504 / 600 = 84%.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v35cb1e51|ru;ru;54;Закон Джоуля–Ленца и КПД;Остальные 96 кДж нагрели сам чайник и воздух.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v8ea3b4af|ru;ru;55;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve6a22017|ru;ru;56;Верны ли эти утверждения?;1. «Ток слабеет, пока дойдёт до спирали».;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -229,11 +229,11 @@
 5-5|veb3f6890|ru;ru;60;Верны ли эти утверждения?;3. «При большом сопротивлении всегда выделяется больше тепла».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve4f323d1|ru;ru;61;Верны ли эти утверждения?;При одинаковом токе да. При одинаковом напряжении (розетка) сильнее греет прибор с меньшим сопротивлением: Q = U²t/R. Проверьте снова: у какого чайника сопротивление больше, на 1000 Вт или на 2000 Вт?;18;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v873473ba|ru;ru;62;Вокруг нас и в технике;9. Вокруг нас и в технике;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v12c482d5|ru;ru;63;Вокруг нас и в технике;Передача электроэнергии. Если повысить напряжение в 100 раз, ток уменьшится в 100 раз, а нагрев провода в 10 000 раз.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v12c482d5|ru;ru;63;Вокруг нас и в технике;Передача электроэнергии. Если при той же передаваемой мощности повысить напряжение в 100 раз, ток уменьшится в 100 раз, а нагрев провода в 10 000 раз.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v50b1169d|ru;ru;64;Вокруг нас и в технике;Плохой контакт. В плохо прижатой вилке сопротивление растёт, и она плавится. Это частая причина пожаров.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v6ea5d759|ru;ru;65;Вокруг нас и в технике;Заднее стекло автомобиля. Тонкие полоски нагреваются от 12 В и плавят лёд.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5282fc2d|ru;ru;66;Вокруг нас и в технике;Тысячи градусов за миллисекунду;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v0a9996e1|ru;ru;67;Вокруг нас и в технике;Чайник греет воду минутами, а флеш-джоулев способ порошок за мгновение. Причина в I²: если на короткое время дать очень большой ток, тепло не успевает уйти наружу и почти всё нагревает само вещество. Не нужны ни кислота, ни сточная вода. Но хлор ядовит, его нужно полностью улавливать. Экономия в 87 процентов это расчёт по лабораторным результатам. Сколько будет на заводе, покажет время.;34;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v0a9996e1|ru;ru;67;Вокруг нас и в технике;Чайник греет воду минутами, а флеш-джоулев способ нагревает порошок за мгновение. Причина в I²: если на короткое время дать очень большой ток, тепло не успевает уйти наружу и почти всё нагревает само вещество. Не нужны ни кислота, ни сточная вода. Но хлор ядовит, его нужно полностью улавливать. Экономия в 87 процентов — это расчёт по лабораторным результатам. Сколько будет на заводе, покажет время.;35;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v582767d1|ru;ru;68;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v59f49eb5|ru;ru;69;Вокруг нас и в технике;Химия. Какое свойство железа и редких металлов позволяет их разделить?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v3664e890|ru;ru;70;Вокруг нас и в технике;Математика. Какой кривой будет график Q(I)? Почему Q(I²) прямая линия?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -242,7 +242,7 @@
 5-5|v91a02326|ru;ru;73;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5c6aa23e|ru;ru;74;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5dca71fa|ru;ru;75;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|vb0b96161|ru;ru;76;Проверьте себя;1. Какая формула закон Джоуля–Ленца?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|vb0b96161|ru;ru;76;Проверьте себя;1. Какая формула выражает закон Джоуля–Ленца?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v976b5757|ru;ru;77;Проверьте себя;A) Q = IRt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v05540d31|ru;ru;78;Проверьте себя;B) Q = IR²t;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v25eb9a79|ru;ru;79;Проверьте себя;D) Q = I²Rt;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -258,14 +258,14 @@
 5-5|v79685454|ru;ru;89;Проверьте себя;A) 10 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v9c884211|ru;ru;90;Проверьте себя;B) 1000 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5a1ee676|ru;ru;91;Проверьте себя;D) 1 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|vf93c72e1|ru;ru;92;Проверьте себя;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|vf93c72e1|ru;ru;92;Проверьте себя;E) 100 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v89eb19d5|ru;ru;93;Проверьте себя;Верный ответ: E. 1² · 10 · 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|vbaeb487c|ru;ru;94;Проверьте себя;4. Почему нагреватель делают из нихрома?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|vbaeb487c|ru;ru;94;Проверьте себя;4. Почему нагревательный элемент делают из нихрома?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5a5f5f7d|ru;ru;95;Проверьте себя;A) это дешёвое золото;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v3eadc3b9|ru;ru;96;Проверьте себя;B) большое сопротивление и жаростойкость;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v2677ec5a|ru;ru;97;Проверьте себя;D) это магнит;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v33a66768|ru;ru;98;Проверьте себя;E) это изолятор;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v93ae45e9|ru;ru;99;Проверьте себя;Верный ответ: B. Он не разрушается при накале.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v93ae45e9|ru;ru;99;Проверьте себя;Верный ответ: B. Даже при накале он не окисляется и не разрушается.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v7be87797|ru;ru;100;Проверьте себя;5. Может ли КПД быть больше 100%?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vec786453|ru;ru;101;Проверьте себя;A) нет;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v51467b0a|ru;ru;102;Проверьте себя;B) да, всегда;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -314,7 +314,7 @@
 5-5|v262c3d7a|ru;ru;145;Проект: соревнование чайников по КПД;Ограничения: опыт с чайником не проводят: используют только данные числа и мощность с этикетки;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vbbb141a1|ru;ru;146;Проект: соревнование чайников по КПД;Результат: отчёт: P, m, Δt, t и КПД;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vbc45f435|ru;ru;147;Проект: соревнование чайников по КПД;Испытание: сравните наполовину полный и полный чайник;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|ve49ecd39|ru;ru;148;Проект: соревнование чайников по КПД;Улучшение: рассчитайте, сколько кВт·ч в месяц экономится, если наливать только нужную воду;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|ve49ecd39|ru;ru;148;Проект: соревнование чайников по КПД;Улучшение: рассчитайте, сколько кВт·ч в месяц экономится, если наливать только нужное количество воды;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v00072456|ru;ru;149;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v7e4f25dc|ru;ru;150;Карта знаний;Интерес. Переработка магнита;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v397fd4c7|ru;ru;151;Карта знаний;Устройство. Нагревательный элемент;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -328,7 +328,7 @@
 5-5|vd8d72f25|ru;ru;159;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v961d7d46|ru;ru;160;Итог;Тест и пункты плана;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v70756044|ru;ru;161;Итог;Тест из 10 вопросов на прежней странице;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|va47a0627|ru;ru;162;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|va47a0627|ru;ru;162;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v748d9131|ru;ru;163;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v182c8573|ru;ru;164;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve335f725|ru;ru;165;Источники;Университет Райса: флеш-джоулев нагрев, 29 сентября 2025 года, PNAS, DOI 10.1073/pnas.2507819122 (числа из сообщения университета).;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -363,14 +363,14 @@
 5-5|vbb1ba6cc|en;en;26;Observe and make a hypothesis;While a phone is charging, feel the cord and the charger with your palm. Which part is warmer? Suggest a reason.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve06df9ca|en;en;27;Observe and make a hypothesis;Safety: only an undamaged, dry charger and dry hands. If the cord is damaged, do not touch it. Never test a kettle or an iron by touch.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v6285535d|en;en;28;Observe and make a hypothesis;Write your hypothesis so that it can be tested: “If …, then …, because …”. You will fill it in in the laboratory.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|vecac282e|en;en;29;Why does a current heat?;3. Why does a current heat?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v8576cad1|en;en;30;Why does a current heat?;In a metal the electrons move between the ions, hit them and give away part of their energy. The ions vibrate more strongly, so the body heats up.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|vdfe00682|en;en;31;Why does a current heat?;In 1841–1842 the English scientist Joule and Lenz in St Petersburg measured this independently and reached the same result:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v0cefb9c4|en;en;32;Why does a current heat?;The heat released in a conductor is proportional to the square of the current, to the resistance and to the time.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v5d210cb9|en;en;33;Why does a current heat?;If the current grows 3 times, the heat grows 9 times. That is why too large a current is dangerous for a wire.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|vecac282e|en;en;29;Why does a current cause heating?;3. Why does a current cause heating?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v8576cad1|en;en;30;Why does a current cause heating?;In a metal the electrons move between the ions, hit them and give away part of their energy. The ions vibrate more strongly, so the body heats up.;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|vdfe00682|en;en;31;Why does a current cause heating?;In 1841–1842 the English scientist Joule and Lenz in St Petersburg measured this independently and reached the same result:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v0cefb9c4|en;en;32;Why does a current cause heating?;The heat released in a conductor is proportional to the square of the current, to the resistance and to the time.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v5d210cb9|en;en;33;Why does a current cause heating?;If the current grows 3 times, the heat grows 9 times. That is why too large a current is dangerous for a wire.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vaacb1edb|en;en;34;A heater and its efficiency;4. A heater and its efficiency;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vf51be2a0|en;en;35;A heater and its efficiency;The element of a heater is made of an alloy with a high resistivity that stands high temperature (most often nichrome). The bimetallic strip in an iron bends when hot, opens the circuit and so keeps the temperature steady.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|va3934b2d|en;en;36;A heater and its efficiency;The heat taken by the water is Q = cmΔt. Its ratio to the energy given by the current is the efficiency: about 80–90% for a kettle. The rest heats the body and the air. Efficiency is never above 100%.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|va3934b2d|en;en;36;A heater and its efficiency;The heat taken by the water is Q = cmΔt. Its ratio to the energy given by the current is the efficiency: about 80–90% for a kettle. The rest heats the kettle itself and the air. Efficiency is never above 100%.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vabcb89f6|en;en;37;3D laboratory: Checking the Joule–Lenz law;5. 3D laboratory: Checking the Joule–Lenz law;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v1fb1f74e|en;en;38;3D laboratory: Checking the Joule–Lenz law;A coil is placed in 100 g of water in a calorimeter. We raise the current from 1 to 3 A and measure the warming in 300 seconds.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v9919a6e7|en;en;39;3D laboratory: Checking the Joule–Lenz law;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -387,7 +387,7 @@
 5-5|v41c5ab18|en;en;50;The Joule–Lenz law and efficiency;In a 2 kW kettle 1.5 litres of water at 20 °C came to the boil in 5 minutes. What is the efficiency?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v9b817513|en;en;51;The Joule–Lenz law and efficiency;Useful: Q = 4200 · 1.5 · 80 = 504 000 J.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vbbb8c6d9|en;en;52;The Joule–Lenz law and efficiency;Total: A = 2000 · 300 = 600 000 J.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v218183c3|en;en;53;The Joule–Lenz law and efficiency;FIK: 504 / 600 = 84%.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v218183c3|en;en;53;The Joule–Lenz law and efficiency;Efficiency: 504 / 600 = 84%.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v35cb1e51|en;en;54;The Joule–Lenz law and efficiency;The other 96 kJ heated the kettle itself and the air.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v8ea3b4af|en;en;55;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve6a22017|en;en;56;Are these ideas right?;1. “The current gets weaker on its way to the coil”.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -397,8 +397,8 @@
 5-5|veb3f6890|en;en;60;Are these ideas right?;3. “A larger resistance always gives more heat”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve4f323d1|en;en;61;Are these ideas right?;With the same current, yes. With the same voltage (a socket) the device with the smaller resistance heats more: Q = U²t/R. Check again: which kettle has the larger resistance, 1000 W or 2000 W?;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v873473ba|en;en;62;Around us and in technology;9. Around us and in technology;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v12c482d5|en;en;63;Around us and in technology;Power transmission. If the voltage is raised 100 times, the current falls 100 times and the heating of the wire 10 000 times.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v50b1169d|en;en;64;Around us and in technology;A loose contact. In a badly pressed plug the resistance grows and it melts. This is a common cause of fires.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v12c482d5|en;en;63;Around us and in technology;Power transmission. If the voltage is raised 100 times for the same transmitted power, the current falls 100 times and the heating of the wire 10 000 times.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v50b1169d|en;en;64;Around us and in technology;A loose contact. In a loosely fitted plug the resistance grows and it melts. This is a common cause of fires.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v6ea5d759|en;en;65;Around us and in technology;A car's rear window. Thin strips heat up on 12 V and melt the ice.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5282fc2d|en;en;66;Around us and in technology;Thousands of degrees in a millisecond;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v0a9996e1|en;en;67;Around us and in technology;A kettle heats water for minutes, while flash Joule heating heats a powder in an instant. The reason is I²: if a very large current is given for a short time, the heat cannot get out and almost all of it heats the material itself. No acid and no waste water are needed. But chlorine gas is poisonous and must be trapped completely. The 87 per cent saving is an estimate based on laboratory results. Time will show what a factory gets.;38;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -430,7 +430,7 @@
 5-5|v89eb19d5|en;en;93;Check yourself;Correct answer: E. 1² · 10 · 10.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vbaeb487c|en;en;94;Check yourself;4. Why is a heating element made of nichrome?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v5a5f5f7d|en;en;95;Check yourself;A) it is cheap gold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v3eadc3b9|en;en;96;Check yourself;B) high resistance and heat-proof;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v3eadc3b9|en;en;96;Check yourself;B) it has a high resistance and is heat-resistant;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v2677ec5a|en;en;97;Check yourself;D) it is a magnet;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v33a66768|en;en;98;Check yourself;E) it is an insulator;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v93ae45e9|en;en;99;Check yourself;Correct answer: B. It does not burn away when glowing.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -446,7 +446,7 @@
 5-5|v6788d949|en;en;109;Check yourself;D) 20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v7ef3d7b9|en;en;110;Check yourself;E) 60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vc02441b2|en;en;111;Check yourself;Correct answer: A. 60 / 80.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|v14e84ba6|en;en;112;Check yourself;7. Which mains heater is stronger?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|v14e84ba6|en;en;112;Check yourself;7. Which mains heater is more powerful?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|vf4974c88|en;en;113;Check yourself;A) the one with more resistance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|va045d5db|en;en;114;Check yourself;B) the one with less resistance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v2757fc26|en;en;115;Check yourself;D) always equal;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -496,7 +496,7 @@
 5-5|vd8d72f25|en;en;159;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v961d7d46|en;en;160;Wrap-up;Test and plan items;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v70756044|en;en;161;Wrap-up;The 10-question test on the earlier page;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-5-5|va47a0627|en;en;162;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+5-5|va47a0627|en;en;162;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v748d9131|en;en;163;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|v182c8573|en;en;164;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 5-5|ve335f725|en;en;165;Sources;Rice University: flash Joule heating, 29 September 2025, PNAS, DOI 10.1073/pnas.2507819122 (numbers from the university news).;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

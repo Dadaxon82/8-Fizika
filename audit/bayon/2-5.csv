@@ -67,113 +67,117 @@
 2-5|v4ae1da3a|uz;uz;66;Shu fikrlar to‘g‘rimi?;2. «Kuchliroq olovda ovqat tezroq pishadi, suv qaynayotgan bo‘lsa ham».;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v50ea1d13|uz;uz;67;Shu fikrlar to‘g‘rimi?;Suv 100 °C dan oshmaydi. Ortiqcha issiqlik faqat bug‘ hosil qiladi. Qayta tekshiring: qopqoq yopilsa, nega gazni kamaytirsa bo‘ladi?;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vbe5ae70c|uz;uz;68;Shu fikrlar to‘g‘rimi?;3. «Konditsioner sovuq ishlab chiqaradi».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfd99374f|uz;uz;69;Shu fikrlar to‘g‘rimi?;U issiqlikni xonadan tashqariga ko‘chiradi: suyuqlik ichkarida bug‘lanib, tashqarida suyuqlanadi. Qayta tekshiring: muzlatgich eshigi ochiq qolsa, oshxona soviydimi?;21;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfd99374f|uz;uz;69;Shu fikrlar to‘g‘rimi?;U issiqlikni xonadan tashqariga ko‘chiradi: suyuqlik ichkarida bug‘lanib, tashqarida kondensatsiyalanadi. Qayta tekshiring: muzlatgich eshigi ochiq qolsa, oshxona soviydimi?;22;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v873473ba|uz;uz;70;Atrofimizda va texnologiyada;9. Atrofimizda va texnologiyada;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vff4c008e|uz;uz;71;Atrofimizda va texnologiyada;Uy. Konditsionerdan tomayotgan suv — xona havosidagi bug‘. U suyuqlanganda ham issiqlik ajraladi va konditsioner uni ham chiqarib tashlaydi.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v791148c5|uz;uz;72;Atrofimizda va texnologiyada;Ko‘cha. Hovliga suv sepilsa, bug‘lanib havoni sovitadi.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vefd8524e|uz;uz;73;Atrofimizda va texnologiyada;Oshxona. Bug‘da pishirilgan manti: bug‘ xamir sirtida suvga aylanib, issiqlik beradi.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v27007cbb|uz;uz;74;Atrofimizda va texnologiyada;Chip qancha suv «terlaydi»?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vae312aac|uz;uz;75;Atrofimizda va texnologiyada;1 cm² sirtdan 800 W olib ketish uchun har sekundda 800 / 2256 ≈ 0,35 g suv bug‘lanishi kerak, ya’ni minutiga 21 g. Membrana shu suvni g‘ovaklari orqali uzluksiz yetkazadi. G‘ovak juda mayda bo‘lsa, tiqiladi, juda yirik bo‘lsa, suv qaynab ketadi.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vaae3afa4|uz;uz;76;Atrofimizda va texnologiyada;Biz r ni 100 °C uchun oldik. Haqiqiy membranada harorat pastroq, shuning uchun son taxminiy.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vaae3afa4|uz;uz;76;Atrofimizda va texnologiyada;Biz r ni 100 °C uchun oldik. Haqiqiy membranada harorat 100 °C dan farq qilishi mumkin, shuning uchun son taxminiy.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v582767d1|uz;uz;77;Atrofimizda va texnologiyada;Boshqa fanlar bilan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|ve83e31a9|uz;uz;78;Atrofimizda va texnologiyada;Informatika. Kompyuter o‘yini paytida chip harorati va ventilyator tezligini kuzatuvchi dastur nimani ko‘rsatadi?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v528bdbe7|uz;uz;79;Atrofimizda va texnologiyada;Iqtisod. 1 kWh narxini bilib, 10 minut behuda qaynagan choynak qancha pul turishini hisoblang.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|ved9f3091|uz;uz;80;Atrofimizda va texnologiyada;Mas’uliyat savoli. Bug‘lantirib sovitish elektrni tejaydi, lekin suv sarflaydi. Suv tanqis hududda data-markaz qurish kerakmi?;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v9b7f7e45|uz;uz;81;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v91a02326|uz;uz;82;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5c6aa23e|uz;uz;83;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5dca71fa|uz;uz;84;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbf226324|uz;uz;85;O‘zingizni tekshiring;1. Muz −5 °C dan 0 °C gacha isiyapti. Qaysi formula kerak?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|ved1a3876|uz;uz;86;O‘zingizni tekshiring;A) Q = cmΔT;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9908b6ed|uz;uz;87;O‘zingizni tekshiring;B) Q = λm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2eb8d2bf|uz;uz;88;O‘zingizni tekshiring;D) Q = rm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5d80d866|uz;uz;89;O‘zingizni tekshiring;E) Q = qm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc6e12ddc|uz;uz;90;O‘zingizni tekshiring;To‘g‘ri javob: A. Harorat o‘zgaryapti, holat esa yo‘q.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfb5e3c57|uz;uz;91;O‘zingizni tekshiring;2. −10 °C li muzdan 50 °C li suv olishda nechta bosqich bor?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v345d9331|uz;uz;92;O‘zingizni tekshiring;A) 1 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9dbf472c|uz;uz;93;O‘zingizni tekshiring;B) 3 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|veb1fd3f5|uz;uz;94;O‘zingizni tekshiring;D) 2 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|ve0b17e45|uz;uz;95;O‘zingizni tekshiring;E) 5 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd2ccc331|uz;uz;96;O‘zingizni tekshiring;To‘g‘ri javob: B. Muz isiydi, eriydi, suv isiydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v34d6f715|uz;uz;97;O‘zingizni tekshiring;3. 1 kg suv uchun qaysi bosqich eng ko‘p issiqlik oladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfee11641|uz;uz;98;O‘zingizni tekshiring;A) Muzning erishi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v795058f0|uz;uz;99;O‘zingizni tekshiring;B) 0 °C dan 100 °C gacha isish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8a8cd7eb|uz;uz;100;O‘zingizni tekshiring;D) Muzning 10 °C ga isishi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb77ea47b|uz;uz;101;O‘zingizni tekshiring;E) 100 °C da bug‘lanish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6849110f|uz;uz;102;O‘zingizni tekshiring;To‘g‘ri javob: E. 2256 kJ eng katta son.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v519d4b71|uz;uz;103;O‘zingizni tekshiring;4. 0 °C li 1 kg muzni eritib, suvini 10 °C gacha isitishga qancha issiqlik kerak? λ = 334 kJ/kg, c = 4,2 kJ/(kg·°C).;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v99c64aa1|uz;uz;104;O‘zingizni tekshiring;A) 376 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v613c8168|uz;uz;105;O‘zingizni tekshiring;B) 334 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2026a3f6|uz;uz;106;O‘zingizni tekshiring;D) 42 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va8c67248|uz;uz;107;O‘zingizni tekshiring;E) 3340 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfdd3d80c|uz;uz;108;O‘zingizni tekshiring;To‘g‘ri javob: A. 334 + 42 = 376.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc1c08734|uz;uz;109;O‘zingizni tekshiring;5. Bug‘ suvga aylanganda issiqlik nima bo‘ladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd27dd9e5|uz;uz;110;O‘zingizni tekshiring;A) Yutiladi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vaf85de21|uz;uz;111;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v07bc8deb|uz;uz;112;O‘zingizni tekshiring;D) Ajraladi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5b7df000|uz;uz;113;O‘zingizni tekshiring;E) Faqat harorat o‘zgaradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v3f9150dc|uz;uz;114;O‘zingizni tekshiring;To‘g‘ri javob: D. Teskari jarayonda ishora almashadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfa0f3d39|uz;uz;115;O‘zingizni tekshiring;6. Samaradorlik 80%, isitgich 100 kJ sarfladi. Suv qancha oldi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v17bcb37b|uz;uz;116;O‘zingizni tekshiring;A) 100 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v09f1b07a|uz;uz;117;O‘zingizni tekshiring;B) 20 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8ec23741|uz;uz;118;O‘zingizni tekshiring;D) 125 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va0efda1f|uz;uz;119;O‘zingizni tekshiring;E) 80 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb4fefbd1|uz;uz;120;O‘zingizni tekshiring;To‘g‘ri javob: E. 0,8 · 100 = 80.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v0ad7d50d|uz;uz;121;O‘zingizni tekshiring;7. Suv va muz aralashmasi muvozanatda. Harorat qancha?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6559dfa6|uz;uz;122;O‘zingizni tekshiring;A) −10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v4e2637b1|uz;uz;123;O‘zingizni tekshiring;B) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vcd86a458|uz;uz;124;O‘zingizni tekshiring;D) 10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6538cd6d|uz;uz;125;O‘zingizni tekshiring;E) 4 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v903c4403|uz;uz;126;O‘zingizni tekshiring;To‘g‘ri javob: B. Muz bor ekan, harorat erish nuqtasida turadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v13fb4b71|uz;uz;127;O‘zingizni tekshiring;8. Ikki quvvat usuli nima uchun kerak?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v613aae71|uz;uz;128;O‘zingizni tekshiring;A) Suvni tezroq qaynatish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc6064618|uz;uz;129;O‘zingizni tekshiring;B) Tarozini tekshirish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v4f679228|uz;uz;130;O‘zingizni tekshiring;D) Issiqlik yo‘qotishni hisobdan chiqarish uchun;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9ff3ffdc|uz;uz;131;O‘zingizni tekshiring;E) Elektrni tejash uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6c397a33|uz;uz;132;O‘zingizni tekshiring;To‘g‘ri javob: D. Bir xil yo‘qotish ayirmada qisqaradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v55c0a6be|uz;uz;133;O‘zingizni tekshiring;9. Ho‘l qo‘lni yelpiganda nega soviydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc123c189|uz;uz;134;O‘zingizni tekshiring;A) Suv bug‘lanib, issiqlik oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v45329f3d|uz;uz;135;O‘zingizni tekshiring;B) Havo doim sovuq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2e2016c2|uz;uz;136;O‘zingizni tekshiring;D) Suv muzlaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9779bd14|uz;uz;137;O‘zingizni tekshiring;E) Qon to‘xtaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc312eabc|uz;uz;138;O‘zingizni tekshiring;To‘g‘ri javob: A. Yelpish bug‘lanishni tezlashtiradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbd1958cc|uz;uz;139;O‘zingizni tekshiring;10. Konditsioner issiqlik bilan nima qiladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v719a0fe5|uz;uz;140;O‘zingizni tekshiring;A) Yo‘q qiladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v0a2fbd72|uz;uz;141;O‘zingizni tekshiring;B) Sovuqqa aylantiradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8ae9b0cb|uz;uz;142;O‘zingizni tekshiring;D) Devorda saqlaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v3e83515d|uz;uz;143;O‘zingizni tekshiring;E) Xonadan tashqariga ko‘chiradi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd7497b9a|uz;uz;144;O‘zingizni tekshiring;To‘g‘ri javob: E. Energiya yo‘qolmaydi, faqat ko‘chadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v714a2408|uz;uz;145;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vf26a7f2b|uz;uz;146;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va1c4e89e|uz;uz;147;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v354dc9af|uz;uz;148;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6802cb46|uz;uz;149;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbc142b42|uz;uz;150;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb3f7063e|uz;uz;151;Loyiha: elektrsiz salqin quti;13. Loyiha: elektrsiz salqin quti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbf434bb0|uz;uz;152;Loyiha: elektrsiz salqin quti;Vazifa. Ikki sopol idish va nam qum yordamida mevani salqin saqlaydigan quti yasang.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v1ca6d81e|uz;uz;153;Loyiha: elektrsiz salqin quti;Material: katta va kichik sopol idish, qum, suv, mato, ikki termometr;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v50a885f7|uz;uz;154;Loyiha: elektrsiz salqin quti;Cheklov: elektr va muz ishlatilmaydi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vae7d8538|uz;uz;155;Loyiha: elektrsiz salqin quti;Mahsulot: quti va 6 soatlik harorat grafigi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vafc12309|uz;uz;156;Loyiha: elektrsiz salqin quti;Sinash: ichki va tashqi harorat har 30 minutda, uch kun;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v7316ec54|uz;uz;157;Loyiha: elektrsiz salqin quti;Takomillashtirish: quruq va nam qumda solishtiring, shabada ta’sirini tekshiring, sarflangan suvdan olingan issiqlikni hisoblang;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v00072456|uz;uz;158;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v274629be|uz;uz;159;Bilimlar xaritasi;Qiziqish. Terlaydigan chip;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v38404b66|uz;uz;160;Bilimlar xaritasi;Qurilma. Tolali membrana;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va764a167|uz;uz;161;Bilimlar xaritasi;Hodisa. Holat o‘zgarishi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v69d3ff40|uz;uz;162;Bilimlar xaritasi;Mavzu. cmΔt, λm, rm birga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v95cfda7c|uz;uz;163;Bilimlar xaritasi;Tajriba. Ikki quvvat usuli;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc7ebdc12|uz;uz;164;Bilimlar xaritasi;Kasb. Sovitish muhandisi, energetik, dasturchi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfbd86031|uz;uz;165;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd973e6df|uz;uz;166;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vdf88d4f4|uz;uz;167;Yakun;2.5-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd8d72f25|uz;uz;168;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va47a0627|uz;uz;169;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v748d9131|uz;uz;170;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v182c8573|uz;uz;171;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v1064e371|uz;uz;172;Manbalar;UC San Diego Today: bug‘lantirib sovitish membranasi, 2025-yil 13-iyun.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6b9ab5fc|uz;uz;173;Manbalar;OpenStax, University Physics 2, 1.5-bo‘lim, λ va r qiymatlari.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v72bdab52|uz;uz;174;Manbalar;University College Cork: yashirin issiqlikni o‘lchash.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd39a143c|uz;uz;175;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc3ba5dd9|uz;uz;82;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v65b4edf5|uz;uz;83;Haqiqiy suratlarda;Qasqondagi manti. Bug‘ qasqon tagidagi teshiklardan ko‘tariladi, salqinroq xamir sirtida suvga aylanadi va issiqlik beradi. Masalan, 1 g bug‘ 100 °C da suvga aylansa, 2256 J ajraladi. 1 g qaynoq suv 90 °C gacha sovisa, atigi 42 J beradi. Shuning uchun bug‘ qaynoq suvdan kuchliroq kuydiradi.;37;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcab5975d|uz;uz;84;Haqiqiy suratlarda;Kichraytirilgan.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5cc29219|uz;uz;85;Haqiqiy suratlarda;Ventilyatordagi halqa havoga mayda suv tomchilarini purkayapti. Tomchilar bug‘lanib, havodan issiqlik oladi va uni sovitadi. Masalan, 10 g suv bug‘lanishi uchun Q = rm ≈ 24 kJ kerak. Shuncha issiqlik 20 m³ havodan olinsa, u taxminan 1 °C ga soviydi.;32;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcab5975d|uz;uz;86;Haqiqiy suratlarda;Kichraytirilgan.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5c6aa23e|uz;uz;87;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5dca71fa|uz;uz;88;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbf226324|uz;uz;89;O‘zingizni tekshiring;1. Muz −5 °C dan 0 °C gacha isiyapti. Qaysi formula kerak?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|ved1a3876|uz;uz;90;O‘zingizni tekshiring;A) Q = cmΔT;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9908b6ed|uz;uz;91;O‘zingizni tekshiring;B) Q = λm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2eb8d2bf|uz;uz;92;O‘zingizni tekshiring;D) Q = rm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5d80d866|uz;uz;93;O‘zingizni tekshiring;E) Q = qm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc6e12ddc|uz;uz;94;O‘zingizni tekshiring;To‘g‘ri javob: A. Harorat o‘zgaryapti, holat esa yo‘q.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfb5e3c57|uz;uz;95;O‘zingizni tekshiring;2. −10 °C li muzdan 50 °C li suv olishda nechta bosqich bor?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v345d9331|uz;uz;96;O‘zingizni tekshiring;A) 1 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9dbf472c|uz;uz;97;O‘zingizni tekshiring;B) 3 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|veb1fd3f5|uz;uz;98;O‘zingizni tekshiring;D) 2 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|ve0b17e45|uz;uz;99;O‘zingizni tekshiring;E) 5 ta;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd2ccc331|uz;uz;100;O‘zingizni tekshiring;To‘g‘ri javob: B. Muz isiydi, eriydi, suv isiydi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v34d6f715|uz;uz;101;O‘zingizni tekshiring;3. 1 kg suv uchun qaysi bosqich eng ko‘p issiqlik oladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfee11641|uz;uz;102;O‘zingizni tekshiring;A) Muzning erishi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v795058f0|uz;uz;103;O‘zingizni tekshiring;B) 0 °C dan 100 °C gacha isish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8a8cd7eb|uz;uz;104;O‘zingizni tekshiring;D) Muzning 10 °C ga isishi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb77ea47b|uz;uz;105;O‘zingizni tekshiring;E) 100 °C da bug‘lanish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6849110f|uz;uz;106;O‘zingizni tekshiring;To‘g‘ri javob: E. 2256 kJ eng katta son.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v519d4b71|uz;uz;107;O‘zingizni tekshiring;4. 0 °C li 1 kg muzni eritib, suvini 10 °C gacha isitishga qancha issiqlik kerak? λ = 334 kJ/kg, c = 4,2 kJ/(kg·°C).;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v99c64aa1|uz;uz;108;O‘zingizni tekshiring;A) 376 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v613c8168|uz;uz;109;O‘zingizni tekshiring;B) 334 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2026a3f6|uz;uz;110;O‘zingizni tekshiring;D) 42 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va8c67248|uz;uz;111;O‘zingizni tekshiring;E) 3340 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfdd3d80c|uz;uz;112;O‘zingizni tekshiring;To‘g‘ri javob: A. 334 + 42 = 376.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc1c08734|uz;uz;113;O‘zingizni tekshiring;5. Bug‘ suvga aylanganda issiqlik nima bo‘ladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd27dd9e5|uz;uz;114;O‘zingizni tekshiring;A) Yutiladi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vaf85de21|uz;uz;115;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v07bc8deb|uz;uz;116;O‘zingizni tekshiring;D) Ajraladi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5b7df000|uz;uz;117;O‘zingizni tekshiring;E) Faqat harorat o‘zgaradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v3f9150dc|uz;uz;118;O‘zingizni tekshiring;To‘g‘ri javob: D. Teskari jarayonda ishora almashadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfa0f3d39|uz;uz;119;O‘zingizni tekshiring;6. Samaradorlik 80%, isitgich 100 kJ sarfladi. Suv qancha oldi?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v17bcb37b|uz;uz;120;O‘zingizni tekshiring;A) 100 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v09f1b07a|uz;uz;121;O‘zingizni tekshiring;B) 20 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8ec23741|uz;uz;122;O‘zingizni tekshiring;D) 125 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va0efda1f|uz;uz;123;O‘zingizni tekshiring;E) 80 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb4fefbd1|uz;uz;124;O‘zingizni tekshiring;To‘g‘ri javob: E. 0,8 · 100 = 80.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v0ad7d50d|uz;uz;125;O‘zingizni tekshiring;7. Suv va muz aralashmasi muvozanatda. Harorat qancha?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6559dfa6|uz;uz;126;O‘zingizni tekshiring;A) −10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v4e2637b1|uz;uz;127;O‘zingizni tekshiring;B) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcd86a458|uz;uz;128;O‘zingizni tekshiring;D) 10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6538cd6d|uz;uz;129;O‘zingizni tekshiring;E) 4 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v903c4403|uz;uz;130;O‘zingizni tekshiring;To‘g‘ri javob: B. Muz bor ekan, harorat erish nuqtasida turadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v13fb4b71|uz;uz;131;O‘zingizni tekshiring;8. Ikki quvvat usuli nima uchun kerak?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v613aae71|uz;uz;132;O‘zingizni tekshiring;A) Suvni tezroq qaynatish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc6064618|uz;uz;133;O‘zingizni tekshiring;B) Tarozini tekshirish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v4f679228|uz;uz;134;O‘zingizni tekshiring;D) Issiqlik yo‘qotishni hisobdan chiqarish uchun;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9ff3ffdc|uz;uz;135;O‘zingizni tekshiring;E) Elektrni tejash uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6c397a33|uz;uz;136;O‘zingizni tekshiring;To‘g‘ri javob: D. Bir xil yo‘qotish ayirmada qisqaradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v55c0a6be|uz;uz;137;O‘zingizni tekshiring;9. Ho‘l qo‘lni yelpiganda nega soviydi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc123c189|uz;uz;138;O‘zingizni tekshiring;A) Suv bug‘lanib, issiqlik oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v45329f3d|uz;uz;139;O‘zingizni tekshiring;B) Havo doim sovuq;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2e2016c2|uz;uz;140;O‘zingizni tekshiring;D) Suv muzlaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9779bd14|uz;uz;141;O‘zingizni tekshiring;E) Qon to‘xtaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc312eabc|uz;uz;142;O‘zingizni tekshiring;To‘g‘ri javob: A. Yelpish bug‘lanishni tezlashtiradi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbd1958cc|uz;uz;143;O‘zingizni tekshiring;10. Konditsioner issiqlik bilan nima qiladi?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v719a0fe5|uz;uz;144;O‘zingizni tekshiring;A) Yo‘q qiladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v0a2fbd72|uz;uz;145;O‘zingizni tekshiring;B) Sovuqqa aylantiradi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8ae9b0cb|uz;uz;146;O‘zingizni tekshiring;D) Devorda saqlaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v3e83515d|uz;uz;147;O‘zingizni tekshiring;E) Xonadan tashqariga ko‘chiradi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd7497b9a|uz;uz;148;O‘zingizni tekshiring;To‘g‘ri javob: E. Energiya yo‘qolmaydi, faqat ko‘chadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v714a2408|uz;uz;149;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vf26a7f2b|uz;uz;150;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va1c4e89e|uz;uz;151;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v354dc9af|uz;uz;152;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6802cb46|uz;uz;153;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbc142b42|uz;uz;154;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb3f7063e|uz;uz;155;Loyiha: elektrsiz salqin quti;13. Loyiha: elektrsiz salqin quti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbf434bb0|uz;uz;156;Loyiha: elektrsiz salqin quti;Vazifa. Ikki sopol idish va nam qum yordamida mevani salqin saqlaydigan quti yasang.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v1ca6d81e|uz;uz;157;Loyiha: elektrsiz salqin quti;Material: katta va kichik sopol idish, qum, suv, mato, ikki termometr;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v50a885f7|uz;uz;158;Loyiha: elektrsiz salqin quti;Cheklov: elektr va muz ishlatilmaydi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vae7d8538|uz;uz;159;Loyiha: elektrsiz salqin quti;Mahsulot: quti va 6 soatlik harorat grafigi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vafc12309|uz;uz;160;Loyiha: elektrsiz salqin quti;Sinash: ichki va tashqi harorat har 30 minutda, uch kun;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v7316ec54|uz;uz;161;Loyiha: elektrsiz salqin quti;Takomillashtirish: quruq va nam qumda solishtiring, shabada ta’sirini tekshiring, sarflangan suvdan olingan issiqlikni hisoblang;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v00072456|uz;uz;162;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v274629be|uz;uz;163;Bilimlar xaritasi;Qiziqish. Terlaydigan chip;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v38404b66|uz;uz;164;Bilimlar xaritasi;Qurilma. Tolali membrana;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va764a167|uz;uz;165;Bilimlar xaritasi;Hodisa. Holat o‘zgarishi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v69d3ff40|uz;uz;166;Bilimlar xaritasi;Mavzu. cmΔt, λm, rm birga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v95cfda7c|uz;uz;167;Bilimlar xaritasi;Tajriba. Ikki quvvat usuli;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc7ebdc12|uz;uz;168;Bilimlar xaritasi;Kasb. Sovitish muhandisi, energetik, dasturchi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfbd86031|uz;uz;169;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd973e6df|uz;uz;170;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vdf88d4f4|uz;uz;171;Yakun;2.5-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd8d72f25|uz;uz;172;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va47a0627|uz;uz;173;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v748d9131|uz;uz;174;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v182c8573|uz;uz;175;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v1064e371|uz;uz;176;Manbalar;UC San Diego Today: bug‘lantirib sovitish membranasi, 2025-yil 13-iyun.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6b9ab5fc|uz;uz;177;Manbalar;OpenStax, University Physics 2, 1.5-bo‘lim, λ va r qiymatlari.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v72bdab52|uz;uz;178;Manbalar;University College Cork: yashirin issiqlikni o‘lchash.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd39a143c|uz;uz;179;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vf1cea6d0|ru;ru;1;;2.5. Задачи: энергия при изменении состояния;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v3a0c71a6|ru;ru;2;;Куда уходит энергия на пути от льда к пару? Решаем задачу, разбивая её на этапы.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v1599ef47|ru;ru;3;Компьютер, который «потеет»;1. Компьютер, который «потеет»;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -227,7 +231,7 @@
 2-5|v83f98461|ru;ru;51;Куда ушла энергия?;Меняйте в модели начальную и конечную температуры и следите, какие этапы появляются.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v54b38bac|ru;ru;52;Куда ушла энергия?;Теплота каждого этапа. Столбец испарения появляется, когда температура выше 100 °C.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|va1de0078|ru;ru;53;Полный расчёт;7. Полный расчёт;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vec303e0b|ru;ru;54;Полный расчёт;Q равно c m m дельта t 1 плюс лямбда m плюс c s m дельта t 2 плюс r m плюс c b m дельта t 3. Берут только те этапы, которые действительно происходят. Индексы: m — лёд, s — вода, b — пар.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vec303e0b|ru;ru;54;Полный расчёт;Q равно c л m дельта t 1 плюс лямбда m плюс c в m дельта t 2 плюс r m плюс c п m дельта t 3. Берут только те этапы, которые действительно происходят. Индексы: л — лёд, в — вода, п — пар.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v5a4fdd4d|ru;ru;55;Полный расчёт;Связь с нагревателем: эта P тау равно Q , где η — КПД, P — мощность, τ — время.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v437e98f1|ru;ru;56;Полный расчёт;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|va9f1e982|ru;ru;57;Полный расчёт;20 г пара при 100 °C впустили в 400 г воды при 20 °C, и весь он стал водой. Какова конечная температура?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -249,106 +253,110 @@
 2-5|vefd8524e|ru;ru;73;Вокруг нас и в технике;Кухня. Манты на пару: пар становится водой на тесте и отдаёт теплоту.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v27007cbb|ru;ru;74;Вокруг нас и в технике;Сколько воды «выпотевает» чип?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vae312aac|ru;ru;75;Вокруг нас и в технике;Чтобы отвести 800 Вт с 1 см², каждую секунду должно испаряться 800 / 2256 ≈ 0,35 г воды, то есть 21 г в минуту. Мембрана непрерывно подаёт эту воду через поры. Если поры слишком мелкие, они засоряются, если слишком крупные, вода закипает.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vaae3afa4|ru;ru;76;Вокруг нас и в технике;Мы взяли r для 100 °C. В настоящей мембране температура ниже, поэтому число приблизительное.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vaae3afa4|ru;ru;76;Вокруг нас и в технике;Мы взяли r для 100 °C. В настоящей мембране температура может отличаться от 100 °C, поэтому число приблизительное.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v582767d1|ru;ru;77;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|ve83e31a9|ru;ru;78;Вокруг нас и в технике;Информатика. Что показывает программа, следящая за температурой чипа и скоростью вентилятора во время игры?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v528bdbe7|ru;ru;79;Вокруг нас и в технике;Экономика. Узнав цену 1 кВт·ч, посчитайте, сколько стоят 10 минут напрасного кипения чайника.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|ved9f3091|ru;ru;80;Вокруг нас и в технике;Вопрос об ответственности. Испарительное охлаждение экономит электричество, но расходует воду. Стоит ли строить дата-центр там, где воды мало?;13;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v9b7f7e45|ru;ru;81;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v91a02326|ru;ru;82;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5c6aa23e|ru;ru;83;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5dca71fa|ru;ru;84;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbf226324|ru;ru;85;Проверьте себя;1. Лёд нагревается от −5 °C до 0 °C. Какая формула нужна?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|ved1a3876|ru;ru;86;Проверьте себя;A) Q = cmΔT;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9908b6ed|ru;ru;87;Проверьте себя;B) Q = λm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2eb8d2bf|ru;ru;88;Проверьте себя;D) Q = rm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5d80d866|ru;ru;89;Проверьте себя;E) Q = qm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc6e12ddc|ru;ru;90;Проверьте себя;Верный ответ: A. Меняется температура, а состояние нет.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfb5e3c57|ru;ru;91;Проверьте себя;2. Сколько этапов, чтобы из льда при −10 °C получить воду при 50 °C?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v345d9331|ru;ru;92;Проверьте себя;A) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9dbf472c|ru;ru;93;Проверьте себя;B) 3;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|veb1fd3f5|ru;ru;94;Проверьте себя;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|ve0b17e45|ru;ru;95;Проверьте себя;E) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd2ccc331|ru;ru;96;Проверьте себя;Верный ответ: B. Лёд греется, тает, вода греется.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v34d6f715|ru;ru;97;Проверьте себя;3. Какой этап требует больше всего теплоты для 1 кг воды?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfee11641|ru;ru;98;Проверьте себя;A) Плавление льда;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v795058f0|ru;ru;99;Проверьте себя;B) Нагрев от 0 °C до 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8a8cd7eb|ru;ru;100;Проверьте себя;D) Нагрев льда на 10 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb77ea47b|ru;ru;101;Проверьте себя;E) Испарение при 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6849110f|ru;ru;102;Проверьте себя;Верный ответ: E. 2256 кДж — самое большое число.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v519d4b71|ru;ru;103;Проверьте себя;4. Сколько теплоты нужно, чтобы растопить 1 кг льда при 0 °C и нагреть воду до 10 °C? λ = 334 кДж/кг, c = 4,2 кДж/(кг·°C).;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v99c64aa1|ru;ru;104;Проверьте себя;A) 376 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v613c8168|ru;ru;105;Проверьте себя;B) 334 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2026a3f6|ru;ru;106;Проверьте себя;D) 42 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va8c67248|ru;ru;107;Проверьте себя;E) 3340 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfdd3d80c|ru;ru;108;Проверьте себя;Верный ответ: A. 334 + 42 = 376.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc1c08734|ru;ru;109;Проверьте себя;5. Что происходит с теплотой, когда пар становится водой?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd27dd9e5|ru;ru;110;Проверьте себя;A) Поглощается;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vaf85de21|ru;ru;111;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v07bc8deb|ru;ru;112;Проверьте себя;D) Выделяется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5b7df000|ru;ru;113;Проверьте себя;E) Меняется только температура;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v3f9150dc|ru;ru;114;Проверьте себя;Верный ответ: D. В обратном процессе знак меняется.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfa0f3d39|ru;ru;115;Проверьте себя;6. КПД 80%, нагреватель затратил 100 кДж. Сколько получила вода?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v17bcb37b|ru;ru;116;Проверьте себя;A) 100 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v09f1b07a|ru;ru;117;Проверьте себя;B) 20 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8ec23741|ru;ru;118;Проверьте себя;D) 125 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va0efda1f|ru;ru;119;Проверьте себя;E) 80 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb4fefbd1|ru;ru;120;Проверьте себя;Верный ответ: E. 0,8 · 100 = 80.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v0ad7d50d|ru;ru;121;Проверьте себя;7. Смесь воды и льда в равновесии. Какова температура?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6559dfa6|ru;ru;122;Проверьте себя;A) −10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v4e2637b1|ru;ru;123;Проверьте себя;B) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vcd86a458|ru;ru;124;Проверьте себя;D) 10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6538cd6d|ru;ru;125;Проверьте себя;E) 4 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v903c4403|ru;ru;126;Проверьте себя;Верный ответ: B. Пока есть лёд, температура остаётся точкой плавления.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v13fb4b71|ru;ru;127;Проверьте себя;8. Для чего нужен метод двух мощностей?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v613aae71|ru;ru;128;Проверьте себя;A) Чтобы быстрее вскипятить воду;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc6064618|ru;ru;129;Проверьте себя;B) Чтобы проверить весы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v4f679228|ru;ru;130;Проверьте себя;D) Чтобы исключить потери теплоты;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9ff3ffdc|ru;ru;131;Проверьте себя;E) Чтобы сэкономить электричество;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6c397a33|ru;ru;132;Проверьте себя;Верный ответ: D. Одинаковые потери сокращаются при вычитании.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v55c0a6be|ru;ru;133;Проверьте себя;9. Почему мокрая рука остывает, если её обмахивать?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc123c189|ru;ru;134;Проверьте себя;A) Вода испаряется и забирает теплоту;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v45329f3d|ru;ru;135;Проверьте себя;B) Воздух всегда холодный;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2e2016c2|ru;ru;136;Проверьте себя;D) Вода замерзает;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9779bd14|ru;ru;137;Проверьте себя;E) Кровь останавливается;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc312eabc|ru;ru;138;Проверьте себя;Верный ответ: A. Обмахивание ускоряет испарение.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbd1958cc|ru;ru;139;Проверьте себя;10. Что кондиционер делает с теплотой?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v719a0fe5|ru;ru;140;Проверьте себя;A) Уничтожает;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v0a2fbd72|ru;ru;141;Проверьте себя;B) Превращает в холод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8ae9b0cb|ru;ru;142;Проверьте себя;D) Хранит в стене;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v3e83515d|ru;ru;143;Проверьте себя;E) Переносит её из комнаты наружу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd7497b9a|ru;ru;144;Проверьте себя;Верный ответ: E. Энергия не исчезает, а переносится.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v714a2408|ru;ru;145;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vf26a7f2b|ru;ru;146;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va1c4e89e|ru;ru;147;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v354dc9af|ru;ru;148;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6802cb46|ru;ru;149;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbc142b42|ru;ru;150;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb3f7063e|ru;ru;151;Проект: холодный ящик без электричества;13. Проект: холодный ящик без электричества;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbf434bb0|ru;ru;152;Проект: холодный ящик без электричества;Задача. С помощью двух глиняных сосудов и влажного песка сделайте ящик, сохраняющий фрукты прохладными.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v1ca6d81e|ru;ru;153;Проект: холодный ящик без электричества;Материалы: большой и маленький глиняные сосуды, песок, вода, ткань, два термометра;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v50a885f7|ru;ru;154;Проект: холодный ящик без электричества;Ограничения: электричество и лёд не используются;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vae7d8538|ru;ru;155;Проект: холодный ящик без электричества;Результат: ящик и график температуры за 6 часов;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vafc12309|ru;ru;156;Проект: холодный ящик без электричества;Испытание: температура внутри и снаружи каждые 30 минут, три дня;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v7316ec54|ru;ru;157;Проект: холодный ящик без электричества;Улучшение: сравните сухой и влажный песок, проверьте влияние ветра, рассчитайте отведённую теплоту по израсходованной воде;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v00072456|ru;ru;158;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v274629be|ru;ru;159;Карта знаний;Интерес. Чип, который «потеет»;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v38404b66|ru;ru;160;Карта знаний;Устройство. Волокнистая мембрана;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va764a167|ru;ru;161;Карта знаний;Явление. Изменение состояния;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v69d3ff40|ru;ru;162;Карта знаний;Тема. cmΔt, λm и rm вместе;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v95cfda7c|ru;ru;163;Карта знаний;Опыт. Метод двух мощностей;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc7ebdc12|ru;ru;164;Карта знаний;Профессия. Инженер по охлаждению, энергетик, программист;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfbd86031|ru;ru;165;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd973e6df|ru;ru;166;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vdf88d4f4|ru;ru;167;Итог;Упражнение 2.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd8d72f25|ru;ru;168;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va47a0627|ru;ru;169;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v748d9131|ru;ru;170;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v182c8573|ru;ru;171;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v1064e371|ru;ru;172;Источники;UC San Diego Today: мембрана для испарительного охлаждения, 13 июня 2025 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6b9ab5fc|ru;ru;173;Источники;OpenStax, University Physics 2, раздел 1.5, значения λ и r.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v72bdab52|ru;ru;174;Источники;University College Cork: измерение скрытой теплоты.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd39a143c|ru;ru;175;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc3ba5dd9|ru;ru;82;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v65b4edf5|ru;ru;83;На настоящих фотографиях;Манты в мантоварке. Пар поднимается через отверстия в дне, на более холодном тесте превращается в воду и отдаёт теплоту. Например, 1 г пара, превращаясь в воду при 100 °C, выделяет 2256 Дж. А 1 г кипятка, остывая до 90 °C, отдаёт всего 42 Дж. Поэтому пар обжигает сильнее кипятка.;25;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcab5975d|ru;ru;84;На настоящих фотографиях;Уменьшено.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5cc29219|ru;ru;85;На настоящих фотографиях;Кольцо на вентиляторе распыляет в воздух мелкие капли воды. Капли испаряются, забирают у воздуха теплоту и охлаждают его. Например, на испарение 10 г воды нужно Q = rm ≈ 24 кДж. Если забрать столько теплоты у 20 м³ воздуха, он остынет примерно на 1 °C.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcab5975d|ru;ru;86;На настоящих фотографиях;Уменьшено.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5c6aa23e|ru;ru;87;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5dca71fa|ru;ru;88;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbf226324|ru;ru;89;Проверьте себя;1. Лёд нагревается от −5 °C до 0 °C. Какая формула нужна?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|ved1a3876|ru;ru;90;Проверьте себя;A) Q = cmΔT;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9908b6ed|ru;ru;91;Проверьте себя;B) Q = λm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2eb8d2bf|ru;ru;92;Проверьте себя;D) Q = rm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5d80d866|ru;ru;93;Проверьте себя;E) Q = qm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc6e12ddc|ru;ru;94;Проверьте себя;Верный ответ: A. Меняется температура, а состояние нет.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfb5e3c57|ru;ru;95;Проверьте себя;2. Сколько этапов нужно, чтобы из льда при −10 °C получить воду при 50 °C?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v345d9331|ru;ru;96;Проверьте себя;A) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9dbf472c|ru;ru;97;Проверьте себя;B) 3;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|veb1fd3f5|ru;ru;98;Проверьте себя;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|ve0b17e45|ru;ru;99;Проверьте себя;E) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd2ccc331|ru;ru;100;Проверьте себя;Верный ответ: B. Лёд греется, тает, вода греется.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v34d6f715|ru;ru;101;Проверьте себя;3. Какой этап требует больше всего теплоты для 1 кг воды?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfee11641|ru;ru;102;Проверьте себя;A) Плавление льда;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v795058f0|ru;ru;103;Проверьте себя;B) Нагрев от 0 °C до 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8a8cd7eb|ru;ru;104;Проверьте себя;D) Нагрев льда на 10 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb77ea47b|ru;ru;105;Проверьте себя;E) Испарение при 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6849110f|ru;ru;106;Проверьте себя;Верный ответ: E. 2256 кДж — самое большое число.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v519d4b71|ru;ru;107;Проверьте себя;4. Сколько теплоты нужно, чтобы растопить 1 кг льда при 0 °C и нагреть воду до 10 °C? λ = 334 кДж/кг, c = 4,2 кДж/(кг·°C).;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v99c64aa1|ru;ru;108;Проверьте себя;A) 376 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v613c8168|ru;ru;109;Проверьте себя;B) 334 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2026a3f6|ru;ru;110;Проверьте себя;D) 42 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va8c67248|ru;ru;111;Проверьте себя;E) 3340 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfdd3d80c|ru;ru;112;Проверьте себя;Верный ответ: A. 334 + 42 = 376.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc1c08734|ru;ru;113;Проверьте себя;5. Что происходит с теплотой, когда пар становится водой?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd27dd9e5|ru;ru;114;Проверьте себя;A) Поглощается;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vaf85de21|ru;ru;115;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v07bc8deb|ru;ru;116;Проверьте себя;D) Выделяется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5b7df000|ru;ru;117;Проверьте себя;E) Меняется только температура;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v3f9150dc|ru;ru;118;Проверьте себя;Верный ответ: D. В обратном процессе знак меняется.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfa0f3d39|ru;ru;119;Проверьте себя;6. КПД 80%, нагреватель затратил 100 кДж. Сколько получила вода?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v17bcb37b|ru;ru;120;Проверьте себя;A) 100 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v09f1b07a|ru;ru;121;Проверьте себя;B) 20 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8ec23741|ru;ru;122;Проверьте себя;D) 125 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va0efda1f|ru;ru;123;Проверьте себя;E) 80 кДж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb4fefbd1|ru;ru;124;Проверьте себя;Верный ответ: E. 0,8 · 100 = 80.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v0ad7d50d|ru;ru;125;Проверьте себя;7. Смесь воды и льда в равновесии. Какова температура?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6559dfa6|ru;ru;126;Проверьте себя;A) −10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v4e2637b1|ru;ru;127;Проверьте себя;B) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcd86a458|ru;ru;128;Проверьте себя;D) 10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6538cd6d|ru;ru;129;Проверьте себя;E) 4 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v903c4403|ru;ru;130;Проверьте себя;Верный ответ: B. Пока есть лёд, температура держится на точке плавления.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v13fb4b71|ru;ru;131;Проверьте себя;8. Для чего нужен метод двух мощностей?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v613aae71|ru;ru;132;Проверьте себя;A) Чтобы быстрее вскипятить воду;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc6064618|ru;ru;133;Проверьте себя;B) Чтобы проверить весы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v4f679228|ru;ru;134;Проверьте себя;D) Чтобы исключить потери теплоты;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9ff3ffdc|ru;ru;135;Проверьте себя;E) Чтобы сэкономить электричество;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6c397a33|ru;ru;136;Проверьте себя;Верный ответ: D. Одинаковые потери сокращаются при вычитании.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v55c0a6be|ru;ru;137;Проверьте себя;9. Почему мокрая рука остывает, если её обмахивать?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc123c189|ru;ru;138;Проверьте себя;A) Вода испаряется и забирает теплоту;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v45329f3d|ru;ru;139;Проверьте себя;B) Воздух всегда холодный;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2e2016c2|ru;ru;140;Проверьте себя;D) Вода замерзает;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9779bd14|ru;ru;141;Проверьте себя;E) Кровь останавливается;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc312eabc|ru;ru;142;Проверьте себя;Верный ответ: A. Обмахивание ускоряет испарение.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbd1958cc|ru;ru;143;Проверьте себя;10. Что кондиционер делает с теплотой?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v719a0fe5|ru;ru;144;Проверьте себя;A) Уничтожает;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v0a2fbd72|ru;ru;145;Проверьте себя;B) Превращает в холод;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8ae9b0cb|ru;ru;146;Проверьте себя;D) Хранит в стене;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v3e83515d|ru;ru;147;Проверьте себя;E) Переносит её из комнаты наружу;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd7497b9a|ru;ru;148;Проверьте себя;Верный ответ: E. Энергия не исчезает, а переносится.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v714a2408|ru;ru;149;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vf26a7f2b|ru;ru;150;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va1c4e89e|ru;ru;151;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v354dc9af|ru;ru;152;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6802cb46|ru;ru;153;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbc142b42|ru;ru;154;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb3f7063e|ru;ru;155;Проект: холодный ящик без электричества;13. Проект: холодный ящик без электричества;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbf434bb0|ru;ru;156;Проект: холодный ящик без электричества;Задача. С помощью двух глиняных сосудов и влажного песка сделайте ящик, сохраняющий фрукты прохладными.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v1ca6d81e|ru;ru;157;Проект: холодный ящик без электричества;Материалы: большой и маленький глиняные сосуды, песок, вода, ткань, два термометра;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v50a885f7|ru;ru;158;Проект: холодный ящик без электричества;Ограничения: электричество и лёд не используются;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vae7d8538|ru;ru;159;Проект: холодный ящик без электричества;Результат: ящик и график температуры за 6 часов;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vafc12309|ru;ru;160;Проект: холодный ящик без электричества;Испытание: температура внутри и снаружи каждые 30 минут, три дня;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v7316ec54|ru;ru;161;Проект: холодный ящик без электричества;Улучшение: сравните сухой и влажный песок, проверьте влияние ветра, рассчитайте отведённую теплоту по израсходованной воде;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v00072456|ru;ru;162;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v274629be|ru;ru;163;Карта знаний;Интерес. Чип, который «потеет»;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v38404b66|ru;ru;164;Карта знаний;Устройство. Волокнистая мембрана;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va764a167|ru;ru;165;Карта знаний;Явление. Изменение состояния;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v69d3ff40|ru;ru;166;Карта знаний;Тема. cmΔt, λm и rm вместе;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v95cfda7c|ru;ru;167;Карта знаний;Опыт. Метод двух мощностей;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc7ebdc12|ru;ru;168;Карта знаний;Профессия. Инженер по охлаждению, энергетик, программист;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfbd86031|ru;ru;169;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd973e6df|ru;ru;170;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vdf88d4f4|ru;ru;171;Итог;Упражнение 2.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd8d72f25|ru;ru;172;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va47a0627|ru;ru;173;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v748d9131|ru;ru;174;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v182c8573|ru;ru;175;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v1064e371|ru;ru;176;Источники;UC San Diego Today: мембрана для испарительного охлаждения, 13 июня 2025 года.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6b9ab5fc|ru;ru;177;Источники;OpenStax, University Physics 2, раздел 1.5, значения λ и r.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v72bdab52|ru;ru;178;Источники;University College Cork: измерение скрытой теплоты.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd39a143c|ru;ru;179;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vf1cea6d0|en;en;1;;2.5. Problems: energy in changes of state;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v3a0c71a6|en;en;2;;Where does the energy go on the way from ice to steam? We solve the problem by splitting it into stages.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v1599ef47|en;en;3;A computer that sweats;1. A computer that sweats;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -402,7 +410,7 @@
 2-5|v83f98461|en;en;51;Where did the energy go?;In the model change the starting and final temperatures and watch which stages appear.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v54b38bac|en;en;52;Where did the energy go?;The heat of each stage. The evaporation bar appears when the temperature goes above 100 °C.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|va1de0078|en;en;53;The full calculation;7. The full calculation;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vec303e0b|en;en;54;The full calculation;Q equals c m m delta t 1 plus lambda m plus c s m delta t 2 plus r m plus c b m delta t 3. Use only the stages that really happen. Indices: m is ice, s is water, b is steam.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vec303e0b|en;en;54;The full calculation;Q equals c i m delta t 1 plus lambda m plus c w m delta t 2 plus r m plus c s m delta t 3. Use only the stages that really happen. Indices: i is ice, w is water, s is steam.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v5a4fdd4d|en;en;55;The full calculation;Link to the heater: eta P tau equals Q , where η is the efficiency, P the power and τ the time.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v437e98f1|en;en;56;The full calculation;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|va9f1e982|en;en;57;The full calculation;20 g of steam at 100 °C was passed into 400 g of water at 20 °C and all of it turned to water. What is the final temperature?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -424,103 +432,107 @@
 2-5|vefd8524e|en;en;73;Around us and in technology;Kitchen. Steamed manti: the steam turns to water on the dough and gives out heat.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v27007cbb|en;en;74;Around us and in technology;How much water does the chip “sweat”?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|vae312aac|en;en;75;Around us and in technology;"To remove 800 W from 1 cm², 800 / 2256 ≈ 0.35 g of water must evaporate each second, that is 21 g a minute. The membrane supplies this water continuously through its pores. If the pores are too small they clog; if they are too large the water boils.";22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vaae3afa4|en;en;76;Around us and in technology;We used r for 100 °C. In a real membrane the temperature is lower, so the number is approximate.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vaae3afa4|en;en;76;Around us and in technology;We used r for 100 °C. In a real membrane the temperature may differ from 100 °C, so the number is approximate.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v582767d1|en;en;77;Around us and in technology;Links to other subjects;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|ve83e31a9|en;en;78;Around us and in technology;Computing. What does a program that tracks chip temperature and fan speed show during a computer game?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v528bdbe7|en;en;79;Around us and in technology;Economics. Find the price of 1 kWh and work out the cost of a kettle boiling for 10 minutes for nothing.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|ved9f3091|en;en;80;Around us and in technology;A question of responsibility. Evaporative cooling saves electricity but uses water. Should a data centre be built where water is scarce?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-5|v9b7f7e45|en;en;81;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v91a02326|en;en;82;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5c6aa23e|en;en;83;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5dca71fa|en;en;84;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbf226324|en;en;85;Check yourself;1. Ice warms from −5 °C to 0 °C. Which formula is needed?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|ved1a3876|en;en;86;Check yourself;A) Q = cmΔT;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9908b6ed|en;en;87;Check yourself;B) Q = λm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2eb8d2bf|en;en;88;Check yourself;D) Q = rm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5d80d866|en;en;89;Check yourself;E) Q = qm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc6e12ddc|en;en;90;Check yourself;Correct answer: A. The temperature changes but the state does not.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfb5e3c57|en;en;91;Check yourself;2. How many stages take ice at −10 °C to water at 50 °C?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v345d9331|en;en;92;Check yourself;A) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9dbf472c|en;en;93;Check yourself;B) 3;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|veb1fd3f5|en;en;94;Check yourself;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|ve0b17e45|en;en;95;Check yourself;E) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd2ccc331|en;en;96;Check yourself;Correct answer: B. The ice warms, melts, and the water warms.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v34d6f715|en;en;97;Check yourself;3. Which stage takes the most heat for 1 kg of water?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfee11641|en;en;98;Check yourself;A) Melting the ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v795058f0|en;en;99;Check yourself;B) Warming from 0 °C to 100 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8a8cd7eb|en;en;100;Check yourself;D) Warming ice by 10 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb77ea47b|en;en;101;Check yourself;E) Evaporation at 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6849110f|en;en;102;Check yourself;Correct answer: E. 2256 kJ is the largest number.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v519d4b71|en;en;103;Check yourself;4. How much heat melts 1 kg of ice at 0 °C and warms the water to 10 °C? λ = 334 kJ/kg, c = 4.2 kJ/(kg·°C).;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v99c64aa1|en;en;104;Check yourself;A) 376 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v613c8168|en;en;105;Check yourself;B) 334 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2026a3f6|en;en;106;Check yourself;D) 42 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va8c67248|en;en;107;Check yourself;E) 3340 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfdd3d80c|en;en;108;Check yourself;Correct answer: A. 334 + 42 = 376.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc1c08734|en;en;109;Check yourself;5. What happens to heat when steam turns to water?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd27dd9e5|en;en;110;Check yourself;A) It is taken in;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vaf85de21|en;en;111;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v07bc8deb|en;en;112;Check yourself;D) It is released;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v5b7df000|en;en;113;Check yourself;E) Only the temperature changes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v3f9150dc|en;en;114;Check yourself;Correct answer: D. In the reverse process the direction of heat changes.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfa0f3d39|en;en;115;Check yourself;6. The efficiency is 80% and the heater used 100 kJ. How much did the water get?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v17bcb37b|en;en;116;Check yourself;A) 100 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v09f1b07a|en;en;117;Check yourself;B) 20 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8ec23741|en;en;118;Check yourself;D) 125 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va0efda1f|en;en;119;Check yourself;E) 80 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb4fefbd1|en;en;120;Check yourself;Correct answer: E. 0.8 · 100 = 80.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v0ad7d50d|en;en;121;Check yourself;7. A mixture of water and ice is in balance. What is the temperature?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6559dfa6|en;en;122;Check yourself;A) −10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v4e2637b1|en;en;123;Check yourself;B) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vcd86a458|en;en;124;Check yourself;D) 10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6538cd6d|en;en;125;Check yourself;E) 4 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v903c4403|en;en;126;Check yourself;Correct answer: B. While there is ice the temperature stays at the melting point.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v13fb4b71|en;en;127;Check yourself;8. What is the two-power method for?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v613aae71|en;en;128;Check yourself;A) To boil water faster;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc6064618|en;en;129;Check yourself;B) To check the balance;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v4f679228|en;en;130;Check yourself;D) To remove heat losses from the calculation;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9ff3ffdc|en;en;131;Check yourself;E) To save electricity;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6c397a33|en;en;132;Check yourself;Correct answer: D. Equal losses cancel on subtraction.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v55c0a6be|en;en;133;Check yourself;9. Why does a wet hand cool when fanned?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc123c189|en;en;134;Check yourself;A) Water evaporates and takes heat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v45329f3d|en;en;135;Check yourself;B) Air is always cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v2e2016c2|en;en;136;Check yourself;D) The water freezes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v9779bd14|en;en;137;Check yourself;E) The blood stops;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc312eabc|en;en;138;Check yourself;Correct answer: A. Fanning speeds up evaporation.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbd1958cc|en;en;139;Check yourself;10. What does an air conditioner do with heat?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v719a0fe5|en;en;140;Check yourself;A) It destroys it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v0a2fbd72|en;en;141;Check yourself;B) It turns it into cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v8ae9b0cb|en;en;142;Check yourself;D) It stores it in the wall;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v3e83515d|en;en;143;Check yourself;E) It moves it from the room to the outside;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd7497b9a|en;en;144;Check yourself;Correct answer: E. Energy does not disappear, it is only moved.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v714a2408|en;en;145;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vf26a7f2b|en;en;146;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va1c4e89e|en;en;147;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v354dc9af|en;en;148;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6802cb46|en;en;149;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbc142b42|en;en;150;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vb3f7063e|en;en;151;Project: a cool box without electricity;13. Project: a cool box without electricity;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vbf434bb0|en;en;152;Project: a cool box without electricity;Task. Use two clay pots and wet sand to make a box that keeps fruit cool.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v1ca6d81e|en;en;153;Project: a cool box without electricity;Materials: a large and a small clay pot, sand, water, cloth, two thermometers;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v50a885f7|en;en;154;Project: a cool box without electricity;Limits: no electricity or ice is used;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vae7d8538|en;en;155;Project: a cool box without electricity;Product: the box and a 6-hour temperature graph;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vafc12309|en;en;156;Project: a cool box without electricity;Testing: the inside and outside temperatures every 30 minutes for three days;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v7316ec54|en;en;157;Project: a cool box without electricity;Improvement: compare dry and wet sand, test the effect of a breeze, and work out the heat removed from the water used;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v00072456|en;en;158;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v274629be|en;en;159;Knowledge map;Interest. A chip that sweats;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v38404b66|en;en;160;Knowledge map;Device. Fibre membrane;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va764a167|en;en;161;Knowledge map;Phenomenon. Change of state;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v69d3ff40|en;en;162;Knowledge map;Topic. cmΔt, λm and rm together;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v95cfda7c|en;en;163;Knowledge map;Experiment. Two-power method;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vc7ebdc12|en;en;164;Knowledge map;Career. Cooling engineer, energy engineer, programmer;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vfbd86031|en;en;165;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd973e6df|en;en;166;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vdf88d4f4|en;en;167;Wrap-up;Exercise 2.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd8d72f25|en;en;168;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|va47a0627|en;en;169;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v748d9131|en;en;170;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v182c8573|en;en;171;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v1064e371|en;en;172;Sources;UC San Diego Today: evaporative cooling membrane, 13 June 2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v6b9ab5fc|en;en;173;Sources;OpenStax, University Physics 2, section 1.5, values of λ and r.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|v72bdab52|en;en;174;Sources;University College Cork: measuring latent heat.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-5|vd39a143c|en;en;175;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc3ba5dd9|en;en;82;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v65b4edf5|en;en;83;In real photographs;Manti in a steamer. Steam rises through the holes in the tray, turns to water on the cooler dough and gives out heat. For example, 1 g of steam turning to water at 100 °C releases 2256 J. But 1 g of boiling water cooling to 90 °C gives out only 42 J. That is why steam burns worse than boiling water.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcab5975d|en;en;84;In real photographs;Reduced in size.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5cc29219|en;en;85;In real photographs;The ring on this fan sprays tiny drops of water into the air. The drops evaporate, take heat from the air and cool it. For example, evaporating 10 g of water takes Q = rm ≈ 24 kJ. Taking that much heat from 20 m³ of air cools it by about 1 °C.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcab5975d|en;en;86;In real photographs;Reduced in size.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5c6aa23e|en;en;87;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5dca71fa|en;en;88;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbf226324|en;en;89;Check yourself;1. Ice warms from −5 °C to 0 °C. Which formula is needed?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|ved1a3876|en;en;90;Check yourself;A) Q = cmΔT;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9908b6ed|en;en;91;Check yourself;B) Q = λm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2eb8d2bf|en;en;92;Check yourself;D) Q = rm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5d80d866|en;en;93;Check yourself;E) Q = qm;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc6e12ddc|en;en;94;Check yourself;Correct answer: A. The temperature changes but the state does not.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfb5e3c57|en;en;95;Check yourself;2. How many stages take ice at −10 °C to water at 50 °C?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v345d9331|en;en;96;Check yourself;A) 1;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9dbf472c|en;en;97;Check yourself;B) 3;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|veb1fd3f5|en;en;98;Check yourself;D) 2;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|ve0b17e45|en;en;99;Check yourself;E) 5;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd2ccc331|en;en;100;Check yourself;Correct answer: B. The ice warms, melts, and the water warms.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v34d6f715|en;en;101;Check yourself;3. Which stage takes the most heat for 1 kg of water?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfee11641|en;en;102;Check yourself;A) Melting the ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v795058f0|en;en;103;Check yourself;B) Warming from 0 °C to 100 °C;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8a8cd7eb|en;en;104;Check yourself;D) Warming ice by 10 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb77ea47b|en;en;105;Check yourself;E) Evaporation at 100 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6849110f|en;en;106;Check yourself;Correct answer: E. 2256 kJ is the largest number.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v519d4b71|en;en;107;Check yourself;4. How much heat melts 1 kg of ice at 0 °C and warms the water to 10 °C? λ = 334 kJ/kg, c = 4.2 kJ/(kg·°C).;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v99c64aa1|en;en;108;Check yourself;A) 376 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v613c8168|en;en;109;Check yourself;B) 334 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2026a3f6|en;en;110;Check yourself;D) 42 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va8c67248|en;en;111;Check yourself;E) 3340 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfdd3d80c|en;en;112;Check yourself;Correct answer: A. 334 + 42 = 376.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc1c08734|en;en;113;Check yourself;5. What happens to heat when steam turns to water?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd27dd9e5|en;en;114;Check yourself;A) It is taken in;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vaf85de21|en;en;115;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v07bc8deb|en;en;116;Check yourself;D) It is released;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v5b7df000|en;en;117;Check yourself;E) Only the temperature changes;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v3f9150dc|en;en;118;Check yourself;Correct answer: D. In the reverse process the direction of heat changes.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfa0f3d39|en;en;119;Check yourself;6. The efficiency is 80% and the heater used 100 kJ. How much did the water get?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v17bcb37b|en;en;120;Check yourself;A) 100 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v09f1b07a|en;en;121;Check yourself;B) 20 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8ec23741|en;en;122;Check yourself;D) 125 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va0efda1f|en;en;123;Check yourself;E) 80 kJ;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb4fefbd1|en;en;124;Check yourself;Correct answer: E. 0.8 · 100 = 80.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v0ad7d50d|en;en;125;Check yourself;7. A mixture of water and ice is in equilibrium. What is the temperature?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6559dfa6|en;en;126;Check yourself;A) −10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v4e2637b1|en;en;127;Check yourself;B) 0 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vcd86a458|en;en;128;Check yourself;D) 10 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6538cd6d|en;en;129;Check yourself;E) 4 °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v903c4403|en;en;130;Check yourself;Correct answer: B. While there is ice the temperature stays at the melting point.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v13fb4b71|en;en;131;Check yourself;8. What is the two-power method for?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v613aae71|en;en;132;Check yourself;A) To boil water faster;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc6064618|en;en;133;Check yourself;B) To check the balance;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v4f679228|en;en;134;Check yourself;D) To remove heat losses from the calculation;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9ff3ffdc|en;en;135;Check yourself;E) To save electricity;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6c397a33|en;en;136;Check yourself;Correct answer: D. Equal losses cancel on subtraction.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v55c0a6be|en;en;137;Check yourself;9. Why does a wet hand cool when fanned?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc123c189|en;en;138;Check yourself;A) Water evaporates and takes heat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v45329f3d|en;en;139;Check yourself;B) Air is always cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v2e2016c2|en;en;140;Check yourself;D) The water freezes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v9779bd14|en;en;141;Check yourself;E) The blood stops;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc312eabc|en;en;142;Check yourself;Correct answer: A. Fanning speeds up evaporation.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbd1958cc|en;en;143;Check yourself;10. What does an air conditioner do with heat?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v719a0fe5|en;en;144;Check yourself;A) It destroys it;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v0a2fbd72|en;en;145;Check yourself;B) It turns it into cold;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v8ae9b0cb|en;en;146;Check yourself;D) It stores it in the wall;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v3e83515d|en;en;147;Check yourself;E) It moves it from the room to the outside;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd7497b9a|en;en;148;Check yourself;Correct answer: E. Energy does not disappear, it is only moved.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v714a2408|en;en;149;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vf26a7f2b|en;en;150;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va1c4e89e|en;en;151;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v354dc9af|en;en;152;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6802cb46|en;en;153;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbc142b42|en;en;154;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vb3f7063e|en;en;155;Project: a cool box without electricity;13. Project: a cool box without electricity;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vbf434bb0|en;en;156;Project: a cool box without electricity;Task. Use two clay pots and wet sand to make a box that keeps fruit cool.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v1ca6d81e|en;en;157;Project: a cool box without electricity;Materials: a large and a small clay pot, sand, water, cloth, two thermometers;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v50a885f7|en;en;158;Project: a cool box without electricity;Limits: no electricity or ice is used;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vae7d8538|en;en;159;Project: a cool box without electricity;Product: the box and a 6-hour temperature graph;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vafc12309|en;en;160;Project: a cool box without electricity;Testing: the inside and outside temperatures every 30 minutes for three days;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v7316ec54|en;en;161;Project: a cool box without electricity;Improvement: compare dry and wet sand, test the effect of a breeze, and work out the heat removed from the water used;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v00072456|en;en;162;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v274629be|en;en;163;Knowledge map;Interest. A chip that sweats;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v38404b66|en;en;164;Knowledge map;Device. Fibre membrane;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va764a167|en;en;165;Knowledge map;Phenomenon. Change of state;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v69d3ff40|en;en;166;Knowledge map;Topic. cmΔt, λm and rm together;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v95cfda7c|en;en;167;Knowledge map;Experiment. Two-power method;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vc7ebdc12|en;en;168;Knowledge map;Career. Cooling engineer, energy engineer, programmer;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vfbd86031|en;en;169;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd973e6df|en;en;170;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vdf88d4f4|en;en;171;Wrap-up;Exercise 2.5;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd8d72f25|en;en;172;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|va47a0627|en;en;173;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v748d9131|en;en;174;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v182c8573|en;en;175;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v1064e371|en;en;176;Sources;UC San Diego Today: evaporative cooling membrane, 13 June 2025.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v6b9ab5fc|en;en;177;Sources;OpenStax, University Physics 2, section 1.5, values of λ and r.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|v72bdab52|en;en;178;Sources;University College Cork: measuring latent heat.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-5|vd39a143c|en;en;179;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

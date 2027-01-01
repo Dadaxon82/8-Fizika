@@ -61,7 +61,7 @@
 1-3|v8564b4c0|uz;uz;60;Energiya hisobi;Tekshirish: 1 kg suvni 1 °C ga isitish uchun taxminan 4200 J kerak. 98 J juda oz, shuning uchun bitta zarbadan metall sezilarli isimaydi, temirchi esa yuzlab marta uradi.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v8ea3b4af|uz;uz;61;Shu fikrlar to‘g‘rimi?;8. Shu fikrlar to‘g‘rimi?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v6b76c580|uz;uz;62;Shu fikrlar to‘g‘rimi?;1. «Issiq jismda issiqlik ko‘p, sovuq jismda sovuqlik bor».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vda88dd09|uz;uz;63;Shu fikrlar to‘g‘rimi?;Jismda ichki energiya bor. Issiqlik o‘tayotgan energiya, sovuqlik degan energiya esa yo‘q: sovuq qo‘l sovuqlik olmaydi, issiqlik beradi. Qayta tekshiring: eshik ochilganda «sovuq kirdi» deymiz. Energiya qaysi tomonga ketdi?;29;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vda88dd09|uz;uz;63;Shu fikrlar to‘g‘rimi?;Jismda ichki energiya bor. Issiqlik o‘tayotgan energiya, sovuqlik degan energiya esa yo‘q: sovuq narsaga tekkan qo‘l sovuqlik olmaydi, issiqlik beradi. Qayta tekshiring: eshik ochilganda «sovuq kirdi» deymiz. Energiya qaysi tomonga ketdi?;30;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|va89ea30f|uz;uz;64;Shu fikrlar to‘g‘rimi?;2. «Harorati yuqori jismning ichki energiyasi har doim katta».;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v7c3714a9|uz;uz;65;Shu fikrlar to‘g‘rimi?;Massa ham muhim. 80 °C li piyoladagi suvdan 20 °C li chelakdagi suvning ichki energiyasi ko‘p. Qayta tekshiring: dengiz va qaynoq choynakni solishtiring.;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v1c5f818e|uz;uz;66;Shu fikrlar to‘g‘rimi?;3. «Ishqalanganda energiya yo‘qoladi».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -77,102 +77,106 @@
 1-3|v5b970b11|uz;uz;76;Atrofimizda va texnologiyada;Tarix. Qadimgi odamlar yog‘ochni yog‘ochga ishqalab olov olgan. Bu qaysi usul?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v003e7b29|uz;uz;77;Atrofimizda va texnologiyada;Mas’uliyat savoli. Issiqlik kamerasi devor ortini ko‘rsatmaydi, lekin odamni qorong‘ida kuzatishga imkon beradi. Uni qayerda ishlatish mumkin, qayerda taqiqlash kerak?;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v9b7f7e45|uz;uz;78;Haqiqiy suratlarda;10. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v91a02326|uz;uz;79;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5c6aa23e|uz;uz;80;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5dca71fa|uz;uz;81;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0d49e303|uz;uz;82;O‘zingizni tekshiring;1. Ichki energiya nima?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc7bdd8b5|uz;uz;83;O‘zingizni tekshiring;A) Jismning balandlikdagi energiyasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v62d631e4|uz;uz;84;O‘zingizni tekshiring;B) Jismga berilgan issiqlik;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v508838a2|uz;uz;85;O‘zingizni tekshiring;D) Jismning harorati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd41bb335|uz;uz;86;O‘zingizni tekshiring;E) Hamma zarralarning kinetik va potensial energiyalari yig‘indisi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v57bde53c|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: E. U zarralarning harakati va o‘zaro ta’siriga bog‘liq.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vde20ec66|uz;uz;88;O‘zingizni tekshiring;2. Ichki energiya nimaga bog‘liq emas?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v94532d01|uz;uz;89;O‘zingizni tekshiring;A) Haroratga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v60ad48cc|uz;uz;90;O‘zingizni tekshiring;B) Jismning balandda turishiga;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v8140afb1|uz;uz;91;O‘zingizni tekshiring;D) Massaga;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve732d15b|uz;uz;92;O‘zingizni tekshiring;E) Moddaning holatiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v888e5687|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: B. Balandlik mexanik energiyaga tegishli.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0b9088ba|uz;uz;94;O‘zingizni tekshiring;3. Kaftlar ishqalanganda isiydi. Bu qaysi usul?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd0d59d7d|uz;uz;95;O‘zingizni tekshiring;A) Ish bajarish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vebf03d7f|uz;uz;96;O‘zingizni tekshiring;B) Issiqlik uzatish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve60f1496|uz;uz;97;O‘zingizni tekshiring;D) Nurlanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vaaa31540|uz;uz;98;O‘zingizni tekshiring;E) Bug‘lanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9ac2c573|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: A. Ishqalanish kuchi ish bajaradi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7c7ea203|uz;uz;100;O‘zingizni tekshiring;4. Jismga 300 J issiqlik berildi va ustida 100 J ish bajarildi. ΔU qancha?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v81e96b34|uz;uz;101;O‘zingizni tekshiring;A) 400 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc2f13fe1|uz;uz;102;O‘zingizni tekshiring;B) 200 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6a562867|uz;uz;103;O‘zingizni tekshiring;D) 300 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf93c72e1|uz;uz;104;O‘zingizni tekshiring;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v4653c9a7|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: A. ΔU = Q + A = 400 J.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7df46d4e|uz;uz;106;O‘zingizni tekshiring;5. Jism 250 J issiqlik berdi, ish bajarilmadi. ΔU = …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v54e4e3a2|uz;uz;107;O‘zingizni tekshiring;A) 250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve87c511b|uz;uz;108;O‘zingizni tekshiring;B) −250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v25cd74c5|uz;uz;109;O‘zingizni tekshiring;D) 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf7ee0063|uz;uz;110;O‘zingizni tekshiring;E) −25 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfed8271e|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: B. Energiya jismdan chiqdi, ishora manfiy.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf7fc8631|uz;uz;112;O‘zingizni tekshiring;6. 0 °C li 1 kg suv va 0 °C li 1 kg muz. Qaysi birining ichki energiyasi katta?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v47e6d9cb|uz;uz;113;O‘zingizni tekshiring;A) Muzniki;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va55dcd17|uz;uz;114;O‘zingizni tekshiring;B) Suvniki;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9894f97a|uz;uz;115;O‘zingizni tekshiring;D) Teng;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0d354ad0|uz;uz;116;O‘zingizni tekshiring;E) Ikkalasida nol;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vdac1697c|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: B. Muzni eritish uchun energiya beriladi, u suvda qoladi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd6efe73d|uz;uz;118;O‘zingizni tekshiring;7. Avtomobil tezligi 3 marta ortsa, tormozda ajraladigan energiya …;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v894111b4|uz;uz;119;O‘zingizni tekshiring;A) 3 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v85b2ae83|uz;uz;120;O‘zingizni tekshiring;B) 6 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbbcb210b|uz;uz;121;O‘zingizni tekshiring;D) 9 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfe9609be|uz;uz;122;O‘zingizni tekshiring;E) o‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6b0238c0|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: D. Energiya v² ga proporsional.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v2df1b9d7|uz;uz;124;O‘zingizni tekshiring;8. Issiqlik nima?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v960a7c53|uz;uz;125;O‘zingizni tekshiring;A) Jism ichidagi hamma energiya;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ved2f31f5|uz;uz;126;O‘zingizni tekshiring;B) Haroratning boshqa nomi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcebd3b27|uz;uz;127;O‘zingizni tekshiring;D) Issiqroq jismdan sovuqrog‘iga o‘tayotgan energiya;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7ee7b7bb|uz;uz;128;O‘zingizni tekshiring;E) Zarralar soni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd39ba307|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: D. Jism ichidagisi ichki energiya deyiladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf0a7038b|uz;uz;130;O‘zingizni tekshiring;9. Gaz kengayib, o‘zi ish bajardi, issiqlik berilmadi. Ichki energiyasi …;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vb4f90154|uz;uz;131;O‘zingizni tekshiring;A) ortdi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v61aac7dd|uz;uz;132;O‘zingizni tekshiring;B) o‘zgarmadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcf600bff|uz;uz;133;O‘zingizni tekshiring;D) nolga teng bo‘ldi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcb03eef0|uz;uz;134;O‘zingizni tekshiring;E) kamaydi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5aafe9ca|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: E. Ish gazning ichki energiyasi hisobiga bajarildi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc7f156a2|uz;uz;136;O‘zingizni tekshiring;10. Issiqlik kamerasi qorong‘ida odamni nega ko‘rsatadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7dea1c0e|uz;uz;137;O‘zingizni tekshiring;A) Odamni chiroq bilan yoritadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0c063568|uz;uz;138;O‘zingizni tekshiring;B) Odamning ovozini eshitadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9171de8f|uz;uz;139;O‘zingizni tekshiring;D) Devor ortini ko‘radi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vb9aa0fc6|uz;uz;140;O‘zingizni tekshiring;E) Tanadan chiqayotgan ko‘rinmas nurni sezadi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf1b1ee2f|uz;uz;141;O‘zingizni tekshiring;To‘g‘ri javob: E. Nur datchikni bir oz isitadi va signal paydo bo‘ladi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v714a2408|uz;uz;142;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf26a7f2b|uz;uz;143;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va1c4e89e|uz;uz;144;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v354dc9af|uz;uz;145;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6802cb46|uz;uz;146;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbc142b42|uz;uz;147;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc20c0b33|uz;uz;148;Loyiha: silkitib isitish;13. Loyiha: silkitib isitish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd9c4109a|uz;uz;149;Loyiha: silkitib isitish;Vazifa. Qum yoki quruq guruchni silkitib, ish bajarish uni isitishini ko‘rsating.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve809795f|uz;uz;150;Loyiha: silkitib isitish;Material: qopqoqli termos yoki qalin karton quvur, 200 g quruq qum, termometr;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v79d7e57b|uz;uz;151;Loyiha: silkitib isitish;Cheklov: olov va issiq suv ishlatilmaydi, idish mahkam yopiladi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve212d704|uz;uz;152;Loyiha: silkitib isitish;Mahsulot: silkitishlar soni va harorat jadvali hamda grafigi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v3cc5fa29|uz;uz;153;Loyiha: silkitib isitish;Sinash: 0, 200, 400 va 600 silkitishdan keyin haroratni uch marta o‘lchang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v07a483d6|uz;uz;154;Loyiha: silkitib isitish;Takomillashtirish: quvurni paxta bilan o‘rang va issiqlik yo‘qolishi kamayganini tekshiring;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v00072456|uz;uz;155;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v2cc2accc|uz;uz;156;Bilimlar xaritasi;Qiziqish. Qorong‘ida ko‘radigan plyonka;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vab2b678e|uz;uz;157;Bilimlar xaritasi;Qurilma. Issiqlik kamerasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v34c58959|uz;uz;158;Bilimlar xaritasi;Hodisa. Ish bajarilganda isish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf6cab81d|uz;uz;159;Bilimlar xaritasi;Mavzu. Ichki energiya, ΔU = Q + A;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vaac75bc2|uz;uz;160;Bilimlar xaritasi;Tajriba. Ishqalanish barabani;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va4f74d04|uz;uz;161;Bilimlar xaritasi;Kasb. Energetik, tormoz muhandisi, qutqaruvchi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfbd86031|uz;uz;162;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd973e6df|uz;uz;163;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9a626806|uz;uz;164;Yakun;1.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd8d72f25|uz;uz;165;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v182c8573|uz;uz;168;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v79c45022|uz;uz;169;Manbalar;MIT News: New electronic “skin” could enable lightweight night-vision glasses, 2025-yil 23-aprel.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve9cb6be9|uz;uz;170;Manbalar;PASCO TD-8551A, Mechanical Equivalent of Heat yo‘riqnomasi.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve7db9f73|uz;uz;171;Manbalar;OpenStax, University Physics 2, 3.2-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbbc33034|uz;uz;172;Manbalar;OpenStax, University Physics 2, 1.4-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6ed26de4|uz;uz;173;Manbalar;Science Museum Group: Joul ishlatgan parrak.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd39a143c|uz;uz;174;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc3ba5dd9|uz;uz;79;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v29f8a9ce|uz;uz;80;Haqiqiy suratlarda;Tormoz diski qizil cho‘g‘langan: u 500 °C dan issiqroq. Mashina sekinlashganda harakat energiyasi ishqalanish orqali diskning ichki energiyasiga o‘tadi. Masalan, massasi 1500 kg mashina 90 km/h tezlikdan to‘xtasa, taxminan 470 kJ energiya ajraladi: bu 1,4 l suvni 20 °C dan 100 °C gacha isitishga yetadi.;39;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcabaa8c8|uz;uz;81;Haqiqiy suratlarda;Kesilgan.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2442707d|uz;uz;82;Haqiqiy suratlarda;Temir ham qizil cho‘g‘langan, lekin uni ishqalanish emas, olov qizdirgan. Bu ikkinchi usul, issiqlik uzatish: energiya issiq olovdan sovuq temirga o‘tgan. Bolg‘a ham ish bajarib temirni isitadi, ammo darsdagi bitta zarba atigi 98 J beradi.;31;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v072774e3|uz;uz;83;Haqiqiy suratlarda;Kesilgan, kichraytirilgan.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5c6aa23e|uz;uz;84;O‘zingizni tekshiring;11. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5dca71fa|uz;uz;85;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0d49e303|uz;uz;86;O‘zingizni tekshiring;1. Ichki energiya nima?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc7bdd8b5|uz;uz;87;O‘zingizni tekshiring;A) Jismning balandlikdagi energiyasi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v62d631e4|uz;uz;88;O‘zingizni tekshiring;B) Jismga berilgan issiqlik;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v508838a2|uz;uz;89;O‘zingizni tekshiring;D) Jismning harorati;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd41bb335|uz;uz;90;O‘zingizni tekshiring;E) Hamma zarralarning kinetik va potensial energiyalari yig‘indisi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v57bde53c|uz;uz;91;O‘zingizni tekshiring;To‘g‘ri javob: E. U zarralarning harakati va o‘zaro ta’siriga bog‘liq.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vde20ec66|uz;uz;92;O‘zingizni tekshiring;2. Ichki energiya nimaga bog‘liq emas?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v94532d01|uz;uz;93;O‘zingizni tekshiring;A) Haroratga;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v60ad48cc|uz;uz;94;O‘zingizni tekshiring;B) Jismning balandda turishiga;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v8140afb1|uz;uz;95;O‘zingizni tekshiring;D) Massaga;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve732d15b|uz;uz;96;O‘zingizni tekshiring;E) Moddaning holatiga;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v888e5687|uz;uz;97;O‘zingizni tekshiring;To‘g‘ri javob: B. Balandlik mexanik energiyaga tegishli.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0b9088ba|uz;uz;98;O‘zingizni tekshiring;3. Kaftlar ishqalanganda isiydi. Bu qaysi usul?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd0d59d7d|uz;uz;99;O‘zingizni tekshiring;A) Ish bajarish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vebf03d7f|uz;uz;100;O‘zingizni tekshiring;B) Issiqlik uzatish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve60f1496|uz;uz;101;O‘zingizni tekshiring;D) Nurlanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vaaa31540|uz;uz;102;O‘zingizni tekshiring;E) Bug‘lanish;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9ac2c573|uz;uz;103;O‘zingizni tekshiring;To‘g‘ri javob: A. Ishqalanish kuchi ish bajaradi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7c7ea203|uz;uz;104;O‘zingizni tekshiring;4. Jismga 300 J issiqlik berildi va ustida 100 J ish bajarildi. ΔU qancha?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v81e96b34|uz;uz;105;O‘zingizni tekshiring;A) 400 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc2f13fe1|uz;uz;106;O‘zingizni tekshiring;B) 200 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6a562867|uz;uz;107;O‘zingizni tekshiring;D) 300 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf93c72e1|uz;uz;108;O‘zingizni tekshiring;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v4653c9a7|uz;uz;109;O‘zingizni tekshiring;To‘g‘ri javob: A. ΔU = Q + A = 400 J.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7df46d4e|uz;uz;110;O‘zingizni tekshiring;5. Jism 250 J issiqlik berdi, ish bajarilmadi. ΔU = …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v54e4e3a2|uz;uz;111;O‘zingizni tekshiring;A) 250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve87c511b|uz;uz;112;O‘zingizni tekshiring;B) −250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v25cd74c5|uz;uz;113;O‘zingizni tekshiring;D) 0;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf7ee0063|uz;uz;114;O‘zingizni tekshiring;E) −25 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfed8271e|uz;uz;115;O‘zingizni tekshiring;To‘g‘ri javob: B. Energiya jismdan chiqdi, ishora manfiy.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf7fc8631|uz;uz;116;O‘zingizni tekshiring;6. 0 °C li 1 kg suv va 0 °C li 1 kg muz. Qaysi birining ichki energiyasi katta?;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v47e6d9cb|uz;uz;117;O‘zingizni tekshiring;A) Muzniki;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va55dcd17|uz;uz;118;O‘zingizni tekshiring;B) Suvniki;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9894f97a|uz;uz;119;O‘zingizni tekshiring;D) Teng;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0d354ad0|uz;uz;120;O‘zingizni tekshiring;E) Ikkalasida nol;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vdac1697c|uz;uz;121;O‘zingizni tekshiring;To‘g‘ri javob: B. Muzni eritish uchun energiya beriladi, u suvda qoladi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd6efe73d|uz;uz;122;O‘zingizni tekshiring;7. Avtomobil tezligi 3 marta ortsa, tormozda ajraladigan energiya …;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v894111b4|uz;uz;123;O‘zingizni tekshiring;A) 3 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v85b2ae83|uz;uz;124;O‘zingizni tekshiring;B) 6 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbbcb210b|uz;uz;125;O‘zingizni tekshiring;D) 9 marta ortadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfe9609be|uz;uz;126;O‘zingizni tekshiring;E) o‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6b0238c0|uz;uz;127;O‘zingizni tekshiring;To‘g‘ri javob: D. Energiya v² ga proporsional.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2df1b9d7|uz;uz;128;O‘zingizni tekshiring;8. Issiqlik nima?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v960a7c53|uz;uz;129;O‘zingizni tekshiring;A) Jism ichidagi hamma energiya;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ved2f31f5|uz;uz;130;O‘zingizni tekshiring;B) Haroratning boshqa nomi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcebd3b27|uz;uz;131;O‘zingizni tekshiring;D) Issiqroq jismdan sovuqrog‘iga o‘tayotgan energiya;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7ee7b7bb|uz;uz;132;O‘zingizni tekshiring;E) Zarralar soni;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd39ba307|uz;uz;133;O‘zingizni tekshiring;To‘g‘ri javob: D. Jism ichidagisi ichki energiya deyiladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf0a7038b|uz;uz;134;O‘zingizni tekshiring;9. Gaz kengayib, o‘zi ish bajardi, issiqlik berilmadi. Ichki energiyasi …;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vb4f90154|uz;uz;135;O‘zingizni tekshiring;A) ortdi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v61aac7dd|uz;uz;136;O‘zingizni tekshiring;B) o‘zgarmadi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcf600bff|uz;uz;137;O‘zingizni tekshiring;D) nolga teng bo‘ldi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcb03eef0|uz;uz;138;O‘zingizni tekshiring;E) kamaydi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5aafe9ca|uz;uz;139;O‘zingizni tekshiring;To‘g‘ri javob: E. Ish gazning ichki energiyasi hisobiga bajarildi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc7f156a2|uz;uz;140;O‘zingizni tekshiring;10. Issiqlik kamerasi qorong‘ida odamni nega ko‘rsatadi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7dea1c0e|uz;uz;141;O‘zingizni tekshiring;A) Odamni chiroq bilan yoritadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0c063568|uz;uz;142;O‘zingizni tekshiring;B) Odamning ovozini eshitadi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9171de8f|uz;uz;143;O‘zingizni tekshiring;D) Devor ortini ko‘radi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vb9aa0fc6|uz;uz;144;O‘zingizni tekshiring;E) Tanadan chiqayotgan ko‘rinmas nurni sezadi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf1b1ee2f|uz;uz;145;O‘zingizni tekshiring;To‘g‘ri javob: E. Nur datchikni bir oz isitadi va signal paydo bo‘ladi.;9;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v714a2408|uz;uz;146;Endi masalalar;12. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf26a7f2b|uz;uz;147;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va1c4e89e|uz;uz;148;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v354dc9af|uz;uz;149;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6802cb46|uz;uz;150;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbc142b42|uz;uz;151;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc20c0b33|uz;uz;152;Loyiha: silkitib isitish;13. Loyiha: silkitib isitish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd9c4109a|uz;uz;153;Loyiha: silkitib isitish;Vazifa. Qum yoki quruq guruchni silkitib, ish bajarish uni isitishini ko‘rsating.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve809795f|uz;uz;154;Loyiha: silkitib isitish;Material: qopqoqli termos yoki qalin karton quvur, 200 g quruq qum, termometr;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v79d7e57b|uz;uz;155;Loyiha: silkitib isitish;Cheklov: olov va issiq suv ishlatilmaydi, idish mahkam yopiladi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve212d704|uz;uz;156;Loyiha: silkitib isitish;Mahsulot: silkitishlar soni va harorat jadvali hamda grafigi;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v3cc5fa29|uz;uz;157;Loyiha: silkitib isitish;Sinash: 0, 200, 400 va 600 silkitishdan keyin haroratni uch marta o‘lchang;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v07a483d6|uz;uz;158;Loyiha: silkitib isitish;Takomillashtirish: quvurni paxta bilan o‘rang va issiqlik yo‘qolishi kamayganini tekshiring;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v00072456|uz;uz;159;Bilimlar xaritasi;14. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2cc2accc|uz;uz;160;Bilimlar xaritasi;Qiziqish. Qorong‘ida ko‘radigan plyonka;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vab2b678e|uz;uz;161;Bilimlar xaritasi;Qurilma. Issiqlik kamerasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v34c58959|uz;uz;162;Bilimlar xaritasi;Hodisa. Ish bajarilganda isish;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf6cab81d|uz;uz;163;Bilimlar xaritasi;Mavzu. Ichki energiya, ΔU = Q + A;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vaac75bc2|uz;uz;164;Bilimlar xaritasi;Tajriba. Ishqalanish barabani;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va4f74d04|uz;uz;165;Bilimlar xaritasi;Kasb. Energetik, tormoz muhandisi, qutqaruvchi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfbd86031|uz;uz;166;Yakun;15. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd973e6df|uz;uz;167;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9a626806|uz;uz;168;Yakun;1.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd8d72f25|uz;uz;169;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va47a0627|uz;uz;170;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v748d9131|uz;uz;171;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v182c8573|uz;uz;172;Manbalar;16. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v79c45022|uz;uz;173;Manbalar;MIT News: New electronic “skin” could enable lightweight night-vision glasses, 2025-yil 23-aprel.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve9cb6be9|uz;uz;174;Manbalar;PASCO TD-8551A, Mechanical Equivalent of Heat yo‘riqnomasi.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve7db9f73|uz;uz;175;Manbalar;OpenStax, University Physics 2, 3.2-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbbc33034|uz;uz;176;Manbalar;OpenStax, University Physics 2, 1.4-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6ed26de4|uz;uz;177;Manbalar;Science Museum Group: Joul ishlatgan parrak.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd39a143c|uz;uz;178;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v07011942|ru;ru;1;;1.3. Внутренняя энергия;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v74a37ec6|ru;ru;2;;Что чувствует плёнка, которая видит человека в темноте, и почему ладони греются, если их потереть?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|vca808e9d|ru;ru;3;«Электронная кожа», чувствующая тепло;1. «Электронная кожа», чувствующая тепло;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -186,7 +190,7 @@
 1-3|v40ac8d14|ru;ru;11;«Электронная кожа», чувствующая тепло;научитесь различать два способа изменения внутренней энергии на примерах из жизни.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v112c874f|ru;ru;12;«Электронная кожа», чувствующая тепло;Что вы уже знаете;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|vd4a6f015|ru;ru;13;«Электронная кожа», чувствующая тепло;1. От чего зависит кинетическая энергия летящего мяча?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vac5db27e|ru;ru;14;«Электронная кожа», чувствующая тепло;От массы и скорости. С частицами так же: у каждой есть маленькая масса и скорость. Если вы написали «только от скорости», сравните грузовик и велосипед, которые едут с одинаковой скоростью.;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vac5db27e|ru;ru;14;«Электронная кожа», чувствующая тепло;От массы и скорости. С частицами так же: у каждой есть маленькая масса и своя скорость. Если вы написали «только от скорости», сравните грузовик и велосипед, которые едут с одинаковой скоростью.;17;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|ve3ce0b58|ru;ru;15;«Электронная кожа», чувствующая тепло;2. Вы поставили горячий чай в шкаф. Остаётся ли в чае «теплота»?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v2c1a1c3b|ru;ru;16;«Электронная кожа», чувствующая тепло;В чае есть внутренняя энергия. Теплотой мы называем энергию, которая переходит от одного тела к другому. Эта разница понадобится на уроке.;12;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|vcedec3ab|ru;ru;17;«Электронная кожа», чувствующая тепло;Название. Теплочувствительная плёнка 10 нм из материала PMN-PT;5;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -225,7 +229,7 @@
 1-3|v43f45b85|ru;ru;50;Куда делась работа?;Число частиц условное: в ведре их должно быть в 50 раз больше.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|vb50bff40|ru;ru;51;Расчёт энергии;7. Расчёт энергии;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v5158d377|ru;ru;52;Расчёт энергии;Энергия не берётся из ничего. Внутренняя энергия тела растёт за счёт переданной ему теплоты и совершённой над ним работы:;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9c811b10|ru;ru;53;Расчёт энергии;"дельта U равно Q плюс A. ΔU изменение внутренней энергии, Дж; Q теплота, переданная телу, Дж; A работа, совершённая над телом, Дж. Если тело отдаёт теплоту, Q отрицательно.";15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9c811b10|ru;ru;53;Расчёт энергии;"дельта U равно Q плюс A. ΔU — изменение внутренней энергии, Дж; Q — теплота, переданная телу, Дж; A — работа, совершённая над телом, Дж. Если тело отдаёт теплоту, Q отрицательно.";16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v85ad89c2|ru;ru;54;Расчёт энергии;Работа A равно F умножить на s . У барабана сила троса F равно m g , путь за один оборот пи d , поэтому A равно m g пи d N . Для тела, упавшего с высоты, A равно m g h .;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v933608f8|ru;ru;55;Расчёт энергии;Когда работает? Всегда, если учесть всю энергию. На практике часть работы нагревает трос, подшипник и воздух, поэтому одно тело нагревается меньше, чем в расчёте.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v437e98f1|ru;ru;56;Расчёт энергии;Образец решения;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -235,7 +239,7 @@
 1-3|v8564b4c0|ru;ru;60;Расчёт энергии;Проверка: Чтобы нагреть 1 кг воды на 1 °C, нужно около 4200 Дж. 98 Дж — очень мало, поэтому от одного удара металл заметно не нагреется, а кузнец бьёт сотни раз.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v8ea3b4af|ru;ru;61;Верны ли эти утверждения?;8. Верны ли эти утверждения?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v6b76c580|ru;ru;62;Верны ли эти утверждения?;1. «В горячем теле много теплоты, а в холодном есть холод».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vda88dd09|ru;ru;63;Верны ли эти утверждения?;В теле есть внутренняя энергия. Теплота — это передаваемая энергия, а энергии «холод» нет: холодная рука не получает холод, она отдаёт теплоту. Проверьте ещё раз: открыли дверь и говорим «зашёл холод». Куда пошла энергия?;20;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vda88dd09|ru;ru;63;Верны ли эти утверждения?;В теле есть внутренняя энергия. Теплота — это передаваемая энергия, а энергии «холод» нет: рука, коснувшаяся холодного предмета, не получает холод, она отдаёт теплоту. Проверьте ещё раз: открыли дверь и говорим «зашёл холод». Куда пошла энергия?;22;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|va89ea30f|ru;ru;64;Верны ли эти утверждения?;2. «У более горячего тела внутренняя энергия всегда больше».;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v7c3714a9|ru;ru;65;Верны ли эти утверждения?;Важна и масса. У воды в ведре при 20 °C внутренняя энергия больше, чем у воды в пиале при 80 °C. Проверьте ещё раз: сравните море и кипящий чайник.;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v1c5f818e|ru;ru;66;Верны ли эти утверждения?;3. «При трении энергия исчезает».;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -251,102 +255,106 @@
 1-3|v5b970b11|ru;ru;76;Вокруг нас и в технике;История. Древние люди добывали огонь трением дерева о дерево. Какой это способ?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v003e7b29|ru;ru;77;Вокруг нас и в технике;Вопрос об ответственности. Тепловизор не видит сквозь стену, но позволяет наблюдать за человеком в темноте. Где его можно применять, а где следует запретить?;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v9b7f7e45|ru;ru;78;На настоящих фотографиях;10. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v91a02326|ru;ru;79;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5c6aa23e|ru;ru;80;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5dca71fa|ru;ru;81;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0d49e303|ru;ru;82;Проверьте себя;1. Что такое внутренняя энергия?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc7bdd8b5|ru;ru;83;Проверьте себя;A) Энергия тела на высоте;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v62d631e4|ru;ru;84;Проверьте себя;B) Переданная телу теплота;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v508838a2|ru;ru;85;Проверьте себя;D) Температура тела;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd41bb335|ru;ru;86;Проверьте себя;E) Сумма кинетической и потенциальной энергии всех частиц;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v57bde53c|ru;ru;87;Проверьте себя;Верный ответ: E. Она зависит от движения и взаимодействия частиц.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vde20ec66|ru;ru;88;Проверьте себя;2. От чего внутренняя энергия не зависит?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v94532d01|ru;ru;89;Проверьте себя;A) От температуры;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v60ad48cc|ru;ru;90;Проверьте себя;B) От высоты, на которой стоит тело;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v8140afb1|ru;ru;91;Проверьте себя;D) От массы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve732d15b|ru;ru;92;Проверьте себя;E) От состояния вещества;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v888e5687|ru;ru;93;Проверьте себя;Верный ответ: B. Высота относится к механической энергии.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0b9088ba|ru;ru;94;Проверьте себя;3. Ладони греются при трении. Какой это способ?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd0d59d7d|ru;ru;95;Проверьте себя;A) Совершение работы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vebf03d7f|ru;ru;96;Проверьте себя;B) Теплопередача;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve60f1496|ru;ru;97;Проверьте себя;D) Излучение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vaaa31540|ru;ru;98;Проверьте себя;E) Испарение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9ac2c573|ru;ru;99;Проверьте себя;Верный ответ: A. Работу совершает сила трения.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7c7ea203|ru;ru;100;Проверьте себя;4. Телу передали 300 Дж теплоты и совершили над ним работу 100 Дж. Чему равно ΔU?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v81e96b34|ru;ru;101;Проверьте себя;A) 400 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc2f13fe1|ru;ru;102;Проверьте себя;B) 200 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6a562867|ru;ru;103;Проверьте себя;D) 300 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf93c72e1|ru;ru;104;Проверьте себя;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v4653c9a7|ru;ru;105;Проверьте себя;Верный ответ: A. ΔU = Q + A = 400 J.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7df46d4e|ru;ru;106;Проверьте себя;5. Тело отдало 250 Дж теплоты, работы не было. ΔU = …;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v54e4e3a2|ru;ru;107;Проверьте себя;A) 250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve87c511b|ru;ru;108;Проверьте себя;B) −250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v25cd74c5|ru;ru;109;Проверьте себя;D) 0;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf7ee0063|ru;ru;110;Проверьте себя;E) −25 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfed8271e|ru;ru;111;Проверьте себя;Верный ответ: B. Энергия вышла из тела, знак минус.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf7fc8631|ru;ru;112;Проверьте себя;6. 1 кг воды при 0 °C и 1 кг льда при 0 °C. Чья внутренняя энергия больше?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v47e6d9cb|ru;ru;113;Проверьте себя;A) Льда;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va55dcd17|ru;ru;114;Проверьте себя;B) Воды;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9894f97a|ru;ru;115;Проверьте себя;D) Равны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0d354ad0|ru;ru;116;Проверьте себя;E) У обоих нуль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vdac1697c|ru;ru;117;Проверьте себя;Верный ответ: B. Чтобы расплавить лёд, нужна энергия, она остаётся в воде.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd6efe73d|ru;ru;118;Проверьте себя;7. Если скорость автомобиля вырастет в 3 раза, энергия в тормозах …;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v894111b4|ru;ru;119;Проверьте себя;A) вырастет в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v85b2ae83|ru;ru;120;Проверьте себя;B) вырастет в 6 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbbcb210b|ru;ru;121;Проверьте себя;D) вырастет в 9 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfe9609be|ru;ru;122;Проверьте себя;E) не меняется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6b0238c0|ru;ru;123;Проверьте себя;Верный ответ: D. Энергия пропорциональна v².;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v2df1b9d7|ru;ru;124;Проверьте себя;8. Что такое теплота?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v960a7c53|ru;ru;125;Проверьте себя;A) Вся энергия внутри тела;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ved2f31f5|ru;ru;126;Проверьте себя;B) Другое название температуры;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcebd3b27|ru;ru;127;Проверьте себя;D) Энергия, переходящая от более нагретого тела к менее нагретому;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7ee7b7bb|ru;ru;128;Проверьте себя;E) Число частиц;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd39ba307|ru;ru;129;Проверьте себя;Верный ответ: D. То, что внутри тела, называют внутренней энергией.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf0a7038b|ru;ru;130;Проверьте себя;9. Газ расширился и сам совершил работу, теплоту ему не передавали. Его внутренняя энергия …;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vb4f90154|ru;ru;131;Проверьте себя;A) выросла;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v61aac7dd|ru;ru;132;Проверьте себя;B) не изменилась;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcf600bff|ru;ru;133;Проверьте себя;D) стала равна нулю;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcb03eef0|ru;ru;134;Проверьте себя;E) уменьшилась;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5aafe9ca|ru;ru;135;Проверьте себя;Верный ответ: E. Работа совершена за счёт внутренней энергии газа.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc7f156a2|ru;ru;136;Проверьте себя;10. Почему тепловизор показывает человека в темноте?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7dea1c0e|ru;ru;137;Проверьте себя;A) Он освещает человека;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0c063568|ru;ru;138;Проверьте себя;B) Он слышит голос человека;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9171de8f|ru;ru;139;Проверьте себя;D) Он видит сквозь стены;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vb9aa0fc6|ru;ru;140;Проверьте себя;E) Он чувствует невидимое излучение тела;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf1b1ee2f|ru;ru;141;Проверьте себя;Верный ответ: E. Излучение чуть нагревает датчик, и появляется сигнал.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v714a2408|ru;ru;142;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf26a7f2b|ru;ru;143;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va1c4e89e|ru;ru;144;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v354dc9af|ru;ru;145;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6802cb46|ru;ru;146;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbc142b42|ru;ru;147;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc20c0b33|ru;ru;148;Проект: нагревание встряхиванием;13. Проект: нагревание встряхиванием;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd9c4109a|ru;ru;149;Проект: нагревание встряхиванием;Задача. Покажите, что песок или сухой рис нагревается от работы, если его встряхивать.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve809795f|ru;ru;150;Проект: нагревание встряхиванием;Материалы: термос с крышкой или толстая картонная трубка, 200 г сухого песка, термометр;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v79d7e57b|ru;ru;151;Проект: нагревание встряхиванием;Ограничения: без огня и горячей воды, сосуд плотно закрыт;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve212d704|ru;ru;152;Проект: нагревание встряхиванием;Результат: таблица и график числа встряхиваний и температуры;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v3cc5fa29|ru;ru;153;Проект: нагревание встряхиванием;Испытание: измерьте температуру по три раза после 0, 200, 400 и 600 встряхиваний;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v07a483d6|ru;ru;154;Проект: нагревание встряхиванием;Улучшение: оберните трубку ватой и проверьте, уменьшились ли потери тепла;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v00072456|ru;ru;155;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v2cc2accc|ru;ru;156;Карта знаний;Интерес. Плёнка, которая видит в темноте;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vab2b678e|ru;ru;157;Карта знаний;Устройство. Тепловизор;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v34c58959|ru;ru;158;Карта знаний;Явление. Нагрев при совершении работы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf6cab81d|ru;ru;159;Карта знаний;Тема. Внутренняя энергия, ΔU = Q + A;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vaac75bc2|ru;ru;160;Карта знаний;Опыт. Барабан с трением;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va4f74d04|ru;ru;161;Карта знаний;Профессия. Энергетик, инженер по тормозам, спасатель;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfbd86031|ru;ru;162;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9a626806|ru;ru;164;Итог;Упражнение 1.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v182c8573|ru;ru;168;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v79c45022|ru;ru;169;Источники;MIT News: New electronic “skin” could enable lightweight night-vision glasses, 23 апреля 2025 года.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve9cb6be9|ru;ru;170;Источники;Инструкция PASCO TD-8551A, Mechanical Equivalent of Heat.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve7db9f73|ru;ru;171;Источники;OpenStax, University Physics 2, раздел 3.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbbc33034|ru;ru;172;Источники;OpenStax, University Physics 2, раздел 1.4.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6ed26de4|ru;ru;173;Источники;Science Museum Group: мешалка Джоуля.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd39a143c|ru;ru;174;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc3ba5dd9|ru;ru;79;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v29f8a9ce|ru;ru;80;На настоящих фотографиях;Тормозной диск раскалён докрасна: он горячее 500 °C. При торможении энергия движения за счёт трения переходит во внутреннюю энергию диска. Например, если автомобиль массой 1500 кг останавливается со скорости 90 км/ч, выделяется около 470 кДж энергии: этого хватит, чтобы нагреть 1,4 л воды от 20 до 100 °C.;27;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcabaa8c8|ru;ru;81;На настоящих фотографиях;Кадрировано.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2442707d|ru;ru;82;На настоящих фотографиях;Железо тоже раскалено докрасна, но его нагрело не трение, а огонь. Это второй способ, теплопередача: энергия перешла от горячего огня к холодному железу. Молоток тоже совершает работу и нагревает железо, но один удар из примера в уроке даёт всего 98 Дж.;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v072774e3|ru;ru;83;На настоящих фотографиях;Кадрировано, уменьшено.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5c6aa23e|ru;ru;84;Проверьте себя;11. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5dca71fa|ru;ru;85;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0d49e303|ru;ru;86;Проверьте себя;1. Что такое внутренняя энергия?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc7bdd8b5|ru;ru;87;Проверьте себя;A) Энергия тела на высоте;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v62d631e4|ru;ru;88;Проверьте себя;B) Переданная телу теплота;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v508838a2|ru;ru;89;Проверьте себя;D) Температура тела;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd41bb335|ru;ru;90;Проверьте себя;E) Сумма кинетической и потенциальной энергии всех частиц;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v57bde53c|ru;ru;91;Проверьте себя;Верный ответ: E. Она зависит от движения и взаимодействия частиц.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vde20ec66|ru;ru;92;Проверьте себя;2. От чего внутренняя энергия не зависит?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v94532d01|ru;ru;93;Проверьте себя;A) От температуры;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v60ad48cc|ru;ru;94;Проверьте себя;B) От высоты, на которой стоит тело;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v8140afb1|ru;ru;95;Проверьте себя;D) От массы;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve732d15b|ru;ru;96;Проверьте себя;E) От состояния вещества;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v888e5687|ru;ru;97;Проверьте себя;Верный ответ: B. Высота относится к механической энергии.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0b9088ba|ru;ru;98;Проверьте себя;3. Ладони греются при трении. Какой это способ?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd0d59d7d|ru;ru;99;Проверьте себя;A) Совершение работы;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vebf03d7f|ru;ru;100;Проверьте себя;B) Теплопередача;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve60f1496|ru;ru;101;Проверьте себя;D) Излучение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vaaa31540|ru;ru;102;Проверьте себя;E) Испарение;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9ac2c573|ru;ru;103;Проверьте себя;Верный ответ: A. Работу совершает сила трения.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7c7ea203|ru;ru;104;Проверьте себя;4. Телу передали 300 Дж теплоты и совершили над ним работу 100 Дж. Чему равно ΔU?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v81e96b34|ru;ru;105;Проверьте себя;A) 400 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc2f13fe1|ru;ru;106;Проверьте себя;B) 200 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6a562867|ru;ru;107;Проверьте себя;D) 300 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf93c72e1|ru;ru;108;Проверьте себя;E) 100 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v4653c9a7|ru;ru;109;Проверьте себя;Верный ответ: A. ΔU = Q + A = 400 Дж.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7df46d4e|ru;ru;110;Проверьте себя;5. Тело отдало 250 Дж теплоты, работы не было. ΔU = …;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v54e4e3a2|ru;ru;111;Проверьте себя;A) 250 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve87c511b|ru;ru;112;Проверьте себя;B) −250 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v25cd74c5|ru;ru;113;Проверьте себя;D) 0;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf7ee0063|ru;ru;114;Проверьте себя;E) −25 Дж;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfed8271e|ru;ru;115;Проверьте себя;Верный ответ: B. Энергия вышла из тела, знак минус.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf7fc8631|ru;ru;116;Проверьте себя;6. 1 кг воды при 0 °C и 1 кг льда при 0 °C. Чья внутренняя энергия больше?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v47e6d9cb|ru;ru;117;Проверьте себя;A) Льда;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va55dcd17|ru;ru;118;Проверьте себя;B) Воды;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9894f97a|ru;ru;119;Проверьте себя;D) Равны;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0d354ad0|ru;ru;120;Проверьте себя;E) У обоих нуль;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vdac1697c|ru;ru;121;Проверьте себя;Верный ответ: B. Чтобы расплавить лёд, нужна энергия, она остаётся в воде.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd6efe73d|ru;ru;122;Проверьте себя;7. Если скорость автомобиля вырастет в 3 раза, энергия в тормозах …;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v894111b4|ru;ru;123;Проверьте себя;A) вырастет в 3 раза;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v85b2ae83|ru;ru;124;Проверьте себя;B) вырастет в 6 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbbcb210b|ru;ru;125;Проверьте себя;D) вырастет в 9 раз;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfe9609be|ru;ru;126;Проверьте себя;E) не меняется;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6b0238c0|ru;ru;127;Проверьте себя;Верный ответ: D. Энергия пропорциональна v².;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2df1b9d7|ru;ru;128;Проверьте себя;8. Что такое теплота?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v960a7c53|ru;ru;129;Проверьте себя;A) Вся энергия внутри тела;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ved2f31f5|ru;ru;130;Проверьте себя;B) Другое название температуры;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcebd3b27|ru;ru;131;Проверьте себя;D) Энергия, переходящая от более нагретого тела к менее нагретому;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7ee7b7bb|ru;ru;132;Проверьте себя;E) Число частиц;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd39ba307|ru;ru;133;Проверьте себя;Верный ответ: D. То, что внутри тела, называют внутренней энергией.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf0a7038b|ru;ru;134;Проверьте себя;9. Газ расширился и сам совершил работу, теплоту ему не передавали. Его внутренняя энергия …;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vb4f90154|ru;ru;135;Проверьте себя;A) выросла;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v61aac7dd|ru;ru;136;Проверьте себя;B) не изменилась;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcf600bff|ru;ru;137;Проверьте себя;D) стала равна нулю;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcb03eef0|ru;ru;138;Проверьте себя;E) уменьшилась;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5aafe9ca|ru;ru;139;Проверьте себя;Верный ответ: E. Работа совершена за счёт внутренней энергии газа.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc7f156a2|ru;ru;140;Проверьте себя;10. Почему тепловизор показывает человека в темноте?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7dea1c0e|ru;ru;141;Проверьте себя;A) Он освещает человека;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0c063568|ru;ru;142;Проверьте себя;B) Он слышит голос человека;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9171de8f|ru;ru;143;Проверьте себя;D) Он видит сквозь стены;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vb9aa0fc6|ru;ru;144;Проверьте себя;E) Он чувствует невидимое излучение тела;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf1b1ee2f|ru;ru;145;Проверьте себя;Верный ответ: E. Излучение чуть нагревает датчик, и появляется сигнал.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v714a2408|ru;ru;146;Теперь задачи;12. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf26a7f2b|ru;ru;147;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va1c4e89e|ru;ru;148;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v354dc9af|ru;ru;149;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6802cb46|ru;ru;150;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbc142b42|ru;ru;151;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc20c0b33|ru;ru;152;Проект: нагревание встряхиванием;13. Проект: нагревание встряхиванием;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd9c4109a|ru;ru;153;Проект: нагревание встряхиванием;Задача. Покажите, что песок или сухой рис нагревается от работы, если его встряхивать.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve809795f|ru;ru;154;Проект: нагревание встряхиванием;Материалы: термос с крышкой или толстая картонная трубка, 200 г сухого песка, термометр;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v79d7e57b|ru;ru;155;Проект: нагревание встряхиванием;Ограничения: без огня и горячей воды, сосуд плотно закрыт;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve212d704|ru;ru;156;Проект: нагревание встряхиванием;Результат: таблица и график числа встряхиваний и температуры;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v3cc5fa29|ru;ru;157;Проект: нагревание встряхиванием;Испытание: измерьте температуру по три раза после 0, 200, 400 и 600 встряхиваний;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v07a483d6|ru;ru;158;Проект: нагревание встряхиванием;Улучшение: оберните трубку ватой и проверьте, уменьшились ли потери тепла;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v00072456|ru;ru;159;Карта знаний;14. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2cc2accc|ru;ru;160;Карта знаний;Интерес. Плёнка, которая видит в темноте;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vab2b678e|ru;ru;161;Карта знаний;Устройство. Тепловизор;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v34c58959|ru;ru;162;Карта знаний;Явление. Нагрев при совершении работы;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf6cab81d|ru;ru;163;Карта знаний;Тема. Внутренняя энергия, ΔU = Q + A;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vaac75bc2|ru;ru;164;Карта знаний;Опыт. Барабан с трением;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va4f74d04|ru;ru;165;Карта знаний;Профессия. Энергетик, инженер по тормозам, спасатель;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfbd86031|ru;ru;166;Итог;15. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd973e6df|ru;ru;167;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9a626806|ru;ru;168;Итог;Упражнение 1.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd8d72f25|ru;ru;169;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va47a0627|ru;ru;170;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v748d9131|ru;ru;171;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v182c8573|ru;ru;172;Источники;16. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v79c45022|ru;ru;173;Источники;MIT News: New electronic “skin” could enable lightweight night-vision glasses, 23 апреля 2025 года.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve9cb6be9|ru;ru;174;Источники;Инструкция PASCO TD-8551A, Mechanical Equivalent of Heat.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve7db9f73|ru;ru;175;Источники;OpenStax, University Physics 2, раздел 3.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbbc33034|ru;ru;176;Источники;OpenStax, University Physics 2, раздел 1.4.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6ed26de4|ru;ru;177;Источники;Science Museum Group: мешалка Джоуля.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd39a143c|ru;ru;178;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v07011942|en;en;1;;1.3. Internal energy;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v74a37ec6|en;en;2;;What does a film that sees people in the dark sense, and why do your palms get warm when you rub them?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|vca808e9d|en;en;3;An “electronic skin” that senses heat;1. An “electronic skin” that senses heat;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -409,7 +417,7 @@
 1-3|v8564b4c0|en;en;60;Energy accounting;Check: Warming 1 kg of water by 1 °C takes about 4200 J. 98 J is very little, so a single blow does not warm the metal noticeably, but a blacksmith strikes hundreds of times.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v8ea3b4af|en;en;61;Are these ideas right?;8. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v6b76c580|en;en;62;Are these ideas right?;1. “A hot body contains a lot of heat, and a cold body contains cold”.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vda88dd09|en;en;63;Are these ideas right?;A body has internal energy. Heat is energy being transferred, and there is no energy called cold: a cold hand does not receive cold, it gives off heat. Check again: when a door opens we say “the cold came in”. Which way did the energy go?;21;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vda88dd09|en;en;63;Are these ideas right?;A body has internal energy. Heat is energy being transferred, and there is no energy called cold: a hand that touches something cold does not receive cold, it gives off heat. Check again: when a door opens we say “the cold came in”. Which way did the energy go?;23;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|va89ea30f|en;en;64;Are these ideas right?;2. “A hotter body always has more internal energy”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v7c3714a9|en;en;65;Are these ideas right?;Mass matters too. Water in a bucket at 20 °C has more internal energy than water in a cup at 80 °C. Check again: compare the sea with a boiling kettle.;13;yopiq blok;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v1c5f818e|en;en;66;Are these ideas right?;3. “Energy disappears in friction”.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -425,99 +433,103 @@
 1-3|v5b970b11|en;en;76;Around us and in technology;History. Ancient people made fire by rubbing wood against wood. Which way is this?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v003e7b29|en;en;77;Around us and in technology;A question of responsibility. A thermal camera does not see through walls, but it lets you watch a person in the dark. Where may it be used and where should it be forbidden?;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 1-3|v9b7f7e45|en;en;78;In real photographs;10. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v91a02326|en;en;79;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5c6aa23e|en;en;80;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5dca71fa|en;en;81;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0d49e303|en;en;82;Check yourself;1. What is internal energy?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc7bdd8b5|en;en;83;Check yourself;A) The energy of a body because of its height;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v62d631e4|en;en;84;Check yourself;B) The heat given to a body;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v508838a2|en;en;85;Check yourself;D) The temperature of a body;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd41bb335|en;en;86;Check yourself;E) The sum of the kinetic and potential energies of all particles;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v57bde53c|en;en;87;Check yourself;Correct answer: E. It depends on the motion and interaction of particles.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vde20ec66|en;en;88;Check yourself;2. What does internal energy not depend on?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v94532d01|en;en;89;Check yourself;A) Temperature;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v60ad48cc|en;en;90;Check yourself;B) The height at which the body stands;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v8140afb1|en;en;91;Check yourself;D) Mass;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve732d15b|en;en;92;Check yourself;E) The state of the substance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v888e5687|en;en;93;Check yourself;Correct answer: B. Height belongs to mechanical energy.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0b9088ba|en;en;94;Check yourself;3. Palms warm up when rubbed. Which way is this?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd0d59d7d|en;en;95;Check yourself;A) Doing work;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vebf03d7f|en;en;96;Check yourself;B) Heat transfer;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve60f1496|en;en;97;Check yourself;D) Radiation;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vaaa31540|en;en;98;Check yourself;E) Evaporation;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9ac2c573|en;en;99;Check yourself;Correct answer: A. The friction force does work.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7c7ea203|en;en;100;Check yourself;4. A body received 300 J of heat and 100 J of work was done on it. What is ΔU?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v81e96b34|en;en;101;Check yourself;A) 400 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc2f13fe1|en;en;102;Check yourself;B) 200 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6a562867|en;en;103;Check yourself;D) 300 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf93c72e1|en;en;104;Check yourself;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v4653c9a7|en;en;105;Check yourself;Correct answer: A. ΔU = Q + A = 400 J.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7df46d4e|en;en;106;Check yourself;5. A body gave off 250 J of heat and no work was done. ΔU = …;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v54e4e3a2|en;en;107;Check yourself;A) 250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve87c511b|en;en;108;Check yourself;B) −250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v25cd74c5|en;en;109;Check yourself;D) 0;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf7ee0063|en;en;110;Check yourself;E) −25 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfed8271e|en;en;111;Check yourself;Correct answer: B. Energy left the body, so the sign is minus.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf7fc8631|en;en;112;Check yourself;6. 1 kg of water at 0 °C and 1 kg of ice at 0 °C. Which has more internal energy?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v47e6d9cb|en;en;113;Check yourself;A) The ice;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va55dcd17|en;en;114;Check yourself;B) The water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9894f97a|en;en;115;Check yourself;D) Equal;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0d354ad0|en;en;116;Check yourself;E) Zero in both;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vdac1697c|en;en;117;Check yourself;Correct answer: B. Melting ice takes energy, and that energy stays in the water.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd6efe73d|en;en;118;Check yourself;7. If a car's speed becomes 3 times larger, the energy released in the brakes …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v894111b4|en;en;119;Check yourself;A) becomes 3 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v85b2ae83|en;en;120;Check yourself;B) becomes 6 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbbcb210b|en;en;121;Check yourself;D) becomes 9 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfe9609be|en;en;122;Check yourself;E) does not change;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6b0238c0|en;en;123;Check yourself;Correct answer: D. The energy is proportional to v².;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v2df1b9d7|en;en;124;Check yourself;8. What is heat?;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v960a7c53|en;en;125;Check yourself;A) All the energy inside a body;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ved2f31f5|en;en;126;Check yourself;B) Another name for temperature;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcebd3b27|en;en;127;Check yourself;D) Energy passing from a hotter body to a colder one;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7ee7b7bb|en;en;128;Check yourself;E) The number of particles;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd39ba307|en;en;129;Check yourself;Correct answer: D. What is inside a body is called internal energy.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf0a7038b|en;en;130;Check yourself;9. A gas expanded and did work itself without receiving heat. Its internal energy …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vb4f90154|en;en;131;Check yourself;A) increased;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v61aac7dd|en;en;132;Check yourself;B) did not change;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcf600bff|en;en;133;Check yourself;D) became zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vcb03eef0|en;en;134;Check yourself;E) decreased;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v5aafe9ca|en;en;135;Check yourself;Correct answer: E. The work was done at the expense of the gas's internal energy.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc7f156a2|en;en;136;Check yourself;10. Why does a thermal camera show a person in the dark?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v7dea1c0e|en;en;137;Check yourself;A) It lights the person up;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v0c063568|en;en;138;Check yourself;B) It hears the person;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9171de8f|en;en;139;Check yourself;D) It sees through walls;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vb9aa0fc6|en;en;140;Check yourself;E) It senses the invisible radiation from the body;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf1b1ee2f|en;en;141;Check yourself;Correct answer: E. The radiation warms the sensor slightly and a signal appears.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v714a2408|en;en;142;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf26a7f2b|en;en;143;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va1c4e89e|en;en;144;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v354dc9af|en;en;145;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6802cb46|en;en;146;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbc142b42|en;en;147;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vc20c0b33|en;en;148;Project: heating by shaking;13. Project: heating by shaking;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd9c4109a|en;en;149;Project: heating by shaking;Task. Show that sand or dry rice warms up when you do work by shaking it.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve809795f|en;en;150;Project: heating by shaking;Materials: a flask with a lid or a thick cardboard tube, 200 g of dry sand, a thermometer;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v79d7e57b|en;en;151;Project: heating by shaking;"Limits: no flame or hot water; the container is tightly closed";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve212d704|en;en;152;Project: heating by shaking;Product: a table and graph of the number of shakes and the temperature;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v3cc5fa29|en;en;153;Project: heating by shaking;Testing: measure the temperature three times after 0, 200, 400 and 600 shakes;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v07a483d6|en;en;154;Project: heating by shaking;Improvement: wrap the tube in cotton wool and check whether less heat is lost;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v00072456|en;en;155;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v2cc2accc|en;en;156;Knowledge map;Interest. A film that sees in the dark;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vab2b678e|en;en;157;Knowledge map;Device. Thermal camera;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v34c58959|en;en;158;Knowledge map;Phenomenon. Warming when work is done;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vf6cab81d|en;en;159;Knowledge map;Topic. Internal energy, ΔU = Q + A;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vaac75bc2|en;en;160;Knowledge map;Experiment. Friction drum;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va4f74d04|en;en;161;Knowledge map;Career. Power engineer, brake engineer, rescuer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vfbd86031|en;en;162;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v9a626806|en;en;164;Wrap-up;Exercise 1.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v182c8573|en;en;168;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v79c45022|en;en;169;Sources;MIT News: New electronic “skin” could enable lightweight night-vision glasses, 23 April 2025.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve9cb6be9|en;en;170;Sources;PASCO TD-8551A, Mechanical Equivalent of Heat manual.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|ve7db9f73|en;en;171;Sources;OpenStax, University Physics 2, section 3.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vbbc33034|en;en;172;Sources;OpenStax, University Physics 2, Section 1.4.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|v6ed26de4|en;en;173;Sources;Science Museum Group: paddle wheel used by Joule.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-1-3|vd39a143c|en;en;174;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc3ba5dd9|en;en;79;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v29f8a9ce|en;en;80;In real photographs;The brake disc is glowing red: it is hotter than 500 °C. As the car slows down, friction turns its energy of motion into internal energy of the disc. For example, a 1500 kg car stopping from 90 km/h releases about 470 kJ, enough to heat 1.4 l of water from 20 °C to 100 °C.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcabaa8c8|en;en;81;In real photographs;Cropped.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2442707d|en;en;82;In real photographs;The iron is glowing red too, but it was heated by fire, not by friction. This is the second way, heat transfer: energy passed from the hot fire to the cold iron. The hammer also does work and warms the iron, but one blow from the example in the lesson gives only 98 J.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v072774e3|en;en;83;In real photographs;Cropped and reduced.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5c6aa23e|en;en;84;Check yourself;11. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5dca71fa|en;en;85;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0d49e303|en;en;86;Check yourself;1. What is internal energy?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc7bdd8b5|en;en;87;Check yourself;A) The energy of a body because of its height;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v62d631e4|en;en;88;Check yourself;B) The heat given to a body;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v508838a2|en;en;89;Check yourself;D) The temperature of a body;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd41bb335|en;en;90;Check yourself;E) The sum of the kinetic and potential energies of all particles;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v57bde53c|en;en;91;Check yourself;Correct answer: E. It depends on the motion and interaction of particles.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vde20ec66|en;en;92;Check yourself;2. What does internal energy not depend on?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v94532d01|en;en;93;Check yourself;A) Temperature;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v60ad48cc|en;en;94;Check yourself;B) The height at which the body stands;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v8140afb1|en;en;95;Check yourself;D) Mass;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve732d15b|en;en;96;Check yourself;E) The state of the substance;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v888e5687|en;en;97;Check yourself;Correct answer: B. Height belongs to mechanical energy.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0b9088ba|en;en;98;Check yourself;3. Palms warm up when rubbed. Which way is this?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd0d59d7d|en;en;99;Check yourself;A) Doing work;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vebf03d7f|en;en;100;Check yourself;B) Heat transfer;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve60f1496|en;en;101;Check yourself;D) Radiation;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vaaa31540|en;en;102;Check yourself;E) Evaporation;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9ac2c573|en;en;103;Check yourself;Correct answer: A. The friction force does work.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7c7ea203|en;en;104;Check yourself;4. A body received 300 J of heat and 100 J of work was done on it. What is ΔU?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v81e96b34|en;en;105;Check yourself;A) 400 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc2f13fe1|en;en;106;Check yourself;B) 200 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6a562867|en;en;107;Check yourself;D) 300 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf93c72e1|en;en;108;Check yourself;E) 100 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v4653c9a7|en;en;109;Check yourself;Correct answer: A. ΔU = Q + A = 400 J.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7df46d4e|en;en;110;Check yourself;5. A body gave off 250 J of heat and no work was done. ΔU = …;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v54e4e3a2|en;en;111;Check yourself;A) 250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve87c511b|en;en;112;Check yourself;B) −250 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v25cd74c5|en;en;113;Check yourself;D) 0;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf7ee0063|en;en;114;Check yourself;E) −25 J;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfed8271e|en;en;115;Check yourself;Correct answer: B. Energy left the body, so the sign is minus.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf7fc8631|en;en;116;Check yourself;6. 1 kg of water at 0 °C and 1 kg of ice at 0 °C. Which has more internal energy?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v47e6d9cb|en;en;117;Check yourself;A) The ice;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va55dcd17|en;en;118;Check yourself;B) The water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9894f97a|en;en;119;Check yourself;D) Equal;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0d354ad0|en;en;120;Check yourself;E) Zero in both;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vdac1697c|en;en;121;Check yourself;Correct answer: B. Melting ice takes energy, and that energy stays in the water.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd6efe73d|en;en;122;Check yourself;7. If a car's speed becomes 3 times larger, the energy released in the brakes …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v894111b4|en;en;123;Check yourself;A) becomes 3 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v85b2ae83|en;en;124;Check yourself;B) becomes 6 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbbcb210b|en;en;125;Check yourself;D) becomes 9 times larger;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfe9609be|en;en;126;Check yourself;E) does not change;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6b0238c0|en;en;127;Check yourself;Correct answer: D. The energy is proportional to v².;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2df1b9d7|en;en;128;Check yourself;8. What is heat?;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v960a7c53|en;en;129;Check yourself;A) All the energy inside a body;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ved2f31f5|en;en;130;Check yourself;B) Another name for temperature;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcebd3b27|en;en;131;Check yourself;D) Energy passing from a hotter body to a colder one;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7ee7b7bb|en;en;132;Check yourself;E) The number of particles;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd39ba307|en;en;133;Check yourself;Correct answer: D. What is inside a body is called internal energy.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf0a7038b|en;en;134;Check yourself;9. A gas expanded and did work itself without receiving heat. Its internal energy …;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vb4f90154|en;en;135;Check yourself;A) increased;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v61aac7dd|en;en;136;Check yourself;B) did not change;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcf600bff|en;en;137;Check yourself;D) became zero;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vcb03eef0|en;en;138;Check yourself;E) decreased;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v5aafe9ca|en;en;139;Check yourself;Correct answer: E. The work was done at the expense of the gas's internal energy.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc7f156a2|en;en;140;Check yourself;10. Why does a thermal camera show a person in the dark?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v7dea1c0e|en;en;141;Check yourself;A) It lights the person up;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v0c063568|en;en;142;Check yourself;B) It hears the person;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9171de8f|en;en;143;Check yourself;D) It sees through walls;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vb9aa0fc6|en;en;144;Check yourself;E) It senses the invisible radiation from the body;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf1b1ee2f|en;en;145;Check yourself;Correct answer: E. The radiation warms the sensor slightly and a signal appears.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v714a2408|en;en;146;Now the problems;12. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf26a7f2b|en;en;147;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va1c4e89e|en;en;148;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v354dc9af|en;en;149;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6802cb46|en;en;150;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbc142b42|en;en;151;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vc20c0b33|en;en;152;Project: heating by shaking;13. Project: heating by shaking;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd9c4109a|en;en;153;Project: heating by shaking;Task. Show that sand or dry rice warms up when you do work by shaking it.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve809795f|en;en;154;Project: heating by shaking;Materials: a flask with a lid or a thick cardboard tube, 200 g of dry sand, a thermometer;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v79d7e57b|en;en;155;Project: heating by shaking;"Limits: no flame or hot water; the container is tightly closed";5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve212d704|en;en;156;Project: heating by shaking;Product: a table and graph of the number of shakes and the temperature;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v3cc5fa29|en;en;157;Project: heating by shaking;Testing: measure the temperature three times after 0, 200, 400 and 600 shakes;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v07a483d6|en;en;158;Project: heating by shaking;Improvement: wrap the tube in cotton wool and check whether less heat is lost;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v00072456|en;en;159;Knowledge map;14. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v2cc2accc|en;en;160;Knowledge map;Interest. A film that sees in the dark;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vab2b678e|en;en;161;Knowledge map;Device. Thermal camera;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v34c58959|en;en;162;Knowledge map;Phenomenon. Warming when work is done;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vf6cab81d|en;en;163;Knowledge map;Topic. Internal energy, ΔU = Q + A;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vaac75bc2|en;en;164;Knowledge map;Experiment. Friction drum;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va4f74d04|en;en;165;Knowledge map;Career. Power engineer, brake engineer, rescuer;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vfbd86031|en;en;166;Wrap-up;15. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd973e6df|en;en;167;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v9a626806|en;en;168;Wrap-up;Exercise 1.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd8d72f25|en;en;169;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|va47a0627|en;en;170;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v748d9131|en;en;171;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v182c8573|en;en;172;Sources;16. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v79c45022|en;en;173;Sources;MIT News: New electronic “skin” could enable lightweight night-vision glasses, 23 April 2025.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve9cb6be9|en;en;174;Sources;PASCO TD-8551A, Mechanical Equivalent of Heat manual.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|ve7db9f73|en;en;175;Sources;OpenStax, University Physics 2, section 3.2.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vbbc33034|en;en;176;Sources;OpenStax, University Physics 2, Section 1.4.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|v6ed26de4|en;en;177;Sources;Science Museum Group: paddle wheel used by Joule.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+1-3|vd39a143c|en;en;178;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q

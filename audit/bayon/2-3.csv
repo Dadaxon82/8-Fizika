@@ -40,7 +40,7 @@
 2-3|v22d444b8|uz;uz;39;Psixrometr;Gigrometr namlikni to‘g‘ridan to‘g‘ri ko‘rsatadi: soch gigrometrida soch uzayadi, elektron datchikda sig‘im o‘zgaradi.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v6e9fd87a|uz;uz;40;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;6. 3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|va14af2ed|uz;uz;41;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;To‘rt joyda o‘lchaysiz, bittasi noma’lum. φ ni quyidagi jadvaldan toping: qator quruq termometr, ustun esa farq Δt. Oraliq qiymatda qo‘shni katakchalar orasidan oling.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v4abfa901|uz;uz;42;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;Quruq, °C. Δt = 1. Δt = 2. Δt = 3. Δt = 4. Δt = 5. Δt = 6. Δt = 7. Δt = 8. Δt = 9. Δt = 10;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v4abfa901|uz;uz;42;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;Quruq, °C. Δt = 1. Δt = 2. Δt = 3. Δt = 4. Δt = 5. Δt = 6. Δt = 7. Δt = 8. Δt = 9. Δt = 10. Δt = 11. Δt = 12. Δt = 13. Δt = 14;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vf6d30c2f|uz;uz;43;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;Psixrometrik jadval, φ foizda. Shamollatiladigan psixrometr va 1013 hPa bosim uchun hisoblandi.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v9919a6e7|uz;uz;44;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;Avval tizim butun ishni ko‘rsatadi. Keyin siz mustaqil bajarasiz.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v41cf33ae|uz;uz;45;3D laboratoriya: havoning nisbiy namligini psixrometr bilan aniqlash;Boshqarish: sahnani barmoq yoki sichqoncha bilan buring, ikki barmoq bilan yaqinlashtiring. Klaviaturada strelkalar, + va −. Kamera tajriba qiymatlarini o‘zgartirmaydi.;21;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -77,103 +77,107 @@
 2-3|v6904a6f9|uz;uz;76;Atrofimizda va texnologiyada;Informatika. Datchik o‘lchovlaridan 5 minutlik o‘rtacha oladigan algoritm yozing.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vf8b25215|uz;uz;77;Atrofimizda va texnologiyada;Mas’uliyat savoli. Nafasni kuzatadigan niqob odamning uyqusi va holati haqida ma’lumot yig‘adi. Bu ma’lumotni kim ko‘rishi mumkin bo‘lsin?;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v10601353|uz;uz;78;Haqiqiy suratlarda;11. Haqiqiy suratlarda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v91a02326|uz;uz;79;Haqiqiy suratlarda;Bu mavzu uchun erkin litsenziyali haqiqiy fotosurat hali qo‘yilmagan. Undagi barcha tasvirlar chizma va 3D modeldir.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vcc569d46|uz;uz;80;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5dca71fa|uz;uz;81;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vee824322|uz;uz;82;O‘zingizni tekshiring;1. Nisbiy namlik nimani bildiradi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0bbcff0f|uz;uz;83;O‘zingizni tekshiring;A) Havoning haroratini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v553ade90|uz;uz;84;O‘zingizni tekshiring;B) Havoning og‘irligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v362f369a|uz;uz;85;O‘zingizni tekshiring;D) Shamol tezligini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb9deb20e|uz;uz;86;O‘zingizni tekshiring;E) Havo to‘yinishga qanchalik yaqinligini;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9d7b0e57|uz;uz;87;O‘zingizni tekshiring;To‘g‘ri javob: E. φ = ρ / ρₜ.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbaadc893|uz;uz;88;O‘zingizni tekshiring;2. Absolyut namlik birligi qaysi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v69b939cb|uz;uz;89;O‘zingizni tekshiring;A) g/m³;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|veaca1dbb|uz;uz;90;O‘zingizni tekshiring;B) %;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbfabd1f8|uz;uz;91;O‘zingizni tekshiring;D) °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6a6c613b|uz;uz;92;O‘zingizni tekshiring;E) Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc3982553|uz;uz;93;O‘zingizni tekshiring;To‘g‘ri javob: A. U 1 m³ havodagi bug‘ massasi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|ve4a0d4be|uz;uz;94;O‘zingizni tekshiring;3. Psixrometrning ikki termometri bir xil ko‘rsatsa, φ qancha?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v3ed64011|uz;uz;95;O‘zingizni tekshiring;A) 0%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc68f0e2f|uz;uz;96;O‘zingizni tekshiring;B) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vfb020b2d|uz;uz;97;O‘zingizni tekshiring;D) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd1b73dfc|uz;uz;98;O‘zingizni tekshiring;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v677ff08e|uz;uz;99;O‘zingizni tekshiring;To‘g‘ri javob: D. To‘yingan havoda ho‘l paxta sovimaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc3c7d4e3|uz;uz;100;O‘zingizni tekshiring;4. Yopiq xona isitilsa, nisbiy namlik nima bo‘ladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf21eb2e2|uz;uz;101;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vaf85de21|uz;uz;102;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6c14df14|uz;uz;103;O‘zingizni tekshiring;D) 100% bo‘ladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v96045c53|uz;uz;104;O‘zingizni tekshiring;E) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb64f6404|uz;uz;105;O‘zingizni tekshiring;To‘g‘ri javob: E. ρₜ ortadi, bug‘ massasi o‘sha qoladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9a3a8bae|uz;uz;106;O‘zingizni tekshiring;5. Shudring nuqtasi nima?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v76dd96c5|uz;uz;107;O‘zingizni tekshiring;A) Suv qaynaydigan harorat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd51451f9|uz;uz;108;O‘zingizni tekshiring;B) Havodagi bug‘ to‘yinadigan harorat;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v7abb3d7e|uz;uz;109;O‘zingizni tekshiring;D) Muz eriydigan harorat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd45b3f2f|uz;uz;110;O‘zingizni tekshiring;E) Eng baland harorat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vafa9e7b1|uz;uz;111;O‘zingizni tekshiring;To‘g‘ri javob: B. Shundan pastda tomchilar paydo bo‘ladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v601b82dc|uz;uz;112;O‘zingizni tekshiring;6. ρ = 5 g/m³, ρₜ = 20 g/m³. φ qancha?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf9bb3927|uz;uz;113;O‘zingizni tekshiring;A) 4%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb611356e|uz;uz;114;O‘zingizni tekshiring;B) 40%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v867ba70c|uz;uz;115;O‘zingizni tekshiring;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v87c4c646|uz;uz;116;O‘zingizni tekshiring;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v402d3029|uz;uz;117;O‘zingizni tekshiring;To‘g‘ri javob: D. 5 / 20 = 0,25.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vafb67abb|uz;uz;118;O‘zingizni tekshiring;7. Ho‘l termometr nega pastroq ko‘rsatadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc123c189|uz;uz;119;O‘zingizni tekshiring;A) Suv bug‘lanib, issiqlik oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v52150563|uz;uz;120;O‘zingizni tekshiring;B) Paxta sovuq modda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v4e9b8241|uz;uz;121;O‘zingizni tekshiring;D) U buzilgan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9db051aa|uz;uz;122;O‘zingizni tekshiring;E) Suv doim 0 °C da;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd0c0f738|uz;uz;123;O‘zingizni tekshiring;To‘g‘ri javob: A. Bug‘lanishda eng tez molekulalar ketadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vdd0c0d7e|uz;uz;124;O‘zingizni tekshiring;8. Psixrometrda ventilyator nega kerak?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8276a2c5|uz;uz;125;O‘zingizni tekshiring;A) Termometrni isitish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd9ab04fb|uz;uz;126;O‘zingizni tekshiring;B) Suvni ko‘paytirish uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6d79c1c3|uz;uz;127;O‘zingizni tekshiring;D) Shovqin uchun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vdd5c3993|uz;uz;128;O‘zingizni tekshiring;E) Paxta atrofidagi nam qatlamni olib ketish uchun;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v78f35b70|uz;uz;129;O‘zingizni tekshiring;To‘g‘ri javob: E. Aks holda namlik oshib ko‘rinadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v067dff5f|uz;uz;130;O‘zingizni tekshiring;9. Tuman nimadan iborat?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v555047e6|uz;uz;131;O‘zingizni tekshiring;A) Suv bug‘idan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v43d6753a|uz;uz;132;O‘zingizni tekshiring;B) Mayda suv tomchilaridan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9c864be6|uz;uz;133;O‘zingizni tekshiring;D) Changdan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v37333c5d|uz;uz;134;O‘zingizni tekshiring;E) Kisloroddan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v41f8a259|uz;uz;135;O‘zingizni tekshiring;To‘g‘ri javob: B. Bug‘ ko‘rinmaydi, tomchilar esa ko‘rinadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|ve2a7b098|uz;uz;136;O‘zingizni tekshiring;10. Qulay xona namligi taxminan qancha?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5c9ad560|uz;uz;137;O‘zingizni tekshiring;A) 0–10%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9a341fe5|uz;uz;138;O‘zingizni tekshiring;B) 90–100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5735cf88|uz;uz;139;O‘zingizni tekshiring;D) 40–60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5dc21587|uz;uz;140;O‘zingizni tekshiring;E) 10–20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9c75fbda|uz;uz;141;O‘zingizni tekshiring;To‘g‘ri javob: D. Pastda teri quriydi, yuqorida mog‘or chiqadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va2b3bfa6|uz;uz;142;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf26a7f2b|uz;uz;143;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va1c4e89e|uz;uz;144;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v354dc9af|uz;uz;145;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6802cb46|uz;uz;146;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbc142b42|uz;uz;147;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va4ffcdb9|uz;uz;148;Loyiha: sinf namlik pasporti;14. Loyiha: sinf namlik pasporti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb4af0592|uz;uz;149;Loyiha: sinf namlik pasporti;Vazifa. Bir hafta davomida sinf havosi namligini o‘lchab, shamollatish jadvalini taklif qiling.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v2c6c2767|uz;uz;150;Loyiha: sinf namlik pasporti;Material: ikki spirtli termometr, paxta, suv, karton yelpig‘ich;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc5af6324|uz;uz;151;Loyiha: sinf namlik pasporti;Cheklov: simobli termometr ishlatilmaydi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va3bc049b|uz;uz;152;Loyiha: sinf namlik pasporti;Mahsulot: o‘zingiz yasagan psixrometr, jadval va tavsiya;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v56378b38|uz;uz;153;Loyiha: sinf namlik pasporti;Sinash: har kuni bir vaqtda uch marta, telefon ob-havosi bilan solishtirilgan;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v69242ff7|uz;uz;154;Loyiha: sinf namlik pasporti;Takomillashtirish: yelpish vaqtini 1 va 2 minut qilib, natija barqarorligini tekshiring;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1416d823|uz;uz;155;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0eee5bb6|uz;uz;156;Bilimlar xaritasi;Qiziqish. Nafasni sezadigan niqob;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1e2c7823|uz;uz;157;Bilimlar xaritasi;Qurilma. Namlik datchigi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vfe9dcff9|uz;uz;158;Bilimlar xaritasi;Hodisa. Bug‘lanishda sovish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v06dc1eaf|uz;uz;159;Bilimlar xaritasi;Mavzu. Nisbiy namlik, psixrometr;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9b1cc184|uz;uz;160;Bilimlar xaritasi;Tajriba. To‘rt joyda o‘lchash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v610f7180|uz;uz;161;Bilimlar xaritasi;Kasb. Agronom, meteorolog, ombor mutaxassisi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf75c0f15|uz;uz;162;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd973e6df|uz;uz;163;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0eac140a|uz;uz;164;Yakun;2.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd8d72f25|uz;uz;165;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va47a0627|uz;uz;166;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v748d9131|uz;uz;167;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va9541a2d|uz;uz;168;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|veca856ca|uz;uz;169;Manbalar;EurekAlert: niqobdagi namlik datchigi, 2025-yil 11-mart.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v930e1f43|uz;uz;170;Manbalar;MIT News: havodan suv oluvchi panel, 2025-yil 11-iyun.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8a3adba5|uz;uz;171;Manbalar;OpenStax, College Physics, 13.6-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd7fe7ce5|uz;uz;172;Manbalar;Flinn Scientific: aylantiriladigan psixrometr.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1fe703a2|uz;uz;173;Manbalar;ASHRAE: maktab uchun psixrometr to‘plami.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8e9e6a42|uz;uz;174;Manbalar;Psixrometrik jadval Magnus formulasi va 6,62·10⁻⁴ 1/°C psixrometr doimiysi bilan hisoblandi, 21 °C uchun Flinn jadvali bilan solishtirildi.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd39a143c|uz;uz;175;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3ba5dd9|uz;uz;79;Haqiqiy suratlarda;Bular haqiqiy fotosuratlar. Mavzudagi qolgan tasvirlar chizma va 3D modeldir.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v961fb8e2|uz;uz;80;Haqiqiy suratlarda;Polshadagi meteostansiya psixrometri. Chap termometrning uchi quruq, o‘ngdagisi matoga o‘ralgan, matoning uchi suv idishiga tushirilgan. Yorlig‘ida «shamollatiladigan» deb yozilgan: havo oqimi mato atrofidagi nam qatlamni olib ketadi. Masalan, termometrlar 24 va 20 °C ko‘rsatsa, Δt = 4 °C va jadvaldan φ = 69 %.;40;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vcabaa8c8|uz;uz;81;Haqiqiy suratlarda;Kesilgan.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5eb95326|uz;uz;82;Haqiqiy suratlarda;Issiqxonadagi psixrometr. Quruq termometr (qizil) 25 °C ni, ho‘l termometr (ko‘k) esa 23 °C ga yaqin haroratni ko‘rsatyapti. Δt ≈ 2 °C, darsdagi jadvaldan φ 80% dan sal ortiq chiqadi. Bu asbobda ventilyator yo‘q. Haqiqiy namlik jadvaldagidan ko‘pmi yoki kammi?;33;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v072774e3|uz;uz;83;Haqiqiy suratlarda;Kesilgan, kichraytirilgan.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vcc569d46|uz;uz;84;O‘zingizni tekshiring;12. O‘zingizni tekshiring;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5dca71fa|uz;uz;85;O‘zingizni tekshiring;O‘nta savol. Har biridan keyin nega shunday ekanini o‘qing.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vee824322|uz;uz;86;O‘zingizni tekshiring;1. Nisbiy namlik nimani bildiradi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0bbcff0f|uz;uz;87;O‘zingizni tekshiring;A) Havoning haroratini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v553ade90|uz;uz;88;O‘zingizni tekshiring;B) Havoning og‘irligini;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v362f369a|uz;uz;89;O‘zingizni tekshiring;D) Shamol tezligini;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb9deb20e|uz;uz;90;O‘zingizni tekshiring;E) Havo to‘yinishga qanchalik yaqinligini;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9d7b0e57|uz;uz;91;O‘zingizni tekshiring;To‘g‘ri javob: E. φ = ρ / ρₜ.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbaadc893|uz;uz;92;O‘zingizni tekshiring;2. Absolyut namlik birligi qaysi?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v69b939cb|uz;uz;93;O‘zingizni tekshiring;A) g/m³;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|veaca1dbb|uz;uz;94;O‘zingizni tekshiring;B) %;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbfabd1f8|uz;uz;95;O‘zingizni tekshiring;D) °C;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6a6c613b|uz;uz;96;O‘zingizni tekshiring;E) Pa;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3982553|uz;uz;97;O‘zingizni tekshiring;To‘g‘ri javob: A. U 1 m³ havodagi bug‘ massasi.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|ve4a0d4be|uz;uz;98;O‘zingizni tekshiring;3. Psixrometrning ikki termometri bir xil ko‘rsatsa, φ qancha?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v3ed64011|uz;uz;99;O‘zingizni tekshiring;A) 0%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc68f0e2f|uz;uz;100;O‘zingizni tekshiring;B) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vfb020b2d|uz;uz;101;O‘zingizni tekshiring;D) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd1b73dfc|uz;uz;102;O‘zingizni tekshiring;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v677ff08e|uz;uz;103;O‘zingizni tekshiring;To‘g‘ri javob: D. To‘yingan havoda ho‘l paxta sovimaydi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3c7d4e3|uz;uz;104;O‘zingizni tekshiring;4. Yopiq xona isitilsa, nisbiy namlik nima bo‘ladi?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf21eb2e2|uz;uz;105;O‘zingizni tekshiring;A) Ortadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vaf85de21|uz;uz;106;O‘zingizni tekshiring;B) O‘zgarmaydi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6c14df14|uz;uz;107;O‘zingizni tekshiring;D) 100% bo‘ladi;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v96045c53|uz;uz;108;O‘zingizni tekshiring;E) Kamayadi;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb64f6404|uz;uz;109;O‘zingizni tekshiring;To‘g‘ri javob: E. ρₜ ortadi, bug‘ massasi o‘sha qoladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9a3a8bae|uz;uz;110;O‘zingizni tekshiring;5. Shudring nuqtasi nima?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v76dd96c5|uz;uz;111;O‘zingizni tekshiring;A) Suv qaynaydigan harorat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd51451f9|uz;uz;112;O‘zingizni tekshiring;B) Havodagi bug‘ to‘yinadigan harorat;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v7abb3d7e|uz;uz;113;O‘zingizni tekshiring;D) Muz eriydigan harorat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd45b3f2f|uz;uz;114;O‘zingizni tekshiring;E) Eng baland harorat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vafa9e7b1|uz;uz;115;O‘zingizni tekshiring;To‘g‘ri javob: B. Shundan pastda tomchilar paydo bo‘ladi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v601b82dc|uz;uz;116;O‘zingizni tekshiring;6. ρ = 5 g/m³, ρₜ = 20 g/m³. φ qancha?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf9bb3927|uz;uz;117;O‘zingizni tekshiring;A) 4%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb611356e|uz;uz;118;O‘zingizni tekshiring;B) 40%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v867ba70c|uz;uz;119;O‘zingizni tekshiring;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v87c4c646|uz;uz;120;O‘zingizni tekshiring;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v402d3029|uz;uz;121;O‘zingizni tekshiring;To‘g‘ri javob: D. 5 / 20 = 0,25.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vafb67abb|uz;uz;122;O‘zingizni tekshiring;7. Ho‘l termometr nega pastroq ko‘rsatadi?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc123c189|uz;uz;123;O‘zingizni tekshiring;A) Suv bug‘lanib, issiqlik oladi;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v52150563|uz;uz;124;O‘zingizni tekshiring;B) Paxta sovuq modda;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v4e9b8241|uz;uz;125;O‘zingizni tekshiring;D) U buzilgan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9db051aa|uz;uz;126;O‘zingizni tekshiring;E) Suv doim 0 °C da;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd0c0f738|uz;uz;127;O‘zingizni tekshiring;To‘g‘ri javob: A. Bug‘lanishda eng tez molekulalar ketadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vdd0c0d7e|uz;uz;128;O‘zingizni tekshiring;8. Psixrometrda ventilyator nega kerak?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8276a2c5|uz;uz;129;O‘zingizni tekshiring;A) Termometrni isitish uchun;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd9ab04fb|uz;uz;130;O‘zingizni tekshiring;B) Suvni ko‘paytirish uchun;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6d79c1c3|uz;uz;131;O‘zingizni tekshiring;D) Shovqin uchun;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vdd5c3993|uz;uz;132;O‘zingizni tekshiring;E) Paxta atrofidagi nam qatlamni olib ketish uchun;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v78f35b70|uz;uz;133;O‘zingizni tekshiring;To‘g‘ri javob: E. Aks holda namlik oshib ko‘rinadi.;7;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v067dff5f|uz;uz;134;O‘zingizni tekshiring;9. Tuman nimadan iborat?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v555047e6|uz;uz;135;O‘zingizni tekshiring;A) Suv bug‘idan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v43d6753a|uz;uz;136;O‘zingizni tekshiring;B) Mayda suv tomchilaridan;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9c864be6|uz;uz;137;O‘zingizni tekshiring;D) Changdan;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v37333c5d|uz;uz;138;O‘zingizni tekshiring;E) Kisloroddan;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v41f8a259|uz;uz;139;O‘zingizni tekshiring;To‘g‘ri javob: B. Bug‘ ko‘rinmaydi, tomchilar esa ko‘rinadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|ve2a7b098|uz;uz;140;O‘zingizni tekshiring;10. Qulay xona namligi taxminan qancha?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5c9ad560|uz;uz;141;O‘zingizni tekshiring;A) 0–10%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9a341fe5|uz;uz;142;O‘zingizni tekshiring;B) 90–100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5735cf88|uz;uz;143;O‘zingizni tekshiring;D) 40–60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5dc21587|uz;uz;144;O‘zingizni tekshiring;E) 10–20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9c75fbda|uz;uz;145;O‘zingizni tekshiring;To‘g‘ri javob: D. Pastda teri quriydi, yuqorida mog‘or chiqadi.;8;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va2b3bfa6|uz;uz;146;Endi masalalar;13. Endi masalalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf26a7f2b|uz;uz;147;Endi masalalar;Mashq va masalalar alohida sahifalarda. Har birida 3D sahna, ovozli shart va yechimni qadamma-qadam tekshirish bor.;15;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va1c4e89e|uz;uz;148;Endi masalalar;Mashq daftari;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v354dc9af|uz;uz;149;Endi masalalar;10 ta mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6802cb46|uz;uz;150;Endi masalalar;Masalalar;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbc142b42|uz;uz;151;Endi masalalar;12 ta yangi masala, to‘rt daraja;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va4ffcdb9|uz;uz;152;Loyiha: sinf namlik pasporti;14. Loyiha: sinf namlik pasporti;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb4af0592|uz;uz;153;Loyiha: sinf namlik pasporti;Vazifa. Bir hafta davomida sinf havosi namligini o‘lchab, shamollatish jadvalini taklif qiling.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v2c6c2767|uz;uz;154;Loyiha: sinf namlik pasporti;Material: ikki spirtli termometr, paxta, suv, karton yelpig‘ich;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc5af6324|uz;uz;155;Loyiha: sinf namlik pasporti;Cheklov: simobli termometr ishlatilmaydi;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va3bc049b|uz;uz;156;Loyiha: sinf namlik pasporti;Mahsulot: o‘zingiz yasagan psixrometr, jadval va tavsiya;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v56378b38|uz;uz;157;Loyiha: sinf namlik pasporti;Sinash: har kuni bir vaqtda uch marta, telefon ob-havosi bilan solishtirilgan;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v69242ff7|uz;uz;158;Loyiha: sinf namlik pasporti;Takomillashtirish: yelpish vaqtini 1 va 2 minut qilib, natija barqarorligini tekshiring;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1416d823|uz;uz;159;Bilimlar xaritasi;15. Bilimlar xaritasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0eee5bb6|uz;uz;160;Bilimlar xaritasi;Qiziqish. Nafasni sezadigan niqob;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1e2c7823|uz;uz;161;Bilimlar xaritasi;Qurilma. Namlik datchigi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vfe9dcff9|uz;uz;162;Bilimlar xaritasi;Hodisa. Bug‘lanishda sovish;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v06dc1eaf|uz;uz;163;Bilimlar xaritasi;Mavzu. Nisbiy namlik, psixrometr;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9b1cc184|uz;uz;164;Bilimlar xaritasi;Tajriba. To‘rt joyda o‘lchash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v610f7180|uz;uz;165;Bilimlar xaritasi;Kasb. Agronom, meteorolog, ombor mutaxassisi;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf75c0f15|uz;uz;166;Yakun;16. Yakun;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd973e6df|uz;uz;167;Yakun;Laboratoriyadagi farazingizga qayting. U tasdiqlandimi? Har bir savolga o‘lchov yoki misol bilan javob bering.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0eac140a|uz;uz;168;Yakun;2.3-mashq;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd8d72f25|uz;uz;169;Yakun;Uch darajali topshiriqlar;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va47a0627|uz;uz;170;Yakun;O‘qituvchi qo‘llanmasi;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v748d9131|uz;uz;171;Yakun;Dars rejasi, javoblar, baholash;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va9541a2d|uz;uz;172;Manbalar;17. Manbalar;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|veca856ca|uz;uz;173;Manbalar;EurekAlert: niqobdagi namlik datchigi, 2025-yil 11-mart.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v930e1f43|uz;uz;174;Manbalar;MIT News: havodan suv oluvchi panel, 2025-yil 11-iyun.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8a3adba5|uz;uz;175;Manbalar;OpenStax, College Physics, 13.6-bo‘lim.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd7fe7ce5|uz;uz;176;Manbalar;Flinn Scientific: aylantiriladigan psixrometr.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1fe703a2|uz;uz;177;Manbalar;ASHRAE: maktab uchun psixrometr to‘plami.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8e9e6a42|uz;uz;178;Manbalar;Psixrometrik jadval Magnus formulasi va 6,62·10⁻⁴ 1/°C psixrometr doimiysi bilan hisoblandi, 21 °C uchun Flinn jadvali bilan solishtirildi.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd39a143c|uz;uz;179;Manbalar;Hammasi 2026-yil 25-dekabrda o‘qildi. Matn, chizma, savollar va 3D model shu darslik uchun yangidan tayyorlangan. 3D sahna fotosurat emas, Blenderda yaratilgan.;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v61fee187|ru;ru;1;;2.3. Лаборатория: определение относительной влажности воздуха;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v7163f633|ru;ru;2;;Водяной пар в воздухе невидим. Мы измерим его двумя обычными термометрами и мокрой ватой.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vd86cfd03|ru;ru;3;Маска, которая чувствует дыхание;1. Маска, которая чувствует дыхание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -215,7 +219,7 @@
 2-3|v22d444b8|ru;ru;39;Психрометр;Гигрометр показывает влажность прямо: в волосяном удлиняется волос, в электронном датчике меняется ёмкость.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v6e9fd87a|ru;ru;40;3D-лаборатория: определение относительной влажности воздуха психрометром;6. 3D-лаборатория: определение относительной влажности воздуха психрометром;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|va14af2ed|ru;ru;41;3D-лаборатория: определение относительной влажности воздуха психрометром;Вы измеряете в четырёх местах, одно из них неизвестное. Найдите φ по таблице ниже: строка — сухой термометр, столбец — разность Δt. Для промежуточных значений берите число между соседними клетками.;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v4abfa901|ru;ru;42;3D-лаборатория: определение относительной влажности воздуха психрометром;Сухой, °C. разность Δt = 1. разность Δt = 2. разность Δt = 3. разность Δt = 4. разность Δt = 5. разность Δt = 6. разность Δt = 7. разность Δt = 8. разность Δt = 9. разность Δt = 10;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v4abfa901|ru;ru;42;3D-лаборатория: определение относительной влажности воздуха психрометром;Сухой, °C. разность Δt = 1. разность Δt = 2. разность Δt = 3. разность Δt = 4. разность Δt = 5. разность Δt = 6. разность Δt = 7. разность Δt = 8. разность Δt = 9. разность Δt = 10. разность Δt = 11. разность Δt = 12. разность Δt = 13. разность Δt = 14;22;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vf6d30c2f|ru;ru;43;3D-лаборатория: определение относительной влажности воздуха психрометром;Психрометрическая таблица, φ в процентах. Рассчитана для вентилируемого психрометра и давления 1013 гПа.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v9919a6e7|ru;ru;44;3D-лаборатория: определение относительной влажности воздуха психрометром;Сначала система показывает всю работу. Затем вы выполняете её самостоятельно.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v41cf33ae|ru;ru;45;3D-лаборатория: определение относительной влажности воздуха психрометром;Управление: поворачивайте сцену пальцем или мышью, приближайте двумя пальцами. На клавиатуре стрелки, + и −. Камера не меняет данные опыта.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -248,107 +252,111 @@
 2-3|v5545a421|ru;ru;72;Вокруг нас и в технике;В июне 2025 года инженеры MIT показали гидрогелевую панель размером с окно (около 0,5 м²). Ночью она поглощает пар, днём отдаёт его на солнце. В ноябре 2023 года её неделю испытывали в Долине Смерти: при влажности 21–88% она давала 57–161,5 мл воды в день без электричества.;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v09405da7|ru;ru;73;Вокруг нас и в технике;Сравните: при 20 °C и влажности 40% в 1 м³ воздуха 6,9 г пара. Для 160 г воды нужно собрать весь пар не менее чем из 23 м³ воздуха. MIT News;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v582767d1|ru;ru;74;Вокруг нас и в технике;Связь с другими предметами;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v2fcab0c6|ru;ru;75;Вокруг нас и в технике;Биология. Если влажность в теплице выше 90%, растут грибковые болезни. Почему?;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v2fcab0c6|ru;ru;75;Вокруг нас и в технике;Биология. Если влажность в теплице выше 90%, распространяются грибковые болезни. Почему?;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v6904a6f9|ru;ru;76;Вокруг нас и в технике;Информатика. Составьте алгоритм, который находит среднее показаний датчика за 5 минут.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vf8b25215|ru;ru;77;Вокруг нас и в технике;Вопрос об ответственности. Маска, следящая за дыханием, собирает данные о сне и состоянии человека. Кому можно видеть эти данные?;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v10601353|ru;ru;78;На настоящих фотографиях;11. На настоящих фотографиях;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v91a02326|ru;ru;79;На настоящих фотографиях;Для этой темы настоящая фотография со свободной лицензией пока не добавлена. Все изображения в ней — рисунки и 3D-модели.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vcc569d46|ru;ru;80;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5dca71fa|ru;ru;81;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vee824322|ru;ru;82;Проверьте себя;1. Что показывает относительная влажность?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0bbcff0f|ru;ru;83;Проверьте себя;A) Температуру воздуха;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v553ade90|ru;ru;84;Проверьте себя;B) Вес воздуха;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v362f369a|ru;ru;85;Проверьте себя;D) Скорость ветра;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb9deb20e|ru;ru;86;Проверьте себя;E) Насколько воздух близок к насыщению;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9d7b0e57|ru;ru;87;Проверьте себя;Верный ответ: E. φ = ρ / ρₜ.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbaadc893|ru;ru;88;Проверьте себя;2. Какова единица абсолютной влажности?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v69b939cb|ru;ru;89;Проверьте себя;A) г/м³;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|veaca1dbb|ru;ru;90;Проверьте себя;B) %;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbfabd1f8|ru;ru;91;Проверьте себя;D) °C;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6a6c613b|ru;ru;92;Проверьте себя;E) Па;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc3982553|ru;ru;93;Проверьте себя;Верный ответ: A. Это масса пара в 1 м³ воздуха.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|ve4a0d4be|ru;ru;94;Проверьте себя;3. Чему равна φ, если показания двух термометров психрометра одинаковы?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v3ed64011|ru;ru;95;Проверьте себя;A) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc68f0e2f|ru;ru;96;Проверьте себя;B) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vfb020b2d|ru;ru;97;Проверьте себя;D) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd1b73dfc|ru;ru;98;Проверьте себя;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v677ff08e|ru;ru;99;Проверьте себя;Верный ответ: D. В насыщенном воздухе влажная вата не охлаждается.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc3c7d4e3|ru;ru;100;Проверьте себя;4. Что будет с относительной влажностью, если нагреть закрытую комнату?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf21eb2e2|ru;ru;101;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vaf85de21|ru;ru;102;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6c14df14|ru;ru;103;Проверьте себя;D) Станет 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v96045c53|ru;ru;104;Проверьте себя;E) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb64f6404|ru;ru;105;Проверьте себя;Верный ответ: E. ρₜ растёт, масса пара прежняя.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9a3a8bae|ru;ru;106;Проверьте себя;5. Что такое точка росы?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v76dd96c5|ru;ru;107;Проверьте себя;A) Температура кипения воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd51451f9|ru;ru;108;Проверьте себя;B) Температура, при которой пар становится насыщенным;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v7abb3d7e|ru;ru;109;Проверьте себя;D) Температура плавления льда;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd45b3f2f|ru;ru;110;Проверьте себя;E) Самая высокая температура;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vafa9e7b1|ru;ru;111;Проверьте себя;Верный ответ: B. Ниже неё появляются капли.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v601b82dc|ru;ru;112;Проверьте себя;6. ρ = 5 г/м³, ρₜ = 20 г/м³. Чему равна φ?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf9bb3927|ru;ru;113;Проверьте себя;A) 4%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb611356e|ru;ru;114;Проверьте себя;B) 40%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v867ba70c|ru;ru;115;Проверьте себя;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v87c4c646|ru;ru;116;Проверьте себя;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v402d3029|ru;ru;117;Проверьте себя;Верный ответ: D. 5 / 20 = 0,25.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vafb67abb|ru;ru;118;Проверьте себя;7. Почему влажный термометр показывает меньше?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc123c189|ru;ru;119;Проверьте себя;A) Вода испаряется и забирает теплоту;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v52150563|ru;ru;120;Проверьте себя;B) Вата — холодное вещество;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v4e9b8241|ru;ru;121;Проверьте себя;D) Он сломан;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9db051aa|ru;ru;122;Проверьте себя;E) Вода всегда при 0 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd0c0f738|ru;ru;123;Проверьте себя;Верный ответ: A. При испарении уходят самые быстрые молекулы.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vdd0c0d7e|ru;ru;124;Проверьте себя;8. Зачем психрометру вентилятор?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8276a2c5|ru;ru;125;Проверьте себя;A) Чтобы нагреть термометр;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd9ab04fb|ru;ru;126;Проверьте себя;B) Чтобы добавить воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6d79c1c3|ru;ru;127;Проверьте себя;D) Для шума;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vdd5c3993|ru;ru;128;Проверьте себя;E) Чтобы уносить влажный слой у ваты;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v78f35b70|ru;ru;129;Проверьте себя;Верный ответ: E. Иначе влажность получится завышенной.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v067dff5f|ru;ru;130;Проверьте себя;9. Из чего состоит туман?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v555047e6|ru;ru;131;Проверьте себя;A) Из водяного пара;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v43d6753a|ru;ru;132;Проверьте себя;B) Из мелких капель воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9c864be6|ru;ru;133;Проверьте себя;D) Из пыли;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v37333c5d|ru;ru;134;Проверьте себя;E) Из кислорода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v41f8a259|ru;ru;135;Проверьте себя;Верный ответ: B. Пар невидим, а капли видны.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|ve2a7b098|ru;ru;136;Проверьте себя;10. Какова примерно комфортная влажность в комнате?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5c9ad560|ru;ru;137;Проверьте себя;A) 0–10%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9a341fe5|ru;ru;138;Проверьте себя;B) 90–100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5735cf88|ru;ru;139;Проверьте себя;D) 40–60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5dc21587|ru;ru;140;Проверьте себя;E) 10–20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9c75fbda|ru;ru;141;Проверьте себя;Верный ответ: D. Ниже сохнет кожа, выше появляется плесень.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va2b3bfa6|ru;ru;142;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf26a7f2b|ru;ru;143;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va1c4e89e|ru;ru;144;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v354dc9af|ru;ru;145;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6802cb46|ru;ru;146;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbc142b42|ru;ru;147;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va4ffcdb9|ru;ru;148;Проект: паспорт влажности класса;14. Проект: паспорт влажности класса;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb4af0592|ru;ru;149;Проект: паспорт влажности класса;Задача. Неделю измеряйте влажность воздуха в классе и предложите график проветривания.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v2c6c2767|ru;ru;150;Проект: паспорт влажности класса;Материалы: два спиртовых термометра, вата, вода, картонный веер;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc5af6324|ru;ru;151;Проект: паспорт влажности класса;Ограничения: ртутный термометр не используется;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va3bc049b|ru;ru;152;Проект: паспорт влажности класса;Результат: самодельный психрометр, таблица и рекомендация;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v56378b38|ru;ru;153;Проект: паспорт влажности класса;Испытание: каждый день три раза в одно и то же время, сравнено с погодой в телефоне;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v69242ff7|ru;ru;154;Проект: паспорт влажности класса;Улучшение: обмахивайте 1 и 2 минуты и проверьте, устойчив ли результат;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1416d823|ru;ru;155;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0eee5bb6|ru;ru;156;Карта знаний;Интерес. Маска, которая чувствует дыхание;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1e2c7823|ru;ru;157;Карта знаний;Устройство. Датчик влажности;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vfe9dcff9|ru;ru;158;Карта знаний;Явление. Охлаждение при испарении;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v06dc1eaf|ru;ru;159;Карта знаний;Тема. Относительная влажность, психрометр;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9b1cc184|ru;ru;160;Карта знаний;Опыт. Измерения в четырёх местах;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v610f7180|ru;ru;161;Карта знаний;Профессия. Агроном, метеоролог, специалист склада;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf75c0f15|ru;ru;162;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd973e6df|ru;ru;163;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0eac140a|ru;ru;164;Итог;Упражнение 2.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd8d72f25|ru;ru;165;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va47a0627|ru;ru;166;Итог;Методическое пособие (на узбекском);3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v748d9131|ru;ru;167;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va9541a2d|ru;ru;168;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|veca856ca|ru;ru;169;Источники;EurekAlert: датчик влажности в маске, 11 марта 2025 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v930e1f43|ru;ru;170;Источники;MIT News: панель, получающая воду из воздуха, 11 июня 2025 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8a3adba5|ru;ru;171;Источники;OpenStax, College Physics, раздел 13.6.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd7fe7ce5|ru;ru;172;Источники;Flinn Scientific: вращающийся психрометр.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1fe703a2|ru;ru;173;Источники;ASHRAE: школьный набор психрометра.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8e9e6a42|ru;ru;174;Источники;Психрометрическая таблица рассчитана по формуле Магнуса с психрометрической постоянной 6,62·10⁻⁴ 1/°C и сверена с таблицей Flinn для 21 °C.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd39a143c|ru;ru;175;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3ba5dd9|ru;ru;79;На настоящих фотографиях;Это настоящие фотографии. Остальные изображения в теме — рисунки и 3D-модели.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v961fb8e2|ru;ru;80;На настоящих фотографиях;Психрометр польской метеостанции. Кончик левого термометра сухой, правый обёрнут тканью, её конец опущен в сосуд для воды. На табличке написано «вентилируемый»: поток воздуха уносит влажный слой вокруг ткани. Например, если термометры показывают 24 и 20 °C, то Δt = 4 °C и по таблице φ = 69 %.;26;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vcabaa8c8|ru;ru;81;На настоящих фотографиях;Кадрировано.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5eb95326|ru;ru;82;На настоящих фотографиях;Психрометр в теплице. Сухой термометр (красный) показывает 25 °C, влажный (синий) — около 23 °C. Δt ≈ 2 °C, и по таблице из урока φ чуть больше 80%. Вентилятора у этого прибора нет. Настоящая влажность больше или меньше табличной?;20;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v072774e3|ru;ru;83;На настоящих фотографиях;Кадрировано, уменьшено.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vcc569d46|ru;ru;84;Проверьте себя;12. Проверьте себя;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5dca71fa|ru;ru;85;Проверьте себя;Десять вопросов. После каждого прочитайте, почему ответ именно такой.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vee824322|ru;ru;86;Проверьте себя;1. Что показывает относительная влажность?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0bbcff0f|ru;ru;87;Проверьте себя;A) Температуру воздуха;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v553ade90|ru;ru;88;Проверьте себя;B) Вес воздуха;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v362f369a|ru;ru;89;Проверьте себя;D) Скорость ветра;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb9deb20e|ru;ru;90;Проверьте себя;E) Насколько воздух близок к насыщению;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9d7b0e57|ru;ru;91;Проверьте себя;Верный ответ: E. φ = ρ / ρₜ.;2;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbaadc893|ru;ru;92;Проверьте себя;2. Какова единица абсолютной влажности?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v69b939cb|ru;ru;93;Проверьте себя;A) г/м³;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|veaca1dbb|ru;ru;94;Проверьте себя;B) %;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbfabd1f8|ru;ru;95;Проверьте себя;D) °C;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6a6c613b|ru;ru;96;Проверьте себя;E) Па;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3982553|ru;ru;97;Проверьте себя;Верный ответ: A. Это масса пара в 1 м³ воздуха.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|ve4a0d4be|ru;ru;98;Проверьте себя;3. Чему равна φ, если показания двух термометров психрометра одинаковы?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v3ed64011|ru;ru;99;Проверьте себя;A) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc68f0e2f|ru;ru;100;Проверьте себя;B) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vfb020b2d|ru;ru;101;Проверьте себя;D) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd1b73dfc|ru;ru;102;Проверьте себя;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v677ff08e|ru;ru;103;Проверьте себя;Верный ответ: D. В насыщенном воздухе влажная вата не охлаждается.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3c7d4e3|ru;ru;104;Проверьте себя;4. Что будет с относительной влажностью, если нагреть закрытую комнату?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf21eb2e2|ru;ru;105;Проверьте себя;A) Увеличится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vaf85de21|ru;ru;106;Проверьте себя;B) Ничего не изменится;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6c14df14|ru;ru;107;Проверьте себя;D) Станет 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v96045c53|ru;ru;108;Проверьте себя;E) Уменьшится;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb64f6404|ru;ru;109;Проверьте себя;Верный ответ: E. ρₜ растёт, масса пара прежняя.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9a3a8bae|ru;ru;110;Проверьте себя;5. Что такое точка росы?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v76dd96c5|ru;ru;111;Проверьте себя;A) Температура кипения воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd51451f9|ru;ru;112;Проверьте себя;B) Температура, при которой пар становится насыщенным;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v7abb3d7e|ru;ru;113;Проверьте себя;D) Температура плавления льда;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd45b3f2f|ru;ru;114;Проверьте себя;E) Самая высокая температура;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vafa9e7b1|ru;ru;115;Проверьте себя;Верный ответ: B. Ниже неё появляются капли.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v601b82dc|ru;ru;116;Проверьте себя;6. ρ = 5 г/м³, ρₜ = 20 г/м³. Чему равна φ?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf9bb3927|ru;ru;117;Проверьте себя;A) 4%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb611356e|ru;ru;118;Проверьте себя;B) 40%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v867ba70c|ru;ru;119;Проверьте себя;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v87c4c646|ru;ru;120;Проверьте себя;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v402d3029|ru;ru;121;Проверьте себя;Верный ответ: D. 5 / 20 = 0,25.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vafb67abb|ru;ru;122;Проверьте себя;7. Почему влажный термометр показывает меньше?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc123c189|ru;ru;123;Проверьте себя;A) Вода испаряется и забирает теплоту;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v52150563|ru;ru;124;Проверьте себя;B) Вата — холодное вещество;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v4e9b8241|ru;ru;125;Проверьте себя;D) Он сломан;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9db051aa|ru;ru;126;Проверьте себя;E) Вода всегда при 0 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd0c0f738|ru;ru;127;Проверьте себя;Верный ответ: A. При испарении уходят самые быстрые молекулы.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vdd0c0d7e|ru;ru;128;Проверьте себя;8. Зачем психрометру вентилятор?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8276a2c5|ru;ru;129;Проверьте себя;A) Чтобы нагреть термометр;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd9ab04fb|ru;ru;130;Проверьте себя;B) Чтобы добавить воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6d79c1c3|ru;ru;131;Проверьте себя;D) Для шума;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vdd5c3993|ru;ru;132;Проверьте себя;E) Чтобы уносить влажный слой у ваты;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v78f35b70|ru;ru;133;Проверьте себя;Верный ответ: E. Иначе влажность получится завышенной.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v067dff5f|ru;ru;134;Проверьте себя;9. Из чего состоит туман?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v555047e6|ru;ru;135;Проверьте себя;A) Из водяного пара;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v43d6753a|ru;ru;136;Проверьте себя;B) Из мелких капель воды;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9c864be6|ru;ru;137;Проверьте себя;D) Из пыли;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v37333c5d|ru;ru;138;Проверьте себя;E) Из кислорода;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v41f8a259|ru;ru;139;Проверьте себя;Верный ответ: B. Пар невидим, а капли видны.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|ve2a7b098|ru;ru;140;Проверьте себя;10. Какова примерно комфортная влажность в комнате?;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5c9ad560|ru;ru;141;Проверьте себя;A) 0–10%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9a341fe5|ru;ru;142;Проверьте себя;B) 90–100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5735cf88|ru;ru;143;Проверьте себя;D) 40–60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5dc21587|ru;ru;144;Проверьте себя;E) 10–20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9c75fbda|ru;ru;145;Проверьте себя;Верный ответ: D. Ниже сохнет кожа, выше появляется плесень.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va2b3bfa6|ru;ru;146;Теперь задачи;13. Теперь задачи;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf26a7f2b|ru;ru;147;Теперь задачи;Упражнения и задачи находятся на отдельных страницах. У каждой есть 3D-сцена, озвученное условие и пошаговая проверка решения.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va1c4e89e|ru;ru;148;Теперь задачи;Рабочая тетрадь;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v354dc9af|ru;ru;149;Теперь задачи;10 упражнений;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6802cb46|ru;ru;150;Теперь задачи;Задачи;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbc142b42|ru;ru;151;Теперь задачи;12 новых задач, четыре уровня;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va4ffcdb9|ru;ru;152;Проект: паспорт влажности класса;14. Проект: паспорт влажности класса;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb4af0592|ru;ru;153;Проект: паспорт влажности класса;Задача. Неделю измеряйте влажность воздуха в классе и предложите график проветривания.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v2c6c2767|ru;ru;154;Проект: паспорт влажности класса;Материалы: два спиртовых термометра, вата, вода, картонный веер;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc5af6324|ru;ru;155;Проект: паспорт влажности класса;Ограничения: ртутный термометр не используется;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va3bc049b|ru;ru;156;Проект: паспорт влажности класса;Результат: самодельный психрометр, таблица и рекомендация;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v56378b38|ru;ru;157;Проект: паспорт влажности класса;Испытание: каждый день три раза в одно и то же время, сравнено с погодой в телефоне;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v69242ff7|ru;ru;158;Проект: паспорт влажности класса;Улучшение: обмахивайте 1 и 2 минуты и проверьте, устойчив ли результат;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1416d823|ru;ru;159;Карта знаний;15. Карта знаний;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0eee5bb6|ru;ru;160;Карта знаний;Интерес. Маска, которая чувствует дыхание;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1e2c7823|ru;ru;161;Карта знаний;Устройство. Датчик влажности;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vfe9dcff9|ru;ru;162;Карта знаний;Явление. Охлаждение при испарении;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v06dc1eaf|ru;ru;163;Карта знаний;Тема. Относительная влажность, психрометр;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9b1cc184|ru;ru;164;Карта знаний;Опыт. Измерения в четырёх местах;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v610f7180|ru;ru;165;Карта знаний;Профессия. Агроном, метеоролог, специалист склада;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf75c0f15|ru;ru;166;Итог;16. Итог;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd973e6df|ru;ru;167;Итог;Вернитесь к гипотезе из лаборатории. Подтвердилась ли она? На каждый вопрос ответьте измерением или примером.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0eac140a|ru;ru;168;Итог;Упражнение 2.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd8d72f25|ru;ru;169;Итог;Задания трёх уровней;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va47a0627|ru;ru;170;Итог;Методическое пособие;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v748d9131|ru;ru;171;Итог;План урока, ответы, оценивание;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va9541a2d|ru;ru;172;Источники;17. Источники;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|veca856ca|ru;ru;173;Источники;EurekAlert: датчик влажности в маске, 11 марта 2025 года.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v930e1f43|ru;ru;174;Источники;MIT News: панель, получающая воду из воздуха, 11 июня 2025 года.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8a3adba5|ru;ru;175;Источники;OpenStax, College Physics, раздел 13.6.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd7fe7ce5|ru;ru;176;Источники;Flinn Scientific: вращающийся психрометр.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1fe703a2|ru;ru;177;Источники;ASHRAE: школьный набор психрометра.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8e9e6a42|ru;ru;178;Источники;Психрометрическая таблица рассчитана по формуле Магнуса с психрометрической постоянной 6,62·10⁻⁴ 1/°C и сверена с таблицей Flinn для 21 °C.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd39a143c|ru;ru;179;Источники;Всё прочитано 25 декабря 2026 года. Текст, рисунки, вопросы и 3D-модель созданы заново для этого учебника. 3D-сцена — не фотография, она сделана в Blender.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v61fee187|en;en;1;;2.3. Laboratory: finding the relative humidity of air;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v7163f633|en;en;2;;Water vapour in the air is invisible. We will measure it with two ordinary thermometers and wet cotton.;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vd86cfd03|en;en;3;A mask that senses breathing;1. A mask that senses breathing;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -381,7 +389,7 @@
 2-3|v93d03493|en;en;30;Absolute and relative humidity;Absolute humidity ρ is the mass of water vapour in 1 m³ of air, g/m³. But is 10 g of vapour a lot or a little? It depends on temperature: cold air saturates sooner.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v984491a6|en;en;31;Absolute and relative humidity;Relative humidity φ shows what percentage of the saturated vapour density at this temperature the actual vapour density is.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|ve8ab26be|en;en;32;Absolute and relative humidity;t, °C. 0. 5. 10. 15. 20. 22. 24. 25. 30;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1b8c6ad7|en;en;33;Absolute and relative humidity;ρₜ in g/m³. 4,8. 6,8. 9,4. 12,8. 17,2. 19,4. 21,7. 23,0. 30,3;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1b8c6ad7|en;en;33;Absolute and relative humidity;ρₜ in g/m³. 4.8. 6.8. 9.4. 12.8. 17.2. 19.4. 21.7. 23.0. 30.3;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vc857a8d9|en;en;34;How much vapour can air hold?;4. How much vapour can air hold?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v3fc7fe9f|en;en;35;How much vapour can air hold?;Lower the temperature without changing the amount of vapour. The relative humidity rises. Beyond 100% the extra vapour turns into drops. This temperature is called the dew point.;16;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vebee95b5|en;en;36;How much vapour can air hold?;"The grey bar is the capacity limit; the blue bars are vapour and drops.";6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -390,7 +398,7 @@
 2-3|v22d444b8|en;en;39;Psychrometer;A hygrometer shows humidity directly: in a hair hygrometer a hair gets longer, in an electronic sensor the capacitance changes.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v6e9fd87a|en;en;40;3D laboratory: finding the relative humidity of air with a psychrometer;6. 3D laboratory: finding the relative humidity of air with a psychrometer;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|va14af2ed|en;en;41;3D laboratory: finding the relative humidity of air with a psychrometer;You measure in four places, one of them unknown. Find φ from the table below: the row is the dry thermometer, the column is the difference Δt. For values in between, take a number between neighbouring cells.;18;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v4abfa901|en;en;42;3D laboratory: finding the relative humidity of air with a psychrometer;Dry, °C. difference Δt = 1. difference Δt = 2. difference Δt = 3. difference Δt = 4. difference Δt = 5. difference Δt = 6. difference Δt = 7. difference Δt = 8. difference Δt = 9. difference Δt = 10;17;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v4abfa901|en;en;42;3D laboratory: finding the relative humidity of air with a psychrometer;Dry, °C. difference Δt = 1. difference Δt = 2. difference Δt = 3. difference Δt = 4. difference Δt = 5. difference Δt = 6. difference Δt = 7. difference Δt = 8. difference Δt = 9. difference Δt = 10. difference Δt = 11. difference Δt = 12. difference Δt = 13. difference Δt = 14;24;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vf6d30c2f|en;en;43;3D laboratory: finding the relative humidity of air with a psychrometer;Psychrometric table, φ in per cent. Calculated for a ventilated psychrometer at 1013 hPa.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v9919a6e7|en;en;44;3D laboratory: finding the relative humidity of air with a psychrometer;First the system shows the whole experiment. Then you do it on your own.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v41cf33ae|en;en;45;3D laboratory: finding the relative humidity of air with a psychrometer;Controls: turn the scene with a finger or the mouse, zoom with two fingers. On a keyboard use the arrow keys, + and −. The camera does not change the readings.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -405,8 +413,8 @@
 2-3|v437e98f1|en;en;54;Calculation;Worked example;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vc4fafd5c|en;en;55;Calculation;The dry thermometer read 20 °C and the wet one 15 °C. How much water vapour is there in a room of 60 m³?;9;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v44f72334|en;en;56;Calculation;Table: row 20 °C, column Δt = 5: φ = 59 %.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf9d5a1fa|en;en;57;Calculation;Density: rho equals 0,59 times 17,2 is approximately 10,1 g/m³.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vae8a6dcb|en;en;58;Calculation;Mass: m equals 10,1 times 60 is approximately 610 g.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf9d5a1fa|en;en;57;Calculation;Density: rho equals 0.59 times 17.2 is approximately 10.1 g/m³.;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vae8a6dcb|en;en;58;Calculation;Mass: m equals 10.1 times 60 is approximately 610 g.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v1c7e5497|en;en;59;Calculation;Check: saturated air would hold 1032 g, and 610 g is less than that. More than half a litre of water is “invisible” in one room.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v86d75e40|en;en;60;Are these ideas right?;9. Are these ideas right?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vd2112db6|en;en;61;Are these ideas right?;1. “50% humidity means half the air is water”.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
@@ -427,100 +435,104 @@
 2-3|v6904a6f9|en;en;76;Around us and in technology;Computing. Write an algorithm that finds the 5-minute mean of the sensor readings.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|vf8b25215|en;en;77;Around us and in technology;A question of responsibility. A mask that follows breathing collects data on a person's sleep and condition. Who should be allowed to see it?;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
 2-3|v10601353|en;en;78;In real photographs;11. In real photographs;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v91a02326|en;en;79;In real photographs;No freely licensed real photograph has been added to this topic yet. All its images are drawings and 3D models.;10;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vcc569d46|en;en;80;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5dca71fa|en;en;81;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vee824322|en;en;82;Check yourself;1. What does relative humidity show?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0bbcff0f|en;en;83;Check yourself;A) The air temperature;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v553ade90|en;en;84;Check yourself;B) The weight of the air;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v362f369a|en;en;85;Check yourself;D) The wind speed;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb9deb20e|en;en;86;Check yourself;E) How close the air is to saturation;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9d7b0e57|en;en;87;Check yourself;Correct answer: E. φ = ρ / ρₜ.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbaadc893|en;en;88;Check yourself;2. What is the unit of absolute humidity?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v69b939cb|en;en;89;Check yourself;A) g/m³;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|veaca1dbb|en;en;90;Check yourself;B) %;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbfabd1f8|en;en;91;Check yourself;D) °C;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6a6c613b|en;en;92;Check yourself;E) Pa;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc3982553|en;en;93;Check yourself;Correct answer: A. It is the mass of vapour in 1 m³ of air.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|ve4a0d4be|en;en;94;Check yourself;3. What is φ if both thermometers of a psychrometer read the same?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v3ed64011|en;en;95;Check yourself;A) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc68f0e2f|en;en;96;Check yourself;B) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vfb020b2d|en;en;97;Check yourself;D) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd1b73dfc|en;en;98;Check yourself;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v677ff08e|en;en;99;Check yourself;Correct answer: D. In saturated air the wet cotton does not cool.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc3c7d4e3|en;en;100;Check yourself;4. What happens to relative humidity if a closed room is heated?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf21eb2e2|en;en;101;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vaf85de21|en;en;102;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6c14df14|en;en;103;Check yourself;D) It becomes 100%;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v96045c53|en;en;104;Check yourself;E) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb64f6404|en;en;105;Check yourself;Correct answer: E. ρₜ grows while the vapour mass stays the same.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9a3a8bae|en;en;106;Check yourself;5. What is the dew point?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v76dd96c5|en;en;107;Check yourself;A) The boiling point of water;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd51451f9|en;en;108;Check yourself;B) The temperature at which the vapour becomes saturated;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v7abb3d7e|en;en;109;Check yourself;D) The melting point of ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd45b3f2f|en;en;110;Check yourself;E) The highest temperature;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vafa9e7b1|en;en;111;Check yourself;Correct answer: B. Below it drops appear.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v601b82dc|en;en;112;Check yourself;6. ρ = 5 g/m³, ρₜ = 20 g/m³. What is φ?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf9bb3927|en;en;113;Check yourself;A) 4%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb611356e|en;en;114;Check yourself;B) 40%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v867ba70c|en;en;115;Check yourself;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v87c4c646|en;en;116;Check yourself;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v402d3029|en;en;117;Check yourself;Correct answer: D. 5 / 20 = 0.25.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vafb67abb|en;en;118;Check yourself;7. Why does the wet thermometer read lower?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc123c189|en;en;119;Check yourself;A) Water evaporates and takes heat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v52150563|en;en;120;Check yourself;B) Cotton is a cold material;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v4e9b8241|en;en;121;Check yourself;D) It is broken;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9db051aa|en;en;122;Check yourself;E) Water is always at 0 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd0c0f738|en;en;123;Check yourself;Correct answer: A. Evaporation removes the fastest molecules.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vdd0c0d7e|en;en;124;Check yourself;8. Why does a psychrometer need a fan?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8276a2c5|en;en;125;Check yourself;A) To heat the thermometer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd9ab04fb|en;en;126;Check yourself;B) To add water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6d79c1c3|en;en;127;Check yourself;D) To make noise;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vdd5c3993|en;en;128;Check yourself;E) To carry away the damp layer around the cotton;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v78f35b70|en;en;129;Check yourself;Correct answer: E. Otherwise the humidity comes out too high.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v067dff5f|en;en;130;Check yourself;9. What is fog made of?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v555047e6|en;en;131;Check yourself;A) Water vapour;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v43d6753a|en;en;132;Check yourself;B) Tiny drops of water;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9c864be6|en;en;133;Check yourself;D) Dust;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v37333c5d|en;en;134;Check yourself;E) Oxygen;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v41f8a259|en;en;135;Check yourself;Correct answer: B. Vapour is invisible but drops can be seen.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|ve2a7b098|en;en;136;Check yourself;10. What is a comfortable room humidity, roughly?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5c9ad560|en;en;137;Check yourself;A) 0–10%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9a341fe5|en;en;138;Check yourself;B) 90–100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5735cf88|en;en;139;Check yourself;D) 40–60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v5dc21587|en;en;140;Check yourself;E) 10–20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9c75fbda|en;en;141;Check yourself;Correct answer: D. Lower dries the skin, higher brings mould.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va2b3bfa6|en;en;142;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf26a7f2b|en;en;143;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va1c4e89e|en;en;144;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v354dc9af|en;en;145;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v6802cb46|en;en;146;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vbc142b42|en;en;147;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va4ffcdb9|en;en;148;Project: a humidity passport for the classroom;14. Project: a humidity passport for the classroom;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vb4af0592|en;en;149;Project: a humidity passport for the classroom;Task. Measure the classroom humidity for a week and suggest an airing schedule.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v2c6c2767|en;en;150;Project: a humidity passport for the classroom;Materials: two alcohol thermometers, cotton, water, a cardboard fan;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vc5af6324|en;en;151;Project: a humidity passport for the classroom;Limits: no mercury thermometers are used;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va3bc049b|en;en;152;Project: a humidity passport for the classroom;Product: a home-made psychrometer, a table and a recommendation;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v56378b38|en;en;153;Project: a humidity passport for the classroom;Testing: three times each day at the same hours, compared with a phone's weather app;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v69242ff7|en;en;154;Project: a humidity passport for the classroom;Improvement: fan for 1 and then 2 minutes and check that the result is steady;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1416d823|en;en;155;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0eee5bb6|en;en;156;Knowledge map;Interest. A mask that senses breathing;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1e2c7823|en;en;157;Knowledge map;Device. Humidity sensor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vfe9dcff9|en;en;158;Knowledge map;Phenomenon. Cooling by evaporation;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v06dc1eaf|en;en;159;Knowledge map;Topic. Relative humidity, psychrometer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v9b1cc184|en;en;160;Knowledge map;Experiment. Measuring in four places;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v610f7180|en;en;161;Knowledge map;Career. Agronomist, meteorologist, storage specialist;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vf75c0f15|en;en;162;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd973e6df|en;en;163;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v0eac140a|en;en;164;Wrap-up;Exercise 2.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd8d72f25|en;en;165;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va47a0627|en;en;166;Wrap-up;Teacher's guide (in Uzbek);2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v748d9131|en;en;167;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|va9541a2d|en;en;168;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|veca856ca|en;en;169;Sources;EurekAlert: humidity sensor in a mask, 11 March 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v930e1f43|en;en;170;Sources;MIT News: a panel that gets water from air, 11 June 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8a3adba5|en;en;171;Sources;OpenStax, College Physics, section 13.6.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd7fe7ce5|en;en;172;Sources;Flinn Scientific: sling psychrometer.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v1fe703a2|en;en;173;Sources;ASHRAE: psychrometer kit for schools.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|v8e9e6a42|en;en;174;Sources;The psychrometric table was calculated with the Magnus formula and a psychrometer constant of 6.62·10⁻⁴ 1/°C, and compared with the Flinn table for 21 °C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
-2-3|vd39a143c|en;en;175;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3ba5dd9|en;en;79;In real photographs;These are real photographs. All other images in this topic are drawings and 3D models.;8;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v961fb8e2|en;en;80;In real photographs;"A psychrometer at a weather station in Poland. The tip of the left thermometer is dry; the right one is wrapped in cloth whose end hangs into a water cup. The label says “ventilated”: the airflow carries away the moist layer around the cloth. For example, if the thermometers read 24 and 20 °C, then Δt = 4 °C and the table gives φ = 69 %.";30;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vcabaa8c8|en;en;81;In real photographs;Cropped.;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5eb95326|en;en;82;In real photographs;A psychrometer in a greenhouse. The dry thermometer (red) reads 25 °C and the wet one (blue) about 23 °C. With Δt ≈ 2 °C, the table in the lesson gives φ slightly above 80%. This instrument has no fan. Is the true humidity higher or lower than the table value?;23;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v072774e3|en;en;83;In real photographs;Cropped and reduced.;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vcc569d46|en;en;84;Check yourself;12. Check yourself;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5dca71fa|en;en;85;Check yourself;Ten questions. After each one read why the answer is right.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vee824322|en;en;86;Check yourself;1. What does relative humidity show?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0bbcff0f|en;en;87;Check yourself;A) The air temperature;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v553ade90|en;en;88;Check yourself;B) The weight of the air;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v362f369a|en;en;89;Check yourself;D) The wind speed;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb9deb20e|en;en;90;Check yourself;E) How close the air is to saturation;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9d7b0e57|en;en;91;Check yourself;Correct answer: E. φ = ρ / ρₜ.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbaadc893|en;en;92;Check yourself;2. What is the unit of absolute humidity?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v69b939cb|en;en;93;Check yourself;A) g/m³;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|veaca1dbb|en;en;94;Check yourself;B) %;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbfabd1f8|en;en;95;Check yourself;D) °C;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6a6c613b|en;en;96;Check yourself;E) Pa;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3982553|en;en;97;Check yourself;Correct answer: A. It is the mass of vapour in 1 m³ of air.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|ve4a0d4be|en;en;98;Check yourself;3. What is φ if both thermometers of a psychrometer read the same?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v3ed64011|en;en;99;Check yourself;A) 0%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc68f0e2f|en;en;100;Check yourself;B) 50%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vfb020b2d|en;en;101;Check yourself;D) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd1b73dfc|en;en;102;Check yourself;E) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v677ff08e|en;en;103;Check yourself;Correct answer: D. In saturated air the wet cotton does not cool.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc3c7d4e3|en;en;104;Check yourself;4. What happens to relative humidity if a closed room is heated?;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf21eb2e2|en;en;105;Check yourself;A) It rises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vaf85de21|en;en;106;Check yourself;B) Nothing changes;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6c14df14|en;en;107;Check yourself;D) It becomes 100%;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v96045c53|en;en;108;Check yourself;E) It falls;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb64f6404|en;en;109;Check yourself;Correct answer: E. ρₜ grows while the vapour mass stays the same.;6;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9a3a8bae|en;en;110;Check yourself;5. What is the dew point?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v76dd96c5|en;en;111;Check yourself;A) The boiling point of water;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd51451f9|en;en;112;Check yourself;B) The temperature at which the vapour becomes saturated;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v7abb3d7e|en;en;113;Check yourself;D) The melting point of ice;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd45b3f2f|en;en;114;Check yourself;E) The highest temperature;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vafa9e7b1|en;en;115;Check yourself;Correct answer: B. Below it drops appear.;4;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v601b82dc|en;en;116;Check yourself;6. ρ = 5 g/m³, ρₜ = 20 g/m³. What is φ?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf9bb3927|en;en;117;Check yourself;A) 4%;0;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb611356e|en;en;118;Check yourself;B) 40%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v867ba70c|en;en;119;Check yourself;D) 25%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v87c4c646|en;en;120;Check yourself;E) 100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v402d3029|en;en;121;Check yourself;Correct answer: D. 5 / 20 = 0.25.;3;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vafb67abb|en;en;122;Check yourself;7. Why does the wet thermometer read lower?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc123c189|en;en;123;Check yourself;A) Water evaporates and takes heat;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v52150563|en;en;124;Check yourself;B) Cotton is a cold material;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v4e9b8241|en;en;125;Check yourself;D) It is broken;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9db051aa|en;en;126;Check yourself;E) Water is always at 0 °C;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd0c0f738|en;en;127;Check yourself;Correct answer: A. Evaporation removes the fastest molecules.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vdd0c0d7e|en;en;128;Check yourself;8. Why does a psychrometer need a fan?;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8276a2c5|en;en;129;Check yourself;A) To heat the thermometer;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd9ab04fb|en;en;130;Check yourself;B) To add water;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6d79c1c3|en;en;131;Check yourself;D) To make noise;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vdd5c3993|en;en;132;Check yourself;E) To carry away the damp layer around the cotton;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v78f35b70|en;en;133;Check yourself;Correct answer: E. Otherwise the humidity comes out too high.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v067dff5f|en;en;134;Check yourself;9. What is fog made of?;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v555047e6|en;en;135;Check yourself;A) Water vapour;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v43d6753a|en;en;136;Check yourself;B) Tiny drops of water;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9c864be6|en;en;137;Check yourself;D) Dust;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v37333c5d|en;en;138;Check yourself;E) Oxygen;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v41f8a259|en;en;139;Check yourself;Correct answer: B. Vapour is invisible but drops can be seen.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|ve2a7b098|en;en;140;Check yourself;10. What is a comfortable room humidity, roughly?;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5c9ad560|en;en;141;Check yourself;A) 0–10%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9a341fe5|en;en;142;Check yourself;B) 90–100%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5735cf88|en;en;143;Check yourself;D) 40–60%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v5dc21587|en;en;144;Check yourself;E) 10–20%;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9c75fbda|en;en;145;Check yourself;Correct answer: D. Lower dries the skin, higher brings mould.;5;dastlab yashirin;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va2b3bfa6|en;en;146;Now the problems;13. Now the problems;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf26a7f2b|en;en;147;Now the problems;The workbook and the problems are on separate pages. Each task has a 3D scene, a spoken problem and step-by-step checking of your solution.;12;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va1c4e89e|en;en;148;Now the problems;Workbook;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v354dc9af|en;en;149;Now the problems;10 exercises;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v6802cb46|en;en;150;Now the problems;Problems;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vbc142b42|en;en;151;Now the problems;12 new problems at four levels;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va4ffcdb9|en;en;152;Project: a humidity passport for the classroom;14. Project: a humidity passport for the classroom;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vb4af0592|en;en;153;Project: a humidity passport for the classroom;Task. Measure the classroom humidity for a week and suggest an airing schedule.;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v2c6c2767|en;en;154;Project: a humidity passport for the classroom;Materials: two alcohol thermometers, cotton, water, a cardboard fan;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vc5af6324|en;en;155;Project: a humidity passport for the classroom;Limits: no mercury thermometers are used;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va3bc049b|en;en;156;Project: a humidity passport for the classroom;Product: a home-made psychrometer, a table and a recommendation;6;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v56378b38|en;en;157;Project: a humidity passport for the classroom;Testing: three times each day at the same hours, compared with a phone's weather app;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v69242ff7|en;en;158;Project: a humidity passport for the classroom;Improvement: fan for 1 and then 2 minutes and check that the result is steady;7;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1416d823|en;en;159;Knowledge map;15. Knowledge map;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0eee5bb6|en;en;160;Knowledge map;Interest. A mask that senses breathing;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1e2c7823|en;en;161;Knowledge map;Device. Humidity sensor;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vfe9dcff9|en;en;162;Knowledge map;Phenomenon. Cooling by evaporation;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v06dc1eaf|en;en;163;Knowledge map;Topic. Relative humidity, psychrometer;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v9b1cc184|en;en;164;Knowledge map;Experiment. Measuring in four places;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v610f7180|en;en;165;Knowledge map;Career. Agronomist, meteorologist, storage specialist;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vf75c0f15|en;en;166;Wrap-up;16. Wrap-up;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd973e6df|en;en;167;Wrap-up;Go back to your hypothesis from the laboratory. Was it confirmed? Answer each question with a measurement or an example.;11;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v0eac140a|en;en;168;Wrap-up;Exercise 2.3;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd8d72f25|en;en;169;Wrap-up;Tasks at three levels;2;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va47a0627|en;en;170;Wrap-up;Teacher's guide;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v748d9131|en;en;171;Wrap-up;Lesson plan, answers, assessment;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|va9541a2d|en;en;172;Sources;17. Sources;1;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|veca856ca|en;en;173;Sources;EurekAlert: humidity sensor in a mask, 11 March 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v930e1f43|en;en;174;Sources;MIT News: a panel that gets water from air, 11 June 2025.;5;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8a3adba5|en;en;175;Sources;OpenStax, College Physics, section 13.6.;4;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd7fe7ce5|en;en;176;Sources;Flinn Scientific: sling psychrometer.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v1fe703a2|en;en;177;Sources;ASHRAE: psychrometer kit for schools.;3;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|v8e9e6a42|en;en;178;Sources;The psychrometric table was calculated with the Magnus formula and a psychrometer constant of 6.62·10⁻⁴ 1/°C, and compared with the Flinn table for 21 °C.;14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
+2-3|vd39a143c|en;en;179;Sources;"All read on 25 December 2026. The text, drawings, questions and 3D model were made for this textbook. The 3D scene is not a photograph; it was made in Blender.";14;ochiq;avtomatik loyiha, muharrir o‘qimagan;yozuv yo‘q
