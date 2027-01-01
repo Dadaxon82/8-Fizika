@@ -11,7 +11,7 @@
 .v3-stage:focus-visible { box-shadow:0 0 0 3px #22d3ee; }
 .v3-stage canvas { display:block; width:100%; cursor:grab; }
 .v3-lbl { position:absolute; inset:0; pointer-events:none; }
-.v3-l { position:absolute; left:0; top:0; white-space:nowrap; font:600 .74rem Inter,sans-serif; color:#f8fafc; background:#0f172acc; border:1px solid #334155; padding:.12rem .4rem; border-radius:6px; }
+.v3-l { position:absolute; left:0; top:0; width:max-content; max-width:calc(100% - 6px); font:600 .74rem Inter,sans-serif; color:#f8fafc; background:#0f172acc; border:1px solid #334155; padding:.12rem .4rem; border-radius:6px; }
 .v3-l.sm { font-size:.68rem; }
 .v3-cam { position:absolute; right:.4rem; top:.4rem; display:flex; gap:.3rem; }
 .v3-btn { min-width:44px; min-height:44px; border-radius:10px; border:1px solid var(--line); background:#13213a; color:#e2e8f0; font:600 .85rem Inter,sans-serif; cursor:pointer; padding:0 .7rem; }
@@ -37,6 +37,7 @@
 .v3-nogl { padding:1rem; color:#e2e8f0; font-size:.9rem; }
 .v3-stage.nogl .v3-cam { display:none; }
 @media (max-width:860px){ .v3-grid { grid-template-columns:1fr; } }
+@media (max-width:560px){ .v3-stage:not(.nogl) { background:var(--panel-2); } .v3-cam { position:static; justify-content:flex-end; padding:.4rem; } } /* telefonda tugmalar chizma ostida: 3D yorliqlarni yopmaydi */
 
 /* Reja bandi: 7 qadam */
 .reja { border:1px solid var(--line); border-radius:16px; padding:1rem; margin:1rem 0; background:rgba(13,22,40,.5); }
@@ -79,6 +80,7 @@ table.lt td .why { display:block; font-size:.74rem; color:#fda4af; margin-top:.2
 .mfilter label { font-size:.78rem; color:var(--muted); display:flex; flex-direction:column; gap:.2rem; }
 .mfilter input, .mfilter select { min-height:44px; border-radius:10px; border:1px solid var(--line); background:#0b1424; color:#e2e8f0; padding:0 .6rem; font:inherit; }
 [data-theme="light"] .mfilter input, [data-theme="light"] .mfilter select { background:#fff; color:#0f172a; }
+@media(min-width:761px){ .mfilter label:first-child { grid-column:span 2; } }
 .mcard { border:1px solid var(--line); border-radius:14px; padding:.9rem 1rem; margin:.7rem 0; background:rgba(10,20,39,.6); }
 [data-theme="light"] .mcard { background:#fff; }
 .mcard .mh { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; font:600 .72rem 'JetBrains Mono',monospace; color:var(--muted); }
@@ -96,6 +98,7 @@ table.lt td .why { display:block; font-size:.74rem; color:#fda4af; margin-top:.2
 
 /* Natijalarim */
 .bar { height:12px; border-radius:999px; background:#1e293b; overflow:hidden; } .bar > i { display:block; height:100%; background:linear-gradient(90deg,#2563eb,#06b6d4); }
+[data-theme="light"] .bar { background:var(--panel-2); border:1px solid var(--line); } /* bo'sh shkala to'la ko'rinmasin: .ms-chiz bilan bir xil */
 .teacher { border:1px dashed var(--line); border-radius:14px; padding:.6rem 1rem; }
 .teacher summary { cursor:pointer; font-weight:700; min-height:44px; display:flex; align-items:center; }
 @media print {
@@ -114,7 +117,7 @@ a.btn { display:inline-flex; align-items:center; min-height:44px; padding:0 1.1r
 a.btn.primary { background:linear-gradient(135deg,#2563eb,#0e7490); color:#fff; } a.btn.secondary { border:1px solid var(--line); color:inherit; }
 .bobgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(19rem,1fr)); gap:1rem; }
 .bobgrid .card ul { padding-left:1.1rem; margin:.5rem 0; } .bobgrid .card li { margin:.25rem 0; }
-.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:.7rem; margin-top:1rem; } a.card { display:block; } /* havola-kartochkalar: mavzudagi .n-kart bilan bir xil */
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:.7rem; margin:1rem 0; } a.card { display:block; } /* havola-kartochkalar: mavzudagi .n-kart bilan bir xil */
 .author { display:flex; gap:1rem; align-items:center; } .author img { border-radius:16px; object-fit:cover; }
 .mtext { width:100%; min-height:3.2rem; border-radius:10px; border:1px solid var(--line); background:#0b1424; color:#e2e8f0; padding:.5rem .7rem; font:inherit; margin:.4rem 0; }
 [data-theme="light"] .mtext { background:#fff; color:#0f172a; }
@@ -145,6 +148,7 @@ a.btn.primary { background:linear-gradient(135deg,#2563eb,#0e7490); color:#fff; 
 .pt .plab { font-size:.82rem; color:var(--muted); font-weight:600; }
 .pt input[type=text], .pt select, .mfilter select, .mini input, table.t select { min-height:44px; padding:.45rem .7rem; border-radius:10px; border:1px solid #7c8aa0; background:#0a1427; color:#f1f5f9; font:inherit; max-width:100%; }
 table.t select { min-width:10.5rem; } /* tanlangan yozuv telefonda ham to'liq ko'rinadi */
+.pt input[type=text] { width:22rem; } @media(max-width:480px){ .pt input[type=text] { padding-inline:.5rem; } .pt input[type=text]::placeholder { font-size:.72em; } } /* «son va birlik, masalan: …» namunasi uch tilda sig'adi */
 [data-theme="light"] .pt input[type=text], [data-theme="light"] .pt select, [data-theme="light"] .mfilter select, [data-theme="light"] .mini input, [data-theme="light"] table.t select { background:#fff; color:#0f172a; }
 .pt input[readonly] { border-color:#059669; }
 .pt.opt-list { flex:1 1 100%; }

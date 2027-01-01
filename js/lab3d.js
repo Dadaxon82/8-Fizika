@@ -204,7 +204,9 @@
       // kamida 2x: 1x ekranda ham supersampling (chiziqlar tiniq), brauzer masshtabi o‘zgarsa ham yangilanadi
       this.renderer.setPixelRatio(Math.min(2, Math.max(1.5, window.devicePixelRatio || 1)));
       this.renderer.setSize(w, hh, false); this.renderer.domElement.style.width = '100%'; this.renderer.domElement.style.height = hh + 'px';
-      this.camera.aspect = w / hh; this.camera.updateProjectionMatrix(); this.W = w; this.Hh = hh;
+      this.camera.aspect = w / hh; this.W = w; this.Hh = hh;
+      // tor ekranda (balandlik kamida 240 px) sahnaning ikki cheti kesilmasin: gorizontal ko'rish burchagi keng ekrandagidek qoladi
+      this.camera.fov = 2 * Math.atan(Math.tan(Math.PI / 9) * Math.max(1, 1.6 * hh / w)) * 180 / Math.PI; this.camera.updateProjectionMatrix();
     }
     bindOrbit() {
       const el = this.renderer.domElement, st = this.stage; let drag = null; const pts = new Map();
@@ -248,13 +250,22 @@
       e._p = pos; e.style.display = '';
     }
     placeLabels() {
-      const v = new THREE.Vector3();
-      for (const k in this.lbl) {
-        const e = this.lbl[k]; if (!e._p || e.style.display === 'none') continue;
+      const v = new THREE.Vector3(), W = this.W, band = [], cam = this.stage.querySelector('.v3-cam');
+      const tug = cam.offsetTop < 60 ? cam.offsetWidth + 10 : 0; // kamera tugmalari sahna ustida turgan eni (telefonda ular ostida)
+      const L = Object.values(this.lbl).filter(e => e._p && e.style.display !== 'none').map(e => [e, e.offsetWidth, e.offsetHeight]);
+      for (const [e, w, q] of L) {
         v.set(...e._p).project(this.camera);
         if (v.z > 1) { e.style.visibility = 'hidden'; continue; }
         e.style.visibility = '';
-        e.style.transform = `translate(${((v.x + 1) / 2 * this.W).toFixed(1)}px,${((1 - v.y) / 2 * this.Hh).toFixed(1)}px) translate(-50%,-120%)`;
+        const X = (v.x + 1) / 2 * W, Y = (1 - v.y) / 2 * this.Hh; let x = X - w / 2, y = e.classList.contains('ost') ? Y + 4 : Y - q * 1.2; // «ost» — nuqta ostiga
+        // nuqtasi ko'rinib turgan yorliq chetda kesilmasin, tugma yoki boshqa yorliq bilan ustma-ust tushmasin
+        if (X > 0 && X < W && Y > 0 && Y < this.Hh) for (let n = 0; n < 5; n++) {
+          y = Math.max(3, Math.min(this.Hh - q - 3, y)); x = Math.max(3, Math.min(W - w - 3 - (y < 54 ? tug : 0), x));
+          const b = band.find(b => x < b[0] + b[2] && b[0] < x + w && y < b[1] + b[3] && b[1] < y + q); if (!b) break;
+          y = b[1] - q - 2 > 3 ? b[1] - q - 2 : b[1] + b[3] + 2;
+        }
+        band.push([x, y, w, q]);
+        e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
       }
     }
     buildControls() {
