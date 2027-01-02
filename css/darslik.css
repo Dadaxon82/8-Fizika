@@ -111,7 +111,7 @@ body { top:0!important; position:static!important; }
 [data-theme="light"] .doc-sec strong, [data-theme="light"] .quiz .q p, [data-theme="light"] .acc summary { color:#0f172a; }
 [data-theme="light"] .doc-sec h3 { color:#1d4ed8; }
 [data-theme="light"] .toc li a { color:#334155; } [data-theme="light"] .toc li a:hover, [data-theme="light"] .toc li a.on { background:#e0f2fe; color:#0f172a; }
-[data-theme="light"] .formula, [data-theme="light"] .readout, [data-theme="light"] .quiz .q, [data-theme="light"] .acc details { background:#f8fafc; border-color:#d5deea; }
+[data-theme="light"] .formula, [data-theme="light"] .readout, [data-theme="light"] .quiz .q, [data-theme="light"] .acc details { background:#f8fafc; border-color:#d5deea; } [data-theme="light"] .quiz label:hover { background:#e2e8f0; }
 [data-theme="light"] .readout { color:#1e293b; } [data-theme="light"] .readout b { color:#0e7490; }
 [data-theme="light"] table.t th, [data-theme="light"] .example > .ex-h { background:#e0f2fe; color:#0c4a6e; }
 [data-theme="light"] table.t tr:nth-child(even) td { background:#f8fafc; }
