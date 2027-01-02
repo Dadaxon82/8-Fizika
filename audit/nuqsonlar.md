@@ -1,6 +1,6 @@
 # 8-Fizika: nuqsonlar ro‘yxati
 
-Jami 50 nuqson: 43 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
+Jami 51 nuqson: 44 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
 
 Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jami 786 ta). Dalil ustunidagi yozuvlar [sinovlar.csv](sinovlar.csv) dagi sinov raqamlari; `*` — shu bilan boshlanadigan hamma qator; `DAST-` — o‘zgartirilmagan nusxada o‘tkazilgan sinov. `KROL-mavzu-…` va `NOM-mavzu-…` ga o‘qituvchi sahifalari qo‘shilmagan.
 
@@ -52,6 +52,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-48](#n-48) | O‘rta | Ko‘rinish | Chizma, grafik va topshiriq sahnasidagi ayrim yozuvlar chetdan kesilgan yoki bir-birini yopgan edi | Tuzatildi | — |
 | [N-49](#n-49) | O‘rta | Ko‘rinish | Ruscha va inglizcha sarlavha ayrim ekran enida til tugmalari ostiga kirib qolardi | Tuzatildi (umumiy uslub) | — |
 | [N-50](#n-50) | O‘rta | Fizika | Birlik va belgi registri uch sahifada buzilib chiqardi | Tuzatildi | — |
+| [N-51](#n-51) | O‘rta | Ko‘rinish | Yangi bosh sahifaning qidiruvi, bitta gapi va asosiy tugmasida nuqsonlar bor edi | Tuzatildi | — |
 | [N-09](#n-09) | Past | Audio | Inglizcha sahifada to‘xtatish tugmasi «Pause» deb nomlangan, xabar oynasi esa pleyer tugmalarini yopib qo‘yardi | Tuzatildi (umumiy modul) | — |
 | [N-23](#n-23) | Past | Test | Birlik ko‘paytuvchisi teskari yozilgan topshiriqlar bor edi | Tuzatildi | — |
 | [N-26](#n-26) | Past | Ko‘rinish | Telefonda ba’zi sahifalar gorizontal surilardi, yetti jadval umumiy uslubsiz qolgan edi | Tuzatildi | — |
@@ -206,7 +207,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Takrorlash yo‘li:** `index.html?lang=ru` ni asl nusxada oching.
 - **Sababi:** Bu sahifalarga lug‘at (`js/til/`) va umumiy paneldagi tanlagich qo‘shilmagan; boshida `f8-lang='uz'` majburan yozilgan edi.
 - **Fayl va joyi:** Bosh sahifa, 6 bob, 9 mustaqil laboratoriya, 51 o‘qituvchi sahifasi, 27 qo‘shimcha mavzu, masalalar, modellar, reja, glossariy va boshqa umumiy sahifalar; `js/til/`.
-- **Tuzatish:** Har sahifaga mavjud F8 mexanizmi bilan bitta tanlagich va to‘liq RU/EN lug‘at qo‘shildi: 107 lug‘at, 13 784 noyob matn. Ikkinchi tarjima tizimi yaratilmadi. Qolgan ikkitasi eski manzildan yo‘naltiradi: ular tanlangan til va hashni yangi sahifaga uzatadi (N-39).
+- **Tuzatish:** Har sahifaga mavjud F8 mexanizmi bilan bitta tanlagich va to‘liq RU/EN lug‘at qo‘shildi: 107 lug‘at, 13 845 noyob matn. Ikkinchi tarjima tizimi yaratilmadi. Qolgan ikkitasi eski manzildan yo‘naltiradi: ular tanlangan til va hashni yangi sahifaga uzatadi (N-39).
 - **Avval:** Tanlagich 0, RU/EN matn yo‘q.
 - **Keyin:** Hamma sahifada bitta tanlagich; yetishmagan kalit 0, tarjimasiz yozuv 0.
 - **Qayta sinov:** `KROL-*`: 786 PASS; `TIL-*`: 2891 PASS; [sinov/lugat_tekshir.py](sinov/lugat_tekshir.py)
@@ -477,8 +478,8 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Fayl va joyi:** `index.html`, `bob-1.html` – `bob-6.html`, `annotatsiya.html`, `masalalar.html`, `oqituvchi.html`.
 - **Tuzatish:** Hamma son fayllardan sanab to‘g‘rilandi.
 - **Avval:** «816», «2 tasi to‘liq tayyor».
-- **Keyin:** «1 122»; oltala bobda «10/10», «5/5», «4/4», «14/14», «8/8», «10/10 mavzu to‘liq».
-- **Qayta sinov:** `KROL-index-*`: 3 PASS; `KROL-bob-*`: 18 PASS; `KROL-annotatsiya-*`: 3 PASS
+- **Keyin:** Bosh sahifada «510 ta test savoli», «612 ta masala»; oltala bobda «10/10», «5/5», «4/4», «14/14», «8/8», «10/10 mavzu to‘liq».
+- **Qayta sinov:** `BOSH-son-*`: 3 PASS; `KROL-index-*`: 3 PASS; `KROL-bob-*`: 18 PASS; `KROL-annotatsiya-*`: 3 PASS
 - **Rasm:** [1-bob sahifasi, ruscha: avval va keyin](dalil/bob-1-ru.webp)
 
 <a id="n-28"></a>
@@ -825,6 +826,21 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Avval:** 3 sahifada.
 - **Keyin:** 0: hamma sahifa, uch til; zichlik modelining 8 sahnasi.
 - **Qayta sinov:** `BELGI-*`: 780 PASS; `DAST-BELGI-*`: 257 PASS, 3 FAIL
+
+<a id="n-51"></a>
+
+### N-51. Yangi bosh sahifaning qidiruvi, bitta gapi va asosiy tugmasida nuqsonlar bor edi
+
+**Daraja:** O‘rta. **Turi:** Ko‘rinish. **Holati:** Tuzatildi.
+
+- **Ta’siri:** Qidiruv hech narsa topmasa, o‘zbekcha xabar kitobda ishlatilmaydigan alifboda chiqardi: «Heç narsa topilmadi. Boşqa söz bilan urinib köring.» Klaviaturadagi oddiy belgilar bilan yozilgan «Joul-Lens», «ampere force», «kVt soat» topilmasdi. Mavzular ustidagi gap bob yakunlari va laboratoriyalar «asosan o‘zbek tilida» deb aytardi, holbuki ular uch tilda. «Mavzular» tugmasidagi oq yozuv kontrasti 3,3:1 edi (talab 4,5:1). «Reja bandi» inglizchada bu yerda «lesson step», ichki sahifalarda «plan item» deb atalgan edi. Telefonda ko‘rsatilmaydigan 205 KB surat ham yuklanardi.
+- **Takrorlash yo‘li:** Yangi bosh sahifaning qo‘shilishdan oldingi nusxasida «Joul-Lens» deb qidiring.
+- **Sababi:** Sahifa alohida ishda, audit tuzatishlari kirmagan nusxada tayyorlangan. Umumiy `js/bosh.js` o‘z so‘zlarini yangi alifboga o‘giradi, `css/bosh.css` esa tugmaning avvalgi och rangini qaytaradi.
+- **Fayl va joyi:** `index.html`, `js/bosh-malumot.js`, `js/til/index.js`, `css/v3.css`.
+- **Tuzatish:** Gap uch tilda yangilandi. Qidiruv ro‘yxatiga ekranga chiqmaydigan yozilish variantlari qo‘shildi, xabar kitob alifbosida qoladi. Tugma rangi `#0e7490` bilan yopildi. Tarjimalar bitta lug‘atga yig‘ildi: 147 kalit, ishlatilmaydigan 82 tasi chiqarildi. Tor ekranda bosh surat yuklanmaydi.
+- **Avval:** 48 ta kontrast, klaviatura va siljish o‘lchovidan 15 tasi yiqilgan; «Joul-Lens», «Джоуля-Ленца», «joule-lenz», «ampere force», «кВтч» natijasiz.
+- **Keyin:** 48 tasidan 48 tasi o‘tdi; har tilda 222 qidiruvning hammasi topildi, 41 xil yozilish kutilgan natijani berdi.
+- **Qayta sinov:** `BOSH-*`: 32 PASS; `KOR-*index*`: 48 PASS; `KROL-index-*`: 3 PASS
 
 ## Muallif e’tiboriga
 

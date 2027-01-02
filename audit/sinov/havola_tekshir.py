@@ -66,7 +66,10 @@ def bir(p):
             if v is None: continue
             if at == 'data-src' and e.tag != 'iframe': continue
             links.append((e.tag, at, v))
-    for m in re.finditer(r'url\(([^)]+)\)', s): links.append(('style', 'url', m[1].strip('\'"')))
+    uslub = [e.get('href').split('?')[0] for e in doc.iter('link') if e.get('rel') == 'stylesheet' and '//' not in e.get('href')]
+    for m in re.finditer(r'(?:(--[\w-]+)\s*:\s*)?url\(([^)]+)\)', s):  # maxsus xossadagi (--r:url(…)) manzil uni var() bilan chaqirgan uslub faylidan hisoblanadi
+        u = m[2].strip('\'"'); q = m[1] and next((h for h in uslub if 'var(' + m[1] in open(os.path.join(ROOT, h), encoding='utf-8').read()), None)
+        links.append(('style', 'url', os.path.normpath(os.path.join(os.path.dirname(q), u)).replace('\\', '/') if q else u))
     r['links'] = links
     # lug'at kalitlari
     ki = [(e.get('data-i')) for e in doc.iter() if isinstance(e.tag, str) and e.get('data-i')]
