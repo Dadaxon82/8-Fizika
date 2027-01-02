@@ -1,6 +1,6 @@
 # 8-Fizika: nuqsonlar ro‘yxati
 
-Jami 52 nuqson: 45 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
+Jami 52 nuqson: 50 tasi tuzatildi, 2 tasi qisman tuzatildi, 0 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
 
 Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jami 786 ta). Dalil ustunidagi yozuvlar [sinovlar.csv](sinovlar.csv) dagi sinov raqamlari; `*` — shu bilan boshlanadigan hamma qator; `DAST-` — o‘zgartirilmagan nusxada o‘tkazilgan sinov. `KROL-mavzu-…` va `NOM-mavzu-…` ga o‘qituvchi sahifalari qo‘shilmagan.
 
@@ -8,13 +8,8 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 | ID | Daraja | Turi | Nuqson | Holati | Ochiq sahifa holatlari |
 | --- | --- | --- | --- | --- | ---: |
-| [N-01](#n-01) | Yuqori | Audio | Nazariya bayoni yozib olinmagan (153 tadan 0 tasi bor) | Ochiq: ovoz yaratish vositasiga ruxsat kerak | 153 |
-| [N-34](#n-34) | Yuqori | Fizika | Nazariya, test va laboratoriya matnida 68 ta ilmiy xato bor edi | Qisman: 62 tasi tuzatildi, 6 tasi muallif qarorini kutadi | 18 |
-| [N-41](#n-41) | Yuqori | Audio | Matni tuzatilgan topshiriqlarning 97 ta eski yozuvi uzildi | Ochiq: yangi yozuv kerak, ovoz vositasiga ruxsat so‘ralgan | 88 |
+| [N-01](#n-01) | Yuqori | Audio | Nazariya bayoni yozib olinmagan edi (153 tadan 0 tasi bor) | Qisman: 1.1-mavzu uch tilda yozildi, qolgan 150 bayon qaror kutadi | 150 |
 | [N-03](#n-03) | O‘rta | Audio | Qo‘shimcha sahifalardagi ovoz tugmasi jim edi, yozib olingan bayoni ham yo‘q | Qisman: tugma ishlaydi yoki sababini aytadi, yozib olingan ovoz hali yo‘q | 132 |
-| [N-22](#n-22) | O‘rta | Fizika | Ijodiy topshiriqlarning namunaviy yechimi o‘z shartini bajarmaydi | Qisman: 1.1 tuzatildi, 84 tasi muallif qarorini kutadi | 252 |
-| [N-33](#n-33) | O‘rta | Fizika | Belgi izohlari kattalikka mos emasdi (93 ta) | Qisman: 93 tasi tuzatildi, 2 ta belgi muallif qarorini kutadi | 18 |
-| [N-37](#n-37) | O‘rta | Fizika | Misning solishtirma erish issiqligi manbalarda ikki xil | Ochiq: muallif qarori kerak | 6 |
 | [N-02](#n-02) | Yuqori | Audio | Nazariya pleyeri yozib olingan ovozdan umuman foydalanmasdi | Tuzatildi (umumiy modul) | — |
 | [N-04](#n-04) | Yuqori | Audio | Ikki ovoz bir vaqtda yangrardi, laboratoriya yuklanganda esa bayon uzilib qolardi | Tuzatildi (umumiy modullar va 51 laboratoriya) | — |
 | [N-05](#n-05) | Yuqori | Audio | Til almashganda bayon yangi tilda davom etmasdi | Tuzatildi (umumiy modullar va 51 laboratoriya) | — |
@@ -27,7 +22,9 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-29](#n-29) | Yuqori | Fizika | 5-bobdagi 47 ta «Yangi vaziyat» savolining saqlangan javobi noto‘g‘ri edi | Tuzatildi | — |
 | [N-30](#n-30) | Yuqori | Fizika | 16 ta topshiriqning birinchi yordamidagi formula buzilgan yoki boshqa topshiriqniki edi | Tuzatildi | — |
 | [N-31](#n-31) | Yuqori | Fizika | 6.2 mavzusida burchak «°C» bilan yozilgan edi (7 yechim) | Tuzatildi | — |
+| [N-34](#n-34) | Yuqori | Fizika | Nazariya, test va laboratoriya matnida 68 ta ilmiy xato bor edi | Tuzatildi | — |
 | [N-35](#n-35) | Yuqori | Fizika | Topshiriq matnida 173 ta xato bor edi (9 tasi yuqori darajali) | Tuzatildi | — |
+| [N-41](#n-41) | Yuqori | Audio | Matni tuzatilgan 42 topshiriqning eski yozuvi avvalgi matnni o‘qirdi | Tuzatildi; yangi yozuvlarni tinglab chiqish kerak | — |
 | [N-06](#n-06) | O‘rta | Audio | Yozuv yuklanmasa yoki internet uzilsa, tugma jim qolardi | Tuzatildi (umumiy modullar va 51 laboratoriya) | — |
 | [N-07](#n-07) | O‘rta | Audio | Qurilma ovozi formula va jadvallarni noto‘g‘ri o‘qirdi | Tuzatildi (umumiy modul) | — |
 | [N-08](#n-08) | O‘rta | Audio | 1.1 dagi uchta inglizcha yozuvning bosqich vaqtlari siljigan edi | Tuzatildi (1.1) | — |
@@ -37,11 +34,14 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-15](#n-15) | O‘rta | Til | Ruscha lug‘atlarda «Силы тока» deb yozilgan edi (to‘g‘risi «Сила тока») | Tuzatildi | — |
 | [N-18](#n-18) | O‘rta | Til | 1.1 tarjimasida ma’no va belgi xatolari bor edi | Tuzatildi (1.1) | — |
 | [N-19](#n-19) | O‘rta | Til | Inglizcha sahifalarda o‘nli vergul qolgan edi: formula, grafik va jadvallarda | Tuzatildi | — |
+| [N-22](#n-22) | O‘rta | Fizika | Ijodiy topshiriqlarning namunaviy yechimi o‘z shartini bajarmasdi | Tuzatildi; tanlangan qiymatlarni muallif ko‘rib chiqadi | — |
 | [N-24](#n-24) | O‘rta | Havola | `mavzu-4-2.html` da `id="manba"` ikki marta edi | Tuzatildi | — |
 | [N-25](#n-25) | O‘rta | Ko‘rinish | Oq yozuvli tugmalar kontrasti past edi | Tuzatildi (umumiy uslub) | — |
 | [N-28](#n-28) | O‘rta | Havola | Ochiq turgan model yoki masalalar sahifasida manzil hashi o‘zgarsa, sahna almashmasdi | Tuzatildi | — |
 | [N-32](#n-32) | O‘rta | Metodika | O‘qituvchi sahifalaridagi javob kaliti hozirgi mashqlarga mos emasdi (49 sahifa, 52 qator) | Tuzatildi | — |
+| [N-33](#n-33) | O‘rta | Fizika | Belgi izohlari kattalikka mos emasdi (93 ta), ikki belgi boshqa boblardagidan farq qilardi | Tuzatildi | — |
 | [N-36](#n-36) | O‘rta | Til | «N ga oshdi» va «N gacha oshdi» aralashgan edi (37 joy) | Tuzatildi | — |
+| [N-37](#n-37) | O‘rta | Fizika | Misning solishtirma erish issiqligi ko‘p ma’lumotnomadagidan ancha kichik berilgan edi | Tuzatildi | — |
 | [N-40](#n-40) | O‘rta | Fizika | Ikki laboratoriya noto‘g‘ri usulda topilgan sonni ham qabul qilardi | Tuzatildi (1.1 va 1.9); qolgan laboratoriyalar tekshirildi | — |
 | [N-42](#n-42) | O‘rta | Ko‘rinish | 3D ochilmaganda chiqadigan zaxira matni til bilan almashmas, tugmalar esa uni yopib turardi | Tuzatildi (umumiy modul) | — |
 | [N-43](#n-43) | O‘rta | Til | Interaktiv rasm va 3D sahna ichidagi yozuvlar tarjimasiz edi | Tuzatildi | — |
@@ -65,18 +65,18 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 <a id="n-01"></a>
 
-### N-01. Nazariya bayoni yozib olinmagan (153 tadan 0 tasi bor)
+### N-01. Nazariya bayoni yozib olinmagan edi (153 tadan 0 tasi bor)
 
-**Daraja:** Yuqori. **Turi:** Audio. **Holati:** Ochiq: ovoz yaratish vositasiga ruxsat kerak.
+**Daraja:** Yuqori. **Turi:** Audio. **Holati:** Qisman: 1.1-mavzu uch tilda yozildi, qolgan 150 bayon qaror kutadi.
 
-- **Ta’siri:** Mavzu sahifasidagi «Tinglash» tugmasi yozuv o‘rniga qurilma ovoziga tayanadi. Qurilmada o‘zbekcha yoki ruscha ovoz bo‘lmasa, o‘quvchi nazariyani eshita olmaydi.
-- **Takrorlash yo‘li:** `mavzu-1-1.html?lang=uz` ni o‘zbekcha ovozi yo‘q kompyuterda oching, «Tinglash» ni bosing: yozuv yo‘qligi haqida xabar chiqadi.
-- **Sababi:** 156 MP3 ichida faqat mashq, masala, laboratoriya qadami va xato izohi bor. Nazariya xatboshilari (`data-v`) uchun bo‘lak yozilmagan.
-- **Fayl va joyi:** `js/ovoz/*.js` xaritalarida `data-v` identifikatorlari yo‘q; `ovoz/` papkasida nazariya fayllari yo‘q.
-- **Tuzatish:** Pleyer yozuvni birinchi o‘qiydigan qilindi (N-02). 1.1-mavzu uchun uch tilda tahrirlangan o‘qish matni, qolgan 50 mavzu uchun matn loyihasi tayyor: `bayon/`. Ovoz yozish uchun modellarni yuklab olishga ruxsat kerak.
+- **Ta’siri:** Yozuvi yo‘q mavzuda «Tinglash» tugmasi qurilma ovoziga tayanadi. Qurilmada o‘zbekcha yoki ruscha ovoz bo‘lmasa, o‘quvchi nazariyani eshita olmaydi.
+- **Takrorlash yo‘li:** `mavzu-1-2.html?lang=uz` ni o‘zbekcha ovozi yo‘q kompyuterda oching, «Tinglash» ni bosing: yozuv yo‘qligi haqida xabar chiqadi. 1.1 da esa yozuv eshitiladi.
+- **Sababi:** 156 eski MP3 ichida faqat mashq, masala, laboratoriya qadami va xato izohi bor edi. Nazariya xatboshilari (`data-v`) uchun bo‘lak yozilmagan.
+- **Fayl va joyi:** `ovoz/1-1-*-nazariya.mp3` (3 yangi fayl), `js/ovoz/1-1.js`, `mavzu-1-1.html` (skriptlar tartibi); qolgan 50 mavzuda nazariya yozuvi yo‘q.
+- **Tuzatish:** Pleyer yozuvni birinchi o‘qiydigan qilindi (N-02). 1.1-mavzuning 182 xatboshisi uch tilda yozildi: tahrirlangan o‘qish matni, avvalgi yozuvlardagi modellar. `mavzu-1-1.html` da ovoz xaritasi pleyerdan oldin yuklanadigan qilindi: avval u 3D kutubxonadan keyin yuklanar, shu sababli sahifa to‘liq ochilmasdan bosilgan «Tinglash» yozuv o‘rniga qurilma ovozini ishga tushirardi. Qolgan mavzularga yozuv qo‘shilganda ham shu tartib kerak. Qolgan 50 mavzu uchun matn loyihasi tayyor: `bayon/`. Ularni yozishdan oldin 1.1 namunasini tinglab baholash va hajm bo‘yicha qaror kerak.
 - **Avval:** Yozuvi bor nazariy bayon: 0/153.
-- **Keyin:** Yozuvi bor nazariy bayon: 0/153. O‘qish matni: 153/153 (tahrirlangani 3 ta).
-- **Qayta sinov:** `AUDM-*-nazariya`: 153 FAIL; `NAZ-*`: 58 PASS
+- **Keyin:** Yozuvi bor nazariy bayon: 3/153 (1.1, 546 bo‘lak). O‘qish matni: 153/153 (tahrirlangani 3 ta). Yozuvlarni inson hali tinglamagan.
+- **Qayta sinov:** `AUDM-*-nazariya`: 3 PASS, 150 FAIL; `NAZ-*`: 58 PASS; `OVK-erta-tinglash-*`: 3 PASS
 
 <a id="n-02"></a>
 
@@ -90,7 +90,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Fayl va joyi:** `js/f8.js`: `speak`, `synthSay`, `say`.
 - **Tuzatish:** `V.speak()` avval shu tildagi yozuv bo‘lagini, u bo‘lmasa shu tildagi qurilma ovozini oladi. Boshqa til ovozi ishlatilmaydi. Ikkalasi ham bo‘lmasa, sababi tanlangan tilda aytiladi.
 - **Avval:** Sintezdan boshqa yo‘l yo‘q edi.
-- **Keyin:** Sinov xaritasi bilan yozuv birinchi ijro etiladi, sintez 0 marta chaqiriladi.
+- **Keyin:** Yozuvi bor mavzuda (1.1) avval yozuv ijro etiladi, sintez 0 marta chaqiriladi.
 - **Qayta sinov:** `NAZ-yozuv-birinchi-*`: 3 PASS; `NAZ-ovoz-yoq-*`: 3 PASS; `NAZ-zaxira-sintez-*`: 3 PASS
 
 <a id="n-03"></a>
@@ -180,7 +180,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Fayl va joyi:** `js/ovoz/1-1.js`: `W9.en`, `M2.en`, `M3.en`.
 - **Tuzatish:** Vaqtlar yozuvdagi haqiqiy pauzalarga moslandi.
 - **Avval:** Chegara gap o‘rtasida.
-- **Keyin:** Ulangan yozuvlardagi 9 807 bosqich chegarasining hammasi pauzaga tushadi.
+- **Keyin:** Ulangan yozuvlardagi 10 098 bosqich chegarasining hammasi pauzaga tushadi.
 - **Qayta sinov:** `AUD-*`: 246 PASS; `DAST-AUD-*`: 195 PASS, 3 FAIL; [audio.csv](audio.csv)
 
 <a id="n-09"></a>
@@ -343,7 +343,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Fayl va joyi:** `js/til/mavzu-1-1.js`, `js/uch/1-1.js`.
 - **Tuzatish:** Matnlar o‘zbekcha aslga moslandi. Qolgan 50 mavzuda topilgan tarjima xatolari ham tuzatildi, lekin ularning matni boshdan oxirigacha o‘qib chiqilmagan: [hisobot.md](hisobot.md), 10-bo‘lim.
 - **Avval:** 7 joyda farq.
-- **Keyin:** 1.1 da farq topilmadi. Uch tildagi 129 062 juft matnda sonlar solishtirildi: 101 tasida son so‘z bilan yozilgan (masalan, «2 marta ortsa» — “doubles”), haqiqiy farq yo‘q.
+- **Keyin:** 1.1 da farq topilmadi. Uch tildagi 129 324 juft matnda sonlar solishtirildi: 101 tasida son so‘z bilan yozilgan (masalan, «2 marta ortsa» — “doubles”), haqiqiy farq yo‘q.
 - **Qayta sinov:** [sinov/raqam_til.py](sinov/raqam_til.py)
 
 <a id="n-19"></a>
@@ -394,18 +394,18 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 <a id="n-22"></a>
 
-### N-22. Ijodiy topshiriqlarning namunaviy yechimi o‘z shartini bajarmaydi
+### N-22. Ijodiy topshiriqlarning namunaviy yechimi o‘z shartini bajarmasdi
 
-**Daraja:** O‘rta. **Turi:** Fizika. **Holati:** Qisman: 1.1 tuzatildi, 84 tasi muallif qarorini kutadi.
+**Daraja:** O‘rta. **Turi:** Fizika. **Holati:** Tuzatildi; tanlangan qiymatlarni muallif ko‘rib chiqadi.
 
-- **Ta’siri:** «Ish 100–200 J bo‘lsin» deyilgan, namunada 50 J chiqadi va shu bilan tugaydi. O‘quvchi noto‘g‘ri namunani ko‘radi.
-- **Takrorlash yo‘li:** `mashq-1-3.html#W10`, «Yechim namunasi».
+- **Ta’siri:** «Ish 100–200 J bo‘lsin» deyilgan, namunada 50 J chiqar va shu bilan tugardi. O‘quvchi noto‘g‘ri namunani ko‘rardi.
+- **Takrorlash yo‘li:** Asl nusxada `mashq-1-3.html#W10`, «Yechim namunasi».
 - **Sababi:** Namuna boshlang‘ich qiymatlar bilan yozilgan, tanlash qadami yozilmagan.
-- **Fayl va joyi:** `js/uch/*.js`: `W10`, `M12` (`chek`).
-- **Tuzatish:** 1.1 W10 namunasi: 75 min shartga tushmasligi va 1,2 mm da 12 min chiqishi ko‘rsatildi. Qolganlari `fizika.csv` da «N-22» belgisi bilan.
-- **Avval:** 102 ta ijodiy topshiriqdan 85 tasi.
-- **Keyin:** 84 tasi.
-- **Qayta sinov:** [fizika.csv](fizika.csv) (izoh ustuni)
+- **Fayl va joyi:** `js/uch/*.js`: `W10`, `M12` (`yechim`).
+- **Tuzatish:** Har namunaga tanlash qadami qo‘shildi: boshlang‘ich qiymat shartga tushmasligi aytiladi, bitta kattalik o‘zgartiriladi, qayta hisob shart bajarilganini ko‘rsatadi. 1.1 W10 dan boshqa 84 tasida yangi qiymatni audit tanladi: u shu topshiriqda o‘quvchiga ruxsat etilgan oraliqdan olingan, uch tilda bir xil.
+- **Avval:** 102 ta ijodiy topshiriqning 100 tasida oraliq sharti bor, 85 tasining namunasi uni bajarmasdi.
+- **Keyin:** 0: 100 namunaning hammasi o‘z shartini uch tilda bajaradi.
+- **Qayta sinov:** [sinov/namuna_shart.py](sinov/namuna_shart.py); [fizika.csv](fizika.csv) (izoh ustuni); `TOP-*-W10`: 153 PASS; `TOP-*-M12`: 153 PASS
 
 <a id="n-23"></a>
 
@@ -560,32 +560,32 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 <a id="n-33"></a>
 
-### N-33. Belgi izohlari kattalikka mos emasdi (93 ta)
+### N-33. Belgi izohlari kattalikka mos emasdi (93 ta), ikki belgi boshqa boblardagidan farq qilardi
 
-**Daraja:** O‘rta. **Turi:** Fizika. **Holati:** Qisman: 93 tasi tuzatildi, 2 ta belgi muallif qarorini kutadi.
+**Daraja:** O‘rta. **Turi:** Fizika. **Holati:** Tuzatildi.
 
 - **Ta’siri:** Masalan, v — «tezlik» deyilgan, birligi esa °/h; c — «issiqlik sig‘imi» deyilgan, birligi esa J/(kg·°C). O‘quvchi ikki kattalikni aralashtirardi.
 - **Takrorlash yo‘li:** Asl nusxada `masala-6-2.html#M8`, `mashq-1-8.html#W7`, belgilar jadvali.
 - **Sababi:** Izoh belgi bo‘yicha umumiy ro‘yxatdan olingan; o‘zbekcha izohda «solishtirma» so‘zi tushib qolgan.
 - **Fayl va joyi:** `js/uch/*.js`: `belgi`.
-- **Tuzatish:** Uch tildagi to‘g‘ri izohlar kiritildi. Ikki savol ochiq (F-461, F-479): 6.7–6.8 da FIK «F» bilan, 6.9 topshirig‘ida amplituda «M» bilan belgilangan, nazariyada esa boshqa belgi.
-- **Avval:** 93 ta izoh.
-- **Keyin:** 0; 2 ta belgi tanlovi ochiq.
-- **Qayta sinov:** [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) (Belgi izohi, Belgi)
+- **Tuzatish:** Uch tildagi to‘g‘ri izohlar kiritildi. Ikki belgi kitobning qolgan qismi bilan bir xil qilindi (F-461, F-479, ruxsat 02.01.2027): 6.7–6.8 da FIK «F» o‘rniga η, 6.9 da amplituda «M» o‘rniga Uₘ.
+- **Avval:** 93 ta izoh; 18 topshiriqda boshqacha belgi.
+- **Keyin:** 0.
+- **Qayta sinov:** [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) (Belgi izohi, Belgi); `TOP-mashq-6-7-*`: 30 PASS; `TOP-masala-6-8-*`: 36 PASS
 
 <a id="n-34"></a>
 
 ### N-34. Nazariya, test va laboratoriya matnida 68 ta ilmiy xato bor edi
 
-**Daraja:** Yuqori. **Turi:** Fizika. **Holati:** Qisman: 62 tasi tuzatildi, 6 tasi muallif qarorini kutadi.
+**Daraja:** Yuqori. **Turi:** Fizika. **Holati:** Tuzatildi.
 
 - **Ta’siri:** Eng muhimi 6.9 da edi: «rozetkada kuchlanish nol va 311 volt orasida o‘zgaradi». To‘g‘risi −311 va +311 volt orasida. Qolganlari shart yetishmasligi, noaniq ta’rif va noto‘g‘ri sonlar.
-- **Takrorlash yo‘li:** Asl nusxada `mavzu-6-9.html`, nazariya. Ochiq qolgani: `mavzu-1-7.html`, nazariya (F-035).
+- **Takrorlash yo‘li:** Asl nusxada `mavzu-6-9.html`, nazariya; `mavzu-1-7.html`, nazariya (F-035).
 - **Sababi:** Matnni soddalashtirishda shart yoki ishora tushib qolgan.
-- **Fayl va joyi:** Ochiq mavzular: 1.7, 2.2, 4.3, 4.8, 4.9, 5.6.
-- **Tuzatish:** Har biri uchun manba, qayta hisob va uch tildagi matn jadvalda, tuzatishlar kiritildi. F-035, F-107, F-213, F-243, F-258, F-347 da muallif maqsadi noaniq, ular o‘zgartirilmadi.
+- **Fayl va joyi:** `mavzu-*.html`, `mavzu-*-oqituvchi.html`, `js/til/mavzu-*.js`, `js/lab/bob*.js`.
+- **Tuzatish:** Har biri uchun manba, qayta hisob va uch tildagi matn jadvalda, tuzatishlar kiritildi. Muallif qarorini kutgan olti qator (F-035, F-107, F-213, F-243, F-258, F-347) 02.01.2027 da olingan ruxsat bilan kiritildi, avvalgi matni jadvalda turibdi.
 - **Avval:** 68 ta.
-- **Keyin:** 6 ta.
+- **Keyin:** 0.
 - **Qayta sinov:** [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) (Nazariya, Test, Laboratoriya); `LABT-*`: 18 PASS
 
 <a id="n-35"></a>
@@ -620,18 +620,18 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 <a id="n-37"></a>
 
-### N-37. Misning solishtirma erish issiqligi manbalarda ikki xil
+### N-37. Misning solishtirma erish issiqligi ko‘p ma’lumotnomadagidan ancha kichik berilgan edi
 
-**Daraja:** O‘rta. **Turi:** Fizika. **Holati:** Ochiq: muallif qarori kerak.
+**Daraja:** O‘rta. **Turi:** Fizika. **Holati:** Tuzatildi.
 
-- **Ta’siri:** Jadvalda 134 kJ/kg. Boshqa ma’lumotnomada taxminan 206 kJ/kg. `masala-2-1` M9 javobi shunga bog‘liq: 2,89 kg yoki 3,27 kg.
-- **Takrorlash yo‘li:** `mavzu-2-1.html`, solishtirma erish issiqligi jadvali.
-- **Sababi:** Qiymat OpenStax jadvalidan olingan; manbalar bir-biriga zid.
-- **Fayl va joyi:** `mavzu-2-1.html`, `js/uch/2-1.js` (M9).
-- **Tuzatish:** Ikki manba va ikki javob keltirildi (F-090, F-098), darslikka kiritilmadi.
-- **Avval:** 134 kJ/kg.
-- **Keyin:** O‘zgarmagan.
-- **Qayta sinov:** [Engineering Toolbox](https://www.engineeringtoolbox.com/fusion-heat-metals-d_1266.html); [HyperPhysics](https://hyperphysics.gsu.edu/hbase/tables/phase.html)
+- **Ta’siri:** Jadvalda 134 kJ/kg turardi, muhandislik ma’lumotnomalarida esa 200–210 kJ/kg. `masala-2-1` M9 javobi ham shunga bog‘liq: 2,89 kg yoki 3,27 kg.
+- **Takrorlash yo‘li:** Asl nusxada `mavzu-2-1.html`, solishtirma erish issiqligi jadvali.
+- **Sababi:** Qiymat OpenStax jadvalidan olingan. HyperPhysics ham shu sonni beradi, boshqa manbalarda u 1,5 marta katta.
+- **Fayl va joyi:** `mavzu-2-1.html`, `js/til/mavzu-2-1.js`, `js/uch/2-1.js` (M9), `masala-2-1.html`.
+- **Tuzatish:** Jadvalga 205 kJ/kg yozildi, manbasi ko‘rsatildi. M9 ning sharti, yechimi, javobi va uch tildagi ovozi yangilandi (F-090, F-098, ruxsat 02.01.2027).
+- **Avval:** 134 kJ/kg; M9 javobi 2,889 kg.
+- **Keyin:** 205 kJ/kg; M9 javobi 3,265 kg.
+- **Qayta sinov:** `TOP-masala-2-1-*-M9`: 3 PASS; [AZoM](https://www.azom.com/properties.aspx?ArticleID=597); [Engineering Toolbox](https://www.engineeringtoolbox.com/fusion-heat-metals-d_1266.html); [HyperPhysics](https://hyperphysics.gsu.edu/hbase/tables/phase.html)
 
 <a id="n-38"></a>
 
@@ -680,18 +680,18 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 
 <a id="n-41"></a>
 
-### N-41. Matni tuzatilgan topshiriqlarning 97 ta eski yozuvi uzildi
+### N-41. Matni tuzatilgan 42 topshiriqning eski yozuvi avvalgi matnni o‘qirdi
 
-**Daraja:** Yuqori. **Turi:** Audio. **Holati:** Ochiq: yangi yozuv kerak, ovoz vositasiga ruxsat so‘ralgan.
+**Daraja:** Yuqori. **Turi:** Audio. **Holati:** Tuzatildi; yangi yozuvlarni tinglab chiqish kerak.
 
-- **Ta’siri:** 41 topshiriqda «Ovozli shartni tinglash» yozuv o‘rniga shu tildagi qurilma ovozini oladi, u ham bo‘lmasa, sababini aytadi.
-- **Takrorlash yo‘li:** `mashq-1-3.html#W4`, «Ovozli shartni tinglash».
-- **Sababi:** Ilmiy tuzatish topshiriq matnini o‘zgartirdi, eski yozuv esa avvalgi xato matnni o‘qiydi.
-- **Fayl va joyi:** `js/ovoz/*.js`; ro‘yxati `audio.csv` da «uzilgan» deb belgilangan.
-- **Tuzatish:** Xato aytadigan yozuv xaritadan uzildi, MP3 fayllarning o‘zi saqlandi. Uzilgandan keyin shu tildagi ovozi yo‘q qurilmada tugma jim qolgan edi: yakuniy tekshiruvda topildi, `js/masala.js` da endi sababi tanlangan tilda aytiladi. Yangi matnni o‘sha ovoz bilan yozish kerak (N-01 bilan bitta vosita).
-- **Avval:** Yozuv bor edi, lekin tuzatilgan matnga zid.
-- **Keyin:** 97 bo‘lak yozilishi kerak.
-- **Qayta sinov:** `AUDT-*`: 3269 PASS, 97 FAIL; `YOQ-*`: 282 PASS; [audio.csv](audio.csv)
+- **Ta’siri:** O‘quvchi ekranda bitta shartni ko‘rib, quloqda boshqasini eshitardi. Auditning avvalgi bosqichida bunday yozuv uzib qo‘yilgan, o‘rniga qurilma ovozi ishlagan edi.
+- **Takrorlash yo‘li:** `dabf0a4` da `mashq-1-3.html#W4`, «Ovozli shartni tinglash».
+- **Sababi:** Ilmiy tuzatish topshiriq matnini o‘zgartirdi, yozuv esa eski matn bilan qolgan.
+- **Fayl va joyi:** `ovoz/*-2.mp3` (78 yangi fayl), `js/ovoz/*.js`; ro‘yxati `audio.csv` da.
+- **Tuzatish:** 100 bo‘lak yangi matn bilan, avvalgi yozuvlardagi modellarda yozildi va xaritaga ulandi. Eski MP3 fayllarning o‘zi saqlandi. Yozuvi yo‘q yoki yuklanmagan topshiriqda `js/masala.js` endi sababini tanlangan tilda aytadi: bu holat uch topshiriqda alohida sinaldi.
+- **Avval:** 100 bo‘lak tuzatilgan matnga zid edi.
+- **Keyin:** 0: 100 bo‘lakning hammasi ulandi.
+- **Qayta sinov:** `AUDT-*`: 3366 PASS; `YOQ-*`: 27 PASS; [audio.csv](audio.csv)
 
 <a id="n-42"></a>
 

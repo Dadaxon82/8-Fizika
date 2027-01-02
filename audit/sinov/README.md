@@ -85,6 +85,8 @@ Brauzer sinovlarini bittalab o‘tkazing: bir vaqtda bir nechtasi 16 GB xotirani
 | [yordam_tekshir.py](yordam_tekshir.py) | Birinchi va ikkinchi yordamdagi formulalar | — | `python yordam_tekshir.py $N\uch.json $N\yordam.json` |
 | [oqituvchi_kalit.py](oqituvchi_kalit.py) | O‘qituvchi sahifasidagi kalit hozirgi mashqlarga mosmi | — | `python oqituvchi_kalit.py $L $N\uch.json $N\fizika.json $N\kalit.json` |
 | [ga_gacha.py](ga_gacha.py) | «N ga oshdi» va «N gacha oshdi» | — | `python ga_gacha.py $N\uch.json $L $N\gacha.json` |
+| [namuna_shart.py](namuna_shart.py) | Ijodiy topshiriqning namunaviy yechimi o‘z shartini bajaradimi (uch tilda) | — | `python namuna_shart.py $N\uch.json $N\namuna.json` |
+| [audio_statik.py](audio_statik.py) | Ovoz xaritasi: fayl, bayt oralig‘i, kadr chegarasi, bo‘lak chekkasi, sukut, ustma-ustlik | — | `python audio_statik.py $L $N\audio.json` |
 | [matn_yig.py](matn_yig.py) | Nazariyaning o‘qish matnini yig‘adi | — | `python matn_yig.py 0/1 $N\matn.json` |
 | [korinish.py](korinish.py) | Dastlabki olti sahifa: siljish, kontrast, klaviatura, 200 % | `KOR-` | `python korinish.py` |
 | [korinish_hamma.py](korinish_hamma.py) | Hamma sahifa uch tilda: siljish, kontrast, til tugmalari, 200 % kattalashtirish | `KORH-` | `python korinish_hamma.py 0/1` |
@@ -112,7 +114,7 @@ Brauzer sinovlarini bittalab o‘tkazing: bir vaqtda bir nechtasi 16 GB xotirani
 | [ichki_oyna.py](ichki_oyna.py) | Ichki oynada (`iframe`) tanlagich 0, tili yuqoridagi tanlovga mosmi | `ICHKI-` | `python ichki_oyna.py 3`<br>`python ichki_oyna.py 3 webglsiz` |
 | [natija_til.py](natija_til.py) | «Natijalarim» sahifasi, CSV va tozalash oynasi uch tilda (sun’iy o‘quvchi) | `NATIJA-` | `python natija_til.py` |
 | [masala_filtr.py](masala_filtr.py) | Masalalar filtri: 27 havola, til almashishi, qidiruvni tozalash | `FILTR-` | `python masala_filtr.py` |
-| [umumiy_sinov.py](umumiy_sinov.py) | «Tinglash» tugmasi, yozuvi uzilgan topshiriqlar, qidiruv, glossariy, eski manzillar, 1.9 hisobi, zichlik modeli | `GLOSS-`, `L19-`, `QID-`, `TING-`, `YNL-`, `YOQ-`, `ZICH-` | `python umumiy_sinov.py tinglash`<br>`python umumiy_sinov.py yozuvsiz`<br>`python umumiy_sinov.py qidiruv`<br>`python umumiy_sinov.py lugat`<br>`python umumiy_sinov.py yonaltirish`<br>`python umumiy_sinov.py hisob19`<br>`python umumiy_sinov.py zichlik`<br>`python umumiy_sinov.py zichlik-oyna`<br>`python umumiy_sinov.py zichlik-gl` |
+| [umumiy_sinov.py](umumiy_sinov.py) | «Tinglash» tugmasi, yozuvi yo‘q topshiriq, qidiruv, glossariy, eski manzillar, 1.9 hisobi, zichlik modeli | `GLOSS-`, `L19-`, `QID-`, `TING-`, `YNL-`, `YOQ-`, `ZICH-` | `python umumiy_sinov.py tinglash`<br>`python umumiy_sinov.py yozuvsiz`<br>`python umumiy_sinov.py qidiruv`<br>`python umumiy_sinov.py lugat`<br>`python umumiy_sinov.py yonaltirish`<br>`python umumiy_sinov.py hisob19`<br>`python umumiy_sinov.py zichlik`<br>`python umumiy_sinov.py zichlik-oyna`<br>`python umumiy_sinov.py zichlik-gl` |
 | [lab_tuzatish.py](lab_tuzatish.py) | Laboratoriyadagi ilmiy tuzatishlar (1.7, 1.8, 6.5, 6.9) mustaqil hisob bilan | `LABT-` | `python lab_tuzatish.py` |
 | [yakun_usul.py](yakun_usul.py) | Yakuniy hisobda noto‘g‘ri usul natijasi rad etiladimi (1.4, 1.5, 1.8, 2.1, 2.5) | `USUL-` | `python yakun_usul.py` |
 

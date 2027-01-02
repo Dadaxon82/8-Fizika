@@ -6,6 +6,10 @@ from yadro import *
 TUR, QISM = sys.argv[1], sys.argv[2]; ISH = int(sys.argv[3]) if len(sys.argv) > 3 else 4; QO, BO = map(int, QISM.split('/'))
 P = sorted({x.group(1) for f in glob.glob(ILDIZ + '/mavzu-*-*.html') if (x := re.search(r'mavzu-(\d+-\d+)\.html$', f))}, key=lambda x: tuple(map(int, x.split('-'))))
 SIG = """async()=>{const O=window.__ms&&__ms.O;let r=0;const q=performance.now(),c=()=>__OV.cx?__OV.cx.currentTime:0;while(performance.now()-q<9000){const z=__OV.src[__OV.src.length-1];if(z){r=Math.max(r,__OV.rms());if(r>.01&&__OV.cx.currentTime-z.c0>.35)break}await new Promise(z=>setTimeout(z,40))}const z=__OV.src[__OV.src.length-1];return{r:(__OV.rng.slice(-1)[0]||[]).slice(0,2),d:z?z.d:0,dt:z?+(__OV.cx.currentTime-z.c0).toFixed(2):0,rms:+r.toFixed(4),n:__OV.src.length}}"""
+NAZ = """async til=>{const V=F8V.player,R=[],cx=new AudioContext();V.stop();document.querySelectorAll('details').forEach(d=>d.open=true);V.collect();
+for(let i=0;i<V.blocks.length;i++){const id=V.blocks[i].dataset.v,y=F8OVOZI[id][til],c=F8OVOZ[id][til].slice(-1)[0];__OV.rng.length=0;delete V.urls[id+til];const sid=V.sid;V.yozuvAyt(id,til,sid);const a=V.audioEl(),q=performance.now();let t=0;while(performance.now()-q<9000){await new Promise(z=>setTimeout(z,12));if(a.src===V.urls[id+til]&&a.currentTime>.05){t=a.currentTime;break}}
+const d=a.duration,b=await(await fetch(a.src)).arrayBuffer(),n=b.byteLength,s=(await cx.decodeAudioData(b)).getChannelData(0);V.halt();let e=0;for(let k=0;k<s.length;k+=7)e+=s[k]*s[k];const rms=Math.sqrt(e/(s.length/7)),r=__OV.rng[0]||[],ok=t>0&&y[0]==='ovoz/'+location.pathname.match(/\\d+-\\d+/)[0]+'-'+til+'-nazariya.mp3'&&String(r[0]).endsWith(y[0])&&r[1]===`bytes=${y[1]}-${y[2]-1}`&&n===y[2]-y[1]&&Math.abs(d-c)<.15&&rms>.05;R.push({id,ok,t:+t.toFixed(2),d:+d.toFixed(2),c,n,rms:+rms.toFixed(3),r:r.slice(0,2)})}
+cx.close();return R}"""
 async def topshiriq(s, bet, til):
     cx = await s.kontekst(); pg = await s.sahifa(cx, f'{bet}.html?lang={til}', '!!window.__ms'); ids = await pg.evaluate('__ms.tp.M.map(q=>q.id)'); yo = []
     for id in ids:
@@ -24,7 +28,10 @@ async def mavzu(s, m, til):
     b = pg.locator('.f8-listen, [data-f8-tingla], .listen-btn').first; n = await pg.evaluate("()=>[...document.querySelectorAll('[data-v]')].filter(e=>window.F8OVOZI&&F8OVOZI[e.dataset.v]).length"); jv = await pg.evaluate("document.querySelectorAll('main [data-v]').length")
     tn = await pg.evaluate("()=>{const b=[...document.querySelectorAll('main button,.page-hero button')].find(e=>/Tinglash|Слушать|Прослушать|Listen/.test(e.textContent)&&!e.closest('.nl,.ms,.nd'));if(!b)return null;b.scrollIntoView({block:'center'});b.setAttribute('data-sinov','1');return b.textContent.trim()}")
     if tn: await pg.click('[data-sinov]'); await pg.wait_for_timeout(700)
-    x = await pg.evaluate("()=>[__OV.xabar.slice(-1)[0]||'',__OV.faol().au]"); s.yoz(I + '-nazariya', B, til, f'Nazariya bayoni: «{tn}» bosiladi (qurilmada ovoz yo‘q)', '1 ta yozib olingan bayon eshitiladi', f"yozuvi bor xatboshi {n}/{jv}; xabar «{x[0]}»; faol ovoz {x[1]}", 'PASS' if n and x[1] else 'FAIL', rejim='nazariya bayoni', sharh='' if n else 'nazariya yozuvi hali yaratilmagan')
+    x = await pg.evaluate("()=>[__OV.xabar.slice(-1)[0]||'',__OV.faol().au]"); ol = f"yozuvi bor xatboshi {n}/{jv}; xabar «{x[0]}»; faol ovoz {x[1]}"; ok, kt = n and x[1], 'yozib olingan nazariy bayon eshitiladi'
+    if n:  # hamma xatboshi (yopiq va yashirinlari ham) pleyer orqali: fayl, bayt oralig'i, uzunlik, signal
+        R = await pg.evaluate(NAZ, til); X = [r for r in R if not r['ok']]; ok = ok and not X and len(R) == n == jv; kt = f'{jv} xatboshining hammasi shu tildagi yozuvdan eshitiladi: fayl, bayt oralig‘i, uzunlik va signal to‘g‘ri'; ol += f'; pleyerdan o‘tkazildi {len(R)}, to‘g‘ri {len(R) - len(X)}; eng past RMS {min(r["rms"] for r in R)}' + (f'; xato {X[:2]}' if X else '')
+    s.yoz(I + '-nazariya', B, til, f'Nazariya bayoni: «{tn}» bosiladi (qurilmada ovoz yo‘q)' + (', so‘ng hamma xatboshi navbat bilan ijro etiladi' if n else ''), kt, ol, 'PASS' if ok else 'FAIL', rejim='nazariya bayoni', sharh='' if n else 'nazariya yozuvi hali yaratilmagan')
     if await pg.evaluate('!!(window.__lab||window.__namuna)'):
         N = await pg.evaluate('(window.__lab||window.__namuna).Q'); await pg.evaluate("document.querySelector('.nl [data-a=ovoz]').scrollIntoView({block:'center',behavior:'instant'})"); await pg.evaluate("()=>{F8V.stop();__OV.src.length=0;__OV.rng.length=0}")
         for q in range(N):

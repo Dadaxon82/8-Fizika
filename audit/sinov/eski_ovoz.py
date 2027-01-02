@@ -6,6 +6,7 @@ import sys
 from yadro import *
 MV = sys.argv[1] if len(sys.argv) > 1 else '1-1'; LAB = '__namuna' if MV == '1-2' else '__lab'; ID = 'OVK-' if MV == '1-1' else f'OVK-{MV}-'
 KET = {'uz': 'ru', 'ru': 'en', 'en': 'uz'}
+NZ = '()=>__OV.faol().au>0||speechSynthesis.speaking'  # nazariya eshitilyapti: yozuv (1.1) yoki qurilma ovozi
 async def kuzat(s, sah, tayyor, bosish, holat, til, ad):
     cx = await s.kontekst(skriptlar=(ILGAK, "Object.defineProperty(window,'speechSynthesis',{value:undefined})")); pg = await s.sahifa(cx, sah.replace('TIL', til), tayyor)
     for b in bosish:
@@ -24,21 +25,23 @@ for t in ('uz', 'ru', 'en') if MV == '1-1' else ():
     s.qosh(kuzat, 'mashq-1-1.html?lang=TIL#W4', '!!window.__ms', [xato, 'article#W4 [data-a=xovoz]'], '()=>[__ms.X.holat,__ms.X.til]', t, 'xato izohi')
     s.qosh(kuzat, 'mavzu-1-1.html?lang=TIL', '!!window.__lab', ['.nl [data-a=keyin]', '.nl [data-a=ovoz]'], "()=>[document.querySelector('.nl [data-a=ovoz]').getAttribute('aria-pressed'),document.querySelector('.nl-cap').innerText.slice(0,30)]", t, 'laboratoriya bayoni')
 async def ikki(s, til):
-    """Nazariya qurilma ovozi bilan o'qilyapti, so'ng laboratoriya bayoni yoqiladi: ikkalasi birga yangramasligi kerak."""
-    cx = await s.kontekst(skriptlar=(ILGAK, "window.__SYNMS=15000", SINTEZ(['uz-UZ', 'ru-RU', 'en-US']))); pg = await s.sahifa(cx, f'mavzu-{MV}.html?lang={til}', f'!!window.{LAB}'); await pg.wait_for_timeout(600); await pg.click('[data-f8-listen]'); await pg.wait_for_function('speechSynthesis.speaking', timeout=9000); await pg.wait_for_timeout(400)
-    await pg.click('.nl [data-a=ovoz]'); await pg.wait_for_function('__OV.faol().wa===1', timeout=9000); await pg.wait_for_timeout(700); a = await pg.evaluate('()=>[__OV.faol().wa,speechSynthesis.speaking,F8V.player.state]')
+    """Nazariya o'qilyapti (yozuv yoki qurilma ovozi), so'ng laboratoriya bayoni yoqiladi: ikkalasi birga yangramasligi kerak."""
+    cx = await s.kontekst(skriptlar=(ILGAK, "window.__SYNMS=15000", SINTEZ(['uz-UZ', 'ru-RU', 'en-US']))); pg = await s.sahifa(cx, f'mavzu-{MV}.html?lang={til}', f'!!window.{LAB}'); await pg.wait_for_timeout(600); await pg.click('[data-f8-listen]'); await pg.wait_for_function(NZ, timeout=9000); await pg.wait_for_timeout(400)
+    await pg.click('.nl [data-a=ovoz]'); await pg.wait_for_function('__OV.faol().wa===1', timeout=9000); await pg.wait_for_timeout(700); a = await pg.evaluate('()=>[__OV.faol().wa,(%s)(),F8V.player.state]' % NZ)
     s.yoz(ID + f'ikki-ovoz-{til}', f'mavzu-{MV}.html', til, 'Nazariya o‘qilayotganda laboratoriya bayoni yoqiladi', 'bittasi yangraydi, nazariya pauzaga o‘tadi', f'laboratoriya ovozi {a[0]}, nazariya ovozi {a[1]}, nazariya pleyeri {a[2]}', a[0] == 1 and not a[1] and a[2] == 'paused', rejim='bitta ovoz'); await cx.close()
 async def erta(s, til):
     """3D sahna hali tayyor emas, o'quvchi «Tinglash»ni bosadi: sahna yuklangach bayon uzilmasligi kerak."""
     cx = await s.kontekst(skriptlar=(ILGAK, "window.__SYNMS=15000", SINTEZ(['uz-UZ', 'ru-RU', 'en-US']))); pg = await cx.new_page()
     async def sekin(r): await asyncio.sleep(3); await r.continue_()
     await pg.route('**/three.min.js*', sekin); await pg.goto(BAZA + f'mavzu-{MV}.html?lang={til}', wait_until='commit'); await pg.wait_for_function('window.F8V&&window.F8I&&F8I.lang', timeout=20000); await pg.evaluate('F8I.ready'); await pg.wait_for_timeout(200)
-    old = await pg.evaluate(f'!window.{LAB}'); await pg.click('[data-f8-listen]'); await pg.wait_for_function('speechSynthesis.speaking', timeout=9000); await pg.wait_for_function(f'!!window.{LAB}', timeout=30000); await pg.wait_for_timeout(1200); a = await pg.evaluate('()=>[speechSynthesis.speaking,F8V.player.state]')
-    s.yoz(ID + f'erta-tinglash-{til}', f'mavzu-{MV}.html', til, 'Laboratoriya yuklanmasdan «Tinglash» bosiladi', 'laboratoriya tayyor bo‘lgach ham bayon davom etadi', f'bosilganda laboratoriya tayyor emas: {old}; keyin o‘qish {a[0]}, pleyer {a[1]}', old and a[0] and a[1] == 'playing', rejim='erta bosish'); await cx.close()
+    old = await pg.evaluate(f'!window.{LAB}'); await pg.click('[data-f8-listen]'); await pg.wait_for_function(NZ, timeout=9000); await pg.wait_for_function(f'!!window.{LAB}', timeout=30000); await pg.wait_for_timeout(1200); a = await pg.evaluate('()=>[F8V.player.state,F8V.player.manba,__SYN.length,Object.keys(window.F8OVOZI||{}).some(k=>k[0]==="v")]')
+    try: await pg.wait_for_function(NZ, timeout=3000); eshit = True  # xatboshilar orasidagi qisqa jimlikda ham xato bermaydi
+    except Exception: eshit = False
+    s.yoz(ID + f'erta-tinglash-{til}', f'mavzu-{MV}.html', til, 'Laboratoriya yuklanmasdan «Tinglash» bosiladi', 'laboratoriya tayyor bo‘lgach ham bayon davom etadi' + ('; yozuvi bor mavzuda erta bosilganda ham yozuv eshitiladi' if a[3] else ''), f'bosilganda laboratoriya tayyor emas: {old}; keyin o‘qish {eshit}, pleyer {a[0]}, manba {a[1]}, qurilma ovozi {a[2]} marta', old and eshit and a[0] == 'playing' and (not a[3] or a[1] == 'yozuv' and a[2] == 0), rejim='erta bosish'); await cx.close()
 async def qadam(s, til):
-    """Nazariya qurilma ovozi bilan o'qilyapti, o'quvchi laboratoriya qadamlarini ovozsiz varaqlaydi va tajribani boshlaydi: bayon uzilmasligi kerak."""
-    cx = await s.kontekst(skriptlar=(ILGAK, "window.__SYNMS=15000", SINTEZ(['uz-UZ', 'ru-RU', 'en-US']))); pg = await s.sahifa(cx, f'mavzu-{MV}.html?lang={til}', f'!!window.{LAB}'); await pg.wait_for_timeout(600); await pg.click('[data-f8-listen]'); await pg.wait_for_function('speechSynthesis.speaking', timeout=9000); L = []
-    for ad, sel in (('keyingi qadam', '.nl [data-a=keyin]'), ('keyingi qadam', '.nl [data-a=keyin]'), ('oldingi qadam', '.nl [data-a=oldin]'), ('2D ko‘rinish', '.nl [data-a="2d"]')): await pg.click(sel); await pg.wait_for_timeout(350); L.append([ad] + await pg.evaluate('()=>[speechSynthesis.speaking,F8V.player.state]'))
+    """Nazariya o'qilyapti, o'quvchi laboratoriya qadamlarini ovozsiz varaqlaydi va tajribani boshlaydi: bayon uzilmasligi kerak."""
+    cx = await s.kontekst(skriptlar=(ILGAK, "window.__SYNMS=15000", SINTEZ(['uz-UZ', 'ru-RU', 'en-US']))); pg = await s.sahifa(cx, f'mavzu-{MV}.html?lang={til}', f'!!window.{LAB}'); await pg.wait_for_timeout(600); await pg.click('[data-f8-listen]'); await pg.wait_for_function(NZ, timeout=9000); L = []
+    for ad, sel in (('keyingi qadam', '.nl [data-a=keyin]'), ('keyingi qadam', '.nl [data-a=keyin]'), ('oldingi qadam', '.nl [data-a=oldin]'), ('2D ko‘rinish', '.nl [data-a="2d"]')): await pg.click(sel); await pg.wait_for_timeout(350); L.append([ad] + await pg.evaluate('()=>[(%s)(),F8V.player.state]' % NZ))
     s.yoz(ID + f'qadam-{til}', f'mavzu-{MV}.html', til, 'Nazariya o‘qilayotganda laboratoriya qadamlari ovozsiz varaqlanadi', 'nazariya bayoni uzilmaydi', L, all(x[1] and x[2] == 'playing' for x in L), rejim='bitta ovoz'); await cx.close()
 for t in ('uz', 'ru', 'en') if MV == '1-1' else ('ru',): s.qosh(ikki, t); s.qosh(erta, t); s.qosh(qadam, t)
 s.yur()

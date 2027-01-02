@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Umumiy sahifalarning uch tildagi ishi. Ishlatish: python umumiy_sinov.py <qism> [parallel]   (F8_BAZA, F8_ILDIZ, F8_CHIQISH)
 tinglash: bob va qo'shimcha sahifalardagi «Tinglash» tugmasi (qurilma ovozi bor va yo'q); qidiruv: masalalar qidiruvi va filtri; lugat: glossariy tartibi va mundarija;
-yozuvsiz: matni tuzatilgani uchun yozuvi uzilgan topshiriqlarda ovoz tugmasi; yonaltirish: eski namuna manzillari til va hashni saqlaydimi; hisob19: 1.9 yakuniy hisobida to'g'ri usul qabul, xato usul rad; zichlik, zichlik-gl: zichlik modeli."""
+yozuvsiz: yozuvi yo'q topshiriqda ovoz tugmasi (hozir hamma topshiriqning yozuvi bor, shuning uchun uch topshiriqniki sinov brauzeridagi xaritadan olib turiladi); yonaltirish: eski namuna manzillari til va hashni saqlaydimi; hisob19: 1.9 yakuniy hisobida to'g'ri usul qabul, xato usul rad; zichlik, zichlik-gl: zichlik modeli."""
 import glob, itertools, json, re, sys
 from yadro import *
 QISM = sys.argv[1]; PAR = int(sys.argv[2]) if len(sys.argv) > 2 else 4; ILD = ILDIZ; TIL = ('uz', 'ru', 'en')
@@ -94,20 +94,20 @@ async def zgl(s):
     zy(s, 'webglsiz', 'ru→en', 'WebGL o‘chirilgan brauzerda ochiladi', 'sababi tanlangan tilda yoziladi', f'«{a[:60]}» → «{b[:60]}»', 'WebGL' in a and 'Не удалось' in a and 'could not' in b); await cx.close()
 # ---------------------------------------------------------------- yozuvi yo'q topshiriq: tugma jim ishlamaydi
 def yozuvsizlar():
-    R = {}
+    R = {(p, t): [i] for p, i in (('mashq-1-3', 'W4'), ('masala-4-3', 'M5'), ('masala-2-1', 'M9')) for t in TIL}
     for f in glob.glob(ILD + '/js/ovoz/*.js'):
         m = os.path.basename(f)[:-3]; x = open(f, encoding='utf-8').read(); O = json.JSONDecoder().raw_decode(x[x.index('{', x.index('F8OVOZI=')):])[0]
         for i in [f'W{k}' for k in range(1, 11)] + [f'M{k}' for k in range(1, 13)]:
             for t in TIL:
-                if t not in O.get(i, {}): R.setdefault((('mashq-' if i[0] == 'W' else 'masala-') + m, t), []).append(i)
+                if t not in O.get(i, {}) and i not in (L := R.setdefault((('mashq-' if i[0] == 'W' else 'masala-') + m, t), [])): L.append(i)
     return R
 async def yoq(s, p, t, idlar, hol):
     boshqa = [x for x in ('ru-RU', 'en-US') if not x.startswith(t)][:1]; cx = await s.kontekst(skriptlar=(ILGAK, SINTEZ({'ovozli': ['uz-UZ', 'ru-RU', 'en-US'], 'boshqa': boshqa, 'royxatsiz': []}[hol]))); pg = await s.sahifa(cx, f'{p}.html?lang={t}', '!!window.__ms')
     for i in idlar:
-        await pg.evaluate("i=>{if(!(__ms.ochiq&&__ms.ochiq.id===i))document.querySelector(`[data-och=\"${i}\"]`).click();__SYN.length=0;__OV.xabar.length=0;const e=document.querySelector('.yaf-toast');if(e)e.textContent=''}", i); b = pg.locator(f'article#{i} [data-a=tingla]'); await b.wait_for(state='visible', timeout=8000); await b.click(); await pg.wait_for_timeout(1700 if hol == 'royxatsiz' else 700)
+        await pg.evaluate('i=>{delete F8OVOZI[i]}', i); await pg.evaluate("i=>{if(!(__ms.ochiq&&__ms.ochiq.id===i))document.querySelector(`[data-och=\"${i}\"]`).click();__SYN.length=0;__OV.xabar.length=0;const e=document.querySelector('.yaf-toast');if(e)e.textContent=''}", i); b = pg.locator(f'article#{i} [data-a=tingla]'); await b.wait_for(state='visible', timeout=8000); await b.click(); await pg.wait_for_timeout(1700 if hol == 'royxatsiz' else 700)
         kx = [x for x in pg.xato if 'WebGL' not in x]; L = await pg.evaluate('__SYN.map(x=>[x.v,x.t])'); X = [x for x in await pg.evaluate('__OV.xabar') if x.strip()]; h = await pg.evaluate('__ms.O.holat'); await b.click(); k = dict(hash='#' + i, rejim='topshiriq bayoni')
-        if hol == 'ovozli': s.yoz(f'YOQ-{p}-{t}-{i}-{hol}', p + '.html', t, f'{i}: yozuvi uzilgan, qurilmada shu til ovozi bor; «Tinglash» bosiladi', 'shart shu tildagi qurilma ovozi bilan o‘qiladi, xabar chiqmaydi', f'ovoz {sorted({x[0] for x in L})}; boshi «{(L or [["", ""]])[0][1][:60]}»; xabar {len(X)}', len(L) > 0 and all(x[0] and x[0].startswith(t) for x in L) and not X and not kx, **k)
-        else: s.yoz(f'YOQ-{p}-{t}-{i}-{hol}', p + '.html', t, f'{i}: yozuvi uzilgan, ' + ('qurilmada faqat boshqa til ovozi bor' if hol == 'boshqa' else 'qurilmada birorta ovoz yo‘q') + '; «Tinglash» bosiladi', 'boshqa til ovozi yangramaydi, sababi tanlangan tilda bir marta aytiladi', f'o‘qildi {len(L)}; xabar {len(X)} ta «{(X or [""])[-1][:90]}»', not L and len(X) == 1 and bool(re.search('[а-я]{4}', X[0])) == (t == 'ru') and (t == 'uz') == bool(re.search('[‘’]', X[0])) and not kx, **k)
+        if hol == 'ovozli': s.yoz(f'YOQ-{p}-{t}-{i}-{hol}', p + '.html', t, f'{i}: yozuvi olib qo‘yilgan, qurilmada shu til ovozi bor; «Tinglash» bosiladi', 'shart shu tildagi qurilma ovozi bilan o‘qiladi, xabar chiqmaydi', f'ovoz {sorted({x[0] for x in L})}; boshi «{(L or [["", ""]])[0][1][:60]}»; xabar {len(X)}', len(L) > 0 and all(x[0] and x[0].startswith(t) for x in L) and not X and not kx, **k)
+        else: s.yoz(f'YOQ-{p}-{t}-{i}-{hol}', p + '.html', t, f'{i}: yozuvi olib qo‘yilgan, ' + ('qurilmada faqat boshqa til ovozi bor' if hol == 'boshqa' else 'qurilmada birorta ovoz yo‘q') + '; «Tinglash» bosiladi', 'boshqa til ovozi yangramaydi, sababi tanlangan tilda bir marta aytiladi', f'o‘qildi {len(L)}; xabar {len(X)} ta «{(X or [""])[-1][:90]}»', not L and len(X) == 1 and bool(re.search('[а-я]{4}', X[0])) == (t == 'ru') and (t == 'uz') == bool(re.search('[‘’]', X[0])) and not kx, **k)
     await cx.close()
 if QISM == 'yozuvsiz':
     FAQAT = [x for x in os.environ.get('F8_FAQAT', '').split(',') if x]  # masalan: F8_FAQAT=mashq-1-3,masala-1-4
