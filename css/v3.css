@@ -156,7 +156,7 @@ table.t select { min-width:10.5rem; } /* tanlangan yozuv telefonda ham to'liq ko
 .opt-list input { width:1.15rem; height:1.15rem; flex:none; }
 .bq > p:first-of-type { display:inline; } .bq { margin:.2rem 0 .5rem; } .bl { font-weight:800; }
 .sub.done > .bq::after { content:" ✓"; color:#16a34a; font-weight:800; }
-.mst { margin-left:auto; color:#16a34a; font-weight:700; }
+.mst { margin-left:auto; color:#16a34a; font-weight:700; } [data-theme="light"] .mst { color:#15803d; }
 .mlist .mcard { content-visibility:auto; contain-intrinsic-size:auto 320px; scroll-margin-top:5.5rem; }
 .doc-sec, .reja, .mcard, .card[id] { scroll-margin-top:5.5rem; }
 .doc-sec.gap { margin-top:1.2rem; }

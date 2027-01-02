@@ -14,6 +14,13 @@
   const btn = $('.menu-toggle'), nav = $('.nav-links');
   btn?.addEventListener('click', () => { const o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', String(o)); btn.textContent = o ? '✕' : '☰'; });
   $$('.nav-links a').forEach(a => a.addEventListener('click', () => { nav?.classList.remove('open'); if (btn) { btn.textContent = '☰'; btn.setAttribute('aria-expanded', 'false'); } }));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav?.classList.contains('open')) { nav.classList.remove('open'); if (btn) { btn.textContent = '☰'; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } } });
+
+  /* ---------- Keng jadval klaviatura bilan ham surilsin (Safari surish maydoniga o‘zi fokus bermaydi) ---------- */
+  if ('ResizeObserver' in window) {
+    const ro = new ResizeObserver(es => es.forEach(({ target }) => { const e = target.closest('.tw'); e.scrollWidth > e.clientWidth + 1 && !$('a,button,input,select,textarea', e) ? e.tabIndex = 0 : e.removeAttribute('tabindex'); }));
+    $$('.tw, .tw > table').forEach(e => ro.observe(e));
+  }
 
   /* ---------- Kun / tun rejimi ---------- */
   $$('.theme-btn').forEach(b => b.addEventListener('click', () => {
@@ -40,6 +47,15 @@
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { joriy = e.target.id; belgila(); } }), { rootMargin: '-30% 0px -60% 0px' });
     links().forEach(a => { const el = document.getElementById(a.getAttribute('href').slice(1)); if (el) io.observe(el); });
     window.addEventListener('f8:lang', belgila);
+  }
+
+  /* ---------- Bo‘lim havolasi bilan ochilgan sahifa ----------
+     Yuqoridagi rasm, formula va modellar keyinroq kattalashib, bo‘limni surib yuboradi: o‘quvchi o‘zi harakat qilguncha u joyida ushlab turiladi. */
+  const bolim = /^#[\w.-]+$/.test(location.hash) && performance.getEntriesByType('navigation')[0]?.type === 'navigate' && document.getElementById(location.hash.slice(1));
+  if (bolim && 'ResizeObserver' in window) {
+    const ko = new ResizeObserver(() => bolim.scrollIntoView({ behavior: 'instant' })), qoy = () => ko.disconnect();
+    ko.observe(document.body); ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(x => addEventListener(x, qoy, { once: true, passive: true }));
+    addEventListener('load', () => requestAnimationFrame(() => setTimeout(qoy, 4000))); // orqa fonda ochilgan varaqda ko‘ringandan keyin
   }
 
   /* ---------- Nusxa olish ---------- */
