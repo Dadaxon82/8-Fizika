@@ -49,6 +49,7 @@ Brauzer sinovlarini bittalab o‘tkazing: bir vaqtda bir nechtasi 16 GB xotirani
 | [krol.py](krol.py) | Hamma sahifa uch tilda ochiladi: xato, yuklanmagan fayl, tanlagich soni, tarjimasiz matn, telefonda siljish | `KROL-` | `python krol.py http://127.0.0.1:8460/8-Fizika/ $N\krol.json` |
 | [havola_tekshir.py](havola_tekshir.py) | Fayllar, havolalar, sahifa ichidagi nishonlar, takror `id`, lug‘at kalitlari, ovoz xaritasi | `HAV-` | `python havola_tekshir.py $L --out $N` |
 | [bosh_sahifa.py](bosh_sahifa.py) | Bosh sahifa: 51 mavzu va 6 bob nomi, sonlari, qidiruv (har mavzu va atama, yozilish variantlari, til, klaviatura), suratlar yuklanishi | `BOSH-` | `python bosh_sahifa.py` |
+| [ustida.py](ustida.py) | Sichqoncha ostidagi yozuvlar: 78 testli sahifada test varianti, telefonda bosish, yetti xil sahifada boshqa tugma, havola va jadvallar | `USTI-` | `python ustida.py` |
 | [marshrut.py](marshrut.py) | 56 noyob hash manzil kerakli sahna yoki filtrni ochadimi (avval `havola_tekshir.py`) | `MAR-` | `python marshrut.py $N\statik.json $N\marshrut.json http://127.0.0.1:8460/8-Fizika/` |
 | [yonalish.py](yonalish.py) | Hash manzillar: haqiqiy bosish, yangilash, ortga va oldinga | `YON-` | `python yonalish.py` |
 | [til_holat.py](til_holat.py) | UZ → RU → EN → UZ: matn, javob, urinish, ball va tajriba holati; yangilash, o‘tish, ortga | `TIL-` | `python til_holat.py` |

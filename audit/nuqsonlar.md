@@ -1,6 +1,6 @@
 # 8-Fizika: nuqsonlar ro‘yxati
 
-Jami 51 nuqson: 44 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
+Jami 52 nuqson: 45 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
 
 Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jami 786 ta). Dalil ustunidagi yozuvlar [sinovlar.csv](sinovlar.csv) dagi sinov raqamlari; `*` — shu bilan boshlanadigan hamma qator; `DAST-` — o‘zgartirilmagan nusxada o‘tkazilgan sinov. `KROL-mavzu-…` va `NOM-mavzu-…` ga o‘qituvchi sahifalari qo‘shilmagan.
 
@@ -53,6 +53,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-49](#n-49) | O‘rta | Ko‘rinish | Ruscha va inglizcha sarlavha ayrim ekran enida til tugmalari ostiga kirib qolardi | Tuzatildi (umumiy uslub) | — |
 | [N-50](#n-50) | O‘rta | Fizika | Birlik va belgi registri uch sahifada buzilib chiqardi | Tuzatildi | — |
 | [N-51](#n-51) | O‘rta | Ko‘rinish | Yangi bosh sahifaning qidiruvi, bitta gapi va asosiy tugmasida nuqsonlar bor edi | Tuzatildi | — |
+| [N-52](#n-52) | O‘rta | Ko‘rinish | Tanlanayotgan test variantining yozuvi kunduzgi ko‘rinishda ko‘rinmay qolardi | Tuzatildi | — |
 | [N-09](#n-09) | Past | Audio | Inglizcha sahifada to‘xtatish tugmasi «Pause» deb nomlangan, xabar oynasi esa pleyer tugmalarini yopib qo‘yardi | Tuzatildi (umumiy modul) | — |
 | [N-23](#n-23) | Past | Test | Birlik ko‘paytuvchisi teskari yozilgan topshiriqlar bor edi | Tuzatildi | — |
 | [N-26](#n-26) | Past | Ko‘rinish | Telefonda ba’zi sahifalar gorizontal surilardi, yetti jadval umumiy uslubsiz qolgan edi | Tuzatildi | — |
@@ -841,6 +842,21 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Avval:** 48 ta kontrast, klaviatura va siljish o‘lchovidan 15 tasi yiqilgan; «Joul-Lens», «Джоуля-Ленца», «joule-lenz», «ampere force», «кВтч» natijasiz.
 - **Keyin:** 48 tasidan 48 tasi o‘tdi; har tilda 222 qidiruvning hammasi topildi, 41 xil yozilish kutilgan natijani berdi.
 - **Qayta sinov:** `BOSH-*`: 32 PASS; `KOR-*index*`: 48 PASS; `KROL-index-*`: 3 PASS
+
+<a id="n-52"></a>
+
+### N-52. Tanlanayotgan test variantining yozuvi kunduzgi ko‘rinishda ko‘rinmay qolardi
+
+**Daraja:** O‘rta. **Turi:** Ko‘rinish. **Holati:** Tuzatildi.
+
+- **Ta’siri:** Sichqoncha test varianti ustiga borsa, fon to‘q ko‘k bo‘lib, to‘q yozuv unda deyarli yo‘qolardi: kontrast 1,1:1 (talab 4,5:1). Telefonda barmoq bilan bosilgan variant ham shu holatda qolardi. Kunduzgi ko‘rinish saytning odatdagi ko‘rinishi, xato esa 78 testli sahifaning hammasiga tegishli edi.
+- **Takrorlash yo‘li:** `mavzu-1-1` ni kunduzgi ko‘rinishda oching va test varianti ustiga sichqonchani olib boring.
+- **Sababi:** `css/darslik.css` da sichqoncha ostidagi fon faqat tungi ko‘rinishga mo‘ljallangan. Auditning ko‘rinish sinovlari bu holatni o‘lchamagan edi, shuning uchun xato avvalgi hisobotga kirmagan.
+- **Fayl va joyi:** `css/darslik.css`, 114-qator.
+- **Tuzatish:** Kunduzgi ko‘rinishga och fon qo‘shildi (`#e2e8f0`). Shu holatni o‘lchaydigan doimiy sinov yozildi: `ustida.py`.
+- **Avval:** `mavzu-1-1` da sichqoncha ostida ham, telefonda bosilganda ham 1,1:1.
+- **Keyin:** 78 testli sahifaning hammasida va telefonda 11,9:1. Yetti xil sahifadagi boshqa tugma, havola va jadvallarda sichqoncha ostidagi yozuvlar ikkala ko‘rinishda ham talabga mos.
+- **Qayta sinov:** `USTI-*`: 95 PASS
 
 ## Muallif e’tiboriga
 

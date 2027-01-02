@@ -6,13 +6,13 @@ Sana: 02.01.2027. Tarmoq: `8-fizika-yakuniy-audit`. Tasdiqlovchi: Dadaxon ustoz.
 
 ## 1. Qisqa xulosa
 
-- **Qamrov.** 262 sahifa uch tilda, ya’ni 786 holatning hammasi brauzerda ochildi. 39 053 ta sinov natijasi yozildi, yana 4 363 tasi taqqoslash uchun o‘zgartirilmagan nusxada olingan.
+- **Qamrov.** 262 sahifa uch tilda, ya’ni 786 holatning hammasi brauzerda ochildi. 39 148 ta sinov natijasi yozildi, yana 4 363 tasi taqqoslash uchun o‘zgartirilmagan nusxada olingan.
 - **Til tanlagichi.** Yuqori panelida bitta umumiy tanlagich bor sahifa holatlari: 462 → 786. 51 ichki va 9 mustaqil laboratoriyada, topshiriq, model va to‘liq ekran oynalarida ichki tanlagich 0 ta.
 - **Tarjima.** Tarjimasiz 109 sahifadan 107 tasiga ruscha va inglizcha lug‘at qo‘shildi, ikki eski manzil tanlangan tilni yangi sahifaga uzatadi (N-10, N-39). Mavzulardagi doimiy yozuvlar (N-17), laboratoriya xabarlari (N-16), 3D sahna va interaktiv rasm yozuvlari (N-43), darslik rasmlari (N-46) tarjima qilindi. Yetishmagan kalit qolmadi. Bitta joy ataylab qoldirildi: 3D sahna yuklanguncha bir lahza ko‘rinadigan (WebGL siz qurilmada esa doimiy) 51 rasm to‘plamidagi birliklar o‘zbekcha (10-bo‘lim).
 - **Nazariya ovozi.** 153 nazariy bayondan 0 tasining yozuvi bor. O‘qish matni 153 tasi uchun tayyor, lekin ovozni yozish uchun model yuklab olishga ruxsat kerak (N-01).
 - **Mashq, masala, laboratoriya va yordam ovozi.** 4 653 bo‘lakdan 4 556 tasi haqiqiy tugma bilan ijro etildi va texnik sinovdan o‘tdi. Matni tuzatilgan topshiriqlarning 97 bo‘lagi uzildi: eski yozuv xato matnni o‘qirdi, yangisini yozish kerak (N-41). Yozuvlarni inson hali tinglamagan.
 - **Fizika.** 922 sonli topshiriqning asosiy javobi mustaqil hisoblandi, 922 tasi mos. «Yangi vaziyat» savollarining 922 tasidan 922 tasi mos (47 kalit tuzatildi). Matn, formula, belgi va kalitlarda jami 497 xato tasdiqlangan edi: 487 tasi tuzatildi, 10 tasi muallif qarorini kutmoqda.
-- **Nuqsonlar.** 51 nuqsondan 44 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq: [nuqsonlar.md](nuqsonlar.md).
+- **Nuqsonlar.** 52 nuqsondan 45 tasi tuzatildi, 4 tasi qisman tuzatildi, 3 tasi ochiq: [nuqsonlar.md](nuqsonlar.md).
 - **Jadvaldan tashqari matn o‘zgarishlari.** Tarjima va sinov paytida o‘zbekcha matnda yana 157 ta kichik o‘zgarish qilindi (310 joy): imlo, birlik, eskirgan son, noaniq yozuv. Ular tasdiqlangan jadvalda yo‘q edi, shuning uchun avvalgi va hozirgi matni bilan alohida berildi: [qoshimcha-ozgarishlar.csv](qoshimcha-ozgarishlar.csv). Ma’qul kelmaganini qaytarish mumkin.
 
 ## 2. Ustozdan kutilayotgan qarorlar
@@ -56,8 +56,9 @@ O‘nta ilmiy savol (2-qator). Sahifalarda hozir avvalgi matn turibdi:
 | Loyiha | GitHub: `Dadaxon82/8-Fizika`, sayt manzili `https://dadaxon82.github.io/8-Fizika/` |
 | Asos | `main`, commit `48b11c3` (o‘zgartirilmagan) |
 | Tekshirilgan dastlabki nusxa | Commit `dc4c609`: ishchi papkadagi yangi nashr hech narsa o‘zgartirilmasdan saqlangan |
-| Sinalgan oxirgi kod | Commit `3e9e34e`, 1–4-bob suratlari (`1a34fde`, 01.01.2027) bilan birga. Undan keyin saytda faqat bosh sahifa o‘zgardi (`3e45d80`, 02.01.2027), qolgan commitlar faqat `audit/` papkasiga tegadi |
+| Sinalgan oxirgi kod | Commit `3e9e34e`, 1–4-bob suratlari (`1a34fde`, 01.01.2027) bilan birga. Undan keyin, 02.01.2027 da, saytda ikki narsa o‘zgardi: bosh sahifa (`3e45d80`) va tanlanayotgan test variantining foni (`d6228d6`). Qolgan commitlar faqat `audit/` papkasiga tegadi |
 | Bosh sahifa sinovi | Yangi bosh sahifa qo‘shilgach, `index.html` ga tegishli hamma sinov `3e45d80` da qayta o‘tkazildi va eski natijalar o‘rnini oldi; 32 ta yangi sinov (`BOSH-*`) qo‘shildi. Havolalar, 56 hash manzil va nashrdan keyingi kesh butun sayt bo‘yicha takrorlandi |
+| Sichqoncha ostidagi yozuvlar sinovi | `d6228d6` da o‘tkazildi (`USTI-*`): 78 testli sahifa, telefonda bosish va yetti xil sahifadagi boshqa tugma, havola va jadvallar. Qolgan sinovlar takrorlanmadi, chunki o‘zgarish bitta rang qoidasi |
 | Yakuniy sinov tartibi | Hamma bob, umumiy sahifalar, og‘ir va ko‘rinish sinovlari 01–02.01.2027 da boshidan oxirigacha qayta o‘tkazildi. Sinov `2d18d8c` kodida boshlandi va ikki nuqson topdi. Birinchisi: `model-zichlik.html` da telefonda qo‘shni yozuvlar ustma-ust tushgan, `2f858cd` da tuzatildi (faqat `js/model-zichlik.js`). Ikkinchisi: `mavzu-4-13.html` ning ruscha nusxasi 401–416 px enda yon tomonga surilgan, `3e9e34e` da yetti mavzudagi jadval umumiy o‘ramga olindi (faqat shu yetti HTML). Har tuzatishdan keyin sinov yangi kodda davom etdi; o‘zgargan sahifalarning matn, ko‘rinish, test va panel sinovlari `3e9e34e` da qayta o‘tkazildi. Tezlik eng oxirida, boshqa sinovlar to‘xtagandan keyin o‘lchandi |
 | Brauzer | Chromium 149.0.7827.55 (Playwright 1.61.0), har sinov uchun alohida bo‘sh profil va sun’iy o‘quvchi ma’lumotlari |
 | Ekranlar | 1366×768 va 390×844 (telefon emulyatsiyasi), yorug‘ va qorong‘i, 200 % kattalashtirish; yozuv va qutilar joyi 683 px da ham, yuqori panel 320 dan 1366 px gacha o‘n xil enda; sahifa va jadval siljishi 320 dan 912 px gacha o‘n ikki xil enda |
@@ -71,7 +72,7 @@ O‘nta ilmiy savol (2-qator). Sahifalarda hozir avvalgi matn turibdi:
 | Ko‘rsatkich | Dastlab | Hozir |
 | --- | ---: | ---: |
 | Sayt fayllari (audit papkasisiz) | 882 | 1 143 |
-| Hajmi, bayt | 377 845 596 | 400 168 497 |
+| Hajmi, bayt | 377 845 596 | 400 168 560 |
 | HTML / JS / MP3 | 262 / 278 / 156 | 262 / 387 / 156 |
 | Brauzerda ochilgan sahifa holatlari | 786 | 786 |
 | Shundan ochilish va tarjima mezonlarining hammasidan o‘tgani | 358 | 786 |
@@ -86,7 +87,7 @@ O‘nta ilmiy savol (2-qator). Sahifalarda hozir avvalgi matn turibdi:
 | To‘g‘ri javob rad etilgan holatlar (asosiy savol) | 1 182 | 0 |
 | Noto‘g‘ri javob qabul qilingan holatlar | 1 128 | 0 |
 | Yozib olingan nazariy bayon | 0 / 153 | 0 / 153 |
-| Sinov qatorlari | 4 363 | 39 053 |
+| Sinov qatorlari | 4 363 | 39 148 |
 
 Har sahifaning vazifasi, bobi, mavzusi, ota sahifasi va majburiy tekshiruvlari: [royxat.csv](royxat.csv). Bitta tanlagichli holatlar: 260 sahifa uch tilda (780) va ikki eski manzildan yo‘naltirilgan 6 holat. Menyudan ochilmaydigan sahifalar uchta: `404.html` va yo‘naltiruvchi `namuna-1-2.html`, `namuna-1-2-oqituvchi.html`. Yangi sahifa yaratilmadi, sahifa o‘chirilmadi; 156 MP3 faylning hammasi joyida.
 
@@ -220,7 +221,7 @@ Nazorat misoli laboratoriyada tekshirildi: 12 V va 6 Ω da 2 A va 24 W, 12 Ω da
 
 ### 5.5. Sinovlar
 
-[sinovlar.csv](sinovlar.csv): har qatorda qadamlar, kutilgan va olingan natija bor. Hozirgi nusxadagi 39 053 sinov:
+[sinovlar.csv](sinovlar.csv): har qatorda qadamlar, kutilgan va olingan natija bor. Hozirgi nusxadagi 39 148 sinov:
 
 | Sinov guruhi | Jami | PASS | FAIL | BLOCKED | NOT_RUN | N/A | Bajarilgan | Muvaffaqiyatli |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -284,6 +285,7 @@ Nazorat misoli laboratoriyada tekshirildi: 12 V va 6 Ω da 2 A va 24 W, 12 Ω da
 | Kitob rasmlarining til nusxalari | 104 | 104 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
 | Ekran o‘quvchisi nomlari | 780 | 780 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
 | Bosh sahifa: nomlar, sonlar, qidiruv, suratlar | 32 | 32 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
+| Sichqoncha ostidagi yozuvlar: test varianti, tugma, havola | 95 | 95 | 0 | 0 | 0 | 0 | 100,0 % | 100,0 % |
 
 Yiqilgan qatorlar: 153 tasi yozilmagan nazariya (N-01), 97 tasi yozuvi uzilgan topshiriq (N-41). Birinchi o‘tishda yiqilib, takrorda o‘tgan qatorlar 34 ta, ularning birinchi natijasi `sinovlar.csv` izohida saqlangan. 12 tasi `mavzu-1-2` va `mavzu-1-6` joylashuvida: bu tajribalar 10 va 9 qadamli, sinov esa «Keyingi»ni 7 marta bosib, mustaqil rejimga yetmagan edi, sinov tuzatildi; 1 tasi `model-zichlik.html` da haqiqiy nuqson edi: telefonda qo‘shni yozuvlar ustma-ust tushgan, kod tuzatilib qayta sinaldi; 1 tasi `mavzu-4-13` ning ruscha sahifasida haqiqiy nuqson edi: 412 px enda jadval sahifani yon tomonga surgan, kod tuzatilib qayta sinaldi; 1 tasi `qoshimcha-4-7` ning ruscha 3D sahnasida: mezon doira ichidagi ommetr belgisini (Ω, GOST 2.729-68) tarjima qilinmagan birlik deb olgan, ko‘rsatkich esa «Ом» bilan yozilgan, mezon aniqlashtirildi; 11 tasi laboratoriya ovozida: yuklangan kompyuterda ovoz 9 s ichida boshlanmagan yoki sinov «to‘xtatish»ni kech bosib, bayon tugab ketgan; 8 tasi kompyuter yuklamasi sabab bir marta yiqilgan: `TEST-mavzu-4-3-n4.3-en-xato`, `TEST-mavzu-4-3-n4.3-en-togri`, `CHJ-qoshimcha-6-1-en-390-2d`, `OVH-masala-til-pauza-davom-uz`, `OVH-masala-til-pauza-davom-ru`, `OVH-mashq-til-pauza-davom-en`, `OVK-xato izohi-uz`, `YOR-qoshimcha-5-6-en-390`. Bundan tashqari, 27 sahifaning sinovi kompyuter yuklamasi ostida ikki urinishda ham oxiriga yetmagan (asosan laboratoriya ovozi), keyin har biri yolg‘iz, boshidan takrorlandi: `AUDM: 1-2 ru`, `AUDM: 1-6 ru`, `AUDM: 1-7 en`, `AUDM: 1-7 uz`, `AUDM: 1-8 ru`, `AUDM: 3-2 en`, `AUDM: 3-3 uz`, `AUDM: 3-4 en`, `TEST: mavzu-4-1.html ru`, `TEST: qoshimcha-4-14.html en`, `TEST: qoshimcha-4-14.html ru`, `LABB: 5-4 oddiy ru`, `AUDM: 5-2 uz`, `AUDM: 5-4 ru`, `AUDM: 5-3 ru`, `AUDM: 5-4 en`, `AUDM: 5-5 en`, `AUDM: 5-5 uz`, `AUDM: 5-6 uz`, `AUDM: 5-6 en`, `AUDM: 5-7 en`, `AUDM: 5-7 uz`, `AUDM: 5-8 en`, `AUDM: 5-8 ru`, `AUDM: 6-1 ru`, `AUDM: 6-1 en`, `LAB: ru telefon 390`. 16 hash manzil va `mashq-4-10` ning inglizcha topshiriqlari (10 holat) ham birinchi safar 15–20 s ichida ochilmagan: o‘sha paytda ikki og‘ir sinov birga yurib, xotira to‘lgan edi. Bittadan yurgizilgan qayta sinovda hammasi o‘tgan.
 
@@ -314,7 +316,7 @@ Yiqilgan qatorlar: 153 tasi yozilmagan nazariya (N-01), 97 tasi yozuvi uzilgan t
 | `mavzu-*-oqituvchi.html` (51 sahifa) | Til tanlagichi va tarjima; javob kaliti hozirgi mashqlarga moslandi | N-10, N-32 |
 | `bob-*.html` (6), `qoshimcha-*.html` (27), `lab-*.html` (9), 14 umumiy sahifa | Til tanlagichi va tarjima; 33 sahifada ishlaydigan ovoz tugmasi; amaldagi sonlar; `model-zichlik.html` da umumiy panel | N-03, N-10, N-12, N-27, N-39, N-50 |
 | `namuna-1-2.html`, `namuna-1-2-oqituvchi.html` | Eski manzil til va hashni yangi sahifaga uzatadi | N-39 |
-| `css/v3.css`, `css/darslik.css`, `css/styles.css`, `css/namuna.css`, `css/model3d.css` | Oq yozuvli tugmalarning rangi; xabar oynasi pleyer ustini yopmaydi; tor ekranda yozuv o‘raladi; 3D zaxira ko‘rinishi; havola-kartochkalar; telefondagi jadval, tanlov va maydon namunasi; kamera tugmalari va sekundomer joyi; yuqori paneldagi uzun nom | N-09, N-25, N-26, N-42, N-44, N-45, N-47, N-48, N-49, N-50 |
+| `css/v3.css`, `css/darslik.css`, `css/styles.css`, `css/namuna.css`, `css/model3d.css` | Oq yozuvli tugmalarning rangi; tanlanayotgan test variantining foni; xabar oynasi pleyer ustini yopmaydi; tor ekranda yozuv o‘raladi; 3D zaxira ko‘rinishi; havola-kartochkalar; telefondagi jadval, tanlov va maydon namunasi; kamera tugmalari va sekundomer joyi; yuqori paneldagi uzun nom | N-09, N-25, N-26, N-42, N-44, N-45, N-47, N-48, N-49, N-50, N-52 |
 | `img/kitob/` (88 yangi fayl), 26 sahifa | Darslik rasmlarining ruscha va inglizcha nusxasi; rasm manzili lug‘atga ulandi | N-46 |
 
 O‘zgargan har skript va uslub `?v=6` bilan chaqiriladi, qolganlari `?v=4` da qoldi. Audit sayt tuzilishi va dizaynini o‘zgartirmadi, yangi sahifa va ikkinchi tarjima tizimi qo‘shmadi. Bosh sahifaning yangi ko‘rinishi alohida ishda tayyorlangan, 02.01.2027 da ustoz topshirig‘i bilan shu tarmoqqa olindi.
@@ -399,7 +401,7 @@ Asosiy oqim sahifani ochishga sarflagan protsessor vaqti, ms (stol, har til 4 ma
 - **Xotira bloklangan brauzer.** Til bitta sahifada almashadi, lekin boshqa sahifaga faqat manzildagi `?lang=` orqali o‘tadi.
 - **Kesh.** GitHub Pages fayllarni 10 daqiqa saqlaydi. Sinovda eski nusxani ochgan brauzer sayt yangilangach sahifani qayta yuklaganda hamma o‘zgargan faylni darhol oldi, xato chiqmadi (`KESH-*`, 18 sahifa).
 - **`masalalar.html` kontrasti.** Sahifa juda uzun: 390 px da dastlabki 80 000 piksel (9 028 matn bo‘lagidan 1 662 tasi), 1366 px da 2 598 tasi o‘lchandi.
-- **Bosh sahifaning umumiy fayllari.** `css/bosh.css` va `js/bosh.js` 6-, 9-, 10-Fizika va 11-Astronomiya kitoblarida ham aynan shunday, shuning uchun ularga tegilmadi, tuzatish 8-Fizikaning o‘z fayllariga kiritildi. Asosiy tugmaning past kontrasti (3,3:1) o‘sha kitoblarda qolgan: boshqa loyihalar bu auditda tahrirlanmadi.
+- **Bosh sahifaning umumiy fayllari.** `css/bosh.css` va `js/bosh.js` 6-, 9-, 10-Fizika va 11-Astronomiya kitoblarida ham aynan shunday: birini o‘zgartirsangiz, qolganlarini ham tenglashtiring. Asosiy tugma rangi 02.01.2027 da beshala kitobda bir xil qilindi.
 - **Bob sarlavhasidagi suratlar.** Manzili uslub o‘zgaruvchisi orqali beriladi, Chromium da oltalasi ham yuklandi. Safari va Firefox da tekshirilmagan; yuklanmasa, sarlavha to‘q fonda suratsiz ko‘rinadi.
 - **Audit papkasi.** `audit/` `main` ga birlashtirilsa, GitHub Pages uni ham ochiq nashr qiladi. Kerak bo‘lmasa, birlashtirishdan oldin chiqarib tashlash lozim.
 
@@ -468,11 +470,11 @@ python korinish.py
 | Fayl | Mazmuni |
 | --- | --- |
 | [hisobot.md](hisobot.md) | Shu hujjat |
-| [nuqsonlar.md](nuqsonlar.md) | 51 nuqson: ta’siri, takrorlash yo‘li, sababi, joyi, tuzatishi, avvalgi va keyingi dalil, qayta sinov |
+| [nuqsonlar.md](nuqsonlar.md) | 52 nuqson: ta’siri, takrorlash yo‘li, sababi, joyi, tuzatishi, avvalgi va keyingi dalil, qayta sinov |
 | [sahifalar.csv](sahifalar.csv) | 786 sahifa holati, 8 tekshiruv bo‘yicha |
 | [audio.csv](audio.csv) | 4 806 qator: har ovoz bo‘lagi va yozilmagan nazariy bayon |
 | [fizika.csv](fizika.csv) | 3 436 qator: mustaqil hisob, og‘ish, xulosa |
-| [sinovlar.csv](sinovlar.csv) | 43 416 sinov: qadam, kutilgan va olingan natija |
+| [sinovlar.csv](sinovlar.csv) | 43 511 sinov: qadam, kutilgan va olingan natija |
 | [royxat.csv](royxat.csv) | 262 sahifaning vazifasi, bobi, ota sahifasi, tillari, majburiy tekshiruvlari |
 | [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) | 497 tasdiqlangan ilmiy xato: avvalgi matn, uch tildagi tuzatish, asosi, holati va kiritilgan matn |
 | [qoshimcha-ozgarishlar.csv](qoshimcha-ozgarishlar.csv) | 157 ta qo‘shimcha o‘zbekcha matn o‘zgarishi: avvalgi va hozirgi matni, sababi |
