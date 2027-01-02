@@ -52,6 +52,19 @@
   // Modulning o'z xabarlari: sahifa lug'atida bo'lmasa ham tanlangan tilda chiqadi
   const OZIM = {
     ru: {
+      // ko‘p sahifada chiqadigan belgi va birlik nomlari
+      '✓ Bajarilgan': '✓ Выполнено',
+      '… Boshlangan': '… Начато',
+      '✗ qayta': '✗ ещё раз',
+      'harorat (K)': 'температура (К)',
+      'chastota (Hz, ayl/s)': 'частота (Гц, об/с)',
+      'bosim (Pa, kPa)': 'давление (Па, кПа)',
+      'solishtirma issiqlik sig‘imi (J/(kg·°C))': 'удельная теплоёмкость (Дж/(кг·°C))',
+      'issiqlik sig‘imi (J/°C)': 'теплоёмкость (Дж/°C)',
+      'issiqlik o‘tkazuvchanlik (W/(m·K))': 'теплопроводность (Вт/(м·К))',
+      'issiqlik qarshiligi (m²·K/W)': 'тепловое сопротивление (м²·К/Вт)',
+      'solishtirma issiqlik (J/kg)': 'удельная теплота (Дж/кг)',
+      'kengayish koeffitsiyenti (1/°C)': 'коэффициент расширения (1/°C)',
       'Yozib olingan ovoz. Istalgan xatboshini bosing, o‘sha joydan o‘qiladi.': 'Записанный голос. Нажмите на любой абзац, чтение начнётся с него.',
       'Internet aloqasi yo‘q, bu qismning ovozi esa oldin yuklanmagan. Aloqa tiklangach, «Davom etish» tugmasini bosing.': 'Нет подключения к интернету, а озвучка этой части ещё не загружалась. Когда связь восстановится, нажмите «Продолжить».',
       'Ovoz yozuvi yuklanmadi. «Davom etish» tugmasini bosib, qayta urinib ko‘ring.': 'Запись не загрузилась. Нажмите «Продолжить», чтобы попробовать ещё раз.',
@@ -63,6 +76,19 @@
       'Ovoz yozuvi yuklanmadi. Izoh matni ko‘rinib turadi; birozdan keyin qayta tinglang.': 'Запись не загрузилась. Текст пояснения остаётся на экране; чуть позже включите звук ещё раз.',
     },
     en: {
+      // ko‘p sahifada chiqadigan belgi va birlik nomlari
+      '✓ Bajarilgan': '✓ Completed',
+      '… Boshlangan': '… Started',
+      '✗ qayta': '✗ try again',
+      'harorat (K)': 'temperature (K)',
+      'chastota (Hz, ayl/s)': 'frequency (Hz, rev/s)',
+      'bosim (Pa, kPa)': 'pressure (Pa, kPa)',
+      'solishtirma issiqlik sig‘imi (J/(kg·°C))': 'specific heat capacity (J/(kg·°C))',
+      'issiqlik sig‘imi (J/°C)': 'heat capacity (J/°C)',
+      'issiqlik o‘tkazuvchanlik (W/(m·K))': 'thermal conductivity (W/(m·K))',
+      'issiqlik qarshiligi (m²·K/W)': 'thermal resistance (m²·K/W)',
+      'solishtirma issiqlik (J/kg)': 'heat per kilogram (J/kg)',
+      'kengayish koeffitsiyenti (1/°C)': 'expansion coefficient (1/°C)',
       'Yozib olingan ovoz. Istalgan xatboshini bosing, o‘sha joydan o‘qiladi.': 'Recorded voice. Click any paragraph to start reading from it.',
       'Internet aloqasi yo‘q, bu qismning ovozi esa oldin yuklanmagan. Aloqa tiklangach, «Davom etish» tugmasini bosing.': 'You are offline, and the audio for this part has not been downloaded yet. When the connection is back, press “Resume”.',
       'Ovoz yozuvi yuklanmadi. «Davom etish» tugmasini bosib, qayta urinib ko‘ring.': 'The recording did not load. Press “Resume” to try again.',
@@ -91,6 +117,7 @@
     const nums = []; const s2 = s.replace(NUM, m => { nums.push(m); return '{#}'; });
     if (nums.length) { const e2 = UI.exact.get(s2); if (e2 != null) { let i = 0; return e2.replace(/\{(\d+)\}|\{#\}/g, (m, n) => numFmt(nums[n ? +n - 1 : i++])); } }
     for (const p of UI.pats) { const m = s.match(p.re); if (m) return fill(p.tr, m.slice(1), p.kinds); }
+    const sh = W.F8LUGAT && (W.F8LUGAT.sahifa[LANG] || {})[fnv(s)]; if (sh != null) return sh; // sahifada shu gapning o‘zi bor: tayyor tarjimasi olinadi
     if (/[^\W\d_]{3,}/.test(s.replace(/<[^>]+>/g, ''))) MISSING.add(s);
     return birlik(s);
   }
@@ -336,7 +363,7 @@
       }
       $$('[data-f8-listen]').forEach(btn => {
         const sp = $('span', btn); if (sp) sp.textContent = t(this.state === 'playing' ? 'Pauza' : this.state === 'paused' ? 'Davom etish' : 'Tinglash');
-        btn.setAttribute('aria-label', t(this.state === 'playing' ? 'Pauza' : 'Mavzuni ovozli tinglash'));
+        btn.setAttribute('aria-label', t(this.state === 'playing' ? 'Pauza' : this.state === 'paused' ? 'Davom etish' : 'Mavzuni ovozli tinglash'));
         btn.classList.toggle('on', this.state === 'playing');
       });
       if (this.chip) $('span', this.chip).textContent = t('Shu yerdan o‘qish');
@@ -429,11 +456,11 @@
   W.F8I = {
     t, fnv, numFmt, ready, get lang() { return LANG; }, setLang, missing: MISSING, page: PAGE, capture: el => { capture(el); applyPage(PDICT); },
     // birliklar: RU da см, мл, м …; UZ va EN da cm, ml, m
-    unit: u => t(u),
+    unit: u => t(u), math: renderMath,
   };
   W.F8V = {
     // 3D namoyish uchun: uz — o'zbekcha manba matni (kalit shundan), page — audio qaysi sahifada
-    say: uz => { V.exclusive(); V.joy = null; return V.speak('v' + fnv(uz.replace(/<[^>]+>/g, '')), t(uz).replace(/<[^>]+>/g, '')); },
+    say: uz => { V.exclusive(); V.joy = null; return V.speak('v' + fnv(uz.replace(/<[^>]+>/g, '')), t(uz).replace(/<[^>]+>/g, '').replace(/\\\(([^]+?)\\\)/g, (m, a) => ' ' + sayTex(a) + ' ')); },
     stop: () => { const q = V.qayta; V.jim(); V.qayta = q; }, player: V,
     // Laboratoriya va masala pleyeri yozuvni yuklay olmasa chaqiradi: ovoz jim uzilib qolmaydi, tanlangan tilda sababi aytiladi
     yozuvYoq: () => V.msg(t(navigator.onLine === false ? 'Internet aloqasi yo‘q, bu qismning ovozi esa oldin yuklanmagan. Izoh matni ko‘rinib turadi; aloqa tiklangach, qayta tinglang.' : 'Ovoz yozuvi yuklanmadi. Izoh matni ko‘rinib turadi; birozdan keyin qayta tinglang.')),

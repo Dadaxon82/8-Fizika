@@ -43,7 +43,7 @@
   unit(D(0, 0, 0, 0, 0, 1), { som: 1 }); unit(D(0, 0, 0, 0, 0, 0, 1), { K: 1, '°C': 1 }); // faqat murakkab birlik ichida: J/(kg·°C)
   unit(D(0, 0, -1), { Hz: 1, kHz: 1e3, MHz: 1e6 }); unit(D(), { ayl: 1, 'o‘ram': 1, 'o.k': 1, ming: 1e3, mln: 1e6 }); // sanoq so‘zlari
   const ALIAS = { soat: 'h', saat: 'h', sek: 's', sekund: 's', minut: 'min', daqiqa: 'min', litr: 'l', L: 'l', mL: 'ml', tonna: 't', gramm: 'g', metr: 'm', kilogramm: 'kg', nyuton: 'N', joul: 'J', kilojoul: 'kJ', megajoul: 'MJ', vatt: 'W', kilovatt: 'kW', volt: 'V', kilovolt: 'kV', amper: 'A', milliamper: 'mA', kulon: 'C', farad: 'F', tesla: 'T', om: 'Ω', ohm: 'Ω', Om: 'Ω', Ohm: 'Ω', kOm: 'kΩ', kom: 'kΩ', kohm: 'kΩ', MOm: 'MΩ', mOm: 'mΩ',
-    um: 'μm', mkm: 'μm', uA: 'μA', mkA: 'μA', uC: 'μC', mkC: 'μC', uF: 'μF', mkF: 'μF', uN: 'μN', mkN: 'μN', uT: 'μT', mkT: 'μT', uV: 'μV', sutka: 'kun', day: 'kun', month: 'oy', year: 'yil', sum: 'som', 'so‘m': 'som', hour: 'h', hours: 'h', minute: 'min', minutes: 'min' };
+    um: 'μm', mkm: 'μm', uA: 'μA', mkA: 'μA', uC: 'μC', mkC: 'μC', uF: 'μF', mkF: 'μF', uN: 'μN', mkN: 'μN', uT: 'μT', mkT: 'μT', uV: 'μV', sutka: 'kun', day: 'kun', days: 'kun', month: 'oy', months: 'oy', year: 'yil', years: 'yil', sum: 'som', soum: 'som', soums: 'som', 'so‘m': 'som', hour: 'h', hours: 'h', minute: 'min', minutes: 'min' };
   // katta-kichik harf farqi muhim: faqat boshqa ma'nosi yo'q yozuvlar tuzatiladi
   const LOWER = { v: 'V', a: 'A', w: 'W', j: 'J', n: 'N', c: 'C', f: 'F', kv: 'kV', kw: 'kW', kj: 'kJ', kn: 'kN', KG: 'kg', Kg: 'kg', KM: 'km', Km: 'km', KV: 'kV', Kv: 'kV', KW: 'kW', Kw: 'kW', KJ: 'kJ', Kj: 'kJ', kwh: 'kWh', KWh: 'kWh', KWH: 'kWh', kwt: 'kW', ah: 'Ah', mah: 'mAh', S: 's', H: 'h', M: 'm', SM: 'cm', sm: 'cm', gr: 'g', 'μa': 'μA', 'μf': 'μF', 'μc': 'μC', 'μt': 'μT', 'μn': 'μN', pf: 'pF', nf: 'nF', nc: 'nC', na: 'nA', 'ω': 'Ω', 'kω': 'kΩ' };
   const AMBIG = { ma: ['mA', 'MA'], mv: ['mV', 'MV'], mw: ['mW', 'MW'], mj: ['mJ', 'MJ'], 'mω': ['mΩ', 'MΩ'], mn: ['mN', 'MN'] };
@@ -52,7 +52,7 @@
     [D(1, 1, -3, -1), 'maydon kuchlanganligi (N/C, V/m)'], [D(0, 1, -2, -1), 'magnit induksiya (T, mT)'], [D(0, 1, -1, -1), 'elektrokimyoviy ekvivalent (kg/C, mg/C)'], [D(0, 1, 0, 0, -1), 'molyar massa (g/mol)'], [D(0, 0, 0, 0, 0, 1), 'pul (so‘m)'], [D(2, 0, -2, 0, 0, 0, -1), 'solishtirma issiqlik sig‘imi (J/(kg·°C))'], [D(2, 1, -2, 0, 0, 0, -1), 'issiqlik sig‘imi (J/°C)'], [D(1, 1, -3, 0, 0, 0, -1), 'issiqlik o‘tkazuvchanlik (W/(m·K))'], [D(0, -1, 3, 0, 0, 0, 1), 'issiqlik qarshiligi (m²·K/W)'], [D(2, 0, -2), 'solishtirma issiqlik (J/kg)'], [D(0, 0, 0, 0, 0, 0, -1), 'kengayish koeffitsiyenti (1/°C)'], ['pct', 'foiz (%)'], ['deg', 'burchak (°)'], ['temp', 'harorat (°C)'], ['kelvin', 'harorat (K)']];
   const sameDim = (a, b) => (typeof a === 'string' || typeof b === 'string') ? a === b : a.every((x, i) => Math.abs(x - b[i]) < 1e-9);
   const dimName = d => (NAMES.find(x => sameDim(x[0], d)) || [0, 'boshqa kattalik'])[1];
-  const CYR = { 'мм': 'mm', 'см': 'cm', 'дм': 'dm', 'м': 'm', 'км': 'km', 'мкм': 'μm', 'нм': 'nm', 'л': 'l', 'мл': 'ml', 'г': 'g', 'кг': 'kg', 'мг': 'mg', 'т': 't', 'с': 's', 'мс': 'ms', 'мин': 'min', 'ч': 'h', 'Н': 'N', 'кН': 'kN', 'мН': 'mN', 'мкН': 'μN', 'Дж': 'J', 'кДж': 'kJ', 'МДж': 'MJ', 'Вт': 'W', 'кВт': 'kW', 'МВт': 'MW', 'мВт': 'mW', 'А': 'A', 'мА': 'mA', 'мкА': 'μA', 'нА': 'nA', 'В': 'V', 'кВ': 'kV', 'мВ': 'mV', 'МВ': 'MV', 'Ом': 'Ω', 'кОм': 'kΩ', 'МОм': 'MΩ', 'Кл': 'C', 'мКл': 'mC', 'мкКл': 'μC', 'нКл': 'nC', 'Ф': 'F', 'мкФ': 'μF', 'нФ': 'nF', 'пФ': 'pF', 'Тл': 'T', 'мТл': 'mT', 'мкТл': 'μT', 'моль': 'mol', 'сум': 'som', 'сутки': 'kun', 'год': 'yil', 'лет': 'yil', 'раз': 'marta', 'шт': 'ta' };
+  const CYR = { 'мм': 'mm', 'см': 'cm', 'дм': 'dm', 'м': 'm', 'км': 'km', 'мкм': 'μm', 'нм': 'nm', 'л': 'l', 'мл': 'ml', 'г': 'g', 'кг': 'kg', 'мг': 'mg', 'т': 't', 'с': 's', 'мс': 'ms', 'мин': 'min', 'ч': 'h', 'Н': 'N', 'кН': 'kN', 'мН': 'mN', 'мкН': 'μN', 'Дж': 'J', 'кДж': 'kJ', 'МДж': 'MJ', 'Вт': 'W', 'кВт': 'kW', 'МВт': 'MW', 'мВт': 'mW', 'А': 'A', 'мА': 'mA', 'мкА': 'μA', 'нА': 'nA', 'В': 'V', 'кВ': 'kV', 'мВ': 'mV', 'МВ': 'MV', 'Ом': 'Ω', 'кОм': 'kΩ', 'МОм': 'MΩ', 'Кл': 'C', 'мКл': 'mC', 'мкКл': 'μC', 'нКл': 'nC', 'Ф': 'F', 'мкФ': 'μF', 'нФ': 'nF', 'пФ': 'pF', 'Тл': 'T', 'мТл': 'mT', 'мкТл': 'μT', 'моль': 'mol', 'сум': 'som', 'сутки': 'kun', 'сут': 'kun', 'суток': 'kun', 'день': 'kun', 'дня': 'kun', 'дней': 'kun', 'мес': 'oy', 'год': 'yil', 'года': 'yil', 'лет': 'yil', 'К': 'K', 'раз': 'marta', 'шт': 'ta' };
   function tok(t) {
     t = t.trim(); if (!t) return null;
     let p = 1; const m = t.match(/^(.*?[^\d^-])(\^?\s*[-−]?\d)$/);
@@ -90,7 +90,7 @@
     return { v, u: m[4].trim() };
   }
   /* Sonli javobni tekshirish. exp = [son, birlik], tol — shu topshiriqning nisbiy ruxsati, abs — mutlaq ruxsat (nolga yaqin javoblar uchun). */
-  function check(input, exp, tol = .02, abs = 0) {
+  function check0(input, exp, tol = .02, abs = 0) {
     const r = parseAnswer(input), [ev, eu] = exp;
     if (r.empty) return { ok: false, empty: true, msg: 'Javob kiritilmadi. Bo‘sh javob nol deb hisoblanmaydi.' };
     if (r.bad) return { ok: false, msg: 'Sonni tanib bo‘lmadi. Masalan: <code>12,5 A</code> yoki <code>4,2·10^3 J</code>.' };
@@ -115,6 +115,9 @@
     return { ok: false, msg: 'Hozircha noto‘g‘ri. Formulani va berilgan qiymatlarni qayta tekshiring yoki «Yordam» tugmasidan foydalaning.' };
   }
   const word = s => (window.YAF_ALIF ? YAF_ALIF.toOld(s) : s).toLowerCase().replace(/[ʻʼ’'`]/g, '‘').replace(/[.,;:!?"«»]/g, '').replace(/\s+/g, ' ').trim();
+  // Inglizcha sahifada sonlar «10,800 C» deb yoziladi: vergul va undan keyingi uch raqam — minglik ajratgich. Avval odatdagi o‘qish, to‘g‘ri chiqmasa shu o‘qish sinaladi
+  const minglik = s => document.documentElement.lang === 'en' ? String(s).replace(/(^|[^\d.,])([1-9]\d{0,2}(?:,\d{3})+)(?![\d,])/g, (m, a, b) => a + b.replace(/,/g, '')) : String(s);
+  const check = (input, ...a) => { const r = check0(input, ...a), s = minglik(input); return r.ok || s === String(input) ? r : check0(s, ...a); };
   window.F8 = { check, parseUnit, parseAnswer, LS };
 
   // ================= Topshiriq bandlari =================
@@ -272,7 +275,7 @@
     b.addEventListener('click', async () => {
       if (on) { stop(); return; } on = true; const me = ++id; lbl.textContent = A('Namoyishni to‘xtatish'); b.classList.add('on'); const V = L3.ensure(host); host.scrollIntoView({ behavior: smooth(), block: 'center' });
       for (let i = 0; i < S.length; i++) {
-        V.set(Object.assign({}, S[i][0])); V.play && V.play(); cap.hidden = false; cap.textContent = `${i + 1}/${S.length}. ${A(S[i][1])}`; const t0 = Date.now();
+        V.set(Object.assign({}, S[i][0])); V.play && V.play(); cap.hidden = false; cap.innerHTML = `${i + 1}/${S.length}. ${A(S[i][1])}`; window.F8I && F8I.math(cap); const t0 = Date.now();
         const r = window.F8V ? await F8V.say(S[i][1]) : 'none'; if (me !== id) return; const rest = Math.max(3500, S[i][1].length * 60) - (Date.now() - t0); if (r !== 'end' && rest > 0) await wait(rest); if (me !== id) return; await wait(500); if (me !== id) return;
       }
       stop();
@@ -424,7 +427,14 @@
     const I = JSON.parse($('#f8ids').textContent); let csv = [];
     const draw = () => {
       csv = [['ID', 'Nomi', 'Ko‘rsatkich', 'Qiymat'].map(A)]; const by = {}; LS.keys().forEach(k => { const m = k.match(/^f8m:m:(.+):([^:]+)$/); if (m) (by[m[1]] = by[m[1]] || []).push(LS.json(k.slice(4), {})); });
-      const tot = { s: [0, 0], a: 0, ind: 0, first: 0, help: 0, self: 0, selfRe: 0, all: 0, auto: 0 }; let h = `<h3>${A('Mavzular')}</h3><div class="tw"><table class="t"><thead><tr>${['Mavzu', 'Qadamlar', 'Taxminlar', 'Test (eng yaxshi)', 'Tekshirilgan', 'Mustaqil', 'Yordam bilan', 'O‘zim baholadim'].map(x => `<th>${A(x)}</th>`).join('')}</tr></thead><tbody>`;
+      // Asosiy 51 dars: test «quiz:n<mavzu>» kalitida, mashq va masalalar «ms:<sahifa>-<mavzu>:v1» kalitida (uni js/masala.js yozadi)
+      const J = { t: 0, m: [0, 0], s: [0, 0] }, yech = (b, n) => Object.values(LS.json(`ms:${b}-${n}:v1`, {}).S || {}).filter(x => x && x.ok).length;
+      const asosiy = `<h3>${A('Mavzular')}</h3><div class="tw"><table class="t"><thead><tr>${['Mavzu', 'Test (eng yaxshi)', 'Mashq daftari', 'Masalalar'].map(x => `<th>${A(x)}</th>`).join('')}</tr></thead><tbody>${I.asosiy.map(([n, title, mj, sj]) => {
+        const t = `${n}. ${title}`, q = LS.json('quiz:n' + n, null), m = yech('mashq', n), s = yech('masala', n); J.t += q ? q.best : 0; J.m[0] += m; J.m[1] += mj; J.s[0] += s; J.s[1] += sj;
+        csv.push([n, A(t), A('test, eng yaxshi'), q ? `${q.best} / 10` : ''], [n, '', A('test, birinchi urinish'), q ? `${q.first} / 10` : ''], [n, '', A('mashq daftari'), `${m} / ${mj}`], [n, '', A('masalalar'), `${s} / ${sj}`]);
+        return `<tr><td><a href="mavzu-${n.replace('.', '-')}.html">${A(t)}</a></td><td>${q ? q.best + '/10' : '—'}</td><td>${m}/${mj}</td><td>${s}/${sj}</td></tr>`;
+      }).join('')}</tbody></table></div>`;
+      const tot = { s: [0, 0], a: 0, ind: 0, first: 0, help: 0, self: 0, selfRe: 0, all: 0, auto: 0 }; let h = `<div class="tw"><table class="t"><thead><tr>${['Mavzu', 'Qadamlar', 'Taxminlar', 'Test (eng yaxshi)', 'Tekshirilgan', 'Mustaqil', 'Yordam bilan', 'O‘zim baholadim'].map(x => `<th>${A(x)}</th>`).join('')}</tr></thead><tbody>`;
       I.topics.forEach(([id, n, title, file, rids]) => {
         const steps = rids.reduce((a, r) => a + (+(LS.get('st:' + r) ?? -1) + 1), 0), sm = rids.length * 7, tx = rids.filter(r => LS.get('tx:' + r) != null).length, q = LS.json('quiz:' + id, null); let ok = 0, ind = 0, hp = 0, self = 0, all = 0, auto = 0;
         I.probs.filter(p => p[1] === id).forEach(p => { all += p[2]; auto += p[3]; (by[p[0]] || []).forEach(o => { if (o.self === 'ok') self++; else if (o.self) tot.selfRe++; if (o.ok) { ok++; if (o.h) hp++; else ind++; if (o.first) tot.first++; } }); });
@@ -436,7 +446,7 @@
       I.labs.forEach(([id, title, file]) => { const a = LS.json('lab:' + id, []), l = a[a.length - 1], best = a.length ? Math.max(...a.map(r => r.score.reduce((x, y) => x + y, 0))) + '/8' : '—'; h += `<tr><td><a href="${file}">${A(title)}</a></td><td>${LS.get('labdemo:' + id) ? A('ha') : '—'}</td><td>${a.length}</td><td>${best}</td><td>${l ? A(l.xulosa ? 'o‘qituvchi tekshiruvi kutilmoqda' : 'yozilmagan') : '—'}</td><td>${l ? l.date : '—'}</td></tr>`; csv.push([id, A(title), A('avtomatik ball'), best.replace('/', ' / ')], [id, '', A('urinishlar'), a.length], [id, '', A('xulosa'), l ? l.xulosa : '']); });
       h += '</tbody></table></div>';
       const card = (a, b, c) => `<div class="stat"><b>${a}</b><span>${A(b)}</span><small>${A(c)}</small></div>`;
-      box.innerHTML = `<div class="stats">${card(`${tot.a}/${tot.auto}`, 'avtomatik tekshirilgan band', 'to‘g‘ri yechilgan')}${card(tot.first, 'birinchi urinishda', 'yordamsiz to‘g‘ri')}${card(tot.ind, 'mustaqil', 'yordamsiz yechilgan')}${card(tot.help, 'yordam bilan', 'maslahat yoki yechim ochilgan')}${card(`${tot.self}/${tot.all - tot.auto}`, 'o‘zim baholagan', 'dastur tekshirmagan ochiq javoblar')}${card(`${tot.s[0]}/${tot.s[1]}`, 'reja qadami', 'ochib chiqilgan')}</div>` + h;
+      box.innerHTML = `<div class="stats">${card(`${J.t}/${I.asosiy.length * 10}`, 'nazorat testi', 'eng yaxshi urinish')}${card(J.m.join('/'), 'mashq daftari', 'to‘g‘ri yechilgan')}${card(J.s.join('/'), 'masalalar', 'to‘g‘ri yechilgan')}</div>${asosiy}<h3>${A('Reja bandlari (3D)')}</h3><div class="stats">${card(`${tot.a}/${tot.auto}`, 'avtomatik tekshirilgan band', 'to‘g‘ri yechilgan')}${card(tot.first, 'birinchi urinishda', 'yordamsiz to‘g‘ri')}${card(tot.ind, 'mustaqil', 'yordamsiz yechilgan')}${card(tot.help, 'yordam bilan', 'maslahat yoki yechim ochilgan')}${card(`${tot.self}/${tot.all - tot.auto}`, 'o‘zim baholagan', 'dastur tekshirmagan ochiq javoblar')}${card(`${tot.s[0]}/${tot.s[1]}`, 'reja qadami', 'ochib chiqilgan')}</div>` + h;
       csv.push(['', A('Jami'), A('birinchi urinishda to‘g‘ri'), tot.first], ['', '', A('mustaqil yechilgan'), tot.ind], ['', '', A('yordam bilan yechilgan'), tot.help]);
     };
     draw(); addEventListener('f8:lang', draw);
