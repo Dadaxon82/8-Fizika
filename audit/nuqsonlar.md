@@ -1,6 +1,6 @@
 # 8-Fizika: nuqsonlar ro‘yxati
 
-Jami 52 nuqson: 50 tasi tuzatildi, 2 tasi qisman tuzatildi, 0 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
+Jami 53 nuqson: 51 tasi tuzatildi, 2 tasi qisman tuzatildi, 0 tasi ochiq. Hammasi [hisobot.md](hisobot.md) va jadvallardagi holatlar bilan bog‘langan.
 
 Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jami 786 ta). Dalil ustunidagi yozuvlar [sinovlar.csv](sinovlar.csv) dagi sinov raqamlari; `*` — shu bilan boshlanadigan hamma qator; `DAST-` — o‘zgartirilmagan nusxada o‘tkazilgan sinov. `KROL-mavzu-…` va `NOM-mavzu-…` ga o‘qituvchi sahifalari qo‘shilmagan.
 
@@ -25,6 +25,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 | [N-34](#n-34) | Yuqori | Fizika | Nazariya, test va laboratoriya matnida 68 ta ilmiy xato bor edi | Tuzatildi | — |
 | [N-35](#n-35) | Yuqori | Fizika | Topshiriq matnida 173 ta xato bor edi (9 tasi yuqori darajali) | Tuzatildi | — |
 | [N-41](#n-41) | Yuqori | Audio | Matni tuzatilgan 42 topshiriqning eski yozuvi avvalgi matnni o‘qirdi | Tuzatildi; yangi yozuvlarni tinglab chiqish kerak | — |
+| [N-53](#n-53) | Yuqori | Test | Inglizcha sahifa o‘zi yozgan «10,046 kJ» ko‘rinishidagi javobni qabul qilmasdi | Tuzatildi (umumiy modul) | — |
 | [N-06](#n-06) | O‘rta | Audio | Yozuv yuklanmasa yoki internet uzilsa, tugma jim qolardi | Tuzatildi (umumiy modullar va 51 laboratoriya) | — |
 | [N-07](#n-07) | O‘rta | Audio | Qurilma ovozi formula va jadvallarni noto‘g‘ri o‘qirdi | Tuzatildi (umumiy modul) | — |
 | [N-08](#n-08) | O‘rta | Audio | 1.1 dagi uchta inglizcha yozuvning bosqich vaqtlari siljigan edi | Tuzatildi (1.1) | — |
@@ -208,7 +209,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Takrorlash yo‘li:** `index.html?lang=ru` ni asl nusxada oching.
 - **Sababi:** Bu sahifalarga lug‘at (`js/til/`) va umumiy paneldagi tanlagich qo‘shilmagan; boshida `f8-lang='uz'` majburan yozilgan edi.
 - **Fayl va joyi:** Bosh sahifa, 6 bob, 9 mustaqil laboratoriya, 51 o‘qituvchi sahifasi, 27 qo‘shimcha mavzu, masalalar, modellar, reja, glossariy va boshqa umumiy sahifalar; `js/til/`.
-- **Tuzatish:** Har sahifaga mavjud F8 mexanizmi bilan bitta tanlagich va to‘liq RU/EN lug‘at qo‘shildi: 107 lug‘at, 13 845 noyob matn. Ikkinchi tarjima tizimi yaratilmadi. Qolgan ikkitasi eski manzildan yo‘naltiradi: ular tanlangan til va hashni yangi sahifaga uzatadi (N-39).
+- **Tuzatish:** Har sahifaga mavjud F8 mexanizmi bilan bitta tanlagich va to‘liq RU/EN lug‘at qo‘shildi: 107 lug‘at, 13 859 noyob matn. Ikkinchi tarjima tizimi yaratilmadi. Qolgan ikkitasi eski manzildan yo‘naltiradi: ular tanlangan til va hashni yangi sahifaga uzatadi (N-39).
 - **Avval:** Tanlagich 0, RU/EN matn yo‘q.
 - **Keyin:** Hamma sahifada bitta tanlagich; yetishmagan kalit 0, tarjimasiz yozuv 0.
 - **Qayta sinov:** `KROL-*`: 786 PASS; `TIL-*`: 2891 PASS; [sinov/lugat_tekshir.py](sinov/lugat_tekshir.py)
@@ -857,6 +858,21 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Avval:** `mavzu-1-1` da sichqoncha ostida ham, telefonda bosilganda ham 1,1:1.
 - **Keyin:** 78 testli sahifaning hammasida va telefonda 11,9:1. Yetti xil sahifadagi boshqa tugma, havola va jadvallarda sichqoncha ostidagi yozuvlar ikkala ko‘rinishda ham talabga mos.
 - **Qayta sinov:** `USTI-*`: 95 PASS
+
+<a id="n-53"></a>
+
+### N-53. Inglizcha sahifa o‘zi yozgan «10,046 kJ» ko‘rinishidagi javobni qabul qilmasdi
+
+**Daraja:** Yuqori. **Turi:** Test. **Holati:** Tuzatildi (umumiy modul).
+
+- **Ta’siri:** Inglizcha matnda minglar vergul bilan ajratiladi, tekshirgich esa har vergulni o‘nli belgi deb o‘qirdi: «10,046» (o‘n ming qirq olti) o‘n butun mingdan qirq olti bo‘lib qolar, «5,000,000 J» ga «noma’lum birlik» deyilardi. To‘g‘ri yechgan o‘quvchi xato degan javob olardi. Laboratoriyada «4,186 J/(kg·°C)» ham rad etilardi.
+- **Takrorlash yo‘li:** `masala-1-6.html?lang=en#M5`: berilgan issiqlik miqdorini shartdagidek «10,046 kJ» deb yozing.
+- **Sababi:** Son o‘qish qoidasi o‘zbekcha va ruscha yozuvga moslangan, inglizcha minglik ajratgich hisobga olinmagan. Xato boshqa ishda `masalalar.html` va qo‘shimcha sahifalar uchun tuzatilgan edi; birlashtirilgan kodni ko‘rikdan o‘tkazishda mashq, masala va laboratoriyalarda ham borligi aniqlandi.
+- **Fayl va joyi:** `js/masala.js`, `js/lab/bob1.js` – `bob6.js`.
+- **Tuzatish:** Inglizcha sahifada javob avval odatdagidek, xato chiqsa vergulli minglik deb ham o‘qiladi; o‘nli vergul bilan yozilgan javob ham avvalgidek qabul qilinadi. Hisoblagich va ekran klaviaturasi inglizcha rejimda nuqtani o‘nli belgi deb oladi. Laboratoriyada butun son ko‘rsatadigan asboblarga shu qoida qo‘shildi.
+- **Avval:** Mingdan katta son qatnashgan 370 topshiriqning (85 sahifa) hammasida javob shu ko‘rinishda yozilsa rad etilardi; to‘rt laboratoriyada (1.6, 2.5, 5.8, 6.7) son noto‘g‘ri o‘qilardi.
+- **Keyin:** 370 topshiriqning hammasida qabul qilinadi, 1,5 marta katta son rad etiladi; o‘nli vergulli javob 98 topshiriqda sinaldi, qabul qilinadi. To‘rt laboratoriyada ham son to‘g‘ri o‘qiladi.
+- **Qayta sinov:** `MING-*`: 135 PASS; `MINGLAB-*`: 4 PASS
 
 ## Muallif e’tiboriga
 

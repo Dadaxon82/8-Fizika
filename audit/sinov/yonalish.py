@@ -39,8 +39,14 @@ async def nishonlar(s, bet, til):
     for h in L:
         await pg.evaluate("h=>{const e=[...document.querySelectorAll('a')].find(e=>e.getAttribute('href')===h&&e.getClientRects().length)||[...document.querySelectorAll('a')].find(e=>e.getAttribute('href')===h);e.click()}", h); await pg.wait_for_timeout(120); await pg.evaluate(TIN); X.append((h, await pg.evaluate(K, h)))
     yom = [x for x in X if not ok1(x[1])]; s.yoz(f'YON-id-{bet}-{til}', bet + '.html', til, f'{len(L)} ta noyob ichki #id havolasi bosiladi', 'nishon bitta, u ekranda (yopishqoq panel ostida qolmaydi)', yom[:4] or f'{len(L)} nishon ochildi', not yom, rejim='yo‘naltirish: #id')
+    async def yetdi():  # sahifa nishonga silliq suriladi: joyiga yetishi 6 soniyagacha kutiladi, keyin 0,5 s o'tib yana o'lchanadi
+        await pg.wait_for_timeout(1500)
+        for _ in range(18):
+            if ok1(await pg.evaluate(K, h)): await pg.wait_for_timeout(500); break
+            await pg.wait_for_timeout(250)
+        return await pg.evaluate(K, h)
     if L:
-        h = L[len(L) // 2]; await pg.goto(BAZA + f'{bet}.html?lang={til}{h}'); await pg.wait_for_function('document.documentElement.classList.contains("f8-ready")', timeout=20000); await pg.wait_for_timeout(1500); r1 = await pg.evaluate(K, h); await pg.reload(); await pg.wait_for_function('document.documentElement.classList.contains("f8-ready")', timeout=20000); await pg.wait_for_timeout(1500); r2 = await pg.evaluate(K, h); await pg.goto(BAZA + 'annotatsiya.html'); await pg.go_back(); await pg.wait_for_timeout(1800); r3 = await pg.evaluate(K, h); u = pg.url.split('/')[-1]; await pg.go_forward(); u4 = pg.url.split('/')[-1]
+        h = L[len(L) // 2]; await pg.goto(BAZA + f'{bet}.html?lang={til}{h}'); await pg.wait_for_function('document.documentElement.classList.contains("f8-ready")', timeout=20000); r1 = await yetdi(); await pg.reload(); await pg.wait_for_function('document.documentElement.classList.contains("f8-ready")', timeout=20000); r2 = await yetdi(); await pg.goto(BAZA + 'annotatsiya.html'); await pg.go_back(); r3 = await yetdi(); u = pg.url.split('/')[-1]; await pg.go_forward(); u4 = pg.url.split('/')[-1]
         s.yoz(f'YON-id-qayta-{bet}-{til}', bet + '.html', til, 'Bevosita ochiladi, yangilanadi, boshqa sahifadan ortga qaytiladi, oldinga o‘tiladi', 'nishon ekranda, til va hash saqlanadi', f'bevosita {r1}; yangilash {r2}; ortga {r3} ({u}); oldinga {u4}', ok1(r1) and ok1(r2) and ok1(r3) and u.endswith(h) and u4 == 'annotatsiya.html', hash=h, rejim='yo‘naltirish: #id')
     await cx.close()
 if __name__ == '__main__':
