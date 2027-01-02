@@ -344,7 +344,7 @@ Belgilar: «sahifa holati» — bitta sahifaning bitta tildagi ko‘rinishi (jam
 - **Fayl va joyi:** `js/til/mavzu-1-1.js`, `js/uch/1-1.js`.
 - **Tuzatish:** Matnlar o‘zbekcha aslga moslandi. Qolgan 50 mavzuda topilgan tarjima xatolari ham tuzatildi, lekin ularning matni boshdan oxirigacha o‘qib chiqilmagan: [hisobot.md](hisobot.md), 10-bo‘lim.
 - **Avval:** 7 joyda farq.
-- **Keyin:** 1.1 da farq topilmadi. Uch tildagi 129 324 juft matnda sonlar solishtirildi: 101 tasida son so‘z bilan yozilgan (masalan, «2 marta ortsa» — “doubles”), haqiqiy farq yo‘q.
+- **Keyin:** 1.1 da farq topilmadi. Uch tildagi 129 396 juft matnda sonlar solishtirildi: 101 tasida son so‘z bilan yozilgan (masalan, «2 marta ortsa» — “doubles”), haqiqiy farq yo‘q.
 - **Qayta sinov:** [sinov/raqam_til.py](sinov/raqam_til.py)
 
 <a id="n-19"></a>

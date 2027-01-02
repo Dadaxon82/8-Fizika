@@ -1,6 +1,6 @@
 # 8-Fizika: yakuniy audit hisoboti
 
-Sana: 02.01.2027. Tarmoq: `8-fizika-yakuniy-audit`. Tasdiqlovchi: Dadaxon ustoz.
+Sana: 03.01.2027. Tarmoq: `8-fizika-yakuniy-audit`. Tasdiqlovchi: Dadaxon ustoz.
 
 **Holati: tasdiqlangan hamma tuzatish kiritildi va qayta sinaldi, jumladan oxirgi 10 ilmiy qator, 84 namunaviy yechim va 100 ovoz bo‘lagi.** `main` o‘zgarmagan: birlashtirish va nashr uchun ustozning alohida roziligi kerak. Nazariya ovozi 51 mavzudan faqat bittasida (1.1) bor, yozuvlarni esa inson hali tinglamagan. Shuning uchun darslik hali «to‘liq tayyor» emas.
 
@@ -22,7 +22,7 @@ Sana: 02.01.2027. Tarmoq: `8-fizika-yakuniy-audit`. Tasdiqlovchi: Dadaxon ustoz.
 | 1 | `main` ga birlashtirish va nashr qilish | Alohida roziliksiz bajarilmaydi | Avval tarmoqdagi nusxani ko‘rib chiqish (12-bo‘lim), so‘ng qaror |
 | 2 | 10 ilmiy qatorni ko‘rib chiqish | Ikki to‘g‘ri yechim bor yoki manbalar zid edi (F-035, F-090, F-098, F-107, F-213, F-243, F-258, F-347, F-461, F-479). 02.01.2027 da olingan ruxsat bilan taklif qilingan varianti kiritildi | Avvalgi va hozirgi holati shu bo‘lim oxiridagi jadvalda, to‘liq asosi [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) da. Ma’qul kelmaganini qaytarish mumkin |
 | 3 | 1.1 nazariyasi va 100 yangi bo‘lakni tinglab baholash | Ular avvalgi yozuvlardagi modellar bilan yozildi: o‘zbekcha MMS-TTS, ruscha Piper Dmitri, inglizcha Piper LJSpeech. Texnik sinovdan o‘tdi, lekin inson tinglamagan. MMS-TTS litsenziyasi (CC BY-NC 4.0) faqat notijorat foydalanishga ruxsat beradi | `mavzu-1-1.html` da «Tinglash», `mashq-1-3.html#W4` va `masala-2-1.html#M9` da «Ovozli shartni tinglash». Ma’qul bo‘lsa, qolgan 50 mavzu nazariyasi ham shu usulda yoziladi |
-| 4 | Nazariya ovozining hajmi | 1.1 nazariyasi uch tilda 13,4 MB. Hamma nazariya ≈47 soat, hozirgi sifatda (32 kbit/s) ≈672 MB. Saytning hozirgi 425 MB hajmi bilan birga ≈1084 MB bo‘ladi, GitHub Pages chegarasi esa 1 GB | 24 kbit/s (≈504 MB) yoki qisqaroq bayon matni |
+| 4 | Nazariya ovozining hajmi | 1.1 nazariyasi uch tilda 13,4 MB. Hamma nazariya ≈47 soat, hozirgi sifatda (32 kbit/s) ≈683 MB. Saytning hozirgi 428 MB hajmi bilan birga ≈1098 MB bo‘ladi, GitHub Pages chegarasi esa 1 GB | 24 kbit/s (≈512 MB) yoki qisqaroq bayon matni |
 | 5 | 84 ijodiy topshiriqning yangi namunasi (N-22) | Namuna endi o‘z shartini bajaradi, lekin yangi qiymatlarni audit tanladi (1.1 W10 dagi usulda) | `W10` va `M12` larning «Yechim namunasi»ni ko‘rib chiqish; qiymatlar [fizika.csv](fizika.csv) izohida ham bor |
 | 6 | `masala-6-8` M6 javobi (N-21) | Kod xatosi tuzatildi, endi javob 60 %. Son topshiriqning o‘z yechimidan olingan | Javobni tasdiqlash |
 | 7 | 157 ta qo‘shimcha matn o‘zgarishi | Tasdiqlangan jadvalda yo‘q edi | [qoshimcha-ozgarishlar.csv](qoshimcha-ozgarishlar.csv) ni ko‘rib chiqish |
@@ -56,9 +56,10 @@ O‘nta ilmiy qator (2-qator): nima uchun savol bo‘lgani va nima kiritilgani:
 | Loyiha | GitHub: `Dadaxon82/8-Fizika`, sayt manzili `https://dadaxon82.github.io/8-Fizika/` |
 | Asos | `main`, commit `48b11c3` (o‘zgartirilmagan) |
 | Tekshirilgan dastlabki nusxa | Commit `dc4c609`: ishchi papkadagi yangi nashr hech narsa o‘zgartirilmasdan saqlangan |
-| Sinalgan oxirgi kod | Commit `3e9e34e`, 1–4-bob suratlari (`1a34fde`, 01.01.2027) bilan birga. Undan keyin, 02.01.2027 da, saytda yana uch narsa o‘zgardi: bosh sahifa (`3e45d80`), tanlanayotgan test variantining foni (`d6228d6`) va oxirgi tuzatishlar (`940bea5`: 84 namunaviy yechim, `1ae57eb`: 10 ilmiy qator, `f2a1d65`: yangi ovoz). Oxirida boshqa ishda tayyorlangan o‘zgarishlar ham birlashtirildi (`4298af0`, birlashma `16fb9f7`; 7-bo‘lim), ularni ko‘rikdan o‘tkazishda topilgan nuqson esa `f59c621` da tuzatildi (N-53). Qolgan commitlar faqat `audit/` papkasiga tegadi |
+| Sinalgan oxirgi kod | Commit `3e9e34e`, 1–4-bob suratlari (`1a34fde`, 01.01.2027) bilan birga. Undan keyin, 02.01.2027 da, saytda yana uch narsa o‘zgardi: bosh sahifa (`3e45d80`), tanlanayotgan test variantining foni (`d6228d6`) va oxirgi tuzatishlar (`940bea5`: 84 namunaviy yechim, `1ae57eb`: 10 ilmiy qator, `f2a1d65`: yangi ovoz). Oxirida boshqa ishda tayyorlangan o‘zgarishlar ham birlashtirildi (`4298af0`, birlashma `16fb9f7`; 7-bo‘lim), ularni ko‘rikdan o‘tkazishda topilgan nuqson esa `f59c621` da tuzatildi (N-53). Eng keyin 6-bob suratlari qo‘yildi (`4909c97`). Qolgan commitlar faqat `audit/` papkasiga tegadi |
 | Oxirgi tuzatishlar sinovi | O‘zgargan sahifalar `f2a1d65` da uch tilda qayta sinaldi va eski natijalar o‘rnini oldi: 1 122 topshiriq uch tilda yechildi; matni o‘zgargan 15 sahifa va `mavzu-1-1` ning ko‘rinishi, tili, joylashuvi, belgilari va jadvallari tekshirildi; yozuvi o‘zgargan 28 mavzuning (35 sahifa) topshiriq bayonlari va 1.1 nazariyasi haqiqiy tugma bilan ijro etildi; «Tinglash», pauza, tarmoq uzilishi va til almashishi takrorlandi; havolalar va lug‘at kalitlari butun sayt bo‘yicha ko‘rildi |
 | Birlashgan nusxa sinovi | `16fb9f7` va `f59c621` da, yangi natijalar eskisining o‘rnini oldi: hamma sahifa uch tilda xatosiz ochildi; 1 122 topshiriq uch tilda qayta yechildi; surati, matni yoki kodi o‘zgargan 33 sahifaning ko‘rinishi, joylashuvi, belgilari va jadvallari, shu sahifalar va lug‘ati o‘zgargan yana 14 mavzuning tili va testlari tekshirildi; javob bloklari, «Natijalarim», 56 hash manzil, laboratoriya xabarlari, nazariya pleyeri hamda 1.1, 5.1, 5.6 dagi hamma ovoz tugmasi takrorlandi; havolalar va lug‘at kalitlari butun sayt bo‘yicha ko‘rildi. Boshqa sinovlar takrorlanmadi |
+| 6-bob suratlari sinovi | `4909c97` da faqat 6.1–6.10 mavzulari o‘zgargan: «Haqiqiy suratlarda» bo‘limi va uning tarjimasi. Shu 10 sahifa uch tilda qayta sinaldi, yangi natijalar eskisining o‘rnini oldi: ochilishi, til almashishi, ko‘rinishi, joylashuvi, jadvallari, belgilari, ekran o‘quvchisi uchun nomlari va testlari. Havolalar va lug‘at kalitlari butun sayt bo‘yicha ko‘rildi, 20 surat izohi bilan solishtirildi, izohlardagi hisoblar uch tilda o‘qib chiqildi. Topshiriq, laboratoriya va ovoz o‘zgarmagani uchun ular takrorlanmadi |
 | Bosh sahifa sinovi | Yangi bosh sahifa qo‘shilgach, `index.html` ga tegishli hamma sinov `3e45d80` da qayta o‘tkazildi va eski natijalar o‘rnini oldi; 32 ta yangi sinov (`BOSH-*`) qo‘shildi. Havolalar, 56 hash manzil va nashrdan keyingi kesh butun sayt bo‘yicha takrorlandi |
 | Sichqoncha ostidagi yozuvlar sinovi | `d6228d6` da o‘tkazildi (`USTI-*`): 78 testli sahifa, telefonda bosish va yetti xil sahifadagi boshqa tugma, havola va jadvallar. Qolgan sinovlar takrorlanmadi, chunki o‘zgarish bitta rang qoidasi |
 | Yakuniy sinov tartibi | Hamma bob, umumiy sahifalar, og‘ir va ko‘rinish sinovlari 01–02.01.2027 da boshidan oxirigacha qayta o‘tkazildi. Sinov `2d18d8c` kodida boshlandi va ikki nuqson topdi. Birinchisi: `model-zichlik.html` da telefonda qo‘shni yozuvlar ustma-ust tushgan, `2f858cd` da tuzatildi (faqat `js/model-zichlik.js`). Ikkinchisi: `mavzu-4-13.html` ning ruscha nusxasi 401–416 px enda yon tomonga surilgan, `3e9e34e` da yetti mavzudagi jadval umumiy o‘ramga olindi (faqat shu yetti HTML). Har tuzatishdan keyin sinov yangi kodda davom etdi; o‘zgargan sahifalarning matn, ko‘rinish, test va panel sinovlari `3e9e34e` da qayta o‘tkazildi. Tezlik eng oxirida, boshqa sinovlar to‘xtagandan keyin o‘lchandi |
@@ -74,8 +75,8 @@ O‘nta ilmiy qator (2-qator): nima uchun savol bo‘lgani va nima kiritilgani:
 
 | Ko‘rsatkich | Dastlab | Hozir |
 | --- | ---: | ---: |
-| Sayt fayllari (audit papkasisiz) | 882 | 1 240 |
-| Hajmi, bayt | 377 845 596 | 425 150 407 |
+| Sayt fayllari (audit papkasisiz) | 882 | 1 260 |
+| Hajmi, bayt | 377 845 596 | 428 404 784 |
 | HTML / JS / MP3 | 262 / 278 / 156 | 262 / 387 / 237 |
 | Brauzerda ochilgan sahifa holatlari | 786 | 786 |
 | Shundan ochilish va tarjima mezonlarining hammasidan o‘tgani | 358 | 786 |
@@ -84,7 +85,7 @@ O‘nta ilmiy qator (2-qator): nima uchun savol bo‘lgani va nima kiritilgani:
 | Mavzu sahifalarida RU va EN da o‘zbekcha qolgan doimiy yozuvlar | 1 612 | 0 |
 | Tarjimasiz laboratoriya xabari qoliplari | 242 | 0 |
 | Inglizcha sahifalarda vergul bilan qolgan o‘nli sonlar | 104 | 0 |
-| Uzilgan mahalliy havolalar | 0 / 12 511 | 0 / 12 807 |
+| Uzilgan mahalliy havolalar | 0 / 12 511 | 0 / 12 827 |
 | Hash manzillar: kerakli sahna ochilishi | 112 / 112 | 112 / 112 |
 | Uch tilda tekshirgichdan o‘tkazilgan topshiriqlar | 3 366 | 3 366 |
 | To‘g‘ri javob rad etilgan holatlar (asosiy savol) | 1 182 | 0 |
@@ -322,7 +323,7 @@ O‘zgargan har skript va uslub `?v=6` bilan chaqiriladi, qolganlari `?v=4` da q
 
 **Ochiq aytiladigan xato.** Muallif qarorini kutayotgan ikki qator (F-461, 6.7–6.8 da FIK belgisi; F-213, `mavzu-4-3-oqituvchi`) tatbiq paytida ruxsatsiz kiritib yuborilgan edi. Yakuniy tekshiruvda aniqlandi va muallif matniga qaytarildi (`abff29f`, `7d2f9be`). Shundan so‘ng o‘nta muallif qatorining hammasi dastlabki nusxa bilan solishtirildi: farq yo‘q edi. 02.01.2027 da o‘ntasini ham kiritishga alohida ruxsat olindi (2-bo‘lim).
 
-**Birlashtirilgan boshqa ish.** 02.01.2027 da papkada boshqa ishda tayyorlangan o‘zgarishlar ham bor edi (`4298af0`), ular `16fb9f7` da shu tarmoqqa qo‘shildi: 5-bobning sakkiz mavzusiga 16 ta hayotiy surat (uch tilda izoh, muallif va litsenziya havolasi bilan), 4.6, 4.10 va 4.12 suratlariga litsenziya havolasi; 18 ta savolda «Yordam» formulasi savolning o‘ziga moslashtirildi; 3D namoyish izohlaridagi formulalar formula ko‘rinishida chiqadi; javob birligi ruscha yoki inglizcha yozilsa ham, inglizcha sahifada son minglik vergul bilan yozilsa ham qabul qilinadi; «Natijalarim» da 51 mavzuning testi, mashq daftari va masalalari ham ko‘rinadi; laboratoriya xabarlari, birlik va belgi nomlarining tarjimasi to‘ldirildi; bo‘lim havolasi o‘z joyida ochiladi, keng jadval klaviatura bilan suriladi, menyu Esc bilan yopiladi. Ikkala ishda ham o‘zgargan to‘rt fayl (`js/til/mavzu-2-2.js`, `js/til/mavzu-4-8.js`, `js/til/mavzu-5-6.js`, `mavzu-5-6.html`) kalitma-kalit birlashtirildi, hech bir o‘zgarish tushib qolmadi.
+**Birlashtirilgan boshqa ish.** 02.01.2027 da papkada boshqa ishda tayyorlangan o‘zgarishlar ham bor edi (`4298af0`), ular `16fb9f7` da shu tarmoqqa qo‘shildi: 5-bobning sakkiz mavzusiga 16 ta hayotiy surat (uch tilda izoh, muallif va litsenziya havolasi bilan), 4.6, 4.10 va 4.12 suratlariga litsenziya havolasi; 18 ta savolda «Yordam» formulasi savolning o‘ziga moslashtirildi; 3D namoyish izohlaridagi formulalar formula ko‘rinishida chiqadi; javob birligi ruscha yoki inglizcha yozilsa ham, inglizcha sahifada son minglik vergul bilan yozilsa ham qabul qilinadi; «Natijalarim» da 51 mavzuning testi, mashq daftari va masalalari ham ko‘rinadi; laboratoriya xabarlari, birlik va belgi nomlarining tarjimasi to‘ldirildi; bo‘lim havolasi o‘z joyida ochiladi, keng jadval klaviatura bilan suriladi, menyu Esc bilan yopiladi. Ikkala ishda ham o‘zgargan to‘rt fayl (`js/til/mavzu-2-2.js`, `js/til/mavzu-4-8.js`, `js/til/mavzu-5-6.js`, `mavzu-5-6.html`) kalitma-kalit birlashtirildi, hech bir o‘zgarish tushib qolmadi. Shu kuni kechqurun 6-bobning o‘n mavzusiga ham 20 ta hayotiy surat xuddi shunday izoh va havolalar bilan qo‘yildi (`4909c97`), boshqa sahifalarga tegilmadi.
 
 Umumiy modullar o‘zgargani uchun hamma bob oxirgi kodda qayta sinaldi: 786 sahifa holati, 1 122 topshiriq, 780 test savoli, 51 ichki va 9 mustaqil laboratoriya, ulangan hamma ovoz bo‘lagi. Ilgari ishlagan joyda yangi yiqilish qolmadi.
 
@@ -330,8 +331,8 @@ Umumiy modullar o‘zgargani uchun hamma bob oxirgi kodda qayta sinaldi: 786 sah
 
 | Avvalgi kuzatuv | Qayta tekshiruv | Hozirgi holati |
 | --- | --- | --- |
-| 882 fayl, 377 845 596 bayt, 262 HTML, 278 JS, 156 MP3 | Bir xil. `.git` dan boshqa hamma papka, jumladan `vendor/` ham hisobga kirgan | 1 240 fayl: 107 lug‘at, 74 surat fayli va darslik rasmlarining 88 ta ruscha, inglizcha nusxasi, bosh sahifaning uch fayli va 81 ta ovoz fayli qo‘shildi, ishchi papkada o‘chirilgan besh fayl (README, LICENSE va boshqalar) 02.01.2027 da qaytarildi. `audit/` alohida sanaladi |
-| 10 003 mahalliy havola mavjud | 12 511 havola, uzilgani 0 | 12 807 havola, uzilgani 0. Farq sababi: 10 003 = 5 608 sahifa havolasi + 2 565 skript + 1 710 uslub va ikonka + 120 rasm; 2 481 sahifa ichidagi `#` havola va 27 `iframe` sanalmagan edi |
+| 882 fayl, 377 845 596 bayt, 262 HTML, 278 JS, 156 MP3 | Bir xil. `.git` dan boshqa hamma papka, jumladan `vendor/` ham hisobga kirgan | 1 260 fayl: 107 lug‘at, 94 surat fayli va darslik rasmlarining 88 ta ruscha, inglizcha nusxasi, bosh sahifaning uch fayli va 81 ta ovoz fayli qo‘shildi, ishchi papkada o‘chirilgan besh fayl (README, LICENSE va boshqalar) 02.01.2027 da qaytarildi. `audit/` alohida sanaladi |
+| 10 003 mahalliy havola mavjud | 12 511 havola, uzilgani 0 | 12 827 havola, uzilgani 0. Farq sababi: 10 003 = 5 608 sahifa havolasi + 2 565 skript + 1 710 uslub va ikonka + 120 rasm; 2 481 sahifa ichidagi `#` havola va 27 `iframe` sanalmagan edi |
 | JS sintaksisi to‘g‘ri | 278 fayl va sahifalar ichidagi 287 skript to‘g‘ri | 387 fayl va 291 skript to‘g‘ri. Brauzerda konsol xatosi 0 |
 | 153 asosiy sahifada `js/til/` va `js/ovoz/` ulangan | 459 holatda lug‘at yuklandi va qo‘llandi; ovoz bo‘laklari haqiqiy tugma bilan ijro etildi | Saqlandi. Nazariya bo‘laklari hozircha faqat 1.1 xaritasida bor (N-01) |
 | RU va EN ning har birida 20 178 kalitdan 7 tasi yetishmaydi | Tasdiqlandi: aynan o‘sha 7 kalit | Tuzatildi: 260 lug‘atda yetishmagan kalit 0 (N-14). Qo‘shimcha topilgan kalitsiz yorliqlar (N-17) va laboratoriya xabarlari (N-16) ham tarjima qilindi |
@@ -380,7 +381,7 @@ Asosiy oqim sahifani ochishga sarflagan protsessor vaqti, ms (stol, har til 4 ma
 | `mavzu-6-5.html` | 885 → 966 | 1 130 → 1 090 | 935 → 1 019 |
 
 - **Bosh sahifa** endi suratli: 1 310 KB o‘rniga kompyuterda 2 317 KB, telefonda 2 117 KB yuklanadi (telefonda bosh surat ko‘rsatilmaydi va yuklanmaydi). U to‘liq tayyor bo‘lguncha stolda 524 ms o‘rniga 1 113 ms, telefon emulyatsiyasida 8,1 s o‘rniga 11,9 s ketadi; protsessor ishi 213–376 ms ga ko‘p. Matn telefonda 2,7 s o‘rniga 3,1 s da ko‘rinadi, suratlar undan keyin keladi. Yengillashtirish kerak bo‘lsa, bob suratlarini kichraytirish eng oson yo‘l.
-- Qolgan sahifalar avvalgidan 24–84 KB ko‘proq yuklanadi (eng ko‘pi `lab-3-2.html`): uch tilli lug‘at va til kodi hisobiga. 1–5-boblarga qo‘shilgan suratlar bu songa kirmaydi: ular o‘quvchi o‘sha joyga yaqinlashganda yuklanadi. `mavzu-1-1` ning ovoz xaritasi o‘lchovdan keyin nazariya yozuvi hisobiga yana 45 KB ga kattalashdi (GitHub Pages siqib yuborganda 10 KB ga yaqin); tezlik qayta o‘lchanmadi.
+- Qolgan sahifalar avvalgidan 24–84 KB ko‘proq yuklanadi (eng ko‘pi `lab-3-2.html`): uch tilli lug‘at va til kodi hisobiga. 1–6-boblarga qo‘shilgan suratlar bu songa kirmaydi: ular o‘quvchi o‘sha joyga yaqinlashganda yuklanadi. `mavzu-1-1` ning ovoz xaritasi o‘lchovdan keyin nazariya yozuvi hisobiga yana 45 KB ga kattalashdi (GitHub Pages siqib yuborganda 10 KB ga yaqin); tezlik qayta o‘lchanmadi.
 - Tayyor bo‘lish vaqtining farqi stolda −82 dan 236 ms gacha, telefon emulyatsiyasida −0,1 dan 0,9 s gacha (musbat son — sekinroq).
 - 1-bob sahifasi va 3.2 laboratoriyasida RU va EN uchun protsessor ishi ko‘pi bilan 148 ms ga oshdi: ilgari ularda tarjima yo‘q edi, endi matn almashgach brauzer sahifani qayta joylashtiradi. Avvaldan uch tilli bo‘lgan sahifalarda RU va EN dagi farq −148 dan 231 ms gacha, o‘zbekchada hamma sahifada −33 dan 107 ms gacha.
 - Mavzu sahifasi og‘ir: `mavzu-1-1` da 5,0 MB yuklanadi, shundan 3,2 MB — 3D jihozlar fayli (`js/lab/jihoz.js`). Sekin tarmoqda matn 2,4 s da ko‘rinadi, laboratoriya 29 s da tayyor bo‘ladi. Dastlabki nusxada ham shunday edi. Faylni bo‘lib yuklash alohida ish sifatida ko‘rib chiqilishi mumkin.
@@ -396,7 +397,7 @@ Asosiy oqim sahifani ochishga sarflagan protsessor vaqti, ms (stol, har til 4 ma
 - **Qo‘shimcha savollar.** 811 savol mustaqil yechilmagan: kaliti yechim matniga mosligi va tekshirgichi sinalgan.
 - **Yordam formulalari.** Birinchi yordamdagi formulalarning 84 tasi ko‘p bosqichli, ularni avtomatik hisoblab bo‘lmadi; 36 tasi javobning o‘zini emas, oraliq kattalikni beradi: bunday yordam dastlabki auditda maqbul deb topilgan, bu safar har biri alohida qayta ko‘rilmadi. Buzilgan yozuv qolmagan.
 - **Taqqoslash.** 7-Fizika namunasi bilan panel, til tanlagichi, uslub fayllari va sahifa tuzilishi solishtirildi: yuqori panel va uslub bir xil, bo‘lim sarlavhalari farq qiladi. Mazmun va ko‘rinish sahifama-sahifa solishtirilmadi. Asl bosma darslik berilmagan, u bilan taqqoslash bajarilmadi.
-- **Rasm va grafiklar.** Chizmalardagi fizik mazmun hamma mavzuda ko‘z bilan tekshirilmagan. `img/masala/` dagi 51 rasm to‘plami 3D sahna yuklanguncha yoki WebGL ishlamasa chiqadi, undagi birliklar lotincha, to‘rt rasmda o‘zbekcha so‘z ham bor: ular tarjima qilinmadi. 1–5-boblarga qo‘shilgan suratlarning ko‘rinishi, izohi va tarjimasi sinaldi, litsenziyasi esa bu auditda qayta tekshirilmadi. Yangilik matnlarining manbalari ham qayta tekshirilmagan (ikkitasidan tashqari).
+- **Rasm va grafiklar.** Chizmalardagi fizik mazmun hamma mavzuda ko‘z bilan tekshirilmagan. `img/masala/` dagi 51 rasm to‘plami 3D sahna yuklanguncha yoki WebGL ishlamasa chiqadi, undagi birliklar lotincha, to‘rt rasmda o‘zbekcha so‘z ham bor: ular tarjima qilinmadi. 1–6-boblarga qo‘shilgan suratlarning ko‘rinishi, izohi va tarjimasi sinaldi, litsenziyasi esa bu auditda qayta tekshirilmadi. Yangilik matnlarining manbalari ham qayta tekshirilmagan (ikkitasidan tashqari).
 - **Qurilmalar.** Haqiqiy telefon, Safari va Firefox da sinalmagan. Telefon natijalari emulyatsiyaga tegishli.
 - **Ekran o‘quvchisi.** Nomlar, sarlavhalar tartibi va klaviatura bilan boshqarish avtomatik tekshirildi, haqiqiy ekran o‘quvchisi bilan ishlatib ko‘rilmadi.
 - **Internetsiz ishlash.** Sahifa ochiq turganda avval yuklangan yozuvlar ishlaydi. Sahifani internetsiz yangidan ochib bo‘lmaydi: saytda oflayn kesh (service worker) yo‘q.
@@ -419,7 +420,7 @@ Asosiy oqim sahifani ochishga sarflagan protsessor vaqti, ms (stol, har til 4 ma
 | 10 ilmiy qator | Kiritildi: 02.01.2027 da ruxsat berildi; ustoz ko‘rib chiqadi |
 | 100 bo‘lak va 1.1 nazariyasining ovozi | Yozildi: 02.01.2027 da ruxsat berildi; inson tinglashi kerak |
 | Qolgan 50 mavzu nazariyasining ovozi | Boshlanmagan: 1.1 ni tinglab baholash va alohida ruxsat kerak |
-| Boshqa ishda tayyorlangan o‘zgarishlarni birlashtirish | Birlashtirildi va sinaldi: 02.01.2027, `16fb9f7` |
+| Boshqa ishda tayyorlangan o‘zgarishlarni birlashtirish | Birlashtirildi va sinaldi: 02.01.2027, `16fb9f7`; 6-bob suratlari `4909c97` |
 | Tarmoqni GitHub’ga yuborish | Ruxsat berilgan (01.01.2027), faqat `8-fizika-yakuniy-audit` tarmog‘iga |
 | `main` ga birlashtirish va nashr | Bajarilmagan: alohida rozilik kerak |
 
@@ -447,6 +448,7 @@ Har bobdan ko‘rib chiqish uchun sahifalar:
 - `http://127.0.0.1:8460/8-Fizika/masala-3-1.html?lang=uz`: masalalar
 - `http://127.0.0.1:8460/8-Fizika/mavzu-4-3.html?lang=ru`: surat, test va laboratoriya
 - `http://127.0.0.1:8460/8-Fizika/mavzu-5-2.html?lang=en#suratlar`: 5-bobning yangi suratlari
+- `http://127.0.0.1:8460/8-Fizika/mavzu-6-7.html?lang=ru#suratlar`: 6-bobning yangi suratlari
 - `http://127.0.0.1:8460/8-Fizika/mavzu-1-1.html?lang=uz`: «Tinglash», nazariyaning yangi ovozi
 - `http://127.0.0.1:8460/8-Fizika/mashq-1-3.html?lang=uz#W10`: yangi namunaviy yechim
 - `http://127.0.0.1:8460/8-Fizika/masala-2-1.html?lang=ru#M9`: misning erish issiqligi, yangi ovoz
@@ -480,7 +482,7 @@ python korinish.py
 | [royxat.csv](royxat.csv) | 262 sahifaning vazifasi, bobi, ota sahifasi, tillari, majburiy tekshiruvlari |
 | [ilmiy-tuzatishlar.csv](ilmiy-tuzatishlar.csv) | 497 tasdiqlangan ilmiy xato: avvalgi matn, uch tildagi tuzatish, asosi, holati va kiritilgan matn |
 | [qoshimcha-ozgarishlar.csv](qoshimcha-ozgarishlar.csv) | 157 ta qo‘shimcha o‘zbekcha matn o‘zgarishi: avvalgi va hozirgi matni, sababi |
-| [bayon/](bayon/) | 51 fayl: nazariyaning uch tildagi o‘qish matni (UZ 19,4, RU 13,5, EN 13,8 soat) |
+| [bayon/](bayon/) | 51 fayl: nazariyaning uch tildagi o‘qish matni (UZ 19,7, RU 13,7, EN 14,0 soat) |
 | [sinov/README.md](sinov/README.md) | Sinov skriptlari va ularni ishga tushirish |
 | [dalil/](dalil/) | 12 rasm: birinchi olti sahifaning avvalgi va tuzatilgan ko‘rinishi |
 | [4-bob-rasmlar-manba-2027-01-01.json](4-bob-rasmlar-manba-2027-01-01.json) | 4-bob suratlarining manbalari (Dadaxon ustoz qo‘shgan) |
